@@ -263,8 +263,13 @@ class _GalacticHomeSystemState extends State<GalacticHomeSystem>
           );
         }
 
-        return ClipRect(
-          child: Stack(clipBehavior: Clip.none, children: layers),
+        return InteractiveViewer(
+          minScale: 1.0,
+          maxScale: 4.0,
+          boundaryMargin: const EdgeInsets.all(120),
+          child: ClipRect(
+            child: Stack(clipBehavior: Clip.none, children: layers),
+          ),
         );
       },
     );
