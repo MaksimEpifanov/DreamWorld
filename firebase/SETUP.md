@@ -4,8 +4,9 @@ Firebase отвечает за регистрацию по email, письма �
 анкеты пользователя. Пока параметры проекта не заполнены, приложение работает
 в мок-режиме без сети.
 
-> Текущее состояние: параметры проекта `dreamworld-34005` уже вписаны в
-> `firebase_config.dart`. Ниже описан порядок на случай смены проекта.
+> Текущее состояние: параметры Firebase не хранятся в репозитории. Они
+> передаются через `--dart-define-from-file` / GitHub Secrets. Без них
+> приложение работает в мок-режиме.
 
 ## 1. Проект Firebase
 
@@ -124,20 +125,39 @@ ISO-8601, поэтому сортировка по строке совпадае
 > а отзывы и события планеты не сохранятся и не будут видны остальным; сообщения
 > общего чата планеты тоже не дойдут до других участников.
 
-## 5. Заполнение параметров в приложении
+## 5. Передача параметров в приложение
 
-Файл [`app/lib/data/services/firebase_config.dart`](../app/lib/data/services/firebase_config.dart):
+Параметры Firebase читаются в [`app/lib/data/services/firebase_config.dart`](../app/lib/data/services/firebase_config.dart)
+через `String.fromEnvironment` и передаются при сборке/запуске через
+`--dart-define-from-file`.
 
-| Поле | Откуда взять |
+1. Скопируйте [`app/dart_defines.example.json`](../app/dart_defines.example.json)
+   в `app/dart_defines.json` (файл в `.gitignore`, не коммитить).
+2. Заполните значения:
+
+| Ключ dart-define | Откуда взять |
 |---|---|
-| `projectId` | `firebaseConfig.projectId` / `google-services.json → project_info.project_id` |
-| `apiKey` | `firebaseConfig.apiKey` (веб-ключ) |
-| `androidApiKey` | `google-services.json → client[].api_key[].current_key` |
-| `authDomain` | `firebaseConfig.authDomain` (обычно `PROJECT.firebaseapp.com`) |
-| `storageBucket` | `firebaseConfig.storageBucket` |
-| `messagingSenderId` | `firebaseConfig.messagingSenderId` / `project_info.project_number` |
-| `androidAppId` | `google-services.json → client[].client_info.mobilesdk_app_id` |
-| `webAppId` | `firebaseConfig.appId` |
+| `FIREBASE_PROJECT_ID` | `firebaseConfig.projectId` / `google-services.json → project_info.project_id` |
+| `FIREBASE_API_KEY` | `firebaseConfig.apiKey` (веб-ключ) |
+| `FIREBASE_ANDROID_API_KEY` | `google-services.json → client[].api_key[].current_key` |
+| `FIREBASE_AUTH_DOMAIN` | `firebaseConfig.authDomain` (обычно `PROJECT.firebaseapp.com`) |
+| `FIREBASE_STORAGE_BUCKET` | `firebaseConfig.storageBucket` |
+| `FIREBASE_MESSAGING_SENDER_ID` | `firebaseConfig.messagingSenderId` / `project_info.project_number` |
+| `FIREBASE_ANDROID_APP_ID` | `google-services.json → client[].client_info.mobilesdk_app_id` |
+| `FIREBASE_WEB_APP_ID` | `firebaseConfig.appId` (Web) |
+| `FIREBASE_IOS_APP_ID` | `GoogleService-Info.plist → GOOGLE_APP_ID` (если есть iOS) |
+| `FIREBASE_IOS_BUNDLE_ID` | `com.dreemworld.app.dreemWorld` |
+| `FIREBASE_WEB_RECAPTCHA_SITE_KEY` | Ключ reCAPTCHA v3 для App Check Web (опционально) |
+
+3. Локальный запуск/сборка:
+
+```powershell
+C:\flutter\bin\flutter.bat run --dart-define-from-file=dart_defines.json
+C:\flutter\bin\flutter.bat build web --release --base-href "/DreamWorld/" --dart-define-from-file=dart_defines.json
+```
+
+4. Для GitHub Actions добавьте те же имена как **Repository Secrets**. Workflow
+   создаёт `app/dart_defines.json` из секретов перед сборкой.
 
 После заполнения приложение при запуске инициализирует Firebase, а провайдер
 аутентификации автоматически переключится с мок-режима на Firebase.

@@ -12,6 +12,7 @@ import '../../../core/widgets/index.dart';
 import '../../../data/models/index.dart';
 import '../../../data/providers/app_providers.dart';
 import '../../../data/services/call_service.dart';
+import '../../../data/services/ai_assistant_service.dart';
 import '../../../data/services/mock_ai_service.dart';
 import '../../../data/services/moderation_service.dart';
 import '../../../data/services/translation_service.dart';
@@ -42,6 +43,7 @@ class _ChatScreenState extends ConsumerState<ChatScreen> {
   String? _chatTranslationLang;
   bool _translatingAll = false;
   bool _showingTopics = false;
+  bool _assistantLoading = false;
   List<String> _suggestedTopics = <String>[];
   bool _isRecordingVoice = false;
   bool _isSendingVoice = false;
@@ -103,17 +105,66 @@ class _ChatScreenState extends ConsumerState<ChatScreen> {
       return;
     }
 
+    final ModerationResult aiVerdict =
+        await ref.read(aiAssistantServiceProvider).moderate(text);
+    if (!aiVerdict.allowed) {
+      if (!mounted) return;
+      ScaffoldMessenger.of(context)
+        ..clearSnackBars()
+        ..showSnackBar(
+          SnackBar(
+            content: Text(
+              aiVerdict.reason.isEmpty
+                  ? 'Сообщение не прошло проверку безопасности.'
+                  : aiVerdict.reason,
+            ),
+          ),
+        );
+      return;
+    }
+
+    String sendText = text;
+    String? originalText;
+    String? translatedTo;
+    final String? targetLang = _chatTranslationLang;
+    if (targetLang != null) {
+      final String translated = await ref
+          .read(translationServiceProvider)
+          .translate(text, fromLang: '', toLang: targetLang);
+      final String trimmed = translated.trim();
+      if (trimmed.isNotEmpty && trimmed != text.trim()) {
+        sendText = trimmed;
+        originalText = text;
+        translatedTo = targetLang;
+      } else {
+        if (mounted) {
+          ScaffoldMessenger.of(context)
+            ..clearSnackBars()
+            ..showSnackBar(
+              const SnackBar(
+                content: Text(
+                  'Не удалось перевести сообщение. Проверьте подключение или попробуйте позже.',
+                ),
+              ),
+            );
+        }
+      }
+    }
+
     try {
-      await ref
-          .read(chatRepositoryProvider)
-          .sendMessage(widget.conversationId, text);
+      await ref.read(chatRepositoryProvider).sendMessage(
+            widget.conversationId,
+            sendText,
+            originalText: originalText,
+            translatedTo: translatedTo,
+          );
     } catch (_) {
       if (!mounted) return;
       ScaffoldMessenger.of(context)
         ..clearSnackBars()
         ..showSnackBar(
           const SnackBar(
-            content: Text('Сообщение не отправлено. Проверьте интернет.'),
+            content: Text('Не удалось отправить сообщение. Повторите попытку.'),
           ),
         );
       return;
@@ -125,7 +176,6 @@ class _ChatScreenState extends ConsumerState<ChatScreen> {
     });
     _scrollToBottom();
   }
-
   Future<void> _toggleVoiceRecording() async {
     if (_isRecordingVoice) {
       await _stopVoiceRecording();
@@ -444,20 +494,104 @@ class _ChatScreenState extends ConsumerState<ChatScreen> {
 
   Future<String?> _transcribeMessage(Message message) async {
     if (!message.hasAudio) return null;
-    // Реальный on-device/web STT для готовых аудиофайлов пока не подключён.
-    // Основа сохранения и отображения уже готова: при появлении движка
-    // здесь нужно вернуть текст, и он сохранится в сообщении.
-    const String? transcription = null;
-    final String? text = transcription?.trim();
-    if (text == null || text.isEmpty) return null;
+    if (message.hasTranscription) return message.transcription;
+
+    final String? audioUrl = message.audioUrl;
+    if (audioUrl == null || audioUrl.trim().isEmpty) return null;
+
+    final String? text = await ref
+        .read(transcriptionServiceProvider)
+        .transcribeAudio(audioUrl: audioUrl);
+    final String? trimmed = text?.trim();
+    if (trimmed == null || trimmed.isEmpty) return null;
+
     await ref.read(chatRepositoryProvider).updateMessageTranscription(
           widget.conversationId,
           message.id,
-          text,
+          trimmed,
         );
-    return text;
+    return trimmed;
   }
-
+  Future<void> _openAiAssistant() async {
+    if (_assistantLoading) return;
+    final AssistantReplyMode? mode = await showModalBottomSheet<AssistantReplyMode>(
+      context: context,
+      backgroundColor: AppColors.surface,
+      builder: (BuildContext context) {
+        return SafeArea(
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: <Widget>[
+              Padding(
+                padding: const EdgeInsets.all(AppSpacing.md),
+                child: Text('РР-РїРѕРјРѕС‰РЅРёРє', style: AppTextStyles.title()),
+              ),
+              for (final AssistantReplyMode m in AssistantReplyMode.values)
+                ListTile(
+                  leading: const Icon(Icons.auto_awesome_rounded),
+                  title: Text(m.label),
+                  onTap: () => Navigator.of(context).pop(m),
+                ),
+              const SizedBox(height: AppSpacing.sm),
+            ],
+          ),
+        );
+      },
+    );
+    if (!mounted || mode == null) return;
+    setState(() => _assistantLoading = true);
+    try {
+      final String otherId = await _getOtherUserId();
+      final Profile? me =
+          await ref.read(profileRepositoryProvider).getCurrentProfile();
+      final Profile? other =
+          await ref.read(profileRepositoryProvider).getProfileById(otherId);
+      final List<Message> messages =
+          ref.read(messagesProvider(widget.conversationId)).valueOrNull ??
+              const <Message>[];
+      final String currentUserId = ref.read(currentUserIdProvider);
+      final List<String> suggestions =
+          await ref.read(aiAssistantServiceProvider).suggestReply(
+                recentMessages: messages.reversed.take(12).toList().reversed.toList(),
+                currentUserId: currentUserId,
+                mode: mode,
+                me: me,
+                other: other,
+              );
+      if (!mounted) return;
+      final String? picked = await showModalBottomSheet<String>(
+        context: context,
+        backgroundColor: AppColors.surface,
+        builder: (BuildContext context) {
+          return SafeArea(
+            child: ListView(
+              shrinkWrap: true,
+              padding: const EdgeInsets.all(AppSpacing.md),
+              children: <Widget>[
+                Text('Р’Р°СЂРёР°РЅС‚С‹ РѕС‚РІРµС‚Р°', style: AppTextStyles.title()),
+                const SizedBox(height: AppSpacing.sm),
+                for (final String suggestion in suggestions)
+                  Card(
+                    child: ListTile(
+                      title: Text(suggestion),
+                      onTap: () => Navigator.of(context).pop(suggestion),
+                    ),
+                  ),
+              ],
+            ),
+          );
+        },
+      );
+      if (picked != null && mounted) {
+        _textController.text = picked;
+        _textController.selection = TextSelection.fromPosition(
+          TextPosition(offset: picked.length),
+        );
+      }
+    } finally {
+      if (mounted) setState(() => _assistantLoading = false);
+    }
+  }
   Future<void> _suggestTopics() async {
     setState(() {
       _showingTopics = true;
@@ -710,6 +844,8 @@ class _ChatScreenState extends ConsumerState<ChatScreen> {
                   controller: _textController,
                   onSend: _sendMessage,
                   onSuggest: _suggestTopics,
+                  onAssistant: _openAiAssistant,
+                  isAssistantLoading: _assistantLoading,
                   isRecording: _isRecordingVoice,
                   isSendingVoice: _isSendingVoice,
                   recordDurationMs: _recordDurationMs,
@@ -1021,6 +1157,8 @@ class _InputBar extends StatefulWidget {
     required this.controller,
     required this.onSend,
     required this.onSuggest,
+    required this.onAssistant,
+    required this.isAssistantLoading,
     required this.isRecording,
     required this.isSendingVoice,
     required this.recordDurationMs,
@@ -1031,6 +1169,8 @@ class _InputBar extends StatefulWidget {
   final TextEditingController controller;
   final VoidCallback onSend;
   final VoidCallback onSuggest;
+  final VoidCallback onAssistant;
+  final bool isAssistantLoading;
   final bool isRecording;
   final bool isSendingVoice;
   final int recordDurationMs;
@@ -1163,11 +1303,16 @@ class _InputBarState extends State<_InputBar> {
                 const SizedBox(width: AppSpacing.sm),
                 _NeonIconButton(
                   icon: Icons.lightbulb_outline_rounded,
-                  tooltip: 'Подсказки тем',
+                  tooltip: 'РўРµРјС‹ РґР»СЏ СЂР°Р·РіРѕРІРѕСЂР°',
                   onTap: widget.onSuggest,
                 ),
                 const SizedBox(width: AppSpacing.sm),
                 _NeonIconButton(
+                  icon: Icons.auto_awesome_rounded,
+                  tooltip: 'РР-РїРѕРјРѕС‰РЅРёРє',
+                  onTap: widget.isAssistantLoading ? () {} : widget.onAssistant,
+                ),
+                const SizedBox(width: AppSpacing.sm),                _NeonIconButton(
                   icon: widget.isSendingVoice
                       ? Icons.hourglass_top_rounded
                       : Icons.mic_rounded,

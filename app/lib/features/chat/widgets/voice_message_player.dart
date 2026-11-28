@@ -72,7 +72,7 @@ class _VoiceMessagePlayerState extends State<VoiceMessagePlayer> {
         ..showSnackBar(
           const SnackBar(
             content: Text(
-              'Расшифровка голосовых пока недоступна на этом устройстве.',
+              'Расшифровка голосовых пока недоступна.',
             ),
           ),
         );
@@ -91,7 +91,7 @@ class _VoiceMessagePlayerState extends State<VoiceMessagePlayer> {
           ..showSnackBar(
             const SnackBar(
               content: Text(
-                'Расшифровка голосовых пока недоступна на этом устройстве.',
+                'Расшифровка голосовых пока недоступна.',
               ),
             ),
           );

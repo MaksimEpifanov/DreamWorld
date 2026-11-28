@@ -26,10 +26,14 @@ import '../services/ai_service.dart';
 import '../services/call_service.dart';
 import '../services/firebase_bootstrap.dart';
 import '../services/mock_realtime_service.dart';
-import '../services/mock_translation_service.dart';
+import '../services/ai_assistant_service.dart';
+import '../services/free_translation_service.dart';
+import '../services/groq_ai_assistant_service.dart';
+import '../services/http_transcription_service.dart';
 import '../services/notification_service.dart';
 import '../services/realtime_service.dart';
 import '../services/scoring_service.dart';
+import '../services/transcription_service.dart';
 import '../services/translation_service.dart';
 import '../services/user_code.dart';
 import 'auth_providers.dart';
@@ -60,9 +64,31 @@ final Provider<AiService> aiServiceProvider = Provider<AiService>(
   (Ref ref) => ref.watch(scoringServiceProvider),
 );
 
+/// Единый ИИ-помощник (MVP: Groq/OpenAI-compatible, сменяемый).
+final Provider<AiAssistantService> aiAssistantServiceProvider =
+    Provider<AiAssistantService>((Ref ref) => GroqAiAssistantService());
+
 /// Сервис автоперевода.
 final Provider<TranslationService> translationServiceProvider =
-    Provider<TranslationService>((Ref ref) => const MockTranslationService());
+    Provider<TranslationService>(
+  (Ref ref) {
+    final AiAssistantService assistant = ref.watch(aiAssistantServiceProvider);
+    if (assistant is TranslationService) return assistant as TranslationService;
+    return FreeTranslationService();
+  },
+);
+
+/// Сервис расшифровки голосовых сообщений.
+final Provider<TranscriptionService> transcriptionServiceProvider =
+    Provider<TranscriptionService>(
+  (Ref ref) {
+    final AiAssistantService assistant = ref.watch(aiAssistantServiceProvider);
+    if (assistant is TranscriptionService) {
+      return assistant as TranscriptionService;
+    }
+    return HttpTranscriptionService();
+  },
+);
 
 /// Сервис звонков (Jitsi Meet).
 final Provider<CallService> callServiceProvider = Provider<CallService>(

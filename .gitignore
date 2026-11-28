@@ -13,6 +13,12 @@ desktop.ini
 # Локальные бэкапы (не коммитить)
 backups/
 
+# Локальные секреты/конфиги Firebase (не коммитить)
+app/dart_defines.json
+app/dart_defines.*.json
+!app/dart_defines.example.json
+**/dart_defines.local.json
+
 # Собранные APK и локальные инструменты агента
 *.apk
 .opencode/

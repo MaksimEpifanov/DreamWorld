@@ -83,17 +83,42 @@ class _PlanetChatScreenState extends ConsumerState<PlanetChatScreen> {
 
     final Planet? planet = ref.read(planetByIdProvider(widget.planetId));
     if (planet == null) return;
+
+    String sendText = text;
+    final String? targetLang = _chatTranslationLang;
+    if (targetLang != null) {
+      final String translated = await ref
+          .read(translationServiceProvider)
+          .translate(text, fromLang: '', toLang: targetLang);
+      final String trimmed = translated.trim();
+      if (trimmed.isNotEmpty && trimmed != text.trim()) {
+        sendText = trimmed;
+      } else {
+        if (mounted) {
+          ScaffoldMessenger.of(context)
+            ..clearSnackBars()
+            ..showSnackBar(
+              const SnackBar(
+                content: Text(
+                  'Не удалось перевести сообщение. Проверьте подключение или попробуйте позже.',
+                ),
+              ),
+            );
+        }
+      }
+    }
+
     try {
       await ref
           .read(planetChatRepositoryProvider)
-          .sendMessage(planet, text, senderName: _senderName);
+          .sendMessage(planet, sendText, senderName: _senderName);
     } catch (_) {
       if (!mounted) return;
       ScaffoldMessenger.of(context)
         ..clearSnackBars()
         ..showSnackBar(
           const SnackBar(
-            content: Text('Сообщение не отправлено. Проверьте интернет.'),
+            content: Text('Сообщение не отправлено. Повторите попытку.'),
           ),
         );
       return;
@@ -101,7 +126,6 @@ class _PlanetChatScreenState extends ConsumerState<PlanetChatScreen> {
     _textController.clear();
     _scrollToBottom();
   }
-
   Future<void> _showModerationWarning(ModerationVerdict verdict) async {
     await showDialog<void>(
       context: context,

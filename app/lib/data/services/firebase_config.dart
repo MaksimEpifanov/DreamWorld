@@ -3,28 +3,35 @@ import 'package:flutter/foundation.dart';
 
 /// Настройки проекта Firebase.
 ///
-/// Значения берутся из консоли Firebase: «Настройки проекта → Ваши приложения».
-/// Пока поля пустые, приложение работает в мок-режиме без сети.
+/// Значения передаются через `--dart-define` / `--dart-define-from-file`.
+/// Пока обязательные поля пустые, приложение работает в мок-режиме без сети.
 class FirebaseConfig {
   const FirebaseConfig._();
 
-  static const String projectId = 'dreamworld-34005';
-  static const String apiKey = 'AIzaSyCui9XPyxkcQxITpTf3IQgBBRHGE8DdLuk';
-  static const String authDomain = 'dreamworld-34005.firebaseapp.com';
-  static const String storageBucket = 'dreamworld-34005.firebasestorage.app';
-  static const String messagingSenderId = '49472563968';
+  static const String projectId =
+      String.fromEnvironment('FIREBASE_PROJECT_ID');
+  static const String apiKey = String.fromEnvironment('FIREBASE_API_KEY');
+  static const String authDomain =
+      String.fromEnvironment('FIREBASE_AUTH_DOMAIN');
+  static const String storageBucket =
+      String.fromEnvironment('FIREBASE_STORAGE_BUCKET');
+  static const String messagingSenderId =
+      String.fromEnvironment('FIREBASE_MESSAGING_SENDER_ID');
 
-  /// Ключ Android-приложения из `google-services.json`.
-  static const String androidApiKey = 'AIzaSyB7Ry3SQHOLVehoBWhDGWmvqLN-lF5afzg';
+  /// Ключ Android-приложения из Firebase Console / `google-services.json`.
+  static const String androidApiKey =
+      String.fromEnvironment('FIREBASE_ANDROID_API_KEY');
   static const String androidAppId =
-      '1:49472563968:android:20ea9d3e2ace247c64a1e5';
-  static const String webAppId = '1:49472563968:web:382f86664a65c97364a1e5';
-  static const String iosAppId = '';
-  static const String iosBundleId = 'com.dreemworld.app.dreemWorld';
+      String.fromEnvironment('FIREBASE_ANDROID_APP_ID');
+  static const String webAppId = String.fromEnvironment('FIREBASE_WEB_APP_ID');
+  static const String iosAppId = String.fromEnvironment('FIREBASE_IOS_APP_ID');
+  static const String iosBundleId =
+      String.fromEnvironment('FIREBASE_IOS_BUNDLE_ID');
 
   /// Ключ reCAPTCHA v3 для Firebase App Check на Web.
   /// Оставь пустым, если App Check для Web ещё не настроен в Firebase Console.
-  static const String webRecaptchaSiteKey = '';
+  static const String webRecaptchaSiteKey =
+      String.fromEnvironment('FIREBASE_WEB_RECAPTCHA_SITE_KEY');
 
   /// Настроен ли Firebase для текущей платформы.
   static bool get isConfigured => currentPlatform != null;

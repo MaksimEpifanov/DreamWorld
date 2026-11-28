@@ -225,6 +225,8 @@ class FirestoreChatRepository implements ChatRepository {
     String text, {
     String? audioUrl,
     int audioDurationMs = 0,
+    String? originalText,
+    String? translatedTo,
   }) async {
     final DateTime now = DateTime.now();
     final DocumentReference<Map<String, dynamic>> messageReference =
@@ -234,6 +236,8 @@ class FirestoreChatRepository implements ChatRepository {
       conversationId: conversationId,
       senderId: currentUserId,
       text: text,
+      originalText: originalText,
+      translatedTo: translatedTo ?? '',
       status: MessageStatus.sent,
       createdAt: now,
       audioUrl: audioUrl,
@@ -265,6 +269,12 @@ class FirestoreChatRepository implements ChatRepository {
       };
       if (audioUrl != null && audioUrl.isNotEmpty) {
         messageData['audioUrl'] = audioUrl;
+      }
+      if (originalText != null && originalText.isNotEmpty) {
+        messageData['originalText'] = originalText;
+      }
+      if (translatedTo != null && translatedTo.isNotEmpty) {
+        messageData['translatedTo'] = translatedTo;
       }
       await messageReference.set(messageData);
 

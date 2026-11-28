@@ -168,12 +168,16 @@ class MockChatRepository implements ChatRepository {
     String text, {
     String? audioUrl,
     int audioDurationMs = 0,
+    String? originalText,
+    String? translatedTo,
   }) async {
     final Message message = Message(
       id: _uuid.v4(),
       conversationId: conversationId,
       senderId: currentUserId,
       text: text,
+      originalText: originalText,
+      translatedTo: translatedTo ?? '',
       status: MessageStatus.sent,
       createdAt: DateTime.now(),
       audioUrl: audioUrl,

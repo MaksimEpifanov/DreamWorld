@@ -27,6 +27,8 @@ abstract interface class ChatRepository {
     String text, {
     String? audioUrl,
     int audioDurationMs = 0,
+    String? originalText,
+    String? translatedTo,
   });
 
   /// Пометить диалог прочитанным.

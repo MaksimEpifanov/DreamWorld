@@ -48,9 +48,47 @@ jobs:
             printf 'storeFile=dreemworld-release.jks\n'
             printf 'storeType=PKCS12\n'
           } > key.properties
+      - name: Firebase defines
+        working-directory: app
+        env:
+          FIREBASE_PROJECT_ID: ${{ secrets.FIREBASE_PROJECT_ID }}
+          FIREBASE_API_KEY: ${{ secrets.FIREBASE_API_KEY }}
+          FIREBASE_AUTH_DOMAIN: ${{ secrets.FIREBASE_AUTH_DOMAIN }}
+          FIREBASE_STORAGE_BUCKET: ${{ secrets.FIREBASE_STORAGE_BUCKET }}
+          FIREBASE_MESSAGING_SENDER_ID: ${{ secrets.FIREBASE_MESSAGING_SENDER_ID }}
+          FIREBASE_ANDROID_API_KEY: ${{ secrets.FIREBASE_ANDROID_API_KEY }}
+          FIREBASE_ANDROID_APP_ID: ${{ secrets.FIREBASE_ANDROID_APP_ID }}
+          FIREBASE_WEB_APP_ID: ${{ secrets.FIREBASE_WEB_APP_ID }}
+          FIREBASE_IOS_APP_ID: ${{ secrets.FIREBASE_IOS_APP_ID }}
+          FIREBASE_IOS_BUNDLE_ID: ${{ secrets.FIREBASE_IOS_BUNDLE_ID }}
+          FIREBASE_WEB_RECAPTCHA_SITE_KEY: ${{ secrets.FIREBASE_WEB_RECAPTCHA_SITE_KEY }}
+          STT_API_URL: ${{ secrets.STT_API_URL }}
+          STT_API_KEY: ${{ secrets.STT_API_KEY }}
+          STT_MODEL: ${{ secrets.STT_MODEL }}
+          AI_ASSISTANT_API_KEY: ${{ secrets.AI_ASSISTANT_API_KEY }}
+          AI_ASSISTANT_BASE_URL: ${{ secrets.AI_ASSISTANT_BASE_URL }}
+          AI_ASSISTANT_MODEL: ${{ secrets.AI_ASSISTANT_MODEL }}
+          AI_ASSISTANT_STT_MODEL: ${{ secrets.AI_ASSISTANT_STT_MODEL }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          keys = [
+            'FIREBASE_PROJECT_ID','FIREBASE_API_KEY','FIREBASE_AUTH_DOMAIN',
+            'FIREBASE_STORAGE_BUCKET','FIREBASE_MESSAGING_SENDER_ID',
+            'FIREBASE_ANDROID_API_KEY','FIREBASE_ANDROID_APP_ID',
+            'FIREBASE_WEB_APP_ID','FIREBASE_IOS_APP_ID','FIREBASE_IOS_BUNDLE_ID',
+            'FIREBASE_WEB_RECAPTCHA_SITE_KEY',
+            'STT_API_URL','STT_API_KEY','STT_MODEL',
+            'AI_ASSISTANT_API_KEY','AI_ASSISTANT_BASE_URL','AI_ASSISTANT_MODEL','AI_ASSISTANT_STT_MODEL'
+          ]
+          data = {k: os.environ.get(k, '') for k in keys}
+          with open('dart_defines.json', 'w', encoding='utf-8') as f:
+            json.dump(data, f)
+          print('dart_defines.json prepared')
+          PY
       - name: Build APK
         working-directory: app
-        run: flutter build apk --release --build-number=$(( ${{ github.run_number }} + 100 )) --dart-define=NEWS_BASE_URL=https://maksimepifanov.github.io/DreamWorld/news
+        run: flutter build apk --release --build-number=$(( ${{ github.run_number }} + 100 )) --dart-define=NEWS_BASE_URL=https://maksimepifanov.github.io/DreamWorld/news --dart-define-from-file=dart_defines.json
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
@@ -61,7 +99,7 @@ jobs:
         with:
           tag_name: v1.1.12
           name: "Dream World v1.1.12 (Android APK)"
-          body: "Android APK из GitHub Actions. Добавлен перевод сообщений в личном и общем чате."
+          body: "Android APK из GitHub Actions. Исправлен перевод исходящих сообщений и добавлены бесплатные fallback-варианты."
           files: app/build/app/outputs/flutter-apk/app-release.apk
           generate_release_notes: true
         env:
