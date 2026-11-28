@@ -267,8 +267,18 @@ class _GalacticHomeSystemState extends State<GalacticHomeSystem>
           minScale: 1.0,
           maxScale: 4.0,
           boundaryMargin: const EdgeInsets.all(120),
-          child: ClipRect(
-            child: Stack(clipBehavior: Clip.none, children: layers),
+          onInteractionStart: (_) => _rotationController.stop(canceled: false),
+          onInteractionEnd: (_) {
+            if (mounted) {
+              _rotationController.repeat(
+                period: const Duration(seconds: 100),
+              );
+            }
+          },
+          child: RepaintBoundary(
+            child: ClipRect(
+              child: Stack(clipBehavior: Clip.none, children: layers),
+            ),
           ),
         );
       },
