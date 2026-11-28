@@ -97,8 +97,8 @@ jobs:
       - name: Publish Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.1.13
-          name: "Dream World v1.1.13 (Android APK)"
+          tag_name: v1.1.14
+          name: "Dream World v1.1.14 (Android APK)"
           body: "Android APK из GitHub Actions. Добавлен pinch-to-zoom галактики планет на главной странице."
           files: app/build/app/outputs/flutter-apk/app-release.apk
           generate_release_notes: true
