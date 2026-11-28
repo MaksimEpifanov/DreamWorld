@@ -1,63 +1,63 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-11-27T21:11:47.325384Z",
+  "updatedAt": "2026-11-28T19:57:20.597421Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_2041905910",
-      "title": "В России учредили День детской книги - prospect.com.ru",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: prospect.com.ru.",
+      "id": "p_reading_news_2019736733",
+      "title": "В литовской библиотеке будет работать робот, который рассказывает детям сказки - Закон і Бізнес",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Закон і Бізнес.",
       "emoji": "📖",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa3FYYzhOb2tJOHptS2ZWazhYaVEwbHl6NHBJcHJCeVQ0bGJnRUV5VHJQMFBwYlFzVlBBamotdDJ4bnhKZktRZXFuZTFWa3FaSmtJN0ctak1hYWNvSks0ZFNpcTA2aHg5bGRULUpKMGdwQU01bGlqOHFWQ0xjM1JiTkFDeU4?oc=5",
+      "sourceName": "Закон і Бізнес",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcjhlOFRhZzlWUUZJZzZfTngwRXBiM2dKNGp2ZmZMVEpBRG9uWFNVYnVwR1UwMDgxNDZzY2NPaEZNMkotdVhCZVF2SndRdm05Z2JBVVBobE1SRmRfQmpqd2xwRFQyTFBORnpSRVdTb0EtX3FrUzF0V24xNGpqZXRGUlhObzJvMDAwdXJ0XzdsN291X3BRbFg4X0FR?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-11-27T18:55:02Z",
-      "likes": 54
+      "publishedAt": "2026-11-28T13:47:00Z",
+      "likes": 30
     },
     {
-      "id": "p_reading_news_354225129",
-      "title": "Расширение сети распространения теоретических и политических книг в Ханое и Хатине. - Vietnam.vn",
+      "id": "p_reading_news_2854831334",
+      "title": "СУП призывает правительство предоставить издателям и книжным магазинам доступ к грантам и льготному…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Інтерфакс-Україна.",
+      "emoji": "📖",
+      "sourceName": "Інтерфакс-Україна",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iWWJvZ0JBT2dEd3FEY2pma1hlR0hIaTA3Ul9LdjdyX0Y1SW52U1FDRnVNR1BnVTU1ZUlSOFI3RlhIMzc1dVZTbmtlb1NMN1I0dnh5dUtqamwtSEE4OG50eC1B0gFnQVVfeXFMUG5FeFlySzk3bEFIRGdDOEFubFVtY0NGMEpsM3M2d281QmZGdVdSNXltc1RBQXlqcno1cHZ0YmdfMWdndnBHZWZ1VU1teTNkdTNBRXloZWpIbU52QmQzSGdKSnBkVjlrYw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-11-28T11:28:58Z",
+      "likes": 76
+    },
+    {
+      "id": "p_reading_news_3136946223",
+      "title": "500 страниц против TikTok: почему большие книги снова в моде - Mustafin Magazine",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Mustafin Magazine.",
+      "emoji": "📖",
+      "sourceName": "Mustafin Magazine",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRmVEREFnNXF6WFQzNmd4X0dlWldDRjVkQnphbEQ0ZkNfWm9PRzdJS2FzTU9SUjdrZ1hWLWh6SjVIM2dqZUdwaFJnQUpmN2MxMW1JQjJ3TGZ2VVlldVlpaU1aQzBkcDhVbnJKSVh4MFRMM0VHMjdpU3NGa3NqTU8zT0Jmc3JDbDJZVEFpVk5MU3pZNy1nS2phQk9Ucw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-11-28T10:44:18Z",
+      "likes": 41
+    },
+    {
+      "id": "p_reading_news_2889299825",
+      "title": "В знак признания вклада поэтессы Фам Хо во вьетнамскую детскую литературу. - Vietnam.vn",
       "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
       "emoji": "📖",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYy1ZSHFkRS1mb0JfbWZNQ0NDbGp2dXNuSU9RMExUUllkaDVGUWhCam1BSXl0OTRkSjlyaVhuczN2TFpKX3dnd0JLS3hHUEUzSE5tUEh3ZndpN21WSUpDSXlZd2VORkZkUU12cnNqdGhBMmdRWWhCMVUwSnBIOFdfNFhIOHRUMHVRMDhHNldkNDE3Q0w1RFY0X09fdGJxYWc?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNd3dKeUxDZTRjUnY3NkVNcENYVmp1SVRFaEJTRTdmcFlobi1VMUs5OG45dmFVVnlsWlh0Tnk4V1lqS1U3TDBjd2FicFRLbTRaLWZGSlE3eG9TWHMwTFZOSHI4ZmVhcFZ1V2F2WmZfVU9xQk5BNVBudzF5Z1JHaC12bTRyQUZScnI2Q1M0dC1ObWo5MEY3dmpFVkVEX0VRYzJLdTNzblM0WQ?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-11-27T17:38:57Z",
-      "likes": 81
+      "publishedAt": "2026-11-28T09:42:59Z",
+      "likes": 14
     },
     {
-      "id": "p_reading_news_2179779633",
-      "title": "День новой книги в библиотеке: сценарий акции и встречи с авторами - Справочник руководителя учрежд…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Справочник руководителя учреждения культуры.",
+      "id": "p_reading_news_1091587580",
+      "title": "Кнут приостановил приём errata к своим книгам из-за роста потока отчётов на фоне LLM - Tproger",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Tproger.",
       "emoji": "📖",
-      "sourceName": "Справочник руководителя учреждения культуры",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdjRRV1MyX2QtYTQ4eWhfOFkwVlkxRlNSdk40ZURrOGlGbDRRWXNiWWJQeEszdmtYUWZSamFqWldtREZRcHNDT2VoRmYtTExIdk1nM2w4TTNfQ0psLXF0Qkt2T1pHcHBBeTI3SHRzVmF2Qlltbk52SGlfc3dRR2gxM0VNY0Y3NW4xWWtYVA?oc=5",
+      "sourceName": "Tproger",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUnpWVjQ4eWo1TkdHemZ6YnVQNmdVU2VPTkRmTXZMTi0talVsUERoN1gzS0RJSDZHa3o0TUxIWG1hTDMyOEtmamJDOHRMZ25JdkhQNk5uM0Ntb2cxYm9DeENXaVpXd0Q5VDlQdEJFQjVlMGpiYnZMQnZXZ21oa3dIXzFmOWozTGJwTENfdDJsNjlhUWJT?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-11-27T17:28:41Z",
-      "likes": 72
-    },
-    {
-      "id": "p_reading_news_2925684780",
-      "title": "Читатель Толстов: книжные новинки недели с 23 по 29 ноября - Вся Тверь",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Вся Тверь.",
-      "emoji": "📖",
-      "sourceName": "Вся Тверь",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORGxwbGtmcUJIT29xUVItQWxWZ2FhRnEtU1dUM3QzYmVrNVc3blN2cVpGZHBpVGNfb291cG1SUUlyVGE1dHNEV19nTk96STkwaVMwUlN0WmxBMXJKOUZOY3MyQkdVaEE1RndYYTg1c0lOQXk1cV9mZ0wxVmpINmpVbTZ6TGpLN1pzTjMtQjllczlBbG9yRHF6UFFFaXBHSkF5WWJYblphRzFRenVSeXYyWWlKN0k0Q2psdlFxNXdXVDBEVWM?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-11-27T15:00:09Z",
-      "likes": 72
-    },
-    {
-      "id": "p_reading_news_3366174033",
-      "title": "Что читать жителю мегаполиса: книги, которые помогают взглянуть на жизнь по-новому - BAQ.KZ",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: BAQ.KZ.",
-      "emoji": "📖",
-      "sourceName": "BAQ.KZ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOXy1sczhsNDBqdmVJbUE3SFdYa25MNW10VUppZjVlU3lxVmVkWHBWcDRkYXJodHJ3S0stN1ZyTWU4RTJFRmd5ZEZRT3pCOG0yR2dvdmF2LTVyeFVmTDBlV05YZ1RQWUVvZDRtQWFLX3FKUUpVNEo1aHZ4ZGF2bGRnZzJsMzhzal9RSlNxTDBkYVFCUnQ1bXRCNnBoOHI3SWlrMjdxWE85dEhCMG55RW9CaGhOd3LSAcABQVVfeXFMTnBtN2lvVlB3RTc1YTdrQWo0YmdmS0RYUlVDUThrWXJnLXAybE1oUndsUmMzd0RsdmxLdjEzclFsaTFwOU56blYzellRTVFEN2NpS2lQSmdra1otUUFKNXd5bWxnV19BLWhnazNLY2E5S1doQlRGSjBscnF6ekpZakk0VTN1SU9zUm5ycENyeHhwbUZYNUJpNkZQcGxmS0g2cWNReHVSOXM2eC1Ga0lLSXlCYWRRLXJqbEladUZab0Nn?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-11-27T14:51:00Z",
-      "likes": 28
+      "publishedAt": "2026-11-28T09:26:39Z",
+      "likes": 58
     }
   ]
 }

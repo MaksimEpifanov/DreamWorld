@@ -1,63 +1,63 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-11-27T21:11:47.325384Z",
+  "updatedAt": "2026-11-28T19:57:20.597421Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_food_news_1422638226",
-      "title": "Не тазик с \"Оливье\", а гранат и фета — 5 пп-салатов на Новый год без грамма майонеза - UssurMedia",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: UssurMedia.",
+      "id": "p_food_news_1369760396",
+      "title": "Устала от майонезных салатов: на Новый год делаю «Амурский» с красной рыбой – гости думают, что из…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Узнай Всё.",
       "emoji": "🍜",
-      "sourceName": "UssurMedia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1kZHp2aThlZ3Z0Yno2V3ZqWTlUeHNEN2szV0Y5ZEVQbUVDdFhCV291MHpHOE1QaTdMOFdpekRaMHdtcnVzc2FUd0o0NA?oc=5",
+      "sourceName": "Узнай Всё",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYnVWdW1pN3NONm5HX2hWX2NVTTVJMmktV1J0c2k0dEtvMUdILWNpWll4anFKVVVmc1dXbGZKbnpjMmRWeG5SXzdHdWp2ZU1XMktzdnpLeEZ3VEpfQUZiQlByMkstd2xac0JabFpidW1NQmRxaWJ5RGhqamxuRmd2WU8tVDVIUQ?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-11-27T19:30:00Z",
-      "likes": 39
+      "publishedAt": "2026-11-28T18:30:00Z",
+      "likes": 62
     },
     {
-      "id": "p_food_news_532015662",
-      "title": "Новый ГОСТ закрепил эталонный рецепт оливье без колбасы - Новосибирские новости",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Новосибирские новости.",
+      "id": "p_food_news_4073371428",
+      "title": "Школьники из Лувеньги расшифровали старинные рецепты и создали меню для современного ресторана - ИА…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: ИА Nord-News.",
       "emoji": "🍜",
-      "sourceName": "Новосибирские новости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd21iQVZ5aWt1ODFkM2lERi1pRzV6M1lCTGVuVFRDWXpzQlpRR29pRGpFWF9icTNhUmVaNE5ZRUt5aW42bzhORHRMN0ZvUDFwbHBxODlqRG9zaTFVUmlqVWtWTFV0Y0l2QVlCREx1WExlZXBsQzdjZkUwSXNQSy1rNFJqRENGTXc?oc=5",
+      "sourceName": "ИА Nord-News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHY3hiMTV5SjFuLWdseDVaNk1hOXZJWXdqc2hmSjcxRUhZUkVvSHY1OEJrUUVkMWE1TVNQYUVmRDAyUnQ2WnF0ZXV3cDFmT21KQXZzeFNZU09VWkRFeFR4aA?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-11-27T15:00:00Z",
-      "likes": 56
+      "publishedAt": "2026-11-28T14:39:00Z",
+      "likes": 36
     },
     {
-      "id": "p_food_news_1094026047",
-      "title": "Роскачество назвало долю мяса в хорошем холодце: как выбрать и приготовить блюдо к Новому году - PN…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: PNZ.RU.",
+      "id": "p_food_news_2470224855",
+      "title": "В Медыни выбрали лучшие зимние блюда на фестивале русской кухни - Знамя Калуга",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Знамя Калуга.",
       "emoji": "🍜",
-      "sourceName": "PNZ.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUzc1WnBpQ3NPVkZaMW5xZWdTWVFSbDJHRTBwdS14bXdrWXJ3dDdRWF9UYUlaazhWR2cwd2xwZlUwbHhtS1NfR1g0TVAzZzJMMV9VbTN0UjhlekFEMl92bTEyaU90WTdxLU5DWUFOd0dwZHNzVHJ1cWNnTHQ5NkVPUDE2Wjh1OTUzVS01SlNOOTlTM2JaZmpJdTNic19XV2g1X1FMZ1pWcEQ3eXlKVW4zcg?oc=5",
+      "sourceName": "Знамя Калуга",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUFlyMXlMb25Md211X0Y1cXhNS3FSTGVma2JlZzJLcUFtN3lDcFgwS2RWR3pCZHdSaXgtSkEwTF9QM2V3b3d5QURlZVpHM05kMzF2VUVjN0x5TkhNTnJJNGQ3bEM0Q0p2ZGV3dU1JU2lNZ2NaTjRfWWg2TzdVRW1ZOFJMQnZwXzBTOHNReDJzeU5MNkd0UlhhUlRPd0hVdU1xRVE?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-11-27T15:00:00Z",
-      "likes": 19
+      "publishedAt": "2026-11-28T13:39:20Z",
+      "likes": 77
     },
     {
-      "id": "p_food_news_2973060769",
-      "title": "Таиланд или Вьетнам: где вкуснее? - ВкусВилл",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: ВкусВилл.",
+      "id": "p_food_news_2717625324",
+      "title": "Блюда из мозгов вошли в новый ГОСТ на русскую кухню — какие необычные рецепты теперь описаны - Pete…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Peterburg2.ru.",
       "emoji": "🍜",
-      "sourceName": "ВкусВилл",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ncnJrOVU5MFlMZHJadXNOay05WHVLTk96RWJvRWM4TUo2UXp2ZXVnSTR2UmZ3dG13X0pYZmN6TGpfVU5Ec0RmV3FaVnR6ZEdFY2tZSE9iNGkwT3I2VWZZY2UtSDFtVk9yTVV6YnpWZHplRjVCMjlSTA?oc=5",
+      "sourceName": "Peterburg2.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLTduNXBpUW1VT2lYRlB2RVFobWZvR096TU5jWVZFeFdxazZ3QlVFZTFTMUZjbjcxa3RUMHlYZlBLS1JrVVZhaWRMUTJxQzdjU0JTampFcXFHSlh2TV83VGZ0U0dOejlqOVRsR3BydXRwTEtSdU1ReFA3Ym5hYUxYREFvVFhEQ3RmZlluQTlfNkx5ZXA2MHJyYzdfRTJ5ZjjSAZ8BQVVfeXFMTy03bjVwaVFtVU9pWEZQdkVRaG1mb0dPek1OY1lWRXhXcWs2d0JVRWUxUzFGY243MWt0VDB5WGZQS0tSa1VWYWlkTFEycUM3Y1NCU2pqRXFxR0pYdk1fN1RmdFNHTno5ajlUbEdwcnV0cExLUnVNUXhQN2JuYWFMWERBb1RYREN0ZmZZbkE5XzZMeWVwNjBycmM3X0UyeWY4?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-11-27T14:31:13Z",
-      "likes": 60
+      "publishedAt": "2026-11-28T12:40:00Z",
+      "likes": 16
     },
     {
-      "id": "p_food_news_2176557496",
-      "title": "Оливье по ГОСТу удивит даже опытных хозяек: секрет исторического салата кроется в начинке и особом…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Про Город Кирово-Чепецк.",
+      "id": "p_food_news_1950104160",
+      "title": "Что приготовить на День матери: 24 рецепта для праздничного семейного ужина — читать на Gastronom.r…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Gastronom.ru.",
       "emoji": "🍜",
-      "sourceName": "Про Город Кирово-Чепецк",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1FY3MxNThmSnNaTTZWTFpXNU9xNlhhelRtVkpMN2NLOFhabUdGU0MzX3N0QmVDZ1d4b2lTcjZ4aXNYaTBkUzBwXw?oc=5",
+      "sourceName": "Gastronom.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUR0Rk8zbXIxMUVhZ0U3aXF6Wk1SeTRxWVhrbDl6b21uRklGQThnLUlRMUtIc1g2enlEdmRxSXJaSEhxcWdTb0J3WW5tM2o4UFRKeURuMHZZWmZHN1diZjFvYlJRbHFJVExLVDZ0cDd3R0RlSjV0OWRJbDZ6VjVZWWN0dzA5d3UyMDlkM3VWLVJkSjdCY3JsZ19TQVdSRmhPcFlpbV9QLTBXV2x6LXJuYnBUbmg?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-11-27T14:15:00Z",
-      "likes": 13
+      "publishedAt": "2026-11-28T12:00:00Z",
+      "likes": 44
     }
   ]
 }

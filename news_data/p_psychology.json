@@ -1,63 +1,63 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-11-27T21:11:47.325384Z",
+  "updatedAt": "2026-11-28T19:57:20.597421Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_psychology_news_1739276107",
-      "title": "Привычка держать переживания в себе истощает и подрывает психику. Проверьте, не ваш ли это случай -…",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: СБ. Беларусь сегодня.",
-      "emoji": "🧠",
-      "sourceName": "СБ. Беларусь сегодня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcWpHNWJBRVU0WFZjWUZTTzNGdWp3MVNnSzk4OUpYMS1jdG9SbDdpZl9ockROZ0M2Z3hMa0dtdkpaRWgyY2R0djZSSkJVMkcyY1o1RFdrSmdJYUlWbjlvWHNIRDA3ZWl4ZEl1SkFMSGk0blFTYVkxaWxvYmdNQThrWFBSSW9mdDJMRGpmMVY4M0ZwMEJ2Mk5OVHVjY2NXQWpWbHNST2xPUEJsTEZIelpFeFpnVXlybUJTVUF5ZHkwTzBCN3pvRFBNYjgtOXlLWHo3VmhYQUp30gHWAUFVX3lxTE1xakc1YkFFVTRYVmNZRlNPM0Z1ancxU2dLOTg5SlgxLWN0b1JsN2lmX2hyRE5nQzZneExrR212SlpFaDJjZHR2NlJKQlUyRzJjWjVEV2tKZ0lhSVZuOW9Yc0hEMDdlaXhkSXVKQUxIaTRuUVNhWTFpbG9iZ01BOGtYUFJJb2Z0MkxEamYxVjgzRnAwQnYyTk5UdWNjY1dBalZsc1JPbE9QQmxMRkh6WkV4WmdVeXJtQlNVQXlkeTBPMEI3em9EUE1iOC05eUtYejdWaFhBSnc?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-11-27T19:30:17Z",
-      "likes": 31
-    },
-    {
-      "id": "p_psychology_news_4168130641",
-      "title": "Вся правда о лжи: звёздные гости и эксперты на «viju ночь эмоций» - Журнал «Теленеделя»",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Журнал «Теленеделя».",
-      "emoji": "🧠",
-      "sourceName": "Журнал «Теленеделя»",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fc2l2d1k1Mk1RRHFnek95NXhvX3RaQ2lkZlpUMlF2VTY2eWhxSWVRZGt4bElLZEVURTc4WnhLUkYwN2pydW1qVGZzVETSAUxBVV95cUxPX3NpdndZNTJNUURxZ3pPeTV4b190WkNpZGZaVDJRdlU2NnlocUllUWRreGxJS2RFVEU3OFp4S1JGMDdqcnVtalRmc1RE?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-11-27T13:53:47Z",
-      "likes": 7
-    },
-    {
-      "id": "p_psychology_news_1406988239",
-      "title": "Улыбка в ответ на критику: психологи объяснили, что за этим стоит - новости Израиля и мира - Cursor…",
+      "id": "p_psychology_news_1630601454",
+      "title": "Привычки людей, которые отталкивают окружающих, назвали психологи - Cursorinfo",
       "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Cursorinfo.",
       "emoji": "🧠",
       "sourceName": "Cursorinfo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQWM5Y3FXbzJURkhVM3g3MFNNY3JFUmFXMHlmNmVFaHZlWlRmX0M2UG9reHEwNGZDQVZES3hFeHVra0dMSVoxRGRBVm80MXI1OXd6TGZPclhnY3NuUjJxbnIxTVU5am4wNkMwek0yVm9ENlB6NTRiNWhkekNNb2QzTkJvWG05bjRzTlplc2ZudUdGd2ZLX1dSSHEzRG01Q0ZsNmRRMGp30gGmAUFVX3lxTE9BYzljcVdvMlRGSFUzeDcwU01jckVSYVcweWY2ZUVodmVaVGZfQzZQb2t4cTA0ZkNBVkRLeEV4dWtrR0xJWjFEZEFWbzQxcjU5d3pMZk9yWGdjc25SMnFucjFNVTlqbjA2QzB6TTJWb0Q2UHo1NGI1aGR6Q01vZDNOQm9YbTluNHNOWmVzZm51R0Z3ZktfV1JIcTNEbTVDRmw2ZFEwanc?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONXpWVVd2b3RibW1FblhPVjlKbEFUVm9La3N1N04xZEdJSC00Nzl0QWh2cjJTb1FDUUJSNXZoWlFZVi10emQzOUxUVmlKeWlTeDF2RkxKcHg4eW9KYjJZWE9hWTlWN2RMQTBSdUp0RDhxeFNjUGdITl81YmtYVU4yc3RyNTAxM2VLVUo3eVMwNThrMmwzQW1zdFNnb3UwYzU1TzhXaVdtb2TSAa4BQVVfeXFMUExXMkg1d1FLMEd5bzlHZWJzRlJIQUUxYXRQVEdxOFYweDhnUmlJd1dmX0xuMXZST3Iyd09oak5vTEp5R1hjUjNlSGRHU01GYkJ1ZDN5ZXdtWnJfcGpwYVdEb1NkX2ktY1ppMUxfN0RNVzhrWlJYTGd3RG5ycnVsMHYyN3VvbGhFTlRkaHFsNjY5YmNvODRmeDY4RHZONXA1Mkx1Qk04Ry1YOHJKUHh3?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-11-27T12:19:50Z",
-      "likes": 62
+      "publishedAt": "2026-11-28T18:30:26Z",
+      "likes": 83
     },
     {
-      "id": "p_psychology_news_3005349786",
-      "title": "Почему мы ссоримся из-за новостей, выживаем на копейки и не хотим отношений? - Бердск-Онлайн",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Бердск-Онлайн.",
+      "id": "p_psychology_news_1983478650",
+      "title": "Психологи объяснили, почему люди старше 70 лет любят беседовать с незнакомыми людьми - socportal.in…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: socportal.info.",
       "emoji": "🧠",
-      "sourceName": "Бердск-Онлайн",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeUROenB0N2ZUM0R4dmQwdmVhdGxFODljUjN0cmhSNmpyUXgtN2FjaldNaXdrcmtUTHM1eW1NQWNoeFh4NmkxNGpmd2k4WmE4U09aSzVpYkM1dlE2VjZjcjZBdUZ0RmtEbXRIYWNfbHZ1am5iWHJNNngtaXBCeHhoSVZmOGs1aEJsTzBmYy03SzVrQ0ZwdkhyZnUzTWFzVmlmWFR4UGNoZHRLaFZhMHo5MGJQdi1CVUdjUWtnTGdn?oc=5",
+      "sourceName": "socportal.info",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUTdFcGhXUnRnUElWQWp1dEwxT0RNaHJOVnhRS19ndU1xXzhwcUY3d1RZMUkyTUVIMFhFS1FWSGlnd2w0UU95UFk4MGs2bmFjbFN3bjh2MHQwek9nTnlQYm9yNkUxamxTa3pkV04zUld3S2kwWUxlYjBhb3JPTlNQUWF4UnRuMnhENGhVV0Y3d2hDdGJWUUxhNnpBcmNrMms1UHNGMjZYRzV6VkRDRVJPQUduTUxSREhpanhaMlBVV2R0UkMwcDJYTDl4cXBId9IBzgFBVV95cUxQUTdFcGhXUnRnUElWQWp1dEwxT0RNaHJOVnhRS19ndU1xXzhwcUY3d1RZMUkyTUVIMFhFS1FWSGlnd2w0UU95UFk4MGs2bmFjbFN3bjh2MHQwek9nTnlQYm9yNkUxamxTa3pkV04zUld3S2kwWUxlYjBhb3JPTlNQUWF4UnRuMnhENGhVV0Y3d2hDdGJWUUxhNnpBcmNrMms1UHNGMjZYRzV6VkRDRVJPQUduTUxSREhpanhaMlBVV2R0UkMwcDJYTDl4cXBIdw?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-11-27T09:02:22Z",
-      "likes": 58
+      "publishedAt": "2026-11-28T15:00:00Z",
+      "likes": 88
     },
     {
-      "id": "p_psychology_news_4156070422",
-      "title": "Психологи назвали чувство, дающее человеку цель в жизни - prospect.com.ru",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: prospect.com.ru.",
+      "id": "p_psychology_news_1836034366",
+      "title": "«Я тебя ненавижу»: психолог объяснил, как реагировать на резкие слова ребенка - Дети Mail",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Дети Mail.",
       "emoji": "🧠",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOHNleUVaVkYtR1dySDFIQm1JUko3VVN0anAxa1A5c0ljSk85TXlJZzVqWUVjOW82OHlUdDdEQjdXY3liNnFtNWtEQ3l1d0x5eGNYMmNrTXBsSHNaczBzM3UyNmd2OER0Y0FOYUlBVThfLXlLOGJHN25QUWdRb0Zubnkwc3BlTndlMDc1Z2FyRHlXZmU2MGNRYm1LUGFhbDNWMGNJ?oc=5",
+      "sourceName": "Дети Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpMmFxMXM1NmpjQjFtVkRUNUNDcThTczdlSl9KNVdOY2lBT0JXTkpObE1fMjdkVnpOcTdvSzR3ZENZQlpDUHRsaDItS2I0dXZPZlprOUxMRTNHMUZIdzlaTTZfYUlqRV9vZUFtT0l2RWdJbG5HQ1hlOVRRbmJhZEk?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-11-27T07:11:10Z",
-      "likes": 35
+      "publishedAt": "2026-11-28T08:00:00Z",
+      "likes": 66
+    },
+    {
+      "id": "p_psychology_news_2875646266",
+      "title": "Люди и отношения | Точка тишины - Дзен",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Дзен.",
+      "emoji": "🧠",
+      "sourceName": "Дзен",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NbTVPbksybDh5VXlnUmhBRGRNY3NwdS1iMkduQVF2ZmYzSnlKNUJ5Y1ZqVENfSkFHNmNzemVhd2plVU1nSFJWa2x1bjd5LUFqa0laYjlmM3FIb1hpRTFkUUdHblI4Ty14OEE?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-11-28T07:07:12Z",
+      "likes": 46
+    },
+    {
+      "id": "p_psychology_news_2491070743",
+      "title": "Психолог объяснила, возможны ли отношения молодых мужчин и зрелых женщин | ОТВ - Новости - obltv.ru",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: obltv.ru.",
+      "emoji": "🧠",
+      "sourceName": "obltv.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNajJiWld4a3FOY3VsVWJJdjBEdFRFdlpEcDdnQzNZdkVCeHVwNU1TaUh3ZlNvNXZrNUdyNjNxaFBTU0k5QTk2bHlNNzJTZ2dvUkpJWUJ2SjBJeEZiRzFzc1Rrc2VsbW15OE5tZlIyRExBVDFDT2ZtMnEzSEpZd1lZa0FjTjRrYzlOaGZOckFZQkQ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-11-28T06:00:00Z",
+      "likes": 20
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-11-27T21:11:47.325384Z",
-  "source": "google-rss",
+  "updatedAt": "2026-11-28T19:57:20.597421Z",
+  "source": "bing-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_selfdev_news_147130977",
-      "title": "Поддержите яичную продуктивность кур зимой с помощью рыбьего жира - UGRA.RU",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: UGRA.RU.",
+      "id": "p_selfdev_news_2561145541",
+      "title": "Саморазвитие не работает",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: habr.",
       "emoji": "🚀",
-      "sourceName": "UGRA.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObmZlUEhYYzdIWGdBRnFaWW42NEtpcnlCa1lnNUs2dUtNYXcxN2R5ckYza0xKeHJ4ZVVGZndTeV9mZjNBY3BhOFhlTU9aTk9ENUh0YjlqYkpYaDJ5N3FVaHpMNlhSSWtVMUltVV9UZVRFb0ZnV3dDeEZzZ0ZZRjBtbTVXbjJibHNNTXU3dVZtOXhud3g2ZWxTandtdXJqeERFRG9aWGRSUVJOQQ?oc=5",
+      "sourceName": "habr",
+      "sourceUrl": "https://habr.com/ru/articles/868722/",
       "tag": "Книги",
-      "publishedAt": "2026-11-27T15:00:00Z",
+      "publishedAt": "2024-12-22T03:37:00Z",
+      "likes": 46
+    },
+    {
+      "id": "p_selfdev_news_4197845330",
+      "title": "Саморазвитие: пять способов инвестировать в себя",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Учительская Газета.",
+      "emoji": "🚀",
+      "sourceName": "Учительская Газета",
+      "sourceUrl": "https://ug.ru/samorazvitie-pyat-sposobov-investirovat-v-sebya/",
+      "tag": "Книги",
+      "publishedAt": "2023-11-26T07:32:00Z",
+      "likes": 84
+    },
+    {
+      "id": "p_selfdev_news_2409537725",
+      "title": "Что такое саморазвитие личности",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: woman.rambler.",
+      "emoji": "🚀",
+      "sourceName": "woman.rambler",
+      "sourceUrl": "https://woman.rambler.ru/love/51683663-chto-takoe-samorazvitie-lichnosti/",
+      "tag": "Книги",
+      "publishedAt": "2023-10-30T07:53:00Z",
+      "likes": 61
+    },
+    {
+      "id": "p_selfdev_news_2164035750",
+      "title": "Развитие и саморазвитие: в чем разница? Что дает приставка «само-»",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: lindeal.",
+      "emoji": "🚀",
+      "sourceName": "lindeal",
+      "sourceUrl": "https://lindeal.com/trends/razvitie-i-samorazvitie-v-chem-raznica-opredelenie-i-sootnoshenie-processov",
+      "tag": "Книги",
+      "publishedAt": "2022-12-06T23:02:00Z",
       "likes": 19
     },
     {
-      "id": "p_selfdev_news_53055169",
-      "title": "Любовь мешает учиться? Почему в начале отношений падает продуктивность | ОТВ - Новости - obltv.ru",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: obltv.ru.",
+      "id": "p_selfdev_news_753271612",
+      "title": "Саморазвитие: что это такое и с чего начать? Виды, способы, методики, советы экспертов",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: lindeal.",
       "emoji": "🚀",
-      "sourceName": "obltv.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaEk1OFE0WTl5T1k0aUhzRG1pZHV4UDVnUmU4Q2ZqbkRkdXBGVzY5bzB5aGZ6Z3VMMy15bkpndWtmTnprMmVMTTRMWDJMMDdRTzVlRF9lemplTzBOLXgwbDhiS0lTb0lVbk52RTlyalM5T2J0ZXVwRDZ6N3BKVFE3VHk5SndBaVlqTlVPWEU3SDN4V0o0emFJMHJhSUJLMmVuM2R3?oc=5",
+      "sourceName": "lindeal",
+      "sourceUrl": "https://lindeal.com/trends/samorazvitie-chto-ehto-takoe-i-s-chego-nachat-vidy-sposoby-metodiki-sovety-ehkspertov",
       "tag": "Книги",
-      "publishedAt": "2026-11-27T11:31:17Z",
-      "likes": 76
-    },
-    {
-      "id": "p_selfdev_news_448395215",
-      "title": "Марс в Деве: время для целей, продуктивности. Девам новые возможности, Стрельцам — карьерный прорыв…",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Meta.ua.",
-      "emoji": "🚀",
-      "sourceName": "Meta.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeXVxMFp2Z19nVWZ3TzRQb05ZdF8yRWdjanNkYXJzdHl6aTM5eEUtZUk4Z1hEdjhuNmZXWEZDNC1OU2t3eEFVcGtqam1WTm9LZkJqaG1QRXpKOXBxcE9OSkJMRllJRHh2YXVNZE14Mm9uWV9Sc3g0MEtKLXZtTmhDOEFjZ1liNTFTZjQwTGdBRllmLXpIN1RlQlNXY2d4MllTajRaNy1LUDEwaWR1Z0lRcndORi1KYVBqaVVjN09lTDR2Q2Y5eEJVTDlFTng2ZHha?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-11-27T08:39:00Z",
-      "likes": 57
-    },
-    {
-      "id": "p_selfdev_news_976265322",
-      "title": "Восемь самых продуктивных пород кур, которые несут до 320 яиц в год - Novyny.LIVE",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Novyny.LIVE.",
-      "emoji": "🚀",
-      "sourceName": "Novyny.LIVE",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUjJrclVyM2JFVDM2QkFVYzFoVFJKUWdId0REUnZSdFBWY0xURVJ3dHVmSjA0bGZmbFAtZ3d5cVJ6M3pyM0pXVDR4QWdKUVd3OVlPbmdqOFM1aXFmMkNKSVQ3Z29uWEp1UzhjX3ZkNHlwV2xVNDEwQnhEQ0xQUDM4aWd0bmdQaFRfeWNNYnRKaENrTzRHWU9RTF83ZFlHdkJsZnNjdFJ0OGktVGZOV3BMWGJCUjFYaHJy0gG-AUFVX3lxTFBVRzJ4ZkFhd21mWFhqZTVoSTNiOHNJVnZUZ3U2Ui00a1lhZ0N0UV9NSkRzRjMtMjFaOGlNeU9yRk1qdmNVWXFVYjFHaXNUM1V2dGJFT1ZvR09qSzNDanh0SHpzd2tUckk5dUIteHd0US1RTjhJNWlaTlU2bDZVajRnS29JeldqRDdIbDFEMU1pbHRPTVJTdU1VbHQ0QnEwMUlPSHZPT2NuRXBRWm4xclJNMFpSd19SRWlHTUtKVUE?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-11-27T08:03:38Z",
-      "likes": 82
-    },
-    {
-      "id": "p_selfdev_news_234155238",
-      "title": "Система продуктивности готова на 100% и работает на 40%: что я понял, став руководителем - Хабр",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Хабр.",
-      "emoji": "🚀",
-      "sourceName": "Хабр",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aT2VuOXAtb1RUUzk0SUdoZGVKcFlla1ZTQkRFOFdla0RTOVZkc0RfYTd5dVl1anlLT3EtdExqVkZjMU9BY0d5am42SE13dm16aThheW9XaU1WZlZVVm5UZTVXQXBPbG_SAVhBVV95cUxOOE5pdGFvd0FLNlJTYThGVWNxM3NBclBaSV9URXh4V2FYLWRqN1A4Y25McFFjVERnU29udVQtdTU2Y0V6Ukx6YktCV1ZhSy1OWm9FdG8xVzdE?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-11-27T06:28:57Z",
-      "likes": 34
+      "publishedAt": "2022-11-30T05:03:00Z",
+      "likes": 44
     }
   ]
 }

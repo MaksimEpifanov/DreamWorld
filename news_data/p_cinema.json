@@ -1,63 +1,63 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-11-27T21:11:47.325384Z",
+  "updatedAt": "2026-11-28T19:57:20.597421Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cinema_news_2668526982",
-      "title": "Их ждали годами: долгожданные возвращения культовых фильмов, которые уже можно посмотреть - 24 Канал",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: 24 Канал.",
+      "id": "p_cinema_news_2036330436",
+      "title": "Открыто для всех. В Москве представят инклюзивные спектакли и фильмы - prospect.com.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: prospect.com.ru.",
       "emoji": "🎬",
-      "sourceName": "24 Канал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORzZPZk5KaHhudnNPN0lmVGNiYlVDREFaZ1VtOWhzcDV5MDlkR0RRdjY0b1RYM2NZbklKUnNwb3o2TUd0cEJuTnJZRVZOUmVyV1l4UmFvel9XNDJ1MzJCYnRaZlF4Mlg5aG91aTdvTkFkdGhkSkhaSVhNZ0cxbFZ6TWFhQWhaV0piLUlaR9IBkgFBVV95cUxQM0Z4LURhM09GSlY0eHVOa3ZqRHhqdWRMdHVUdWF2N2VTd1lPQXMteEd4OEczZVFXWlRzMDB4bjBPQlU1a1NtWmNIbW9aeVZlOE5FRURtYnc5WWhkdkdmZXhhQUhXUlBUMktaZl96dXdOVnEyRTAzTmotTU1rXzltbWI3d0VmN0JOUUoyZXZWZlM3UQ?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdVBTckFWX2dqeTRiUHdvS0Roa0Z6Z0owVEVQbk83ZHFoOTBjYmdtYV9hZV9HcWM5TlpEZ1lzMDFYaFVNZGtBZkktT0poclRTeW0wMFQ0QlVxWW80VUtlblNlMmR4UVBLU21odzlTMTA4bkFENzFfc2xhdUFWMEY3aXJCY1FNaHNpYnpQRFJic3VrbmV3bTFmbDktUkFqRjNpX1I5WFFsd09iVnJVSXJLbw?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-11-27T20:03:00Z",
-      "likes": 85
+      "publishedAt": "2026-11-28T18:34:06Z",
+      "likes": 76
     },
     {
-      "id": "p_cinema_news_2964270077",
-      "title": "«Дюна: Часть третья» покажут на премьере к открытию Cinéma de La Garenne - Sortir à Paris",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Sortir à Paris.",
+      "id": "p_cinema_news_3177684412",
+      "title": "Ассасины возвращаются – появились новые подробности сериала по Assassin’s Creed - CyberMeta",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: CyberMeta.",
       "emoji": "🎬",
-      "sourceName": "Sortir à Paris",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNS0ZhRFY3WE9QUExOd285TFdYaWJZbm12cmpsUU1ucmhXV1d5dG5vNlM3dnhuem4yUzhZUWlNTnNRYTk3aDRGX1lZSGxHRUpTSUl1YzVENVE4Y0R4WURNMzloaG1yVjUzeFBnbktDTGd1dDk1S0dtRUJIM0g2MVB6ZFpkVjdneEtiQy0xZUJ4TjBrUDBZOTF3SUpDTVBnRlluaDRsQkhHSFRzQmU4SXFzXzFVOE90cjIyOXVNdmd2bHVZZkdGZy1uLWxpN3drU3EzdUluSDVjdW1ENWdMbUF5eC1Ib1BkQ1RkVHVnMg?oc=5",
+      "sourceName": "CyberMeta",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSUhkWXZjRG45cXItNzJ2V2UzV2ExcjYzZHhPemxHbWJkaE5IWEUtOUtGUW8wSTlpWWVYTFdmY180dXZVdWYwT0NfcnRFM1J1Tm8xNW9rOWpFNF84LXlGYVI3WVEzTVNjZmNwWDZMMzFqcHVNZmU0cGFBTHNtNFFXMkVNa2loZWdLS3FNVmxVNncybWxTdU0xLVdHanE3aDFLQV8tMzB0cjlDNXFvTlowS19FUnp6ekdnQ19CZWFFNE5NS253dmc?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-11-27T19:53:11Z",
-      "likes": 57
+      "publishedAt": "2026-11-28T17:31:01Z",
+      "likes": 11
     },
     {
-      "id": "p_cinema_news_3348559532",
-      "title": "«Убийство Джонбенет Рэмси» (2026) - сюжет, актеры и роли - Штуки-Дрюки",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Штуки-Дрюки.",
+      "id": "p_cinema_news_1382421691",
+      "title": "Представлен новый тизер мультфильма «Шрек 5» - CyberMeta",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: CyberMeta.",
       "emoji": "🎬",
-      "sourceName": "Штуки-Дрюки",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5rd3NCWFV2UUF4TDIyWDVyTWpwTUdzNGpuRDI5WU53OTFLa0FBaDZmR1B3MVR1UjFWTzNqcmdlZ0poeDl3ZzB3aF8yMTBmSTBYaWc0Zm8zYlozcjZENmdCdFdzZmRwbmxad3cyQkJWQ2E5RVk?oc=5",
+      "sourceName": "CyberMeta",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONDVrcmhGY1ZQWGRLbkI4UkZfZzl0OTJKeXc1UVpEWFFFTF9oRThPVFdpQmo0eHRlXzhlcHZrTkhYNDBuelE5WnlNUWpJQVdwb2QyT2YzLTYxNnlVM2dJaFo1ajZuaEpBM094YV90eE9UNzJueWZhdWhldG42VVRFdER2MWxCbXdTMENDdWJBWjljUQ?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-11-27T19:42:35Z",
-      "likes": 65
+      "publishedAt": "2026-11-28T17:07:38Z",
+      "likes": 56
     },
     {
-      "id": "p_cinema_news_2133380110",
-      "title": "Сталин возвращается на экран: что сериал Бортко говорит о сегодняшней России - DW.com",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: DW.com.",
+      "id": "p_cinema_news_3792594364",
+      "title": "10 самых ожидаемых фильмов 2027 года: герои нашего детства возвращаются на экраны - Hi-News.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Hi-News.ru.",
       "emoji": "🎬",
-      "sourceName": "DW.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5XUGdOUGNuZDhNdFB5MjVGbHVhejgzMVhWSjBPOEJtU29RdkUxZ0JJTHE4UVZkajJyYURMNEp2YnBPQTF5X18xdWRTTzBhM0V1eXRCSWZpR25lMmFOaFkyUUthZkx3OWRPRlVXMS1jMVRvYmtnQVVJ0gF3QVVfeXFMTmZDekpJNXRGSlo3NTRkOEU1czFoNno0TWRsNUdka3Y3azhXNUQ0T2ttcE9GMHJRMmQ4T3lXT3NGR1VEOWNoVkwyZnE4bm9ycHczZ2VMZzRjQW1zczJwd3JfbFpIZFNmMVlHT2lmRGJicWRVU0ItZ00?oc=5",
+      "sourceName": "Hi-News.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2X3oxSnJwSWNtdkc4UjFnV21qbEYyc3g5WGlXTi03bmNrWFZUb2dpS3hKTkloZHZacllBU1NWSnlDLUpqRUxZUWU3TzJ6UTZFZFNLVFFHZkNmaE9oWDd1eXdNY3EzYWc2V2IzbmZwam1Zdkk2SlRFVHdyalBJaTg?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-11-27T19:23:18Z",
-      "likes": 17
+      "publishedAt": "2026-11-28T17:00:30Z",
+      "likes": 80
     },
     {
-      "id": "p_cinema_news_4201921368",
-      "title": "Фильм «Шестиэтажка» (2026) - сюжет, актеры и роли, кадры из фильма - Штуки-Дрюки",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Штуки-Дрюки.",
+      "id": "p_cinema_news_1361715435",
+      "title": "Все кадры из сериала Родственные души (2026) — фото со съемок и эпизодов (30.11.2026) - KinoNews.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: KinoNews.ru.",
       "emoji": "🎬",
-      "sourceName": "Штуки-Дрюки",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WYW5pT0NrTXdNeEFud0E1cTRYSFVHb19lc2dUNVVsenJPdXZrNUQ1WVYzaTE3Ti1qRUIwSGd6YUZnN3A5eFBHNWI4QWZUa1VBWmMxNThmSkF1Z0FsRGZTbQ?oc=5",
+      "sourceName": "KinoNews.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwd3JGdTFyOVJYa3FUUFlFMTdibGRWTEp6TXJqUFBaZTdmYWdQSmQtSEhqUXpxbXA2RWFUZlVnTEFLX1h3U1AzOFR2QW5HQ0lGeERv?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-11-27T17:18:41Z",
-      "likes": 14
+      "publishedAt": "2026-11-28T16:31:22Z",
+      "likes": 59
     }
   ]
 }
