@@ -9,13 +9,21 @@ import 'planet_art.dart';
 /// Строго без лучей, линзовых бликов и гало — только мягкий объёмный свет
 /// вокруг диска. Если найден `assets/space/sun.png`, используется он.
 class RealisticSun extends StatefulWidget {
-  const RealisticSun({super.key, required this.size, this.glow = 0.5});
+  const RealisticSun({
+    super.key,
+    required this.size,
+    this.glow = 0.5,
+    this.animate = true,
+  });
 
   /// Диаметр диска солнца.
   final double size;
 
   /// Сила мягкого объёмного свечения (0 — выключено).
   final double glow;
+
+  /// Включить пульсацию.
+  final bool animate;
 
   @override
   State<RealisticSun> createState() => _RealisticSunState();
@@ -31,7 +39,19 @@ class _RealisticSunState extends State<RealisticSun>
     _controller = AnimationController(
       vsync: this,
       duration: const Duration(seconds: 9),
-    )..repeat();
+    );
+    if (widget.animate) _controller.repeat();
+  }
+
+  @override
+  void didUpdateWidget(covariant RealisticSun oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (widget.animate == oldWidget.animate) return;
+    if (widget.animate) {
+      _controller.repeat();
+    } else {
+      _controller.stop(canceled: false);
+    }
   }
 
   @override

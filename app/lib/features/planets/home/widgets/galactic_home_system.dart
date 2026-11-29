@@ -28,6 +28,8 @@ class GalacticHomeSystem extends StatefulWidget {
 class _GalacticHomeSystemState extends State<GalacticHomeSystem>
     with SingleTickerProviderStateMixin {
   late final AnimationController _rotationController;
+  late final TransformationController _transformationController;
+  bool _isInteracting = false;
 
   @override
   void initState() {
@@ -36,12 +38,29 @@ class _GalacticHomeSystemState extends State<GalacticHomeSystem>
       vsync: this,
       duration: const Duration(seconds: 100),
     )..repeat();
+    _transformationController = TransformationController();
   }
 
   @override
   void dispose() {
     _rotationController.dispose();
+    _transformationController.dispose();
     super.dispose();
+  }
+
+  void _onInteractionStart(ScaleStartDetails details) {
+    if (_isInteracting) return;
+    setState(() => _isInteracting = true);
+    _rotationController.stop(canceled: false);
+  }
+
+  void _onInteractionEnd(ScaleEndDetails details) {
+    final double scale = _transformationController.value.getMaxScaleOnAxis();
+    final bool shouldAnimate = scale <= 1.05;
+    setState(() => _isInteracting = false);
+    if (shouldAnimate && mounted) {
+      _rotationController.repeat(period: const Duration(seconds: 100));
+    }
   }
 
   @override
@@ -137,7 +156,11 @@ class _GalacticHomeSystemState extends State<GalacticHomeSystem>
             top: centerY - sunSize * 0.95,
             width: sunSize * 1.25,
             height: sunSize * 1.25,
-            child: _CentralSun(size: sunSize),
+            child: _CentralSun(
+              size: sunSize,
+              pulse: !_isInteracting &&
+                  _transformationController.value.getMaxScaleOnAxis() <= 1.05,
+            ),
           ),
         ];
 
@@ -264,17 +287,12 @@ class _GalacticHomeSystemState extends State<GalacticHomeSystem>
         }
 
         return InteractiveViewer(
+          transformationController: _transformationController,
           minScale: 1.0,
           maxScale: 4.0,
           boundaryMargin: const EdgeInsets.all(120),
-          onInteractionStart: (_) => _rotationController.stop(canceled: false),
-          onInteractionEnd: (_) {
-            if (mounted) {
-              _rotationController.repeat(
-                period: const Duration(seconds: 100),
-              );
-            }
-          },
+          onInteractionStart: _onInteractionStart,
+          onInteractionEnd: _onInteractionEnd,
           child: RepaintBoundary(
             child: ClipRect(
               child: Stack(clipBehavior: Clip.none, children: layers),
@@ -729,70 +747,69 @@ class _OrbitRing extends StatelessWidget {
 }
 
 class _CentralSun extends StatelessWidget {
-  const _CentralSun({required this.size});
+  const _CentralSun({required this.size, this.pulse = true});
   final double size;
+  final bool pulse;
 
   @override
   Widget build(BuildContext context) {
-    return IgnorePointer(
-      child:
-          Stack(
-                alignment: Alignment.center,
-                children: <Widget>[
-                  Container(
-                    width: size * 1.9,
-                    height: size * 1.9,
-                    decoration: const BoxDecoration(
-                      shape: BoxShape.circle,
-                      gradient: RadialGradient(
-                        colors: <Color>[
-                          Color(0x99FF9C24),
-                          Color(0x44FF6A00),
-                          Colors.transparent,
-                        ],
-                      ),
-                    ),
-                  ),
-                  RealisticSun(size: size, glow: 0.9),
-                  Column(
-                    mainAxisSize: MainAxisSize.min,
-                    children: <Widget>[
-                      Text(
-                        'ДОБРО ПОЖАЛОВАТЬ',
-                        style: AppTextStyles.caption(color: Colors.white),
-                      ),
-                      Text(
-                        'В ГАЛАКТИКУ',
-                        style: AppTextStyles.caption(color: Colors.white),
-                      ),
-                      const SizedBox(height: 4),
-                      Text(
-                        'DreamWorld',
-                        style: AppTextStyles.title().copyWith(
-                          color: Colors.white,
-                          fontSize: 21,
-                          fontWeight: FontWeight.w800,
-                          shadows: const <Shadow>[
-                            Shadow(color: Color(0xFFFF9D22), blurRadius: 18),
-                          ],
-                        ),
-                      ),
-                    ],
-                  ),
+    Widget content = Stack(
+      alignment: Alignment.center,
+      children: <Widget>[
+        Container(
+          width: size * 1.9,
+          height: size * 1.9,
+          decoration: const BoxDecoration(
+            shape: BoxShape.circle,
+            gradient: RadialGradient(
+              colors: <Color>[
+                Color(0x99FF9C24),
+                Color(0x44FF6A00),
+                Colors.transparent,
+              ],
+            ),
+          ),
+        ),
+        RealisticSun(size: size, glow: 0.9, animate: pulse),
+        Column(
+          mainAxisSize: MainAxisSize.min,
+          children: <Widget>[
+            Text(
+              'Ваш личный',
+              style: AppTextStyles.caption(color: Colors.white),
+            ),
+            Text(
+              'в DreamWorld',
+              style: AppTextStyles.caption(color: Colors.white),
+            ),
+            const SizedBox(height: 4),
+            Text(
+              'DreamWorld',
+              style: AppTextStyles.title().copyWith(
+                color: Colors.white,
+                fontSize: 21,
+                fontWeight: FontWeight.w800,
+                shadows: const <Shadow>[
+                  Shadow(color: Color(0xFFFF9D22), blurRadius: 18),
                 ],
-              )
-              .animate(
-                onPlay: (AnimationController c) => c.repeat(reverse: true),
-              )
-              .scale(
-                begin: const Offset(0.985, 0.985),
-                end: const Offset(1.015, 1.015),
-                duration: 3200.ms,
               ),
+            ),
+          ],
+        ),
+      ],
     );
+    if (pulse) {
+      content = content
+          .animate(onPlay: (AnimationController c) => c.repeat(reverse: true))
+          .scale(
+            begin: const Offset(0.985, 0.985),
+            end: const Offset(1.015, 1.015),
+            duration: 3200.ms,
+          );
+    }
+    return IgnorePointer(child: content);
   }
 }
-
 class _GalaxyPlanet extends StatelessWidget {
   const _GalaxyPlanet({
     required this.planet,
