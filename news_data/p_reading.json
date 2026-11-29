@@ -1,63 +1,63 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-11-28T19:57:20.597421Z",
+  "updatedAt": "2026-11-29T15:35:33.267078Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_2019736733",
-      "title": "В литовской библиотеке будет работать робот, который рассказывает детям сказки - Закон і Бізнес",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Закон і Бізнес.",
+      "id": "p_reading_news_3074488494",
+      "title": "В Сургутском районе назовут имена победителей конкурса «Читатель года – 2026» - Вестник Сургутского…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Вестник Сургутского района.",
       "emoji": "📖",
-      "sourceName": "Закон і Бізнес",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcjhlOFRhZzlWUUZJZzZfTngwRXBiM2dKNGp2ZmZMVEpBRG9uWFNVYnVwR1UwMDgxNDZzY2NPaEZNMkotdVhCZVF2SndRdm05Z2JBVVBobE1SRmRfQmpqd2xwRFQyTFBORnpSRVdTb0EtX3FrUzF0V24xNGpqZXRGUlhObzJvMDAwdXJ0XzdsN291X3BRbFg4X0FR?oc=5",
+      "sourceName": "Вестник Сургутского района",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNXExcG1OT1A3LUVWNEo5bGx4T3NwcVpOcVB3STFXRWZyQS14NDNJM0VRRmdjY2tWVk1IVzYzbW9xTXZEak9wdWcwTTlFNVMtS2ZkbHNaWXlyYVVIVmlTdWxvQU11bnlEcWRFZVFLZTBVQi12bFExZE5GeUxDYzJaSkhNdGdTR0xONTRRRDAzeU94d1BGTGJRT3MtbGdqV1VEZ2E1UnZVb0hrZkxoWXdN?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-11-28T13:47:00Z",
-      "likes": 30
+      "publishedAt": "2026-11-29T14:55:00Z",
+      "likes": 7
     },
     {
-      "id": "p_reading_news_2854831334",
-      "title": "СУП призывает правительство предоставить издателям и книжным магазинам доступ к грантам и льготному…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Інтерфакс-Україна.",
+      "id": "p_reading_news_80091853",
+      "title": "648 читателей Сургутского района познакомились с творчеством Андрея Тарханова - Вестник Сургутского…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Вестник Сургутского района.",
       "emoji": "📖",
-      "sourceName": "Інтерфакс-Україна",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iWWJvZ0JBT2dEd3FEY2pma1hlR0hIaTA3Ul9LdjdyX0Y1SW52U1FDRnVNR1BnVTU1ZUlSOFI3RlhIMzc1dVZTbmtlb1NMN1I0dnh5dUtqamwtSEE4OG50eC1B0gFnQVVfeXFMUG5FeFlySzk3bEFIRGdDOEFubFVtY0NGMEpsM3M2d281QmZGdVdSNXltc1RBQXlqcno1cHZ0YmdfMWdndnBHZWZ1VU1teTNkdTNBRXloZWpIbU52QmQzSGdKSnBkVjlrYw?oc=5",
+      "sourceName": "Вестник Сургутского района",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLWxkZlIzSzBwcE0yaUhNTjc1TExUSVBhZ3daYXVFZngxY2lwdmJxamc2clVLdlA0c3NtTDlJQVdVQXE2bUQ0c0RpOHVpamdSNXkzM0hTdTNXZ2hhR3dyWHBsN0hQQ1RuQTU5anZYSENoVkxGcmhfTEE4VVgzZVpHMGVTbHJKQU9iOWpLeGNxQ3ZCMEpkWC0waG9mOWg3amN4NkVKWlFSNl9IVmFrVDR4R3NoSUxEdm8?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-11-28T11:28:58Z",
-      "likes": 76
+      "publishedAt": "2026-11-29T13:30:00Z",
+      "likes": 6
     },
     {
-      "id": "p_reading_news_3136946223",
-      "title": "500 страниц против TikTok: почему большие книги снова в моде - Mustafin Magazine",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Mustafin Magazine.",
+      "id": "p_reading_news_1050609784",
+      "title": "«Бомбора» выпустит книгу о выживании при ядерной катастрофе в надежде снизить тревожность читателей…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Новая газета Европа.",
       "emoji": "📖",
-      "sourceName": "Mustafin Magazine",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRmVEREFnNXF6WFQzNmd4X0dlWldDRjVkQnphbEQ0ZkNfWm9PRzdJS2FzTU9SUjdrZ1hWLWh6SjVIM2dqZUdwaFJnQUpmN2MxMW1JQjJ3TGZ2VVlldVlpaU1aQzBkcDhVbnJKSVh4MFRMM0VHMjdpU3NGa3NqTU8zT0Jmc3JDbDJZVEFpVk5MU3pZNy1nS2phQk9Ucw?oc=5",
+      "sourceName": "Новая газета Европа",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQek05SGVVbjlMUTFFbnJoZmQ1N0ZocnlNVThJWC1jVEllOFNCTEtGVjJYdlpLcl91dkdLNzY3STJmazNuWFVfdWZRNlVwOGdmenhEb0RETV9RazQtVHVEcjY3M2RycVpScGlJQWpfMUZ4ZVpia3ZTZ0tEWW9kZmNhcHhxUTZkSXJNYnpTSGVnUm1YbUlpVnNsTVJHQnFnVzEzaWRIZUVxd1Zhcm1NX2hXbXd2cFBoWkJaU3V6VGp0QXcwTWljT21qLXhaam56NVlZbXF1Y1YzYjhiMXBlY1RNZ2Z3MVh6TGNB0gHoAUFVX3lxTFB6TTlIZVVuOUxRMUVucmhmZDU3RmhyeU1VOElYLWNUSWU4U0JMS0ZWMlh2WktyX3V2R0s3NjdJMmZrM25YVV91ZlE2VXA4Z2Z6eERvRERNX1FrNC1UdURyNjczZHJxWlJwaUlBal8xRnhlWmJrdlNnS0RZb2RmY2FweHFRNmRJck1ielNIZWdSbVhtSWlWc2xNUkdCcWdXMTNpZEhlRXF3VmFybU1faFdtd3ZwUGhaQlpTdXpUanRBdzBNaWNPbWoteFpqbno1WVltcXVjVjNiOGIxcGVjVE1nZncxWHpMY0E?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-11-28T10:44:18Z",
-      "likes": 41
+      "publishedAt": "2026-11-29T13:04:51Z",
+      "likes": 5
     },
     {
-      "id": "p_reading_news_2889299825",
-      "title": "В знак признания вклада поэтессы Фам Хо во вьетнамскую детскую литературу. - Vietnam.vn",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
+      "id": "p_reading_news_1433948741",
+      "title": "Пять книг, которые стоит прочитать каждому: рекомендации литературного критика - МегаТюмень",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: МегаТюмень.",
       "emoji": "📖",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNd3dKeUxDZTRjUnY3NkVNcENYVmp1SVRFaEJTRTdmcFlobi1VMUs5OG45dmFVVnlsWlh0Tnk4V1lqS1U3TDBjd2FicFRLbTRaLWZGSlE3eG9TWHMwTFZOSHI4ZmVhcFZ1V2F2WmZfVU9xQk5BNVBudzF5Z1JHaC12bTRyQUZScnI2Q1M0dC1ObWo5MEY3dmpFVkVEX0VRYzJLdTNzblM0WQ?oc=5",
+      "sourceName": "МегаТюмень",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPekFKU1ZyaDNESmdlX01NdzBaMlZsRnBMeXJGdmczdU1GSHoxb2w5VTZqWDRUX2p4V1UyZG5KZlQtbEVvLWF6YXc4dmhSWU9RNHlpZkhYZWtiN0RiLXNBZDVmdnFVbFY0LUstUXlMdTQwS1JISEU1R0c0Z2oza05UY1ZmZjZyN3lxOHE1UXZFQ3pjaG9WTDAtZnJ5Y2lseVJ3dzMtSlBIZkxrRElrWXMxNDdXYXVQZmh1eFhRWEJ4a2RTY1pCallkZVFTTHo?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-11-28T09:42:59Z",
-      "likes": 14
+      "publishedAt": "2026-11-29T11:14:00Z",
+      "likes": 62
     },
     {
-      "id": "p_reading_news_1091587580",
-      "title": "Кнут приостановил приём errata к своим книгам из-за роста потока отчётов на фоне LLM - Tproger",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Tproger.",
+      "id": "p_reading_news_4294571686",
+      "title": "На избирательном участке в Караганде жители обменивались книгами - Телеканал «Астана»",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Телеканал «Астана».",
       "emoji": "📖",
-      "sourceName": "Tproger",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUnpWVjQ4eWo1TkdHemZ6YnVQNmdVU2VPTkRmTXZMTi0talVsUERoN1gzS0RJSDZHa3o0TUxIWG1hTDMyOEtmamJDOHRMZ25JdkhQNk5uM0Ntb2cxYm9DeENXaVpXd0Q5VDlQdEJFQjVlMGpiYnZMQnZXZ21oa3dIXzFmOWozTGJwTENfdDJsNjlhUWJT?oc=5",
+      "sourceName": "Телеканал «Астана»",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mODd3akVqUUFfMWFBRkMzWHMtV3libTRLeHRtaGpqSlZzZjMwZmpqZERpRTAwbV9POW1HSERMNHQwdzBOWDUzd2Vya9IBUEFVX3lxTFByVU9ITmVaUjVyUk9Ga1FQQU1IZDktV2IzVk44NFhEeGt5OUgxY3I1X3NvNDdvdkhfSGs1LUg2MldjY0xLQnRLNXBfekNTVjhl?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-11-28T09:26:39Z",
-      "likes": 58
+      "publishedAt": "2026-11-29T10:17:00Z",
+      "likes": 36
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-11-28T19:57:20.597421Z",
+  "updatedAt": "2026-11-29T15:35:33.267078Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cinema_news_2036330436",
-      "title": "Открыто для всех. В Москве представят инклюзивные спектакли и фильмы - prospect.com.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: prospect.com.ru.",
+      "id": "p_cinema_news_3773890773",
+      "title": "Каменская, Чебурашка и дива: главные трейлеры за неделю - Кино-Театр.Ру",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
       "emoji": "🎬",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdVBTckFWX2dqeTRiUHdvS0Roa0Z6Z0owVEVQbk83ZHFoOTBjYmdtYV9hZV9HcWM5TlpEZ1lzMDFYaFVNZGtBZkktT0poclRTeW0wMFQ0QlVxWW80VUtlblNlMmR4UVBLU21odzlTMTA4bkFENzFfc2xhdUFWMEY3aXJCY1FNaHNpYnpQRFJic3VrbmV3bTFmbDktUkFqRjNpX1I5WFFsd09iVnJVSXJLbw?oc=5",
+      "sourceName": "Кино-Театр.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04V0xFQ2tzZ0hWNWktbkJSdEFSdWtJTnp6VEh0ZGttZVY2MTVjLUdxemJCb08zNWxMTjNxTC05b3dBMlRlQXJBV2tVQjg3QzJFU3ZFeHdVN2dXT3M0YmlrVUNzTGM?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-11-28T18:34:06Z",
-      "likes": 76
+      "publishedAt": "2026-11-29T15:30:11Z",
+      "likes": 86
     },
     {
-      "id": "p_cinema_news_3177684412",
-      "title": "Ассасины возвращаются – появились новые подробности сериала по Assassin’s Creed - CyberMeta",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: CyberMeta.",
+      "id": "p_cinema_news_2455149981",
+      "title": "Расписание выхода второго сезона сериала «Плохая обезьяна» от автора «Клиники» - https://www.champi…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: https://www.championat.ru/.",
       "emoji": "🎬",
-      "sourceName": "CyberMeta",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSUhkWXZjRG45cXItNzJ2V2UzV2ExcjYzZHhPemxHbWJkaE5IWEUtOUtGUW8wSTlpWWVYTFdmY180dXZVdWYwT0NfcnRFM1J1Tm8xNW9rOWpFNF84LXlGYVI3WVEzTVNjZmNwWDZMMzFqcHVNZmU0cGFBTHNtNFFXMkVNa2loZWdLS3FNVmxVNncybWxTdU0xLVdHanE3aDFLQV8tMzB0cjlDNXFvTlowS19FUnp6ekdnQ19CZWFFNE5NS253dmc?oc=5",
+      "sourceName": "https://www.championat.ru/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZklpR2lTdWJSczhPWXlycUphNGgzQ3VycXBqelpkMnZHWk1WclE5YmVCT2ItSzNkVzVweHk2aXVPc092TkpVS25sck9zdldMM0VoLW9MUDBNWHZmWDZPVlBJQTc1UGo4bjBOTUI2XzRxWFhUQndDblpMbi1xODBCS0RRS0dPVnNEczFtTDBUWG1Nbjg1V01vbjVtbW02V21ldHBsVEgtZzFzaE5TcG0xZ3ZkclV4b242bzRibkhpMlZIREFIbUNVRXV2MWdCUG5ETERrNFJ5V1lBYW5lY1hqV0tuNmUtUFdz?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-11-28T17:31:01Z",
-      "likes": 11
+      "publishedAt": "2026-11-29T15:20:19Z",
+      "likes": 65
     },
     {
-      "id": "p_cinema_news_1382421691",
-      "title": "Представлен новый тизер мультфильма «Шрек 5» - CyberMeta",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: CyberMeta.",
+      "id": "p_cinema_news_1315265278",
+      "title": "Что посмотреть зимними вечерами: кинокритики назвали 10 лучших фильмов 2026 года - Today.ua",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Today.ua.",
       "emoji": "🎬",
-      "sourceName": "CyberMeta",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONDVrcmhGY1ZQWGRLbkI4UkZfZzl0OTJKeXc1UVpEWFFFTF9oRThPVFdpQmo0eHRlXzhlcHZrTkhYNDBuelE5WnlNUWpJQVdwb2QyT2YzLTYxNnlVM2dJaFo1ajZuaEpBM094YV90eE9UNzJueWZhdWhldG42VVRFdER2MWxCbXdTMENDdWJBWjljUQ?oc=5",
+      "sourceName": "Today.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdnpBOGlJbUJDdk0yalFQV0poSWlBUGx6anFMcGF0eE5BRlpUek9ZSE1raHNKUzJCdVJrdjFyMnhSY1J2YXJiS0FDd2VobUhVdVU4Y0stNGZPTExaT21fT29MMnVaTXZsU1Rpank0U3VPeVZTOHFSVjhhZExjeEpSY1NZYUlwRjUtVWpNWXVjdDFvY1pQcWh0RElJQ05zb3dMR05VTTZWR2ZiR1IyNzc0T2RSMA?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-11-28T17:07:38Z",
-      "likes": 56
+      "publishedAt": "2026-11-29T13:57:00Z",
+      "likes": 9
     },
     {
-      "id": "p_cinema_news_3792594364",
-      "title": "10 самых ожидаемых фильмов 2027 года: герои нашего детства возвращаются на экраны - Hi-News.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Hi-News.ru.",
+      "id": "p_cinema_news_2828576144",
+      "title": "Обновленный график выхода сериалов, запланированных к показу на Youku с декабря 2026 года по феврал…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: YesAsia.ru.",
       "emoji": "🎬",
-      "sourceName": "Hi-News.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2X3oxSnJwSWNtdkc4UjFnV21qbEYyc3g5WGlXTi03bmNrWFZUb2dpS3hKTkloZHZacllBU1NWSnlDLUpqRUxZUWU3TzJ6UTZFZFNLVFFHZkNmaE9oWDd1eXdNY3EzYWc2V2IzbmZwam1Zdkk2SlRFVHdyalBJaTg?oc=5",
+      "sourceName": "YesAsia.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BOTRGX2JnVWxZY2dYdzdEWXNWX1VXcVpZWkV5NThFQV9KQ1A0MFFpN3BrX0lYWlU2eFhYT2VUQkxlNkF0WHNvanI5RFhkRm8?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-11-28T17:00:30Z",
-      "likes": 80
+      "publishedAt": "2026-11-29T13:16:58Z",
+      "likes": 25
     },
     {
-      "id": "p_cinema_news_1361715435",
-      "title": "Все кадры из сериала Родственные души (2026) — фото со съемок и эпизодов (30.11.2026) - KinoNews.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: KinoNews.ru.",
+      "id": "p_cinema_news_2013796929",
+      "title": "Какой Сталин из кино лучший: сравнили актеров — Геловани, Джигарханян, Миркурбанов - Sport24.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Sport24.ru.",
       "emoji": "🎬",
-      "sourceName": "KinoNews.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwd3JGdTFyOVJYa3FUUFlFMTdibGRWTEp6TXJqUFBaZTdmYWdQSmQtSEhqUXpxbXA2RWFUZlVnTEFLX1h3U1AzOFR2QW5HQ0lGeERv?oc=5",
+      "sourceName": "Sport24.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS0xiSXZGQTFnZFZhelN2SUhuVUFiRldxOVJ6VzIxejg4ZnY5RWJtdkVTX29PQmp3WVRUVnlycWRLd3c1TGx5dFo5anFRSU1NLUV0VmY2NHljN3RSVmhPWFZacEx2WU5WWDBrMTRKTm9NcEhkVzYxaWNfVmtHcDFlOHFqcV9nTlBHcVhXbTdSMm9fYjRad2dEaGlhUWRjX1JobXRNc0JLYWFlcXg3OXZsa1d2a2dwUzhqekQ4b2Rra9IBzwFBVV95cUxQVDZMcW9mY3NITUVYTEFJbVBkZ3FySlJMYnhsYnlnT3R5a19ESk5CbjR5Q0FlZmN6UXNBejRtemQzLWZ6NW04dzdpOXViMDdFV25BNUFjUnhIbEE1akVybkJoZldMY0tLOXJWMzN1RzZWWnl3bDRaZ2M4MnRaQzVxTUl4bEJyQXFOaWQ2ZVZwS2hKRGZ2bTctN2xpdjZkNC12eFBQekNxRTJKVUV4aE5LRU5Gb3pBdE9LUk1GRTVOOW5OVURzWDFuX3E1Ym5rSnM?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-11-28T16:31:22Z",
-      "likes": 59
+      "publishedAt": "2026-11-29T13:15:43Z",
+      "likes": 43
     }
   ]
 }

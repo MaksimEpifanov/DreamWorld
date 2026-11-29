@@ -1,9 +1,31 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-11-28T19:57:20.597421Z",
+  "updatedAt": "2026-11-29T15:35:33.267078Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_music_news_1982165056",
+      "title": "\"Сьогодні має сенс\". Макс Барских выпустил трогательную песню об украинской реальности - РБК-Україна",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: РБК-Україна.",
+      "emoji": "🎵",
+      "sourceName": "РБК-Україна",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR3BNSDVmQUtSMHJtcXE3M204WWpZMVFwclVKdU9pemZXMjk3cTJENlpDOVdOQlg2U3NQOGUwcmlJR3RBMVV1eGR6QXh0M01jdFlKN0VxTGlhel9IclgwT0RxOXp2MmluQU9hb1VCZFdwalljMlJEQl8yV0U0aVpKVDBZSE9HWlpDNFV4cFdwSHpFVXFFOWdxTFRvRTEtaEVLX3fSAaIBQVVfeXFMTkdwTUg1ZkFLUjBybXFxNzNtOFlqWTFRcHJVSnVPaXpmVzI5N3EyRDZaQzlXTkJYNlNzUDhlMHJpSUd0QTFVdXhkekF4dDNNY3RZSjdFcUxpYXpfSHJYME9EcTl6djJpbkFPYW9VQmRXcGpZYzJSREJfMldFNGlaSlQwWUhPR1paQzRVeHBXcEh6RVVxRTlncUxUb0UxLWhFS193?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-11-29T10:03:44Z",
+      "likes": 32
+    },
+    {
+      "id": "p_music_news_2203018856",
+      "title": "Дебютный альбом FEARLESS V готовится к выпуску - castlerock.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: castlerock.ru.",
+      "emoji": "🎵",
+      "sourceName": "castlerock.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZHRMWkduSnRDMVJYWXhCbHZjWmNxQkQzV1pOYUJJekk1amFuYUZrRzJqM0FZVjNMR1BDT3lyM09XcFlqU2Nfa1ZxNUNyU2lsZ0lLdUw3YzBPV3FVUDJtWHFyVXRZaHR5WXptYjhzaGZTUFEwUmN0eW0wTzhYUmxPQjRLQkR3ZDZ2NF9NZm5zM2tZZ0VMcjA2UXJxV1Y?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-11-29T06:02:30Z",
+      "likes": 19
+    },
     {
       "id": "p_music_news_2554318137",
       "title": "Как находить новую музыку в Apple Music – 6 полезных способов - 24 Канал",
@@ -16,6 +38,17 @@
       "likes": 32
     },
     {
+      "id": "p_music_news_697361227",
+      "title": "Каким получился новый японский мини-альбом Stray Kids «SUIATSU» - YesAsia.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: YesAsia.ru.",
+      "emoji": "🎵",
+      "sourceName": "YesAsia.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iNElRcGZoY2tNYkZ1M0t0ZjNkTjA1MlVKRDNrdC1ySEdnNUZFN1lURzc0SWt1MWRYNEF1eWFKZENCY2xZWEw5RTF5VnhlSlU?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-11-28T17:52:48Z",
+      "likes": 63
+    },
+    {
       "id": "p_music_news_2734941148",
       "title": "33 года спустя: Take That повторили рекорд Queen и Coldplay — и вошли в историю британской музыки -…",
       "summary": "Плейлисты, концерты и разговоры о звуке. Источник: BB.LV.",
@@ -25,39 +58,6 @@
       "tag": "Музыка",
       "publishedAt": "2026-11-28T16:54:10Z",
       "likes": 24
-    },
-    {
-      "id": "p_music_news_1972562585",
-      "title": "Макс Барских Сегодня имеет смысл — слушать онлайн новый трек, смотреть клип - News.Hochu.ua",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: News.Hochu.ua.",
-      "emoji": "🎵",
-      "sourceName": "News.Hochu.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOc0o0UzVFbzk5ZWVjYmxjeDdXMjZTNnNYMFBzQnFpeWlSRk16RlBRSlprd0VVUHBRTlJENHRVc0NIZUhaRUpSaE45cFZHLU5Lb3lURHkxbUpELTBmNm5KMXpCcGI2amVaVGVCY0J2NDg2WmRkX1dmcDh4TXY2V1YzdFFGRDdERUJMRk93eEl1NkM5aFVXN3lDa2laRkNYSFpFdVhtOXo1T2xDcjJlb2k5VXEyd002REhrTUY1VHhDUFJUalJBUzFXbTZPQlpmTmFEMzRuMXkyd2tBekhtbHU3elFDdzVmcElrS0lyVVlyWElYd214VllFV0xheElnd2RPdTVVVHJSbDNuRUpCY2RKSkdqZ244N3BZ?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-11-28T12:26:41Z",
-      "likes": 74
-    },
-    {
-      "id": "p_music_news_2498222106",
-      "title": "Семён Кривенко-Адамов выпустил альбом «Consolamentum» - NEWSmuz.com",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: NEWSmuz.com.",
-      "emoji": "🎵",
-      "sourceName": "NEWSmuz.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNk1hdjhoY19MazBTVGczSE1WRHg0d3VDV2d3R2R3d3VWYTlsWWVoc0dxZHlaV3h0YWpQTURHLUNNZV9sV19FczZuTGVxcFc4TWpiQkJ5dVNLMWVjdkE3eGcwdnBfOENlLTdQbE1zbzZKNGRTM0ozXzdpNzJDaGZkVkpQV3h2VG5pc1ZoUDNud1ZjZmE5?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-11-28T10:56:02Z",
-      "likes": 82
-    },
-    {
-      "id": "p_music_news_1714419677",
-      "title": "GTA 6 покоряет музыкальные чарты: сразу 10 композиций из игры вошли в британский топ-100 спустя нед…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: PlayGround.ru.",
-      "emoji": "🎵",
-      "sourceName": "PlayGround.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUzV5dzJLek0wRnZfMW1mM1U0ZW42UjVmdzEyRE9TaVlVYUVxWHVtdFdLMUl3em9oNHU0V1JFcE9LTnRyYUZJQUdMLWpUOXNJRXNyYmpDYlhqRkNIdXpTOXd6QXVObEFrNmhONE1aLThtVmlfbnh5S1EyVHkxNENkQWVLNXpZdjZpanBNUmV0WHRjM0p5Q0VGZFp3RG9sX2N0RVY1ZEpsbUFIZWZLdHZiTjBCNnlRa2EyLU5BSnl3ZExPbUNPa2RVOXRGUFdkLXEtZ3daY1VLcnFCbWhNZGtkalRpZlRPS2hFbDB1TXVHNGhFR0tycVBj?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-11-28T05:22:26Z",
-      "likes": 74
     }
   ]
 }

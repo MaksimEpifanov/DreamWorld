@@ -1,63 +1,63 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-11-28T19:57:20.597421Z",
+  "updatedAt": "2026-11-29T15:35:33.267078Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_art_news_3198898540",
-      "title": "В Воронеже открылась выставка западноевропейской живописи и графики - Горком36",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Горком36.",
+      "id": "p_art_news_3950324981",
+      "title": "Богатое наследие экспериментов французско-вьетнамских художников. - Vietnam.vn",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Vietnam.vn.",
       "emoji": "🎨",
-      "sourceName": "Горком36",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ01sR0dYNDB2NjIwZGpXQWM1Tm8wN2ZxVTI0Z3g1bHNRUzNJZ3YzMktOdnVkRVNWME55VXFHc2FtOFZLeE16OEVidGFjSDBLNVdRY1FyQmZQQnkyYTdTekExQ05YenR2VXFNOGQ4eVUyVlZpQjVkMklGbEJmZ20waVBpSTdpcXVwdUIxbG5ibTk4QzRoakVCNFZZdEdyUQ?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWXlwRUM5NE9iWHU3TFhMZjQ3Y3U5akFOQm4xM1Noc2FLQnRuSl8xWThmcEttVThEUnpPeVEydDhiNDY5ZnJhTmE2SVZSa1JfUmJtcGdQemF3dmk3OUV4alpYdGMtRVdma2Z2TUJIMTZneHNKM2pWZEQ1V1N2NHFYNGdWck5kUE1m?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-11-28T19:50:47Z",
-      "likes": 6
+      "publishedAt": "2026-11-29T15:36:26Z",
+      "likes": 8
     },
     {
-      "id": "p_art_news_1675029098",
-      "title": "«Вокруг света за 80 стежков»: необычная выставка открылась в Ставрополе - prospect.com.ru",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: prospect.com.ru.",
+      "id": "p_art_news_714340974",
+      "title": "Афиша Бишкека на неделю: киноновинки, выставки и спектакли - 24.KG",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: 24.KG.",
       "emoji": "🎨",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOXhUS2ZyNU9sNmlVRkNveVZMcDBJWFgtLVZxcDdpeFZQZnZRU2ROZmp2SFZneGUxOEVndlpLZ2RaLVNJc2d6ZkdPSTgtOGZBV1BrOG1ySE5ramFoc0tZb3I4a2t2RFN6NDV1SklhZTNQQ19kNVQ5WG9iV1JIWUhFdkRpVVdHNXBPNnlhWnA0Q1UyTmxlVUpFSXU1d0JvNGNQY01ndWVvQnVBc1FEeUdCOA?oc=5",
+      "sourceName": "24.KG",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MWGx6NHNFVW9fRVhzZ1RuRzFNdTBFcl83NUk1cmNxMFdPWkxYODFmVFg3allNekRFOS1VVUs2QWdBWW9NY0thRDJzSkI0SWlVWlVIeUFlVjM5T0tjdjlpc1BZY25xMms?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-11-28T17:23:51Z",
-      "likes": 55
+      "publishedAt": "2026-11-29T13:00:48Z",
+      "likes": 78
     },
     {
-      "id": "p_art_news_3003162715",
-      "title": "Не перебивай аппетит персиками: мы «позвали» матерей в сюжеты знаменитых картин и изменили их смысл…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: 161.ру.",
+      "id": "p_art_news_1074156949",
+      "title": "Выставка «Дорога на Север» откроется в Мурманске: взгляд молодых художников на суровый край - Вечер…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Вечерний Мурманск.",
       "emoji": "🎨",
-      "sourceName": "161.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjM0RyUzBicjBuWVJFaVl2Z0pWZ3JQdU9pS3AtS0xXZXZIUU9sU3dBclAyb0l5cDg1ckNMQUdmZjJIZTB5Q1RrQVYwUFdjSTl0X0MtT3BRTUxBb0REcXpDNEdZeDU?oc=5",
+      "sourceName": "Вечерний Мурманск",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZDBsUTE5anFuVmJXZVU5ZEMzNFRiZFBaZkRTOWtLZ2lMOWxCWXRscHpJc3JrdUdVX3NYQVptcDRjLXpxczd4NEJMYlJlbmpYcmtkT3hlcU5BaWg1VmkwMEdnVThCZWRmeTNWYzc0NE1wWWZiNVZoUk9zY3FyRFpieWl3d3dEdkUtM1BybHY2M0NBRDk4MlhndWJETW1BZmRNa08yXzROZ0pDU2hzcGYtR29EVENEdDNUMjA2QWdZbjZZNUFlMVZ3?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-11-28T16:52:00Z",
-      "likes": 58
+      "publishedAt": "2026-11-29T12:45:00Z",
+      "likes": 50
     },
     {
-      "id": "p_art_news_828154008",
-      "title": "Видео: посвященная художникам Серебряного века и их связи с поэтом выставка открылась к 146-летию с…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: spbdnevnik.ru.",
+      "id": "p_art_news_1163030229",
+      "title": "Хошимин: 125 молодых художников собрались на выставке Клуба молодых художников 2026 года. - Vietnam…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Vietnam.vn.",
       "emoji": "🎨",
-      "sourceName": "spbdnevnik.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOemxRVVFuTklUZG5OaGY0Q1d4eThZSlNuaXRKNUl0SEZPcWNHMXhVbVZCUFYzRzlDZGFwZlVQN1ptdExnZUJBRE1XcEJmYWJKRDBlZm14UENSV0RfZEg5TVdWdzVMZWRsb215OExuSXRDdVNjZndiZnJFMnFnaWZlVWVmejdKUzNCY25HQjBIcnJDdEZERzZXUWhiaEVOd1dEbzdIaE1MZG9vYjVmZTVyYzhoQUxOdk9ldmNGcFV6MEQ0SU9weC0wWkNyXzAwRTY4a1JPZlZlR2lpNXN1TGRfYklxdmVOM3ZfTGhNRWl3Um1EbzBSd0hDUmdpNDZvbDlrUHgyZzBicFJLd3RfQ19fSFBvUHh6ZE0?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQmYwcEtCcXMxWTRXUEl2eXI1Rmxtb2lkeE1ITVpoUDA3LUU5NDNpQ3c4X1ZzOXI1Yl8yVUpuZzNFa3B5MGxZYTFyN3JMbUUxZkFnbS1PWFhvZ2xlMDBONDVhMHlQT1IxUUF5RlhXc2tqbkZrb2EyZm5iM0R4dENoekx5eFR1Z2kwakhubldZZ3k3SU04?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-11-28T15:26:00Z",
-      "likes": 6
+      "publishedAt": "2026-11-29T12:30:36Z",
+      "likes": 78
     },
     {
-      "id": "p_art_news_632338875",
-      "title": "В оренбургском музее ИЗО открылась ежегодная выставка \"100 картин художников Оренбуржья\" - 1743.ru",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: 1743.ru.",
+      "id": "p_art_news_2950296241",
+      "title": "«Красота в простых вещах»: молодые ставропольские художники представили новый проект - Победа 26",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Победа 26.",
       "emoji": "🎨",
-      "sourceName": "1743.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE02a0tneEhDNXJGNTBWZENQNVJjeDFoT0puR2FSSWFobU1aLXJQNGlJU1Uwbnp6UEFfWUk2dVZfRQ?oc=5",
+      "sourceName": "Победа 26",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd05CdDF6dmoxdGh4MHZPVzVKdzNUSXRmS2JtTjVHS0hJd3ZITmdNMnJwVDRVUWprSUF2Z1VmWC1hTTJRNDR0anpBVWtwS2x1TTBBVVZOcGttTGVad2pxUDU2ZlRPbG1PR1l4VXVya1V5SUNJUVpzSU5JWjZzREMwVzd4S3RUTTRMcURBZVpPUk5ZcFlGYV95Z3F4OFZ6UlBoUHZGbUk2WEt0aWUxQjlxQ2ZXZGNUVVBVLUtZcHpkeEF3WTFkc1owcWdYc3hRVDRGWGZpSw?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-11-28T15:00:00Z",
-      "likes": 11
+      "publishedAt": "2026-11-29T12:14:30Z",
+      "likes": 21
     }
   ]
 }

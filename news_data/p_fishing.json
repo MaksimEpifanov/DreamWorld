@@ -1,9 +1,31 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-11-28T19:57:20.597421Z",
+  "updatedAt": "2026-11-29T15:35:33.267078Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_fishing_news_1563211001",
+      "title": "Лунный календарь рыбака на декабрь 2026: когда ждать лучшего клева - РБК-Україна",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: РБК-Україна.",
+      "emoji": "🎣",
+      "sourceName": "РБК-Україна",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb0hRa2dQM0w4UXlRTll3dHc3aE5UYzU3RG1ZU1IzcklNWjdHTzNFLXY3TjFJR0ZPVTdSZ19ocVFXZVVEQ0xiYWxEb2RTZ1FpZWpEeXE1WHVzWlJBS2gyekJYaG1jNlQ3QUVyMkpiZ1F1ZW9jVkh0a2htNUU1OGVuWlpNdS1XT3VSNW03UGF1dzdjVFI4Uzl3TlN0WUtPd9IBowFBVV95cUxQbXRyMS1BeEtNaW5XQkItTkhNdEp2QlNJZThMdE9wcDFzLXQwbnhiNGd3UFVHY0oyS0ozR1liY2JiRGI4NGJqMFFmcS15ZXRIem1jRVBSUTdTNHJOWmc2VnpaNkRDT0FKeVp0WS1hbWcwSG9faTJVbG14NlMwcDlhTzVDdWhtV1d4T2s2Zzk0VVJya2lWNFpCRnRDcHliajQzRVc0?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-11-29T08:01:14Z",
+      "likes": 78
+    },
+    {
+      "id": "p_fishing_news_1490027789",
+      "title": "Правила рыбалки в 2027 году: где нужна путёвка и за что грозят крупные штрафы - РИА «7 новостей»",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: РИА «7 новостей».",
+      "emoji": "🎣",
+      "sourceName": "РИА «7 новостей»",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLXBzaGxzSnBMVTJIS255SEhzQjZPcU9GUXpIdWN4UzNZOGNHZkMxOEVub1ZZa1NQLVdvT05uTVJjN3ZmVmZ3MGUtbzdTZXpkYTZNWHN5RHk4ZlFET29FU3FwbERxOTNnUGZOREhfMEVnUzRwbkpCbjZWcWh6b3FIaE1HRHY3V2FrT3VMZFhOZE5LM3NVeUhQTy1MYnpPRVcxUnFaaURXSGUwZWs?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-11-29T05:34:45Z",
+      "likes": 5
+    },
     {
       "id": "p_fishing_news_2260318567",
       "title": "Новые правила электронных аукционов на вылов рыбы - AgroPortal.ua",
@@ -14,28 +36,6 @@
       "tag": "Природа",
       "publishedAt": "2026-11-28T15:41:07Z",
       "likes": 4
-    },
-    {
-      "id": "p_fishing_news_1398511529",
-      "title": "Осетровая рыбалка возвращается: в Азовском море готовят отмену многолетнего запрета - Донбасс Сегод…",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Донбасс Сегодня.",
-      "emoji": "🎣",
-      "sourceName": "Донбасс Сегодня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQm1FeThmcDV5cjJaVnprTm1rMHd4cEhRci1YOUtyd2VoUXA1WDNuMTBIT3JwdTlOcFRrM1VSZHd2MXB3RWFRNHdDWmVVbzd6bEJ2ZG5Tc2pTUm9Rd0tSQ3FRbmZJb3JaQWdfamZTbUR5YmdHU3F5Znh2TFRLNElVN2E0RmVIYlZFbGljUVo2R2lJN1UxNllhTmswLTA0Y1NrOXVnWjlSUkpWM0xwb2F6UXFn?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-28T12:53:34Z",
-      "likes": 52
-    },
-    {
-      "id": "p_fishing_news_1263842875",
-      "title": "В Бурятии пресекли 56 нарушений правил рыболовства и изъяли 1,7 т рыбы - https://jurisora.ru/",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: https://jurisora.ru/.",
-      "emoji": "🎣",
-      "sourceName": "https://jurisora.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPczZHS3hEMUVicVNadVdka2tPN29IOFJGTWV5TklvbDdMVnNuY3VVYm1PWldnOVF6Z0tHUFhJVmxyazhiUW5xVWFUcDQ1UXZNMF9VbXcybFNkLWRtbGZkWTZneXR5a3NLYWlYTS10TlRLcmJnZXRPVUl1LU5HUElPSFVB?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-28T11:17:29Z",
-      "likes": 74
     },
     {
       "id": "p_fishing_news_1754987638",

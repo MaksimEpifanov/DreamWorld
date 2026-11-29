@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-11-28T19:57:20.597421Z",
+  "updatedAt": "2026-11-29T15:35:33.267078Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_1412047611",
-      "title": "OpenAI обвинила Apple в краже секретных разработок ИИ-устройств, давлении на поставщиков и перемани…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Портал РЕПОСТ.",
+      "id": "p_tech_news_2320023371",
+      "title": "Как в Южной Корее остановили тех, кто пытался использовать ИИ на экзаменах - iXBT.com",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
       "emoji": "💻",
-      "sourceName": "Портал РЕПОСТ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNM29BbTEyMTFBY3Byam1BRDRxd09kMjRpRnljeV82UVpKRzNhRVhOQnBTZ3d6bkM2UDYtWWM1Qmt6RTlGbk9zbmw1bXpiVFBYS1lOWTFPLW9kREhPNmhMLXpsTmQ4WC05QnpiZnZ1QnpNTWpsc0xGVDB3UDRST3R1NjNaOE9hWk16V0NXSkczaHZIdTNpMTM4blVtcC1KNTlWT1BDOEI0bDVUVHBDUEhyeko4X3p5UVZndFc2elYzcC1GWnFjYUc5R2RxWlJ1czN1YXY3UENURWwwdXhLNDZsMTV3?oc=5",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUUNGOE5OVVFPOHJTYjNSSVRHYndfeWxOZU1fMDhNY1dpeU54dVFFYk45ZF9fcjhoa2hpaERjbUx3NXYxWHFFdW50ODNkenp5X0dlbGM0LVY3VV85ZUp6enNJcWNPbG5ZOEl6aXppSmhrdC1OaGoyMV9FTVp3dVlLejZyRENFcjVjSnVJWWhOVFUxaW9xc05fTUpNWTkxQWNVT25aaHBuMVRKOElK0gGyAUFVX3lxTFA2THJsdmY1MmNwWngyRktiY2pmTXoyV214QTlXZkttYWRyUzJscmZEcjVMdWFYdEdjRi1UVGRraGZNYmtKZ29raUNHWWhORmVqTjJtM2RJbXVvYjRrQk13Qng0TW13ZFNscUxKa0x1TWEzMjZDcnNUbEhYYXJFV2pHTzIzYmNsdUlIcFZJRzRfQWVndHdoWTZCX2dURkJNOEcxT1REdDBwUnYxOGJjZ1UyZ2c?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-28T19:18:08Z",
-      "likes": 75
+      "publishedAt": "2026-11-29T14:18:38Z",
+      "likes": 14
     },
     {
-      "id": "p_tech_news_145964747",
-      "title": "Представлен оптический процессор с мощностью в триллион операций в секунду - Наука Mail",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Наука Mail.",
+      "id": "p_tech_news_196232885",
+      "title": "Исследователи создали устройство InvisiSpeech для беззвучного общения с ИИ - Runet.news",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Runet.news.",
       "emoji": "💻",
-      "sourceName": "Наука Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMXFjLUVqMnR5VkRvcXdONEZHQjNHVVJCMTNYT0loUTB5OW9HU2lEeEJIOU5GdEJmclFJWlk2aFdiT3JndTN0Z0dlaGdrNmJPTUZPZ1NxX05jdk0yRXBCa2lscEtxUVhnYUF5Y2d1N1FDWUdIakM2SVpic0JoLXdHbl95Nm5OZlF0ckNjQjhCTEQxZw?oc=5",
+      "sourceName": "Runet.news",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9LRG9mSnVzbzltU2RtUjctbVlsd3E4NHZsNnBGYkg0VWQ3aWJDeUFYYWtkbVIyX2lOLVM3TVJLSFk3Yms?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-28T18:05:08Z",
-      "likes": 76
+      "publishedAt": "2026-11-29T13:00:56Z",
+      "likes": 88
     },
     {
-      "id": "p_tech_news_2535675608",
-      "title": "Путин: На смартфонах должно быть окно выбора отечественных и зарубежных ИИ - prospect.com.ru",
+      "id": "p_tech_news_2513821378",
+      "title": "Huawei начала продавать ИИ-чипы Ascend в Южной Корее - prospect.com.ru",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
       "emoji": "💻",
       "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYWVuU0FrSEw4Qloxckx4eWRRVWE2MVNZVzlmY1Y2dGJEZlRFZzRrRFloTHNFRXpwdnlmYm1wZ3dmM0F1UHdnLWcyUWl1a3lWbDNOaW9xNFJHc1RDTmNFc0stSHdGakU5OG9uc0lDN0VjdWw4V3dpWXlyMV9TeTVHZlhkT2tVdzZqaHZrR2QzTkE1OHR2aTE0R3c4cTdLdDJWT2ZvcU1MQmtxcGZHdGxmMEcwaWR2dw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc2N0eEF4eEpKbk1SVXZLd3UzbHM4V2k1cFZucDJLXzZUbmZoNll2MkNuTUF1dkZ6Sjl4dVRWdDlWOVMzZERpUi1TQWI1VERjU2g5WEd1YnNvbkM0STZVZ0tmUGNXOFBBYWZQSUYzbzZONUEyN0ZWa0lOWFZVX1BuR25MTXhuODAxVFFYT0ozZHpHRVo5MVVxVTFTRQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-28T18:03:23Z",
-      "likes": 81
+      "publishedAt": "2026-11-29T12:43:31Z",
+      "likes": 58
     },
     {
-      "id": "p_tech_news_1139687134",
-      "title": "На смартфонах Android незаметно установили новое приложение - Cursorinfo",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Cursorinfo.",
+      "id": "p_tech_news_252379391",
+      "title": "Сбер научил ИИ находить ошибки цифровой доступности в сотни раз быстрее человека - Пензенская правда",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Пензенская правда.",
       "emoji": "💻",
-      "sourceName": "Cursorinfo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTXM4ZGxfb28zVGc0aF9vLUhpMkJxUFNwSzNGN3ZOTlhIRFh6NVo5dTVsaUNCUkNSdUh3QnZBcEp3UzdBQzUtRmNPR1BVRlhYZ3FYX3U0aFNBY0xsSUwzR1J0NlBKODR4aDNnRDNZd3BxcHQydHcwTVI2cEx0aXM3RC1HVUR1WGt0dEQ4bXVoZWRrc0xHcWNlZXRLS1hlZXRI0gGgAUFVX3lxTE9NczhkbF9vbzNUZzRoX28tSGkyQnFQU3BLM0Y3dk5OWEhEWHo1Wjl1NWxpQ0JSQ1J1SHdCdkFwSndTN0FDNS1GY09HUFVGWFhncVhfdTRoU0FjTGxJTDNHUnQ2UEo4NHhoM2dEM1l3cHFwdDJ0dzBNUjZwTHRpczdELUdVRHVYa3R0RDhtdWhlZGtzTEdxY2VldEtLWGVldEg?oc=5",
+      "sourceName": "Пензенская правда",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMFNzZDBwdElOODVtSW9hS0NKS0Z2OHZpWi1fWjlCUF80TlRzWV9FeEZxRS1uUTVVOXlQN00ycXZVeG9vaTk2SUt5X3ptY0QtZDc5T1JhT3ZNaEtDdkVnT0R0aGc0bjdPMVhaWVpJZ3R2bWhpV1RiSkg4OEFxeEV5Und2enhUbXJFamdPSGJmaXNveTVNdm5oLWtoWkFScXR0MEtMVzQtNF9hNVNoclhiT0dOXzR3WTAwajVHcm96Zno?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-28T17:33:41Z",
-      "likes": 82
+      "publishedAt": "2026-11-29T12:39:51Z",
+      "likes": 88
     },
     {
-      "id": "p_tech_news_1371623348",
-      "title": "Акмолинская область представила опыт внедрения искусственного интеллекта на международной конференц…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: GURK.KZ.",
+      "id": "p_tech_news_2506720988",
+      "title": "Китайские дисплеи 240 Гц: новые стандарты для смартфонов - Daily Beirut",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Daily Beirut.",
       "emoji": "💻",
-      "sourceName": "GURK.KZ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVjd2OGFGZlJydG5IRjV1Q2ZmNWdIU1k0U3hXVEw5MGdhaG5yTS1KNkE3U0dZbERVcTZoTWJRRmU0d29lbEJtdkFtcjVqWGloLXpkQXlEbDNDZ1dIV25EVVM5UlNHVHBwTVI5YzZyNUhtMlBfMDZKMWt2SWlaSGgtYlAwNWg2eXhLX2QzQzNFSEkxUlFPU2JBZDZHVkd1d2k1U1ZIM0RuSjRxTzJaaUpjZ2xWU0xOMllxRHBGOHN3c0MxLWE3U1ZHTW5PMlAwRjZ2?oc=5",
+      "sourceName": "Daily Beirut",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwRBVV95cUxOVVljRVZCcDBtOTZZWWFjU2dFdFJRZXlIUjFtLUtqSmRpWGVpSTVRcVdSQ0lBd182U1lLQ0lmTGFxNllRZVdvSk1WSlZWZkhmMG4wR2g1M25fUVR4MXA0bElyckRscGRpeHptMlFwd0ZKSFRqMk8xV0JRT2d2YUZDLXd2VGJ1QmF1QzYwYjd1bFFENERuSGhjQjc1dF9xSGlqdG5EdGpOa2ZRVVE2R3RkbjVXZmp5TG5sYXkwSmgteWFZQWQ1NUw4dGFsYW5tckpsRkJRYV9yV2txaDFzc3pDSHVlMjlNbGVDZTl4Yk92Qkk0R0xtMFYydVdjNWQ0QnA0V19tR0RNYkhpNmJCSG84OXRzYkFqa2VORTh5VG9ZbURFZi1NZnZVcTZaZWZoQzFSX1ZjbjB4T21EWU9UUTNnYkxFc0NMakZqeDJVX19DbnVvWHNxYU5YR0N3UW5JWGFuWERTV2hySWx3V1lKU2swTTAzOTR0cVQxdnR2TE5lRFNFWlhfbG5QX3hNVS1KQTBZckZyY25VMnRNU2hZTktBSnBkRGcxd1hGbThUWk5TVzVnMDB5MVRwSGV1OXd0NG1fUXVQR2NlS1pqR3M2dGlHWVl3SExzblJONk85bXBvenZSb2F5TlUzal9ZN0RxaXNHTlRSRTZhZ183UjZ3eGNrZEhLSS1sWG9KT2NpWS10SWlxdkJRNWN1T0RSdG9NVjY3aktMY1Z1WXAybG1HR3BIVmNWb250bjVLWVBv?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-28T17:28:09Z",
-      "likes": 89
+      "publishedAt": "2026-11-29T12:37:27Z",
+      "likes": 86
     }
   ]
 }

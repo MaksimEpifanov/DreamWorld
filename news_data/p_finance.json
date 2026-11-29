@@ -1,63 +1,63 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-11-28T19:57:20.597421Z",
+  "updatedAt": "2026-11-29T15:35:33.267078Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_finance_news_4243351889",
-      "title": "После слияния бюджетные доходы банка «Лам Донг» увеличились на 22% и, по прогнозам, превысят 35 500…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
+      "id": "p_finance_news_2053925743",
+      "title": "Сколько тратить на продукты: комфортная доля зарплаты, советы эксперта ВШЭ - Финансы Mail",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Финансы Mail.",
       "emoji": "💰",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS0RBUTZsQndxcHB6MzA0RzE0c2dqcmVRenFRV3kzMVllSWlPVmRPY2FUYTNTZnRjVS1wU1dtZE9aM2hkTm9ER29KVFR6NmVRQ0xkUndWNmpLVzBoM1lVeURWWjF4X1RxcEtCR2Y4QS1KVDhjN19TTDAweFNRaE9SN1JfY2pHQ3hJNVpMcHN2cFh6YlRUbnNDZG41VU5uSEppcjMxYlM1cVd3WGN4R243ckhn?oc=5",
+      "sourceName": "Финансы Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWGpydmRnRkNaTkJkbGpwRjZaUEQ2YzR2c0xIYjlkaTgwS0xXV2hJdzhVQmIzMnRrRm4tN1Uwb19JbVNpdHpIN1o1R0hmZTAxTU1rT2VLd0FNb1V5aUh1eGQ4bmYyWWdZYnlsenlTc2IyUmNTQXdxbWI4Q0dvNVVRV2FVYTlCMjY3VEMyRXVXVU8tZUVLYXcxRm94MFFEVE0?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-28T13:50:27Z",
-      "likes": 34
+      "publishedAt": "2026-11-29T14:50:25Z",
+      "likes": 21
     },
     {
-      "id": "p_finance_news_4109235091",
-      "title": "Сенатор от Ингушетии предложил перевести экотехнопарки на частные инвестиции - Газета \"Ингушетия\"",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Газета \"Ингушетия\".",
+      "id": "p_finance_news_3488287809",
+      "title": "Свидания и внимание к финансам. Гороскоп для всех знаков зодиака на неделю с 30 ноября по 6 декабря…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: КаспийИнфо. Новости Астрахани и региона.",
       "emoji": "💰",
-      "sourceName": "Газета \"Ингушетия\"",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaUlPQlRUN2ROb1FINDY5MDVhTnNwMXBCZG9xdUR4dmpKeThHdzViU3FMRXFDYi1wOEJIdlNYQWtIaFFEbzktOW1YQ25famFEM0tSYVRRaWRFUS01bVdjV2Zwcko0aVNyYWZjR1JyT0dobG9IblE0TERvWU5tV2FXWUdBWnJFelBxOWd3dzRQNzBXQnZZeFRDdlNLalJqVUl0ekJYdU9oUQ?oc=5",
+      "sourceName": "КаспийИнфо. Новости Астрахани и региона",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PN3Y4MmZNWGw5ZmZRMWpuODlFQVdmTVZnU29ZUEpIQldlcjhzLXFkbTZ1a29TRU5XWmU3aFd3SzBlYXNKQklORE56Z1BiWlIycF90Slpn?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-28T11:15:14Z",
-      "likes": 33
+      "publishedAt": "2026-11-29T14:02:36Z",
+      "likes": 43
     },
     {
-      "id": "p_finance_news_2775682304",
-      "title": "Бюджет-2027 переписали перед вторым чтением: какие налоги не будут повышать и куда пойдут миллиарды…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Мінфін.",
+      "id": "p_finance_news_1304951394",
+      "title": "В России предложили закрепить 13-ю зарплату: выплаты должны быть не позднее 20 декабря - IrkutskMed…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: IrkutskMedia.",
       "emoji": "💰",
-      "sourceName": "Мінфін",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yRnRneERKNmpGRjNDVGJQUXBXRGdwV2FOelVZVWlWVWwtMWQxcFQwS3FUbHFYeFh4emdLZGRzdFY3UHVyclBRbWNKdG5zS2lOOXVwamt30gFbQVVfeXFMTnlmT0JKdGVQTmdqTmNzdlR1bU5EelkxX21hUU9PTmRRdmRsVk9ZQmJfMnRPYTJIMDA1Q1pudFhJanBoLUJTMFd5NHgwbUFKd3VMTlNzelV4QzFFZw?oc=5",
+      "sourceName": "IrkutskMedia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4YTVhX0VkV3h1Ql9Qal9jWkxkM2c5NGR6TE9OZHhVa0ROYVZnSndMaXluZUpCRjloY05GREVzVUpkQmhTdF9YYVRKU3BmQQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-28T06:42:00Z",
-      "likes": 73
+      "publishedAt": "2026-11-29T14:02:35Z",
+      "likes": 91
     },
     {
-      "id": "p_finance_news_1634934242",
-      "title": "Опрос ВТБ: Больше половины россиян обращались к нейросетям за советами по личным финансам - Калуга…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Калуга 24.",
+      "id": "p_finance_news_3138876342",
+      "title": "Аналитик Абухович рассказала, чем страны дальней дуги привлекательны для белорусской экономики - Ne…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: News.by.",
       "emoji": "💰",
-      "sourceName": "Калуга 24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFQ2hFNnplT0g0MDZBZkE5TEhjcDJ3cU5VZ2gxU0ZIMzZpNVBxdndzeHR2NGRaNnlGQWlhM3hiUXRHTWhXRUtid2lWTQ?oc=5",
+      "sourceName": "News.by",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcmhra2JBSEk4VU4yR3NUODQyWlMxdkRYbVF5d2pwMmk0bF9TS191SHVSU2xmNkF5QjZDbWQybFVxdlF4b2VGNkgzdEJJejlBU1VZcWpna2xNdDNaZW5vbVo5S0M5cmdmMlJwellFMXZyc2tnYnJfRHpRNUR1SVdnQldYeG9xazZSNm14X3ozV18wWGJWT2pBdXUxY3ZQOElkSVNQZlVSRXQ5SVVvT19lY1lQNGszZlVJd2lUYTh5NzNLT3dl?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-28T06:14:57Z",
-      "likes": 38
+      "publishedAt": "2026-11-29T12:43:00Z",
+      "likes": 78
     },
     {
-      "id": "p_finance_news_2957121373",
-      "title": "Денежный гороскоп на декабрь 2026: одним — новогодние премии, а другим — удар по бюджету - 7Дней.ру",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: 7Дней.ру.",
+      "id": "p_finance_news_2968949582",
+      "title": "Ежемесячный платёж: как определить комфортную нагрузку на бюджет - АЛЛЕ Недвижимость",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: АЛЛЕ Недвижимость.",
       "emoji": "💰",
-      "sourceName": "7Дней.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLVgzZlFhVzJEOWVtNFBzRUZ5M2k2eFRmN1dQMU0wbGFud29nWDRCamNaSDVWZFZmVkVQV3J0ZmdENHZPbGFQSUtZcHF0QnVEZ1FCdlJqNXJSTjhtT0hTOVlZalpldkJSYkM0UkYyOXVKSnNCcjhzZkl0MVM2U2pNQjlCNXh0SGhpQlg4RVFkekcxN0EtQXRIMzh2UFlaUS1pcWY0MVlYRlRURTZieEJpV3NpcHp6VU0zcFFZY0NB?oc=5",
+      "sourceName": "АЛЛЕ Недвижимость",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSDZTQmtvdEFRVHZkM3V6UGdKa0RIMVBLYmFXQzhDVlRfaC1VbHhDa09uZ0hsMFFrRlY0UHJlZW42OXRFTWVqaUdNX3JBRFJfTnJyQ2NiQTBMZk9RckU5OUZ0MTJOVzJxeGZGdzBBV3h2VWJaSTBudjg4cDUtaDN1RzJndTk4OTNKVnUwRHVNYVFSdmwxbTVZamVLYTJTV2dMN0NZRThSR04zOHBPRnhEOEZFaHpVZTQtQTVWN05scHpPWVNvZmc?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-28T02:39:43Z",
-      "likes": 26
+      "publishedAt": "2026-11-29T12:04:26Z",
+      "likes": 90
     }
   ]
 }

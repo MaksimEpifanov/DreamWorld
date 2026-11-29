@@ -1,63 +1,63 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-11-28T19:57:20.597421Z",
+  "updatedAt": "2026-11-29T15:35:33.267078Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cars_news_960309091",
-      "title": "Минпромторг предложил скидку до 900 тыс. рублей на микроавтобусы для многодетных - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "id": "p_cars_news_447780425",
+      "title": "Как Changan Nevo Q05 стал в России хитом продаж без гарантии. Отзывы владельцев - Китайские автомоб…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Китайские автомобили.",
       "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUFmVHg1aTZWMUlVVGtXUnJkM004QjFnallTaHNZNWQteVVhdWJ5VnBQd0gzdHdKU1ROZW0waTA4RU1lWWtvYU9ZM3B6cWJWNzFhVEltSGxzRWlkVlA5YmFxNHl4TlJiZnZRRVhHU1NYaGZSSXZ6LUFqbGYyRnBaN2VpMkxqSFNnalkxd1Rsek8zeXdGSmJqYk51eUZuM1oyejlYOGRBMllaVjZ2cjlPdFdFZHh3YjhH0gG8AUFVX3lxTE9YQUZEYmR6ck5WTGZqWVZ0c1kwOTVrZzZUZmNYZ1h2ZURjVmFMcFZPLTNTMnBsN3pXc04tVnc5LTJVMGhzbmp1OWtCcGNGa1lYUlQxRDEyQVJwc3Vmem0tTHhIT3NvUkcxSXdLV1dSNENmdkl6TXMwUlEwa1ozMmZFMVpubEgwaVhVX2hxZXBKb1J1SnEzajVFOXBhSU5GWnVMZXh1VTJaRjhaczhnWUhQZjljbFhZdVljNXJP?oc=5",
+      "sourceName": "Китайские автомобили",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR1RJaVh4c29BSDFaTGNVSWxlTlkxLUFfS0V5cjZURVRGRTh0NVJkUlA0aTVVbmhCSUZ6ZmpOTXJVcXYxUGZnR21KT09QeTI2dlZVb1ZaQ3NDb0RXVXFJT1F2Mk93LUpjRE9BVnBlR0hMLUV4YnotQUlpUTJWQUNoa2V2d25mckhRM0pKTg?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-28T13:21:06Z",
+      "publishedAt": "2026-11-29T13:01:23Z",
+      "likes": 46
+    },
+    {
+      "id": "p_cars_news_3626686303",
+      "title": "Kia Rio II Рестайлинг, 2010 - Авто.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "emoji": "🚗",
+      "sourceName": "Авто.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UUVNBeEE2ZEI2ZmgxZmpvNEQwWUhtVnYzek9kZzcxZnRmd3pCcmp6SEltNXlNajhWOEtrSVRtWi14ZXdCMTFUOG5wUjVIU01yYXYwcms1YlRhOEFwRmxTUHpxMVlycmFDLXhz?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-11-29T11:59:12Z",
+      "likes": 6
+    },
+    {
+      "id": "p_cars_news_2462907047",
+      "title": "Volkswagen Tiguan I Рестайлинг, 2012 - Авто.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "emoji": "🚗",
+      "sourceName": "Авто.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Vd2dwSEtVOXMwMTZYWVU3cmRMc1p2V3ptRXhuUlRNT3JRa1ZNWGxNMWZIbjQyYjc3X1hPU1pZdEtFZHFUclFjWGJyM2szVVh2djZtYi1zaVRSbGQwcm9KMWZtRDJteVRsTG9jYmNYVG5tMGZiWE9fQQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-11-29T11:31:51Z",
+      "likes": 6
+    },
+    {
+      "id": "p_cars_news_1497546394",
+      "title": "Infiniti FX FX45 I (S50) Рестайлинг, 2007 - Авто.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "emoji": "🚗",
+      "sourceName": "Авто.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kdkQtVzIwWWhIYVI1NVpsU0QtdktpMkJYVjV2d29JSGs3NzdhenA4bS1hVGpGWmZmVGdzeXRHdTMtZ3RaaTBYU3k5VGJVaHZRSWZLYXlyM0tZREczVmtxWFc1VnJEemo2TzdfMmc1WXo?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-11-29T11:10:54Z",
       "likes": 18
     },
     {
-      "id": "p_cars_news_2361735277",
-      "title": "«Дром» сообщил о поставке АВТОВАЗу 2400 бракованных китайских коробок передач - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "id": "p_cars_news_1365641816",
+      "title": "Kia Rio III Рестайлинг, 2015 - Авто.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
       "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0EtNUtNTUJVS0tFSFRuYmN4YkFWTG5yZmRDTEVnVkVjelhSanJmQkJrWGlqM0xpZVpTeGlCRHlvS01tbHhzTGp0Wl9VVGd3dXhNQ3NGb3VqS1JqZ3pKOEJCeHNtYUgtWFpHbHFCM2tIVXRNOFYxUkJvN1hIZC1KbnprTWc0dXlsZWo3c1ZENjktdldUQ1BBMTFMeDNaN0NpM3FhdF8zR0p5VTFMRXlGMVNnc2nSAbgBQVVfeXFMTWJDTWpaX2QycGJJbjBWTmMtdm12UmlKVGZTRDcwNklwVXdISEhtbkZWdmZnR1BDcXZCQlN4UmVjV2YwSGw1Z1pmR1k2S1FOTXE2TDI0alVDcTR4RDRlNWJEdHNnUWdKR2ZsalpWUHVaWjg3MUlKeEY3NDRnNG9SV0tsNWZSWTg3SC1GWl8wMkdPRWlLUW5QTUdTN2R6V24xS0pNRHRxZW9kTExhLUxuenh5V0lPek9Ubw?oc=5",
+      "sourceName": "Авто.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xRFJQWkEyeVRlS2JOS1k2ZnlnQ0lHTUduZlVFdUdHTHo1UzVFNU1nVm55dXk0OE1wZDMyQ3NrVEpqZXNMaVA2TGRGc1FRQVFoQnBvcHRLU1Y5R3ppUlhjZFBqT1d0YnFuNDVz?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-28T11:42:34Z",
-      "likes": 89
-    },
-    {
-      "id": "p_cars_news_783427367",
-      "title": "Автоэксперт Мартыненко рекомендовал тормозить до входа в зимний поворот - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
-      "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSmlwOU1lVk95SWh2UDF2MmVmS3BTdlVjTEs2eTZTUlQtSllZa2pjeEFrZnh5dHNsNEZtcXhPb0lRdTZNbndraEd2a09jbFliSXpMQU96RXBLQjdkazhxZFhXNjdZYXg4MHVQR3BYM2ZJYzlyWUR2Q3EzQ0hXVWpDSC1JcFJOZzBXR25ma0NtaWVUOEV3aTZJcDhuVmhhd0oyNEotTGNXOFd0QdIBrgFBVV95cUxPWGVXSkFYQmNxd1NBel9sbzd1TEV0MFlkYkhrRjlTUG11bWVPMHpfcHZ2RVlieVZGQWlUX19qNEZDYVplZUpQWUNjMl9Qd3FqZDlIOVRzS1o2RVowbzhYZTFNSlp5WnBFazRFdGJRaGxaalVyOXZ1dTFGbUIyMlNkRWJSNnpnM2tOS0I0RlNuVHM4OEFsM29jdS12bG82RGRTTGszUXNwSnNkemR2bGc?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-11-28T11:25:05Z",
-      "likes": 9
-    },
-    {
-      "id": "p_cars_news_3945932792",
-      "title": "Льготное автокредитование в России возобновят с 1 декабря за счёт бюджета 2027 года - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
-      "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOUR2R2tUMkk1VnJkREs0VTBUN29CaFNwVi1ZUnZZdzN5cUdwNmdjblo0elU5azdxbEh4RnZTem16aEVUVXl6R3dXRUFlSkhMczNUR29LOEFZa0xOcWZrU2tsTnRRcmpiaG81cDFvRVpuVmhhZHI1VDBXYkg5OXoyM1V0UmpvcmU0Q2RMRWIza1VCdExZbTB0TVd1VTk4aVRUNHlJYjNVcGl3SFc4bmVEZW54YWI2dmJveng0MmltZWLSAcQBQVVfeXFMT2xNajdON1ZGb3kxWS1qV0VnYUYyamZSY210djg0cXZZMmh3MG5iMUpKUG1URkFqNm02VC1fSUJFZjJRYTB4RWxiSmU5TTkzNjJMM1JZWWZZcVp6c0FzMU4zWDNEOU5GaFZ6bmQ0ZjFBUXBwU3BiajhodlpaTXhLMTRpRWx0ZUZZa012Ylotc2dSYXYxaC1LNV9Hc3plZjBwT01VaVFHNXp1cnpQbTFaT0ZabzFpMVBvbjVFMzJDNEVmcnZlSw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-11-28T10:46:23Z",
-      "likes": 30
-    },
-    {
-      "id": "p_cars_news_3247536606",
-      "title": "Belgee допустила прекращение производства кроссовера X70 в начале 2027 года - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
-      "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ0F3Mm5OaTRzOHdWVDBNQXRfUFQwN01wUTZydE1CRzIwMG81ak5INC1ZUTlQUHhCM05FX0EydUdVNnNNaFpWdWcwalV3UUlyUGJLSUtoS0tXNlB3ZElpaFNLOUE1cG5VZ1hOOV9ud1BMTHhBOGZXbTBuOG94MGhZcndrZDBSazJNUnItVGp2bXV0VVByQVZmbVREbWdYMUFjWTMyT05BXzJrZmY0c1RNNVdMWmrSAbgBQVVfeXFMTTdCZXl1cms5LWdkcjVpOEg5eUJnQjJ0N250STVKMnJLYzRNZFZkYU1WREN4M2t3OVFTWXVWRGliN3lZMS10WEJiY3VaZnk0RFAxeS03S0dVdFlWQkM2dUcxM2NrS0JWazA0TW02SUFGNjh4OThBV1JlaHd0d1dPY20xSkYtZWdtVjhlbGFzenRUVEdBbmc0Ul82MmIzZjRabzVWT1U1Y0tDd1RBSHpjTF9KMzN3TkR6cQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-11-28T10:17:03Z",
-      "likes": 52
+      "publishedAt": "2026-11-29T10:39:05Z",
+      "likes": 3
     }
   ]
 }

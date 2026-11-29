@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-11-28T19:57:20.597421Z",
+  "updatedAt": "2026-11-29T15:35:33.267078Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_3396963832",
-      "title": "Нападающий «Нефтехимика» Николишин оценил перспективы команды в текущем сезоне КХЛ - www.championat…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: www.championat.ru.",
+      "id": "p_sports_news_1843050742",
+      "title": "«Буз Адамлар» разгромил «Юкселиш» со счетом 27:5 в матче Суперлиги - Рейтинг Букмекеров",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
       "emoji": "⚽",
-      "sourceName": "www.championat.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ1dWQ1JMQWpOM3EwUXE4S1ZaZFBhUkpHQzVMbFA4bDJiRlo1YnJnVFlJa0VQZnFmeXdVZFJVcDRXRi1PRTluTUZXNkR4RDhOWW1mSHNWd0FQRG5TUkl1dVRVb2VPUlliU0VMVkxtT01Cb0Rhd2JkeGNIVlYwMkU0ek5JRFRPZHRVR0Jmc0xMUEYyYnJrc2RoYVFVek9ZMWh3QzB4RjZkaWRfaXRFazBfTTktNm9iZ00wNWlGQkh2Vy1HdVlNTFVEVHo3Qk1teHUwZ0Vr?oc=5",
+      "sourceName": "Рейтинг Букмекеров",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObzRjektFeElRbHN0YkFnWVVUZmhheGt6RHowNUJzTWZhZ2JrR1FjMjljamhBMlhjUXo3WnpZVVBwSi05U1A0Q1hIVGNTR1VWOHlTSmJMbUJKZWZQaTJ4Y1JvSXJDVW42czM3TU9ISnM2TGRFR282bURGYkNtMjQ3eGV2VlN0b0tVSEtFcno3STd6Sy1mTDc2aTRyUXVCTXJVYUln?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-11-28T19:43:09Z",
-      "likes": 76
+      "publishedAt": "2026-11-29T14:59:55Z",
+      "likes": 77
     },
     {
-      "id": "p_sports_news_1243152859",
-      "title": "«Авангард» выиграл седьмой матч подряд, а вот провалу «Шанхая» нет конца. Итоги дня в КХЛ - https:/…",
+      "id": "p_sports_news_1043339244",
+      "title": "Кожевников: Овечкина прорвёт, и он побьёт рекорд Гретцки - Советский спорт",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Советский спорт.",
+      "emoji": "⚽",
+      "sourceName": "Советский спорт",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTlJsbEludjhLajR4b3o3d0dLaGNvb3VfMU1SeE54S013LVlGX2l0UzJvcmw3RlRkXzVyX3JTUnRDVnEtSTVJUzIyTjB4RjNVNS1zYmZub2tWSndmaG14eG1VRDV4N2ppcnZyc3hOV3NwSXFUR0w5SGxJT0lhOU01NTAtRDhEcE1wd2dRVnZPdFk4ZGpLSHFyS1RR?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-11-29T14:40:00Z",
+      "likes": 52
+    },
+    {
+      "id": "p_sports_news_3010191306",
+      "title": "«Нас никто не уважает, мы изгои». Бывший защитник КХЛ предложил России выйти из ИИХФ - https://www.…",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
       "emoji": "⚽",
       "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOOXJDckJwNi1Jc0tVcmxmU3ZXb3lKMjFlRnBVOTU2WUJtZ3VVbk1JSWZsZmR3djdvdS1OVEwwTGlMM09iM1g3TmpKMWxoMHBCWEFxaXVWVVBDM0JiVjM4Q3JhaDJEdWktemdmZHozVnU1Wnc4Y29uM0RaSjhFWTlNWTF4N0lUaEpYMk5pN052ZUZ1VDBseE1oM3Q4b0VFYTc1VlU3bEFNeDNud215Q2JTYThyTFotWnljajBfTmc0bERXX2tmMWM3R2taaFdhZ2RNSFhpSk9EdHFBeXZtMHdwVzVrTEFYMEZBMklOS2pESlhXbHM?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPc3BmNm1vWDI4M203RDdjOFVubk1kU3p4Vnc2a1Q4Q2prbnl1NnFDN2I2c0U2cDZpMld4akxaMXh6dHQxX1hDRnVmdU9tTzI5cTNtaEVUSDlBdklURTFnUXdzZ2Rvd0tMQTFPOVRsSUdvbzliR05MVUZaMEs0d05DVnFHUngwZ090cV9ZRnpUa2Nab3NmYnNnd1RKWFhidUZ6N1REM25tVGROeEpqVkV0RlhmUkVFVzNOQkMtbDFBc2tXdjZ2ZGFzQXA1VHJGWF9OYmc?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-11-28T19:00:05Z",
-      "likes": 5
+      "publishedAt": "2026-11-29T14:10:32Z",
+      "likes": 45
     },
     {
-      "id": "p_sports_news_915464955",
-      "title": "Мичков осторожно высказался о решении тренера \"Филадельфии\" отстранить его от матча НХЛ - Sport.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport.ru.",
+      "id": "p_sports_news_303764331",
+      "title": "«Нефтехимик» обыграл «Барыс» в матче КХЛ благодаря камбэку с 0:2 - Рейтинг Букмекеров",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
       "emoji": "⚽",
-      "sourceName": "Sport.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNFc5TGVtWlNtWEJEc0lvZy1aRzFQYndmRzJOZVF5V0g4M0dVTXc1VTlYRlRMNllET2pyclNrWUJ4YlpZMTFzVHk5MUxsVTlCRVdrRTFwVGZZckoySGNkN3J2QkVUd0xVMXZmY2lId0tDV0xZNzgtUnBXZG1ySlRDRmlGUVV0V0F0Q0FXM3RzSHVwVEtvU25vdXFZU0tZQjBGSlNzMlBVOFlmZTNiUUlRNENiWVlVQUluSGFRcw?oc=5",
+      "sourceName": "Рейтинг Букмекеров",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMjBrbzg2WjBjSU9RSENSYkRYR2JzTF9fejVpNnF3OHNzaGpoTWpvemhQRENsd1UtOE9FWjAzT0ZxdlJKc3RyN0xhSUxhVVlEUUpSVEd1NXVtYTJobnA0c0tmZ1pkcmlJcV8yUG5VaV9RX0tVSjQ0ZmtrYUVsXzdlWlRkRjc4RHVIcndEMkFVWkRwZHdaMTZ1RVVGNlJXdw?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-11-28T18:59:37Z",
-      "likes": 92
+      "publishedAt": "2026-11-29T13:40:12Z",
+      "likes": 27
     },
     {
-      "id": "p_sports_news_2291341096",
-      "title": "CAS опубликовал мотивировочную часть по спору ФХР и IIHF и допуску российских хоккеистов на междуна…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sportbox.",
+      "id": "p_sports_news_168575368",
+      "title": "СКА обыграл «Салават Юлаев» в матче регулярного чемпионата КХЛ благодаря дублю Короткого - Рейтинг…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
       "emoji": "⚽",
-      "sourceName": "Sportbox",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQdzRZT3VySk1HeFNPaVV1Y2M4bzAwdDhPWDJKeGkyS1dFcG9scXFhdk1wRjZzaUJPdUZUdDhqRFlGMG1pdm94eFdhT090bXh2cUVfd0ktM3c4TEktR0RrZXdxcjQ1aWJEZHk3SWdoWFBoXzB5aXREckZqUkdROUVWeGhQYTJzc1VxN2xMOE8yWEJFcUI1bmdVOGprWGpXYWlWTlpRel9WbE9EUW02MDdJcFBlbzRRamZFWEZRZEFPNmpxTjNUYXFCMUYtWGVpS3NTX2JKTFhFVUVVOFJfTUg4bEdaV05XYzlJZUpaX3N2anZQZ3dic0h5d294UzI5cGRzRkwwUVdXU0cwMGlCRC0wY0l6bGpmQQ?oc=5",
+      "sourceName": "Рейтинг Букмекеров",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcnBscGxwSmtlV05qd21JdGZYYXlZdjR2NUhwQjRqelg4aVFRMkdYNUkxRVpXOGVsb0RQTE1OVDFxTEwtaTg4UXZTNURqcjRLLW91RWV6Y1RCSDVGYmRYTjlqN1dFM2FOZHYyWHpjVjZRbHdYbUtHRU5jU0NMS3VzcHVQd044UFZjOUFZVWZuMmtfQ2t4RlE1ODVQU1UzTzllWi14cVR0Rkx6NzF3cVB5TEJrbDN2RGhteDZLT2ZEa24tY0RjU2c?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-11-28T18:50:20Z",
-      "likes": 87
-    },
-    {
-      "id": "p_sports_news_4135872542",
-      "title": "«Худший одноклубник в лиге»: в НХЛ жестко высказались про российского хоккеиста - Газета",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Газета.",
-      "emoji": "⚽",
-      "sourceName": "Газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HMUNsamxEVjVTVnhQVmRwdlNTRlJOSWZENkdSdWlsT0w2R2JlU1NFVl9iWUtFRldUT19HZzZxa0l0alpCZmtOejhCWjBZaWJPNmZVbzJ0UVhMT0Z5N0l3SmM1WTFIdjJpcjU0S1JR0gFzQVVfeXFMTjFLME5rUzFibDItdDlEQXRNZk9Ua1E1N05FWHhnZWpYbjdKWW5ibkx3NHdTYTBDS0F1akdZQXZ6N0N3V0JQbEMxOEtqUnhuOEtKS2lyQ2NUNkd5bXowbkJUMS1mSW1jV2x1QXNWeE1GZlc4RQ?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-11-28T18:45:13Z",
-      "likes": 20
+      "publishedAt": "2026-11-29T13:25:06Z",
+      "likes": 59
     }
   ]
 }

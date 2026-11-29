@@ -1,63 +1,63 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-11-28T19:57:20.597421Z",
+  "updatedAt": "2026-11-29T15:35:33.267078Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gardening_news_871351020",
-      "title": "Выдерживает тень, фитофтору и даёт по ведру с куста: стоящий томат для посадки в 2027 году - Правда…",
+      "id": "p_gardening_news_2989427297",
+      "title": "Не зависит от пчёл и отлично плодоносит в теплице: надёжный гибрид огурцов на новый сезон - Правда.…",
       "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Правда.Ру.",
       "emoji": "🌱",
       "sourceName": "Правда.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdWptQWs2Ql85VGNJaGJhYW1Ta1pzQUd5SzkxRzcwLXhWa012dFRKOGExUGtuR1g0a29mcHlJVUZmZzY1TGRPYmZNcjJTSW9NTnRoam5oeU9QTUFPaDZfUWhFVUFGMDhWTWIycTVuZmZiZEJKc1ZuM3RST09EU2pMOQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VRURKTVBHbTRvdC1rbWlfdEc2VGFiZDNhSTV4TU5sQWdDNXMwa2lzTDBQT0lCSW5QZGFXV2p5UUY5cTRYU1E5T0dWcFVkUkV6SEZ2YVR2dDhjdVdUSlBoVGJYdUZKRFdzbmlpRlJ4anhidWVtcGFQUzdsRQ?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-28T15:12:00Z",
-      "likes": 44
+      "publishedAt": "2026-11-29T15:23:00Z",
+      "likes": 32
     },
     {
-      "id": "p_gardening_news_3447245957",
-      "title": "Осенью летит в мусор, весной пригодится на грядках: опавшая листва помогает повысить плодородие - N…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: NewsInfo.Ru.",
+      "id": "p_gardening_news_3712434009",
+      "title": "Весенняя обработка сада без лишних затрат: мой график работ и главные ошибки, которые губят весь ур…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: ProGorodNN.",
       "emoji": "🌱",
-      "sourceName": "NewsInfo.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9VQ3VLOU9pSzJieUNFbm8tb1pmUkxoZmdHXzZrN2h1T05CSTBGVW9FdmRPYkRFV1hVdnlqRG9RbmZNenk4MDJIazJtbzhmSndjTmMxbVVDbWtwb0hpMTZpYjJUbVJIOVlVN1FUdE1JUdIBdEFVX3lxTE5JYUwyOUhpcHBFcFYyenBwQ2NuNnR5MlNjRUlaZUpLaWdFbjdzZUs2SUZXZlN6MnhTTVM5NjdObDBPRVdxUW00NFltci00WnVHWFlNUTVpYUNfbWp3WnBGZnF5LVFOQTZZdkZ1YVBPd0t6LU9p?oc=5",
+      "sourceName": "ProGorodNN",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE40cERUcGpTaWtBdThCR3d0andfWmJlc0Z4TktFNVVFcDdKWEZlX1lUMnEwQW1wLXBkUG1Cb2pYYmZOZUF0ZUxCNw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-28T14:40:22Z",
-      "likes": 91
+      "publishedAt": "2026-11-29T13:10:05Z",
+      "likes": 83
     },
     {
-      "id": "p_gardening_news_575127137",
-      "title": "Закапываю бутылки в грядки и проблем не знаю: этот лайфхак увеличит урожай на 40 % — секрет белорус…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Про Город Ярославль.",
+      "id": "p_gardening_news_1427732964",
+      "title": "Пенсионерам разрешили продавать урожай без ФЛП: какие суммы не будут облагаться налогом - OBOZ.UA",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: OBOZ.UA.",
       "emoji": "🌱",
-      "sourceName": "Про Город Ярославль",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBVMzhjaDM1Q3dHQ3dXZXA0QzJmWWxaakNBS3VWNW92UEFiX1RENmpiSTdnRFhiZTBObERTWGdCNXNrVjdvZWNzcg?oc=5",
+      "sourceName": "OBOZ.UA",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdDYzSXgyVU45b1V0aEN3Mk9RU3JMOXJQRTh6ak9hbWVGSmdnUVhfVnluNDlxNUVFSjhzWHBtOV9KWEkxLWRiZTQ2dVRuVVRUOGwtVXg0YTF3WGMxWUdWU2tKa3BHUzZhSk8wZk9yM19vVDBkd01NUGQ3Tk95djhmWlhIcE1WbkltcEdQeHZoR1VrWWFyZGsxeHBZYzFBSy13ZkFMNTFJVGxFLXhJX0NCaTdlNEtBbWRJNXJrSElzalh1SUNJWFZHR3V1blRIcXBmcGQ4amNWRkFSLXNOd1BTODFmWVVaLUxxTksxZVY3SVRnY1Jp0gH4AUFVX3lxTFBxWmZ4Uk9FUW9kNE5BVTljXzFvcWYwcmNqLTA3TEhRc3pvdElOajdOc01CUjRRcmZUbV93OVlZMmx2b2hqQ0lYcHdWODhLYnRiNkpWVWgyMWEtS1pvWm1kNjVZZ01hbEYzUzkxNmQ0djRfa0pjYWlFa3BMQzRDSjA2aWFsMGp5RW5tbFhSdnF2cVdLWmp3RlJ5Y2lrcW1vaktVSjljZzdCWW10cDlsTldxVE9wWEYwS3FzWTFYMnMzQXRuMVhiamFhU1dVZmRsMml1bzU5a1Z6NWNuaDNoTGRVa24xRDZTeVdkeTlWb3BrMlY5SUFrY1ZC?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-28T10:05:49Z",
-      "likes": 43
+      "publishedAt": "2026-11-29T12:07:00Z",
+      "likes": 37
     },
     {
-      "id": "p_gardening_news_1478046740",
-      "title": "С 20 по 25 октября чесноку — обязательно: рассыпаю 50 г на метр грядки — летом головки крупные, хот…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Usolie.Info.",
+      "id": "p_gardening_news_189199336",
+      "title": "Эти 6 сортов клубники стоит посадить на даче в 2027 году: крупные сладкие ягоды и урожай, который п…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Peterburg2.ru.",
       "emoji": "🌱",
-      "sourceName": "Usolie.Info",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1XSW9ZdWlUOFYyemN3X0docDA5emZ3UV90bWRNa0F5REo0S1p2MFZueHk4Y28zMDNWV2JqdzBWQV8zZzhxaUE?oc=5",
+      "sourceName": "Peterburg2.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeGdza1Qwd0RLRUpWN0lZV3M1OWVUUFc3RWN4NTd4OEplUFVJUlVXZ1M2ZTJEZGN4VVg3cThkNkZ6R2pkaXZkcHY3RUl5TkNya3pLV0w4TkY4RmhUaEFxQ0E1dW9VR0NrUmx2a25USXpwZG16STlrbW04TjZiVXZTdUE4aEZwZExtbDRZWHJsOWhiY2pGaE1NdXlCbmMyYllhT0Q3ckV30gGmAUFVX3lxTE94Z3NrVDB3REtFSlY3SVlXczU5ZVRQVzdFY3g1N3g4SmVQVUlSVVdnUzZlMkRkY3hVWDdxOGQ2RnpHamRpdmRwdjdFSXlOQ3JrektXTDhORjhGaFRoQXFDQTV1b1VHQ2tSbHZrblRJenBkbXpJOWttbThONmJVdlN1QThoRnBkTG1sNFlYcmw5aGJjakZoTU11eUJuYzJiWWFPRDdyRXc?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-28T10:03:34Z",
-      "likes": 56
+      "publishedAt": "2026-11-29T07:21:00Z",
+      "likes": 36
     },
     {
-      "id": "p_gardening_news_1345004649",
-      "title": "Эти 11 томатов прут как на дрожжах: урожай собирают вёдрами, а капризная погода им нипочём - Правда…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Правда.Ру.",
+      "id": "p_gardening_news_1996123272",
+      "title": "Высокие технологии помогают садоводам Дон Дуонга ускорить сбор урожая к празднику Тет. - Vietnam.vn",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Vietnam.vn.",
       "emoji": "🌱",
-      "sourceName": "Правда.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaUctekJidmFuRGd3R3RGOTd2MXRhZDREbk1PWlF1V1hvSEZQNFltbkRESmpxcGU0SFliVEI4X3ltSzJjQ21TUk9XeTlaZHlnNXZIdHRjYW15SXBycWZneVh6bDFuZjA4ZEVpM08zVDlfZU9aakJMNFk4NnFIeXExODU2aDdxUQ?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSElrQU1QTTNxMk1PN2tMSTFRSmc3OGk1MWNteEtMZ2xObUY0R3FHc3pqTFBOM2Nub1RJc20wSk16SXBVV3lLSHhybUl2TlhPUFhYamhUSlctSVdlSkhJZEVSQXIwb2pUVVJtS19aazNZNlJ4NU9zZ3BHV2JKWmNlcUVpZFR6bThxSmdN?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-28T09:17:00Z",
-      "likes": 27
+      "publishedAt": "2026-11-29T04:40:40Z",
+      "likes": 92
     }
   ]
 }

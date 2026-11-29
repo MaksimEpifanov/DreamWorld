@@ -1,9 +1,20 @@
 {
   "planetId": "p_other",
-  "updatedAt": "2026-11-28T19:57:20.597421Z",
-  "source": "bing-rss",
+  "updatedAt": "2026-11-29T15:35:33.267078Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_other_news_3996954925",
+      "title": "Соискатели указывают в своих резюме необычные хобби, чтобы доказать, что они не используют ИИ. - Vi…",
+      "summary": "Необычные увлечения и темы вне списка. Источник: Vietnam.vn.",
+      "emoji": "✨",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeTZwM2RrUEdDUTEtc3dSMjhUcW5hbG8zVmNOaWtZclZwaWxMaDR0cnBHUko2NE9CNmVOTnBlQm1maWFzMVF0cVhvTzdQUUF0RUpHYmxuX21zQ2ZuTTRVelZsVGpVdmFxS1o0MU9RNmdmamlQMlZaOUMxeDRzVXpBcWFIbXRuVHB0YW91M1ZWOUkxR3hDNGI2UUhBWjEyUzBkSEE?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-11-29T12:24:30Z",
+      "likes": 82
+    },
     {
       "id": "p_other_news_1240198456",
       "title": "«Хобби — это социальный лифт»: почему бизнес выбирает падел и триатлон",
@@ -47,17 +58,6 @@
       "tag": "Игры",
       "publishedAt": "2024-10-11T09:30:00Z",
       "likes": 57
-    },
-    {
-      "id": "p_other_news_2224831412",
-      "title": "Необычные увлечения: хоббихорсинг и квадробинг набирают популярность в Хабаровском крае",
-      "summary": "Необычные увлечения и темы вне списка. Источник: KP in Khabarovsk.",
-      "emoji": "✨",
-      "sourceName": "KP in Khabarovsk",
-      "sourceUrl": "https://www.hab.kp.ru/online/news/6011252/",
-      "tag": "Игры",
-      "publishedAt": "2024-09-25T17:01:00Z",
-      "likes": 39
     }
   ]
 }

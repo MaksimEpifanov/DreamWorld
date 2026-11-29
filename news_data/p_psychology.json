@@ -1,9 +1,53 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-11-28T19:57:20.597421Z",
+  "updatedAt": "2026-11-29T15:35:33.267078Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_psychology_news_3252746615",
+      "title": "Цвет настроения леопардовый: психолог рассказала, что стоит за любовью к анималистичным принтам в о…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Магнитогорский рабочий.",
+      "emoji": "🧠",
+      "sourceName": "Магнитогорский рабочий",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTFlWeGlQSUFiSHJqOWE1cHBpS00xbDA0bGF3RTBGTDVFSWd5dDFTQ1g1R0x6OGljZEpaTkNWbGlNdnYtYjV6a1A5Wl9uN1VSVU1CQVhUbWtRQWE3V0hVNHpfSVZEVWl3cmUtYnVIdEcxNXE4bUY2WXd2c2M3em9JcXpxM0NvMzJzYS1JWU9KcTRwYmZvN2xtcmlVdmVubEhQSHVuTlczajBRREQ0RVZVd0N0LWlPaHdBWmdKNHZtMmhiSlRtcXdBckQ2bTlWRE16SnQ1MEtn?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-11-29T14:18:13Z",
+      "likes": 25
+    },
+    {
+      "id": "p_psychology_news_1223391227",
+      "title": "Какой способ выражения благодарности укрепляет отношения лучше всего - Наука Mail",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Наука Mail.",
+      "emoji": "🧠",
+      "sourceName": "Наука Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdGZXaUFEVnZSS1NtdGcxMzA5WDZ1bHA4TWxaM2lxLWtqbDlZVHptZEU2ZmpqampPTFB0UGZ0LThOdkg0R08zbE9iMFlpck01bXRTeDFVdFhLYXg2TW5RdTAzWDZsbWFMeHBMaWlKMUFDTVpCVFNtcW85dTE4dVpMYlFZX1p0NlgyWVZvdlotRnpGeDAxUEE0NkZwZWwxQQ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-11-29T11:21:05Z",
+      "likes": 89
+    },
+    {
+      "id": "p_psychology_news_390101971",
+      "title": "Психолог раскрыла связь между поведением мужа и послеродовой депрессией у женщины - Дети Mail",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Дети Mail.",
+      "emoji": "🧠",
+      "sourceName": "Дети Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLXUwYXVodUczS0p6NFZiM1BrajRCN2JtR2ZiMm5VOUFNb09VSjl3VnB1ODlNSFVpRXV0TkIyVWF1Z2JXbXVxeFRUcTcwVmJOMHpucnFrNER4Z21od1NiVUVDYVo2WGZ6TjZvMTVsQ2NCMHhlVDVGcXNFdGFmNUdXZzMwb2txcE9p?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-11-29T08:00:00Z",
+      "likes": 22
+    },
+    {
+      "id": "p_psychology_news_1114743698",
+      "title": "Как токсичные отношения влияют на ваше здоровье: помимо психического здоровья, они также могут оказ…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Mixnews.",
+      "emoji": "🧠",
+      "sourceName": "Mixnews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORF9hREUxRzVpX2stZG5kR1EtZ0hJOW9vbk0zX19QZ1c2N2hpcF8tTlZieGlDQmZWV01iOEF2c2RaSmRpcXVpQUJLcVRJVWQ5YmlXcTJoR09xdFZJWXVDYWZxcDhWd2ltbHpmeDEybnl6MzRJUll4Zm5zNGViU2JneU50Y2NfeDh2YXUwSWx1cTdZbFMyUzJwYWZ6dlg3V1VIMXkxT2o5ZlhjWW05ak1vVndtMVFkVWV1YTVDR2dYX3B5bTVIOWsteXVOSHFwTVRxb2tOSFhJUjNodllEcUw4NkR5RVFMZF9TZEp1V2FuajdzU1BjV2V5Z2dxZ3dCTmE3Zm9r?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-11-29T07:59:26Z",
+      "likes": 81
+    },
     {
       "id": "p_psychology_news_1630601454",
       "title": "Привычки людей, которые отталкивают окружающих, назвали психологи - Cursorinfo",
@@ -14,50 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-11-28T18:30:26Z",
       "likes": 83
-    },
-    {
-      "id": "p_psychology_news_1983478650",
-      "title": "Психологи объяснили, почему люди старше 70 лет любят беседовать с незнакомыми людьми - socportal.in…",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: socportal.info.",
-      "emoji": "🧠",
-      "sourceName": "socportal.info",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUTdFcGhXUnRnUElWQWp1dEwxT0RNaHJOVnhRS19ndU1xXzhwcUY3d1RZMUkyTUVIMFhFS1FWSGlnd2w0UU95UFk4MGs2bmFjbFN3bjh2MHQwek9nTnlQYm9yNkUxamxTa3pkV04zUld3S2kwWUxlYjBhb3JPTlNQUWF4UnRuMnhENGhVV0Y3d2hDdGJWUUxhNnpBcmNrMms1UHNGMjZYRzV6VkRDRVJPQUduTUxSREhpanhaMlBVV2R0UkMwcDJYTDl4cXBId9IBzgFBVV95cUxQUTdFcGhXUnRnUElWQWp1dEwxT0RNaHJOVnhRS19ndU1xXzhwcUY3d1RZMUkyTUVIMFhFS1FWSGlnd2w0UU95UFk4MGs2bmFjbFN3bjh2MHQwek9nTnlQYm9yNkUxamxTa3pkV04zUld3S2kwWUxlYjBhb3JPTlNQUWF4UnRuMnhENGhVV0Y3d2hDdGJWUUxhNnpBcmNrMms1UHNGMjZYRzV6VkRDRVJPQUduTUxSREhpanhaMlBVV2R0UkMwcDJYTDl4cXBIdw?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-11-28T15:00:00Z",
-      "likes": 88
-    },
-    {
-      "id": "p_psychology_news_1836034366",
-      "title": "«Я тебя ненавижу»: психолог объяснил, как реагировать на резкие слова ребенка - Дети Mail",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Дети Mail.",
-      "emoji": "🧠",
-      "sourceName": "Дети Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpMmFxMXM1NmpjQjFtVkRUNUNDcThTczdlSl9KNVdOY2lBT0JXTkpObE1fMjdkVnpOcTdvSzR3ZENZQlpDUHRsaDItS2I0dXZPZlprOUxMRTNHMUZIdzlaTTZfYUlqRV9vZUFtT0l2RWdJbG5HQ1hlOVRRbmJhZEk?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-11-28T08:00:00Z",
-      "likes": 66
-    },
-    {
-      "id": "p_psychology_news_2875646266",
-      "title": "Люди и отношения | Точка тишины - Дзен",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Дзен.",
-      "emoji": "🧠",
-      "sourceName": "Дзен",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NbTVPbksybDh5VXlnUmhBRGRNY3NwdS1iMkduQVF2ZmYzSnlKNUJ5Y1ZqVENfSkFHNmNzemVhd2plVU1nSFJWa2x1bjd5LUFqa0laYjlmM3FIb1hpRTFkUUdHblI4Ty14OEE?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-11-28T07:07:12Z",
-      "likes": 46
-    },
-    {
-      "id": "p_psychology_news_2491070743",
-      "title": "Психолог объяснила, возможны ли отношения молодых мужчин и зрелых женщин | ОТВ - Новости - obltv.ru",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: obltv.ru.",
-      "emoji": "🧠",
-      "sourceName": "obltv.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNajJiWld4a3FOY3VsVWJJdjBEdFRFdlpEcDdnQzNZdkVCeHVwNU1TaUh3ZlNvNXZrNUdyNjNxaFBTU0k5QTk2bHlNNzJTZ2dvUkpJWUJ2SjBJeEZiRzFzc1Rrc2VsbW15OE5tZlIyRExBVDFDT2ZtMnEzSEpZd1lZa0FjTjRrYzlOaGZOckFZQkQ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-11-28T06:00:00Z",
-      "likes": 20
     }
   ]
 }

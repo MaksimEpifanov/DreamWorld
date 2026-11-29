@@ -1,63 +1,63 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-11-28T19:57:20.597421Z",
+  "updatedAt": "2026-11-29T15:35:33.267078Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_food_news_1369760396",
-      "title": "Устала от майонезных салатов: на Новый год делаю «Амурский» с красной рыбой – гости думают, что из…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Узнай Всё.",
+      "id": "p_food_news_3030380852",
+      "title": "Простые рецепты, настоящие эмоции: «Народный повар» возвращается с новым сезоном - ОНТ",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: ОНТ.",
       "emoji": "🍜",
-      "sourceName": "Узнай Всё",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYnVWdW1pN3NONm5HX2hWX2NVTTVJMmktV1J0c2k0dEtvMUdILWNpWll4anFKVVVmc1dXbGZKbnpjMmRWeG5SXzdHdWp2ZU1XMktzdnpLeEZ3VEpfQUZiQlByMkstd2xac0JabFpidW1NQmRxaWJ5RGhqamxuRmd2WU8tVDVIUQ?oc=5",
+      "sourceName": "ОНТ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTzBpeS1rWVhXWV9QQ0lTR2ZfeXNfLW5Mcl9aQTBfdGQyZVJDU0hQT2ZXTi05eHNKTl9WWW4wSGRfMWxaTkRrUk9TWDRWSUdfRlRwOVlsXzZuMklNTGhMcF9TMWhNSUY1R19TeE5NMThkaXRHcGdiYmdXNzRXREM3MnNMeXVCdXpUZ1oyYk5SeWFBenRmZXg1VTNpbGd6ZWR3Q255REE4SUVQZ0pzUEQ4UlJtNkZ2eFVtS2xtLWVuTDJIQWJoNG9YMkIwbw?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-11-28T18:30:00Z",
+      "publishedAt": "2026-11-29T12:42:35Z",
+      "likes": 59
+    },
+    {
+      "id": "p_food_news_3448764854",
+      "title": "Деруны снова в моде: три кулинарных тренда, которые удивят мир в 2027 году (рецепты) - KP.UA",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: KP.UA.",
+      "emoji": "🍜",
+      "sourceName": "KP.UA",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa3dtWmlDSlgyS2hfWFRUWEZ4UDZxalZqcEZoZFFDSUQwYXpYRUZsYkVtMHQ3V2hkWDFwOHBUd2NWRzJpREEzZVVLYjVmUVloZWJRNnA0YUlFNVF6OXhpVHFLOVJMb0NjbzN0dUsxTThPLWpXTXAyd0h0UTdqWUdGZmRTS3AzWU84N3hSVjJuX2g0SVBPcmdHRHA4LVJHX0kyTXFHZFVTcGFXNlNVeURB0gGuAUFVX3lxTE85aWViWlpLdGJWY1RIUEZSeGswZmctR0hpTW53aDFQSnlBZUp1SFR4NWJKUTBOR0I4YVpSemRDLXprczFDS3Z6ZEpHWGZrRzJuUTdMcTZvWXgtSVY1TjhRT3RHQTAyLU0zQ3pLSHYydnVka1h3dUdLWG5qbW43UlBHaHREeVQ3SEtZd3V5X2d0Q0FUYUhlM2VyblMxVVpWSENOaFpWc2V6SUZSaU5udw?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-11-29T11:00:26Z",
+      "likes": 6
+    },
+    {
+      "id": "p_food_news_3855629615",
+      "title": "\"Народный повар\". Простые рецепты на любой вкус // Кулинарное шоу на ОНТ. Сезон №7/ 29.11.2026 - ОНТ",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: ОНТ.",
+      "emoji": "🍜",
+      "sourceName": "ОНТ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VRzBFQWVIS0diSWMwM1pSejhZR1YwNGFDOFdncHdueWloRTZqVGw5QXk2d3VpRmhJMGFNdnVCeE5YUEJPYkFLV25sSUlSaUZtdlgxa2FDUURnTmJy?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-11-29T08:10:04Z",
       "likes": 62
     },
     {
-      "id": "p_food_news_4073371428",
-      "title": "Школьники из Лувеньги расшифровали старинные рецепты и создали меню для современного ресторана - ИА…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: ИА Nord-News.",
+      "id": "p_food_news_2753252969",
+      "title": "Гастрономический праздник 29 ноября 2026 года — День рисового пирога: четыре рецепта - Ukr.net",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Ukr.net.",
       "emoji": "🍜",
-      "sourceName": "ИА Nord-News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHY3hiMTV5SjFuLWdseDVaNk1hOXZJWXdqc2hmSjcxRUhZUkVvSHY1OEJrUUVkMWE1TVNQYUVmRDAyUnQ2WnF0ZXV3cDFmT21KQXZzeFNZU09VWkRFeFR4aA?oc=5",
+      "sourceName": "Ukr.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLOVN0MHlWZ01xenp0RlFVRzRIdEI5U0lRcGdDOU5RWlFyOEtCNjMyc3c4bzJ3TXlBaTVBVGNXUFRGWkNFRjAxYWpwaUVzX1UtOEc1dXFPZ2RRcS1NRktRcWI0NFA3dw?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-11-28T14:39:00Z",
-      "likes": 36
+      "publishedAt": "2026-11-29T08:05:58Z",
+      "likes": 87
     },
     {
-      "id": "p_food_news_2470224855",
-      "title": "В Медыни выбрали лучшие зимние блюда на фестивале русской кухни - Знамя Калуга",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Знамя Калуга.",
+      "id": "p_food_news_2163281846",
+      "title": "Привычный картофель по-новому: Чаба Бакош поделился рецептом сытного блюда с беконом и сыром (ВИДЕО…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Телеканал Дім.",
       "emoji": "🍜",
-      "sourceName": "Знамя Калуга",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUFlyMXlMb25Md211X0Y1cXhNS3FSTGVma2JlZzJLcUFtN3lDcFgwS2RWR3pCZHdSaXgtSkEwTF9QM2V3b3d5QURlZVpHM05kMzF2VUVjN0x5TkhNTnJJNGQ3bEM0Q0p2ZGV3dU1JU2lNZ2NaTjRfWWg2TzdVRW1ZOFJMQnZwXzBTOHNReDJzeU5MNkd0UlhhUlRPd0hVdU1xRVE?oc=5",
+      "sourceName": "Телеканал Дім",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMThaTW1DSjlnN3E5MEpQeVBiZHQ1OHdkUHNfa1I4M1VUU3N1dmVVZnpEWkxTaTM1bUVmcm03TkxLdFIzLXRheFBKUmdqMDNPOFU3OEZCNjRKRlRlN1B6aEl5OFFRRXFVRkpkSlNvbEUzNDFsUmN6cnJsZDlHR1l4RVpsZHBoWjRad0hOcWVqREZFSkFjM0pUcXVscjU3eW80bzd0OHFIUkVaS3hyN1RvakR2eUdsRkxQQy01N1RoeHhZdDFN?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-11-28T13:39:20Z",
-      "likes": 77
-    },
-    {
-      "id": "p_food_news_2717625324",
-      "title": "Блюда из мозгов вошли в новый ГОСТ на русскую кухню — какие необычные рецепты теперь описаны - Pete…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Peterburg2.ru.",
-      "emoji": "🍜",
-      "sourceName": "Peterburg2.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLTduNXBpUW1VT2lYRlB2RVFobWZvR096TU5jWVZFeFdxazZ3QlVFZTFTMUZjbjcxa3RUMHlYZlBLS1JrVVZhaWRMUTJxQzdjU0JTampFcXFHSlh2TV83VGZ0U0dOejlqOVRsR3BydXRwTEtSdU1ReFA3Ym5hYUxYREFvVFhEQ3RmZlluQTlfNkx5ZXA2MHJyYzdfRTJ5ZjjSAZ8BQVVfeXFMTy03bjVwaVFtVU9pWEZQdkVRaG1mb0dPek1OY1lWRXhXcWs2d0JVRWUxUzFGY243MWt0VDB5WGZQS0tSa1VWYWlkTFEycUM3Y1NCU2pqRXFxR0pYdk1fN1RmdFNHTno5ajlUbEdwcnV0cExLUnVNUXhQN2JuYWFMWERBb1RYREN0ZmZZbkE5XzZMeWVwNjBycmM3X0UyeWY4?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-11-28T12:40:00Z",
-      "likes": 16
-    },
-    {
-      "id": "p_food_news_1950104160",
-      "title": "Что приготовить на День матери: 24 рецепта для праздничного семейного ужина — читать на Gastronom.r…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Gastronom.ru.",
-      "emoji": "🍜",
-      "sourceName": "Gastronom.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUR0Rk8zbXIxMUVhZ0U3aXF6Wk1SeTRxWVhrbDl6b21uRklGQThnLUlRMUtIc1g2enlEdmRxSXJaSEhxcWdTb0J3WW5tM2o4UFRKeURuMHZZWmZHN1diZjFvYlJRbHFJVExLVDZ0cDd3R0RlSjV0OWRJbDZ6VjVZWWN0dzA5d3UyMDlkM3VWLVJkSjdCY3JsZ19TQVdSRmhPcFlpbV9QLTBXV2x6LXJuYnBUbmg?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-11-28T12:00:00Z",
-      "likes": 44
+      "publishedAt": "2026-11-29T07:35:50Z",
+      "likes": 57
     }
   ]
 }

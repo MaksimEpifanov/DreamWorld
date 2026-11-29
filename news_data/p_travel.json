@@ -1,63 +1,63 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-11-28T19:57:20.597421Z",
+  "updatedAt": "2026-11-29T15:35:33.267078Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_travel_news_2815048113",
-      "title": "В Забайкалье утвердили новый межрегиональный туристический маршрут - Национальные проекты России",
+      "id": "p_travel_news_1735841645",
+      "title": "Проекты из Прикамья получили 5 наград на премии «Маршрут года» - Национальные проекты России",
       "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Национальные проекты России.",
       "emoji": "✈️",
       "sourceName": "Национальные проекты России",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQzNNMTNQdEJ0Q0FsNExGQlBYTTVELW5yOURVa0FzaVdMYWpxRjNIeDdTSDhmUTZkQW5VRk9aVFZJSTlHNzZZMHhFcDN1WTRQR20wZ2xkYk9wSTlhRExrLW1MNnU2a1E4QTRuVlFEU183b04xN0dCT1FWWEtWOVI2Ny1QdDZsRWVONzF3QWgtR2hXcnp2X2tYTEktLS1KdnVnQ3JQNnE2ZlA1LXpSRkR1UWh2ekdnUVROYU5B?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3JhNkZSUzVDTm9lT091UHl5QVpBYUxodG5TT1FQUncyTnBlQUtiaHZjbkFxT0xvX1poeDZlMWlCZTQ3UlczNVhteGU1dEJ3Q2QzY3lybWQ0NjBvbGpyTEVSUkowRlpUSUhZWGI3MnFPLVJNdnFqNzRNUGRST0xndVpTNUhUVTMycUpKT3NIY2pxa2VVRjF4NnByaHRkNlE0dlo2V2FKcHQ0dVktR1JaVFlPZmY?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-11-28T13:34:19Z",
-      "likes": 43
-    },
-    {
-      "id": "p_travel_news_726940231",
-      "title": "Афины глазами ребёнка: готовый маршрут для семейной прогулки без скучных лекций - Афинские Новости",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Афинские Новости.",
-      "emoji": "✈️",
-      "sourceName": "Афинские Новости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeVFkY0k5c1pPcFIyWTZvdkdEODZVdC1XTDFzeE9tWnJ3eE1TNnhkSzhXNk1mVUxheUJkUkYtZTlScHB3SUotZjViU0I0cTBWNkI0c0F2Vko1M3lpWmhoY2VpZEp6cmplbmNqVHMyQ3RGb2QyU19nSURzYkR6bjZneXIxNHY5cWJ1czZ2WHUtb3VhOXE3WXhqUEFxLTZ4VloxOUp3WTF3V1E0bl81dGt6NmM2bnhtVDg?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-11-28T12:46:26Z",
+      "publishedAt": "2026-11-29T13:54:38Z",
       "likes": 8
     },
     {
-      "id": "p_travel_news_2360032185",
-      "title": "Мурманск попал в пятерку самых популярных направлений для путешествий по России в новогодние праздн…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Хибины.ру.",
+      "id": "p_travel_news_3637603527",
+      "title": "Три грани совершенства: как маршрут по Таиланду раскрывает страну в её самых живописных ракурсах -…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: irbis.spb.ru.",
       "emoji": "✈️",
-      "sourceName": "Хибины.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZmZtcjRTbVlRXzltcVJLeHRhak5xazF6c3FPc0UxcHA4cklDNm5RZjFQVl9nYkU5QVkzeFlFa2pLMnRNeHpmUzBTUk9VOWVBWkJOOEJFWUhZZ21pYzdNQU5oX1BHWDg5aHZWaFZralg3aGp0Q2xhbFVWbDl2S2ZzNE5JU1dQVzJIU2g2TUloRmd0NktJQTlSTnA1U2pOX3FUSWliLXZTejliaDlVR0tHNUE1UDJSTTJVbnFFeWwtS3FVZzBqeWZ5MldBcmMtLVY3T2piVU5PWjgwVXJFekJhakpfQVNlU083OS1Z?oc=5",
+      "sourceName": "irbis.spb.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRmFKZVNvN0psMWhPcFNtbjhyTDZCZFpVWUJHeEZZdkNQV0VfVlpsQlA5ck9MaDltTnJBNVl5RDdWSmZVb3hmZXh6ZUJhVDRRUnlscnZKSlBEcUZHallzOXUzZ0tYRUFyYVM1XzFhc09yTGRIejdlN1p3YWFEVDV1OWxOTFpndlZuYnVTcHBPVHh5Tnd3NkZPejBxX3dhRVVNZTdSVXNETHlBZ09OV09yMDMtWklTLVBTTTZyeE41dEdIc0pwaG9PMGRjYjlmY09WY3c?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-11-28T11:15:00Z",
-      "likes": 73
+      "publishedAt": "2026-11-29T13:04:16Z",
+      "likes": 53
     },
     {
-      "id": "p_travel_news_292297708",
-      "title": "Северное сияние, прогулки и простые маршруты: как россияне выбирают новогодние экскурсии - АБН24",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: АБН24.",
+      "id": "p_travel_news_3938298556",
+      "title": "Сколько стоят круизы в 2027 году: одни туристы бронируют теплоходы за 45 тысяч, другие – экспедиции…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Izhlife.",
       "emoji": "✈️",
-      "sourceName": "АБН24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbFNFMXdRdUhLaVpqUmxDNGNGUWdNYnZLdkdoZ0syNl82WE5VZDVEaDNFUWlEV2Q5RGpxNGp4R3dOSXd6MVczZnN2a0tBZzZPTGhkblZzN0ZXY1JWT2s1V0pYN00zdk4xS2t0UW9ZZzBjMGJvSGRORG5nQnFjdGo0OTdlQzJfUnN6ZjZWdm12d3lKeE4wTUg0STV4WHpicDY4TjZwMUk4U2hmOFNEUmVEWG1kSE5UQ1NGcGE4WUJEYk9fdw?oc=5",
+      "sourceName": "Izhlife",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNODB5X21Xd2tPWVBXSWxNX0p5YUs1UGhNUDBuY1NPby1yNDN4WGtnSFJnNkp6cXI1Q0J6ZnQycVMzRTVhaDlkRlMxVUFOTkNqUlhSS1hlLVU5aVFiYkJkNFU0N0tPemJSQ0Q0QklMZGhTNlZQc0RYdzVoUGdsbUFONUFvUGtXQzU1dTNQb0RuX3VDMVUza1diZ0VQOXZHWEJSai10R3dMOW5zdk00WURtZ3VoUVdJdEpNZVdscTdObDZhY2RlTmRhYzNB?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-11-28T10:22:07Z",
+      "publishedAt": "2026-11-29T12:00:00Z",
       "likes": 48
     },
     {
-      "id": "p_travel_news_173733362",
-      "title": "Зимний рай без лишних пересадок: как Филиппины пытаются сделать путешествие в страну доступнее - Пр…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Правда.Ру.",
+      "id": "p_travel_news_3524692673",
+      "title": "Из Алматы в Гонконг без пересадок: новые возможности для путешествий по Азии - Ratel.kz",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Ratel.kz.",
       "emoji": "✈️",
-      "sourceName": "Правда.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSnNLMGRNcU9ZR1dqbU0yeDNFM0RCZWhpYTNFM1d3Mlo4WGdwTzF2eHYxVjhmTkI5SWl5THFWZGFYaUZkcGhYS3BrYkRhTFRPYVVib0FiYjFrRFhuQm9xclo4ZUFSNlpMdW9XMnY2eXM3THJnN19xRDE1WUlHenpKX3dvRjF1d19PX2FXNkJGemhGM1E?oc=5",
+      "sourceName": "Ratel.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNME11T0hZX1F2U2xjRkZlOTc2ekVlVXdfcnFSUlJXd2oxNWV6VTA5cG56N0s0V01fa3gtazNKc0Rfc2ctcy0yT1d6ZEVUMTEtVDcwdV9abXJDVzl2WVBnNURLS0sySGtDbGpuVEZqZ1F1MWRwM2g4OXRZLW03MDFETjhWcVFxaE05Y1FRclRuUmNaMnlBTEdvRDE3dUVnNnlP?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-11-28T09:27:00Z",
-      "likes": 15
+      "publishedAt": "2026-11-29T10:16:41Z",
+      "likes": 10
+    },
+    {
+      "id": "p_travel_news_2844587920",
+      "title": "Российские туристы стонут: известный курорт захватила армия наглых «помогаек», полиция бессильна -…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Tourprom.",
+      "emoji": "✈️",
+      "sourceName": "Tourprom",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jZUd6R3g1RFQ4Rmg2N2hvbWJHeFJkS180R1NmUVNkeTNDMUtPYU9iS20xQUt3Nzc5TTJLdzRVT1pqQmhwaTJZa0VXUQ?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-11-29T09:15:52Z",
+      "likes": 3
     }
   ]
 }

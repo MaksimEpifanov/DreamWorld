@@ -1,63 +1,63 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-11-28T19:57:20.597421Z",
+  "updatedAt": "2026-11-29T15:35:33.267078Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gaming_news_3965812250",
-      "title": "GTA 6 платинум за 152 часа на Xbox — рекорд достижений - https://dungen.ru/",
-      "summary": "Кооп, рейды и вечерние катки. Источник: https://dungen.ru/.",
+      "id": "p_gaming_news_1332982632",
+      "title": "«С каменным сердцем». Разин поделился ожиданиями от игры с «Металлургом» в Магнитогорске - www.cham…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: www.championat.ru.",
       "emoji": "🎮",
-      "sourceName": "https://dungen.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jd181b2FDSkFDZm0tZ01ReDh2bUVTalcxUWtVYlFwXzNhMHJ6RTdxRWMtOTExQlpnVGdkUjN2OWpCU0ZEME40Q0tMQlBsNTRGOG9kNWFGM2dISTZHQTR3NGZJNzhTQQ?oc=5",
+      "sourceName": "www.championat.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMW9zREZGT2JORTlqRFBnbWZyNVBIWGtrTFB6ZzdNcTc1enI2TDd6eFN3bWVLN1J1QS1nTFF1MkRQTGQxSTJHNFFzN0RySDQ4LUFsTE80QUhrbjA5b1dwbUVieHZKMUs3UUNXMV8xaWl2OWluTW95Y3hucW40bDJrT0N6V0tUNlUxdzhRai1YNmxiNHFkRkJhS0tob191SDFCRHdVWWdhUTlnT1Q1STdGbElubGs0LVFoY1RDZ0lzNXJ6R2NTUjF2TXV2eDBWM1dGaHo0?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-11-28T19:52:16Z",
-      "likes": 83
+      "publishedAt": "2026-11-29T15:26:19Z",
+      "likes": 76
     },
     {
-      "id": "p_gaming_news_3081513693",
-      "title": "«Сегодня игра была не просто за два очка». Исаков — о победе «Торпедо» над «Спартаком» - https://ww…",
+      "id": "p_gaming_news_1252547751",
+      "title": "BLAST проведёт 4 турнира по Dota 2 в 2027 году — первый пройдёт с Fearless Draft - https://www.cham…",
       "summary": "Кооп, рейды и вечерние катки. Источник: https://www.championat.ru/.",
       "emoji": "🎮",
       "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYktGaXQxY3dwWkVQY0FSaFl4aUtIUThuVDMwbXhnSlJtaHlkWURKSXFvNzk0cUg2ZkE4T2hvRmwxR0NBV2RGY3BsSXdJeFlES09Va1ljT1Jvb0RWdHZZc3V0ZXN1UkVyS1hfdW42Q0JVTTVZeEcyd3J3Y0dPSzNtYWlvOUlNSWRONE10NGJER1hQOFItcGtja0ZFcDZkX3dSZWlJVkhxQnlpNU9rY3M0Ykt5MVR2WGFVdW9jUWZhM21DdUNfYTFnM0pR?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMXpfM0h1bTA1bjFQZy1nd29UZEtxb2NDT3I0QlNuU2t4dGhWYnExd0w2MEw4OG1jdTBKXzlFZ2dvUHJvbWk4ZTBrQTVVMTRqRTlWYXEtWWVQVjUzRkNHNHRvNTVkT3JjT3lETEwtTGswUnlGMFZ1ZXl2Y08ybnRSNTRmdmxTZjEtWlc3UzAxb0Myakp3VXpMYUY4ZVNCMGdKTTdZc0h3VEctMjlldGlaNjlBanRtOGR3VmlSS3drYXdWenBtd0RDcmZyaGJRS2pt?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-11-28T19:10:14Z",
-      "likes": 52
+      "publishedAt": "2026-11-29T15:19:15Z",
+      "likes": 49
     },
     {
-      "id": "p_gaming_news_3415693343",
-      "title": "Хомченовский – о сезоне в «Понферрадине»: «В середине недели выходной, после игры – два выходных. В…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Tribuna.com.",
-      "emoji": "🎮",
-      "sourceName": "Tribuna.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUm5Yc1VMRzJ1NkVTblZvT2RRV09GNVh5NVBScWJuS3NlX2xRb29td2tXekh4V3hHbDJkdF9pSlg3TEV6NWxCZ3hUV3hTSktKUy1QeVZ2YTV6Y0VpMnJESHJRY2dqaDlLcGRDSVlIal9mY0NteUFzUExSVmJKczhWb1pJM2wyRUZ3Z2JHV28xQ1RQMGtYbDBGXzE1RkFBbEkyc1lyY9IBqgFBVV95cUxPU1pvemJ4eDRwZ0lLRDNEenUtQ0RhNUJRQk1KaW1vNEJRWmpIY0xLcWZUYnV1NzVueFoyTTlvZnM0NkwtTFd2UlBxUmxWRVRaRTBPMzN6d3hESGdCcDBDVU5yQkZYeTY0TUV3Sm5zQllqYUdzUW1WTFJiNTVZSEdmZEEtR2EyOE42NnBvb3VnblBXeVI3UHFlOVZRaXhPQTllS0x0akIyYXRLUQ?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-11-28T19:09:00Z",
-      "likes": 75
-    },
-    {
-      "id": "p_gaming_news_1553237502",
-      "title": "Глава Wardogs считает, что DICE слишком часто шла на поводу у игроков Battlefield 6 - Shazoo",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
-      "emoji": "🎮",
-      "sourceName": "Shazoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNXNHZFRtQkNKdWR6UVRTSEk3N0t1NTE2QWp5eWJoVDNheER3UzVLTnZraGktLVNHWDY4ejZodUV6aGY3b3hfNWdoLW50QWtSQ0dkM0ZhWklTbWRsNThJM0lmbU1TdzVCdy1xRWhncnBraURlb051WWhUQnVmY0Z6V0J4RTJRdHpMVklQY3lid0ZOMUFjR0ZoN1JIemJoc1ktc09nQWM0d3BPWERDTlotclFQYw?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-11-28T19:00:00Z",
-      "likes": 63
-    },
-    {
-      "id": "p_gaming_news_932265404",
-      "title": "GTA 6: актёр Раула два дня в игре — его первые впечатления - https://dungen.ru/",
+      "id": "p_gaming_news_250761177",
+      "title": "Snapmatic в GTA VI: как Instagram-клон стал ключевой частью игры - https://dungen.ru/",
       "summary": "Кооп, рейды и вечерние катки. Источник: https://dungen.ru/.",
       "emoji": "🎮",
       "sourceName": "https://dungen.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CVDJZZXZNUlkwYVBSLWxyM0Uzck9Ib2tEWS05UHdVVVZMLWJ2b3ZjZjQ3dW01VmNMcnUwRWU2aHpmWnBIUEVfcnMzVDNLQnlrdzd4WW1wbldBRy1LVURXV0pkbV8?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sYjl0b24weGJFOU9zNjl6UElqZnV0NTVLdFkzZ2RURV9fQ2lzbWdka2NQM2ZhWGYyMlo2SFVvaUNleVgwYUJPcmpLVGhQNTVqZHhuZXRRdmEyVGF2ZmF3ZFhfMmZPbTZaT3c?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-11-28T18:42:08Z",
-      "likes": 22
+      "publishedAt": "2026-11-29T15:17:56Z",
+      "likes": 25
+    },
+    {
+      "id": "p_gaming_news_2820883209",
+      "title": "Phantom Blade Zero: ноябрьский патч снизил расход RAM и VRAM - games.gg",
+      "summary": "Кооп, рейды и вечерние катки. Источник: games.gg.",
+      "emoji": "🎮",
+      "sourceName": "games.gg",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQYjgtOFhMRmNaZ2ZUT19CYjZUU0tjM0lYZExDbXZyQ3FlcFhENnFYdEt3dW9PT2RyWndFVUtWaE04Qzl6bmlsRXB1NzZTb3pyaFR4bDcyN2JyVmxvUlNXYlRUeGlfd25qTjNzV0tkR09qYVdXSHlFSVMtX043d1JMVWNyWERIMTlfcGQwbGM3T1Z6N182UEVDN3E2OXRGWWQtRXN0TzRhUEZmRnFvMW9TSmxLTldnLTdfT0VYQm01MnlGYUE2aUdTUEMtb0ZaUEdaZy0wUlZka3NXemYyUEs5WTNGOWZlTFpvNGxHT1ZadVBEblN3OFBKNUtHRTREeS1aaS1jdDlrRTdnRU9MOGpIUkFKVnBoaUtEM3d0NGMybXZ5cy12bV9CSnZiLUo1eHB1ZnhGMDBLbWJEWnJzM0xzVUZLSUdtZEd2T3dneEZBQS1pZ0NNdFNmb0pxWFZrVmNHWXdUUFRaVmpqdw?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-11-29T15:03:10Z",
+      "likes": 67
+    },
+    {
+      "id": "p_gaming_news_1884056889",
+      "title": "«Хорошо поговорили после прошлой игры». Разин оценил разгромную победу СКА над «Салаватом» - https:…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: https://www.championat.ru/.",
+      "emoji": "🎮",
+      "sourceName": "https://www.championat.ru/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMFZXVWI3OUo2dUtZcE55b0hZLUIyVE4tR3lTUkQ4VnlQVndGclgtTkIzNF9CZVZFaG9PN2lMbk5mUnNSQkgyTDFVeVRHTEZ5RHlfcTg2d1lqVXlNTm5Rc0RVa1lZSlMyZnFSVmItd1JYNm1Pa3FiMkdPNVVxdl9wazV2d1BidV93QUdmNVMzdWY4M2hVZjJySTBza0FHRm1jZHFRdDFIRHIxUlRqN1prcnI4Q3JBZHVtdHFrNHJBNi12NGtucXI0b2dxSGo4MjI2a29pM2p3?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-11-29T15:00:07Z",
+      "likes": 53
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-11-28T19:57:20.597421Z",
+  "updatedAt": "2026-11-29T15:35:33.267078Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_animals_news_445654887",
-      "title": "Более 2000 детей в Карелии нарисовали свою любовь к животным - Карелия.Ньюс",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Карелия.Ньюс.",
+      "id": "p_animals_news_1702596292",
+      "title": "В Тюмени организовали благотворительный сбор помощи для приюта «Лучший друг» - Тюменская область се…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Тюменская область сегодня.",
       "emoji": "🐾",
-      "sourceName": "Карелия.Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeUtEclFqMUNnV0l6eGg4Tm5wRjZseWJzZ2t2RkZNWUNXbm90a2pISDBJSUxIbzVpbnFRQmQybndCbVZKT2VOUWV5NmtHeGFtdDVwU3Q4TFpLbkpWM241ZEdtSlZmS04tU2p2WnN3X2dBX2Iza3NpSXVnb2ZhX3ZPRjNMYVJrOERPLUNWRUhyYTkxLXpKMVhLUHVQXy1pQmFLaVJnUw?oc=5",
+      "sourceName": "Тюменская область сегодня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLXR5cnp0OEcyZWhZZl9mc1h0dkJ1YlNWalBvUHVJTnZXSFo5MEx2UVFqSU9HSXdIRnlNQmVWakRFTzBxby1mRGlkQ1BzRGx5NjNMdm9KQjBSR180NF9JWUkzZ3gxN2xRSEtVa2lqRnZwcXJfRWY0eHpXVE5Ec21nWi1XWDFuTlFUWDRIdTNwUlFKWkVqR1pYb3E1Qm5WRllma256amFmVEliYXdSbE04Q1Z2ZEVGUQ?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-28T18:22:30Z",
-      "likes": 68
+      "publishedAt": "2026-11-29T13:06:00Z",
+      "likes": 36
     },
     {
-      "id": "p_animals_news_193931432",
-      "title": "Активисты Краснопахорского района посетили приют для бездомных животных «Пушистый друг» - Единая Ро…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Единая Россия.",
+      "id": "p_animals_news_1828268505",
+      "title": "«Контора пароходства» собирает помощь для приюта «Лучший друг» в честь своего дня рождения - Вслух.…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Вслух.ru.",
       "emoji": "🐾",
-      "sourceName": "Единая Россия",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMWZ4NHJCWTRmUnpyYlRUQVdiejdaYlNDQVBqWTBrcjV6eWFSWVJ5cllILXA0UTlhQWJhWTF3aWpZZ2ZUVXhjdDZHNFg3RXVUWTZXT1d4dkpZa1hNYWhTUm5wbzAxNDFKRy1YQ3hwN05IVGpqUDlIVllVeHBvQnVrVEZ4Z2dIaDdTQ3N6a2FrVmNsTmtBVkRIWlhqMXB2UkJYVFJtczlpOVlNSHpUQVNWcFRGWGxsSUw4RlJ4amZUZkJUUQ?oc=5",
+      "sourceName": "Вслух.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTmNuSzZucHJLLWRnRnVjTy1iWVlrbkg0SDhBRzVBR011bkJQRXdLcDJ4eUJhMnFENHQzMkFtazFoOHctOHdpcTEyQl82Z1JkeUVRdXNKREhLekZZTTM2bF85eTBMV0dvSC1nSUhheDd6MjljODJOU0czYmVqZlVnNDg4YlJCSDhwaHhjb1FVaEtKVV83Zm5BQ3BidkZqa2xpTHdWVmRMVWF6eXpDY2xMdnFnUS1PUzFrRkNxSUFULXUySHJnejBOS1JzSmkxcUhhX0lGQ2ZyVC0?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-28T13:53:32Z",
-      "likes": 16
+      "publishedAt": "2026-11-29T12:52:36Z",
+      "likes": 73
     },
     {
-      "id": "p_animals_news_1832258368",
-      "title": "В Гомеле волонтёры БРСМ оказали помощь приюту для животных «Доброта» - Новости гомель",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Новости гомель.",
+      "id": "p_animals_news_3915355292",
+      "title": "Четвероногие нарушители границы: Польша вернула в Калининградскую область двух собак вопреки протес…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Первый городской канал Калининград.",
       "emoji": "🐾",
-      "sourceName": "Новости гомель",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMUlWRy12QXR6YnVaX1VOQnBHLVB4WU9nZGY3ekQ0OGo4V3ZRVDVFUEFsdTJtWEVDTGdrWHBUQmNuRUNaNlZwcHZFNnplYXRVYkZwNC1wZElJUHQ4MmZtbjBZTU56RnU1VGExZVFuYzdOZW4wQzYwN3AxT3Q5UmNodWZtcG9qSXpaeTlxQUhBbl94NFQta3FjQlFQalNoUnhEdHZtb3M2WEh1T2xYMTN0QlEzUW5pajNOU0IwQ3dYaHJLdw?oc=5",
+      "sourceName": "Первый городской канал Калининград",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4xamZaQm1DdXdBbHB5WTFWdHlhaXpYWFkwbzlhc0JiWmZxNG1OcUp5cDl6eXpnQTdXUVFmTVpZaUhGQy1vX1NndWZB?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-28T13:34:31Z",
-      "likes": 72
+      "publishedAt": "2026-11-29T12:50:14Z",
+      "likes": 55
     },
     {
-      "id": "p_animals_news_2682783775",
-      "title": "\"Я не могу пройти мимо\": как 71-летняя одесситка в одиночку заботится о 150 животных - KP.UA",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: KP.UA.",
+      "id": "p_animals_news_2831717887",
+      "title": "«Разбивали окна и спасали животных»: подробности ночного пожара в ямальском приюте «Умка» - URA.RU",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: URA.RU.",
       "emoji": "🐾",
-      "sourceName": "KP.UA",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUkZHWk90MDlINkxkUzVZbjdza2N6c0tYWEl0cE9qemREdVBxaFhmeGlaZ19uQXlHLXJNUDdCSWtiZFdsSU93ZmZQdWZCMFFCZVkzc1ROQVJuQ0dwQ1NpRVpUbnpmUnNvUGtnNjA5OUdfV0J1MW8wSGRYelRxQ05YLXNVZzQ5WW9aamR1QTlWM3ZmU0E3ckY1YkNZcFI0cjU5cFpmZTFKRnptSWhTT2E2UVQ3OXpVZ9IBtAFBVV95cUxPS2VsYmlWMnpkY25TRG1wWUNrRWF3RHIyTndpeVZ6NGl1V3hzenhQRU9RWC1peWNVa0doN196LURteGE5TG0wQll2Mmk1Y3o5MWFnVlpRVzlqcVBWM0w5dlFicHRyRUNEMFdoTk1GYkxDQjBrQUFmX3FsZWxWQ2hPS2dNOGYzUnA5MlFGTi15SVdyRzRoQVJZeVlCZWx0cVBmZXFEVnFCZVRZd3dScmliNGczOXc?oc=5",
+      "sourceName": "URA.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE03VS1HYlRUU0xuMnFvUzdydjdBNC1VQ0FoMzlFUE40Q0FzRno1YWJaRmlKc2dDODFuaEdGa0NfY0NpYkhLTmt3?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-28T13:00:00Z",
-      "likes": 90
+      "publishedAt": "2026-11-29T12:48:00Z",
+      "likes": 25
     },
     {
-      "id": "p_animals_news_1387666988",
-      "title": "В Киеве в критическом состоянии оставили двух новорожденных львят — их передали в Центр спасения диких животных - Inkorr",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Inkorr.",
+      "id": "p_animals_news_492654694",
+      "title": "В тюменской \"Конторе пароходства\" принимают корма и лекарства для бездомных животных - Тюменская ли…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Тюменская линия.",
       "emoji": "🐾",
-      "sourceName": "Inkorr",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQk9ZczgyYmtWc2pmUGtva2xkRzQzcFlYdnZYcFljR0lyNjAyTlktZ3REQXRZTEthMkMyMmozcnZkNC1meXBIN1p2eWlaUVpSTHE4Zk1pTmtsUWdObjFQTWw5Q1R4b3VXMHRfUTV2aTVDUldXU21kc0Z0elpNMHd3Mjk0cnhaTFNRcGtZTURka3FQVmxrRmpHZzJpdHYtVWlPaUdQWHV0am9lYzRzZFpnVW5TTEx6RTJiQ2tHa0xiejU4azg4RnMtX01JUdIB0AFBVV95cUxPSTZET3ozbkd4cXNYTUJ1b2ZWV3dvb1JlOVpieE81eHROaGR0QW5FdUpBdmtTZGZmU1NvYW9Bb05nU1ZFNTFMUzhlMU14N2hfcTdkbS0ybDlndWwtYmRLckFoblpBdFlReXJuQzFsbmE1QW1YeFhsekwwNmlxRzFsV2Q4eDhxTm9BZzlVcVN3bHdTc1pMRlBpdmk0TnFNUDZtSFRjR3hrOTFTbEtGcjNXQ1lPSTNIeDJiUnc2U1NldkdDTEFsNDRNeGpSU25rcDhZ?oc=5",
+      "sourceName": "Тюменская линия",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1RTGNoUTRvZWRxaGJQWHFFcjlzalZVNFFuR3J6R2hMVDBGMHd0OHRnTWpGNmpUN1FXTXp2SGhhNA?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-28T11:48:59Z",
-      "likes": 17
+      "publishedAt": "2026-11-29T12:34:00Z",
+      "likes": 10
     }
   ]
 }

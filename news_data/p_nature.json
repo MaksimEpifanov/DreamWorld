@@ -1,63 +1,63 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-11-28T19:57:20.597421Z",
+  "updatedAt": "2026-11-29T15:35:33.267078Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_nature_news_1182130724",
+      "id": "p_nature_news_408133261",
+      "title": "В заповеднике «Брянский лес» рассказали о «сезоне жира» у диких кабанов - prospect.com.ru",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: prospect.com.ru.",
+      "emoji": "🌲",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYkRwcGxXRDBFbnl2ZF9SOTJUOG54MXB1ckZ4ZFZOYTZ1UU9mUktqX09kemF5Rno3Zk1IdE1NZnpaTWpQSWZyZ2Z3NDNjS01iU1NLM1dGdHJjaDZ0ZHdPWnhVUjRDOVZZdEVGSW5Ub2lkS093cjluZjJZZ0FTVV9jTFh1YjA5RktiVkx4VTNIQUM1bzRDeGF5Yk9LQXhyQ0U5N0E0VWpJUUVhcjdudUdj?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-11-29T07:04:56Z",
+      "likes": 86
+    },
+    {
+      "id": "p_nature_news_507744172",
+      "title": "ИИ на службе природы: новые технологии и экологические риски - 24.kz",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: 24.kz.",
+      "emoji": "🌲",
+      "sourceName": "24.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkY1Ym4wbF9RcTRNdGRDR1dhMGI0ajRHcW5kN21xWHk0YVdieXhuS2NlVjhBZzhPXzVqeEMtUjNBWi15eVFZVEZNZ1FFeHVoSGxJQnhoOW95RTdkQl93OWZwLWdHWWlkc3BMYzBiUThTRzViMkh2YkVCdF83SGNSRnB6ZHJwU1haaFdGR3VQQ0twOWhob1pIUHBScW40UXRLZmlZUklmWdIBrAFBVV95cUxOcEJSaEdlaWRnbXRXbXpJUVY5NlFHSUpWM0lZaU52empCNnhBT1RIWE5UVG03S1NhMEVScnhJSERUSlJXdkU1VkZxZW1hZU4xLWV0TlZCemVzU0hXQjA5aFZ1dlNmUDl4UnBfQnpyU1lDMWxkOUpJZW8tY0t3WFpCanpyRlNkbktRcFlkdzlRcFNoSTBWREdMdi1fbGlTNVNJaFF4NHlweVpFUG9t?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-11-29T06:38:16Z",
+      "likes": 52
+    },
+    {
+      "id": "p_nature_news_3198379760",
+      "title": "Снежный барс запечатлён фотоловушкой в Гиссарском заповеднике - egementimes.kz",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: egementimes.kz.",
+      "emoji": "🌲",
+      "sourceName": "egementimes.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcEtDb01ZaFRKUnoweER2Ylo0bk9BYlFZTkxQUnE4bDduN3d3T3dfUGdiNW9nRXlXMmRaTGpLN29xSDNteHNxRWp6WjNBejBUOVQ5V3VybVY2dVdJU1JJVUhWNmd6ei1YanhDQ1llRFpfSVk4Vm1WX0xaMUkwVzZIODJtdzRvUXJ6aHc?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-11-29T00:30:58Z",
+      "likes": 35
+    },
+    {
+      "id": "p_nature_news_2275580562",
+      "title": "130 лет со дня рождения Максима Зверева: ученый, который писал о природе - Check-point.kz",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Check-point.kz.",
+      "emoji": "🌲",
+      "sourceName": "Check-point.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Hd2pfakV5ZmJqbE1Zcks2RHBHQW5TaS1FZHd1SUxxajlhVmNBbVBkQ0l1bTJiTTlPdUpleTZoZ08td3FkeDJXSlRZdUZVUTZCRXo3Mnhn?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-11-28T18:18:28Z",
+      "likes": 68
+    },
+    {
+      "id": "p_nature_news_1402679855",
       "title": "Этого никто не ожидал: в Чернобыле ученые встретили лесного гиганта (видео) - ТСН",
       "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: ТСН.",
       "emoji": "🌲",
       "sourceName": "ТСН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX3I0elUxZEhxWlVyLXB5M0VDb0h2eGpjQ1RsendOaVBnRGJ6WDU1bFB0YnRZVkJ2bEE4QVVYdjhtTFZKTHRhUUdnM1huYUZMRjE0ZzFwQ0FXdG0zbzNreVpjTmw0c0xuekcyNUw5clI0WnpBOUw1b0lGWjFGT245RU9YU05rRW1SY2lhQVZubkFxeGh4RHZncDhubTRqTjV4UkV2M2pPc1RRZlo2d0E0cXpDS0dPN2_SAbwBQVVfeXFMTzlYeEllSWdCa0NrUkFLS3hTZ3l6cXFLTjB3LTI5VTQ1VXdwNXp2R2stelpjaWNLOEFlXzczeVVMYnRXYU9ZMUhPQVJMNGZhTXFzZ3E3N004cFpFaUJHU0hwN3g4QnBpdlNWOXhPTk5IT2xHWXVydjhZem9MT0VlWGhGNFd1alNTeE1TQ0drSVpkUDdZWHpRa3RHTDBOZ29WNjVMMmFVdWI0b1NqWU9WeE9QeVlHdDU0Nk1hMWk?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOVh4SWVJZ0JrQ2tSQUtLeFNneXpxcUtOMHctMjlVNDVVd3A1enZHay16WmNpY0s4QWVfNzN5VUxidFdhT1kxSE9BUkw0ZmFNcXNncTc3TThwWkVpQkdTSHA3eDhCcGl2U1Y5eE9OTkhPbEdZdXJ2OFl6b0xPRWVYaEY0V3VqU1N4TVNDR2tJWmRQN1lYelFrdEdMME5nb1Y2NUwyYVV1YjRvU2pZT1Z4T1B5WUd0NTQ2TWExadIBvAFBVV95cUxPOVh4SWVJZ0JrQ2tSQUtLeFNneXpxcUtOMHctMjlVNDVVd3A1enZHay16WmNpY0s4QWVfNzN5VUxidFdhT1kxSE9BUkw0ZmFNcXNncTc3TThwWkVpQkdTSHA3eDhCcGl2U1Y5eE9OTkhPbEdZdXJ2OFl6b0xPRWVYaEY0V3VqU1N4TVNDR2tJWmRQN1lYelFrdEdMME5nb1Y2NUwyYVV1YjRvU2pZT1Z4T1B5WUd0NTQ2TWExaQ?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-28T16:40:22Z",
-      "likes": 84
-    },
-    {
-      "id": "p_nature_news_2796358502",
-      "title": "Енотовидный волонтер ловит «мелких нарушителей» заповедника в Приморье - VladNews",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: VladNews.",
-      "emoji": "🌲",
-      "sourceName": "VladNews",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JbGotaHMtQlFSWDk3eTFpa3NTdUliZjByeE5ad0FQRjRmV3dxT0R4NlJ1SWk4dU9qWmRDbGE1VHdxLU9zRU45Qmc4WEhLR1ZpcXI4aDhmNUcwMTV4aXFoc3lJXzlhbVpoZmfSAW9BVV95cUxNWFV0c0tZWmJ4SHFSZDJuS2FaSEE2N21lSkVIcVlkZUYtbENnV1BwNHVuck1ac2hpb21TSHB2V2ZLZFduZGFEdFFyWnBNNnRFQ2NISnlrcWllLU9kSTM0dTZsbnlCMFh2czJPdktVXzQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-28T12:24:00Z",
-      "likes": 84
-    },
-    {
-      "id": "p_nature_news_3882582295",
-      "title": "Шакалы, кабаны и гиены рядом с домом: почему дикие животные в Израиле перестали бояться людей - Ves…",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Vesty.co.il.",
-      "emoji": "🌲",
-      "sourceName": "Vesty.co.il",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rR1FXRlA1N1gyNG9CM2dxNUF3SnJ6TXIzS3d3ZENlU3NfekZIV3VaNUtScHhvcWdYc0QzS1hiOWdUdjJhSzJXV0Z1TFBWdXN3RVF2UE1iM0JwYW8?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-28T08:30:44Z",
-      "likes": 18
-    },
-    {
-      "id": "p_nature_news_1871557659",
-      "title": "Эколог объяснил, чем нельзя кормить уток зимой - Наука Mail",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Наука Mail.",
-      "emoji": "🌲",
-      "sourceName": "Наука Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YMlFyUTJRSjAzSmo3QXM5S2tCNl9SUjRKNlRqY0hqdkRCMDFkajBJMHBVdEhCWXdxRUNOaUlXcF9oUno4dUVJUmt4Z1FRcGsxcWxhcl9NQ1ZxajU5WDZfaktabEJjUTZXeUE?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-28T07:15:31Z",
-      "likes": 65
-    },
-    {
-      "id": "p_nature_news_3064948176",
-      "title": "Снежный барс обнаружен в заповеднике Узбекистана - Anhor.uz",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Anhor.uz.",
-      "emoji": "🌲",
-      "sourceName": "Anhor.uz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ISTNWaGg0dElqMzhkNmxIT2hQNndlV2tOX2NVa3Fha2U3OWpsZW1xaE04ZW9LZjJrWmU1eGJvTG1ULTgyNmxWbXRLVHpxZ2NaZzR3aWZBUHhDd01JTk00cjU4RFF4X21RTjRzRnpzRGxfYkMw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-28T06:34:49Z",
-      "likes": 85
+      "publishedAt": "2026-11-28T16:50:45Z",
+      "likes": 86
     }
   ]
 }

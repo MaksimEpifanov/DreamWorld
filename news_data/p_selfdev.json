@@ -1,63 +1,52 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-11-28T19:57:20.597421Z",
-  "source": "bing-rss",
+  "updatedAt": "2026-11-29T15:35:33.267078Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_selfdev_news_2561145541",
-      "title": "Саморазвитие не работает",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: habr.",
+      "id": "p_selfdev_news_3632344574",
+      "title": "Раки: от неопределенности к продуктивности — гороскоп на неделю - MY.UA",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: MY.UA.",
       "emoji": "🚀",
-      "sourceName": "habr",
-      "sourceUrl": "https://habr.com/ru/articles/868722/",
+      "sourceName": "MY.UA",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdndRenlfV0d4TGY4em13QVMwN3RKYkZkMTRHTVdHM0RtR25oNzQ1b3ViUEt6dVBfOFZqUE9lRGd1NXpya191b0VUV2xNTnYyR1huM2g5X01tN29kM0t6SnpkMDJKZzhxNngyOUNMLS05RFNhQ05JUU1Nb21qbF94SHZUYTRPMmJMY0VfQkRkQTRCcnB1TThTYVFLbkRBX2xD0gGmAUFVX3lxTE9KM2dMRncxSG1WZDJNNER2TjVHUkZZYVlGcmlWTDZjMWJJYmRBNWVyT3hFM2h3TlFVRG1fZjQyLVhOZEpldURzQWFvUE5NUDJDVEhsQ0dPc1JENC14eEJsOTFxLTh1NmtnMEVjeGpaY2ZEVFdSZkU1Vk5mekhlNC0tU19QSTZYUlk5Y3hTV2hvUXJfZWtJWUFLWU4zRG5wVWwxOW9wSnc?oc=5",
       "tag": "Книги",
-      "publishedAt": "2024-12-22T03:37:00Z",
-      "likes": 46
+      "publishedAt": "2026-11-29T12:28:45Z",
+      "likes": 27
     },
     {
-      "id": "p_selfdev_news_4197845330",
-      "title": "Саморазвитие: пять способов инвестировать в себя",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Учительская Газета.",
+      "id": "p_selfdev_news_1580677395",
+      "title": "«У нас были другие цели и задачи». Защитник «Минска» Сокол недоволен итогами сезона - Bel.Football",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Bel.Football.",
       "emoji": "🚀",
-      "sourceName": "Учительская Газета",
-      "sourceUrl": "https://ug.ru/samorazvitie-pyat-sposobov-investirovat-v-sebya/",
+      "sourceName": "Bel.Football",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORXQ4bXVtLV9RXzNFZzc2dk1KSHpfTkhMVE9sOEpyMUVNWkRnUl9DcUtUSlVmbWFLY1piYTlpTFJjWmFDU1hJTUlwVy1TU2dKM2FyWHV5VnczWEJyVUVMNUZJQ0ptSDFMbmp4eDQxZ2ZxSTRhUHJ1anBubUJqbGc3RVJDaXZDMGk2MjFJZFZXcjVvOXN5ZmJURGNaUm1sMW9kYXpOc0F4UlpzVUU?oc=5",
       "tag": "Книги",
-      "publishedAt": "2023-11-26T07:32:00Z",
-      "likes": 84
+      "publishedAt": "2026-11-29T06:47:55Z",
+      "likes": 58
     },
     {
-      "id": "p_selfdev_news_2409537725",
-      "title": "Что такое саморазвитие личности",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: woman.rambler.",
+      "id": "p_selfdev_news_1623008222",
+      "title": "Тамбовским студентам рассказали о семейных ценностях и саморазвитии - Тамбовская жизнь",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Тамбовская жизнь.",
       "emoji": "🚀",
-      "sourceName": "woman.rambler",
-      "sourceUrl": "https://woman.rambler.ru/love/51683663-chto-takoe-samorazvitie-lichnosti/",
+      "sourceName": "Тамбовская жизнь",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNVpFSzdUbDVhWGxncEgzbWFtcHVjYWRYUmg3ZEI2Vl9XY0F1Q21XdmNiMEJtb2Q1U01qLUFaVDQyaWhuSmo2YUtyam1MaFl2TmRrRnYtd0dCaTZjNzVWTmJsSzdRaDl3dTg1OUQ2ZGZraWdrQTJYbnlFWnNWSVN3c2I3cURrcFUzOV9Ic0hWdEd0ZzlTSEd2M2dIODROYjdRV2JUcjNEM3lXc1B6LTZpUTBaUW1JamxpTUtn?oc=5",
       "tag": "Книги",
-      "publishedAt": "2023-10-30T07:53:00Z",
-      "likes": 61
+      "publishedAt": "2026-11-29T05:59:11Z",
+      "likes": 8
     },
     {
-      "id": "p_selfdev_news_2164035750",
-      "title": "Развитие и саморазвитие: в чем разница? Что дает приставка «само-»",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: lindeal.",
+      "id": "p_selfdev_news_2355987180",
+      "title": "Как пережить время до Нового года и не сгореть: невролог рассказал о безопасных способах повысить продуктивность - Сиб.…",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Сиб.фм...",
       "emoji": "🚀",
-      "sourceName": "lindeal",
-      "sourceUrl": "https://lindeal.com/trends/razvitie-i-samorazvitie-v-chem-raznica-opredelenie-i-sootnoshenie-processov",
+      "sourceName": "Сиб.фм..",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOS0hWMEI5djh0SXR1bllzNmVlZ1ZyeGlFd1VIeTlCUkthbko4S25xSjU1QzZ3akRyREZKVlR5UnNJNU52c0dkd3RRYi1ybGR2akhBS0tSWkRLTXZEOTVMMDZEbHF4T3FNN2Jpek45OE9VYm1jcTJJeE5DSDlEdE95cUdCZ3Z6Vk05cVpHYS1FMEM2cVJzT2Y3MWJjZ0FkWHZVeWhLQkJHZXVEd0llZFBsYXdlM0ZPS29rNnFQN0MwVDdudDdENWg4U3R4Y0RDMjJldTAwVzFCVDVfa1pY0gHcAUFVX3lxTE5LSFYwQjl2OHRJdHVuWXM2ZWVnVnJ4aUV3VUh5OUJSS2FuSjhLbnFKNTVDNndqRHJERkpWVHlSc0k1TnZzR2R3dFFiLXJsZHZqSEFLS1JaREtNdkQ5NUwwNkRscXhPcU03Yml6Tjk4T1VibWNxMkl4TkNIOUR0T3lxR0JndnpWTTlxWkdhLUUwQzZxUnNPZjcxYmNnQWRYdlV5aEtCQkdldUR3SWVkUGxhd2UzRk9Lb2s2cVA3QzBUN250N0Q1aDhTdHhjREMyMmV1MDBXMUJUNV9rWlg?oc=5",
       "tag": "Книги",
-      "publishedAt": "2022-12-06T23:02:00Z",
-      "likes": 19
-    },
-    {
-      "id": "p_selfdev_news_753271612",
-      "title": "Саморазвитие: что это такое и с чего начать? Виды, способы, методики, советы экспертов",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: lindeal.",
-      "emoji": "🚀",
-      "sourceName": "lindeal",
-      "sourceUrl": "https://lindeal.com/trends/samorazvitie-chto-ehto-takoe-i-s-chego-nachat-vidy-sposoby-metodiki-sovety-ehkspertov",
-      "tag": "Книги",
-      "publishedAt": "2022-11-30T05:03:00Z",
-      "likes": 44
+      "publishedAt": "2026-11-29T03:01:00Z",
+      "likes": 23
     }
   ]
 }
