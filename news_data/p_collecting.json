@@ -1,9 +1,31 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-11-29T15:35:33.267078Z",
+  "updatedAt": "2026-11-29T20:27:10.698372Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_collecting_news_2835714362",
+      "title": "Две серебряные монеты Нацбанка Казахстана поборются за международную награду - Inbusiness.kz",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Inbusiness.kz.",
+      "emoji": "🧩",
+      "sourceName": "Inbusiness.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSld4ejFkMU9fRkJpUlVxNGgtVDFRNHVNcUl0VktoRWJScDVXSHctQ0UzanhiM0E0N3JBZ0RxUl82MVJFZEVnb0c3WEpPczJIQVZxQlQ1eHgwVjBmdkNoVU1VYmNlaC1qS05uRjZfY3NFSTdBME1oR3NKTzBwOTFpWU5EM1JUN21ueElHcWtENHJQM1kzZGNtZWVWWUQ1NmRTSk1nd0VNajFqaE5nLS1ySQ?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-11-29T20:04:00Z",
+      "likes": 37
+    },
+    {
+      "id": "p_collecting_news_3203936356",
+      "title": "Монеты, которые безвозвратно ушли из оборота: сколько на данный момент стоят биметаллические десятк…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Peterburg2.ru.",
+      "emoji": "🧩",
+      "sourceName": "Peterburg2.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFpoRUdOTTNGVG5ZX0hoLUJHLWZJQzRtSjJtUGFIM3NqRXV3anZSRU9WaE44Qi1ocjlxUzVVWFR0d0pDcEpGLWtScExwOXJIb2Z6X25ORXBiZ2tWMjhyc0xqNGpBN2l2Mi1DUHNwWXVKcWY1ZU1vWHp1Z2dhenZSUmRKSjc2by1RNUV2eTNnZ3haRlFSUU9yMkJId1JTZlp4RDQxUjdhTWRnUFFNaEN2N1JCZFQzVDlJRWfSAboBQVVfeXFMTVBaaEVHTk0zRlRuWV9IaC1CRy1mSUM0bUoybVBhSDNzakV1d2p2UkVPVmhOOEItaHI5cVM1VVhUdHdKQ3BKRi1rUnBMcDlySG9mel9uTkVwYmdrVjI4cnNMajRqQTdpdjItQ1BzcFl1SnFmNWVNb1h6dWdnYXp2UlJkSko3Nm8tUTVFdnkzZ2d4WkZRUlFPcjJCSHdSU2ZaeEQ0MVI3YU1kZ1BRTWhDdjdSQmRUM1Q5SUVn?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-11-29T15:49:00Z",
+      "likes": 66
+    },
     {
       "id": "p_collecting_news_3395394642",
       "title": "2-я ярмарка графики «Обертон» - DELARTE Magazine",
@@ -36,28 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-11-29T12:25:00Z",
       "likes": 40
-    },
-    {
-      "id": "p_collecting_news_773453738",
-      "title": "Коллекционер из Петропавловска собирает историю города, которую могли уничтожить - Пkz Новости Каза…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Пkz Новости Казахстана.",
-      "emoji": "🧩",
-      "sourceName": "Пkz Новости Казахстана",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uSkJqS1NaTk9rbGVXUzVmbHhfaHdvTllGRUpkMTVhRno1cFM0bGpZRXo0NEFkaERaWDZCU2VfSVhkcEZJTXd0STF3RmxGQ1lvRk1qSXVxZTVtMEQtZVp0UjJfdm9Sc1Y1MkY1Tml3?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-11-29T10:00:11Z",
-      "likes": 10
-    },
-    {
-      "id": "p_collecting_news_2612431565",
-      "title": "КОЛЛЕКЦИОНЕР СТС — кто победил, все выпуски, участники - ANDY GOLDRED",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: ANDY GOLDRED.",
-      "emoji": "🧩",
-      "sourceName": "ANDY GOLDRED",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkZDNuRV9OX3BjUW5qTWppY0o5V2ZnZmsyMGF3bTgxSGRuVmFhNDRRdVFsTmNLOUk0U1dxTWRMSWRRNnN3OGpCZ1dLXzFZTldKdkhfVA?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-11-29T08:56:49Z",
-      "likes": 48
     }
   ]
 }

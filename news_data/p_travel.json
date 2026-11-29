@@ -1,9 +1,42 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-11-29T15:35:33.267078Z",
+  "updatedAt": "2026-11-29T20:27:10.698372Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_travel_news_3244014171",
+      "title": "В Калининградской области запустили туристический поезд с паровозом - Newsroom24",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Newsroom24.",
+      "emoji": "✈️",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTdnNLZERvRmhIS3ZIbThJUjdvTmFYdEJRaEJ2RzRWSVdYbk5LbXBoVE1YWmZWak44OU9Pcy1DX2I5LTdTaWthMEx3VnFtaEw2RkROaUJ6N19kTF8yY2YwczJYOGFDUVpuM1VjTg?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-11-29T18:32:58Z",
+      "likes": 69
+    },
+    {
+      "id": "p_travel_news_4141445138",
+      "title": "В Калининградской области запустили туристическое железнодорожное сообщение - Национальные проекты…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Национальные проекты России.",
+      "emoji": "✈️",
+      "sourceName": "Национальные проекты России",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcC12TXlDWndXcGRBMllMSXd1ZzhORHQ0bDNEcFI5ZXoxLVY4QnU0aXBLc2VZZzhUaTQzZVg4VUZGQ0NBaDlpZEgtMW1BNWFYQUUxNS1rS2xOOFUtYm5RT2lsTExpR3hJSmd6b1owSWNjZDk4MVVGXzYtM3hhckRvbm9iT0dLTHFja0tlRjJxQnN0SW5DMktQWHBjaGpjX1Zsci1yb21ER1RkQVR4ZFlhT3RjeEdOZkdOYllKc0FJQmZiNWlxb3V1T1JERnl2Zw?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-11-29T16:56:00Z",
+      "likes": 73
+    },
+    {
+      "id": "p_travel_news_2100528252",
+      "title": "Узбекистан – страна древних городов и новых туристических возможностей - UZA.uz",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: UZA.uz.",
+      "emoji": "✈️",
+      "sourceName": "UZA.uz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWE9CTF8wMGhpeDdjWGVyYTQ3QmpvVGYzZHRtbjJObHZMRnBiMUtCMTM5WXZ1QXFPMk9yQmhCc2VNUV8tQUxaNy1FY0V5MnJRM2wwZTdRNlBsVTlhZm4yWjJYa1NCMEpUZ3dTYWdoUGExbURqbEplejZHdTFVOENaSURuOTlpcXJHdGRIQ2FXX2NKV0h1ZDFZc0JhN1hGTkFvT1Bn?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-11-29T16:51:29Z",
+      "likes": 82
+    },
     {
       "id": "p_travel_news_1735841645",
       "title": "Проекты из Прикамья получили 5 наград на премии «Маршрут года» - Национальные проекты России",
@@ -25,39 +58,6 @@
       "tag": "Путешествия",
       "publishedAt": "2026-11-29T13:04:16Z",
       "likes": 53
-    },
-    {
-      "id": "p_travel_news_3938298556",
-      "title": "Сколько стоят круизы в 2027 году: одни туристы бронируют теплоходы за 45 тысяч, другие – экспедиции…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Izhlife.",
-      "emoji": "✈️",
-      "sourceName": "Izhlife",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNODB5X21Xd2tPWVBXSWxNX0p5YUs1UGhNUDBuY1NPby1yNDN4WGtnSFJnNkp6cXI1Q0J6ZnQycVMzRTVhaDlkRlMxVUFOTkNqUlhSS1hlLVU5aVFiYkJkNFU0N0tPemJSQ0Q0QklMZGhTNlZQc0RYdzVoUGdsbUFONUFvUGtXQzU1dTNQb0RuX3VDMVUza1diZ0VQOXZHWEJSai10R3dMOW5zdk00WURtZ3VoUVdJdEpNZVdscTdObDZhY2RlTmRhYzNB?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-11-29T12:00:00Z",
-      "likes": 48
-    },
-    {
-      "id": "p_travel_news_3524692673",
-      "title": "Из Алматы в Гонконг без пересадок: новые возможности для путешествий по Азии - Ratel.kz",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Ratel.kz.",
-      "emoji": "✈️",
-      "sourceName": "Ratel.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNME11T0hZX1F2U2xjRkZlOTc2ekVlVXdfcnFSUlJXd2oxNWV6VTA5cG56N0s0V01fa3gtazNKc0Rfc2ctcy0yT1d6ZEVUMTEtVDcwdV9abXJDVzl2WVBnNURLS0sySGtDbGpuVEZqZ1F1MWRwM2g4OXRZLW03MDFETjhWcVFxaE05Y1FRclRuUmNaMnlBTEdvRDE3dUVnNnlP?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-11-29T10:16:41Z",
-      "likes": 10
-    },
-    {
-      "id": "p_travel_news_2844587920",
-      "title": "Российские туристы стонут: известный курорт захватила армия наглых «помогаек», полиция бессильна -…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Tourprom.",
-      "emoji": "✈️",
-      "sourceName": "Tourprom",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jZUd6R3g1RFQ4Rmg2N2hvbWJHeFJkS180R1NmUVNkeTNDMUtPYU9iS20xQUt3Nzc5TTJLdzRVT1pqQmhwaTJZa0VXUQ?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-11-29T09:15:52Z",
-      "likes": 3
     }
   ]
 }

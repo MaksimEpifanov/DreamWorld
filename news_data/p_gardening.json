@@ -1,9 +1,31 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-11-29T15:35:33.267078Z",
+  "updatedAt": "2026-11-29T20:27:10.698372Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_3643544560",
+      "title": "Подготовьте тепличную почву к следующему сезону с тремя простыми ингредиентами - https://zur-sarato…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: https://zur-saratov.ru/.",
+      "emoji": "🌱",
+      "sourceName": "https://zur-saratov.ru/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTkpBQktlWHFRc0xtNGx5TkROWXlFYnpOWWJoUFFDNll1STk4MDh1NHMyY0t2SEVBY0ZLYl95RGM3bjFsUWZRZGE0WHBFc1hsZmVibE1fZmRVUUlkcC1pRy1weXlXRUhKZDNOSmdETDlfVkswM3l6THZ1Z0RPSVZnOXRQbzJKdUlNZk1HeVRVb20xVG5CdUNkcmJnNkQtUVNYZmFzelVvLXR2LTJvT0V2VlVpUUVqQW9WNUNsWTRzVnc2Q0pLb2NvbA?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-11-29T17:00:00Z",
+      "likes": 7
+    },
+    {
+      "id": "p_gardening_news_3648190818",
+      "title": "Толстокожие и сахарные: скупаю уже сейчас эти 3 сорта томатов с мякотью до 2 см - порадуют урожаем…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Про Город Ярославль.",
+      "emoji": "🌱",
+      "sourceName": "Про Город Ярославль",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94dE43UU9HVEFqTmI3cnNZcVowZHZZZURYeFJHalZoWFMycjEtcUZuaWlzajRoZFNKdVBrZnV3TkVMRTc3NjN0Yg?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-11-29T16:43:20Z",
+      "likes": 52
+    },
     {
       "id": "p_gardening_news_2989427297",
       "title": "Не зависит от пчёл и отлично плодоносит в теплице: надёжный гибрид огурцов на новый сезон - Правда.…",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-11-29T12:07:00Z",
       "likes": 37
-    },
-    {
-      "id": "p_gardening_news_189199336",
-      "title": "Эти 6 сортов клубники стоит посадить на даче в 2027 году: крупные сладкие ягоды и урожай, который п…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Peterburg2.ru.",
-      "emoji": "🌱",
-      "sourceName": "Peterburg2.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeGdza1Qwd0RLRUpWN0lZV3M1OWVUUFc3RWN4NTd4OEplUFVJUlVXZ1M2ZTJEZGN4VVg3cThkNkZ6R2pkaXZkcHY3RUl5TkNya3pLV0w4TkY4RmhUaEFxQ0E1dW9VR0NrUmx2a25USXpwZG16STlrbW04TjZiVXZTdUE4aEZwZExtbDRZWHJsOWhiY2pGaE1NdXlCbmMyYllhT0Q3ckV30gGmAUFVX3lxTE94Z3NrVDB3REtFSlY3SVlXczU5ZVRQVzdFY3g1N3g4SmVQVUlSVVdnUzZlMkRkY3hVWDdxOGQ2RnpHamRpdmRwdjdFSXlOQ3JrektXTDhORjhGaFRoQXFDQTV1b1VHQ2tSbHZrblRJenBkbXpJOWttbThONmJVdlN1QThoRnBkTG1sNFlYcmw5aGJjakZoTU11eUJuYzJiWWFPRDdyRXc?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-29T07:21:00Z",
-      "likes": 36
-    },
-    {
-      "id": "p_gardening_news_1996123272",
-      "title": "Высокие технологии помогают садоводам Дон Дуонга ускорить сбор урожая к празднику Тет. - Vietnam.vn",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Vietnam.vn.",
-      "emoji": "🌱",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSElrQU1QTTNxMk1PN2tMSTFRSmc3OGk1MWNteEtMZ2xObUY0R3FHc3pqTFBOM2Nub1RJc20wSk16SXBVV3lLSHhybUl2TlhPUFhYamhUSlctSVdlSkhJZEVSQXIwb2pUVVJtS19aazNZNlJ4NU9zZ3BHV2JKWmNlcUVpZFR6bThxSmdN?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-29T04:40:40Z",
-      "likes": 92
     }
   ]
 }

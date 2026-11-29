@@ -1,6 +1,6 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-11-29T15:35:33.267078Z",
+  "updatedAt": "2026-11-29T20:27:10.698372Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
@@ -27,17 +27,6 @@
       "likes": 5
     },
     {
-      "id": "p_fishing_news_2260318567",
-      "title": "Новые правила электронных аукционов на вылов рыбы - AgroPortal.ua",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: AgroPortal.ua.",
-      "emoji": "🎣",
-      "sourceName": "AgroPortal.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcWhjeWNmUE5JNmN1TEpBSWI5eG5Wc290QUJHNDdFdDB2bUFIMWxDNU90bjNhMFJpQ1Fxc2VjWW9qdTZtcTNUMnJZSlhmbUQzWk5VVkt2SnNYMVJmbDNiR01HQXVSdFJOeUREX1NlS3l1WWllckhPU1BkNjFIbXBOLTgwdnVGRmNo?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-28T15:41:07Z",
-      "likes": 4
-    },
-    {
       "id": "p_fishing_news_1754987638",
       "title": "Лунный календарь рыбака на декабрь 2026: когда рыба будет клевать лучше всего",
       "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: РИА URA.RU.",
@@ -58,6 +47,17 @@
       "tag": "Природа",
       "publishedAt": "2026-11-20T04:04:00Z",
       "likes": 69
+    },
+    {
+      "id": "p_fishing_news_1926519892",
+      "title": "Бесплатная рыбалка в Подмосковье: 22 секретных места, где рыба клюет всегда",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: REGIONS.RU.",
+      "emoji": "🎣",
+      "sourceName": "REGIONS.RU",
+      "sourceUrl": "https://regions.ru/obschestvo/besplatnaja-rybalka-v-podmoskove-22-sekretnyh-mesta-gde-ryba-kljuet-vsegda",
+      "tag": "Природа",
+      "publishedAt": "2026-11-16T05:14:00Z",
+      "likes": 84
     }
   ]
 }

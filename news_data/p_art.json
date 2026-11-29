@@ -1,63 +1,63 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-11-29T15:35:33.267078Z",
+  "updatedAt": "2026-11-29T20:27:10.698372Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_art_news_3950324981",
-      "title": "Богатое наследие экспериментов французско-вьетнамских художников. - Vietnam.vn",
+      "id": "p_art_news_2827719128",
+      "title": "Статьи - Пётр Кончаловский в ММОМА. Что увидеть на выставке «Искусство жизни» - РЕВИЗОР.РУ",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: РЕВИЗОР.РУ.",
+      "emoji": "🎨",
+      "sourceName": "РЕВИЗОР.РУ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWElnVnhzSWc2czAtRmxsRlgyNzRqYi1LcDcyMWNaWnVuY3V4UlN6LTE3aGlneE5MRHlDOGQybS1NRkhXVUhlMTIzSDNVbVRDMEJmU1R0NjNoOUppUWtaTzZrMTRYVGwySjBvWjI1LVFQcjNiMGdLaFByTjNNbS1yRGxpTllKS3dFUEFQWGprWG1lQmVacy02Um5xSzNaT3hac2JR?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-11-29T19:30:19Z",
+      "likes": 72
+    },
+    {
+      "id": "p_art_news_2749513784",
+      "title": "Игорь Новиков, создатель сквота художников «Фурманный переулок», прославляет живое искусство - The…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: The World Inform.",
+      "emoji": "🎨",
+      "sourceName": "The World Inform",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOazhfUHlDYVk1QkRCREJlQm93Y3h2eVY2V1lSd3R1ZFIzTGMtZWNkb2p5NDBtQTI5WDJndHJKRkNSMldMR0xxeFNRN0FNREl2QVRWYXBXYTJZRmtYXzdEMUcwUXdsdExuS0xhbWtyaTdNUmxua0FXTjlyQ1FwRmRHamNtMkFBM3BhVmV2bWdmQXo1cnVPUTUwYWlBVkxxVVFyUjdPM2NpNk1DdzRsR1FyNXgwT3dwT1lQT2pibDZTRFlKN2lMUmtlYQ?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-11-29T19:05:32Z",
+      "likes": 89
+    },
+    {
+      "id": "p_art_news_3535246396",
+      "title": "Энвер Набиев посетил выставку «Придумано и сделано в России» и галерею Ювелирного дома «Кубачи» - D…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Dagpravda.ru.",
+      "emoji": "🎨",
+      "sourceName": "Dagpravda.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaE53TUhzVGVhM2FGeUZucnZlcTZ4SF9WUXk4amhHT0JQNGpmMWVSOEIyNHp5ZUtmMmxsWkp5OHp2VHN6V0RJVkVvU2ZaMlQxbW1tVU42WHRCZUpaSHg1Q3JBNlh3Y0I0RENteGdFZVpPdkhIQlBtYVd0U21JUlNGV1plT3JmbWlSQ293YXVXNU9BdWpPeUFVRA?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-11-29T18:11:13Z",
+      "likes": 33
+    },
+    {
+      "id": "p_art_news_1788945490",
+      "title": "150 лет со дня рождения Константина Брынкуша: в Национальном художественном музее представили работ…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Moldova 1.",
+      "emoji": "🎨",
+      "sourceName": "Moldova 1",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5kRWgtZmRtRXVyOVhsenZfeGF6UHpPQjJZaU9ZZkh0UVItdUVEcjdfOFNjUGdiRlZBTFlXTndja2k?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-11-29T18:00:00Z",
+      "likes": 39
+    },
+    {
+      "id": "p_art_news_2930861669",
+      "title": "Красота Ханоя в разные времена года, изображенная на картинах. - Vietnam.vn",
       "summary": "Краски, свет, вдохновение и новые работы. Источник: Vietnam.vn.",
       "emoji": "🎨",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWXlwRUM5NE9iWHU3TFhMZjQ3Y3U5akFOQm4xM1Noc2FLQnRuSl8xWThmcEttVThEUnpPeVEydDhiNDY5ZnJhTmE2SVZSa1JfUmJtcGdQemF3dmk3OUV4alpYdGMtRVdma2Z2TUJIMTZneHNKM2pWZEQ1V1N2NHFYNGdWck5kUE1m?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ob3BtemtsRnUyUUdHSG1ORnZ3bnV5SkEtLUtXZFZUT2p0VzBldks4M1ZSdDhwT1hpU1JvaVQ1bm9TX29xTTNVWEVDdHdycTRSODJFUnIxSmxYcGswWHNsLUsxWG11c1lpYXVEY1JNLVc1bzQ?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-11-29T15:36:26Z",
-      "likes": 8
-    },
-    {
-      "id": "p_art_news_714340974",
-      "title": "Афиша Бишкека на неделю: киноновинки, выставки и спектакли - 24.KG",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: 24.KG.",
-      "emoji": "🎨",
-      "sourceName": "24.KG",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MWGx6NHNFVW9fRVhzZ1RuRzFNdTBFcl83NUk1cmNxMFdPWkxYODFmVFg3allNekRFOS1VVUs2QWdBWW9NY0thRDJzSkI0SWlVWlVIeUFlVjM5T0tjdjlpc1BZY25xMms?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-11-29T13:00:48Z",
-      "likes": 78
-    },
-    {
-      "id": "p_art_news_1074156949",
-      "title": "Выставка «Дорога на Север» откроется в Мурманске: взгляд молодых художников на суровый край - Вечер…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Вечерний Мурманск.",
-      "emoji": "🎨",
-      "sourceName": "Вечерний Мурманск",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZDBsUTE5anFuVmJXZVU5ZEMzNFRiZFBaZkRTOWtLZ2lMOWxCWXRscHpJc3JrdUdVX3NYQVptcDRjLXpxczd4NEJMYlJlbmpYcmtkT3hlcU5BaWg1VmkwMEdnVThCZWRmeTNWYzc0NE1wWWZiNVZoUk9zY3FyRFpieWl3d3dEdkUtM1BybHY2M0NBRDk4MlhndWJETW1BZmRNa08yXzROZ0pDU2hzcGYtR29EVENEdDNUMjA2QWdZbjZZNUFlMVZ3?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-11-29T12:45:00Z",
-      "likes": 50
-    },
-    {
-      "id": "p_art_news_1163030229",
-      "title": "Хошимин: 125 молодых художников собрались на выставке Клуба молодых художников 2026 года. - Vietnam…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Vietnam.vn.",
-      "emoji": "🎨",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQmYwcEtCcXMxWTRXUEl2eXI1Rmxtb2lkeE1ITVpoUDA3LUU5NDNpQ3c4X1ZzOXI1Yl8yVUpuZzNFa3B5MGxZYTFyN3JMbUUxZkFnbS1PWFhvZ2xlMDBONDVhMHlQT1IxUUF5RlhXc2tqbkZrb2EyZm5iM0R4dENoekx5eFR1Z2kwakhubldZZ3k3SU04?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-11-29T12:30:36Z",
-      "likes": 78
-    },
-    {
-      "id": "p_art_news_2950296241",
-      "title": "«Красота в простых вещах»: молодые ставропольские художники представили новый проект - Победа 26",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Победа 26.",
-      "emoji": "🎨",
-      "sourceName": "Победа 26",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd05CdDF6dmoxdGh4MHZPVzVKdzNUSXRmS2JtTjVHS0hJd3ZITmdNMnJwVDRVUWprSUF2Z1VmWC1hTTJRNDR0anpBVWtwS2x1TTBBVVZOcGttTGVad2pxUDU2ZlRPbG1PR1l4VXVya1V5SUNJUVpzSU5JWjZzREMwVzd4S3RUTTRMcURBZVpPUk5ZcFlGYV95Z3F4OFZ6UlBoUHZGbUk2WEt0aWUxQjlxQ2ZXZGNUVVBVLUtZcHpkeEF3WTFkc1owcWdYc3hRVDRGWGZpSw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-11-29T12:14:30Z",
-      "likes": 21
+      "publishedAt": "2026-11-29T17:52:53Z",
+      "likes": 17
     }
   ]
 }

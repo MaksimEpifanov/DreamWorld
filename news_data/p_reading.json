@@ -1,19 +1,19 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-11-29T15:35:33.267078Z",
+  "updatedAt": "2026-11-29T20:27:10.698372Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_3074488494",
+      "id": "p_reading_news_1207934299",
       "title": "В Сургутском районе назовут имена победителей конкурса «Читатель года – 2026» - Вестник Сургутского…",
       "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Вестник Сургутского района.",
       "emoji": "📖",
       "sourceName": "Вестник Сургутского района",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNXExcG1OT1A3LUVWNEo5bGx4T3NwcVpOcVB3STFXRWZyQS14NDNJM0VRRmdjY2tWVk1IVzYzbW9xTXZEak9wdWcwTTlFNVMtS2ZkbHNaWXlyYVVIVmlTdWxvQU11bnlEcWRFZVFLZTBVQi12bFExZE5GeUxDYzJaSkhNdGdTR0xONTRRRDAzeU94d1BGTGJRT3MtbGdqV1VEZ2E1UnZVb0hrZkxoWXdN?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObDBPRDZvWk40TDl0aXBtZW9fN0NwMWRnTm5sZ2JwWU9fUnFxNmwwcTNTZVZmejlFaF81cW8tV0RZWjI2QUlrWm96SktSNXdPUmxsSzlITzhrTU5VLTVOVjZfbjd2aWFDTGI0MzZhUzloYnlyWU5kTjZ2eU1nOGZaZ3lqMERUdVF1Si1OWHJvZ0k1OGtaLXVveFNPVkx5RXJnSTAwMWJXYUFseVZqWlBsQlMySXRCNnM?oc=5",
       "tag": "Книги",
       "publishedAt": "2026-11-29T14:55:00Z",
-      "likes": 7
+      "likes": 74
     },
     {
       "id": "p_reading_news_80091853",
@@ -38,6 +38,17 @@
       "likes": 5
     },
     {
+      "id": "p_reading_news_3934911380",
+      "title": "Прогнозирование тенденций в жанре любовных романов в 2027 году - Vietnam.vn",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
+      "emoji": "📖",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYnM5NEdJQlZKVWR2OG1EcGYzMmlVVW1DbXJ3NjR5dE5tNEsyZnkxVGQ3dkhFdmtQNGJTcUdUUnVjeTRkdTVEano3T0ZKU3ZYTGFfT0lDWFR5SW5kdlBaX0FKdE01dnBZX2dRck9sZU8wVmx6c3hQYjdYVXRnZXNCNnV4TDk?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-11-29T12:47:49Z",
+      "likes": 6
+    },
+    {
       "id": "p_reading_news_1433948741",
       "title": "Пять книг, которые стоит прочитать каждому: рекомендации литературного критика - МегаТюмень",
       "summary": "Читательские марафоны, закладки и споры о финалах. Источник: МегаТюмень.",
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-11-29T11:14:00Z",
       "likes": 62
-    },
-    {
-      "id": "p_reading_news_4294571686",
-      "title": "На избирательном участке в Караганде жители обменивались книгами - Телеканал «Астана»",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Телеканал «Астана».",
-      "emoji": "📖",
-      "sourceName": "Телеканал «Астана»",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mODd3akVqUUFfMWFBRkMzWHMtV3libTRLeHRtaGpqSlZzZjMwZmpqZERpRTAwbV9POW1HSERMNHQwdzBOWDUzd2Vya9IBUEFVX3lxTFByVU9ITmVaUjVyUk9Ga1FQQU1IZDktV2IzVk44NFhEeGt5OUgxY3I1X3NvNDdvdkhfSGs1LUg2MldjY0xLQnRLNXBfekNTVjhl?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-11-29T10:17:00Z",
-      "likes": 36
     }
   ]
 }

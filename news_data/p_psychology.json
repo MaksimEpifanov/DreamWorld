@@ -1,12 +1,34 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-11-29T15:35:33.267078Z",
+  "updatedAt": "2026-11-29T20:27:10.698372Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
+      "id": "p_psychology_news_2976382580",
+      "title": "Умерший человек снова снится - психологи объяснили, что это значит - Cursorinfo",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Cursorinfo.",
+      "emoji": "🧠",
+      "sourceName": "Cursorinfo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSnR1NjZ2bzR0WDBCUUE3ZFFvYi1XN2JxOHdINEUxT3VZTEp4UXMyZlNrQ3Q4ejFsV0kzUDNjdGZUQmpIb1dMcm4zbXhfZXRwd2d5TEV4N2pEdlJHQ0IwMkt5M2xKNWg1Y2d0Sm9iMTVSaEowT09leVo3c0ItNWVBVjBtYjZxdTRzQkdYOHlnZDdndTg4a1ozUHdWaVc5OXZyMWxINmxuc0JVQzjSAasBQVVfeXFMTUp0dTY2dm80dFgwQlFBN2RRb2ItVzdicTh3SDRFMU91WUxKeFFzMmZTa0N0OHoxbFdJM1AzY3RmVEJqSG9XTHJuM214X2V0cHdneUxFeDdqRHZSR0NCMDJLeTNsSjVoNWNndEpvYjE1UmhKME9PZXlaN3NCLTVlQVYwbWI2cXU0c0JHWDh5Z2Q3Z3U4OGtaM1B3VmlXOTl2cjFsSDZsbnNCVUM4?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-11-29T18:00:08Z",
+      "likes": 45
+    },
+    {
+      "id": "p_psychology_news_2154563237",
+      "title": "«Неделя психологии» объединила более 217 тысяч нижегородских учащихся - Время Н",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Время Н.",
+      "emoji": "🧠",
+      "sourceName": "Время Н",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9qQ2REVW1fUzF1U25TZnFNUWF5eUxiSDhwdVZxbkdVY1ltM3N0VkNhbFNrWTRQNnVCcUJIRTNCdEQ4UXVtY2JmMXZB?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-11-29T16:45:00Z",
+      "likes": 39
+    },
+    {
       "id": "p_psychology_news_3252746615",
-      "title": "Цвет настроения леопардовый: психолог рассказала, что стоит за любовью к анималистичным принтам в о…",
+      "title": "Психолог объяснила, почему женщины любят животные принты - Магнитогорский рабочий",
       "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Магнитогорский рабочий.",
       "emoji": "🧠",
       "sourceName": "Магнитогорский рабочий",
@@ -36,28 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-11-29T08:00:00Z",
       "likes": 22
-    },
-    {
-      "id": "p_psychology_news_1114743698",
-      "title": "Как токсичные отношения влияют на ваше здоровье: помимо психического здоровья, они также могут оказ…",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Mixnews.",
-      "emoji": "🧠",
-      "sourceName": "Mixnews",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORF9hREUxRzVpX2stZG5kR1EtZ0hJOW9vbk0zX19QZ1c2N2hpcF8tTlZieGlDQmZWV01iOEF2c2RaSmRpcXVpQUJLcVRJVWQ5YmlXcTJoR09xdFZJWXVDYWZxcDhWd2ltbHpmeDEybnl6MzRJUll4Zm5zNGViU2JneU50Y2NfeDh2YXUwSWx1cTdZbFMyUzJwYWZ6dlg3V1VIMXkxT2o5ZlhjWW05ak1vVndtMVFkVWV1YTVDR2dYX3B5bTVIOWsteXVOSHFwTVRxb2tOSFhJUjNodllEcUw4NkR5RVFMZF9TZEp1V2FuajdzU1BjV2V5Z2dxZ3dCTmE3Zm9r?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-11-29T07:59:26Z",
-      "likes": 81
-    },
-    {
-      "id": "p_psychology_news_1630601454",
-      "title": "Привычки людей, которые отталкивают окружающих, назвали психологи - Cursorinfo",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Cursorinfo.",
-      "emoji": "🧠",
-      "sourceName": "Cursorinfo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONXpWVVd2b3RibW1FblhPVjlKbEFUVm9La3N1N04xZEdJSC00Nzl0QWh2cjJTb1FDUUJSNXZoWlFZVi10emQzOUxUVmlKeWlTeDF2RkxKcHg4eW9KYjJZWE9hWTlWN2RMQTBSdUp0RDhxeFNjUGdITl81YmtYVU4yc3RyNTAxM2VLVUo3eVMwNThrMmwzQW1zdFNnb3UwYzU1TzhXaVdtb2TSAa4BQVVfeXFMUExXMkg1d1FLMEd5bzlHZWJzRlJIQUUxYXRQVEdxOFYweDhnUmlJd1dmX0xuMXZST3Iyd09oak5vTEp5R1hjUjNlSGRHU01GYkJ1ZDN5ZXdtWnJfcGpwYVdEb1NkX2ktY1ppMUxfN0RNVzhrWlJYTGd3RG5ycnVsMHYyN3VvbGhFTlRkaHFsNjY5YmNvODRmeDY4RHZONXA1Mkx1Qk04Ry1YOHJKUHh3?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-11-28T18:30:26Z",
-      "likes": 83
     }
   ]
 }

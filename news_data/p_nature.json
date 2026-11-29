@@ -1,9 +1,42 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-11-29T15:35:33.267078Z",
+  "updatedAt": "2026-11-29T20:27:10.698372Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_nature_news_4073476102",
+      "title": "Слоновьи бивни и шкура льва: в Кении задержали директора заповедника, где обитают последние северны…",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: NEWS.am.",
+      "emoji": "🌲",
+      "sourceName": "NEWS.am",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBaS2lnR2dtdFMxNTh4Y1BIMHJ5NHd1WFZHeTA2TG16OUJ0OWQtZlYzaUR6OV9EOXVpOUNwaERJUDJNR1g1R0E?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-11-29T17:22:00Z",
+      "likes": 27
+    },
+    {
+      "id": "p_nature_news_2705733575",
+      "title": "Встреча среди лесов и болот: исследователи Чернобыля опубликовали видео с гигантским животным - 5.ua",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: 5.ua.",
+      "emoji": "🌲",
+      "sourceName": "5.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE94Vzdnalc5R1ZRTTB5SERsYmlTaU1wcDhfbmFlVVlUcW5KR2daVk83ZjFUOHZwcHU3M25aRkJmSzJESXkxeXU2X282aw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-11-29T15:42:00Z",
+      "likes": 25
+    },
+    {
+      "id": "p_nature_news_484496407",
+      "title": "Дикие животные заселяют запретную зону Чернобыля - DW.com",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: DW.com.",
+      "emoji": "🌲",
+      "sourceName": "DW.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcUFjNENmc2JKTnI3YzNSdmllV0ZHY1VqOHRnTElXVzdnYUNzY3M5QWtrU21VYzJWTEszb3VRS0xzTXA5MmZwTDRCODFEeE00QUNNOFJ0T3hTRWVCWHZ1YkhqWkNPampCTUkzSmJzQ3c4MkJwVnZGeUlpc0syVmVSUkQ0aUJZRmZq?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-11-29T14:14:23Z",
+      "likes": 74
+    },
     {
       "id": "p_nature_news_408133261",
       "title": "В заповеднике «Брянский лес» рассказали о «сезоне жира» у диких кабанов - prospect.com.ru",
@@ -25,39 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-11-29T06:38:16Z",
       "likes": 52
-    },
-    {
-      "id": "p_nature_news_3198379760",
-      "title": "Снежный барс запечатлён фотоловушкой в Гиссарском заповеднике - egementimes.kz",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: egementimes.kz.",
-      "emoji": "🌲",
-      "sourceName": "egementimes.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcEtDb01ZaFRKUnoweER2Ylo0bk9BYlFZTkxQUnE4bDduN3d3T3dfUGdiNW9nRXlXMmRaTGpLN29xSDNteHNxRWp6WjNBejBUOVQ5V3VybVY2dVdJU1JJVUhWNmd6ei1YanhDQ1llRFpfSVk4Vm1WX0xaMUkwVzZIODJtdzRvUXJ6aHc?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-29T00:30:58Z",
-      "likes": 35
-    },
-    {
-      "id": "p_nature_news_2275580562",
-      "title": "130 лет со дня рождения Максима Зверева: ученый, который писал о природе - Check-point.kz",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Check-point.kz.",
-      "emoji": "🌲",
-      "sourceName": "Check-point.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Hd2pfakV5ZmJqbE1Zcks2RHBHQW5TaS1FZHd1SUxxajlhVmNBbVBkQ0l1bTJiTTlPdUpleTZoZ08td3FkeDJXSlRZdUZVUTZCRXo3Mnhn?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-28T18:18:28Z",
-      "likes": 68
-    },
-    {
-      "id": "p_nature_news_1402679855",
-      "title": "Этого никто не ожидал: в Чернобыле ученые встретили лесного гиганта (видео) - ТСН",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: ТСН.",
-      "emoji": "🌲",
-      "sourceName": "ТСН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOVh4SWVJZ0JrQ2tSQUtLeFNneXpxcUtOMHctMjlVNDVVd3A1enZHay16WmNpY0s4QWVfNzN5VUxidFdhT1kxSE9BUkw0ZmFNcXNncTc3TThwWkVpQkdTSHA3eDhCcGl2U1Y5eE9OTkhPbEdZdXJ2OFl6b0xPRWVYaEY0V3VqU1N4TVNDR2tJWmRQN1lYelFrdEdMME5nb1Y2NUwyYVV1YjRvU2pZT1Z4T1B5WUd0NTQ2TWExadIBvAFBVV95cUxPOVh4SWVJZ0JrQ2tSQUtLeFNneXpxcUtOMHctMjlVNDVVd3A1enZHay16WmNpY0s4QWVfNzN5VUxidFdhT1kxSE9BUkw0ZmFNcXNncTc3TThwWkVpQkdTSHA3eDhCcGl2U1Y5eE9OTkhPbEdZdXJ2OFl6b0xPRWVYaEY0V3VqU1N4TVNDR2tJWmRQN1lYelFrdEdMME5nb1Y2NUwyYVV1YjRvU2pZT1Z4T1B5WUd0NTQ2TWExaQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-28T16:50:45Z",
-      "likes": 86
     }
   ]
 }

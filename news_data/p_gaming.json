@@ -1,63 +1,63 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-11-29T15:35:33.267078Z",
+  "updatedAt": "2026-11-29T20:27:10.698372Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gaming_news_1332982632",
-      "title": "«С каменным сердцем». Разин поделился ожиданиями от игры с «Металлургом» в Магнитогорске - www.cham…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: www.championat.ru.",
-      "emoji": "🎮",
-      "sourceName": "www.championat.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMW9zREZGT2JORTlqRFBnbWZyNVBIWGtrTFB6ZzdNcTc1enI2TDd6eFN3bWVLN1J1QS1nTFF1MkRQTGQxSTJHNFFzN0RySDQ4LUFsTE80QUhrbjA5b1dwbUVieHZKMUs3UUNXMV8xaWl2OWluTW95Y3hucW40bDJrT0N6V0tUNlUxdzhRai1YNmxiNHFkRkJhS0tob191SDFCRHdVWWdhUTlnT1Q1STdGbElubGs0LVFoY1RDZ0lzNXJ6R2NTUjF2TXV2eDBWM1dGaHo0?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-11-29T15:26:19Z",
-      "likes": 76
-    },
-    {
-      "id": "p_gaming_news_1252547751",
-      "title": "BLAST проведёт 4 турнира по Dota 2 в 2027 году — первый пройдёт с Fearless Draft - https://www.cham…",
+      "id": "p_gaming_news_4215309800",
+      "title": "Стало известно, что определил VAR в эпизоде с голом Тимбера в игре «Арсенала» с «Ман Сити» - https:…",
       "summary": "Кооп, рейды и вечерние катки. Источник: https://www.championat.ru/.",
       "emoji": "🎮",
       "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMXpfM0h1bTA1bjFQZy1nd29UZEtxb2NDT3I0QlNuU2t4dGhWYnExd0w2MEw4OG1jdTBKXzlFZ2dvUHJvbWk4ZTBrQTVVMTRqRTlWYXEtWWVQVjUzRkNHNHRvNTVkT3JjT3lETEwtTGswUnlGMFZ1ZXl2Y08ybnRSNTRmdmxTZjEtWlc3UzAxb0Myakp3VXpMYUY4ZVNCMGdKTTdZc0h3VEctMjlldGlaNjlBanRtOGR3VmlSS3drYXdWenBtd0RDcmZyaGJRS2pt?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdFpKMDlKcDU4YVNXbWJHTlBhOVZSZktMWGFpMjBVR0R0R0wzTDVuRjJwZHlqSWtaU3YxaWllS0tneXcyTnhHaXZuSDgtYm1uZF9oZjVzOFVZSXVkd3g1ejhDM0pYWkxITUFSYXF4OUtYblRKUUR0dS1IZ3c0c3JwQ0xmYTBzamVfczVVNEItN0Y4X3FfUWdEQ3BoU1pyb1lWMmttZm9zaDBGYzA5aVZScDM0WjRwSnNNRzNia3lmQlhObjJMb2dtOUpTZ3JGQ2VWZW91QkxB?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-11-29T15:19:15Z",
+      "publishedAt": "2026-11-29T19:27:26Z",
+      "likes": 66
+    },
+    {
+      "id": "p_gaming_news_1048551419",
+      "title": "Касадо – об игре против «Барселоны»: «Для меня это было непривычно» - Евро-Футбол",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Евро-Футбол.",
+      "emoji": "🎮",
+      "sourceName": "Евро-Футбол",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRE1WN3pCU0tTRTFPaHdvN0Y4MGVRS2R4eVRNOHJKU1BzeWE2NERXZkZ2ZXg4UjUxUmF1M0pCajVHRFQ1YzBOQ2s1V3Z4NzNKNWJKNzItTG9sY002TFQ4XzZ6YjhFUEZVRXVFOVl1Y0lWVTQzQzdpcFFGRzJ3MG1nMGVQV0NyTDhTUi1DWGhzYjZjWkhQVDNWUWxQX2l5WkhLOERoZDFjeFZSekYxbjUzWVRybDVxYjgtU3c?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-11-29T18:45:38Z",
+      "likes": 4
+    },
+    {
+      "id": "p_gaming_news_31255929",
+      "title": "GTA VI запустили на Android: процессор RedMagic 11 Pro загрузился на 100% - iXBT.com",
+      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.com.",
+      "emoji": "🎮",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTUU0OE5SQUNqNUgwLWc4WWJHRHpycVdUMVF5eEZoazFOTC0zR0cyMGpVcldYUmlOQnRqMGdnblVRTnpLN2g4b1YzR2E0TXRtcThFNGlyeW1CdkpuaGFteGdwazNXUU9lQnBvbEREOF9tRXVjS1FuemtxcmU0OG1zcG1LcnB2dFBvcEFqOXFMQzBPNk1GekltYXBwcEthRU9vdlFNQlF1dFQzSmhPU0ZobGdSUU_SAboBQVVfeXFMUHhEMVpITXozak5Ddl90aDJMUXZhQ3hsMjJfY0cxWVZyOUI0bDRCRElxTEQ4YkJSZmRqYi1iQnh0TXc1VXJ6WUxpN3J5bTctazRvRGhMakJ6ZlBydzE3ZEtmbHN6M0tESjV1SlI2dWlYb0F3dlhwYWt5bkM3TjVEX3I3SzdKU0xqOUVmNDVPVElTRUtiZENFdkxlcVNYQkM0bEc3OGtqdzVSeFNrSWJYOHlfN0JfVjUwcXBn?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-11-29T18:22:00Z",
+      "likes": 30
+    },
+    {
+      "id": "p_gaming_news_2719068362",
+      "title": "Босс Epic с маниакальной одержимостью продолжает продвигать идею ИИ-игр в массы на примере программ…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
+      "emoji": "🎮",
+      "sourceName": "GoHa.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMmh6WjNhVXJtdmJ4ZWY1SGFWb1J5cnQ2OXJlRVduanYyTThjV0VYQjZxT0JNdWtibDg1bEJVTW9wYTMzVWR3ZEJkWG9vSVV0bHNLYXFEdUJEc2tYQ1NOajNoQ0tETlQ4ZjhFNVJCQWRtLTNNa2ZuUHlkdEFvcWJyTEtRd3NFWWlnMmNPNnNEYVZBckVOMkpjaEVDYXB6cTFVczhwd3hRY2lUU1NyNktrR0huQmp0bnlQejB1WHI5RlNRb3d2X1A2OU9QWF91Rk14VGc?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-11-29T18:20:57Z",
+      "likes": 36
+    },
+    {
+      "id": "p_gaming_news_3822792359",
+      "title": "У нас есть GTA 6 дома: ПК-бояре обновили рекорд пикового онлайна Red Dead Redemption 2, а заодно и…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
+      "emoji": "🎮",
+      "sourceName": "GoHa.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeWxhMnBMVXJtVFBHM2RfM0prbU9MSGFlaHFQNnliNWVfZ0pGSkh1WjlWbG5rSG1DdzBUTWtOcHBZTGw0Q3ZUV3BmMWtTdHdfdjJoQ3I0OEUyYkhBN1RDTDE0OGtwZXViUV92N3ptdkRaNVB4eE5UYkJoY1VSa25KZnhMbllUb2NIQnI3WVExNkJoUVZlNXk0U3VfS19oSk43ZnF5NkJmSFRKQ1RUU1lrV0pOb0Jnb2VVYUx1VFhJb2drdzRPa3prNnVGZzNOWkFQZDYzOE1zSldsdw?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-11-29T18:18:14Z",
       "likes": 49
-    },
-    {
-      "id": "p_gaming_news_250761177",
-      "title": "Snapmatic в GTA VI: как Instagram-клон стал ключевой частью игры - https://dungen.ru/",
-      "summary": "Кооп, рейды и вечерние катки. Источник: https://dungen.ru/.",
-      "emoji": "🎮",
-      "sourceName": "https://dungen.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sYjl0b24weGJFOU9zNjl6UElqZnV0NTVLdFkzZ2RURV9fQ2lzbWdka2NQM2ZhWGYyMlo2SFVvaUNleVgwYUJPcmpLVGhQNTVqZHhuZXRRdmEyVGF2ZmF3ZFhfMmZPbTZaT3c?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-11-29T15:17:56Z",
-      "likes": 25
-    },
-    {
-      "id": "p_gaming_news_2820883209",
-      "title": "Phantom Blade Zero: ноябрьский патч снизил расход RAM и VRAM - games.gg",
-      "summary": "Кооп, рейды и вечерние катки. Источник: games.gg.",
-      "emoji": "🎮",
-      "sourceName": "games.gg",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQYjgtOFhMRmNaZ2ZUT19CYjZUU0tjM0lYZExDbXZyQ3FlcFhENnFYdEt3dW9PT2RyWndFVUtWaE04Qzl6bmlsRXB1NzZTb3pyaFR4bDcyN2JyVmxvUlNXYlRUeGlfd25qTjNzV0tkR09qYVdXSHlFSVMtX043d1JMVWNyWERIMTlfcGQwbGM3T1Z6N182UEVDN3E2OXRGWWQtRXN0TzRhUEZmRnFvMW9TSmxLTldnLTdfT0VYQm01MnlGYUE2aUdTUEMtb0ZaUEdaZy0wUlZka3NXemYyUEs5WTNGOWZlTFpvNGxHT1ZadVBEblN3OFBKNUtHRTREeS1aaS1jdDlrRTdnRU9MOGpIUkFKVnBoaUtEM3d0NGMybXZ5cy12bV9CSnZiLUo1eHB1ZnhGMDBLbWJEWnJzM0xzVUZLSUdtZEd2T3dneEZBQS1pZ0NNdFNmb0pxWFZrVmNHWXdUUFRaVmpqdw?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-11-29T15:03:10Z",
-      "likes": 67
-    },
-    {
-      "id": "p_gaming_news_1884056889",
-      "title": "«Хорошо поговорили после прошлой игры». Разин оценил разгромную победу СКА над «Салаватом» - https:…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: https://www.championat.ru/.",
-      "emoji": "🎮",
-      "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMFZXVWI3OUo2dUtZcE55b0hZLUIyVE4tR3lTUkQ4VnlQVndGclgtTkIzNF9CZVZFaG9PN2lMbk5mUnNSQkgyTDFVeVRHTEZ5RHlfcTg2d1lqVXlNTm5Rc0RVa1lZSlMyZnFSVmItd1JYNm1Pa3FiMkdPNVVxdl9wazV2d1BidV93QUdmNVMzdWY4M2hVZjJySTBza0FHRm1jZHFRdDFIRHIxUlRqN1prcnI4Q3JBZHVtdHFrNHJBNi12NGtucXI0b2dxSGo4MjI2a29pM2p3?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-11-29T15:00:07Z",
-      "likes": 53
     }
   ]
 }

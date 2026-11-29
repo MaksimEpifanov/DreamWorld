@@ -1,9 +1,31 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-11-29T15:35:33.267078Z",
+  "updatedAt": "2026-11-29T20:27:10.698372Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_1436520654",
+      "title": "Купили игрушку для питомца, а он не оценил? Отнесите бездомным животным на площадь Мира - 420on.cz",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: 420on.cz.",
+      "emoji": "🐾",
+      "sourceName": "420on.cz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcWtUNTBlQXh5djdVXzd6WW9oOFVSblY4R1czU09zTk9rRjRQUXloeUxvZXB0T21lc0I2bzVMR3ZDekhtM2VCSUV0dVo2XzJBdXRFclA3dDFqVm5TMHdOWWRxMEZvUXQyaFJ3MmNIS2h3YjlOYXRoMUc4MXM4TlYxQ0ZwQUJiV3NvWG9rc0FWZFNjeGR0TlUybDhORjRwb3pkU3ZLUld3MVkzQ0JyUG9PeklHd21OekVMclFzSXdOTlNsUU44?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-11-29T17:00:00Z",
+      "likes": 89
+    },
+    {
+      "id": "p_animals_news_3925330304",
+      "title": "Какой сегодня праздник: Всемирный день домашних животных - Хабаровский край сегодня",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Хабаровский край сегодня.",
+      "emoji": "🐾",
+      "sourceName": "Хабаровский край сегодня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yUjRrVU9EQjdUZkw3bDBlWUdMa2xWRGR1dUhkZ1Z6MWlDYWlMdzFGdVNjN18wY1BLdXlFSUFpVUpETklRWXh1QUFUdDRnN291?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-11-29T16:30:38Z",
+      "likes": 48
+    },
     {
       "id": "p_animals_news_1702596292",
       "title": "В Тюмени организовали благотворительный сбор помощи для приюта «Лучший друг» - Тюменская область се…",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-11-29T12:50:14Z",
       "likes": 55
-    },
-    {
-      "id": "p_animals_news_2831717887",
-      "title": "«Разбивали окна и спасали животных»: подробности ночного пожара в ямальском приюте «Умка» - URA.RU",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: URA.RU.",
-      "emoji": "🐾",
-      "sourceName": "URA.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE03VS1HYlRUU0xuMnFvUzdydjdBNC1VQ0FoMzlFUE40Q0FzRno1YWJaRmlKc2dDODFuaEdGa0NfY0NpYkhLTmt3?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-29T12:48:00Z",
-      "likes": 25
-    },
-    {
-      "id": "p_animals_news_492654694",
-      "title": "В тюменской \"Конторе пароходства\" принимают корма и лекарства для бездомных животных - Тюменская ли…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Тюменская линия.",
-      "emoji": "🐾",
-      "sourceName": "Тюменская линия",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1RTGNoUTRvZWRxaGJQWHFFcjlzalZVNFFuR3J6R2hMVDBGMHd0OHRnTWpGNmpUN1FXTXp2SGhhNA?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-29T12:34:00Z",
-      "likes": 10
     }
   ]
 }

@@ -1,9 +1,20 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-11-29T15:35:33.267078Z",
+  "updatedAt": "2026-11-29T20:27:10.698372Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_selfdev_news_1623008222",
+      "title": "Тамбовским студентам рассказали о семейных ценностях и саморазвитии - Тамбовская жизнь",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Тамбовская жизнь.",
+      "emoji": "🚀",
+      "sourceName": "Тамбовская жизнь",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNVpFSzdUbDVhWGxncEgzbWFtcHVjYWRYUmg3ZEI2Vl9XY0F1Q21XdmNiMEJtb2Q1U01qLUFaVDQyaWhuSmo2YUtyam1MaFl2TmRrRnYtd0dCaTZjNzVWTmJsSzdRaDl3dTg1OUQ2ZGZraWdrQTJYbnlFWnNWSVN3c2I3cURrcFUzOV9Ic0hWdEd0ZzlTSEd2M2dIODROYjdRV2JUcjNEM3lXc1B6LTZpUTBaUW1JamxpTUtn?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-11-29T16:19:00Z",
+      "likes": 8
+    },
     {
       "id": "p_selfdev_news_3632344574",
       "title": "Раки: от неопределенности к продуктивности — гороскоп на неделю - MY.UA",
@@ -25,17 +36,6 @@
       "tag": "Книги",
       "publishedAt": "2026-11-29T06:47:55Z",
       "likes": 58
-    },
-    {
-      "id": "p_selfdev_news_1623008222",
-      "title": "Тамбовским студентам рассказали о семейных ценностях и саморазвитии - Тамбовская жизнь",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Тамбовская жизнь.",
-      "emoji": "🚀",
-      "sourceName": "Тамбовская жизнь",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNVpFSzdUbDVhWGxncEgzbWFtcHVjYWRYUmg3ZEI2Vl9XY0F1Q21XdmNiMEJtb2Q1U01qLUFaVDQyaWhuSmo2YUtyam1MaFl2TmRrRnYtd0dCaTZjNzVWTmJsSzdRaDl3dTg1OUQ2ZGZraWdrQTJYbnlFWnNWSVN3c2I3cURrcFUzOV9Ic0hWdEd0ZzlTSEd2M2dIODROYjdRV2JUcjNEM3lXc1B6LTZpUTBaUW1JamxpTUtn?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-11-29T05:59:11Z",
-      "likes": 8
     },
     {
       "id": "p_selfdev_news_2355987180",

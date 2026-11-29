@@ -1,9 +1,31 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-11-29T15:35:33.267078Z",
+  "updatedAt": "2026-11-29T20:27:10.698372Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_3370332961",
+      "title": "Белорусам придется менять рецепты оливье на Новый год? Врач объяснила, чем заменить колбасу - Минск…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Минская правда.",
+      "emoji": "🍜",
+      "sourceName": "Минская правда",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkFNVmhKSmhoWWlWY1ZtNF94cDJwQjNMTG1nX1h4QU8wbXBzRnZZaXJOM0JXLWROTU9mbjBVNGVsU005Znc4SzhtQmkzVURQbmp6ck9ZUGFwRHFiYktSLVl3dnVaYmplVzVFazRoYWVkNmJyd3RJZERHQmFSTlEtVXZXaU42blc4MGx6aHBlUXA2Wjc1eW5kMzBCUjVidXdVcm9EbGdseVI0UklRc3hEbEp5ZXpxQ1ZZ?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-11-29T18:46:45Z",
+      "likes": 89
+    },
+    {
+      "id": "p_food_news_1680549139",
+      "title": "Названы русские блюда, которые больше всего удивляют иностранцев - URA.RU",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: URA.RU.",
+      "emoji": "🍜",
+      "sourceName": "URA.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1DZGpvQXg2VWdVTzA2SGVodWozclZncGNESExNM0ZmZEwxS1NOS1ppWGJlekl3N3djQjUtSU1fNVpkaDlHLWVz?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-11-29T16:24:00Z",
+      "likes": 84
+    },
     {
       "id": "p_food_news_3030380852",
       "title": "Простые рецепты, настоящие эмоции: «Народный повар» возвращается с новым сезоном - ОНТ",
@@ -16,48 +38,26 @@
       "likes": 59
     },
     {
-      "id": "p_food_news_3448764854",
+      "id": "p_food_news_1591570891",
+      "title": "В Бугульме прошел «Кулинарный поединок» - новости бугульмы",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: новости бугульмы.",
+      "emoji": "🍜",
+      "sourceName": "новости бугульмы",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNU1NST0FZVmdFNUFXeUdoYVNtNmhvWHJVVkRtTmMzNWNkRnNjSThFWUN4Zk5QZjhHRWlYUFVLWWxld0FCQ0NMelh4OGRIQlpRS1NuM3A0bFRNT3JHdTNtdS1GeE9qLVZpdFRPTWJ4QjZiUTJYSnl5dlhiNG43ZjZIWA?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-11-29T12:13:11Z",
+      "likes": 53
+    },
+    {
+      "id": "p_food_news_932191819",
       "title": "Деруны снова в моде: три кулинарных тренда, которые удивят мир в 2027 году (рецепты) - KP.UA",
       "summary": "Рецепты, вкусы и уютные ужины. Источник: KP.UA.",
       "emoji": "🍜",
       "sourceName": "KP.UA",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa3dtWmlDSlgyS2hfWFRUWEZ4UDZxalZqcEZoZFFDSUQwYXpYRUZsYkVtMHQ3V2hkWDFwOHBUd2NWRzJpREEzZVVLYjVmUVloZWJRNnA0YUlFNVF6OXhpVHFLOVJMb0NjbzN0dUsxTThPLWpXTXAyd0h0UTdqWUdGZmRTS3AzWU84N3hSVjJuX2g0SVBPcmdHRHA4LVJHX0kyTXFHZFVTcGFXNlNVeURB0gGuAUFVX3lxTE85aWViWlpLdGJWY1RIUEZSeGswZmctR0hpTW53aDFQSnlBZUp1SFR4NWJKUTBOR0I4YVpSemRDLXprczFDS3Z6ZEpHWGZrRzJuUTdMcTZvWXgtSVY1TjhRT3RHQTAyLU0zQ3pLSHYydnVka1h3dUdLWG5qbW43UlBHaHREeVQ3SEtZd3V5X2d0Q0FUYUhlM2VyblMxVVpWSENOaFpWc2V6SUZSaU5udw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOWllYlpaS3RiVmNUSFBGUnhrMGZnLUdIaU1ud2gxUEp5QWVKdUhUeDViSlEwTkdCOGFaUnpkQy16a3MxQ0t2emRKR1hma0cyblE3THE2b1l4LUlWNU44UU90R0EwMi1NM0N6S0h2MnZ1ZGtYd3VHS1huam1uN1JQR2h0RHlUN0hLWXd1eV9ndENBVGFIZTNlcm5TMVVaVkhDTmhaVnNleklGUmlObnfSAa4BQVVfeXFMTzlpZWJaWkt0YlZjVEhQRlJ4azBmZy1HSGlNbndoMVBKeUFlSnVIVHg1YkpRME5HQjhhWlJ6ZEMtemtzMUNLdnpkSkdYZmtHMm5RN0xxNm9ZeC1JVjVOOFFPdEdBMDItTTNDektIdjJ2dWRrWHd1R0tYbmptbjdSUEdodER5VDdIS1l3dXlfZ3RDQVRhSGUzZXJuUzFVWlZIQ05oWlZzZXpJRlJpTm53?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-11-29T11:00:26Z",
-      "likes": 6
-    },
-    {
-      "id": "p_food_news_3855629615",
-      "title": "\"Народный повар\". Простые рецепты на любой вкус // Кулинарное шоу на ОНТ. Сезон №7/ 29.11.2026 - ОНТ",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: ОНТ.",
-      "emoji": "🍜",
-      "sourceName": "ОНТ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VRzBFQWVIS0diSWMwM1pSejhZR1YwNGFDOFdncHdueWloRTZqVGw5QXk2d3VpRmhJMGFNdnVCeE5YUEJPYkFLV25sSUlSaUZtdlgxa2FDUURnTmJy?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-11-29T08:10:04Z",
-      "likes": 62
-    },
-    {
-      "id": "p_food_news_2753252969",
-      "title": "Гастрономический праздник 29 ноября 2026 года — День рисового пирога: четыре рецепта - Ukr.net",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Ukr.net.",
-      "emoji": "🍜",
-      "sourceName": "Ukr.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLOVN0MHlWZ01xenp0RlFVRzRIdEI5U0lRcGdDOU5RWlFyOEtCNjMyc3c4bzJ3TXlBaTVBVGNXUFRGWkNFRjAxYWpwaUVzX1UtOEc1dXFPZ2RRcS1NRktRcWI0NFA3dw?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-11-29T08:05:58Z",
-      "likes": 87
-    },
-    {
-      "id": "p_food_news_2163281846",
-      "title": "Привычный картофель по-новому: Чаба Бакош поделился рецептом сытного блюда с беконом и сыром (ВИДЕО…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Телеканал Дім.",
-      "emoji": "🍜",
-      "sourceName": "Телеканал Дім",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMThaTW1DSjlnN3E5MEpQeVBiZHQ1OHdkUHNfa1I4M1VUU3N1dmVVZnpEWkxTaTM1bUVmcm03TkxLdFIzLXRheFBKUmdqMDNPOFU3OEZCNjRKRlRlN1B6aEl5OFFRRXFVRkpkSlNvbEUzNDFsUmN6cnJsZDlHR1l4RVpsZHBoWjRad0hOcWVqREZFSkFjM0pUcXVscjU3eW80bzd0OHFIUkVaS3hyN1RvakR2eUdsRkxQQy01N1RoeHhZdDFN?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-11-29T07:35:50Z",
-      "likes": 57
+      "publishedAt": "2026-11-29T11:00:00Z",
+      "likes": 89
     }
   ]
 }

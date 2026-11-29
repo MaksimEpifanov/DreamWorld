@@ -1,9 +1,31 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-11-29T15:35:33.267078Z",
+  "updatedAt": "2026-11-29T20:27:10.698372Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_86248620",
+      "title": "На кону американская экономика: В Белом доме оценили риски победы Китая в ИИ-гонке - Life.ru",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Life.ru.",
+      "emoji": "💰",
+      "sourceName": "Life.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLWY2NTQzQUJTUExaMzJmZFFwSUtTd09WZk5uSG5xZVlwUkltQ2NMZjY2UDR6VDJOTjZpT0dGVGNRRFFyQW5GOFhyLVQ4SFo4RWJMcnJpSkZ2RDlYa3hsUFVsRWJNZzQwVklObUlMa1Y5bzhmU3dfODhhTlEtbFdXWjNhMExOeVhEZEMybDV3TXJ5M3BLNWZyVzdRV2Y?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-11-29T17:56:14Z",
+      "likes": 39
+    },
+    {
+      "id": "p_finance_news_2965578027",
+      "title": "Пенсионерам с крупными вкладами рассказали, как законно уменьшить налог: 4 способа сохранить доход…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Сибкрай.",
+      "emoji": "💰",
+      "sourceName": "Сибкрай",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5rZmtxMUo3YTdMR1ZJTnpSdTg3WkRubmU0Z1dQdkNYNzdQNVRqYllsVEh4ZWZIRzBkYW9HZTFYeW9RUklk0gFMQVVfeXFMTnN2MFhVZkh0cjgtQmR4OHN0ZFVDQmhib3JEcjkzWGg0MW4xYjZ1TzNVZm5xLVpMLVJrNF9lVlF6OFctUXJUdzhGRmFkaA?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-11-29T15:31:39Z",
+      "likes": 38
+    },
     {
       "id": "p_finance_news_2053925743",
       "title": "Сколько тратить на продукты: комфортная доля зарплаты, советы эксперта ВШЭ - Финансы Mail",
@@ -36,28 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-11-29T14:02:35Z",
       "likes": 91
-    },
-    {
-      "id": "p_finance_news_3138876342",
-      "title": "Аналитик Абухович рассказала, чем страны дальней дуги привлекательны для белорусской экономики - Ne…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: News.by.",
-      "emoji": "💰",
-      "sourceName": "News.by",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcmhra2JBSEk4VU4yR3NUODQyWlMxdkRYbVF5d2pwMmk0bF9TS191SHVSU2xmNkF5QjZDbWQybFVxdlF4b2VGNkgzdEJJejlBU1VZcWpna2xNdDNaZW5vbVo5S0M5cmdmMlJwellFMXZyc2tnYnJfRHpRNUR1SVdnQldYeG9xazZSNm14X3ozV18wWGJWT2pBdXUxY3ZQOElkSVNQZlVSRXQ5SVVvT19lY1lQNGszZlVJd2lUYTh5NzNLT3dl?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-11-29T12:43:00Z",
-      "likes": 78
-    },
-    {
-      "id": "p_finance_news_2968949582",
-      "title": "Ежемесячный платёж: как определить комфортную нагрузку на бюджет - АЛЛЕ Недвижимость",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: АЛЛЕ Недвижимость.",
-      "emoji": "💰",
-      "sourceName": "АЛЛЕ Недвижимость",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSDZTQmtvdEFRVHZkM3V6UGdKa0RIMVBLYmFXQzhDVlRfaC1VbHhDa09uZ0hsMFFrRlY0UHJlZW42OXRFTWVqaUdNX3JBRFJfTnJyQ2NiQTBMZk9RckU5OUZ0MTJOVzJxeGZGdzBBV3h2VWJaSTBudjg4cDUtaDN1RzJndTk4OTNKVnUwRHVNYVFSdmwxbTVZamVLYTJTV2dMN0NZRThSR04zOHBPRnhEOEZFaHpVZTQtQTVWN05scHpPWVNvZmc?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-11-29T12:04:26Z",
-      "likes": 90
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-11-29T15:35:33.267078Z",
+  "updatedAt": "2026-11-29T20:27:10.698372Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_1843050742",
-      "title": "«Буз Адамлар» разгромил «Юкселиш» со счетом 27:5 в матче Суперлиги - Рейтинг Букмекеров",
+      "id": "p_sports_news_1525137959",
+      "title": "Двукратный олимпийский чемпион высказался о безголевой серии Овечкина - Sports.kz",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sports.kz.",
+      "emoji": "⚽",
+      "sourceName": "Sports.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVnF4ODV6cUpTaGpidWJHa0FlNGxkR2s5TWxvSjdrNWZGd2tzLUNPdGdKNHBZcW9xbUtUbE84dWo5VFVnc0E4ZlFJVC12by1PNk8yRU5YSDhkOE1fQk5Sa2VaaVVwanQtbGM2LXNNVVhLSE1OVllvaVZvVDNweVV4b1JYR0dxbUdMUHBxVU5aUWxFWFRxem9KWjFibTA3SGdiTlRv?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-11-29T20:19:43Z",
+      "likes": 44
+    },
+    {
+      "id": "p_sports_news_581575271",
+      "title": "«Юнион Сент-Жилуаз» переиграл «Гент» в матче 13-го тура Высшей Лиги - Рейтинг Букмекеров",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
       "emoji": "⚽",
       "sourceName": "Рейтинг Букмекеров",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObzRjektFeElRbHN0YkFnWVVUZmhheGt6RHowNUJzTWZhZ2JrR1FjMjljamhBMlhjUXo3WnpZVVBwSi05U1A0Q1hIVGNTR1VWOHlTSmJMbUJKZWZQaTJ4Y1JvSXJDVW42czM3TU9ISnM2TGRFR282bURGYkNtMjQ3eGV2VlN0b0tVSEtFcno3STd6Sy1mTDc2aTRyUXVCTXJVYUln?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWnhINVExOXFuWHh6bEhka2loZzFldkJkVXp1THludVZkRjRCRG16NTNfbFpuUHpfRkdWeEJtckpDd1I5aGlqUWlNU3lqMWgtM2Y4Q0NVVGNJdlljTUFnUTNEZnlrUUNuMDFrMWljaFEzamMxTHNvQlpReEdlVjh0czc3aVk5Y1FCVlpGdHBESU5VdEVIRzBfY185ZjN6OUNFUVZibA?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-11-29T14:59:55Z",
-      "likes": 77
+      "publishedAt": "2026-11-29T20:15:53Z",
+      "likes": 16
     },
     {
-      "id": "p_sports_news_1043339244",
-      "title": "Кожевников: Овечкина прорвёт, и он побьёт рекорд Гретцки - Советский спорт",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Советский спорт.",
+      "id": "p_sports_news_3550666446",
+      "title": "Главный тренер «Коламбуса» Боунесс пропустит ближайшие матчи команды. Спорт-Экспресс - sport-expres…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
       "emoji": "⚽",
-      "sourceName": "Советский спорт",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTlJsbEludjhLajR4b3o3d0dLaGNvb3VfMU1SeE54S013LVlGX2l0UzJvcmw3RlRkXzVyX3JTUnRDVnEtSTVJUzIyTjB4RjNVNS1zYmZub2tWSndmaG14eG1VRDV4N2ppcnZyc3hOV3NwSXFUR0w5SGxJT0lhOU01NTAtRDhEcE1wd2dRVnZPdFk4ZGpLSHFyS1RR?oc=5",
+      "sourceName": "sport-express.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOa0d5Q1kyUUFid1A0TjQzZFI4WjIwZllHX3VjR1hQS1loY1d3Z0w5b0NqNXczTDcxTWFFcmRNTFBITC1HVW9UQnU0Q2pBMHBidUtwVlR5aVNDUU1BejhqU25rSGN0ODNtaHcxZDI2MVZzd0hFS1FjZnNqdHdyekNhVHNyTmlhbFl5QlpnTEJmeF9ESmhzS3Q5QlI4SVdKdWtsNWpSUGRuemJFNVBObkJhMERkNzRUWmpRcFd2dlZhN0tUZw?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-11-29T14:40:00Z",
-      "likes": 52
-    },
-    {
-      "id": "p_sports_news_3010191306",
-      "title": "«Нас никто не уважает, мы изгои». Бывший защитник КХЛ предложил России выйти из ИИХФ - https://www.…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
-      "emoji": "⚽",
-      "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPc3BmNm1vWDI4M203RDdjOFVubk1kU3p4Vnc2a1Q4Q2prbnl1NnFDN2I2c0U2cDZpMld4akxaMXh6dHQxX1hDRnVmdU9tTzI5cTNtaEVUSDlBdklURTFnUXdzZ2Rvd0tMQTFPOVRsSUdvbzliR05MVUZaMEs0d05DVnFHUngwZ090cV9ZRnpUa2Nab3NmYnNnd1RKWFhidUZ6N1REM25tVGROeEpqVkV0RlhmUkVFVzNOQkMtbDFBc2tXdjZ2ZGFzQXA1VHJGWF9OYmc?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-11-29T14:10:32Z",
+      "publishedAt": "2026-11-29T20:00:01Z",
       "likes": 45
     },
     {
-      "id": "p_sports_news_303764331",
-      "title": "«Нефтехимик» обыграл «Барыс» в матче КХЛ благодаря камбэку с 0:2 - Рейтинг Букмекеров",
+      "id": "p_sports_news_537343139",
+      "title": "Андрей Мостовой назвал смешной первую домашнюю победу «Локо» лишь в 16-м туре РПЛ - Рейтинг Букмеке…",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
       "emoji": "⚽",
       "sourceName": "Рейтинг Букмекеров",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMjBrbzg2WjBjSU9RSENSYkRYR2JzTF9fejVpNnF3OHNzaGpoTWpvemhQRENsd1UtOE9FWjAzT0ZxdlJKc3RyN0xhSUxhVVlEUUpSVEd1NXVtYTJobnA0c0tmZ1pkcmlJcV8yUG5VaV9RX0tVSjQ0ZmtrYUVsXzdlWlRkRjc4RHVIcndEMkFVWkRwZHdaMTZ1RVVGNlJXdw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRUQtNUFVdWMyTTUxWGtEZEgtOWFFUXplTUl2aW5DTkZVVDJkUkEzSzE2cFlScmdaa3VfT0pZTmxUMDM2Y3lPWVc2VGdPMkdTUHBrVTVOLWtUQmdZYTJsVUFVYUNaT3RoV3JXU0tBOXdXeGQ1VmdycTJHc1R0b2g2dm9yQ0ctVnJZTzNfTUhMbGlOV0hheGFTbUJ2TWZVT3dLZjVYdUR2TVMxVVkwLXBJZ29waWNkVlhJdkhDczZTUUtVY3NoalJ4cTNSUnA4V2dGQlE?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-11-29T13:40:12Z",
-      "likes": 27
+      "publishedAt": "2026-11-29T19:56:01Z",
+      "likes": 16
     },
     {
-      "id": "p_sports_news_168575368",
-      "title": "СКА обыграл «Салават Юлаев» в матче регулярного чемпионата КХЛ благодаря дублю Короткого - Рейтинг…",
+      "id": "p_sports_news_3131566777",
+      "title": "«Стандард» уверенно обыграл «Брюгге» в матче Высшей Лиги - Рейтинг Букмекеров",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
       "emoji": "⚽",
       "sourceName": "Рейтинг Букмекеров",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcnBscGxwSmtlV05qd21JdGZYYXlZdjR2NUhwQjRqelg4aVFRMkdYNUkxRVpXOGVsb0RQTE1OVDFxTEwtaTg4UXZTNURqcjRLLW91RWV6Y1RCSDVGYmRYTjlqN1dFM2FOZHYyWHpjVjZRbHdYbUtHRU5jU0NMS3VzcHVQd044UFZjOUFZVWZuMmtfQ2t4RlE1ODVQU1UzTzllWi14cVR0Rkx6NzF3cVB5TEJrbDN2RGhteDZLT2ZEa24tY0RjU2c?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQXB3bktqVzlUWWh4OWdHWE5ZZDJkLTd2QVBxVEEtc05GUWotYkdmYnp6V0hXUDh6RThqVkJhQ0EyTkRqUDdqSEpheUN4TmF5MzI5WkZMR1pRYlk1T2Rhd0Z3cnZLM2tYQkgtWDFXcGQ4YV9CbVRDOFNrSFI4Vnc2blhYLXkzOGh4cUZJcElsQmZydEdS?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-11-29T13:25:06Z",
-      "likes": 59
+      "publishedAt": "2026-11-29T19:45:33Z",
+      "likes": 57
     }
   ]
 }

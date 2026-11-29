@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-11-29T15:35:33.267078Z",
+  "updatedAt": "2026-11-29T20:27:10.698372Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_2320023371",
-      "title": "Как в Южной Корее остановили тех, кто пытался использовать ИИ на экзаменах - iXBT.com",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
-      "emoji": "💻",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUUNGOE5OVVFPOHJTYjNSSVRHYndfeWxOZU1fMDhNY1dpeU54dVFFYk45ZF9fcjhoa2hpaERjbUx3NXYxWHFFdW50ODNkenp5X0dlbGM0LVY3VV85ZUp6enNJcWNPbG5ZOEl6aXppSmhrdC1OaGoyMV9FTVp3dVlLejZyRENFcjVjSnVJWWhOVFUxaW9xc05fTUpNWTkxQWNVT25aaHBuMVRKOElK0gGyAUFVX3lxTFA2THJsdmY1MmNwWngyRktiY2pmTXoyV214QTlXZkttYWRyUzJscmZEcjVMdWFYdEdjRi1UVGRraGZNYmtKZ29raUNHWWhORmVqTjJtM2RJbXVvYjRrQk13Qng0TW13ZFNscUxKa0x1TWEzMjZDcnNUbEhYYXJFV2pHTzIzYmNsdUlIcFZJRzRfQWVndHdoWTZCX2dURkJNOEcxT1REdDBwUnYxOGJjZ1UyZ2c?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-11-29T14:18:38Z",
-      "likes": 14
-    },
-    {
-      "id": "p_tech_news_196232885",
-      "title": "Исследователи создали устройство InvisiSpeech для беззвучного общения с ИИ - Runet.news",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Runet.news.",
-      "emoji": "💻",
-      "sourceName": "Runet.news",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9LRG9mSnVzbzltU2RtUjctbVlsd3E4NHZsNnBGYkg0VWQ3aWJDeUFYYWtkbVIyX2lOLVM3TVJLSFk3Yms?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-11-29T13:00:56Z",
-      "likes": 88
-    },
-    {
-      "id": "p_tech_news_2513821378",
-      "title": "Huawei начала продавать ИИ-чипы Ascend в Южной Корее - prospect.com.ru",
+      "id": "p_tech_news_1440893404",
+      "title": "Отправить промпт силой мысли: ученые создали гаджет для незаметного общения с ИИ - prospect.com.ru",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
       "emoji": "💻",
       "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc2N0eEF4eEpKbk1SVXZLd3UzbHM4V2k1cFZucDJLXzZUbmZoNll2MkNuTUF1dkZ6Sjl4dVRWdDlWOVMzZERpUi1TQWI1VERjU2g5WEd1YnNvbkM0STZVZ0tmUGNXOFBBYWZQSUYzbzZONUEyN0ZWa0lOWFZVX1BuR25MTXhuODAxVFFYT0ozZHpHRVo5MVVxVTFTRQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNanJkTlFwSVU3UmNpUTN5NXlJNWJGV1Z1Ukl2TXVOSDhWR2RnLXVnSmZ5ZnJNNUpwRm1qSG1tMmZ6ZENPZXdETEV6OEpSTzB6LUQxLUVYT2ItZERXdkRQOXdxeWp3U25QVlIzV0J6cFFrN3RnZEROdzNqRnNBMy1oSFVVakUtY24yOVR2alpEWkEzZlVDZkdmX3dlXzNKemVHd01PNnRCWm5maDJiaFk1OXNwUXpxSmlfU0xGWU05OXBQb28?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-29T12:43:31Z",
-      "likes": 58
+      "publishedAt": "2026-11-29T20:14:09Z",
+      "likes": 28
     },
     {
-      "id": "p_tech_news_252379391",
-      "title": "Сбер научил ИИ находить ошибки цифровой доступности в сотни раз быстрее человека - Пензенская правда",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Пензенская правда.",
+      "id": "p_tech_news_3672469936",
+      "title": "Представлен компактный ИИ для ускоренной разработки микросхем - Наука Mail",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Наука Mail.",
       "emoji": "💻",
-      "sourceName": "Пензенская правда",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMFNzZDBwdElOODVtSW9hS0NKS0Z2OHZpWi1fWjlCUF80TlRzWV9FeEZxRS1uUTVVOXlQN00ycXZVeG9vaTk2SUt5X3ptY0QtZDc5T1JhT3ZNaEtDdkVnT0R0aGc0bjdPMVhaWVpJZ3R2bWhpV1RiSkg4OEFxeEV5Und2enhUbXJFamdPSGJmaXNveTVNdm5oLWtoWkFScXR0MEtMVzQtNF9hNVNoclhiT0dOXzR3WTAwajVHcm96Zno?oc=5",
+      "sourceName": "Наука Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYzBreEthSm5HcG91cU9NTXJOVzF0RnZDeDVERko3bWRHRXhOZ2hjMERBZDFudGNqR2daS2tqNG80YU56TDgwRXctVV9FQzNyNnNYVGlmckdjUzZMSC1BSFNUM292WjR6ZnI1ckYzTE9jVkhOSWF2anllLTQ3ZGtOeg?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-29T12:39:51Z",
-      "likes": 88
+      "publishedAt": "2026-11-29T19:30:00Z",
+      "likes": 3
     },
     {
-      "id": "p_tech_news_2506720988",
-      "title": "Китайские дисплеи 240 Гц: новые стандарты для смартфонов - Daily Beirut",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Daily Beirut.",
+      "id": "p_tech_news_2603403565",
+      "title": "В Северной Корее представили ИИ-чат-бот «Источник мудрости» — политику ему обсуждать запрещено - iX…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
       "emoji": "💻",
-      "sourceName": "Daily Beirut",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwRBVV95cUxOVVljRVZCcDBtOTZZWWFjU2dFdFJRZXlIUjFtLUtqSmRpWGVpSTVRcVdSQ0lBd182U1lLQ0lmTGFxNllRZVdvSk1WSlZWZkhmMG4wR2g1M25fUVR4MXA0bElyckRscGRpeHptMlFwd0ZKSFRqMk8xV0JRT2d2YUZDLXd2VGJ1QmF1QzYwYjd1bFFENERuSGhjQjc1dF9xSGlqdG5EdGpOa2ZRVVE2R3RkbjVXZmp5TG5sYXkwSmgteWFZQWQ1NUw4dGFsYW5tckpsRkJRYV9yV2txaDFzc3pDSHVlMjlNbGVDZTl4Yk92Qkk0R0xtMFYydVdjNWQ0QnA0V19tR0RNYkhpNmJCSG84OXRzYkFqa2VORTh5VG9ZbURFZi1NZnZVcTZaZWZoQzFSX1ZjbjB4T21EWU9UUTNnYkxFc0NMakZqeDJVX19DbnVvWHNxYU5YR0N3UW5JWGFuWERTV2hySWx3V1lKU2swTTAzOTR0cVQxdnR2TE5lRFNFWlhfbG5QX3hNVS1KQTBZckZyY25VMnRNU2hZTktBSnBkRGcxd1hGbThUWk5TVzVnMDB5MVRwSGV1OXd0NG1fUXVQR2NlS1pqR3M2dGlHWVl3SExzblJONk85bXBvenZSb2F5TlUzal9ZN0RxaXNHTlRSRTZhZ183UjZ3eGNrZEhLSS1sWG9KT2NpWS10SWlxdkJRNWN1T0RSdG9NVjY3aktMY1Z1WXAybG1HR3BIVmNWb250bjVLWVBv?oc=5",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMmJqbTl6cXo1MXh3V1ZwWkNraHkybWpOVXd5WlNyOFFuRGVCeko0dHVCZzNyaV9pRlZIVDFlVkE2VnB1Y0FhVDN4bklid19ad29mWFpZWm1OVy1QRUVvNUtmVnZGVG5IVnJWWnJ3MWhXcVV3TkVqZS05b3B4VG1RS0dRVHp3NGFGeGxxekNlck5hQXlmQkRLVVFVYlZlY3ZhTGNIeUpZNFM0dk1SWXVyM0xFb3I5NEZoV2ZraE9NamNKMFpQQk5RejRObUFGUQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-29T12:37:27Z",
-      "likes": 86
+      "publishedAt": "2026-11-29T16:58:00Z",
+      "likes": 18
+    },
+    {
+      "id": "p_tech_news_1532993388",
+      "title": "Samsung может получить контракты на производство 2-нанометровых процессоров Amazon Graviton 6 и Goo…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "emoji": "💻",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcERpSUhGQTRaNU1iWXhXRm9OM3lSWk1mWlZZTmMtcTlfZHJFb2s4SDVaUFE4WDBwZXJ0Yi1wR0VJMlppS1NjeU1sU3dZNFZxWG9hSlRycnRkbEE0SU1jaDFxQmlmUGRPOENTQnB0c2FKX2c5RWdWOVNjUkdBTlBWWEZnQmw5cFpZZElPbDRIbzF3ZjlsSDZZRzdXT0V3RTBMbXRhOENTSTMyNjU5QnlZYWlBdUV1Ui1URlJkWFVrWkFPc0hJTGV6aVdoXzNhU2tmQUxLbFJob3lnUQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-11-29T16:14:02Z",
+      "likes": 4
+    },
+    {
+      "id": "p_tech_news_211696899",
+      "title": "В Японии разработали технологию, позволяющую достичь 99% эффективности зарядных устройств - iXBT.com",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
+      "emoji": "💻",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY2xZQnkwOUhjWlBra3NnWDhtRWQycmFvNXNaZkhrZXZFQzZ1am4yZGIza3VXUkVvTmhzTkxYUkY4MEV3eE1JRi1tZjluV1ZyV0VjdXVycmtaak9uUmR0eHA2WDBvWjZ1bDNQUXFCVVZqQXZVNTJ6eThPQVV6elFOWENxZnVCV21TXzQ4cDZwLVNFQWxfOVE1SVNaWUxLZDlOVWtVaW5TLTVGUS1kVUgxWXNHWjVDenpRTmhTbGVTUEJLbDhDQnFibWNCdEdPblJmbWtB0gHTAUFVX3lxTE1jbFlCeTA5SGNaUGtrc2dYOG1FZDJyYW81c1pmSGtldkVDNnVqbjJkYjNrdVdSRW9OaHNOTFhSRjgwRXd4TUlGLW1mOW5XVnJXRWN1dXJya1pqT25SZHR4cDZYMG9aNnVsM1BRcUJVVmpBdlU1Mnp5OE9BVXp6UU5YQ3FmdUJXbVNfNDhwNnAtU0VBbF85UTVJU1pZTEtkOU5Va1VpblMtNUZRLWRVSDFZc0daNUN6elFOaFNsZVNQQktsOENCcWJtY0J0R09uUmZta0E?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-11-29T16:03:25Z",
+      "likes": 47
     }
   ]
 }

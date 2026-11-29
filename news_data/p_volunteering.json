@@ -1,6 +1,6 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-11-29T15:35:33.267078Z",
+  "updatedAt": "2026-11-29T20:27:10.698372Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -16,15 +16,15 @@
       "likes": 53
     },
     {
-      "id": "p_volunteering_news_3726310020",
+      "id": "p_volunteering_news_307432850",
       "title": "Фонд «Качество жизни» представил проект «Голоса памяти» на областном слете «Я волонтер, а это значи…",
       "summary": "Помощь людям, приютам и природе. Источник: Пресс-релиз.ру.",
       "emoji": "🤝",
       "sourceName": "Пресс-релиз.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03dWxTYXc5OXNMdjd3dVRBXzZZNkQ1S2N2RTlOSTIxZlh2cXJIOEs3S0xjNE9MT3Z0a2JEVTluLUtGNG83UWE1bVlwdDVvYWNBMU8wMmNGcXhqZXpGeDE5aVpWRFlBcjRMUmNnS19fNXJnSHVYeWc?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03aTJZNWc0N3dTRGRRdWhRUDNoYnljRlhQak5BVVhaRHlqRlUySEg3blRRZW1kRFh4VC1USkZKclV5b3ZUU2V6N21OeUU3c3VSMUFmRE1idTREak9BdG50Y0tyVTZ2bFZ0R240MHBUNUg?oc=5",
       "tag": "Природа",
       "publishedAt": "2026-11-29T14:57:05Z",
-      "likes": 92
+      "likes": 19
     },
     {
       "id": "p_volunteering_news_1626801569",
@@ -49,15 +49,15 @@
       "likes": 89
     },
     {
-      "id": "p_volunteering_news_2637993445",
-      "title": "Москвичам рассказали о сотрудничестве \"Мосволонтера\" с благотворительными фондами - https://saomos.…",
-      "summary": "Помощь людям, приютам и природе. Источник: https://saomos.news/.",
+      "id": "p_volunteering_news_3174442911",
+      "title": "Роль волонтерства в поддержке военнослужащих обсудили в Сарове - НИА «Нижний Новгород",
+      "summary": "Помощь людям, приютам и природе. Источник: НИА «Нижний Новгород.",
       "emoji": "🤝",
-      "sourceName": "https://saomos.news/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU05fZm9aeHgtRFQ1eElSMC1CekNhbjhuWGZEMGpHQlR6YTVzOUNxZ0pveUVITWNvRUxKNkt0YWdwNk8za01wS0J0TUhKVXJkOFU5aGJrVGJHcWxnMjZmOHlmR1N2clBaUXJzdEtTdDRoOThzdjBta0hZY240MzNaR0NkUjNrTFdFTlk2WWw0NzJNTUpiWXdjbnI5aG9pcmxBUE12cVo4c0UxZ3BMMHYxSXZVUl8?oc=5",
+      "sourceName": "НИА «Нижний Новгород",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5RZXl5YXNaUlZNczNCeVlzU1hmWFgtQjNiclpSbE1EOF9vcUhiRXE0ckRIdGkzbnRKM3JQUW5HcXcyS0hMbXc?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-29T07:00:36Z",
-      "likes": 40
+      "publishedAt": "2026-11-29T07:58:00Z",
+      "likes": 35
     }
   ]
 }

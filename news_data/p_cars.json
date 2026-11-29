@@ -1,63 +1,63 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-11-29T15:35:33.267078Z",
+  "updatedAt": "2026-11-29T20:27:10.698372Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cars_news_447780425",
-      "title": "Как Changan Nevo Q05 стал в России хитом продаж без гарантии. Отзывы владельцев - Китайские автомоб…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Китайские автомобили.",
+      "id": "p_cars_news_3670298864",
+      "title": "Обновленный кроссовер Haval F7x для России: Тест-драйв новой версии - Самара онлайн 24",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Самара онлайн 24.",
       "emoji": "🚗",
-      "sourceName": "Китайские автомобили",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR1RJaVh4c29BSDFaTGNVSWxlTlkxLUFfS0V5cjZURVRGRTh0NVJkUlA0aTVVbmhCSUZ6ZmpOTXJVcXYxUGZnR21KT09QeTI2dlZVb1ZaQ3NDb0RXVXFJT1F2Mk93LUpjRE9BVnBlR0hMLUV4YnotQUlpUTJWQUNoa2V2d25mckhRM0pKTg?oc=5",
+      "sourceName": "Самара онлайн 24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcVp4S21nZ2QyWDJxekNiWEFBX2hUTW14bXVSOXNDTTVBYWJZOVd3ajBydl9ZcHdTUnpJaXpXdXBxVEt1UDVIallSZXFQWjM0czljMlZfcFB5bXpVS2x6MHdaVWNONnVQMjIwNWsxaVNKbU12bnF1blBpSVZqUE1EMllRYktrZ3FzX3ZNQmZURk9obFM2RHoyMVZKaUloMVJCa1IyZw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-29T13:01:23Z",
-      "likes": 46
+      "publishedAt": "2026-11-29T20:05:26Z",
+      "likes": 60
     },
     {
-      "id": "p_cars_news_3626686303",
-      "title": "Kia Rio II Рестайлинг, 2010 - Авто.ру",
+      "id": "p_cars_news_1593915833",
+      "title": "Toyota Camry VII (XV50), 2011 - Авто.ру",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
       "emoji": "🚗",
       "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UUVNBeEE2ZEI2ZmgxZmpvNEQwWUhtVnYzek9kZzcxZnRmd3pCcmp6SEltNXlNajhWOEtrSVRtWi14ZXdCMTFUOG5wUjVIU01yYXYwcms1YlRhOEFwRmxTUHpxMVlycmFDLXhz?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Ic2U3MjVyNzFzb0xmaFpnY3RQbHpLWVJLZDR1SGhXMm0yN1kwOWE1SjY4MUwzUG5rX3M0U2hLM19IZkh0S3hLNlJpZW9FeWIyMm5jdlN4MHVDdWpxb0Z1bG8xZ1R3NnJTYm9jUXYtZndMdw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-29T11:59:12Z",
-      "likes": 6
+      "publishedAt": "2026-11-29T18:24:42Z",
+      "likes": 43
     },
     {
-      "id": "p_cars_news_2462907047",
-      "title": "Volkswagen Tiguan I Рестайлинг, 2012 - Авто.ру",
+      "id": "p_cars_news_2248927146",
+      "title": "Chery представила внедорожник Jetour R700 от бывших дизайнеров Mercedes-Benz и Land Rover - prospec…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: prospect.com.ru.",
+      "emoji": "🚗",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVm5MVWItckIzT0JPSzlSU2N3WWhrM0ZTVTBNS3B0NjUzc2lQd0tqcnlubUJtS1pYNmRVMThmNHF5MldlSWotRThvbWhRUGdQd0xqank0SnJRQkdrS2oyZlMyNEZoWTcxV3VXNFYxYjlyRUg4RU9rdWlfMG4tQks4cm43VWkyQkROMzY2czVTUndGUjlYTEs0YWh4c3BvZU1vNmk2bDc4eWx3R1dtOEV1d1Y0RFh3SFZ5WVJqV3dIM2hFVUpMMnFXdEV6MA?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-11-29T18:03:49Z",
+      "likes": 62
+    },
+    {
+      "id": "p_cars_news_2412482376",
+      "title": "Renault Sandero Stepway I, 2013 - Авто.ру",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
       "emoji": "🚗",
       "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Vd2dwSEtVOXMwMTZYWVU3cmRMc1p2V3ptRXhuUlRNT3JRa1ZNWGxNMWZIbjQyYjc3X1hPU1pZdEtFZHFUclFjWGJyM2szVVh2djZtYi1zaVRSbGQwcm9KMWZtRDJteVRsTG9jYmNYVG5tMGZiWE9fQQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93MVY1TldtbUthODhmcWFLQTFrbnlwdXhjQ19TUENLZU1YNzRPVG04ZFAxRGdveGJnMkNOSG13Q3k5cXZPR0ZlZEZoc0JUd0NZblZwSHJaZWdUel94bTQ3RVh3OWp1cTR5dlkwMEo3b3BTVkdrZEE?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-29T11:31:51Z",
-      "likes": 6
+      "publishedAt": "2026-11-29T16:55:05Z",
+      "likes": 58
     },
     {
-      "id": "p_cars_news_1497546394",
-      "title": "Infiniti FX FX45 I (S50) Рестайлинг, 2007 - Авто.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "id": "p_cars_news_2887212741",
+      "title": "Geely сбросила новый универсал со скалы: что случилось с автомобилем после падения (видео) - ТСН",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: ТСН.",
       "emoji": "🚗",
-      "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kdkQtVzIwWWhIYVI1NVpsU0QtdktpMkJYVjV2d29JSGs3NzdhenA4bS1hVGpGWmZmVGdzeXRHdTMtZ3RaaTBYU3k5VGJVaHZRSWZLYXlyM0tZREczVmtxWFc1VnJEemo2TzdfMmc1WXo?oc=5",
+      "sourceName": "ТСН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSlRpTXd3SGpid2FvcU83Vk1wVzR0MjdVNnZvUmNGWDZzOU56OVZwekVzbUVGY2V3S2VIdU1QSFJlTk5Hbmlla0xNSzR3ckIzS01OaDdtTGs4WGRPRWg0QnhLRnBZclRZUC0xLWJCdDN2MHFSN2wwYUFyVTVJTFowRk1IZjVKT05PeUVLN0hudklCaEFZa0ZQcW9xd3p1VWdpb2tuLVRPcThkZnk4dThnMk1uQ19aZ245VEl5WW5lc2NXbllBQ0ptaUpRcGItaS130gHQAUFVX3lxTE5KVGlNd3dIamJ3YW9xTzdWTXBXNHQyN1U2dm9SY0ZYNnM5Tno5VnB6RXNtRUZjZXdLZUh1TVBIUmVOTkduaWVrTE1LNHdyQjNLTU5oN21MazhYZE9FaDRCeEtGcFlyVFlQLTEtYkJ0M3YwcVI3bDBhQXJVNUlMWjBGTUhmNUpPTk95RUs3SG52SUJoQVlrRlBxb3F3enVVZ2lva24tVE9xOGRmeTh1OGcyTW5DX1pnbjlUSXlZbmVzY1duWUFDSm1pSlFwYi1pLXc?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-29T11:10:54Z",
-      "likes": 18
-    },
-    {
-      "id": "p_cars_news_1365641816",
-      "title": "Kia Rio III Рестайлинг, 2015 - Авто.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
-      "emoji": "🚗",
-      "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xRFJQWkEyeVRlS2JOS1k2ZnlnQ0lHTUduZlVFdUdHTHo1UzVFNU1nVm55dXk0OE1wZDMyQ3NrVEpqZXNMaVA2TGRGc1FRQVFoQnBvcHRLU1Y5R3ppUlhjZFBqT1d0YnFuNDVz?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-11-29T10:39:05Z",
-      "likes": 3
+      "publishedAt": "2026-11-29T16:03:16Z",
+      "likes": 33
     }
   ]
 }
