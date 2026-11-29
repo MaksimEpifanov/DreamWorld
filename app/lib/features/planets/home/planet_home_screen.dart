@@ -1,6 +1,8 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import '../../../core/theme/index.dart';
 import '../../../core/widgets/index.dart';
@@ -12,6 +14,13 @@ import '../../../data/providers/planet_providers.dart';
 import 'widgets/galactic_home_system.dart';
 
 /// Главный экран «Галактика возможностей».
+Future<void> _openLatestApk() async {
+  final Uri uri = Uri.parse(
+    'https://github.com/MaksimEpifanov/DreamWorld/releases/latest/download/app-release.apk',
+  );
+  await launchUrl(uri, mode: LaunchMode.externalApplication);
+}
+
 class PlanetHomeScreen extends ConsumerStatefulWidget {
   const PlanetHomeScreen({super.key});
 
@@ -373,6 +382,37 @@ class _GalaxyHeader extends ConsumerWidget {
                   size: narrow ? 34 : 42,
                   onPressed: () => context.go('/search'),
                 ),
+              if (kIsWeb)
+                compact
+                    ? _HeaderAction(
+                        tooltip: 'Скачать для Android',
+                        icon: Icons.android_rounded,
+                        size: narrow ? 34 : 42,
+                        onPressed: _openLatestApk,
+                      )
+                    : Padding(
+                        padding: const EdgeInsets.symmetric(horizontal: 3),
+                        child: TextButton.icon(
+                          onPressed: _openLatestApk,
+                          icon: const Icon(Icons.android_rounded, size: 18),
+                          label: const Text('Скачать для Android'),
+                          style: TextButton.styleFrom(
+                            foregroundColor: const Color(0xFFD9F3FF),
+                            backgroundColor: const Color(0xB9081A38),
+                            side: BorderSide(
+                              color: const Color(0xFF3989C8)
+                                  .withValues(alpha: 0.48),
+                            ),
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 12,
+                              vertical: 10,
+                            ),
+                            textStyle: AppTextStyles.label(
+                              color: const Color(0xFFD9F3FF),
+                            ),
+                          ),
+                        ),
+                      ),
               _HeaderAction(
                 tooltip: 'Уведомления',
                 icon: Icons.notifications_none_rounded,

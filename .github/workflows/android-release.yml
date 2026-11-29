@@ -97,9 +97,9 @@ jobs:
       - name: Publish Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.1.16
-          name: "Dream World v1.1.16 (Android APK)"
-          body: "Android APK из GitHub Actions. Уменьшены лаги при зуме галактики на главной странице."
+          tag_name: v1.1.17
+          name: "Dream World v1.1.17 (Android APK)"
+          body: "Android APK из GitHub Actions. Добавлена кнопка скачивания APK на главной странице сайта."
           files: app/build/app/outputs/flutter-apk/app-release.apk
           generate_release_notes: true
         env:
