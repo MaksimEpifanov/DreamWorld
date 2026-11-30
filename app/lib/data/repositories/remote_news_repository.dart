@@ -38,6 +38,28 @@ class RemoteNewsRepository {
       return null;
     }
   }
+
+  Future<DateTime?> fetchGeneratedAt() async {
+    try {
+      final Uri uri = Uri.parse('$baseUrl/manifest.json');
+      final http.Response response = await _client
+          .get(uri)
+          .timeout(const Duration(seconds: 10));
+      if (response.statusCode != 200) return null;
+      return parseGeneratedAt(response.body);
+    } catch (_) {
+      return null;
+    }
+  }
+}
+
+DateTime? parseGeneratedAt(String body) {
+  try {
+    final Map<String, dynamic> decoded = jsonDecode(body) as Map<String, dynamic>;
+    return DateTime.tryParse(decoded['generatedAt'] as String? ?? '');
+  } catch (_) {
+    return null;
+  }
 }
 
 List<PlanetNewsItem> parseNews(String body) {

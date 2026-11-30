@@ -43,6 +43,15 @@ void main() {
     expect(parseNews('{}'), isEmpty);
   });
 
+  test('parseGeneratedAt разбирает время выпуска ленты', () {
+    expect(
+      parseGeneratedAt('{"generatedAt":"2026-11-30T09:37:59Z"}'),
+      DateTime.tryParse('2026-11-30T09:37:59Z'),
+    );
+    expect(parseGeneratedAt('not json'), isNull);
+    expect(parseGeneratedAt('{}'), isNull);
+  });
+
   test('fetch кэширует новости и возвращает null при ошибке', () async {
     int calls = 0;
     final RemoteNewsRepository repository = RemoteNewsRepository(

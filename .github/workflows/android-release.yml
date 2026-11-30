@@ -97,9 +97,9 @@ jobs:
       - name: Publish Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.1.17
-          name: "Dream World v1.1.17 (Android APK)"
-          body: "Android APK из GitHub Actions. Добавлена кнопка скачивания APK на главной странице сайта."
+          tag_name: v1.1.18
+          name: "Dream World v1.1.18 (Android APK)"
+          body: "Android APK из GitHub Actions. Обновление новостей чаще и подпись с временем выпуска ленты."
           files: app/build/app/outputs/flutter-apk/app-release.apk
           generate_release_notes: true
         env:

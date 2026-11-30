@@ -10,6 +10,7 @@ import '../../../data/models/planet.dart';
 import '../../../data/models/planet_news.dart';
 import '../../../data/providers/planet_providers.dart';
 import 'widgets/news_card.dart';
+import 'widgets/news_release_label.dart';
 
 /// Полная лента новостей планеты.
 class PlanetNewsScreen extends ConsumerWidget {
@@ -66,12 +67,7 @@ class PlanetNewsScreen extends ConsumerWidget {
                         color: planet.accent,
                       ),
                       const SizedBox(width: AppSpacing.xs),
-                      Expanded(
-                        child: Text(
-                          'Лента обновляется раз в день',
-                          style: AppTextStyles.caption(),
-                        ),
-                      ),
+                      const Expanded(child: NewsReleaseLabel()),
                     ],
                   ),
                   const SizedBox(height: AppSpacing.md),

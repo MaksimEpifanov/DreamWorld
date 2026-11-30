@@ -89,6 +89,46 @@ final Provider<RemoteNewsRepository> remoteNewsRepositoryProvider =
       return repository;
     });
 
+/// Время последнего выпуска новостей из манифеста ленты.
+final AutoDisposeStreamProvider<DateTime?> newsReleaseTimeProvider =
+    StreamProvider.autoDispose<DateTime?>((Ref ref) {
+      final RemoteNewsRepository remote = ref.watch(
+        remoteNewsRepositoryProvider,
+      );
+      StreamController<DateTime?>? controller;
+      Timer? timer;
+
+      Future<void> load() async {
+        if (!kReleaseMode) return;
+        final DateTime? released = await remote.fetchGeneratedAt();
+        if (controller?.isClosed == false) {
+          controller!.add(released);
+        }
+      }
+
+      controller = StreamController<DateTime?>(
+        onListen: () {
+          unawaited(load());
+          if (!kReleaseMode) return;
+          timer = Timer.periodic(const Duration(hours: 1), (_) {
+            unawaited(load());
+          });
+        },
+        onCancel: () {
+          timer?.cancel();
+          timer = null;
+        },
+      );
+      ref.onDispose(() {
+        timer?.cancel();
+        timer = null;
+        if (!controller!.isClosed) {
+          controller.close();
+        }
+      });
+      return controller.stream;
+    });
+
 /// Репозиторий общего чата планеты.
 ///
 /// В рабочей версии чат общий и живой (Firestore), в мок-режиме — в памяти.

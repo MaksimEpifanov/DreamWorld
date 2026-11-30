@@ -7,6 +7,7 @@ import '../../../../data/models/planet.dart';
 import '../../../../data/models/planet_news.dart';
 import '../../../../data/providers/planet_providers.dart';
 import 'news_card.dart';
+import 'news_release_label.dart';
 
 /// Секция «Новости планеты» для экрана планеты: первые новости ленты
 /// и переход к полному списку.
@@ -62,9 +63,9 @@ class NewsSection extends ConsumerWidget {
           ],
         ),
         SizedBox(height: spaceXxs),
-        Text(
-          'Лента обновляется раз в день ИИ-редакцией',
-          style: compact ? CompactText.caption() : AppTextStyles.caption(),
+        NewsReleaseLabel(
+          compact: compact,
+          fallback: 'Лента обновляется раз в день ИИ-редакцией',
         ),
         SizedBox(height: spaceSm),
         newsAsync.when(
