@@ -1,9 +1,31 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-11-29T20:27:10.698372Z",
+  "updatedAt": "2026-11-30T09:37:59.612972Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_psychology_news_1039852021",
+      "title": "Денег нет, а кофе по расписанию: психолог объяснила странное поведение - Om1 Новосибирск",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Om1 Новосибирск.",
+      "emoji": "🧠",
+      "sourceName": "Om1 Новосибирск",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWmRkSlVxaE1KMzhFdHZUSlZYN090Q01xdUhBbjFNSU9HcS1kdnJwcHNJN09Xcm9tZC0yTzNJcDFrQ3lFR2pVelR2NVRKeUR3ci1hZ1drS1A0YlBVdm9sUURhcnlLR3ZwXzk1UmVIdXJLTndEUjdQYVpUVkJpRWVNWW9xWXFiQXdEcWduNmFBXzFvN2Uyakk5LVNJdENfcFBGZVFIMFBXQzk0eEowczhjY05Ub0Y?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-11-30T08:37:00Z",
+      "likes": 69
+    },
+    {
+      "id": "p_psychology_news_2830526570",
+      "title": "Психолог развеяла главный миф в отношениях мужчин и женщин - https://www.gazeta.press/",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: https://www.gazeta.press/.",
+      "emoji": "🧠",
+      "sourceName": "https://www.gazeta.press/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Mb19LZmJRdEVLd1RHaVpLMUF4dkh5WjBPNDZjNzlGVXdzLS1POXZUNnJHekFrVm9LNUNmMzdFcHRseXpPVlBXWDdfaDZ1aUtPQmdlbEVLenA0cjJkY1ZiWTJGeW9XbHhWUHZDRXRacw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-11-30T06:49:08Z",
+      "likes": 60
+    },
     {
       "id": "p_psychology_news_2976382580",
       "title": "Умерший человек снова снится - психологи объяснили, что это значит - Cursorinfo",
@@ -16,15 +38,15 @@
       "likes": 45
     },
     {
-      "id": "p_psychology_news_2154563237",
-      "title": "«Неделя психологии» объединила более 217 тысяч нижегородских учащихся - Время Н",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Время Н.",
+      "id": "p_psychology_news_3815462815",
+      "title": "Психолог из ДНР Татьяна Рязанцева рассказала, как изменились требова� - Донецк Медиа",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Донецк Медиа.",
       "emoji": "🧠",
-      "sourceName": "Время Н",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9qQ2REVW1fUzF1U25TZnFNUWF5eUxiSDhwdVZxbkdVY1ltM3N0VkNhbFNrWTRQNnVCcUJIRTNCdEQ4UXVtY2JmMXZB?oc=5",
+      "sourceName": "Донецк Медиа",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOFZLVF9Na29rOFdiYk81b01vWm9zU3lreE5ZNGNRTW5iTFNzUk1fOFFRQUs4WEphVG9xVzRoVnduOElNazlPM0FYeHVZMi16M2RwaTJ2OTdjMmVxM09kZ2FhX1dyck95RE5EcEZhUXhoNlJhb3dhUy1TRnVLeWhVbWNSN09KQ0hJV2hNQ3RKSllheGdfQWljQ014REhVS0M0LXJnZzMzNUNHRXFES0dtbnlwVXNUV1RoaXBIeXVac3lBaVk3MHcw?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-11-29T16:45:00Z",
-      "likes": 39
+      "publishedAt": "2026-11-29T16:04:11Z",
+      "likes": 44
     },
     {
       "id": "p_psychology_news_3252746615",
@@ -36,28 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-11-29T14:18:13Z",
       "likes": 25
-    },
-    {
-      "id": "p_psychology_news_1223391227",
-      "title": "Какой способ выражения благодарности укрепляет отношения лучше всего - Наука Mail",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Наука Mail.",
-      "emoji": "🧠",
-      "sourceName": "Наука Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdGZXaUFEVnZSS1NtdGcxMzA5WDZ1bHA4TWxaM2lxLWtqbDlZVHptZEU2ZmpqampPTFB0UGZ0LThOdkg0R08zbE9iMFlpck01bXRTeDFVdFhLYXg2TW5RdTAzWDZsbWFMeHBMaWlKMUFDTVpCVFNtcW85dTE4dVpMYlFZX1p0NlgyWVZvdlotRnpGeDAxUEE0NkZwZWwxQQ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-11-29T11:21:05Z",
-      "likes": 89
-    },
-    {
-      "id": "p_psychology_news_390101971",
-      "title": "Психолог раскрыла связь между поведением мужа и послеродовой депрессией у женщины - Дети Mail",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Дети Mail.",
-      "emoji": "🧠",
-      "sourceName": "Дети Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLXUwYXVodUczS0p6NFZiM1BrajRCN2JtR2ZiMm5VOUFNb09VSjl3VnB1ODlNSFVpRXV0TkIyVWF1Z2JXbXVxeFRUcTcwVmJOMHpucnFrNER4Z21od1NiVUVDYVo2WGZ6TjZvMTVsQ2NCMHhlVDVGcXNFdGFmNUdXZzMwb2txcE9p?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-11-29T08:00:00Z",
-      "likes": 22
     }
   ]
 }

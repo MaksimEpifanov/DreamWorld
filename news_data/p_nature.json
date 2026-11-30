@@ -1,9 +1,31 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-11-29T20:27:10.698372Z",
+  "updatedAt": "2026-11-30T09:37:59.612972Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_nature_news_2636841422",
+      "title": "На Дальнем Востоке у инспекторов заповедника появился необычный союзник - ХабИнфо",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: ХабИнфо.",
+      "emoji": "🌲",
+      "sourceName": "ХабИнфо",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5NUjFZdG4xd3lTT2Y3NTZhMzZ6dHlRem54ZzVKdWtfT0RsYXp6T2JWdndfMW1sQjREWkh1NngzVFdnVWc?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-11-30T01:16:01Z",
+      "likes": 25
+    },
+    {
+      "id": "p_nature_news_968181913",
+      "title": "В Чернобыльской зоне зафиксировали редкую лошадь Пржевальского, которая исчезла из дикой природы по…",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: GreenPost.ua.",
+      "emoji": "🌲",
+      "sourceName": "GreenPost.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONm1haW9LU1BwRlEtaXNybENicDR3cnhFZFBYUFNvX3V3SzdIX1pKMUNqb0d1WGFKenJod3czV3h0OC03VER4ZDVqZU5uc3hlYTBDU0ZEdTNfWDJmeXd5M2VBZWlsdmt5amtwQ0gzeEZmcmtsei1PRUJkbUwwUnBQOURvalJKUzZveV9tNUotbWxtcEgxbV9McHBTWFVxMFVZV2dMLTdESDlETnpSN1lxX2tMVkNlZjNUc2ZKbEQ2Z2pBM2pVS2xLbzF1cGtOLWpq0gHWAUFVX3lxTFBYU2pPdU0zYlItaFNaQ2RudnBoMklBNFpBNzdYd3ZWLWlqUm5fWW52czZfX0xYa0M3LVU3clc1U3dwUzJnb2EyTUZCeHF5MXdfSzRXaXZibTdrUkI0OGwwdTZ0NWJYei1STkZNS3ZHaWxNdFlZUDJCdWRleFo0ejhPZWk0cll3UWhGSnBFMjJQNzdCTFpRWmRrVDdvMVVXT3JnLS1nU1I0OGMwWkVLVGxNU2ZMOVBScGE1Ri10VjlmbzNqaGhXbEZSTVNmWXdWN0U2dE5RNFE?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-11-29T19:13:57Z",
+      "likes": 71
+    },
     {
       "id": "p_nature_news_4073476102",
       "title": "Слоновьи бивни и шкура льва: в Кении задержали директора заповедника, где обитают последние северны…",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-11-29T14:14:23Z",
       "likes": 74
-    },
-    {
-      "id": "p_nature_news_408133261",
-      "title": "В заповеднике «Брянский лес» рассказали о «сезоне жира» у диких кабанов - prospect.com.ru",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: prospect.com.ru.",
-      "emoji": "🌲",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYkRwcGxXRDBFbnl2ZF9SOTJUOG54MXB1ckZ4ZFZOYTZ1UU9mUktqX09kemF5Rno3Zk1IdE1NZnpaTWpQSWZyZ2Z3NDNjS01iU1NLM1dGdHJjaDZ0ZHdPWnhVUjRDOVZZdEVGSW5Ub2lkS093cjluZjJZZ0FTVV9jTFh1YjA5RktiVkx4VTNIQUM1bzRDeGF5Yk9LQXhyQ0U5N0E0VWpJUUVhcjdudUdj?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-29T07:04:56Z",
-      "likes": 86
-    },
-    {
-      "id": "p_nature_news_507744172",
-      "title": "ИИ на службе природы: новые технологии и экологические риски - 24.kz",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: 24.kz.",
-      "emoji": "🌲",
-      "sourceName": "24.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkY1Ym4wbF9RcTRNdGRDR1dhMGI0ajRHcW5kN21xWHk0YVdieXhuS2NlVjhBZzhPXzVqeEMtUjNBWi15eVFZVEZNZ1FFeHVoSGxJQnhoOW95RTdkQl93OWZwLWdHWWlkc3BMYzBiUThTRzViMkh2YkVCdF83SGNSRnB6ZHJwU1haaFdGR3VQQ0twOWhob1pIUHBScW40UXRLZmlZUklmWdIBrAFBVV95cUxOcEJSaEdlaWRnbXRXbXpJUVY5NlFHSUpWM0lZaU52empCNnhBT1RIWE5UVG03S1NhMEVScnhJSERUSlJXdkU1VkZxZW1hZU4xLWV0TlZCemVzU0hXQjA5aFZ1dlNmUDl4UnBfQnpyU1lDMWxkOUpJZW8tY0t3WFpCanpyRlNkbktRcFlkdzlRcFNoSTBWREdMdi1fbGlTNVNJaFF4NHlweVpFUG9t?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-29T06:38:16Z",
-      "likes": 52
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-11-29T20:27:10.698372Z",
+  "updatedAt": "2026-11-30T09:37:59.612972Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_music_news_588925760",
-      "title": "Новый альбом Slipknot будет «рискованным» - Soyuz.Ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Soyuz.Ru.",
+      "id": "p_music_news_739519082",
+      "title": "Северный русский народный хор выпустил два музыкальных альбома с народными песнями - Правда Севера",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Правда Севера.",
       "emoji": "🎵",
-      "sourceName": "Soyuz.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1veWNPQ2VFZFRhSTlKRXp5V1YtTzBzd3lfdDVwQXozem9mazl5ZHNXeFJjVXYtcUFZbTFZNWNjY1J2bmsyUnc5bHkxTVlpYUUwR2VMX0pNM0tZQURQaTNEVjRBQjhRVHQzYVBSa3ktaEpaUQ?oc=5",
+      "sourceName": "Правда Севера",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kUFE4WFhEY05PUHNUZE9yYXVaVWQ3VzktenYtaEV4NjdzejRfeFZFLUlHWFQ0V3JmS09nYm4xSU42Y2FsYjQ3ck1DZzExV1NiRU1nV3RjVDR5dEFFdXdFamFCeS13aS1OdV9ZTmptUjZ4QQ?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-11-29T19:15:17Z",
-      "likes": 55
+      "publishedAt": "2026-11-30T08:27:24Z",
+      "likes": 71
     },
     {
-      "id": "p_music_news_634840296",
-      "title": "Проект \"Say Hi\" знакомит жителей Лас-Вегаса с вьетнамской музыкой. - Vietnam.vn",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Vietnam.vn.",
+      "id": "p_music_news_1655905264",
+      "title": "Саундтрек к GTA 6 впервые вывел альбом с музыкой из видеоигры в лидеры чартов - 24.KG",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: 24.KG.",
       "emoji": "🎵",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtNnk0cy1hRFhwNnpTSVdHLW5qQWYyeWxwNWJCWFprSmJuTnFIRGhjckdzNlJOQURhel92VFozYS1qaXRaaEEzSVB2a0ZlUHJOSWJjdGtEanBtZkpyVmpTYW5KQV9UUTNlV1pyWUVXMUtTVUs1Mk9pcGpR?oc=5",
+      "sourceName": "24.KG",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQTVHcHFXTm0zcmkxZWRyTF9TV2NDVzNxM2lpN09CVlZCaTlueDBHYWp4OEhBTnJQV0VRS21WY1ZJQ0xVNERxQ0RpeGFETGhMVHB5b0JuTTFoeFRZNThSTDFZV1dmZnQ4cWJYQkpMU2NmTWRaWkxUNlR4UkpqVWVjaENDdG55WGRSZUcxNk44OVd6cWNhVklra3EwNjgwTXNQZWh3?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-11-29T19:01:02Z",
-      "likes": 23
+      "publishedAt": "2026-11-30T07:26:44Z",
+      "likes": 74
     },
     {
-      "id": "p_music_news_3673813579",
-      "title": "Более 30 звёзд российской эстрады соберутся на национальной музыкальной премии «Золотой Хит 26» - T…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: The Voice Mag.",
+      "id": "p_music_news_543056323",
+      "title": "Альбом с саундтреками к GTA VI возглавил чарт Billboard 200 - https://saomos.news/",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: https://saomos.news/.",
       "emoji": "🎵",
-      "sourceName": "The Voice Mag",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRFMtdThWTnVCbU51M2VrZ3JiUmNjQmsxNFdKZEhBbHVHVGJuQTczcDJmcTVtZ2hKZUl2UkR5UFFRWFJpcmhQY2JuaTF4QVBQeC1KTnR5aUQ5RTNjcXpfVWtYYkNvcHlaOWVwRVBldzlHbG1xYnBVbHNZMXVDUWU0a2pRblRGSVllWGF3NU1Hc1Qzb3VCTTNNajRTbkVFa0V0Zzk3dUNzRkwtRGZrQzJwTmh0Y0IwSjJJdWRJNjZmdW13YnFDV1pSUEx4cDM3bmRBUlRYQ2otY0ZNUQ?oc=5",
+      "sourceName": "https://saomos.news/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaEhRcTN6aDJzNFVrNHV6STJNSUR3VWwwSjhVUXVVamVvNjZtY09Gbi00NXB3QTZjTW9qUnEtRkloWEwxeWdzMzlLdUNwX1NMNzloaFZxTVFkMlBfVU84aUU5eldCSUI5MndKWS01N1U1dF91UU4yblFuSXdQTlhvNnBTdWx4MTJxRmtBSjBYSFlCQmhGLWUtSA?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-11-29T18:45:00Z",
-      "likes": 28
+      "publishedAt": "2026-11-30T07:00:44Z",
+      "likes": 14
     },
     {
-      "id": "p_music_news_636674405",
-      "title": "Взрывной момент для 21 вьетнамского артиста на концерте в США. - Vietnam.vn",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Vietnam.vn.",
+      "id": "p_music_news_1090291766",
+      "title": "Музыка из GTA VI возглавила топ американского чарта Billboard - INFOX.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: INFOX.ru.",
       "emoji": "🎵",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMUJUcV9vMDJkSjZzeUVxaEJ5Z0FERUxSSkdNeE1PWkVQcmw1Mi1FNEdaVzRfbUdDeWxQSW1BQkFOekpYQkpodjU2OGdKZ0JSQ3BoQkJpYzZVVGxkWFB2ZVJxRi1RVkQ5bHBCanZqNHpZM2tMWmR0dTVqNllqdUZtX0FBZ0sxZlA1LWc?oc=5",
+      "sourceName": "INFOX.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS2lhQzdpNlhTS09WNngxeGJ6RTJNV2lwZnpxY0tfa1JCX3dEUXhKNGtPVzZCd3JhUWpLaUxWTXB5TGlXYVF1LWpDYjdVNnBoTnZEZW9wcDNyWDZNWTFfVWNMZ3lMMmg4ZUlUUzFPVjZEbDY1MndmaDkzZkRibGlDUmdoOVkxM1kxNlg1OUY1TzI2Y3Z1YjRBcEFJNUlTUVnSAaQBQVVfeXFMTVU2enlXc0cxSGNQM0VoSnpVZmI2c2xhUmJrbVNQcVlTcmlGYWRCQlphWW5fWUZXekg0Tk9BZGVBNGYxX2dpY0JvTVhKVVJtZFoyQlVjeU4wZy1pY0pWandDWms0NDJBb1hBYXFiaEttRlF3ZExaZWk3aVp4alNGc1lMSG04dDVJdFVPMXBCaVA5VWREVVNEOTJ5UzZ2RjI0OFFNcEQ?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-11-29T16:42:59Z",
-      "likes": 53
+      "publishedAt": "2026-11-30T06:27:41Z",
+      "likes": 86
     },
     {
-      "id": "p_music_news_2726479138",
-      "title": "Пожилая москвичка заплатила почти 270 тысяч рублей за несуществующий концерт BTS - https://www.gaze…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: https://www.gazeta.press/.",
+      "id": "p_music_news_3286263470",
+      "title": "Музыка GTA 6 впервые вывела игровой саундтрек на вершину Billboard 200 - Казинформ",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Казинформ.",
       "emoji": "🎵",
-      "sourceName": "https://www.gazeta.press/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95VkU3UEFZaF96cnV3bDRhNW5kOW96Ym1lWUNScVRaYU1LWmtWSWRVOElRaG5NQmNISWNtUVlFM282TnZYUVhZaTM4TUZoZjhVNVMyaEhzYzVMOTk1RTBUNWZCX1ptT2ZWdWgtN08wVQ?oc=5",
+      "sourceName": "Казинформ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWlB3N3NWQ2ZiTzd5TEtVVjlmYUNPeTZxSzh5S1Byb1NjTHlLVjVsa0w0cmNXdFFvSWxtRFlKX2dDUmNiSG4zaGNVYlc4c09tak1USWJYcUp3cjNZSFNmWWRpbDdLSXIzX0w2bWtfUkJYV2FWQkhURC1LdkhQUU44SkFsQm9GV1dhTllHZWtmTWMwNzBwWXFaNzZQTjNISVRGMFIxbjBjVzNEd9IBqgFBVV95cUxQWlB3N3NWQ2ZiTzd5TEtVVjlmYUNPeTZxSzh5S1Byb1NjTHlLVjVsa0w0cmNXdFFvSWxtRFlKX2dDUmNiSG4zaGNVYlc4c09tak1USWJYcUp3cjNZSFNmWWRpbDdLSXIzX0w2bWtfUkJYV2FWQkhURC1LdkhQUU44SkFsQm9GV1dhTllHZWtmTWMwNzBwWXFaNzZQTjNISVRGMFIxbjBjVzNEdw?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-11-29T16:25:19Z",
-      "likes": 68
+      "publishedAt": "2026-11-30T04:41:00Z",
+      "likes": 48
     }
   ]
 }

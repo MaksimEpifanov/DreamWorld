@@ -1,63 +1,63 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-11-29T20:27:10.698372Z",
+  "updatedAt": "2026-11-30T09:37:59.612972Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_food_news_3370332961",
-      "title": "Белорусам придется менять рецепты оливье на Новый год? Врач объяснила, чем заменить колбасу - Минск…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Минская правда.",
+      "id": "p_food_news_1518988043",
+      "title": "«Щедрая Якутия» в «Чукче»: как попробовать Север на вкус — Якутия.Инфо - Якутия.Инфо",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Якутия.Инфо.",
       "emoji": "🍜",
-      "sourceName": "Минская правда",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkFNVmhKSmhoWWlWY1ZtNF94cDJwQjNMTG1nX1h4QU8wbXBzRnZZaXJOM0JXLWROTU9mbjBVNGVsU005Znc4SzhtQmkzVURQbmp6ck9ZUGFwRHFiYktSLVl3dnVaYmplVzVFazRoYWVkNmJyd3RJZERHQmFSTlEtVXZXaU42blc4MGx6aHBlUXA2Wjc1eW5kMzBCUjVidXdVcm9EbGdseVI0UklRc3hEbEp5ZXpxQ1ZZ?oc=5",
+      "sourceName": "Якутия.Инфо",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUHJJbTR3eUpYVHpnQUR6WGg3U1FIWDZQNkRQa3dVVlVqRW1kV3dkWDJDWHhGSUJBbmR0UFdXemgtaXJYMFE3TE9WLUM0VVpzN2xYLTZ1QWtnbGlOb05XNGVabFg5MVRzZmk5cTdhOXJYWG83cWZhOFdsSzVoeEotcmpkNVhCaU9kWC1RZDdPZFg4ZFJzWWc?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-11-29T18:46:45Z",
-      "likes": 89
+      "publishedAt": "2026-11-30T09:11:17Z",
+      "likes": 35
     },
     {
-      "id": "p_food_news_1680549139",
-      "title": "Названы русские блюда, которые больше всего удивляют иностранцев - URA.RU",
+      "id": "p_food_news_2732624064",
+      "title": "Какие блюда можно приготовить на новогодний стол для встречи 2027 года - Толк – новости Барнаула, А…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Толк – новости Барнаула, Алтая и Алтайского края.",
+      "emoji": "🍜",
+      "sourceName": "Толк – новости Барнаула, Алтая и Алтайского края",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaF9nTG1mLV9QZ3ExSVc4cFpQdDlPVXo1SFZ6ekdzdUptR0RyYTZVSDNFNmpXZGlWZWJvcy1PRjZyOTVTQUZSbF9LWE9UZlBvUm41WHptRGdYV0hESkFqUUNRUnNJUTgyY2dfMXZPX0V1TUZjRDlxRzBfdW9DR2w0d0FZdnFLQVlDX2VzZHNZUklzeHI5cE00RGlqc0M0NUpzdFhmdkdlRdIBrAFBVV95cUxNMVVoem5Nakl0WkZoMDBBY2tLekhxWHR5dHhqTjBsUnZpZzRhc25PWno4SjV1N1g0dy03bVNvTWctTkJPUktnNDhlWGJJdzRENC12aWZmRnNxem1nR1ZfenlVb0owMnFfYW83dV9VUG4zYWJDd3YwWFZLYTdyVFhLWEZTazdmRlRjd3V0dlFUOElCdXZJbENKS2VHOTBOSXNFRXZRSExoYXZzT0cw?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-11-30T08:58:03Z",
+      "likes": 12
+    },
+    {
+      "id": "p_food_news_417680687",
+      "title": "Пензенский «Караван» опубликовал гастрономический рейтинг в месяц русской кухни - Пенза-Взгляд: нов…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Пенза-Взгляд: новости Пензы и области сегодня.",
+      "emoji": "🍜",
+      "sourceName": "Пенза-Взгляд: новости Пензы и области сегодня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWnozeGo5STVHbDVBdnRGc1p6UUxjczZyMzZvUG5MMjhLZXYzMHFqcXJESlp3TTZHM0tsVzl4WjBnWjlLMEJUTDV1OGtWVXM2QXF4RFNDakNXMENtN1AybHZrVDNEd3F6YkNuMzNmZFdZSVVXeXVfMDN4NWtZdW9VSHJlNlkwb0xpbGh3MTUwLTdRNi1kRWpmSXBnaWJGUDJaZUdDeG1hSW0yME1uZTJmVUxLSnFmZw?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-11-30T08:11:00Z",
+      "likes": 78
+    },
+    {
+      "id": "p_food_news_141309132",
+      "title": "Месяц русской кухни в «Караване»: составлен народный рейтинг блюд - ПензаИнформ",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: ПензаИнформ.",
+      "emoji": "🍜",
+      "sourceName": "ПензаИнформ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONWV3ZjBOTGhqRFJQUnNlTzhCRXluMF9oVXFDVVRmbVdSeWU2RHVNVzZHS24wdmpFaFlEVnB1UlY2NDJNZno2NGpSY0pBdEtuOFlPbDlvRnhQY09iZnhhdDBJWUlnZFdSMUhfaXBORFYtcmdHNDBDVENqWGpBcGlxc1FONmprVjhWcGV6ZE5fcVduV3I2WUdUSXJUV25LZWN5RllEZWRuWGRzeXlKbXVXV3NlNVk3MEUwX3BDdg?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-11-30T07:41:55Z",
+      "likes": 40
+    },
+    {
+      "id": "p_food_news_1243645415",
+      "title": "Кулинарные секреты декабристов и дворянские ужины: в Кургане устроят гастрономическое путешествие в…",
       "summary": "Рецепты, вкусы и уютные ужины. Источник: URA.RU.",
       "emoji": "🍜",
       "sourceName": "URA.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1DZGpvQXg2VWdVTzA2SGVodWozclZncGNESExNM0ZmZEwxS1NOS1ppWGJlekl3N3djQjUtSU1fNVpkaDlHLWVz?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE94bXowaFY4dVZMX1RIWUZfcnVrWkdpbEU3NEJzeEtpNzM3cXREYlVZUjVkRy1UeUpXMGlvUFRJS3pjcE5zMWUw?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-11-29T16:24:00Z",
-      "likes": 84
-    },
-    {
-      "id": "p_food_news_3030380852",
-      "title": "Простые рецепты, настоящие эмоции: «Народный повар» возвращается с новым сезоном - ОНТ",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: ОНТ.",
-      "emoji": "🍜",
-      "sourceName": "ОНТ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTzBpeS1rWVhXWV9QQ0lTR2ZfeXNfLW5Mcl9aQTBfdGQyZVJDU0hQT2ZXTi05eHNKTl9WWW4wSGRfMWxaTkRrUk9TWDRWSUdfRlRwOVlsXzZuMklNTGhMcF9TMWhNSUY1R19TeE5NMThkaXRHcGdiYmdXNzRXREM3MnNMeXVCdXpUZ1oyYk5SeWFBenRmZXg1VTNpbGd6ZWR3Q255REE4SUVQZ0pzUEQ4UlJtNkZ2eFVtS2xtLWVuTDJIQWJoNG9YMkIwbw?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-11-29T12:42:35Z",
-      "likes": 59
-    },
-    {
-      "id": "p_food_news_1591570891",
-      "title": "В Бугульме прошел «Кулинарный поединок» - новости бугульмы",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: новости бугульмы.",
-      "emoji": "🍜",
-      "sourceName": "новости бугульмы",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNU1NST0FZVmdFNUFXeUdoYVNtNmhvWHJVVkRtTmMzNWNkRnNjSThFWUN4Zk5QZjhHRWlYUFVLWWxld0FCQ0NMelh4OGRIQlpRS1NuM3A0bFRNT3JHdTNtdS1GeE9qLVZpdFRPTWJ4QjZiUTJYSnl5dlhiNG43ZjZIWA?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-11-29T12:13:11Z",
-      "likes": 53
-    },
-    {
-      "id": "p_food_news_932191819",
-      "title": "Деруны снова в моде: три кулинарных тренда, которые удивят мир в 2027 году (рецепты) - KP.UA",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: KP.UA.",
-      "emoji": "🍜",
-      "sourceName": "KP.UA",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOWllYlpaS3RiVmNUSFBGUnhrMGZnLUdIaU1ud2gxUEp5QWVKdUhUeDViSlEwTkdCOGFaUnpkQy16a3MxQ0t2emRKR1hma0cyblE3THE2b1l4LUlWNU44UU90R0EwMi1NM0N6S0h2MnZ1ZGtYd3VHS1huam1uN1JQR2h0RHlUN0hLWXd1eV9ndENBVGFIZTNlcm5TMVVaVkhDTmhaVnNleklGUmlObnfSAa4BQVVfeXFMTzlpZWJaWkt0YlZjVEhQRlJ4azBmZy1HSGlNbndoMVBKeUFlSnVIVHg1YkpRME5HQjhhWlJ6ZEMtemtzMUNLdnpkSkdYZmtHMm5RN0xxNm9ZeC1JVjVOOFFPdEdBMDItTTNDektIdjJ2dWRrWHd1R0tYbmptbjdSUEdodER5VDdIS1l3dXlfZ3RDQVRhSGUzZXJuUzFVWlZIQ05oWlZzZXpJRlJpTm53?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-11-29T11:00:00Z",
-      "likes": 89
+      "publishedAt": "2026-11-30T05:16:00Z",
+      "likes": 82
     }
   ]
 }

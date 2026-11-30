@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-11-29T20:27:10.698372Z",
+  "updatedAt": "2026-11-30T09:37:59.612972Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_1440893404",
-      "title": "Отправить промпт силой мысли: ученые создали гаджет для незаметного общения с ИИ - prospect.com.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "id": "p_tech_news_3151583618",
+      "title": "Представитель магазина FPT: «Инновации в пользовательском интерфейсе определят ход гонки высококлас…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
       "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNanJkTlFwSVU3UmNpUTN5NXlJNWJGV1Z1Ukl2TXVOSDhWR2RnLXVnSmZ5ZnJNNUpwRm1qSG1tMmZ6ZENPZXdETEV6OEpSTzB6LUQxLUVYT2ItZERXdkRQOXdxeWp3U25QVlIzV0J6cFFrN3RnZEROdzNqRnNBMy1oSFVVakUtY24yOVR2alpEWkEzZlVDZkdmX3dlXzNKemVHd01PNnRCWm5maDJiaFk1OXNwUXpxSmlfU0xGWU05OXBQb28?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYU9kYk05MUd6VTU0TFhrekw2aWhybUozczd6S2FpZGZkUC13cnJQdmVROXVEb190ZllxMzdGSmYwTkRlSDJTekZJbjdyX3NDZ1ZhZDJHUGllZ1Qxek0xMkhsU29BaEFFcXlMX1FyUmFYbV82VG96RmZTS2s1QUxSTGlEcjhGYXJqeUppb2lzMHB0cTNwR0d1cjhrYlA4T014bFZlcnFoYw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-29T20:14:09Z",
-      "likes": 28
+      "publishedAt": "2026-11-30T09:32:03Z",
+      "likes": 40
     },
     {
-      "id": "p_tech_news_3672469936",
-      "title": "Представлен компактный ИИ для ускоренной разработки микросхем - Наука Mail",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Наука Mail.",
-      "emoji": "💻",
-      "sourceName": "Наука Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYzBreEthSm5HcG91cU9NTXJOVzF0RnZDeDVERko3bWRHRXhOZ2hjMERBZDFudGNqR2daS2tqNG80YU56TDgwRXctVV9FQzNyNnNYVGlmckdjUzZMSC1BSFNUM292WjR6ZnI1ckYzTE9jVkhOSWF2anllLTQ3ZGtOeg?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-11-29T19:30:00Z",
-      "likes": 3
-    },
-    {
-      "id": "p_tech_news_2603403565",
-      "title": "В Северной Корее представили ИИ-чат-бот «Источник мудрости» — политику ему обсуждать запрещено - iX…",
+      "id": "p_tech_news_516918302",
+      "title": "Более 30 новых функций обнаружили в первой бета-версии One UI 9.5: Galaxy S27 смогут создавать роли…",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
       "emoji": "💻",
       "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMmJqbTl6cXo1MXh3V1ZwWkNraHkybWpOVXd5WlNyOFFuRGVCeko0dHVCZzNyaV9pRlZIVDFlVkE2VnB1Y0FhVDN4bklid19ad29mWFpZWm1OVy1QRUVvNUtmVnZGVG5IVnJWWnJ3MWhXcVV3TkVqZS05b3B4VG1RS0dRVHp3NGFGeGxxekNlck5hQXlmQkRLVVFVYlZlY3ZhTGNIeUpZNFM0dk1SWXVyM0xFb3I5NEZoV2ZraE9NamNKMFpQQk5RejRObUFGUQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPQ1RsQ3NJTjBSbXd0S1I0Unc3Q0tVSUZmbG1iNVVDQndnenRkOXpabFczb2R0ZkVYYUprV1ozYXhodm9hcWY0eEE1clFMSkppdGNEbjBFTjlDa0dZbmp1ZGZ5Q0x1MXVVM0FpTHRBb0ZYS2JhUnowekE5cXhyREhpaU9rV2JMckVINk84LUVGSWZ0Q0wyaXo1dU5mckoxZ2hRMWVUZTA5SEswc0xEMUJRQkpvUjdVRnNIa05NMnB6dUZGMTNGRklUTDIyc2gxUXp6ejlRT253ZGxqanJKc3dXRkxwR1Y4Ti1EUDJmSWZHcktVYWRZc2swZ0g0WVpyY05ZOGI0V1lwbmFlRUd6dEliYWZpVTlVU1XSAZcCQVVfeXFMT0NUbENzSU4wUm13dEtSNFJ3N0NLVUlGZmxtYjVVQ0J3Z3p0ZDl6WmxXM29kdGZFWGFKa1daM2F4aHZvYXFmNHhBNXJRTEpKaXRjRG4wRU45Q2tHWW5qdWRmeUNMdTF1VTNBaUx0QW9GWEtiYVJ6MHpBOXF4ckRIaWlPa1diTHJFSDZPOC1FRklmdENMMml6NXVOZnJKMWdoUTFlVGUwOUhLMHNMRDFCUUJKb1I3VUZzSGtOTTJwenVGRjEzRkZJVEwyMnNoMVF6eno5UU9ud2RsampySnN3V0ZMcEdWOE4tRFAyZklmR3JLVWFkWXNrMGdINFlacmNOWThiNFdZcG5hZUVHenRJYmFmaVU5VVNV?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-29T16:58:00Z",
-      "likes": 18
+      "publishedAt": "2026-11-30T09:26:28Z",
+      "likes": 41
     },
     {
-      "id": "p_tech_news_1532993388",
-      "title": "Samsung может получить контракты на производство 2-нанометровых процессоров Amazon Graviton 6 и Goo…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "id": "p_tech_news_3530035089",
+      "title": "Инженеры изобрели насадку на зуб для беззвучного общения с ИИ - Нож — Интеллектуальный журнал о кул…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Нож — Интеллектуальный журнал о культуре и обществе..",
       "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcERpSUhGQTRaNU1iWXhXRm9OM3lSWk1mWlZZTmMtcTlfZHJFb2s4SDVaUFE4WDBwZXJ0Yi1wR0VJMlppS1NjeU1sU3dZNFZxWG9hSlRycnRkbEE0SU1jaDFxQmlmUGRPOENTQnB0c2FKX2c5RWdWOVNjUkdBTlBWWEZnQmw5cFpZZElPbDRIbzF3ZjlsSDZZRzdXT0V3RTBMbXRhOENTSTMyNjU5QnlZYWlBdUV1Ui1URlJkWFVrWkFPc0hJTGV6aVdoXzNhU2tmQUxLbFJob3lnUQ?oc=5",
+      "sourceName": "Нож — Интеллектуальный журнал о культуре и обществе.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV09KSmpHZ0hidDk3ZDl4SkhyNWtrV192b0x6eUc4cno2MElnR2I2dUp2MXlGR3lydVZRNEF2S0YyUjN6WUlZQUFtaktHalE4NUpzLXJXb1hzN3FjMTdYU3ctOWNYc3FoRHIzWkZCS3YyNXJXc1luaDdYNUNJbjJ6OUs1ODBubGZzUzNqc05QWE1QUQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-29T16:14:02Z",
-      "likes": 4
+      "publishedAt": "2026-11-30T09:15:49Z",
+      "likes": 68
     },
     {
-      "id": "p_tech_news_211696899",
-      "title": "В Японии разработали технологию, позволяющую достичь 99% эффективности зарядных устройств - iXBT.com",
+      "id": "p_tech_news_2214541491",
+      "title": "Good Lock на смартфонах Galaxy станет намного проще в использовании: Samsung готовит настройку инте…",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
       "emoji": "💻",
       "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY2xZQnkwOUhjWlBra3NnWDhtRWQycmFvNXNaZkhrZXZFQzZ1am4yZGIza3VXUkVvTmhzTkxYUkY4MEV3eE1JRi1tZjluV1ZyV0VjdXVycmtaak9uUmR0eHA2WDBvWjZ1bDNQUXFCVVZqQXZVNTJ6eThPQVV6elFOWENxZnVCV21TXzQ4cDZwLVNFQWxfOVE1SVNaWUxLZDlOVWtVaW5TLTVGUS1kVUgxWXNHWjVDenpRTmhTbGVTUEJLbDhDQnFibWNCdEdPblJmbWtB0gHTAUFVX3lxTE1jbFlCeTA5SGNaUGtrc2dYOG1FZDJyYW81c1pmSGtldkVDNnVqbjJkYjNrdVdSRW9OaHNOTFhSRjgwRXd4TUlGLW1mOW5XVnJXRWN1dXJya1pqT25SZHR4cDZYMG9aNnVsM1BRcUJVVmpBdlU1Mnp5OE9BVXp6UU5YQ3FmdUJXbVNfNDhwNnAtU0VBbF85UTVJU1pZTEtkOU5Va1VpblMtNUZRLWRVSDFZc0daNUN6elFOaFNsZVNQQktsOENCcWJtY0J0R09uUmZta0E?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPMDI4WTRmX0x1LTJiakNtRXhQNTZ3akI3bkVLeGVES2dMb1NTMUVzRE0yak0wQ084aTNXNUN6LVpRR1NOOEpseWRGU0VkN0NEaEVoc2UtZDlYcFJKc2hoWmpSd3kwbFhPTk02Rk5HU1hHeE12eFRicF8zOXVRbTdkSFo1Tko5Tmwwb3NyV1IwWW9YZzR5ZTZvOG9VZ0tUak9HQmtGcXA5ZHd4TkJQTW5nX3k1dl9CNEk5RHZDU0RRTndLbDlmVnFjLVZGZV9SYXBZakRFWjA0TFp0V1BVNDgzRnFhZ3VRLXRRcEpfV1lTdzRyNUIxUDBIQzZnX0ZMVG9xcUdlamdrTEJ2eWotM0t4YVdqY9IBkwJBVV95cUxPMDI4WTRmX0x1LTJiakNtRXhQNTZ3akI3bkVLeGVES2dMb1NTMUVzRE0yak0wQ084aTNXNUN6LVpRR1NOOEpseWRGU0VkN0NEaEVoc2UtZDlYcFJKc2hoWmpSd3kwbFhPTk02Rk5HU1hHeE12eFRicF8zOXVRbTdkSFo1Tko5Tmwwb3NyV1IwWW9YZzR5ZTZvOG9VZ0tUak9HQmtGcXA5ZHd4TkJQTW5nX3k1dl9CNEk5RHZDU0RRTndLbDlmVnFjLVZGZV9SYXBZakRFWjA0TFp0V1BVNDgzRnFhZ3VRLXRRcEpfV1lTdzRyNUIxUDBIQzZnX0ZMVG9xcUdlamdrTEJ2eWotM0t4YVdqYw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-29T16:03:25Z",
-      "likes": 47
+      "publishedAt": "2026-11-30T09:05:11Z",
+      "likes": 43
+    },
+    {
+      "id": "p_tech_news_2688541991",
+      "title": "Samsung покажет первого человекоподобного робота на выставке в январе - Самара онлайн 24",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Самара онлайн 24.",
+      "emoji": "💻",
+      "sourceName": "Самара онлайн 24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR0QwQXJmTnRRbFB1NnhQNDM2VWVXLXR1S2thRzhuSnA1UmFQX2dDOHV2b3JEZnkxRE1wZDNaU294TU0wSVBhb1Foc0ZmN0RLWEtXR3RaVUFaT18tRDFCV1Jhb3JEX256SDFaVzlxOTM3Ty15Tm94ZUVLVlY3a0Y0ZzhkazhfRk9ndnRyVzFvcjlrdnR3RG1JOFZ3SjltTnhfaHU1UTdXazlDOEtTSVd2OWFhOA?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-11-30T09:01:17Z",
+      "likes": 34
     }
   ]
 }

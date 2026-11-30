@@ -1,19 +1,41 @@
 {
   "planetId": "p_esoteric",
-  "updatedAt": "2026-11-29T20:27:10.698372Z",
+  "updatedAt": "2026-11-30T09:37:59.612972Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_esoteric_news_810357698",
-      "title": "Гороскоп на неделю по картам Таро: Тельцам - новая глава, Рыбам - тревога - УНИАН",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: УНИАН.",
+      "id": "p_esoteric_news_3776873923",
+      "title": "Точный гороскоп Таро на декабрь 2026 г. Козерогам — новые решения, Львам — карьерные шансы - Meta.ua",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Meta.ua.",
       "emoji": "🔮",
-      "sourceName": "УНИАН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMlBWVFV3b2Z4MWVsU1ZVRmd6X2ZSYjJ0N0dqY3FqT1hpd00zTS1VM1BFSmRqc2x3TmlvbDNfTW5fZEFkNlNBaVdrbklqTzdUSV9pME5YN3N1X0lrM1VYSUhXa2ZWLWFuYVhySEdMaXNIWDB5Wm9vTzZqc1ZVaEZKajFxSS1oSGg1WFJ6bEFUUXNzcTdUT2w2RDVKS0RwSEhqcjNMTzRZb1hXeS1QUkFCSnIxNGtFVGs5MXZkS2xid1RyVkhaSVA5ejJLTVdBQdIB0wFBVV95cUxQVXdUdWE2SEFQeG9oYkx5S21FMGtQX0JHVExuWmg1RFlXcUxZT0daV25oWG5SU3NQODZuZ0V6R2M1MUpvLVVIcGE5aU90Ml9pWDZoTno3Vmp4ZU12Nm1SWUY0WGtNZUcwTUpweXBqMkpnQ2ZUWmxiMTBtUW5Vd3J4T3M1U3ZVbWRmYXVCeTRiWV9XV1B6VEFubTE4SldQZzBCMWM4aVdmaTJaVzNzTnR3czl0NXNOWlg2T0E3bWFRS1kwYWo4bDRzZWJNaUtHajlCQzVZ?oc=5",
+      "sourceName": "Meta.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX3I4YXg0MzZQNzFFcU9PVlY3dDJwX18zenM4dHBVYl9NUC1VcFdWT2hvcVhyMThoY0t5QTBsYkJXLUhud2hVSHNULUZQRWp4SVZMVTdLQzRSWlRFMk0xMzVHWHNEQ1JsdkhMUmVPTzNibmNsRGNERk52RFFiM1pDc25CTkZpUnhqOVlmT21kMWNmc2xWTHJUcG41cVBuWjZ4dXAwTTNubkVUZmhDVm0wNDdHM2dkZmFteDN6U0xDaw?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-11-29T19:36:21Z",
-      "likes": 75
+      "publishedAt": "2026-11-30T09:14:00Z",
+      "likes": 32
+    },
+    {
+      "id": "p_esoteric_news_3364858509",
+      "title": "Лучшие гороскопы дают Луна и Юпитер во Льве. Они помогут Весам и подарят Тельцам уют - Meta.ua",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Meta.ua.",
+      "emoji": "🔮",
+      "sourceName": "Meta.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc0NWcUE1SUhDZHhXVkV4NFd0N2c0YWFmR1pCRVoxRjBkN2pocVhTaGg3TFlMZDRCaUFPdFFzVDZVcmh5QjlzRU4xNkhzdlBweElKcWtET2RDMU5ZUFhWdDQxUmVEOVhBYTN4RDVQMjFndENQU091OG1zMVh0NkExeXdRQUxDN0J1eW8zcGFGampSMW1FX2p4YTdpc2REbms3R3NfM2d5ZUVtU1BqNTZmSzNOZ19FcnQ0N1VURmhVQVJXZWdoWFE?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-11-30T08:37:00Z",
+      "likes": 8
+    },
+    {
+      "id": "p_esoteric_news_4146719056",
+      "title": "Гороскоп Таро на 30 ноября 2026 г. Овнам пора исцеляться, Водолеям — принять новый поворот судьбы -…",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Meta.ua.",
+      "emoji": "🔮",
+      "sourceName": "Meta.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVExCYXZXRS1xVGVEd3k0amlfZEo1OHNMUEd1RDZwV3R1RG5GbExfbHl0dmZYaHBFcUlFbldTejJuRlpDbzdINnJ2bnppekU5bEk2RkxKd0QzRWZKdVFCZkRwYm53WTdBRTNvM3lteVRWMmNCWklybzVoYTJyeGtEZk5jcDZRQmpaMEN6Q2JJamdvczNiNEpyU0l6NmQ1Wk0zY0lGLW10WjRQX2JWYk92WUpLOVBDNmtwYTEyRmZxZTFXTW9JSjRFVWNzREJyNGM?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-11-30T07:14:00Z",
+      "likes": 55
     },
     {
       "id": "p_esoteric_news_246569812",
@@ -23,41 +45,19 @@
       "sourceName": "УНИАН",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWHl6c1ZQdVBEVFl2NmNhajN1NERmZm8yQzBXVUZOcDdwR09FNWkwX3BYU3dJcTMtTzc2UUk1WHVlYzV5T0Z3c2tEeklTdUFPSkNxeVV2bEtfUkxqbmZqVTlTa0dQRWx6Vy13SVNRcFUyTm15aDdrRTJOWVZKVUZGS1FrcDRPbE1VY01KTkpnMDZ5UlVFNlZjalNGSkJLSEw5aVQ3QXBhVnR3RnVwOHoxb3QwczV3dHp6a3RMNU9PYUk4TVN5SmNWVWhjSHMwbUpO0gHWAUFVX3lxTE5MR2VTeWZ6NG5MNUV5UlNLc2lzaDlEZ0VTQUd5am81NWxyVHFJRDc1ZHJ6TzhfWFpHRU1HczdPeWExd3VnNkdHRUFwY2p2czQ2RVNJNElBZHVkQkNVcHBwWkZ2RzEzc010MXJuT3VRVUlkMW1hSlNhOTdBLVdkWTllZG1feTBCRVFpVy1lM3oyYUdZSk5xMjdhN0VqT3lnelppaFJjeXRHRm00bkJ5b0lXdG5QMmZvVGJreFQybDRiR1dBUTVWNS1fX0ladVV6WjQtak83a3c?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-11-29T16:00:00Z",
+      "publishedAt": "2026-11-30T05:20:00Z",
       "likes": 39
     },
     {
-      "id": "p_esoteric_news_2553885716",
-      "title": "Что звезды нам пророчат: гороскоп на 30 ноября - 6 декабря 2026 года - ТСН",
+      "id": "p_esoteric_news_376957547",
+      "title": "Астрологический прогноз на 30 ноября — 1 декабря - ТСН",
       "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: ТСН.",
       "emoji": "🔮",
       "sourceName": "ТСН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTml5bUY0ZFdaSlFDX05YeEt3MXhULUZ6Qm5LSWx1V0FGODNaSHdCaHlFN3RtcUx0c0I0NDBGRlhTSk0yR01USGFTLWRfUHIyVkVISFdHN1MzSHR6NzI1eDhfR2NEb2Z6QkgyZ3hqTG0zR29ydFFRYTdVU0RKNmEzWEhmUEFEUjdLR2NBY2RXNzZPeEZKZ1ZyWlhMVWJYRVhYZkVxLXcwS3hGWFV1Ry1J0gG0AUFVX3lxTE5YZTVfS3NjN0pLT1I0OUFMOV9RWFgzZ3lTWlRwRmpDSWlaaWRwR09OWHRiQVlyNXNXbXh0QWEtNTJuQXF6TkxLWVZQU2FQRG82QTVuaVlVbHBGb3p6Q2xZZlpvVy1oVm1wdWl6OTBCdTk2Wm5rek5hcFptMjNjTnhGMmJ0LWNSRHJ6Z1hJMkNyWXEtSm1PQk9saDhGT0NpTmpWTFl1dGRWdHFmaXJwQ2NWSnp0OQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVGNZTUdOdldaNUkwM0pqRHRDNy00eDdSZnBuUmY5MzBSTVROZ1hkSUJ2TVBEMFFvOXEyVEwzNlRLeEdlLUE4UU02QnlzNlNpdWpHZVVjaHhUVG1ZVVJwQzhaVGgzbUtweGJKVXZaLW9iZk5mdVRTSTJ0TEp2VzJNcGZRbXdCb3R2RlY2MFBoeUtWODlZeGI2TXNQbjdqcEHSAaQBQVVfeXFMUGFLYmZfS2gyR1dnQ3dER25VaENuekR4dkFfeHJUaVRqQzZLZG5wb0dTZEd0Y0o4MTRJTlNieERvbmliV1BnelVMdE9fWU9yMW5SRVRRUjRXZkk1MF9FRjY0ZHBuRUgyM0VpcENITzZ4R2g0MG1oOHMtWkh2dnpYMjJVMlNpRXNrcDFYRW1lRFdJYTVZcktEWFI3azBNZUxtVEVlM2U?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-11-29T14:56:55Z",
-      "likes": 76
-    },
-    {
-      "id": "p_esoteric_news_2896509985",
-      "title": "Таро-прогноз с 30 ноября по 6 декабря 2026 года: деньги, любовь и важные решения - ТСН",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: ТСН.",
-      "emoji": "🔮",
-      "sourceName": "ТСН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWEdvZU5DUTFEYllCX1pXZzJ2QkJRaDNIeVNEdVJQaEhHT1c3NHo1WFN0YUZQLXVNcmlsbUdKSkgxQUtPaUNKdWpZdEpBZFl6NUNBQTBVU00yQnJyX1VWVmxObzNGaEtUcUZqYTlCbFhFOW9TYm1STmwxdGUwSm9kWmZmbUpFaW9iZ1diNTNiUVFGamQtdXdBN082blFJVnpsWDl3djlCaDAxMTVDLTNSMWZGdVVNNGF0U0xNSDJIN0dFSGpEUDF4aVo3a9IB0AFBVV95cUxQUWRuMkpKQnNaQlJJUE1FdlZreE96bGtSQlU5MUZYeTdSbzM4cVhQbms3SHRvSWtaalIwcG5YUGlrOC1qOElRLXRJN19adHpldHhhZWVwQVczTzJIdU5Kc3Mtcm5aczZZRmFub25fUGNTRzhMQVdtWkVwamNhM2lrSk5oUy0tMDRqNVhObzlWalA4NW5sbFlWbmxrZnN2LTBpOGhZLWhpNlNmSVNTbDJoeVNpTjBxcHl2WWVWU25PeHdMUmtpMFlncmVrN1NCbDZB?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-11-29T11:21:05Z",
-      "likes": 17
-    },
-    {
-      "id": "p_esoteric_news_1424400972",
-      "title": "Гороскоп Таро на 29 ноября: Весы окажутся в центре приятных событий, а Козерогам нужна пауза - Meta…",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Meta.ua.",
-      "emoji": "🔮",
-      "sourceName": "Meta.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZHJqZkZXSjlUaF83eWpBSzM2a2c2TmJUODlqU3Y5enNuUEtQZm1NNUhaVjFJR09xbkJyVUVNTkttOVJJMjlOV28wMEExbzZ3Ml8yVmlVSUNzM0xHeTh5Sy1kcF9aZEhJUUE3d29LVmV3bHI4cWJwa0oyTnY1UUJrWjBCdkJxcjJmWExOcFppb1BHdE1fbklzZm9FZkZfVWttSHQ4U3BMb2l2WDBQWkRGVmJHU0dyMHE1b3EtZmtvQzdCUThtTGFSSTQ1aTZrbTQ?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-11-29T07:58:00Z",
-      "likes": 91
+      "publishedAt": "2026-11-30T03:00:00Z",
+      "likes": 39
     }
   ]
 }

@@ -1,9 +1,42 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-11-29T20:27:10.698372Z",
+  "updatedAt": "2026-11-30T09:37:59.612972Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_collecting_news_3309379539",
+      "title": "Inart показала распаковку фигурки Дефстроука из игры Batman: Arkham Origins - iXBT.games",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: iXBT.games.",
+      "emoji": "🧩",
+      "sourceName": "iXBT.games",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcWpxRU9FaFJxdTNUbW9zRFZKZkZ5STZDd19PNkFMMHBUcHZ4T09PRFU5MFRjS2luUWwwTkd0MFJJY0YwS0F2VDNpT3EyWGR1N2ZrYkc2aE9hLWM5N2FJVUNMNHFfTU92bEplVVZ1ckRfN2dXTldNd1lUSHJ1Z3c5Q0E1d0RnLUh2aHhqdFRHQzdkek5VLVZMdWV4RDlzX3RmRXp2ejhGbmlIRm1rSzQtNTJGd0bSAboBQVVfeXFMTzNzWlA1R1NPUzBHUUVhd0MxMEZtVkdRNndwME10MnduSUxrLVhUSkFRREdEYzlFam40N1RadUZPQ3FVN2VGOWhzTzY3WTVaTS1fdlhkTXBjOTVUMEZUNjJCVWJVdXRzY2FDZ2pkLVV0aFRhTjNPNndzNWJVNTNPYlNpbS11dGh0bjFZbDFiSjcwWS1nb0tsYjVueHlHbWc0bERVa3B2SlV6bjY1NzNnUm9nYmlYUVlMX2RB?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-11-30T08:30:00Z",
+      "likes": 83
+    },
+    {
+      "id": "p_collecting_news_1907923778",
+      "title": "\"Святой Грааль\" среди находок: на острове Гернси нашли затонувшую 29 лет назад фигурку Lego - MY.UA",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: MY.UA.",
+      "emoji": "🧩",
+      "sourceName": "MY.UA",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObGdnaDdDaVcteFF2Rm1CRXowRlpTS0M2R1JwdWlVa1Q2dDgyaWNxRkRCYWJGamg4VUFIVFRRQmozY3l1Tkd6QkJvUW1MMFB6REJQbDZTN1M2Wm9oM1g0elB1MXFYTkd5UkwtalRhNmNxbm1pbE9GckVjMjRyR1NocTN3NVhzandOdmZGa1hsQS1iS2lSRkxJbHhOcUkzR28talVBUU1aWlpaeTVHajB2OTVxd2JhaVpWZUE5T1FUVG8tLXpoeUkzZVln0gHPAUFVX3lxTE9jZHFGOWFmNUFvSlk2YkhLTUdxSXZ2VEhiN1VhNzZQRHREeFdONHh4dkhwZVV4Mk02UVdTdDMteGtmbW1zUGNiVXRmV2VFMGctaUhyc2VDSmpUQm5VYWI3YlhzVkpkdnFGekI1ZUluWV9RcUhjYVpROUxPV2RpX0xiUlVkT1JpVFpZdDlZWEZkblJCYXNHMnVIZXJ2YWpkb0Z3MW1NNlRPYWhSVU8zM2RaX3BJb3RVTUtHOXhEQzBhMDFwME5INEVkMEZZWUNLNA?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-11-30T08:15:32Z",
+      "likes": 65
+    },
+    {
+      "id": "p_collecting_news_1404059154",
+      "title": "«Живые драгоценности» за миллионы долларов: богатейшие люди Китая увлеклись коллекционированием кар…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: МедиаБрест.",
+      "emoji": "🧩",
+      "sourceName": "МедиаБрест",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUEN1Qm9FZ1JUUnRQY24yRENPVGxLNUppeWZiNjA2VGRoSnFGQXJnNE5PVkduZ2doc3M1X2p3aGFnaFVpMFBlMzNOcnhzSVBJOFJ3cTVMRXBJSzhLbUdvZUFYNEFsQ3FwcG4zWDBrZFJhU2Nja01xdy1yR3B1QThtY0N5RmM0c1hMS2N0eVdiYS1XMllBZFhKbVJCSDAzcUxEOXB3Q2J2R3FPekp2UlhoU3Axb0E4QVJpTzJmOFZQMHU1R1BEWVRVMHhCa1lVVDM0Qk9SWF9GOFpKWlE?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-11-30T08:15:00Z",
+      "likes": 45
+    },
     {
       "id": "p_collecting_news_2835714362",
       "title": "Две серебряные монеты Нацбанка Казахстана поборются за международную награду - Inbusiness.kz",
@@ -12,52 +45,19 @@
       "sourceName": "Inbusiness.kz",
       "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSld4ejFkMU9fRkJpUlVxNGgtVDFRNHVNcUl0VktoRWJScDVXSHctQ0UzanhiM0E0N3JBZ0RxUl82MVJFZEVnb0c3WEpPczJIQVZxQlQ1eHgwVjBmdkNoVU1VYmNlaC1qS05uRjZfY3NFSTdBME1oR3NKTzBwOTFpWU5EM1JUN21ueElHcWtENHJQM1kzZGNtZWVWWUQ1NmRTSk1nd0VNajFqaE5nLS1ySQ?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-11-29T20:04:00Z",
+      "publishedAt": "2026-11-30T08:06:21Z",
       "likes": 37
     },
     {
-      "id": "p_collecting_news_3203936356",
-      "title": "Монеты, которые безвозвратно ушли из оборота: сколько на данный момент стоят биметаллические десятк…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Peterburg2.ru.",
+      "id": "p_collecting_news_2612431565",
+      "title": "КОЛЛЕКЦИОНЕР СТС — кто победил, все выпуски, участники - ANDY GOLDRED",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: ANDY GOLDRED.",
       "emoji": "🧩",
-      "sourceName": "Peterburg2.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFpoRUdOTTNGVG5ZX0hoLUJHLWZJQzRtSjJtUGFIM3NqRXV3anZSRU9WaE44Qi1ocjlxUzVVWFR0d0pDcEpGLWtScExwOXJIb2Z6X25ORXBiZ2tWMjhyc0xqNGpBN2l2Mi1DUHNwWXVKcWY1ZU1vWHp1Z2dhenZSUmRKSjc2by1RNUV2eTNnZ3haRlFSUU9yMkJId1JTZlp4RDQxUjdhTWRnUFFNaEN2N1JCZFQzVDlJRWfSAboBQVVfeXFMTVBaaEVHTk0zRlRuWV9IaC1CRy1mSUM0bUoybVBhSDNzakV1d2p2UkVPVmhOOEItaHI5cVM1VVhUdHdKQ3BKRi1rUnBMcDlySG9mel9uTkVwYmdrVjI4cnNMajRqQTdpdjItQ1BzcFl1SnFmNWVNb1h6dWdnYXp2UlJkSko3Nm8tUTVFdnkzZ2d4WkZRUlFPcjJCSHdSU2ZaeEQ0MVI3YU1kZ1BRTWhDdjdSQmRUM1Q5SUVn?oc=5",
+      "sourceName": "ANDY GOLDRED",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkZDNuRV9OX3BjUW5qTWppY0o5V2ZnZmsyMGF3bTgxSGRuVmFhNDRRdVFsTmNLOUk0U1dxTWRMSWRRNnN3OGpCZ1dLXzFZTldKdkhfVA?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-11-29T15:49:00Z",
-      "likes": 66
-    },
-    {
-      "id": "p_collecting_news_3395394642",
-      "title": "2-я ярмарка графики «Обертон» - DELARTE Magazine",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: DELARTE Magazine.",
-      "emoji": "🧩",
-      "sourceName": "DELARTE Magazine",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FZE11a0ZqTHJvOThRSDBOTDZILVNNZUlFX3I5VzNRVWkxSUZEUVhVc1kwZS1FZW9QX2UzYUs5Z0JfRlVqRWVaeVFJMWdmLVZOQmlPaWgxblg0ZTZaUklpcGd2RFQxNFByU0V6ZUx2MGZ6a1h0WXc?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-11-29T14:31:56Z",
-      "likes": 87
-    },
-    {
-      "id": "p_collecting_news_1335048581",
-      "title": "В новом трейлере обновления Tar Trek для Subnautica 2, показали Левиафана-Собирателя и огромную суб…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: PlayGround.ru.",
-      "emoji": "🧩",
-      "sourceName": "PlayGround.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUzlmTW92c1NIUWxER3o2Sld6OEpEbTk2MXhMY1ZhR3dGZ0FGdkFtaGlWWS00b0R5dXRjNXNjYmlvSFhBenlHeElCNmlzNEtkRlpscEdRcVRFVjl0VXU3SW1BQ002eXNyN2pQak85WXZJSTY0Z2x6bldmUjVzTVVTS2ZqX1FlSGpUV0tQTE9fd1ZQaUd3LXVxUldOV3NDZExneS1pVFQyQmlja2M3eFh6S3J3UE80Si1JWlRfbDhiUnZqdHhtaVJsVGxGWEVPaHVNblFiN0FMdDdtbHFmcjB1S05lVFhWTHRRREx6MFY5MzFaY3Y5MzFrc2UtYS1NRUU?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-11-29T14:26:28Z",
-      "likes": 12
-    },
-    {
-      "id": "p_collecting_news_2443212512",
-      "title": "Две монеты Казахстана вышли в финал World Money Fair Award 2027 - Казинформ",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Казинформ.",
-      "emoji": "🧩",
-      "sourceName": "Казинформ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLUZ6bWRHZXRROEVaV21xMjZGR0lsRXJiNHFiLVpaNWdQN1RwM2t6Ulo1SmhBWlBuQW8zVTQ3alZaZ19FeVZEZnJ0MXA4RnlDTXhmdGdFM0ZYYURjRnhuM1NRZ1FCYnZsZnl3VWVzRHFQanBjTDc0Z19jZWdROHNKRy1XQ2ZOV3J2RlAzM3ZvMkV3dTdhU2ZDdzhPX2t6QdIBnwFBVV95cUxQTVVGSTZOeWprNDdzQ3lRMWxiVlk1TVlLa0FVdHh4LWNXTGpvd2d1MW5seFFsRzhERXBXSVNqOXFEUFR3MjVIdGUwWElCRTF0Nlljelo0TzBmRUFrU1hRX0NCV0ZKSTNKTkZHOFdHZEtmcnFtSGozakcxVXVnUVFiRW5xQTRKQmR3MUFGQ1FBWkZFbi01bklwWXZ2SzY3dTg?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-11-29T12:25:00Z",
-      "likes": 40
+      "publishedAt": "2026-11-30T07:50:21Z",
+      "likes": 48
     }
   ]
 }

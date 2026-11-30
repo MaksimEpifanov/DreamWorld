@@ -1,63 +1,63 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-11-29T20:27:10.698372Z",
+  "updatedAt": "2026-11-30T09:37:59.612972Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_finance_news_86248620",
-      "title": "На кону американская экономика: В Белом доме оценили риски победы Китая в ИИ-гонке - Life.ru",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Life.ru.",
+      "id": "p_finance_news_452134697",
+      "title": "Генеральный директор SHS: от создания активов до построения финансового процветания. - Vietnam.vn",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
       "emoji": "💰",
-      "sourceName": "Life.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLWY2NTQzQUJTUExaMzJmZFFwSUtTd09WZk5uSG5xZVlwUkltQ2NMZjY2UDR6VDJOTjZpT0dGVGNRRFFyQW5GOFhyLVQ4SFo4RWJMcnJpSkZ2RDlYa3hsUFVsRWJNZzQwVklObUlMa1Y5bzhmU3dfODhhTlEtbFdXWjNhMExOeVhEZEMybDV3TXJ5M3BLNWZyVzdRV2Y?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUzdrSmRIM0s1Tmk1Q0h1cUNjWG1aZGQtdnJ4YzZkTWkxSXBiUUswcXVZVS11d0xKc1FPNWJMRG1ZSHhqQjRiZEl1QmtzNGplZlpiSTJGZ3BDQ2tSSlRuWGN3dWx6d2RycFpYa3g1MGpiVGhCNU55UU1uQXVudWZueS1RTG5OdHpVWjJaY3o3NTdKSGM3emVKNm03ekNRdw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-29T17:56:14Z",
-      "likes": 39
+      "publishedAt": "2026-11-30T09:09:59Z",
+      "likes": 62
     },
     {
-      "id": "p_finance_news_2965578027",
-      "title": "Пенсионерам с крупными вкладами рассказали, как законно уменьшить налог: 4 способа сохранить доход…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Сибкрай.",
+      "id": "p_finance_news_4009364982",
+      "title": "Как живет преподаватель в вузе в Иркутске с зарплатой 49 000 ₽ - Т—Ж",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Т—Ж.",
       "emoji": "💰",
-      "sourceName": "Сибкрай",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5rZmtxMUo3YTdMR1ZJTnpSdTg3WkRubmU0Z1dQdkNYNzdQNVRqYllsVEh4ZWZIRzBkYW9HZTFYeW9RUklk0gFMQVVfeXFMTnN2MFhVZkh0cjgtQmR4OHN0ZFVDQmhib3JEcjkzWGg0MW4xYjZ1TzNVZm5xLVpMLVJrNF9lVlF6OFctUXJUdzhGRmFkaA?oc=5",
+      "sourceName": "Т—Ж",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LSU5IMEhqVl9sSjBxYjBKVFNxVGJOOXBNc1UxdThQN2xMTGxTM1hwZzhrRkNWNmp6NlgyYi1aNXg0UDZkbHlBQU1kVWpUNVplcEhVdFhGSVpfdw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-29T15:31:39Z",
+      "publishedAt": "2026-11-30T08:29:42Z",
+      "likes": 7
+    },
+    {
+      "id": "p_finance_news_3888010786",
+      "title": "Аналитики: 65% опрошенных россиян обращались к нейросетям за советами по личным финансам - Новости…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Новости Воронежа интернет-газета.",
+      "emoji": "💰",
+      "sourceName": "Новости Воронежа интернет-газета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DTGpEOTh0VXdiZ2EyalF0MkxFNTVLaEh0SG1QMGZOcTVxUVlld1BsNUFhMnRMMXZhbXRxNWNoa21XaXR3bThHNkVEY1FNMFRjN0dseUo2bnk?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-11-30T07:31:27Z",
       "likes": 38
     },
     {
-      "id": "p_finance_news_2053925743",
-      "title": "Сколько тратить на продукты: комфортная доля зарплаты, советы эксперта ВШЭ - Финансы Mail",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Финансы Mail.",
+      "id": "p_finance_news_3575065859",
+      "title": "Орловщина спасла свои доходы за счет штрафов и НДФЛ - prospect.com.ru",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: prospect.com.ru.",
       "emoji": "💰",
-      "sourceName": "Финансы Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWGpydmRnRkNaTkJkbGpwRjZaUEQ2YzR2c0xIYjlkaTgwS0xXV2hJdzhVQmIzMnRrRm4tN1Uwb19JbVNpdHpIN1o1R0hmZTAxTU1rT2VLd0FNb1V5aUh1eGQ4bmYyWWdZYnlsenlTc2IyUmNTQXdxbWI4Q0dvNVVRV2FVYTlCMjY3VEMyRXVXVU8tZUVLYXcxRm94MFFEVE0?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY1FXUTM3REFVcWtPZzktQ2VLR3hUeV9ET25MOXJUMDBKLVY2aFFESGFzWVRoYk1FM19keGQ2dFFZZENLbDJ6ZG1SdWthUGJ5QkJBZ1NNVzJzUVZIak5KQmZkWFQxUFFCdEdhVHBxU3oyR3BRWTRGWkJXQVhaOTNyS3FLdHB4NG9NdWNGOTRQSFd1N0tLR1R2eHlOV05MZw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-29T14:50:25Z",
-      "likes": 21
+      "publishedAt": "2026-11-30T05:35:29Z",
+      "likes": 74
     },
     {
-      "id": "p_finance_news_3488287809",
-      "title": "Свидания и внимание к финансам. Гороскоп для всех знаков зодиака на неделю с 30 ноября по 6 декабря…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: КаспийИнфо. Новости Астрахани и региона.",
+      "id": "p_finance_news_1981875317",
+      "title": "Две трети россиян обращались к нейросетям за советами по личным финансам - KONKURENT.RU",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: KONKURENT.RU.",
       "emoji": "💰",
-      "sourceName": "КаспийИнфо. Новости Астрахани и региона",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PN3Y4MmZNWGw5ZmZRMWpuODlFQVdmTVZnU29ZUEpIQldlcjhzLXFkbTZ1a29TRU5XWmU3aFd3SzBlYXNKQklORE56Z1BiWlIycF90Slpn?oc=5",
+      "sourceName": "KONKURENT.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBwS2pXTWFXcWJTb3VxN3FJUEExal9aRUdTX2pRUktoMVhUVzhDeWZOYzl5ZVByZFBCUnhJMGx4R3dKT0ZZeUVIQ2t3?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-29T14:02:36Z",
-      "likes": 43
-    },
-    {
-      "id": "p_finance_news_1304951394",
-      "title": "В России предложили закрепить 13-ю зарплату: выплаты должны быть не позднее 20 декабря - IrkutskMed…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: IrkutskMedia.",
-      "emoji": "💰",
-      "sourceName": "IrkutskMedia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4YTVhX0VkV3h1Ql9Qal9jWkxkM2c5NGR6TE9OZHhVa0ROYVZnSndMaXluZUpCRjloY05GREVzVUpkQmhTdF9YYVRKU3BmQQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-11-29T14:02:35Z",
-      "likes": 91
+      "publishedAt": "2026-11-30T03:02:43Z",
+      "likes": 89
     }
   ]
 }

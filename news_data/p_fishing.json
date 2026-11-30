@@ -1,30 +1,19 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-11-29T20:27:10.698372Z",
+  "updatedAt": "2026-11-30T09:37:59.612972Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_fishing_news_1563211001",
-      "title": "Лунный календарь рыбака на декабрь 2026: когда ждать лучшего клева - РБК-Україна",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: РБК-Україна.",
+      "id": "p_fishing_news_1571307330",
+      "title": "Запрет на вылов щуки вводится в Астраханской области и Калмыкии - КаспийИнфо. Новости Астрахани и р…",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: КаспийИнфо. Новости Астрахани и региона.",
       "emoji": "🎣",
-      "sourceName": "РБК-Україна",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb0hRa2dQM0w4UXlRTll3dHc3aE5UYzU3RG1ZU1IzcklNWjdHTzNFLXY3TjFJR0ZPVTdSZ19ocVFXZVVEQ0xiYWxEb2RTZ1FpZWpEeXE1WHVzWlJBS2gyekJYaG1jNlQ3QUVyMkpiZ1F1ZW9jVkh0a2htNUU1OGVuWlpNdS1XT3VSNW03UGF1dzdjVFI4Uzl3TlN0WUtPd9IBowFBVV95cUxQbXRyMS1BeEtNaW5XQkItTkhNdEp2QlNJZThMdE9wcDFzLXQwbnhiNGd3UFVHY0oyS0ozR1liY2JiRGI4NGJqMFFmcS15ZXRIem1jRVBSUTdTNHJOWmc2VnpaNkRDT0FKeVp0WS1hbWcwSG9faTJVbG14NlMwcDlhTzVDdWhtV1d4T2s2Zzk0VVJya2lWNFpCRnRDcHliajQzRVc0?oc=5",
+      "sourceName": "КаспийИнфо. Новости Астрахани и региона",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jWEpkUUVxQ2k2ckFmVngzQ3R4RkU3OGc2b2hTaXdib2EzSTlRS1VROU9aVzYyMDZQLUdVQXVtOXV2NHRsLWNJWFphTEV4bm95TTE4Y0c3Smloa1cw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-29T08:01:14Z",
-      "likes": 78
-    },
-    {
-      "id": "p_fishing_news_1490027789",
-      "title": "Правила рыбалки в 2027 году: где нужна путёвка и за что грозят крупные штрафы - РИА «7 новостей»",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: РИА «7 новостей».",
-      "emoji": "🎣",
-      "sourceName": "РИА «7 новостей»",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLXBzaGxzSnBMVTJIS255SEhzQjZPcU9GUXpIdWN4UzNZOGNHZkMxOEVub1ZZa1NQLVdvT05uTVJjN3ZmVmZ3MGUtbzdTZXpkYTZNWHN5RHk4ZlFET29FU3FwbERxOTNnUGZOREhfMEVnUzRwbkpCbjZWcWh6b3FIaE1HRHY3V2FrT3VMZFhOZE5LM3NVeUhQTy1MYnpPRVcxUnFaaURXSGUwZWs?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-29T05:34:45Z",
-      "likes": 5
+      "publishedAt": "2026-11-30T06:06:58Z",
+      "likes": 75
     },
     {
       "id": "p_fishing_news_1754987638",
@@ -36,17 +25,6 @@
       "tag": "Природа",
       "publishedAt": "2026-11-23T08:55:00Z",
       "likes": 72
-    },
-    {
-      "id": "p_fishing_news_2857271182",
-      "title": "Рыбакам рассказали, кого и на что ловить на первом льду",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Радио 1.",
-      "emoji": "🎣",
-      "sourceName": "Радио 1",
-      "sourceUrl": "https://radio1.ru/articles/obschestvo/ribakam-rasskazali-kogo-i-na-chto-lovit-na-pervom-ldu/",
-      "tag": "Природа",
-      "publishedAt": "2026-11-20T04:04:00Z",
-      "likes": 69
     },
     {
       "id": "p_fishing_news_1926519892",

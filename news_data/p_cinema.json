@@ -1,63 +1,63 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-11-29T20:27:10.698372Z",
+  "updatedAt": "2026-11-30T09:37:59.612972Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cinema_news_3155101884",
-      "title": "«Страйк» вернулся с трейлером 7-го сезона - Esports.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Esports.ru.",
+      "id": "p_cinema_news_4254207599",
+      "title": "Рождественские фильмы Netflix: настолько плохие, что вызывают привыкание. - Vietnam.vn",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Vietnam.vn.",
       "emoji": "🎬",
-      "sourceName": "Esports.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMGc5b01sdXg5NmY4Vk1zS3NnX2VQb0lIN2kwVWYyWFdNUWZwazVzaXVsOS16eWpKZGxlZjczVVlMOW1lSVVRWW9qeExOTU56ZUNDT1ZzdFBwckFyZWxuaHhtMVJSb09GSTdPa3A5cTEzS1JMbXpXNG14d2RNemlURzNJZkhYX1pN?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCUVZUdEhFR3pKRWYwcHBOUDVvYlZNbGRsWFZfbXRDX0E3alZIV0FrbHZWQzNFOU9LeFpvSXB2WG9IbUk0bDJZTzFDcUVQYXoyMzVielBBU2FtTW54VTd4M1JqUWYwSEFvQTgwaUo3UjBraWJKOF9rLXBTdw?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-11-29T18:45:30Z",
-      "likes": 38
+      "publishedAt": "2026-11-30T08:11:43Z",
+      "likes": 12
     },
     {
-      "id": "p_cinema_news_3176250482",
-      "title": "Netflix завершил съемки сериала по мотивам Assassin's Creed - Tribuna.com",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Tribuna.com.",
+      "id": "p_cinema_news_548338027",
+      "title": "Что смотреть в декабре 2026: самые ожидаемые фильмы и сериалы - theGirl",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: theGirl.",
       "emoji": "🎬",
-      "sourceName": "Tribuna.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSUFsWHZuU2FiRV9SSU9KbTZvck5rODhWUnMtZnVIWVdUZVFULXoxRWw1RG91eUtaNmxyYjZ0TndPbEtXVWlCSmJmRV9yNVZkQzQtNjZWTXNtTDdKMVNWTS1WZmhjazJIdkh5YmxjNjNPRDU2LVF1VXFqaVhwc3p2SDZZdGR5RmxMMVM4MTNEeVZKOFVhYjJ1eGxnY2hWMERUcjBnT1kxdlfSAa4BQVVfeXFMTm54ckUxenViMVVlNzR6QmlOcW9qMnFNOXN6MmVyY0l0bzRVZkY1V09jYTg0cF9sRlJPeGJva1dnd000RjRRUUJmelN3bDY0RGNYRzFpWkszN2RiYkFxdE5lMmNfV3dLLUVGQkNHX25WWnZFODNObVl4LWhINUhHdDVfeGZLa0VSaWphSXEtU2tIUjZPZnhmNV9laWZ4R1pmcFdHdTlkdzgyckg1dG13?oc=5",
+      "sourceName": "theGirl",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6SDREMm1fNl9xcVB4SUw3a2duOUY3ZVd4aS1LRzhNbXZSS2NHT29BTUxhcUFYVUVWU2Fid293Tmp5T242MHAtajNsWFVCM2VNVWY5QmVTUE9INHdkeW5lVVRTWWVuV0FCa1JQbFd0MFZFNlU?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-11-29T16:25:00Z",
-      "likes": 33
+      "publishedAt": "2026-11-30T08:00:37Z",
+      "likes": 30
     },
     {
-      "id": "p_cinema_news_229732570",
-      "title": "«Красивый и скучный». Зрители смешанно оценили сериал «Бегущий по лезвию 2099» - irbis.spb.ru",
+      "id": "p_cinema_news_1018743995",
+      "title": "Лучшие выставки, фильмы, сериалы и музыка в Европе на этой неделе - Euronews.com",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Euronews.com.",
+      "emoji": "🎬",
+      "sourceName": "Euronews.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLVRkX2xEdEExbTdickFlYWdfSVpCa1AzZ3ozNVI3dmt3TTVWYkx2RTNLTlM2elVCQzZtOFNVNHBFRGJPRGpTRi1xM0V5TnBiNUowakpkTU5QZ2NLb1VDdWVheWZnY3E5MHVIaHh5MkUyUkU4OWZYUUt2S3FrUk95TVl2OV9FYjBBSmYyUURMXzBsRHo5VmFHWFVscGZzLUdYVjZpZ2FTM05JS3lTaVZYanNLakxtYlRTeTVndjhLUXF3M0E?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-11-30T07:58:18Z",
+      "likes": 40
+    },
+    {
+      "id": "p_cinema_news_1885972260",
+      "title": "Аниме «Детсадовские войны» получило первый проморолик и дату премьеры - irbis.spb.ru",
       "summary": "Киновечер, громкие премьеры и споры о классике. Источник: irbis.spb.ru.",
       "emoji": "🎬",
       "sourceName": "irbis.spb.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWEItZXA1NC1pYTZFQVZzYjlZTDl3QzJ2dzhIb18xUzBNakVSOU5OU25VajRWdWlXWW5XUXJ6aF9MajdyQzR2b2JjcE5Cc0tiQ1JXUUc4bUsxekxkMU9UTEJXSHZPaWNOLU40aVgzZ0F0SjJ5bE9WUW1oaGpWVkxPWWtITGNsZ0d0bDY2UkU0cmh5UGVkSGNmNUx0OXg3MG0tZ0VjOG1ISk5sSFhGY19xWURxa09CVWoxdnc?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS0o1Q0RCNlBwTjZWZlg1MzZteS05YVBOb1RlVXFrZUxjbjl3czlWakFTNTN6N3BqMDVYMUdRZW9PakUyOHFIX1lqbW5NanpBYXcyTzJ4ay10MjFVUFROVktPYmZTMktINEw4d0E4SE5VZlZjdE5CdzVwMVdHVlJGZVIzZGR3aF9nOGVZaFlCdnlaYVpnZDVYeTdtbzF6WncxV0tIS1hhdVdLdw?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-11-29T16:24:24Z",
-      "likes": 52
+      "publishedAt": "2026-11-30T07:45:07Z",
+      "likes": 73
     },
     {
-      "id": "p_cinema_news_3773890773",
-      "title": "Каменская, Чебурашка и дива: главные трейлеры за неделю - Кино-Театр.Ру",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
+      "id": "p_cinema_news_246618833",
+      "title": "Новая подсветка на Терренкуре напомнила алматинцам американские фильмы о Рождестве - Kursiv Media",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Kursiv Media.",
       "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04V0xFQ2tzZ0hWNWktbkJSdEFSdWtJTnp6VEh0ZGttZVY2MTVjLUdxemJCb08zNWxMTjNxTC05b3dBMlRlQXJBV2tVQjg3QzJFU3ZFeHdVN2dXT3M0YmlrVUNzTGM?oc=5",
+      "sourceName": "Kursiv Media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWFd1Tk02dG5QdjljMk55XzJGYWl3RXlCRVRtLWJYU29lWGFDQnlpMGhBRy1yZEJkMXRDS0hzU2hsUW1HZ1lYOFQ4SGRxSVdzMDh2NU50MFpWdXdMVEVIRHQ5SzhQRHJEQnMwLWp0eGsxSmVaUndVVmNfbVBwV25WNGhNazJjTHNxb0RUNjFiLTZXN1kyLXlBNXYza01iWmV6VG9NRDhHN3NTUHhELW1mOHVn?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-11-29T15:30:11Z",
-      "likes": 86
-    },
-    {
-      "id": "p_cinema_news_2455149981",
-      "title": "Расписание выхода второго сезона сериала «Плохая обезьяна» от автора «Клиники» - https://www.champi…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: https://www.championat.ru/.",
-      "emoji": "🎬",
-      "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZklpR2lTdWJSczhPWXlycUphNGgzQ3VycXBqelpkMnZHWk1WclE5YmVCT2ItSzNkVzVweHk2aXVPc092TkpVS25sck9zdldMM0VoLW9MUDBNWHZmWDZPVlBJQTc1UGo4bjBOTUI2XzRxWFhUQndDblpMbi1xODBCS0RRS0dPVnNEczFtTDBUWG1Nbjg1V01vbjVtbW02V21ldHBsVEgtZzFzaE5TcG0xZ3ZkclV4b242bzRibkhpMlZIREFIbUNVRXV2MWdCUG5ETERrNFJ5V1lBYW5lY1hqV0tuNmUtUFdz?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-11-29T15:20:19Z",
-      "likes": 65
+      "publishedAt": "2026-11-30T07:43:06Z",
+      "likes": 40
     }
   ]
 }

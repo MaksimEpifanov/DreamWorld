@@ -1,9 +1,31 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-11-29T20:27:10.698372Z",
+  "updatedAt": "2026-11-30T09:37:59.612972Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_volunteering_news_157491482",
+      "title": "Проекты омичей получили признание на форуме волонтеров «Газпром нефти» в Петербурге - gorod55.ru",
+      "summary": "Помощь людям, приютам и природе. Источник: gorod55.ru.",
+      "emoji": "🤝",
+      "sourceName": "gorod55.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOExTM3lVRDlsc3lIeWdDZWpPMW1xOTF4UXVRaDVOdlNfNVczc0NMVVJyY1VHWGgxMmZ2QkRBRm5Ha2Z4TzA2dDJyY0FhMmhDS0lMYl9yUlAzZV84QVpRZ1lWbVhGVERJdnZRSGprZDM1Z3p0cnQ2UzRmM1hORGxITjIybVl3ckt5OVE1SlZRNHpDbHJ6UmdFd29QXzBnZUR6SmtvZGpVS2swV3k3Y1NaZUJXY3RkN0VkVHZqcFZrdEY0X3gt?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-11-30T09:30:41Z",
+      "likes": 74
+    },
+    {
+      "id": "p_volunteering_news_2661135910",
+      "title": "День добровольца 5 декабря – история праздника, традиции и мероприятия - Добро.Медиа",
+      "summary": "Помощь людям, приютам и природе. Источник: Добро.Медиа.",
+      "emoji": "🤝",
+      "sourceName": "Добро.Медиа",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUTVzcHJTaC1BMkFUTmVOTlZwM1VzS25GSVRzMVpvSGozYTljZl9KZUZoc2MtdWdtVWVhUUxLN05scjlXRThvZmZmU2FHN0cyd3Jabm9ib2liTDhzMThySExLWUlrOW1Ha2pOLUNnRmdaV1Y5SjBBNkg0N0hQSkFoSU1FOS13N2dpUGIwNg?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-11-30T03:04:54Z",
+      "likes": 52
+    },
     {
       "id": "p_volunteering_news_906250513",
       "title": "Помощь хвостатым: в ЦК «Русич» организуют сбор средств для приюта «Дружок» - GPVN.RU",
@@ -14,17 +36,6 @@
       "tag": "Природа",
       "publishedAt": "2026-11-29T15:04:32Z",
       "likes": 53
-    },
-    {
-      "id": "p_volunteering_news_307432850",
-      "title": "Фонд «Качество жизни» представил проект «Голоса памяти» на областном слете «Я волонтер, а это значи…",
-      "summary": "Помощь людям, приютам и природе. Источник: Пресс-релиз.ру.",
-      "emoji": "🤝",
-      "sourceName": "Пресс-релиз.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03aTJZNWc0N3dTRGRRdWhRUDNoYnljRlhQak5BVVhaRHlqRlUySEg3blRRZW1kRFh4VC1USkZKclV5b3ZUU2V6N21OeUU3c3VSMUFmRE1idTREak9BdG50Y0tyVTZ2bFZ0R240MHBUNUg?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-29T14:57:05Z",
-      "likes": 19
     },
     {
       "id": "p_volunteering_news_1626801569",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-11-29T12:52:36Z",
       "likes": 89
-    },
-    {
-      "id": "p_volunteering_news_3174442911",
-      "title": "Роль волонтерства в поддержке военнослужащих обсудили в Сарове - НИА «Нижний Новгород",
-      "summary": "Помощь людям, приютам и природе. Источник: НИА «Нижний Новгород.",
-      "emoji": "🤝",
-      "sourceName": "НИА «Нижний Новгород",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5RZXl5YXNaUlZNczNCeVlzU1hmWFgtQjNiclpSbE1EOF9vcUhiRXE0ckRIdGkzbnRKM3JQUW5HcXcyS0hMbXc?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-29T07:58:00Z",
-      "likes": 35
     }
   ]
 }

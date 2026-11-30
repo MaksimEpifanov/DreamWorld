@@ -1,63 +1,63 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-11-29T20:27:10.698372Z",
+  "updatedAt": "2026-11-30T09:37:59.612972Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cars_news_3670298864",
-      "title": "Обновленный кроссовер Haval F7x для России: Тест-драйв новой версии - Самара онлайн 24",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Самара онлайн 24.",
-      "emoji": "🚗",
-      "sourceName": "Самара онлайн 24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcVp4S21nZ2QyWDJxekNiWEFBX2hUTW14bXVSOXNDTTVBYWJZOVd3ajBydl9ZcHdTUnpJaXpXdXBxVEt1UDVIallSZXFQWjM0czljMlZfcFB5bXpVS2x6MHdaVWNONnVQMjIwNWsxaVNKbU12bnF1blBpSVZqUE1EMllRYktrZ3FzX3ZNQmZURk9obFM2RHoyMVZKaUloMVJCa1IyZw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-11-29T20:05:26Z",
-      "likes": 60
-    },
-    {
-      "id": "p_cars_news_1593915833",
-      "title": "Toyota Camry VII (XV50), 2011 - Авто.ру",
+      "id": "p_cars_news_2624661629",
+      "title": "Honda Freed I Рестайлинг, 2014 - Авто.ру",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
       "emoji": "🚗",
       "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Ic2U3MjVyNzFzb0xmaFpnY3RQbHpLWVJLZDR1SGhXMm0yN1kwOWE1SjY4MUwzUG5rX3M0U2hLM19IZkh0S3hLNlJpZW9FeWIyMm5jdlN4MHVDdWpxb0Z1bG8xZ1R3NnJTYm9jUXYtZndMdw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IeFhOOGxPQ25GS1g2NGtsMXZkZXRNdEVPZ2llN1hURi1VOFZyQ2ptMFpCdHNxX21BcWRZWTNmRG1RcG05OFpabkdUZDkzX2hZcnhtLVFfTXhjZFZVUjk5VHMteEJkMl9UMUg3QkpBNmE?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-29T18:24:42Z",
-      "likes": 43
+      "publishedAt": "2026-11-30T09:09:43Z",
+      "likes": 75
     },
     {
-      "id": "p_cars_news_2248927146",
-      "title": "Chery представила внедорожник Jetour R700 от бывших дизайнеров Mercedes-Benz и Land Rover - prospec…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: prospect.com.ru.",
+      "id": "p_cars_news_3948739183",
+      "title": "Минивэн Hyundai Custo преобразился снаружи и внутри - КОЛЕСА.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: КОЛЕСА.ру.",
       "emoji": "🚗",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVm5MVWItckIzT0JPSzlSU2N3WWhrM0ZTVTBNS3B0NjUzc2lQd0tqcnlubUJtS1pYNmRVMThmNHF5MldlSWotRThvbWhRUGdQd0xqank0SnJRQkdrS2oyZlMyNEZoWTcxV3VXNFYxYjlyRUg4RU9rdWlfMG4tQks4cm43VWkyQkROMzY2czVTUndGUjlYTEs0YWh4c3BvZU1vNmk2bDc4eWx3R1dtOEV1d1Y0RFh3SFZ5WVJqV3dIM2hFVUpMMnFXdEV6MA?oc=5",
+      "sourceName": "КОЛЕСА.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV01vdkVNSTc5NzZEZGhnaVVJSlpja0NQa3JzekRaZUxZMFdwYWNmMDAzcW11b3dyT0dVMEt0SDNZcVpXa1c5V3A2ZHc0cm9MMjMwU0RUT1lFRDBVU2dJWnBVX2pEOXAzX3AtWFd1a2RSMkV1ODltNUJBdEN1ZTBzVExiNXFVZw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-29T18:03:49Z",
-      "likes": 62
+      "publishedAt": "2026-11-30T08:24:02Z",
+      "likes": 75
     },
     {
-      "id": "p_cars_news_2412482376",
-      "title": "Renault Sandero Stepway I, 2013 - Авто.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "id": "p_cars_news_1832753865",
+      "title": "В конце года вьетнамский рынок наводнит волна электромобилей. - Vietnam.vn",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Vietnam.vn.",
       "emoji": "🚗",
-      "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93MVY1TldtbUthODhmcWFLQTFrbnlwdXhjQ19TUENLZU1YNzRPVG04ZFAxRGdveGJnMkNOSG13Q3k5cXZPR0ZlZEZoc0JUd0NZblZwSHJaZWdUel94bTQ3RVh3OWp1cTR5dlkwMEo3b3BTVkdrZEE?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNLTh1SmtiZEoxWWZqOHVnTk5KaldBSXRENldsS25rUDZCRUpiVnZmeFZNRFdtQ3FsQjhMWVNZR0dLOWY3ZUdfQmpMNWU3Ql82LUY4OWRBYnU3cy00UF9LcVBWdzdIdkhUeGRIeUNoMV9nX1VCQlE0YWd5X3JoQWJfWTc4Zw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-29T16:55:05Z",
-      "likes": 58
+      "publishedAt": "2026-11-30T07:57:42Z",
+      "likes": 54
     },
     {
-      "id": "p_cars_news_2887212741",
-      "title": "Geely сбросила новый универсал со скалы: что случилось с автомобилем после падения (видео) - ТСН",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: ТСН.",
+      "id": "p_cars_news_2222608366",
+      "title": "TENET T4L зимой: проверили кроссовер на снегу и гололеде - Первый Байкальский",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Первый Байкальский.",
       "emoji": "🚗",
-      "sourceName": "ТСН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSlRpTXd3SGpid2FvcU83Vk1wVzR0MjdVNnZvUmNGWDZzOU56OVZwekVzbUVGY2V3S2VIdU1QSFJlTk5Hbmlla0xNSzR3ckIzS01OaDdtTGs4WGRPRWg0QnhLRnBZclRZUC0xLWJCdDN2MHFSN2wwYUFyVTVJTFowRk1IZjVKT05PeUVLN0hudklCaEFZa0ZQcW9xd3p1VWdpb2tuLVRPcThkZnk4dThnMk1uQ19aZ245VEl5WW5lc2NXbllBQ0ptaUpRcGItaS130gHQAUFVX3lxTE5KVGlNd3dIamJ3YW9xTzdWTXBXNHQyN1U2dm9SY0ZYNnM5Tno5VnB6RXNtRUZjZXdLZUh1TVBIUmVOTkduaWVrTE1LNHdyQjNLTU5oN21MazhYZE9FaDRCeEtGcFlyVFlQLTEtYkJ0M3YwcVI3bDBhQXJVNUlMWjBGTUhmNUpPTk95RUs3SG52SUJoQVlrRlBxb3F3enVVZ2lva24tVE9xOGRmeTh1OGcyTW5DX1pnbjlUSXlZbmVzY1duWUFDSm1pSlFwYi1pLXc?oc=5",
+      "sourceName": "Первый Байкальский",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdGk1R2YzZDlrZVZ3cXJfaVpVYUJpQ3gzakhQU0R3bTF6T3ZLY2Z5MjZlaW5tRzBpbVZWTWNPNV9NRTZDU0l4d1V0N08zUUI2dFVWS1lzc3o5cC1qRUJDNWcxUkFLbzh1YXFBeHZSczRCc25veDh1bmN6WjVqdmNpWWg1eFR5ejRRbncwcVVOSTRuVE14N21xaVZHM0YxUzI3ZnRPWHRuRzdnYXg5aFFvRmpCYVBvUTQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-29T16:03:16Z",
-      "likes": 33
+      "publishedAt": "2026-11-30T07:51:39Z",
+      "likes": 45
+    },
+    {
+      "id": "p_cars_news_493707198",
+      "title": "Бренд Dongfeng и Huawei привлечёт роботов к продаже автомобилей - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "emoji": "🚗",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRXRtUWNIeGkwZ0N1NzhWUHdBNTVmSGxobVFmQ0EwZTVvWjI4ZERkOFFndWpHb0xoSWR1bmVPX0tERE5xN2ozSFlPSE44NXM1a0p2d3BldTFUNWVMOXBPVWIzTEZDcG9jY2hGODdwWFRUb1EyOWJuNnd0OXBaTG5CbW8yeENrdTlqdi1KNGtDUm95SzAtaXZBei1PVHlhd0ctdUJv0gGnAUFVX3lxTE9VcDh3WEZwaGJtQ0FUa1ZlUFFqdGxFdUtyeUFkcnlJbEswNlJIUkpkZ2ZpU3BlOGJPcXZLMGZkc2FhVlFZWkRrV3p1Q3h1ZmNSRDRxbzdraUNlbWNpd1M5NEVER2R6RnROZUpNbjdnNTdqSVRjVjlDRDRRZmt3dGtwdWNabVdtVFRDaWp1TUFYYTNzZzBqYTUzMnpPMFpEWTY3bHo4c2Qw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-11-30T07:07:24Z",
+      "likes": 36
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-11-29T20:27:10.698372Z",
+  "updatedAt": "2026-11-30T09:37:59.612972Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_animals_news_1436520654",
-      "title": "Купили игрушку для питомца, а он не оценил? Отнесите бездомным животным на площадь Мира - 420on.cz",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: 420on.cz.",
+      "id": "p_animals_news_1913439697",
+      "title": "Приюту Ķepu-ķepā нужна помощь – им не хватает средств на содержание животных - DELFI",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: DELFI.",
       "emoji": "🐾",
-      "sourceName": "420on.cz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcWtUNTBlQXh5djdVXzd6WW9oOFVSblY4R1czU09zTk9rRjRQUXloeUxvZXB0T21lc0I2bzVMR3ZDekhtM2VCSUV0dVo2XzJBdXRFclA3dDFqVm5TMHdOWWRxMEZvUXQyaFJ3MmNIS2h3YjlOYXRoMUc4MXM4TlYxQ0ZwQUJiV3NvWG9rc0FWZFNjeGR0TlUybDhORjRwb3pkU3ZLUld3MVkzQ0JyUG9PeklHd21OekVMclFzSXdOTlNsUU44?oc=5",
+      "sourceName": "DELFI",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQWlEelZlNF94TWJHbUFaRHMtQWNnd29WcVBFQlBlZWhuNks2cFFta0tZanNtcUR1Y1p6UHZoSFFDYlJMZ2FrTE95RWhZMlBMZmc0bW9MRUVtNHY3ODh6U0dPb2VWWHk4aGNJZkxQNnBjUzJHS3cwaXVzai1laEhYM0w4eUktTTdJeHlkd3NKYTR1cmhnNGdxNjdqa01GT2R2Mko1ZFBMUjhTZGFsMVR0aUd0dWlISDlnV3g0NHMtODREdw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-29T17:00:00Z",
-      "likes": 89
+      "publishedAt": "2026-11-30T08:33:15Z",
+      "likes": 65
     },
     {
-      "id": "p_animals_news_3925330304",
-      "title": "Какой сегодня праздник: Всемирный день домашних животных - Хабаровский край сегодня",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Хабаровский край сегодня.",
+      "id": "p_animals_news_3007905043",
+      "title": "Иван Телегин приехал в Тулу ради помощи приюту для бездомных животных - Тульские известия",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Тульские известия.",
       "emoji": "🐾",
-      "sourceName": "Хабаровский край сегодня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yUjRrVU9EQjdUZkw3bDBlWUdMa2xWRGR1dUhkZ1Z6MWlDYWlMdzFGdVNjN18wY1BLdXlFSUFpVUpETklRWXh1QUFUdDRnN291?oc=5",
+      "sourceName": "Тульские известия",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0yYXE3NDVvNXhyXzBVNDlOMWVad1RfSzVvRnU5akUzV0dtZ1F3RkE3MDI1RGY0ZWVJMWUwUno4Unl0QQ?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-29T16:30:38Z",
-      "likes": 48
+      "publishedAt": "2026-11-30T08:32:19Z",
+      "likes": 15
     },
     {
-      "id": "p_animals_news_1702596292",
-      "title": "В Тюмени организовали благотворительный сбор помощи для приюта «Лучший друг» - Тюменская область се…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Тюменская область сегодня.",
+      "id": "p_animals_news_3449023734",
+      "title": "Активисты «Единой России» Восточного Измайлова передали помощь приюту «Домашний» - Единая Россия",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Единая Россия.",
       "emoji": "🐾",
-      "sourceName": "Тюменская область сегодня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLXR5cnp0OEcyZWhZZl9mc1h0dkJ1YlNWalBvUHVJTnZXSFo5MEx2UVFqSU9HSXdIRnlNQmVWakRFTzBxby1mRGlkQ1BzRGx5NjNMdm9KQjBSR180NF9JWUkzZ3gxN2xRSEtVa2lqRnZwcXJfRWY0eHpXVE5Ec21nWi1XWDFuTlFUWDRIdTNwUlFKWkVqR1pYb3E1Qm5WRllma256amFmVEliYXdSbE04Q1Z2ZEVGUQ?oc=5",
+      "sourceName": "Единая Россия",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaGlCYTdkMjN3Zjdza3J6TDg4NTNXSGNnWndRUlpWVi1QTHFBVUdmMGhsRVNJSjRqaldfWHBMNDQtb3B3SUcwYmpIejVlbVpYSm9RekhjekxjYzRzRWFBWTdPZ3puSkpRZUxhM3J6ZERlMjl0NERvT3VtdUI5ZHRsOUtuLXdhUEQwWXotTkcwZE5taFhKZFZ3V2tqdjFmajV0VDRkNzIzMVVOb2tia0tMNHlxdkY?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-29T13:06:00Z",
-      "likes": 36
+      "publishedAt": "2026-11-30T07:39:47Z",
+      "likes": 83
     },
     {
-      "id": "p_animals_news_1828268505",
-      "title": "«Контора пароходства» собирает помощь для приюта «Лучший друг» в честь своего дня рождения - Вслух.…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Вслух.ru.",
+      "id": "p_animals_news_369512768",
+      "title": "Более 130 подопечным приюта для животных \"Ķepu‑ķepā\" необходима помощь общественности - Novaja.lv",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Novaja.lv.",
       "emoji": "🐾",
-      "sourceName": "Вслух.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTmNuSzZucHJLLWRnRnVjTy1iWVlrbkg0SDhBRzVBR011bkJQRXdLcDJ4eUJhMnFENHQzMkFtazFoOHctOHdpcTEyQl82Z1JkeUVRdXNKREhLekZZTTM2bF85eTBMV0dvSC1nSUhheDd6MjljODJOU0czYmVqZlVnNDg4YlJCSDhwaHhjb1FVaEtKVV83Zm5BQ3BidkZqa2xpTHdWVmRMVWF6eXpDY2xMdnFnUS1PUzFrRkNxSUFULXUySHJnejBOS1JzSmkxcUhhX0lGQ2ZyVC0?oc=5",
+      "sourceName": "Novaja.lv",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNajdzWDNNXzF6LVhlR2Y5a05SeEdiRV9jRjZ4NmI1YldubFR0SkRQdWtjQkFLN044MGpLaVo0VTgwaWExUFAtZUg1aUFBMnQyS1hxLVdrUUJfUkUzNGx5bDh0NVV3MmxGOW5hVFI5YlpsVWtTazBuVzBwUmNzdFdWLTUxZzB2aUxMVFJUSjBBWGFEZ0VDdEFwb0VWWkJCQW9CTXJ1Y29lVEExelBWd2Y5X3R2NU9JQmlUSjlnRXVxSzNKWGJqcGhnTHNETS1MbTk0?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-29T12:52:36Z",
-      "likes": 73
+      "publishedAt": "2026-11-30T07:37:56Z",
+      "likes": 78
     },
     {
-      "id": "p_animals_news_3915355292",
-      "title": "Четвероногие нарушители границы: Польша вернула в Калининградскую область двух собак вопреки протес…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Первый городской канал Калининград.",
+      "id": "p_animals_news_2703918310",
+      "title": "Финансирование отлова бездомных животных в Татарстане сократят почти втрое - Челны-ТВ",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Челны-ТВ.",
       "emoji": "🐾",
-      "sourceName": "Первый городской канал Калининград",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4xamZaQm1DdXdBbHB5WTFWdHlhaXpYWFkwbzlhc0JiWmZxNG1OcUp5cDl6eXpnQTdXUVFmTVpZaUhGQy1vX1NndWZB?oc=5",
+      "sourceName": "Челны-ТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTBBQlRfUUlFLWJNaWlEaGQ0ZHJrRlN6bUZ0NHZVUTY4cUhQeW5SUm1yM3FmUzZmLTZFQ3RLWXRlNWdMMVpvNzdQdGp2NWVrb3Y5aXFhS3UzSmtJa3R1SE53RDdlbHZEZFlrel9jbXhNbGkwRmVhU005NTEtZmlUS2lkUEpMY0lVazhlcFAwYWktd09ZM2FlNXB3NWoxV1dnbGNaaENySFh1WG56akhaa1g4dnR2OW1m?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-29T12:50:14Z",
-      "likes": 55
+      "publishedAt": "2026-11-30T07:18:45Z",
+      "likes": 61
     }
   ]
 }

@@ -1,9 +1,53 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-11-29T20:27:10.698372Z",
+  "updatedAt": "2026-11-30T09:37:59.612972Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_2965684618",
+      "title": "Что надо сделать в саду и загородном доме с 1 по 10 декабря - Инфо24",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Инфо24.",
+      "emoji": "🌱",
+      "sourceName": "Инфо24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOGg5RW10aDE1RENnY2JXdV9TcFRLYlVPZUxkQ0pwLXRWSkU0MGh1dDBMWGlMTEl5YjRhMHJHODE1ZEhreVRMQndMTU54NEVrZW1KcXJETU5NUGhzX2JFcUhESW1BVlhEYTh6T0paM1o5VEEwQWlVeW1DUjdrbk5wZk12SDlCbTZubFRGdDNDSGpVdw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-11-30T06:05:00Z",
+      "likes": 47
+    },
+    {
+      "id": "p_gardening_news_1812561300",
+      "title": "Первые зимние хлопоты: календарь садово-огородных работ н?... - Моя Околица",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Моя Околица.",
+      "emoji": "🌱",
+      "sourceName": "Моя Околица",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ2hrel9iVXNpTnkxSjRUU0k3Z0JQeV9tT2ZPTHgwSlF0aVZ1bXNEN3N3WlMwQktJMkVhb3liV0dtM0lMRU5PZXU3eWNjTy11MC1QRURTZDNXTVktcUJXTHItT2lqNXdGTUNLbUUtMldSNnhZY3ZxOUZabFFRMVFfbEFFRGdaMTJjbFBTQlNrdjEwLWZNeEExS1YxdG8tSUlydlZWckxLWTBubmFx0gGyAUFVX3lxTE41bnV5TllVV1dNNmQyWFl2MlhmN1RINDdaOU1RM3lYQzVZV2pvc1MyLXJaTmx0VzRaV1FTcHlOUERKUzI1TUZtN2xrQUdTNFVocUtwT18xQ18yZjNtcTlIVVBpZVJKVlJBYm5vdkcwdDBFNXJNUlRCZ0JicExoTng0N0w4aWZhZjkzejVua3NwSl9rX3c2eDVOazJDNlQzYUdmZVQtYUtRR2N3WW5SNzJBTEE?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-11-30T05:34:06Z",
+      "likes": 7
+    },
+    {
+      "id": "p_gardening_news_3759059178",
+      "title": "Лунный календарь садовода и огородника на 30 ноября 2026 года - Погода Mail",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Погода Mail.",
+      "emoji": "🌱",
+      "sourceName": "Погода Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5OUEl5UHFxN1lqOW05eFRTZVMwYWxYbkZaU09IMkVrekRHTzk5NGQ0MWpMZ1lXWWxLWTJabV9sUUgyMFctTFBQRUhKY2Nqdw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-11-30T03:00:03Z",
+      "likes": 66
+    },
+    {
+      "id": "p_gardening_news_1839514417",
+      "title": "Для соусов и кетчупов — в самый раз: мясистый и не водянистый — сорт томатов, который выбирают дачн…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Хибины.ру.",
+      "emoji": "🌱",
+      "sourceName": "Хибины.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PdGw5elZDd3kwOEhuMDgwTkhRaG9rWGxndGVMVGFPNHVSVVJseUlEQ0RTRnBhbi1CaUJ4S0dSV2hxRjZldnprWkVsUTI3NEFBbm1ZbUJwalJJdTdCVEZHVWtsc2VhTlZyNk9YQTd3dkRWbjlNdHc?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-11-29T23:00:00Z",
+      "likes": 8
+    },
     {
       "id": "p_gardening_news_3643544560",
       "title": "Подготовьте тепличную почву к следующему сезону с тремя простыми ингредиентами - https://zur-sarato…",
@@ -14,50 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-11-29T17:00:00Z",
       "likes": 7
-    },
-    {
-      "id": "p_gardening_news_3648190818",
-      "title": "Толстокожие и сахарные: скупаю уже сейчас эти 3 сорта томатов с мякотью до 2 см - порадуют урожаем…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Про Город Ярославль.",
-      "emoji": "🌱",
-      "sourceName": "Про Город Ярославль",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94dE43UU9HVEFqTmI3cnNZcVowZHZZZURYeFJHalZoWFMycjEtcUZuaWlzajRoZFNKdVBrZnV3TkVMRTc3NjN0Yg?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-29T16:43:20Z",
-      "likes": 52
-    },
-    {
-      "id": "p_gardening_news_2989427297",
-      "title": "Не зависит от пчёл и отлично плодоносит в теплице: надёжный гибрид огурцов на новый сезон - Правда.…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Правда.Ру.",
-      "emoji": "🌱",
-      "sourceName": "Правда.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VRURKTVBHbTRvdC1rbWlfdEc2VGFiZDNhSTV4TU5sQWdDNXMwa2lzTDBQT0lCSW5QZGFXV2p5UUY5cTRYU1E5T0dWcFVkUkV6SEZ2YVR2dDhjdVdUSlBoVGJYdUZKRFdzbmlpRlJ4anhidWVtcGFQUzdsRQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-29T15:23:00Z",
-      "likes": 32
-    },
-    {
-      "id": "p_gardening_news_3712434009",
-      "title": "Весенняя обработка сада без лишних затрат: мой график работ и главные ошибки, которые губят весь ур…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: ProGorodNN.",
-      "emoji": "🌱",
-      "sourceName": "ProGorodNN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE40cERUcGpTaWtBdThCR3d0andfWmJlc0Z4TktFNVVFcDdKWEZlX1lUMnEwQW1wLXBkUG1Cb2pYYmZOZUF0ZUxCNw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-29T13:10:05Z",
-      "likes": 83
-    },
-    {
-      "id": "p_gardening_news_1427732964",
-      "title": "Пенсионерам разрешили продавать урожай без ФЛП: какие суммы не будут облагаться налогом - OBOZ.UA",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: OBOZ.UA.",
-      "emoji": "🌱",
-      "sourceName": "OBOZ.UA",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdDYzSXgyVU45b1V0aEN3Mk9RU3JMOXJQRTh6ak9hbWVGSmdnUVhfVnluNDlxNUVFSjhzWHBtOV9KWEkxLWRiZTQ2dVRuVVRUOGwtVXg0YTF3WGMxWUdWU2tKa3BHUzZhSk8wZk9yM19vVDBkd01NUGQ3Tk95djhmWlhIcE1WbkltcEdQeHZoR1VrWWFyZGsxeHBZYzFBSy13ZkFMNTFJVGxFLXhJX0NCaTdlNEtBbWRJNXJrSElzalh1SUNJWFZHR3V1blRIcXBmcGQ4amNWRkFSLXNOd1BTODFmWVVaLUxxTksxZVY3SVRnY1Jp0gH4AUFVX3lxTFBxWmZ4Uk9FUW9kNE5BVTljXzFvcWYwcmNqLTA3TEhRc3pvdElOajdOc01CUjRRcmZUbV93OVlZMmx2b2hqQ0lYcHdWODhLYnRiNkpWVWgyMWEtS1pvWm1kNjVZZ01hbEYzUzkxNmQ0djRfa0pjYWlFa3BMQzRDSjA2aWFsMGp5RW5tbFhSdnF2cVdLWmp3RlJ5Y2lrcW1vaktVSjljZzdCWW10cDlsTldxVE9wWEYwS3FzWTFYMnMzQXRuMVhiamFhU1dVZmRsMml1bzU5a1Z6NWNuaDNoTGRVa24xRDZTeVdkeTlWb3BrMlY5SUFrY1ZC?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-29T12:07:00Z",
-      "likes": 37
     }
   ]
 }
