@@ -1,6 +1,6 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-01T16:02:42.783966Z",
+  "updatedAt": "2026-12-01T22:41:54.232256Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
@@ -36,17 +36,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-01T00:24:01Z",
       "likes": 18
-    },
-    {
-      "id": "p_fishing_news_220552006",
-      "title": "Запрет на вылов щуки вводится в Астраханской области и Калмыкии - The World Inform",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: The World Inform.",
-      "emoji": "🎣",
-      "sourceName": "The World Inform",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUmdMSXlNS0J0REhRWnkzR0FZOHJjVnZENC05TFR0c0kta2NlbEJwWl8wdkY4T0pwXy1MODFTdFl5Q1VOQVh0RUt5bGs4SlNWODlmRWRqaEZGa3VsdTFHb05fQ3JiWkNzV2wtdE1hcktNTE9kblZLeHNwTkZIR295bTRnRDR6U0tzUUtVRjBxd1dpSGRTQTBiNWV3eTgyVjgxQ2dxLVoyVXFMQQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-30T22:06:16Z",
-      "likes": 15
     },
     {
       "id": "p_fishing_news_1754987638",

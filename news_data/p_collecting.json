@@ -1,9 +1,42 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-01T16:02:42.783966Z",
+  "updatedAt": "2026-12-01T22:41:54.232256Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_collecting_news_3287590623",
+      "title": "От коллекции предпринимателя до музея Гитлера: уникальную картину XVII века вернули наследникам (ви…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: ФОКУС.",
+      "emoji": "🧩",
+      "sourceName": "ФОКУС",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMmpqeHJNSTZ2NTNUMDVzdzZSM3ZXaTRWby12VVFCZ2RSSk4tMHJyRkRnaHF5bE02WVFZdDVyUUtENzBaZzFEX1hrVURXRk4yWm9jaXQzRjZGamNTcTF6Wk1GaU1CNjN5MFJwRUJHZ1BseDNJbGk1RFFFZXFoNU9FbXdPMFl2d0k5elRzMnNkbmFmZFpsR25FSTYyZ1FqTWdma3RmUzJXVW1vdlFGTUV0NEp1dk9kS09NSVBRQzRuRE5aMUsxR281UUdPcE0zQUXSAdQBQVVfeXFMTmdUa3hnSVpDV3Zoc3Q3ak5uZTBKcmxzZEVQOGVPZEYzN0NGbWxWUERLdGJvUmZTeWtNOEtFSVE3N05Nel9HMzltbUJRSEwtaW03ZHVuUUFOYlY1ODF1bnNhNDItaDVqOGpfalNGVHVia2FzcEwtRDUxNFd0U2RtS0MtSFZEaHVsU1FKNXNEQnhrbGhycFdlUVotU2JZeHFHYjJRWkZOSzhMMERRZUoxWHh0RU55WGp3TElXX3psckFtWDY3ejRNYWxLX0lIUHJzRzNDTEs?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-01T18:39:00Z",
+      "likes": 77
+    },
+    {
+      "id": "p_collecting_news_526173192",
+      "title": "Subnautica 2 получила большое обновление 2.0 с новым регионом и более опасным Левиафаном-коллекцион…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: iXBT.games.",
+      "emoji": "🧩",
+      "sourceName": "iXBT.games",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbXV2dUtkbEx2NDFMenVjbmFFZFRHOHk5cVZHc0hVMjlwWGlHc0FmTks0aHluWFlNOG1SeVF1ZWxaMXRsX2R1WVJLOWRSVzNob0FhYVdwR2VES1FSekgxQzNpaHJ2SS1FNFpjSVZ6b1lkQUd6Sm16VXdVNWpWODBlSktpd3NBQi1hcmo0ODN3TGxKUlkyYUZGT2FlTi1fSHZwWEJua1NLMjlNRTdYLWpXR3lDUU9xcVd2SkdrbGFidEpkX0RBdGNnZmtMSzU0NjMzdmZvR3hXZlPSAd4BQVVfeXFMTVJ0UnFrYlRKVDItakk2WTN2WFJvS2pBSXRNTXRQb0tXYU9WN0ZoNmxEU2dxdWo2ckUzdHJTWDBiMkozTjRxR0thM3kyRENJTndLWEhIR2tIdjJpbzM5WTFpajJwYUlJM0RVZXg3M2lWMVZxWWctRUl1X3N4QXJEYTlmVmU4dFlFeGxFcWNCTkltazROcHlEaTU2M1F4dUVCdUdISDJjbzMySHRHMktMVGluUjlCeW5SS0FuYVJsMEZaZlU4RkozeGkySGJ5S1RRNDVqTHIyNzVhRldhZFdn?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-01T18:10:00Z",
+      "likes": 25
+    },
+    {
+      "id": "p_collecting_news_2063035425",
+      "title": "За советскую безделушку отдают почти 50 тысяч рублей: коллекционеры охотятся за этими значками - Us…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: UssurMedia.",
+      "emoji": "🧩",
+      "sourceName": "UssurMedia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBKaWRTMzB0QVFuYVRhRHgzNzZtWFVZMUlUT0xqRWMwOVF3b2phWmROcXdMZ1c4aDJnemFoeFY3dy1ycU5iZ1dmeHNvaw?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-01T17:30:00Z",
+      "likes": 92
+    },
     {
       "id": "p_collecting_news_358818246",
       "title": "Германия вернула картину из собрания еврейского коллекционера - Лехаим",
@@ -16,48 +49,15 @@
       "likes": 13
     },
     {
-      "id": "p_collecting_news_2991959940",
-      "title": "На аукционе в Петербурге продали автографы Гагарина и Высоцкого - Piter.tv",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Piter.tv.",
+      "id": "p_collecting_news_2620461844",
+      "title": "Взорвавшему дом нижегородскому коллекционеру отказались смягчать приговор - Живем в Нижнем",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Живем в Нижнем.",
       "emoji": "🧩",
-      "sourceName": "Piter.tv",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMmlMcUVPWDUwX05vOXY5QXRqWWNrX1Bsako2RlRYTTNSOHlyRlh4LWNlSnRoaHpiOXFEdmppaDUzMVI4WGVhRm1yVUE1WXpQZnlmS295eUdrUGIwVjBvNFp3N2YzZ3RZaVdpZDJTaDcyQUd2ZUU0WVlYVUdVMUM3TWh4bGN4Rm1jeWUyODkzcmE?oc=5",
+      "sourceName": "Живем в Нижнем",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeTdYWlc2NmU3TUFmSk9BbVVsdXpqaUVDLUhPTW1MbzliSDRFQlZjVS05UjdicjFqd1FYZkZKNGV6Nml0dmkwdXhCZEVDOHlveDdhVE1XdFY1c2htaTktR2dHekRPYTVyX3RfN1I2dFVZQ1c1anc0ZUdHUjlZODdpanZvTktLanFzSzEtdHF4Zmo0eEs4RGhmT01SRW1rbWFybTVGeQ?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-01T13:57:11Z",
-      "likes": 72
-    },
-    {
-      "id": "p_collecting_news_2204658966",
-      "title": "Стоят как настоящий автомобиль: какие игрушки времен СССР ищут коллекционеры - Главред",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Главред.",
-      "emoji": "🧩",
-      "sourceName": "Главред",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc2ZGNUZGQV9kaV9WUkFZR0NEZmVqVXRiREFOdERWMVpaOUtXQTM0SC1FckdyalJwTE13R0RTcmtad3hDZTZpTG56d0JSNldZZ1Y2TXBDWERYeXU1WGJLelpqOVNkblNwSGZiMGRrSjFhM3IyNU1obk1RRGhZT1hxRXkxV3J2eDVCU2VLQmJ3VlRqTVJQcnRyNUdhdzdKc3poZDNWZkJCUHZMaER1M2Y1NFNKLVV3M3Ff0gG-AUFVX3lxTE5QYXhVWWVFaDFWLVhiMUV1OXNYTDFSY2xhcE92WHg4Uy1zVlIxbjdYUEwtNDRXM05fWnBWakhMZW1Ib2dlRjktLXp0ZXpOSmtURG5SeDV1UVRQcWVGVFZPSVM4MFVMZW92TmE2Nm1OQm8zNEhkYzFFUzBnSmp3TGZldnlCSTJJd0dnejVMWm4zT2lpMnB5Y2RGaWJvdXlILUxXMUtZNS1CVVJZZVhTUnc3ck9XelpubmpqV1JuaVE?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-01T12:04:00Z",
-      "likes": 12
-    },
-    {
-      "id": "p_collecting_news_710250432",
-      "title": "Игрок, прошедший GTA 6 на 100% за 150 часов, поделился советами по сбору коллекционных предметов -…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: PlayGround.ru.",
-      "emoji": "🧩",
-      "sourceName": "PlayGround.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeUdpTUJlaWxkVm16dDZ3WU15S2FhbExhOENEYzJlZ1ZqV1ZqQTV6OW9jZnN1N1ZwNGtrTGt0aDF3SkhlMUc4Z2p6MnlMekY1MFptcHhUcVpLN2pGQjRxSEVVcmdwc0doeXhMQVpRWmZzbVdVcU5RVWM0N0RkMDM5TTkzbWJpaEQwNWx6UlZzb203cTRFNnR2alNHMTBDR0VQb3g2QkJUM2RXazhwZXF0d3RLakkxejNfUlZZbVZCUGxDVVBUUkljYlZBMFBfeURjTWI2Rk9aWEQ5TzA?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-01T12:03:16Z",
-      "likes": 81
-    },
-    {
-      "id": "p_collecting_news_3419932342",
-      "title": "«Антиквар года», «Ювелир года» и «Коллекционер года» награждены дипломами за высокое качество - Реа…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Реальная Россия.",
-      "emoji": "🧩",
-      "sourceName": "Реальная Россия",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMFpnYkVJVzNiRTRrTlQ0LWpGOUxzaGRSRERxRkF3MW5JSnFHTlBwNGRIQjBWcHp6R2VQUFg4QXAxcnNqczUtQktkeU9yYmltcHpFSnhfSjgxajFpU1R2WWJDN3ZvLVBiQUx3WWdTMkUzV0k1amQtMmU1UXBxNlBGdTdoc3hDNlJ2dGdRUzVQQkJKQTlJSmxHLUJBSlp6V19IelhyV05mY016V2RieVM0OHVSdEVpbVl5S3o3QXdmOVFvd2N2eVBGbnFHcVBPNGZmNHRObA?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-01T12:01:00Z",
-      "likes": 27
+      "publishedAt": "2026-12-01T13:51:49Z",
+      "likes": 64
     }
   ]
 }

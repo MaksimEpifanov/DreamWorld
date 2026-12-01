@@ -1,9 +1,20 @@
 {
   "planetId": "p_esoteric",
-  "updatedAt": "2026-12-01T16:02:42.783966Z",
+  "updatedAt": "2026-12-01T22:41:54.232256Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_esoteric_news_2113832432",
+      "title": "Гороскоп на декабрь 2026 года. Астрологи рассказали, как следует поступать представителям всех знак…",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Ukranews.",
+      "emoji": "🔮",
+      "sourceName": "Ukranews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdFRyMkFHU3l1T0xpeGdCT0U4S1pvWmxCRlgwWFhvRTUxVmNLRERpT0owaWJFSlpWVE5kMGJfZ1lEYXV4UERLNDdiNGdwb0hhUFVrcGZHb1VUUXRtb2dCak50WTNQUF9YNmlvbzNMOU9PMERyLTVSd196RzFkZllaS21ldjlVc1hzQkhpZmZqTk9abEtCYXdzVzJfSXZDWmxSZjExS0F2OHp4R3llUG1heDdXbWI5RjBhZ1paZ2Z3eVJYRUh5VXJraGp2dUh6Z9IB0wFBVV95cUxNaWJ3c2lBcFI4cFVuRjR6UndfX1ZYWmF5SXRORDdrblNJeG9iNHVPcXZINGNONG41MTMxTmp1ekJNSmpKVnhHUWdQbnZQbGY2VHdaUmZVZHQwSmEwSTc1T1lvNEZTTHRYVE5PM1Q2VWJRZjRMNlQtX2hJODVLeEtxcGRSYmVNTGpDN2NZdE1ncTk0RGRuaV9CVDZIQ2txWEd3MEtfYWl0bjNYSFlvZWVpZ0VBeE5tNnVySmRsYmxyNE5HRDNyZEtZMWthOFlxME9VSXlz?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-01T16:04:24Z",
+      "likes": 75
+    },
     {
       "id": "p_esoteric_news_254129879",
       "title": "Гороскоп на 2 декабря по картам Таро: Ракам - радость, Девам - перспектива - УНИАН",
@@ -47,17 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-01T12:34:33Z",
       "likes": 38
-    },
-    {
-      "id": "p_esoteric_news_2896509985",
-      "title": "Таро-прогноз с 30 ноября по 6 декабря 2026 года: деньги, любовь и важные решения - ТСН",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: ТСН.",
-      "emoji": "🔮",
-      "sourceName": "ТСН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWEdvZU5DUTFEYllCX1pXZzJ2QkJRaDNIeVNEdVJQaEhHT1c3NHo1WFN0YUZQLXVNcmlsbUdKSkgxQUtPaUNKdWpZdEpBZFl6NUNBQTBVU00yQnJyX1VWVmxObzNGaEtUcUZqYTlCbFhFOW9TYm1STmwxdGUwSm9kWmZmbUpFaW9iZ1diNTNiUVFGamQtdXdBN082blFJVnpsWDl3djlCaDAxMTVDLTNSMWZGdVVNNGF0U0xNSDJIN0dFSGpEUDF4aVo3a9IB0AFBVV95cUxQUWRuMkpKQnNaQlJJUE1FdlZreE96bGtSQlU5MUZYeTdSbzM4cVhQbms3SHRvSWtaalIwcG5YUGlrOC1qOElRLXRJN19adHpldHhhZWVwQVczTzJIdU5Kc3Mtcm5aczZZRmFub25fUGNTRzhMQVdtWkVwamNhM2lrSk5oUy0tMDRqNVhObzlWalA4NW5sbFlWbmxrZnN2LTBpOGhZLWhpNlNmSVNTbDJoeVNpTjBxcHl2WWVWU25PeHdMUmtpMFlncmVrN1NCbDZB?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-01T08:10:11Z",
-      "likes": 17
     }
   ]
 }

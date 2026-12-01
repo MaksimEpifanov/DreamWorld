@@ -1,52 +1,19 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-01T16:02:42.783966Z",
+  "updatedAt": "2026-12-01T22:41:54.232256Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_1176773497",
-      "title": "Книги с видом на Кремль. «Пашков Фест: Предзимье» - Год Литературы",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Год Литературы.",
+      "id": "p_reading_news_2421972592",
+      "title": "Минкульт объяснил, почему в Казахстане продают книги с российской цензурой - Newtimes.kz",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Newtimes.kz.",
       "emoji": "📖",
-      "sourceName": "Год Литературы",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb3BXMjk4UXd5MHA4UkVWVE9FV3B6ZVhnNnBTU2sxdU1fVjlta0xCN00zOGhyQm12M0JtOE0wVU14RFJZMWpTZ25vRVZvMDZXd1VDMWV4V3FidnBtXzU5Z0hCZ1hSRUZ0UHdlMUttV0ZaMEpHaXMzTHlRZF9NbjNPeFBiRXZ4WnF4Q3A1ck1tMC10ZnQyVU43NzgyRXBmQW53Ry1UbVZpTnZYSGhramhxR09TYkdsV1h3U1NsZEdnQQ?oc=5",
+      "sourceName": "Newtimes.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWVJmZHA2SGNoUUZzc0NDNmRDNjVuMldDYzl6UGVQQmRPbS1Db1daVmJmMVQ3OUhrdExrQTBFemd5dFdvQjlaOHpERHRQaUtiaFFubVNvaUk2b244bUpSbk5rNWdKbVljVHYza3I3RlNUVjljRlliaTJPV1BhOHRIeXlqaWREUmhJRnJjRnZ3bzZucm56QXlDQWk3bURQRzd3T2kwZWE2ajY2NHEzOUZlLTdLYlJ2UQ?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-01T13:52:10Z",
-      "likes": 26
-    },
-    {
-      "id": "p_reading_news_304716925",
-      "title": "500 новых книг для библиотеки Абовяна: Idram присоединился к инициативе Newmag по дарению книг» в п…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Armenpress.",
-      "emoji": "📖",
-      "sourceName": "Armenpress",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WazM1YTJnYUxQVHVtTFFPQ0lqNzRGbnlINTh0WnRiOURLOVRVUTJ2Z1Z3bVI4NThSTkh2MXdRVGdFMkl4Qy03TDIyR0tJRVZZUWVYVF9zVdIBV0FVX3lxTE5WazM1YTJnYUxQVHVtTFFPQ0lqNzRGbnlINTh0WnRiOURLOVRVUTJ2Z1Z3bVI4NThSTkh2MXdRVGdFMkl4Qy03TDIyR0tJRVZZUWVYVF9zVQ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-01T13:26:00Z",
-      "likes": 46
-    },
-    {
-      "id": "p_reading_news_2610152083",
-      "title": "Рождественские книги и экранизации привлекают читателей. - Vietnam.vn",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
-      "emoji": "📖",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeE84TkJCM3R3ZnNZYTBLdW9ya0xrMjZLTmZXbWJfa2ZjeEJ6dVJEd2Ywb0I4Sk5NcHR1UW9QS051RlZtNzNRUTQwSl9jcjFaME00YWVzbHJlM0hlOWZZQmNPRnRJSGpUMFZ0ZzRiVVQwUGFXbGEzY29MbHFIRWVkTEZXRHM3azdsOWc?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-01T13:16:35Z",
-      "likes": 25
-    },
-    {
-      "id": "p_reading_news_2983129776",
-      "title": "Проект «Читающая нация»: глава региона встретился с книголюбами - GOV.KZ",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: GOV.KZ.",
-      "emoji": "📖",
-      "sourceName": "GOV.KZ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EUGt1WDF5Qmw3TldJLVFoSWpEVm83V0NRZXhHdHl5bWpsY25mZzJIcHJUUldtV1FncmZoY09tVkVaSVJEdTJZdVc2aTR4dU9zUkcyNnJGZDI4dW1YWmNMbF9JX2Y0U0QyUDhNUG1DYWZqUQ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-01T13:00:15Z",
-      "likes": 67
+      "publishedAt": "2026-12-01T17:14:00Z",
+      "likes": 47
     },
     {
       "id": "p_reading_news_2182685789",
@@ -56,8 +23,41 @@
       "sourceName": "GOV.KZ",
       "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xaEppcEJsNE9lZERkRTRUbndoSnFYMm4wWW9XeWR4UWY3MXRHcUtFU2hoRm9zQTZEY3R0SjNBZXh5MXJiQmVHVjBKV0I0alRlb3pzUTBwZDl0QXNqMnkwR292eEdMa1VOQ3JSVE1ORFJ2ZlZv?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-01T12:56:14Z",
+      "publishedAt": "2026-12-01T16:11:14Z",
       "likes": 34
+    },
+    {
+      "id": "p_reading_news_4172980265",
+      "title": "Ренессанс чтения: как издательство Clever поспособствовало росту интереса к книгам - Forbes.ru",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Forbes.ru.",
+      "emoji": "📖",
+      "sourceName": "Forbes.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdjY1eUo4Q0t0NHduSk1aX2xuZ04yWVRVaVJMSnNtSzR2MmcyajNmdV9zMmE0amQyempZVFdWYkxOZ01wVHdIU214dmFib21aWk1DODdqS3JwLTNkWmZ1Y01RUlNMcUVpdGxGeGlicmgzZjZoSk9RT2k0VnBuLWxtTTFoRHhVN1VQcV90NzNxTk9IMVpsaVhIdkJmVW1Yem84S0hZYng5WnliU1JMQUxINVdSbFhTNFlhRmE4UUFFWFZvQkpiSkZVczRVUnJGZHgtRmZJSGM0N3c2cm5lTnA2MC13?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-01T16:03:27Z",
+      "likes": 87
+    },
+    {
+      "id": "p_reading_news_1004825772",
+      "title": "В Польше издают книги по истории Литвы, Беларуси и Украины - polskieradio.pl",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: polskieradio.pl.",
+      "emoji": "📖",
+      "sourceName": "polskieradio.pl",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxPZE96TUJGNWRZM0FXblR1LU1mZF9oRTV5WlpZdk1YaTYzOVE0emhjWndLY2s3UFhlaWFnNVd4Y09acXN3Z2ktRW92QTlXYjJac0ItT0dDUmNoQ2phOFViUjkwUmo5QmQ0RzZjeE9mSDdmYllNeXg0elJwd21rM0lxUWY5d0tCQVR2ZC1SOW56WmJjeWZYSU5vUk9hRVRCeHNoSWRYay05YlY0VVJySWVzRVBGdmVoLUtHRHdScXRnYm9BUmdRdlFoV0U0UzY5OVh0ZVhacEdHbjlIei1Fbl9yY0hjcWVXSnptZERHSFhyVkhHZzV6ZVFnUkYxRFZkZVphNHpBRFh2Y0xGWlNNdHI4SzBBanNYWGhxZUdzNGlBUHNTeWgzb1BFOWdsLU5RdVIybHNJRnpxUWVqWTcyZm1PUGJkV0dZUmhIa003V09rR2w5bnBrSUpRTThpbU1ZTkZKUkpMNjdpWkRFUEtzNGppRWNJVGVNRXhmV0ZvY1FOVlhVV0dxRk9sTldGVUVNcFF3dXFLcklrV2F1VExoVXRhNEtQUHNrQUVmS0EzY1BmYUJJLVRJak1LXzJLNXhQclpPLUgzaTRkeDBzWFJfLWg4UE9vU1JzZVUwdDQyMFA1dXlOSWpwbDdqdHJodXBkdlE?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-01T15:53:00Z",
+      "likes": 36
+    },
+    {
+      "id": "p_reading_news_1176773497",
+      "title": "Книги с видом на Кремль. Как в Доме Пашкова прошла первая книжная ярмарка - Год Литературы",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Год Литературы.",
+      "emoji": "📖",
+      "sourceName": "Год Литературы",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb3BXMjk4UXd5MHA4UkVWVE9FV3B6ZVhnNnBTU2sxdU1fVjlta0xCN00zOGhyQm12M0JtOE0wVU14RFJZMWpTZ25vRVZvMDZXd1VDMWV4V3FidnBtXzU5Z0hCZ1hSRUZ0UHdlMUttV0ZaMEpHaXMzTHlRZF9NbjNPeFBiRXZ4WnF4Q3A1ck1tMC10ZnQyVU43NzgyRXBmQW53Ry1UbVZpTnZYSGhramhxR09TYkdsV1h3U1NsZEdnQQ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-01T13:52:10Z",
+      "likes": 26
     }
   ]
 }

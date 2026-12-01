@@ -1,20 +1,9 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-01T16:02:42.783966Z",
+  "updatedAt": "2026-12-01T22:41:54.232256Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
-    {
-      "id": "p_volunteering_news_852850021",
-      "title": "В Ждановичах стартовал сезон добрых дел для детей‑сирот и ребят с особенностями здоровья - ОНТ",
-      "summary": "Помощь людям, приютам и природе. Источник: ОНТ.",
-      "emoji": "🤝",
-      "sourceName": "ОНТ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYjkxaEhwcHdzTzZWUzUtbGEwTWdEZXdYaVNaOVVwOHlIN2ZNQzZRdUFTU3Z5bmRMYUMxc3dqZTJkSHJMN0Fob01YbWRWSVU4YXo5d2RPRmhjUjAwZ3h3UGJ0V1ZYc0d2a2FMWmcyODdFZm45MGp6WTg5eG8wZGt1Vkt3ZklXUThZSjFRcVhsRUUwX1lXMlVaVlFCeTdlSG1rUE5WSklDa2lUR0tnSGtYT3JaeTZuSENxWTlnUGRmWjdJbk1VdGZ6dmhrVTB5bVhWb05vb2hRcw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-01T14:14:18Z",
-      "likes": 59
-    },
     {
       "id": "p_volunteering_news_4114779087",
       "title": "200 тысяч жителей региона объединило добровольческое движение - Бердск-Онлайн",
@@ -38,6 +27,28 @@
       "likes": 72
     },
     {
+      "id": "p_volunteering_news_2898683681",
+      "title": "В Ждановичах стартовал сезон добрых дел для детей‑сирот и ребят с особенностями здоровья - ОНТ",
+      "summary": "Помощь людям, приютам и природе. Источник: ОНТ.",
+      "emoji": "🤝",
+      "sourceName": "ОНТ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNjJCbnozMFhBX09BQ0JXX3E1ZERGLU1lU0FOeF9rRGx0dUlXRTBQaDdHRmtJWXVJUlkzbTRoRWFxakZUelU2NjVPcnMzWkhhZTlvUy16aS1RbHZNZHdQWUJFSHJXc0lhTEpmZWdJUVVFbTlTS3JPRFpIRVNEcHdXbi1oVDhhMEhadnpOTlFLeC1UMWx5SVRYYi14U01wYXdBb1pvR3dTaGphQmFRdVUxcVRzNXJ5X0RidjBRTGJSenMwcUxxam1INTBZT0FQa0dIOFZIWHN3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-01T08:59:17Z",
+      "likes": 50
+    },
+    {
+      "id": "p_volunteering_news_3576025211",
+      "title": "Волонтёры из Гомеля присоединились к республиканскому волонтерскому марафону «ДОБРО.ЖИВОТНЫМ» - КУП…",
+      "summary": "Помощь людям, приютам и природе. Источник: КУП \"Гомельское городское радио\".",
+      "emoji": "🤝",
+      "sourceName": "КУП \"Гомельское городское радио\"",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORUVmaXlhOUxseDI2cGNxS2Vwc0FEU0hHTXI4Zm1XMUswUVVHeE1NdWp3MWs0bmxZdkgtcnhVYlZmeGRfT09yZlU0VlcwaHpOLXA5bjVvZ0ZTSDZVdm9iNUt4dUsxYlZjTzNDdXJvSEZROXhOV2dyQzh6V3h5UE1NR0VaaF9nM0RrWDVWSURqYXZrSG9aVlFPRGo1XzBNVXZDR2VwUTZaR1VqT05BdzREcTFCTVRublYzUXgtSC1HN0hQQnhxRnlz?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-01T08:43:57Z",
+      "likes": 43
+    },
+    {
       "id": "p_volunteering_news_2051953620",
       "title": "В преддверии Международного дня добровольцев Абакан подвел итоги года - ИА Хакасия",
       "summary": "Помощь людям, приютам и природе. Источник: ИА Хакасия.",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-01T08:10:17Z",
       "likes": 27
-    },
-    {
-      "id": "p_volunteering_news_2640551880",
-      "title": "Богородицкие школьники стали участниками проекта «Добрые лапы» - Богородицкие вести",
-      "summary": "Помощь людям, приютам и природе. Источник: Богородицкие вести.",
-      "emoji": "🤝",
-      "sourceName": "Богородицкие вести",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83RWNhc3czNUlGNDl4UXdsdVJfV2sxMGxnbGxiaWlqVG9wRnlHUV9VeWNELVEyM3hTQXh1SkJzVVZ5UC0xUl84SjE1eHdxUUF3ZkpsSUJ3?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-30T17:02:35Z",
-      "likes": 73
     }
   ]
 }

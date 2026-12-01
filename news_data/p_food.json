@@ -1,6 +1,6 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-01T16:02:42.783966Z",
+  "updatedAt": "2026-12-01T22:41:54.232256Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -14,17 +14,6 @@
       "tag": "Кулинария",
       "publishedAt": "2026-12-01T15:00:00Z",
       "likes": 59
-    },
-    {
-      "id": "p_food_news_1558012929",
-      "title": "Любимые блюда на Новый год: 5 рецептов по мотивам историй спортсменов - Спорт Mail",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Спорт Mail.",
-      "emoji": "🍜",
-      "sourceName": "Спорт Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ULVZYNWJaSl9LRENkZWJNVkhHWlFKaEJ2dDZYR2hBSUFaT0RFSFFJSFRsOGJMRUwtajl6UDFJTGdxZXVtQ0lRR0JnMnRSUFQwenpHWXRfc1A?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-01T14:48:44Z",
-      "likes": 21
     },
     {
       "id": "p_food_news_3125009925",
@@ -58,6 +47,17 @@
       "tag": "Кулинария",
       "publishedAt": "2026-12-01T14:16:27Z",
       "likes": 77
+    },
+    {
+      "id": "p_food_news_2351108759",
+      "title": "В Гродно открылось новое паназиатское кафе. Что в меню и сколько стоят блюда - Hrodna.life - новост…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Hrodna.life - новости Гродно | Ваш источник городских историй.",
+      "emoji": "🍜",
+      "sourceName": "Hrodna.life - новости Гродно | Ваш источник городских истор…",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10anNleGlBaGtpM2dRQ29tZFhYRnZQbWJRbkF0dmhMaVRlckw3bzJtcTJ1akdoMHpxVS1RRVp1TEtFT1lvOHIzWUpSN09Wc29jYkFUOVk1bkpjUXdSelE?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-01T12:33:14Z",
+      "likes": 42
     }
   ]
 }

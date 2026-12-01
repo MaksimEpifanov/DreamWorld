@@ -1,15 +1,26 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-01T16:02:42.783966Z",
+  "updatedAt": "2026-12-01T22:41:54.232256Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_music_news_3332654304",
-      "title": "Саундтрек GTA VI – первый игровой альбом в топ-20 Billboard 200 - carexpo.ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: carexpo.ru.",
+      "id": "p_music_news_3843392040",
+      "title": "Группа UB40 анонсировала новый альбом Unstoppable - Hi-Fi.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Hi-Fi.ru.",
       "emoji": "🎵",
-      "sourceName": "carexpo.ru",
+      "sourceName": "Hi-Fi.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9sc1NMaGtFVktsbXM0NE1XVHkxemxlUzRyb0NheUhrUVBIZzdlMG9IZ0ZmZHN1NWdRSDJiSkxReXQwVjZsMnQ0?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-01T17:41:07Z",
+      "likes": 35
+    },
+    {
+      "id": "p_music_news_3332654304",
+      "title": "Саундтрек GTA VI – первый игровой альбом в топ-20 Billboard 200 - Carexpo.ru_ все авто на одном сай…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Carexpo.ru_ все авто на одном сайте.",
+      "emoji": "🎵",
+      "sourceName": "Carexpo.ru_ все авто на одном сайте",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ1ZiUWVWX2hEOG5LdlczNkhXT0I5VV9MMDFnOThfVE05N1VsU3ZYN0NDdHhHSmFzVGtRU0o1enRhQUtkaGZ6aE5jRXVNYjkzWU5jWFY5Q0tzU29TeUxSc1BSdlpMeEZEUjExTllBb2tDNHFxeWhyUmNWQXdldE9pYWMtZzEzdWF1a1E?oc=5",
       "tag": "Музыка",
       "publishedAt": "2026-12-01T15:26:09Z",
@@ -47,17 +58,6 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-01T10:07:55Z",
       "likes": 77
-    },
-    {
-      "id": "p_music_news_1198760663",
-      "title": "Amazon Music назвала самых популярных исполнителей и песни 2026 года - ПрессОрг 24",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: ПрессОрг 24.",
-      "emoji": "🎵",
-      "sourceName": "ПрессОрг 24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43aHBxUzZtT1FjOFU4dGJPTXQ2WEtpWll6ZmZHTEhfelB4SGtzaHM0U3M4VklrUlZIZEFYMXViV045aTVsN2VLT3Jfc2hEdw?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-01T07:09:50Z",
-      "likes": 38
     }
   ]
 }

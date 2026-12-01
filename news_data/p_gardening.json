@@ -1,19 +1,19 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-01T16:02:42.783966Z",
+  "updatedAt": "2026-12-01T22:41:54.232256Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gardening_news_2386293489",
-      "title": "Урожай в ArcheAge Chronicles стал прибыльнее, а сумки — вместительнее - GoHa.Ru",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: GoHa.Ru.",
+      "id": "p_gardening_news_1398606291",
+      "title": "Капуста вырастет плотной и крупной: одна простая хитрость при посадке обеспечит рекордный урожай бе…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: ProGorodNN.",
       "emoji": "🌱",
-      "sourceName": "GoHa.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbklOWi01SThjUUFSLVZHRnRWNXIyTWE4aE83VG9Cd2ltVXczZi1JclFVNTRldm40dEx3eVhkaEVHMF9iZU9ZUTZOVUdYbmZ5NVVjRFB5Ql9Vbld6c3FQYm51R25sUVMydjJmeXAyVVNDSzBXQkhKYVhOMWRQbUE3bThnLWkwRFNKM0tQVnMtaHJ1SWNqclpV?oc=5",
+      "sourceName": "ProGorodNN",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xU1l5Q1pGNlVoY0VWS0dQeEt3M3VLaEhzb040Nk43aVR4eUlnQVNhNXloU2stcFZaWDhKY0YxbV9sWDJNVy1tNQ?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-01T14:21:52Z",
-      "likes": 45
+      "publishedAt": "2026-12-01T19:26:43Z",
+      "likes": 43
     },
     {
       "id": "p_gardening_news_2059881920",
@@ -25,6 +25,17 @@
       "tag": "Природа",
       "publishedAt": "2026-12-01T14:02:00Z",
       "likes": 51
+    },
+    {
+      "id": "p_gardening_news_674791417",
+      "title": "Спасите розы от весенних ожогов: всего три простых действия в марте обеспечат пышное цветение всего сада - ProGorodNN",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: ProGorodNN.",
+      "emoji": "🌱",
+      "sourceName": "ProGorodNN",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PVHMwQzdDOXBSZXlrNUJBWUJncmNzVEI5cWpBaWNvcmtRelBMUFhLSU5DTUZrOFFSTl9EQ2VkdGRXdWJSQVJIeA?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-01T12:56:41Z",
+      "likes": 43
     },
     {
       "id": "p_gardening_news_875870574",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-01T10:30:00Z",
       "likes": 84
-    },
-    {
-      "id": "p_gardening_news_3580524065",
-      "title": "«Бычье сердце» и «Де Барао» больше не покупаю: беру другой сорт на сезон-2027 — не грядки, а фабрик…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Usolie.Info.",
-      "emoji": "🌱",
-      "sourceName": "Usolie.Info",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5EYlV5VXlkVURlMTg4WjZwMzJQLURVOHc1aGFGREdYSlNpaFpXb1ZyRG9uMlV5STdCSHVhZXdnUGsyZFIwNnc?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-01T09:26:37Z",
-      "likes": 3
     }
   ]
 }

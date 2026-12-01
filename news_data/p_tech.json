@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-01T16:02:42.783966Z",
+  "updatedAt": "2026-12-01T22:41:54.232256Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_1192609357",
-      "title": "Япония представила первый в мире 16-нм чип для ИИ с 32 Мб магнитной памяти - Телеканал «Наука",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Телеканал «Наука.",
+      "id": "p_tech_news_4057135470",
+      "title": "Почти телепатия за $499: наушники Tacit позволяют общаться с ИИ, не произнося слова вслух - 3DNews",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: 3DNews.",
       "emoji": "💻",
-      "sourceName": "Телеканал «Наука",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSUhMRVlyUnZFclVxQVdXUEh0bUtDWk1UZHV2NlZpQzFKT3NNOEwyakdkREdxZlNPcTEyTmc3WDBmcmVjcVlFcUZ1Qmo5TkI3eEQzcjR5NDhLdzNQQUZZSDhzT2trWUdyLUdERlFrVDJ4NUJUTF9LNTdxS25EZXVYT19BdjhDUkhQaWNFQjA4cHpfWlRLcjRhcUlMNmdoZ2RyY2VBSQ?oc=5",
+      "sourceName": "3DNews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBqUlF1LTBQRHJFTG1nUEdSOXQzVmdGSGlPRTBrb1BMb19MajJCOVVYSV9tTzFrTE1iWGhCbW9n0gHDAUFVX3lxTE1Uci1nWFhqVWZyeFJ3Z0RoRTdLUU9PY2x4NW5IMEE5V2tJdENpbXM5d0V6X0pEcFpyOWlQS1c1UzZsVmhxWWRUTjZoaHBIS1RKTGktb216OS1oRFViXzFKeUZaWWFCWGFjZXdqbmZmU3E0ZGIwckVUSDZibFJtZW1IemJuanI1MTFkaWxIdUZhSTFYU3dvR3JKUzJFUTJUYjVxVlZSR0c4SFhRZ3pjV2g4ZEp1X1gxOFI4UXJuc0dZclRjMA?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-01T15:56:14Z",
-      "likes": 13
+      "publishedAt": "2026-12-01T21:08:00Z",
+      "likes": 38
     },
     {
-      "id": "p_tech_news_1132345394",
-      "title": "Полвека на рынке технологий: вице-президент Acer о трансформации индустрии и новых возможностях - S…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: SteppeNews.kz.",
+      "id": "p_tech_news_1062839206",
+      "title": "Учёные из Принстона создали гибридный вычислительный модуль на базе живых нейронов и электроники дл…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Inkorr.",
       "emoji": "💻",
-      "sourceName": "SteppeNews.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNODBqcWFnZlNlU2Z0MC1GUkVsMnJESmdNYUdaWmJxdW1yRzVWbUdMYlZONnpESmU2M2RiOHhtb1NKYVlGTmV5TkpNbW9aTGlDYmhVcE5qckxlM0pXTHRQTVVSRmlvb0cxT1NxMlFNU29SZ1ctdVN3bnlqQ2xFaVRRZFQ3cTljbFc0VUJhcmhuU1pBNk5Bck1xNENRM0l4b0VTYlFNNTcyTkxYSnNhZDM1Q1MyTW9KY1prVTJXUi1HTHNQZkNTejBrbExSWmppMlBQRHNn?oc=5",
+      "sourceName": "Inkorr",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWEZfMGFqbVhEb191LUNYNW1tcTl2WjAwcUFrTFlrMXBjYm5rZDRJeWVwNW0zbG5BS3BIdnRnNkhIV0FNend4bnNENUZsdkQ0X2RqLVZpX0FWLUlFTVVBdjBIU2pjOEdtOGs0TnNGRDV2UW9MMHFhaGwxUkhCNWEza3JVQlNCcGdLNkJoa3RJR283OW1tRDhXWDFLX0dheHZPQVBFUHc3QkxhRDhPS1o0YkZ6Wkxod2RyamxLQU5veVA4bWN3VFB2RDh5VjNXWUtQN2ZpY1lZaUJBZ9IB2gFBVV95cUxQWEZfMGFqbVhEb191LUNYNW1tcTl2WjAwcUFrTFlrMXBjYm5rZDRJeWVwNW0zbG5BS3BIdnRnNkhIV0FNend4bnNENUZsdkQ0X2RqLVZpX0FWLUlFTVVBdjBIU2pjOEdtOGs0TnNGRDV2UW9MMHFhaGwxUkhCNWEza3JVQlNCcGdLNkJoa3RJR283OW1tRDhXWDFLX0dheHZPQVBFUHc3QkxhRDhPS1o0YkZ6Wkxod2RyamxLQU5veVA4bWN3VFB2RDh5VjNXWUtQN2ZpY1lZaUJBZw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-01T15:51:54Z",
-      "likes": 75
+      "publishedAt": "2026-12-01T20:00:48Z",
+      "likes": 54
     },
     {
-      "id": "p_tech_news_304222216",
-      "title": "Смартфоны за 10 тысяч рублей исчезают из магазинов: что ждет покупателей в 2027 году - edinstvo-new…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: edinstvo-news.ru.",
+      "id": "p_tech_news_1998812621",
+      "title": "Motorola выпускает ИИ-агента Qira с обновлением Android 17 на 21 смартфон - DGL.RU",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: DGL.RU.",
       "emoji": "💻",
-      "sourceName": "edinstvo-news.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYTNRMlZTNEJXUWJWRnNEdFA2UVBvaGhOME9ZMklLcGFHQVVWTnZKeldybUVkWV82UjZTbS1zTnN2Z0pqMGZmRG9PUzVIWmdsUUVLNHF5cUM5Z1ZSeVFQeVNESnNRdkxPNmpSY2RfWDY2T25SN3NlLVZRRXNFN3puNFA0aEpsNlhzeXRJYjlZd2w4clNTbVVfb1Y4bFlVRHJmV0pYdzU3elMyWFRaLVpzMnpXWkQyZ09xVjluRE1ORnJZaF9HbG1yN2lEazgxUQ?oc=5",
+      "sourceName": "DGL.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PeFpLRDIzZk5Bb2dKUDg2Um05dWo4aDJDVFFNWXU2SnpQV1BzNmlyNVE3ZF92OU5lNzJVam1RTkFvYTNObS0xbnlHYW1mdUUwNG1JSnlMdkVibWVKTlhHdjFwOHhpUTNfS2pPWU5rVWxwNHR0cGdJ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-01T14:30:33Z",
-      "likes": 35
+      "publishedAt": "2026-12-01T19:11:19Z",
+      "likes": 50
     },
     {
-      "id": "p_tech_news_1122802699",
-      "title": "Канада сообщила о кибератаке на госсайты: злоумышленники использовали инструменты на базе ИИ - DW.c…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: DW.com.",
+      "id": "p_tech_news_1184200818",
+      "title": "Учёные создали устройство для беззвучного голосового общения с ИИ (видео) - prospect.com.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
       "emoji": "💻",
-      "sourceName": "DW.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNWU2N29LU3FKaXBnNTVLWTFYbHlXV0hJbE9NVnBBbV9jb2dXaXBBNGNlYmxRNFB0RHFNTGt3VDdOMUtVNFNuZS1ibTgtaGtDUlNBUWhaVl8wSU1heVk2WHhNQkRKTW1LS1Jab0RXd2JVYXhWY1Bmam1wWTdWUzRUeWdyTFBrdjd3S1d0MllRMURTVklQd1E1QXRSN0tRVmx4OE1iMdIBpAFBVV95cUxPNWU2N29LU3FKaXBnNTVLWTFYbHlXV0hJbE9NVnBBbV9jb2dXaXBBNGNlYmxRNFB0RHFNTGt3VDdOMUtVNFNuZS1ibTgtaGtDUlNBUWhaVl8wSU1heVk2WHhNQkRKTW1LS1Jab0RXd2JVYXhWY1Bmam1wWTdWUzRUeWdyTFBrdjd3S1d0MllRMURTVklQd1E1QXRSN0tRVmx4OE1iMQ?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ1d0NWxBQTE5bzlpSTJSalN0VkRacXJVNlRfNnQwSGNHZUtZRXE1QkRFU1RrNGFjU1VOVWx4UlVDRmc0ZFhVa0dxUXZkdl9PUmxWWTRlTThlVkxuVzZvaFA2V0h4YzNFaWdQZVZrdExVOTdscFVHajIzYVN6a3BJbmY1ME05UGp5SEhBQ2htZWhXNTFXNEo2ZmU0b0RMSHhINTlwM19CYWVWbEJUa3p2U0tPa3dwS1FtUEVV?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-01T14:02:45Z",
-      "likes": 67
+      "publishedAt": "2026-12-01T18:43:47Z",
+      "likes": 56
     },
     {
-      "id": "p_tech_news_2598692815",
-      "title": "СПбГУ представил счетчик электроэнергии со встроенным искусственным интеллектом для контроля нагруз…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Атомная энергия 2.0.",
+      "id": "p_tech_news_4046525432",
+      "title": "Учёные из Принстона создали компьютер с живыми клетками мозга, который может преобразить искусственный интеллект - Хабр",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Хабр.",
       "emoji": "💻",
-      "sourceName": "Атомная энергия 2.0",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81bVZNX1ZsTGZBb3UwWUdPejM3YVQ1YVZUUUZURnpfR3ZaamdoRnhSdE9SNS1pM0UtOXl3MmNIckFDZDUwYk9zSF9NZTRJcFh6S3ZqbnFYUm5ZOU4ySWpvcQ?oc=5",
+      "sourceName": "Хабр",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBybEpzRnBmZjdBRmtBSlVVTDNGZnhqUTRiODc5YXh6TnhNRnRJa191Z1prYkdzQ2lCWnI2SVN0LVNvTTNYenhrRlNxQlc0UdIBWEFVX3lxTE81QlctODQ1VjdzYVd2ZE5kLTlsd0dza25laGZPNkpvTGFqaHAwUEJ4MWVsTVpCdHFlMjNoMXZHbkxEMlFQbkduLWU3ME1xU01XMmpYZHFVYmY?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-01T12:55:57Z",
-      "likes": 26
+      "publishedAt": "2026-12-01T18:42:55Z",
+      "likes": 53
     }
   ]
 }

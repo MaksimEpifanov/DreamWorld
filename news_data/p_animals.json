@@ -1,20 +1,9 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-01T16:02:42.783966Z",
+  "updatedAt": "2026-12-01T22:41:54.232256Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
-    {
-      "id": "p_animals_news_1937838879",
-      "title": "Ученые выяснили, когда началась дружба собак и людей - Московская правда",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Московская правда.",
-      "emoji": "🐾",
-      "sourceName": "Московская правда",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnc0pvZXgwWVV4Yjd6UVJIU2hOb0ozQlROV0ZJM2poVDdydHRzWjk4eW5OMWc1enFjenB1S3ROaVEtUVBKd3JkdGFZQW5OV2s?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-01T16:02:25Z",
-      "likes": 84
-    },
     {
       "id": "p_animals_news_1346088440",
       "title": "Более 2,5 тыс. животных из городских приютов Москвы обрели дом с начала года - Агентство городских…",
@@ -23,41 +12,52 @@
       "sourceName": "Агентство городских новостей «Москва»",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KbHI2WTVNdjFldFZJcVkzMkh4UDFtMnd4aEd5QmVadHlIUm5mQTAxRm5xcVFnNDZLTlMxR3FNRk9QbEJ3LTZiMXdQY0FxUnRIUTlFdw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-01T15:45:31Z",
+      "publishedAt": "2026-12-01T21:45:31Z",
       "likes": 44
     },
     {
-      "id": "p_animals_news_1076315474",
-      "title": "Пожар в приюте в Гостомеле: кадры с места трагедии - Novyny.LIVE",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Novyny.LIVE.",
+      "id": "p_animals_news_398270240",
+      "title": "Без ночных ветклиник и мест в приютах: как Кривой Рог заботится о животных - Первый Криворожский",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Первый Криворожский.",
       "emoji": "🐾",
-      "sourceName": "Novyny.LIVE",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYUdfYTJPanVpRmNwYlZCbDlyWWh0dWkwN0h6R3ZUUTYxaU1mTG13d3FVLWRuTWt5ZDROWVpWYnEzUTdhNXNqVXh5a0hNMk4tZkZPWUNMNUtwSlVhWUE2dElUZzA3ODE1VTZaQ21MeTRjeDRUbUtaT2diaVRPUTVmREROQnY5NHNJZmEyUWN6b2d2MDh5YXfSAZsBQVVfeXFMT0gxS3hTUmR6UzV2UWtKeFphbl9nYk5kUm9RVlNpNU9DUVIxdERBYXZrTHZqcW5rd2x0U0x2bzdaQm5XSVphQVVDODNLU0RxZ0VQOEpGZHJsanJ3ZWNTQkVrRlNJQXpUQlR3OHo2NThMMVp0SU9vajVoZXo5SDBFWWg1NUZSRHhpeDl1czVhRUU5VFR5akJ1RUdiRjQ?oc=5",
+      "sourceName": "Первый Криворожский",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84WnR3WXJnRlNiNEUtM3pmNFZ0UmU3aGxxckM1Mk5ZdDNPZXR6Ry10Yk9FQm1zRW5FaFZpS1F0YWxNU0RhaEZ3QlBDTndFXzJkNExYY1prTFTSAVhBVV95cUxPOFp0d1lyZ0ZTYjRFLTN6ZjRWdFJlN2hscXJDNTJOWXQzT2V0ekctdGJPRUJtc0VuRWhWaUtRdGFsTVNEYWhGd0JQQ053RV8yZDRMWGNaa0xU?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-01T15:40:26Z",
-      "likes": 92
+      "publishedAt": "2026-12-01T20:02:00Z",
+      "likes": 11
     },
     {
-      "id": "p_animals_news_2466871159",
-      "title": "Предприятие Rēzeknes gaļas kombināts поможет погасить долги приюта для животных Ķepu-ķepā - Gorod.l…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Gorod.lv: Новости Даугавпилса.",
+      "id": "p_animals_news_1186291837",
+      "title": "Брянские спасатели спасли добермана Лорда из семиметрового колодца - Брянская Губерния",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Брянская Губерния.",
       "emoji": "🐾",
-      "sourceName": "Gorod.lv: Новости Даугавпилса",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdURtd3d2dzV4Qm1vMnJlZFFmUlo3Rmp5cjVGRHRLVHlBd2lpdktnQmt3OFdPN1JhM1hjVnF2WjBNbFphdEJGN21RazdGVDFrVmg1MHA1VW1CYWU1S3ZHbXk5Rk1pLU9XeGExM1NPWDZiUkFoNkZhQVVDSS1tWnRwOUp0c0hBYUwtazM4UUJXWmg2NjlDRFZCREYxZ0lpMXp0Qk9YWWV4QUhqNVE3QlNfUTQ4T0hHX1Baa2RJVFFxd2xQZw?oc=5",
+      "sourceName": "Брянская Губерния",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE43eTZpUDhDb1lZX2RpTzlKbExfbFMyU1poalU1czJZLTFDeUtHcGNkLTc0QjVtV1MxSndSemRYZUJRVmhOWDM3ckI4blljSlE?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-01T15:40:00Z",
-      "likes": 45
+      "publishedAt": "2026-12-01T19:00:20Z",
+      "likes": 8
     },
     {
-      "id": "p_animals_news_3287274542",
-      "title": "На пожаре в зооприюте на Ямале погибли животные - Вслух.ru",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Вслух.ru.",
+      "id": "p_animals_news_454259323",
+      "title": "«Черная дыра с лапками»: Бранте жестко высказалась о проблемах приюта Ķepu-ķepā - Press.lv",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Press.lv.",
       "emoji": "🐾",
-      "sourceName": "Вслух.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU09Rc1IzajRXdmdwQWtpMVZZMG1qTVd0VXZRRGpIdzVVN05lQmFwNmpKbFE0Y3BhXzQtMk5adVBBdmNienJyWjB6VEtleXZiT2QtY0VIYUZKdWpral9lcUtfT2NQeWJaRVpNNmo5c2VIYUgzY3phSnduUzNkVVE0cVlvQ3Ywb0g4WTlvTnd1Qm1Odm1OY3Z5N0NXWjkwUWFG?oc=5",
+      "sourceName": "Press.lv",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNczF0NmVZVGlYYUdoa0M2MkhNWmZVdmRkQ0hoTlRBWFVLNURjVFFZMkh1VGxFcW5ZZW5wakJuWFRqTVVaSXBTdGd0LV9lR3JwZXF0QWpkblFRVER6TWZBSGlJcHlocmhtUS02LXhqZC04UGN1VzlkclgxMFFiUGt3NjlfRHl4Nm9TOFJtMjUzOTBFWEpGX1FvRW5IQWRfUEhkd2VF?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-01T15:24:39Z",
-      "likes": 46
+      "publishedAt": "2026-12-01T18:13:05Z",
+      "likes": 73
+    },
+    {
+      "id": "p_animals_news_1372987362",
+      "title": "В сгоревшем доме в Шахтах погибли 15 собак и три кошки вместе с хозяйкой - Privet-Rostov.ru",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Privet-Rostov.ru.",
+      "emoji": "🐾",
+      "sourceName": "Privet-Rostov.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaTRDQ3oydFFLTWlHTVhxLUdIbEJhb2VMOUc3bllBU3YyODNVWUdjM1BMeWo4emFKcUZaWFRxRHAwcTY3X1JqTzF5WVhRZ0JjNUdlbDM1bFZ6YXVldHp1cHdyZzB3MmRzcHh1MlFxOU1SQzBWSUF5ZnotTmFoRDFuaEc1M2Rnd3JDR3pOOUhONUNIMklLejRzMVdFb0ZaQTA0bjhVVDI3Nm85UFJpbDZKX1QxX2JSem55MEwxUG1xbw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-01T16:10:25Z",
+      "likes": 44
     }
   ]
 }

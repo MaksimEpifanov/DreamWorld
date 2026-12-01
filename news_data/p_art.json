@@ -1,9 +1,31 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-01T16:02:42.783966Z",
+  "updatedAt": "2026-12-01T22:41:54.232256Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_art_news_1157661098",
+      "title": "«Ветер в трусах», Мистер Суши и чек в 1,5 млн: в Ульяновске открыли выставку 18+ - 73online.ru",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: 73online.ru.",
+      "emoji": "🎨",
+      "sourceName": "73online.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVkxLS2ZHZmlaX3pKc0ZQSXZQYldDWW1hT3FOQWx5NVdIVkRiakhQaFJwem0yMXJsM0V5RlNJdTJYTzA3bmdLVmtDVUxqckREaFkxRFozSmJPNlpuRnIwMHhKVUhjRmxLeG43UzZSZ29sLU9xSEZubmo5QlVsWlNHcXRtQzJtMmRFeWwtaUJHdUJCaFlUamdEU3Q5cjVfdmEta0RucHdIS3XSAasBQVVfeXFMTlpHQ2NJNkJuLWFmdlhPNzViSEVOMDlpU2plSDNRWVJuN3lxbU1WV3BhRHpYZWJGMG9ZVVJWY0c1X2x1WVEyNmprR25XamhPMVR0U2E0ODNVX1VZRGs0dFhsVnp2SlR1MHFzWGFnUkFpOTg2TXI3Mk1pS0J6VTFZNWlpZ2pjOE9BbFZ1aDFERDdmWEtVX1BJanVISjFOS0ZFaXBaVlFmY2wtWjZB?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-01T18:20:00Z",
+      "likes": 43
+    },
+    {
+      "id": "p_art_news_1707829374",
+      "title": "В \"Горках Ленинских\" откроется выставка современного искусства \"Мечта\" - MSK News",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: MSK News.",
+      "emoji": "🎨",
+      "sourceName": "MSK News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSzk4ZlROUkJ1Z1FYWEVqR05ZMGlqNHBUTDdIZVBEWlB4SlhsS0EtUTZkcEVfcHdFYWh4MWVPUWFoM0Q3WHB3bG1DeHhuTG1JLW9kWHRoZ1MwSktjM0tzNFo1UXo0Q2UyLTBTNU1LWWtQcFZ4WmFHQ1BDNlhFRFpncVN0RmR6UXk2a3E2cTNPUFQzazdGUVp2d0dzZHlBV3NPVVhTM2RwYw?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-01T16:43:46Z",
+      "likes": 54
+    },
     {
       "id": "p_art_news_2149008530",
       "title": "«Слон в посудной лавке?»: во Владимире открылся новый выставочный проект, который связал современное искусство и белока…",
@@ -12,7 +34,7 @@
       "sourceName": "6 канал — Владимир",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPU3RUUEpObUpoRGUza0ZtRTJrX2k3Q3lMQlZSSXFrU3puYURCRmM4RWhZdExTNlhnQk1LTjc3WGRUZ295eGVCN2p6Z3VEcGRlRDI4QjZ3RngxcWFRLS1BdlMxa1ZMZ010Y0QxR1cwaFd1LWVnMENNVDdoWnJHYncyMjhUeWhYODVwY2NnSkJ6enVISGpJUmdVektjU3kxNnN5c2NZYi1zLW5HaDB5WDJHWWR1R01DRGNfeExoT21iM21VUnpaTGpTT1VCazZTc2pGSGV6RUdhZDhwNUFUdFMtZw?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-01T16:03:23Z",
+      "publishedAt": "2026-12-01T16:03:35Z",
       "likes": 29
     },
     {
@@ -36,28 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-01T12:46:35Z",
       "likes": 62
-    },
-    {
-      "id": "p_art_news_1377717417",
-      "title": "В галерее «БИЗON» откроется выставка живописца и книжного графика Рашида Доминова «Декабрь во Флоре…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: БИЗНЕС Online — Новости Казани.",
-      "emoji": "🎨",
-      "sourceName": "БИЗНЕС Online — Новости Казани",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83MXg2SE1aSW9KOGxVejRyd0xUYjRhN2QtOWZkMnp5ZlB6Y1hxM3ltUV9kdWNnVjBCTTJGZlc5VGZGZDZya2JCbExRVTdKNUF6QW9N0gFTQVVfeXFMTzcxeDZITVpJb0o4bFV6NHJ3TFRiNGE3ZC05ZmQyenlmUHpjWHEzeW1RX2R1Y2dWMEJNMkZmVzlUZkZkNnJrYkJsTFFVN0o1QXpBb00?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-01T12:32:31Z",
-      "likes": 75
-    },
-    {
-      "id": "p_art_news_2312507049",
-      "title": "В музее Новотроицка открылась выставка орской художницы Евгении Толочко — «Счастье создаю руками» -…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Ntsk.ru.",
-      "emoji": "🎨",
-      "sourceName": "Ntsk.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBSVnVRT2tNT2hrWl92T0tVZW00akJHdU9ieFhoSXBUNktKRzBCTW1lckJrQnRrOXlOdEt2Y18xYw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-01T10:12:11Z",
-      "likes": 57
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-01T16:02:42.783966Z",
+  "updatedAt": "2026-12-01T22:41:54.232256Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -14,6 +14,17 @@
       "tag": "Книги",
       "publishedAt": "2026-12-01T13:15:31Z",
       "likes": 19
+    },
+    {
+      "id": "p_selfdev_news_2021006579",
+      "title": "Anthropic поставил на паузу обучение новой модели Claude из-за риска бесконтрольного саморазвития И…",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: журнал Infocity.",
+      "emoji": "🚀",
+      "sourceName": "журнал Infocity",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMkNmeWcwQTNGSzBmSEhvRHdsSWxoYXVXdnFmR09URU13RnBOM25VZnI5U2ZoLV85TUlwSExwN1doWkNaOVBMVjZzTG5yWGE4QkI5aDRtOE0zMkVqdVB5ZUJ3ZTlPY1lpdll6bkEzbEY0bS1aR0k4VmIwUzhBYzlYZUVoMWtHMk5abjJ4N0RqME8zblFaanZUSnVCbTdja0lWYmdySk0ya2gxSmhfWS1wNXc1YUNZdDhIZkNyRmc5a2hQdENycjJmaEFUS1k?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-01T12:39:41Z",
+      "likes": 40
     },
     {
       "id": "p_selfdev_news_2818061228",
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-01T06:56:00Z",
       "likes": 61
-    },
-    {
-      "id": "p_selfdev_news_2548623519",
-      "title": "Andrey Ştoqrin: «Лидерство — не давление, а наоборот, наша мотивация» - Sportnews.az",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Sportnews.az.",
-      "emoji": "🚀",
-      "sourceName": "Sportnews.az",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVFpKNHpyNS1QRzZfT1EtZ1NBMFo0REdmZmRZSXg4cmk1Q1VVcFNUNUMxaWdNWGRVLUZ4NmU4a0dRcGFDSGgzZHQwSTJjYXk0b21zbWhDRjdqXzNUX1RKLXdJb0tNSGJydWxnS3F2azBzd29EU1ZGMGZZcUVIYWE1SEw4RF82QXVvMG1PQzgyZkxhMjVzMFB2V1lPaFI?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-11-30T18:09:49Z",
-      "likes": 3
     }
   ]
 }

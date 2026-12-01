@@ -1,41 +1,30 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-01T16:02:42.783966Z",
+  "updatedAt": "2026-12-01T22:41:54.232256Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_travel_news_2599852096",
-      "title": "За въезд в Европу придется платить?: какие изменения ждут туристов в 2027 году - ТСН",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: ТСН.",
+      "id": "p_travel_news_3628626431",
+      "title": "В рамках фестиваля фруктов 2026 года город Бакнинь организует бесплатные экскурсии. - Vietnam.vn",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
       "emoji": "✈️",
-      "sourceName": "ТСН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN1g2YlhyMnA1TUdhU3otS0VnQ1k1UDBaLUc4alNqWF90TUIxVFl1bjRqWjNQWlJ1NmRpM0NSQzUyODYyWWhGamktWHhxMmdqMFdCLTA0NzRzZzY4UGlZU0F0X1oxRUJ6a2ZRcm9aNHpUQmczclpxdlp1VnpVMWE3YUVOd25DODcxcGZXSUVjNlJDZ2V2emJwVmdELWRJMFVCajNiRGlQNnBkMkNMYjh4dFhyQdIBuAFBVV95cUxQV2JpcnZIdEdLVEo2MHc5a1RDWUlOYmZJeHVmWnZIUGFyUXItcmtaczEtTkpnX0MwRVo4akc3ZlM2MGtfWURWMGYzMFY2RVdqUmo2OVU0U1pWb2ZtTnB6M2FmWWtzWkFROUpPSGw2bmNWd2tpUktjdEpCVW52Sk5ENXFHaWQ2SThPZFQwanBtR2JaUmZvdTVkTjlWdy04T3pxREpyQVhCcEJDT25PMFJVd2JUOTdkb3ZI?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2J1Y0lIcEFYMVZLeUxzM2g2eGEyc2hfcUJFZHh2UGZuX0s0LVA3cU82eVRmQWR6MUVDT1Z4bk9qa21FUXlFWlRtV0gxcGZLM3dlRi0wcW9qc1M5TnNEVVNmRDVLOFZKWHp6bHZlX3ljNXVHLVY5OThLdWpaWmZiQnhJRTlxSVlrR1J2MWpaN3ZsZThPbnlOWjNtblpFdw?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-01T13:27:15Z",
-      "likes": 5
+      "publishedAt": "2026-12-01T18:44:50Z",
+      "likes": 21
     },
     {
-      "id": "p_travel_news_906551771",
-      "title": "Промышленный туризм в Брестской области: куда можно попасть на экскурсию - NPR.BY",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: NPR.BY.",
+      "id": "p_travel_news_2701907138",
+      "title": "Бали, Киото и Албанская Ривьера попали в Fodor's No List: почему туристам советуют искать альтернат…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Мінфін.",
       "emoji": "✈️",
-      "sourceName": "NPR.BY",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEUzVSdWUzc0IxcmItUnJTdjZLRGRvUVBOT0VBTVZrLU83SkZyQm1hZ2FRTFZ2eDZRUEtBREZzWVE0bGxVWVdZZGhUOUdjdnh0OHlRMlo4Z3pOOEE?oc=5",
+      "sourceName": "Мінфін",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BNDdzNkRjMTl5NU5IWVJ3VUFTRXBSaVJOaWhpbFRFZkI5UUFkQjNYaGNONjUtcTEzS21pc0dxSktUOElhYTg0M25KSVBvTXhNbkl4MkpNeGN4UzjSAVtBVV95cUxPQTQ3czZEYzE5eTVOSFlSd1VBU0VwUmlSTmloaWxURWZCOVFBZEIzWGhjTjY1LXExM0ttaXNHcUpLVDhJYWE4NDNuSklQb014TW5JeDJKTXhjeFM4?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-01T12:38:48Z",
-      "likes": 39
-    },
-    {
-      "id": "p_travel_news_3034177741",
-      "title": "Биюк-Исар, Верблюд и Ай-Петри: крымское отделение РГО собирает молодёжь на заповедную экскурсию - Т…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Туристический портал Республики Крым.",
-      "emoji": "✈️",
-      "sourceName": "Туристический портал Республики Крым",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YZl9sQ0p3MXlTUVE3OGZIdDgta19jaHNXd0J5eTlWR3hOWllfRnpjdW95SGYzNHVkMmdDWHBBUWlyUXVNZHdoMVVmME9CcmxqeXVmNlR1OUQ1bjBsWU5uY2lTM0U?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-01T12:20:00Z",
-      "likes": 49
+      "publishedAt": "2026-12-01T13:58:00Z",
+      "likes": 44
     },
     {
       "id": "p_travel_news_4006407099",
@@ -49,15 +38,26 @@
       "likes": 29
     },
     {
-      "id": "p_travel_news_298965676",
-      "title": "В период проведения Фестиваля фруктов 2026 года в Бакнине предлагается 93 бесплатных экскурсии. - V…",
+      "id": "p_travel_news_3422561922",
+      "title": "Дананг: Открытие авиамаршрута до Бангкока – еще один аэропорт для приема иностранных туристов. - Vi…",
       "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
       "emoji": "✈️",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdFFlSVFabUVDNXJ1WVBkVWN6Uks0dkVLcXVoSmtqQkRCQ2N3d2tBeDQwTUMzdWszOVh2S3JtdEdhYkhvendISkFlTUF5Y0NnWnFpdjBGeDZqRDU0SU9YV2xVTkY3UXFUU2o5c3ZaNVM0VllldEo4Tmh0a3lvNFJPQUFIZXZpQQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTDJoSmJRWEhEMlNIVXVaQm8zSzdiYjhKcVYzZTlORFdJd1FJclB3aGJMdGQxeFBTZUpnY1ZISE9jMkgwNGtEUDNzVTNUdzlOdGtrbmF2VEZTZXJMMXd3LTE2aFRsWHBYRFBuUzFMTjlINUNfd1p4WEhzcjhfZk1kRDlZNHBjWFZmUDJIREJB?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-01T11:55:11Z",
-      "likes": 21
+      "publishedAt": "2026-12-01T10:54:08Z",
+      "likes": 5
+    },
+    {
+      "id": "p_travel_news_2434543513",
+      "title": "Ханой предлагает запустить пилотные экскурсии для транзитных пассажиров из других стран. - Vietnam.…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
+      "emoji": "✈️",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd24tUWZ4Z2locnEtRXNNLUc4WjZzUHNaM1JJT2owYmdnQWxtQ2lBMHpnczBGN1lQcGczQUtlTWduRGF4R2tEcjA5cHBvQkxIMk51Y3A3SjJzbkdkOFpXUlI0ZFBESVI3Yld2a3hodHFITVpZZUZsOFg5eDM0c0I2UkUtd1J0c19GRDM4?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-01T09:38:51Z",
+      "likes": 19
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-01T16:02:42.783966Z",
+  "updatedAt": "2026-12-01T22:41:54.232256Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cinema_news_2861774243",
-      "title": "Вышел первый трейлер \"Вольтрона\" с Генри Кавиллом (видео) - УНИАН",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: УНИАН.",
+      "id": "p_cinema_news_1669555025",
+      "title": "Гарри Поттер возвращается: когда ждать премьеры нового сериала - BES.media",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: BES.media.",
       "emoji": "🎬",
-      "sourceName": "УНИАН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd3M1ZzluamYwTjFqUkRCWGhzdThiTk0yQ0RKWGtRSUdtQkhqYmhhbWVfQ01KbEZYREk2eDF2NWVsalpCSmc2N1BuRkJUa3Q3ZzZCVE1RT0hpU3Ayc1g1QkZydWFhVnBHZXprMWc4MDA0RkJDaGNkcjhmdEpGd1RHSFF4ZkxtV1BXLW5BejR2U3F2eF82OUJhMENjTXN5S0R1Vm9FLVl4dEZLelNYUEtTRUozeG9LOWVmaU5VS1pwdVI4aGRmZzJJ0gHMAUFVX3lxTE1nVjlqM3c3ZHJZdkVPanNCcVFEMmQtVFF4ZmtZbWpDQW9hTjNUdl8tSUdnaGZtUklWcUJicDZEZmhvSWR1emFtcWVGM1p0bzBOQlZoNlBudEgzZmZ5YXJvUnUyVGNuclhBczczU3F3LXJtbTRDR05LS0tFbGVIdDh0U0tNVnFtTG5ZVml1eFpJVVN4TDBtdlh2RDBmaVRwOWVnWC0yTVF0ZmlSdWgtUXJicFFrZG9ualNLdkQyOUlZNXVPQ2hiMWNXRWx1Yg?oc=5",
+      "sourceName": "BES.media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTU52Z0JSb3hQSmtEbUZ5ZUY2M3RlX2lZbzVyS2xkd20xckF5TmdnX1laMlNmcE9QdEtnaklqaFRmcXh0NXAyV2dGVDdxRTJ3TWRNajY1Z2I3M2x4YmlYV01CREZvYmdPODJySkVoNXY2eUhBeVhIMXYwZ1o3aG1YeVBsR3BOQVpDUjVXNmU0SdIBjwFBVV95cUxNTU52Z0JSb3hQSmtEbUZ5ZUY2M3RlX2lZbzVyS2xkd20xckF5TmdnX1laMlNmcE9QdEtnaklqaFRmcXh0NXAyV2dGVDdxRTJ3TWRNajY1Z2I3M2x4YmlYV01CREZvYmdPODJySkVoNXY2eUhBeVhIMXYwZ1o3aG1YeVBsR3BOQVpDUjVXNmU0SQ?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-01T15:58:57Z",
+      "publishedAt": "2026-12-01T20:00:00Z",
       "likes": 84
     },
     {
-      "id": "p_cinema_news_870255388",
-      "title": "HBO раскрыл точную дату выхода сериала «Гарри Поттер» - CyberMeta",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: CyberMeta.",
+      "id": "p_cinema_news_952400672",
+      "title": "HBO объявил дату и время премьеры нового сериала о Гарри Поттере в Украине - Українські Національні…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Українські Національні Новини (УНН).",
       "emoji": "🎬",
-      "sourceName": "CyberMeta",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ0ZNZmh0anhsZUVVNTB1c1N6aEVkSTI5eVA3LW1rUVUwU21tSkNCSVdHc0R3dGs1NTdseFVqb0lDZHlhcVJYcDdfWENlVXl5ZWdCMGlhd19feU5MdmxKZWEtbVVVZUkzUUZFMGIzUFlnbklQWWlrQ2ZHVEg0dC1JQTB4Y19MekZ0MkZLZFZlb0k2YTFkSllTQg?oc=5",
+      "sourceName": "Українські Національні Новини (УНН)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSzk3QzBVWWJEM0dCM1BSdGdYczVpamFEMTFES0dILUt2M2ticm9YVW1JTHJuaXRJS3prNWhHU1kyaW9qTk9oaXFQOEVsdG5jX2hyUG9yalc3OHV5UGlKSzZFWmxkY08zVXczbEd3cXlKNVRIYkJtT1Z2R1VmaFF5MkZScFhPcURXZXpsd1cyOXgxTWdObVVrRndYWXBFUdIBnAFBVV95cUxORnJFYnNvNWNhaUlpQ3VpeXdaaVFlaE5ySUo4UWpBSXBjdkNqMmNfdUQ2ME10QmJMLUtqbGdzV3ZlUmhVQmpTNFUwTlNaYWpWTzZFb0pvYU5mdGE2a0ZhNFNkNDV6UXAzN0FfUVFIdnhma1RCZk9IQl9tcUljVkRzRG9xVEw4enR1NkNLTHBsOElrcXpXUWRaM296VWQ?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-01T15:45:38Z",
-      "likes": 58
+      "publishedAt": "2026-12-01T19:30:13Z",
+      "likes": 56
     },
     {
-      "id": "p_cinema_news_3253606278",
-      "title": "HBO раскрыли расписание премьеры сериала «Гарри Поттер» - Esports.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Esports.ru.",
+      "id": "p_cinema_news_1743055440",
+      "title": "HBO раскрыла дату премьеры сериала о Гарри Поттере: стриминговое событие десятилетия - MY.UA",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: MY.UA.",
       "emoji": "🎬",
-      "sourceName": "Esports.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb1p0MnZHRGEwRDhfTkpoX00xMzE1Q0swWjdXejUxRjhfX1FZR1pVM05reUtlTHRESDJ3T2dTN2VqWnNNSTdlb3JzZDVGTXRQRVNhR0hiUmFpaHdCQVJCUkwyeVc0WGlZc0c0dHdSUlBDaVV5SHNVeFAxTzF4UnF4QURUcnh4a2FiVzR4dExOVVBmdTh3eUE?oc=5",
+      "sourceName": "MY.UA",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOE5pbG1hTWh3MktRTVp3alFuWmRJX1RPRXJZd2dFSEJhaE4tMENSVWtSN0JaV3I3LUF5TUZlT0o3Z1JEc3kzYk53N1g2Qzl3WlpOQUhadkZvUGZ0U1N2d01ycG1lZ1FxcHBxZjZkVlY4UFd4S2Z5WUE5WkRvemlIYVVaSXl3X1IxTmpZbGgyeFVYeEY1WEZ3clo2a2Q0YkdLdWUzdWREMm5La0J6dVZQSWE3R29fZHMzU0wtTHd1c9IBxAFBVV95cUxPRlpRcTNBVEZ2ZmphOUY2dkc1Y1F3N0FnelR4Wk1wbzk0dEFURHdHWGhGZU1kaFREWG1ZbVJqMXpGd0ZRbWxjb2JhZWtVV3FsTWl5QVRiRUFLRmpaeV85VlFmdXFhcUdlWVhGbXRvYTR2c0FpR3diNU5oaTNaeEZyUUxRZndYdUljc3VpOS1BSXhfeTZCVGhlaklpUEo1bnZMa2M4eTJLbV9iZjJOZDFPd0F2QWMyT0FheE9iYWNBbVgzZWZN?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-01T15:37:48Z",
-      "likes": 22
+      "publishedAt": "2026-12-01T18:37:54Z",
+      "likes": 90
     },
     {
-      "id": "p_cinema_news_1472718280",
-      "title": "Сериал «Гарри Поттер» стартует с двух эпизодов 25 декабря 2026 года - VGTimes",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: VGTimes.",
+      "id": "p_cinema_news_2517899501",
+      "title": "HBO раскрыл график выхода сериала \"Гарри Поттер\": когда и где смотреть в Украине - РБК-Україна",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: РБК-Україна.",
       "emoji": "🎬",
-      "sourceName": "VGTimes",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVnhJYzE5dEdDcnpKX0NzdVlSeWVTRndFbDNYb0FmNkhvR1hRV0JzX3djT0pZSFl5ZEFMX0R6cjJGRVBLQkNmTTlqT2dGY0hYZDVMZVJyZzByVThaSjJ6bjJaRlhqS0hQZTU0SFJYcXJzcnFzZWptQnoxMUp5ckZ3Qy1xRzk1d2lfVEFBZFlwaGJTNFZIeEtMUGpMdElURmg2UUZTUFVyb0VMOU1Hd1BuYkl0c3B1MmJGYkE?oc=5",
+      "sourceName": "РБК-Україна",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa2s5dFcxRzJWMzFtSzEtaTgtVGhzWTFyYm9mRnFyaDRfSmd6LTRad256eHFkR1Bqdnc2ZDBkNDl0QU1xUXQ5c1BLZ1ljNFlUZU9tMzNqNFlhNkZQdy1GY2dGSHM5UWp6ZWl1S3FEcXNpbUFFbUViU00ybUNvcDdOSG1pYVZFc0YtS3FnTjJWbzFFWDlBTzhybU130gGfAUFVX3lxTE0xa1d2LU9GUHk3STN1cm00YlpfVHg5SFkyU0NWVS11ZHZLS3o5RzZRN2pWaWZFVHBJUWRBV2sxUjR0S0F4dkVOREtIY253UDlBSl9lOE43Ynp2eDk5dktsSzZ5cFA1aEtnTTgxWmZYTlJ1Ui1vRnp0OUFRc1ZuRlRLYXllcXhMYnF5LUx3QldTNWpxQ1BqOHdIWUh6czVDaw?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-01T15:32:11Z",
-      "likes": 12
+      "publishedAt": "2026-12-01T18:22:40Z",
+      "likes": 64
     },
     {
-      "id": "p_cinema_news_2424404198",
-      "title": "Apple TV объявил дату выхода 2-го сезона сатирической комедии \"Киностудия\": вышел тизер (видео) - У…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: УНИАН.",
+      "id": "p_cinema_news_2310335096",
+      "title": "Второй сезон сериала \"Киностудия\" получил дату премьеры - KinoNews.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: KinoNews.ru.",
       "emoji": "🎬",
-      "sourceName": "УНИАН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZDR5cGJLY01Lc2xCVjJiQkNGVEtHTFBMZWJfbmJRWkpKTXJ4ckJIcGl2VHBxdDkxdHJ3NVA4aTdZV0NvTkVydGp0NmpHZFZpRkdYNnhKa3NrbkdSbEZOekQ1MjdkT0pGSGRyTFlVTGtQZUUzVjZ2QUVTWjJNUm5LOTN0N05vZDdYTWtLeDZXWExGcDZ6YWJWLXZuZUhyV1ZIRmFITUJlRWdXNXJxQThpYXhUS1dhUFRpOHfSAb8BQVVfeXFMT2Z6VDN0UkhFOGpXdmpWZE10X1dfUDhHbkJmTmdURnVSWHFFNXZXY1dOQmNHZ3puUjhPU1NOUDFZVDZVblF0c3o0QlVweUZvRHRwWEFxMk1Xejh4OTNqeDNPNXp4NFoxdHZHQU14YWhzNlItNDVmM0szQVJYTDNQVVJYbWV0cm94dTBYczlwb2tyN1RvejlUZGp1RzFiU3pQYkpLVDU5eThqSFJia0V3UWliQWtLOU16eGtVMW1LRkE?oc=5",
+      "sourceName": "KinoNews.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXdHlVU3ljT0VVYzdyRWFUYmN5VlJ1Uk92cmJuOW1oVUNFQXIyRG5iUDZUdFUxekNFSjAtWUd3SWxCbGtTSnVzZUVSLWFTcDhNV1HSAVJBVV95cUxQV3R5VVN5Y09FVWM3ckVhVGJjeVZSdVJPdnJibjltaFVDRUFyMkRuYlA2VHRVMXpDRUowLVlHd0lsQmxrU0p1c2VFUi1hU3A4TVdR?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-01T15:09:00Z",
-      "likes": 88
+      "publishedAt": "2026-12-01T16:56:43Z",
+      "likes": 28
     }
   ]
 }
