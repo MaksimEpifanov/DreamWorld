@@ -1,9 +1,42 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-01T09:23:18.993202Z",
-  "source": "google-rss+bing-rss",
+  "updatedAt": "2026-12-01T16:02:42.783966Z",
+  "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_selfdev_news_2562647955",
+      "title": "Адам Арутюнов заменяет цели ежедневным планированием - news.lavx.hu",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: news.lavx.hu.",
+      "emoji": "🚀",
+      "sourceName": "news.lavx.hu",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUTdIckoxOHk3SEFaY09sZER0RkJlTnhNaVNORENIbUVoNXAzdjlZUkQ2QS1XRXN5eXlYcVpFbXYzc3lBbXpKT3NyZ3plaGtmQU9aTXBBR0dHWU1EeS01aXBWbnc5aUhjZXVDeVpiRVNZTm1TOVdUNno4RHN1SG9naUFVNWYwLVVuTEpmU3NiOWpMUQ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-01T13:15:31Z",
+      "likes": 19
+    },
+    {
+      "id": "p_selfdev_news_2818061228",
+      "title": "Пограничная служба провинции Лайчау: повышение качества политического образования и идеологической мотивации. - Vietnam…",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Vietnam.vn.",
+      "emoji": "🚀",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTXFWR25RaGN6WXJxQXdqdlZCN1M3V3ZZV1d3UWRodS1sb1piRThoNnJmWnQ2bEFHR25TMFNvSV91Zmd5TTkyWXg5aUthUHd5NzRtYVJYeVBmUmdmSVg0UWhHdVJQeEtySm13MVFBWHktNkdBSlZQMTNXWlo4Q2ptRV8zM21nLW10cDlqZ2ZlMHJVY1RXc1pMa005eFdYRUczb0Nmckh6a2cxNFo2S2xwbTc5a1dRUQ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-01T11:43:03Z",
+      "likes": 33
+    },
+    {
+      "id": "p_selfdev_news_2263867233",
+      "title": "Обесценивание в соцсетях и отказы в аренде жилья подрывают мотивацию военных защищать страну – мнен…",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Інтерфакс-Україна.",
+      "emoji": "🚀",
+      "sourceName": "Інтерфакс-Україна",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5SUpudExBRzNKYTVXX3lmaWJPY20xZ1ZCNGFtSFZaWEJYTklManRicUlmVnFvdlk1WmxvWDR6Z0g1anduam1kaEFUSk45TFJWQ2Z2bWxLVWhDbjZLYmttVldsd3lpcGvSAWdBVV95cUxQOUlKbnRMQUczSmE1V195ZmliT2NtMWdWQjRhbUhWWlhCWE5JTGp0YnFJZlZxb3ZZNVpsb1g0emdINWp3bmptZGhBVEpOOUxSVkNmdm1sS1VoQ242S2JrbVZXbHd5aXBr?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-01T11:07:11Z",
+      "likes": 11
+    },
     {
       "id": "p_selfdev_news_3507711180",
       "title": "Лауреат премии «Женщина года — 2023» Нина Митракова — о своем пути к профессиональному успеху - Нов…",
@@ -25,39 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-11-30T18:09:49Z",
       "likes": 3
-    },
-    {
-      "id": "p_selfdev_news_2288468143",
-      "title": "Саморазвитие: Почему оно важнее, чем когда-либо⁠⁠",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: pikabu.",
-      "emoji": "🚀",
-      "sourceName": "pikabu",
-      "sourceUrl": "https://pikabu.ru/story/samorazvitie_pochemu_ono_vazhnee_chem_kogdalibo_12302659",
-      "tag": "Книги",
-      "publishedAt": "2025-01-26T22:51:00Z",
-      "likes": 85
-    },
-    {
-      "id": "p_selfdev_news_2561145541",
-      "title": "Саморазвитие не работает",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: habr.",
-      "emoji": "🚀",
-      "sourceName": "habr",
-      "sourceUrl": "https://habr.com/ru/articles/868722/",
-      "tag": "Книги",
-      "publishedAt": "2024-12-22T03:37:00Z",
-      "likes": 46
-    },
-    {
-      "id": "p_selfdev_news_4197845330",
-      "title": "Саморазвитие: пять способов инвестировать в себя",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Учительская Газета.",
-      "emoji": "🚀",
-      "sourceName": "Учительская Газета",
-      "sourceUrl": "https://ug.ru/samorazvitie-pyat-sposobov-investirovat-v-sebya/",
-      "tag": "Книги",
-      "publishedAt": "2023-11-26T07:32:00Z",
-      "likes": 84
     }
   ]
 }

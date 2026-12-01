@@ -1,63 +1,63 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-01T09:23:18.993202Z",
+  "updatedAt": "2026-12-01T16:02:42.783966Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_finance_news_2615994584",
-      "title": "Собянин подписал закон о бюджете Москвы на 2027–2029 годы - Ведомости",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Ведомости.",
+      "id": "p_finance_news_2501544380",
+      "title": "Экономисты и чиновники оценили потенциал роста экономики России без наращивания инвестиций - ruwest…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: ruwest.ru.",
       "emoji": "💰",
-      "sourceName": "Ведомости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZWtkaURSWnh5V3FkLWpRdElWRlhualFqbFI1MFRjQnpjQnpWWG1vS2I2OFdCM0FPTDMwaE8wOTZDVk5IUjZaN0QzS3FONDA0TDZjZ0xsdWVlNEpuVkdGSDlmRXdnOWVHdkp5dU40YkpvRWdVcVpBZmJmUGlVbDM1U093?oc=5",
+      "sourceName": "ruwest.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1PdWs4NnVnMTFCdTFCLWYyWjNPREcyS0IxaEg5NjhaMVFEQmRTNVMzWEJoZFZlV2w0SzlqMHpCRnpvUTVE?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-01T08:56:05Z",
-      "likes": 60
+      "publishedAt": "2026-12-01T15:34:14Z",
+      "likes": 90
     },
     {
-      "id": "p_finance_news_3089407976",
-      "title": "«Финансовый десант» высадился на северо-западе Башкирии - Янаульские зори",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Янаульские зори.",
+      "id": "p_finance_news_182586368",
+      "title": "Кто профинансирует рост экономики — итоги форума ВТБ «Россия зовет!» - Эксперт",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Эксперт.",
       "emoji": "💰",
-      "sourceName": "Янаульские зори",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaFJCazdWRkt4QmdST0k2NHZOZXloSnB1NzBnQUFFT2lqYi1UaUZNY2NWeS1wbU15dEdZbks4TjROaWcwSXZBM0J2Z3ZrN0YtSzhZMmFTV3dwSk5jVDFBTWxZWVUxZGNlZFpLSmtiaDdSZFpYekhmQ0VEVTZVT185dVNmZ1F2YmxtcHVWY2w3NXVCNThWeXZnS0JvclpyRVFhWWRQWTJvNDlORWFDTnc?oc=5",
+      "sourceName": "Эксперт",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoODhEZFczUHJ6ZEp4a1RYRzF6Z00yVUI1aTl4Rm5NdUpjSUNMeV9CRjdKdzNYWDAySlJQaFRWV1pVS1lOczQ3M0hEOU9oS2lGVDlLVkNnM1BTQnptTnBlRF9IQjY1U3AybEhEMndweUo3UQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-01T08:54:39Z",
-      "likes": 21
+      "publishedAt": "2026-12-01T15:33:00Z",
+      "likes": 55
     },
     {
-      "id": "p_finance_news_4214491044",
-      "title": "«С 314 миллиардов до 1,5 триллиона»: как олимпиада в Сочи стала самым дорогим уроком экономики для…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Smart-Lab.",
+      "id": "p_finance_news_2984357182",
+      "title": "Экономисты и чиновники оценили резервы роста российской экономики без увеличения инвестиций - Newsr…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Newsroom24.",
       "emoji": "💰",
-      "sourceName": "Smart-Lab",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1FVkZDOWo2ajFhWDI4Vk9sYWpqMURPdmhZQ1lVUmRNZHBuQlR3NWlhT3E5S0pJWURCT2U4cGd4ck9iSDN6QmF0RE50bnB1dw?oc=5",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55SEE2ZkpHWUZFOGkyVkFDck8xbkRIbDVxaDRpN2E4a3Bzc21zYWhvV2Z1ekVJX1RwVmtmNGZJbnFKWHpwR1p5V25lTlVRcDBya1Zrd2Y3T093WmF6dEZn?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-01T08:42:22Z",
-      "likes": 7
+      "publishedAt": "2026-12-01T15:08:02Z",
+      "likes": 13
     },
     {
-      "id": "p_finance_news_4268524908",
-      "title": "Изменение условий займа «Бюджет» (ООО МКК «Бюджетру») - Банки.ру",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Банки.ру.",
+      "id": "p_finance_news_2255369514",
+      "title": "Фондовый рынок, криптовалюты и новый инвестцикл: заявления Путина на форуме \"Россия зовёт!\" - dp.ru",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: dp.ru.",
       "emoji": "💰",
-      "sourceName": "Банки.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5laFdOT2dFa21rbXZCNEFYUkVhRzdzVjM0VEROOURCVHNNdF9qM0NzaUVPWnZsWXdGNUNncG1lWHlZcmJJc2o2aE1zOFpacWV6V1d6T1Jn?oc=5",
+      "sourceName": "dp.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BRXF6c0w5MDBGbVd2dzduWWNUMkdVQm42S1ZrNEp1d2YyYnBELUlZVFgwaElUeUNNazRZUVZEeExOVVFRNWV1MzB0QlNNZHlIcUE0OGtjOHBmRGtZYkVIeFNhZ3RrcnY2c3VsStIBd0FVX3lxTE53aldCN1VCT3JCOUpzOXZqRG1kbXVUcFl0elI1VDFWZzFackdxVjFDdm9GbUUyVjVRS3RlbmtLUVNQNXQwRkJycmZYSVRVb2lkc2ZJLTJNT3dxZ2ZPNk5YMHRjWTFzbUxQdWdRdW1LU2dWMnMyWENr?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-01T05:34:30Z",
-      "likes": 78
+      "publishedAt": "2026-12-01T14:48:13Z",
+      "likes": 38
     },
     {
-      "id": "p_finance_news_3331741791",
-      "title": "За 9 месяцев инвестиции в экономику России сократились на 8,5 из-за кредитов, роста НДС и утильсбор…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Капитал страны.",
+      "id": "p_finance_news_3387967768",
+      "title": "Минфин считает, что инвесторы не оценили работу правительства над федеральным бюджетом - Frank Media",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Frank Media.",
       "emoji": "💰",
-      "sourceName": "Капитал страны",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNd0tRMHhMZy1pa3d1eTlkS2lNbVNoMGRyUC1sWThXbUU1OGlIM194SkNjS1dPUzZMUnExeFBfT01hWTVUN1daZmpuT2lSeUVma0hzSEtVNkFFZmhoRldseVNCYWlJelBOMjRweUV3QTJCbWg0WUVWUjYwQ21iYjZEQXFlOS1rUWJZSTdQV05kVDhkY3d5WmQ1REZpRWNnMFBFR1pQY0ozaw?oc=5",
+      "sourceName": "Frank Media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9VNXdvVDNYNjlVbjdSSWJoYlNrdFRGUEJXTUdPaDUtUGJDSUNXRlM0Ui1Xc25vSlRUWEFvSW1lRDh5Zw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-01T04:35:00Z",
-      "likes": 63
+      "publishedAt": "2026-12-01T12:45:29Z",
+      "likes": 56
     }
   ]
 }

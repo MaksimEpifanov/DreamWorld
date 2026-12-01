@@ -1,6 +1,6 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-01T09:23:18.993202Z",
+  "updatedAt": "2026-12-01T16:02:42.783966Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -12,8 +12,30 @@
       "sourceName": "ОНТ",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYjkxaEhwcHdzTzZWUzUtbGEwTWdEZXdYaVNaOVVwOHlIN2ZNQzZRdUFTU3Z5bmRMYUMxc3dqZTJkSHJMN0Fob01YbWRWSVU4YXo5d2RPRmhjUjAwZ3h3UGJ0V1ZYc0d2a2FMWmcyODdFZm45MGp6WTg5eG8wZGt1Vkt3ZklXUThZSjFRcVhsRUUwX1lXMlVaVlFCeTdlSG1rUE5WSklDa2lUR0tnSGtYT3JaeTZuSENxWTlnUGRmWjdJbk1VdGZ6dmhrVTB5bVhWb05vb2hRcw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-01T08:59:17Z",
+      "publishedAt": "2026-12-01T14:14:18Z",
       "likes": 59
+    },
+    {
+      "id": "p_volunteering_news_4114779087",
+      "title": "200 тысяч жителей региона объединило добровольческое движение - Бердск-Онлайн",
+      "summary": "Помощь людям, приютам и природе. Источник: Бердск-Онлайн.",
+      "emoji": "🤝",
+      "sourceName": "Бердск-Онлайн",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWTFVYTF0X1hoTS0wRnpFbVpBYmphTGlQaEROeTZ6YjdMRGs5TldhWGMtVjhSNk1WOTZEbWJsLWNXUVduYUdrTXNCTHRIcTQxbmdJODZudy1VdDhSUXdPempIMGwwYnJNMTl5VTBCaFZiQ1Jabk9XdWpXVVZlUl9xUDMyZk1wUUotUFdTNnBjX2hNa3NSdGE0OTNDY3hrN2UtTmlPSWdIV1pKRXdHdFBieQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-01T11:37:31Z",
+      "likes": 68
+    },
+    {
+      "id": "p_volunteering_news_1597591266",
+      "title": "\"Новые люди\" открыли эстафету добрых дел и предложили льготы для волонтеров - prospect.com.ru",
+      "summary": "Помощь людям, приютам и природе. Источник: prospect.com.ru.",
+      "emoji": "🤝",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRmtZNVpoLU1wWUw5ejhIVWo4RjJsTms1NDhxSV80VVdSczVqcmJQYnkwZjFtd3hBeC10ZGlWV2VTWHREQldMSkh5akM5TGkzYlRTT2xJVzFkWnlRWDg5Q0FSc0h1ZXR1dEtuNGl5cUxpNXhScHFQR0llTHZXa041SVo1alZGWWFTQXdOcndZTWpERV8tS2xpc1NLX3I1Y0VJVWFNX0JMY0wwa3owREIyT05xazdrQlU?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-01T10:52:47Z",
+      "likes": 72
     },
     {
       "id": "p_volunteering_news_2051953620",
@@ -27,17 +49,6 @@
       "likes": 27
     },
     {
-      "id": "p_volunteering_news_2293163559",
-      "title": "«Новые люди» открыли эстафету добрых дел и предложили льготы для волонтеров - prospect.com.ru",
-      "summary": "Помощь людям, приютам и природе. Источник: prospect.com.ru.",
-      "emoji": "🤝",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ3dQekdjZFdhQUtaMTRrRnBiQmRtdWM4ejE0WXV4aExOSGZKOGl3MkRGclZVV3ZUR1MyUllhUzl3Um1mLU82alppLWszd25OdDloVVgzb0xlVEQtOVZfQTh0cU91NWx5cU5WN1hZb0FwUUhVbkFDX2NQX0MwMXBmeTg4ZHRGV1NMajFJT296SGNiZGxqSWhfWmVSRWdwODNNWkJZVXZrdUtrT1RLLVFETXlXWjlEWk0?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-30T17:41:43Z",
-      "likes": 3
-    },
-    {
       "id": "p_volunteering_news_2640551880",
       "title": "Богородицкие школьники стали участниками проекта «Добрые лапы» - Богородицкие вести",
       "summary": "Помощь людям, приютам и природе. Источник: Богородицкие вести.",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-11-30T17:02:35Z",
       "likes": 73
-    },
-    {
-      "id": "p_volunteering_news_4294677605",
-      "title": "«Новые помогают»: волонтеры посетят детские дома, приюты и пожилых людей - Дзен",
-      "summary": "Помощь людям, приютам и природе. Источник: Дзен.",
-      "emoji": "🤝",
-      "sourceName": "Дзен",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zYW5fei1hZWRKbnBfTWFQa0dDa01fZ2xBTDNOeGlRbHVSMEtUUk80bUpMRU1GZlZHVVN5aHJDYWh4RWNhUFliN2k0WWNqNEhCQ0hrdnNMR252UndGWmpjTlZB?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-30T16:14:33Z",
-      "likes": 20
     }
   ]
 }

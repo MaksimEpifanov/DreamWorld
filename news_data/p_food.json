@@ -1,63 +1,63 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-01T09:23:18.993202Z",
+  "updatedAt": "2026-12-01T16:02:42.783966Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_food_news_4049348210",
-      "title": "Оливье и «Шуба» отдыхают — готовлю салат «Красная жемчужина» за 5 минут до Нового года: сёмга, яйца…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Про Город Киров.",
+      "id": "p_food_news_2969585939",
+      "title": "Названы три главных блюда новогоднего стола 2027: а что будет на вашем? (Опрос) - PNZ.RU",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: PNZ.RU.",
       "emoji": "🍜",
-      "sourceName": "Про Город Киров",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1NSGFHZE1Md3htR0M1Y0lsTi1tZlB3QzRfQ1BBck1XeVFnMEZEaDNuaTJXS25rMDRZQVF6NGdnbTF0eklJbENIRQ?oc=5",
+      "sourceName": "PNZ.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON1Z3M0RSbkpsQm1WY1ZiTHFOeXR0V0p4eEVlOTlyMTFhTEN0UjJueDE0MHNGQlc0MF8zNmhFVmppRkQ2VnZoOG4xVnUtOEo3SGM2S2pTaUNQUnEwcTRlaEZ2Y1o3dk9DM1p2Y0FZTU9Mc2U0Q2xVZ3lhYndOeVJrdldJZFRVOTNyZzBTdDNrM0F6YUxpVmF4NndYbmFaSk5ZN2c?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-01T09:04:04Z",
-      "likes": 75
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "likes": 59
     },
     {
-      "id": "p_food_news_4007816871",
-      "title": "«Вкус Якутии»: гастрономическое путешествие в ресторане «РекаОзероЛес» — Якутия.Инфо - Якутия.Инфо",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Якутия.Инфо.",
+      "id": "p_food_news_1558012929",
+      "title": "Любимые блюда на Новый год: 5 рецептов по мотивам историй спортсменов - Спорт Mail",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Спорт Mail.",
       "emoji": "🍜",
-      "sourceName": "Якутия.Инфо",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR2dQR3VGRWVvWTF5MVNaenAxbTVUTTJGM0M4aXd5VnRMQ0Q2c0tuZ0hZVGJTOHhjYTNhcHlCZG5hajJqRFdjWFRQZF9la1pnN1N5WXR4MEZoUFRJaUJnTWFacEVhTUl1NjdQaHFlMUFsaVk5N0FYbGxPbDY0eXZuVGZ6SDFYSlRLOU11NmNkcDdUZXAtMks1VjRsNmVOOWI0OXpv?oc=5",
+      "sourceName": "Спорт Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ULVZYNWJaSl9LRENkZWJNVkhHWlFKaEJ2dDZYR2hBSUFaT0RFSFFJSFRsOGJMRUwtajl6UDFJTGdxZXVtQ0lRR0JnMnRSUFQwenpHWXRfc1A?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-01T09:04:00Z",
-      "likes": 33
+      "publishedAt": "2026-12-01T14:48:44Z",
+      "likes": 21
     },
     {
-      "id": "p_food_news_990337299",
-      "title": "Голода нет: как заменить майонез в оливье и селедке под шубой для пользы и вкуса - Новости Хабаровс…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Новости Хабаровска.",
+      "id": "p_food_news_3125009925",
+      "title": "Разнообразим стол: пять полезных и вкусных блюд для Рождественского поста - novostivolgograda.ru",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: novostivolgograda.ru.",
       "emoji": "🍜",
-      "sourceName": "Новости Хабаровска",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQdm1IblZyU0JWQU9QZ1J5ejRFY2dqRmVCSFZ5VXhUUGMxR1pRZTRLV25yTEJ1UmV1dkZNM05hQzVWVWtzNEdFVkVwWlpPWTZtdmtrdnctc2VyYVl5?oc=5",
+      "sourceName": "novostivolgograda.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeDZGZ3FyWGFhdFlKaWRkemtlMEhibjZGMmt3ZGxQVndOT0pPN2ZnNXlyMDQ1eVAyRjRwMEd1NUZRYmVvSUJ2UVlVRnBGczVKYlpvRmtYazVKdEljNnRqMjhFcmp0UmRGdmNvVXc2YWhLMDRST0Z5MTZ2Z1l2dnZUbHV4Zi1PejRhN25VTmE0ekcwYzRoMFVyMllvcmdCTm5ZY2JfV1FnZmstWFZySGdpRXdpSHBtYmloMERSUVBIOWR2QlhwQ2Zz?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-01T07:02:51Z",
-      "likes": 92
+      "publishedAt": "2026-12-01T14:46:24Z",
+      "likes": 29
     },
     {
-      "id": "p_food_news_4191825648",
-      "title": "Еда из «Гарри Поттера»: что из любимых продуктов волшебников можно найти во ВкусВилле - ВкусВилл",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: ВкусВилл.",
+      "id": "p_food_news_890975603",
+      "title": "Вирусные макароны с сыром: блогерша поделилась рецептом, который стал хитом в сети - ФОКУС",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: ФОКУС.",
       "emoji": "🍜",
-      "sourceName": "ВкусВилл",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbGhCMWJwcmFOY3NrRmhZUm9CaTNKSldKS0dDSGxTTUhLUXhZS2k4RGs4eE5Ba2liR0szbXNtaThDUlJ5Y3FodHlpZ3RIREJhbEswNzNtUDlvc1ZKMjFvX0dMS3Bka2xWWXRYbzNvekpfb3hxa29YYUJ4Qng0TVBKYWdGVWVWVXJUSjNMM3JYUUlUb2JmUXhiSzVXLTBuX2hvXzRsSkxJQ245WEFZUXRKMzBhYkw3V0NsS29IYXhaNnVJQUxB?oc=5",
+      "sourceName": "ФОКУС",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcVdsUlFqUUVMc0V0ZExuclRXbUVibzJVeXVzMS1sRnIwMlVJTUFVZTBqZ2c5THVvcDluNUZwZXB4ekx5RVdYcjB1d2d4b2QwaXktUXBGX2JkZjg1QTRPN1RPTVVUejdqam05NzZPYnpDVllVNFd1RVY4OFlYUDBzbkJqLVpBVVHSAYwBQVVfeXFMTVRORUNEVHUtU1hXazc3ZjhtZmZRbm1NU3hFTG9WYjF1d3dNbEZFbmJZWi16MlVOYWotMEZwS3FvWWdVdlZzTGJmMjVrUG1nQzFfZWczZU1jZ3BwWkRfdFRRdjhyVEVoS19QVXJDTEhUSTQxaHpHeXpUZHFDeHhBVzNkY3JfSEtDTlAzaTM?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-01T07:00:00Z",
-      "likes": 37
+      "publishedAt": "2026-12-01T14:17:50Z",
+      "likes": 69
     },
     {
-      "id": "p_food_news_1790336658",
-      "title": "Как Россия веками присваивала украинский борщ и почему эта кулинарная аннексия потерпела крах - 24…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: 24 Канал.",
+      "id": "p_food_news_994440867",
+      "title": "Лапша Куанг, наряду с тремя другими фирменными блюдами Дананга, вошла в список 100 лучших блюд Вьет…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Vietnam.vn.",
       "emoji": "🍜",
-      "sourceName": "24 Канал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZXBKRi1VVnJjeHhKeEFPWUtjWnFoQWpKM0VrT1ZZYUFrcEliSXlpQVV5NmsweFBOOHFEUFd0dVNPNXRrSUdHRktmbWNCbjJnUi1qVFhYRGJjQ240a1VON3pUWjRDZWU3U2VqTG5UU0lta1NQeHAxS0tud0ZGSmVzUmktSUFLQmt1UUFDd01MU1lWb1EwQWtDU0hjUi1UQdIBngFBVV95cUxOZXBKRi1VVnJjeHhKeEFPWUtjWnFoQWpKM0VrT1ZZYUFrcEliSXlpQVV5NmsweFBOOHFEUFd0dVNPNXRrSUdHRktmbWNCbjJnUi1qVFhYRGJjQ240a1VON3pUWjRDZWU3U2VqTG5UU0lta1NQeHAxS0tud0ZGSmVzUmktSUFLQmt1UUFDd01MU1lWb1EwQWtDU0hjUi1UQQ?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZmdUaFUzZ1kyYk16NzZjYWhUdmljX2VtMFVQalNIQVcta251ZnFuc09JUzZWVDRhcy1xZTBWRnJRMk5CRDVxNmdTdHpaQVpTTmRSR2t1WHJyRFZpZXdpcEUwM2Q2aWJjeWNzc3FjcndBRlhnZzNoeGVxRGxiT1BCX3ZMTTZfUzJqUWJfTkFvc1NNcUlzcXNCTmVnNlU?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-01T04:50:00Z",
-      "likes": 4
+      "publishedAt": "2026-12-01T14:16:27Z",
+      "likes": 77
     }
   ]
 }

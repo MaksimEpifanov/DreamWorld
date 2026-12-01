@@ -1,63 +1,63 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-01T09:23:18.993202Z",
+  "updatedAt": "2026-12-01T16:02:42.783966Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_2067722087",
-      "title": "В Баку состоялась презентация книги «Военно-стратегический анализ войны в Карабахе: 2020–2023» - ФО…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: 1News.az.",
+      "id": "p_reading_news_1176773497",
+      "title": "Книги с видом на Кремль. «Пашков Фест: Предзимье» - Год Литературы",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Год Литературы.",
       "emoji": "📖",
-      "sourceName": "1News.az",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZWdfalppS2JWWk1lLW9UVGhmMjRKcGtEY0hqYmlkaF9EY2JmQWdHdkhmWjZrN0lyMzJwOTFkUVQzN3pQU19oTUUzOWt5WGZ3WS03cFdnRkM1VjE5NXFMQmV6M0lWUkJEMExwc0VoQWhZbG5pclhDaVo3YXd2ZjV5TmhjMk1CUU5BMkRJTjVpT2J5azZQVzFBT1BEcWtWZy1IbUpvZHctSlk2b1FCLURIUTE2RncybXdsNjJrX3dRTUR6dWFRaDZ2TVF6TzdXVXlMOUxwM2E1dw?oc=5",
+      "sourceName": "Год Литературы",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb3BXMjk4UXd5MHA4UkVWVE9FV3B6ZVhnNnBTU2sxdU1fVjlta0xCN00zOGhyQm12M0JtOE0wVU14RFJZMWpTZ25vRVZvMDZXd1VDMWV4V3FidnBtXzU5Z0hCZ1hSRUZ0UHdlMUttV0ZaMEpHaXMzTHlRZF9NbjNPeFBiRXZ4WnF4Q3A1ck1tMC10ZnQyVU43NzgyRXBmQW53Ry1UbVZpTnZYSGhramhxR09TYkdsV1h3U1NsZEdnQQ?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-01T07:14:00Z",
-      "likes": 36
+      "publishedAt": "2026-12-01T13:52:10Z",
+      "likes": 26
     },
     {
-      "id": "p_reading_news_1756225783",
-      "title": "Новый филиал библиотеки имени Н.А. Некрасова откроется возле станции метро «Рижская» - mos.ru",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: mos.ru.",
+      "id": "p_reading_news_304716925",
+      "title": "500 новых книг для библиотеки Абовяна: Idram присоединился к инициативе Newmag по дарению книг» в п…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Armenpress.",
       "emoji": "📖",
-      "sourceName": "mos.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ScTktUEotY2NGb19ocGhRdFVtSWlFSXplVnpuU1B5YXBqQXR5QnBOR2w4Y0pHV1VPbHJYRGFOdW5RNGYtUTFkblo1bUxqWGd6?oc=5",
+      "sourceName": "Armenpress",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WazM1YTJnYUxQVHVtTFFPQ0lqNzRGbnlINTh0WnRiOURLOVRVUTJ2Z1Z3bVI4NThSTkh2MXdRVGdFMkl4Qy03TDIyR0tJRVZZUWVYVF9zVdIBV0FVX3lxTE5WazM1YTJnYUxQVHVtTFFPQ0lqNzRGbnlINTh0WnRiOURLOVRVUTJ2Z1Z3bVI4NThSTkh2MXdRVGdFMkl4Qy03TDIyR0tJRVZZUWVYVF9zVQ?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-01T07:02:03Z",
-      "likes": 39
+      "publishedAt": "2026-12-01T13:26:00Z",
+      "likes": 46
     },
     {
-      "id": "p_reading_news_1170264476",
-      "title": "Декабрьский выпуск каталога «Библиогид рекомендует» – 2026 - Российская государственная детская библиотека",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Российская государственная детская библиотека.",
+      "id": "p_reading_news_2610152083",
+      "title": "Рождественские книги и экранизации привлекают читателей. - Vietnam.vn",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
       "emoji": "📖",
-      "sourceName": "Российская государственная детская библиотека",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOHpIUVRtVUlobXpRMjBqQXM1YWlja0dlaXdxbTNFaUNwajBaYkZLWFdtSWhkVnhOYzE4YnJ6SS1GMTlNVmo4SGc4NEtzcU5JbEU1dF9oamxKb040LXJvY1FTM3VIbEtITUQwTUpDYkNsS0xjZ3NzZzVScXBnSS1iZVJfX3pWZlBKeTdSQ0gxd3JFYUtFbFVwWHB2VjBPZkJ6ZnEtRGczak14aWx6SkFnMVNKcDkxb1hRRk9KeGswMXhycHZBazU2Zko0b29QOGx0OWlSdHFoZm5DXzhM?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeE84TkJCM3R3ZnNZYTBLdW9ya0xrMjZLTmZXbWJfa2ZjeEJ6dVJEd2Ywb0I4Sk5NcHR1UW9QS051RlZtNzNRUTQwSl9jcjFaME00YWVzbHJlM0hlOWZZQmNPRnRJSGpUMFZ0ZzRiVVQwUGFXbGEzY29MbHFIRWVkTEZXRHM3azdsOWc?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-01T06:56:55Z",
+      "publishedAt": "2026-12-01T13:16:35Z",
       "likes": 25
     },
     {
-      "id": "p_reading_news_1955026123",
-      "title": "Пекинская городская библиотека открывает новые возможности для читателей - Жэньминь жибао",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Жэньминь жибао.",
+      "id": "p_reading_news_2983129776",
+      "title": "Проект «Читающая нация»: глава региона встретился с книголюбами - GOV.KZ",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: GOV.KZ.",
       "emoji": "📖",
-      "sourceName": "Жэньминь жибао",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzOTczaE5tX0JEbnBjTnlYdWJqUF81bFNBUmRFa2p1b3FTSGd0QnVwZ19UdGhfWGJWYkV6S2FfYzJBaDgzeURxREJuZlhpLXVjSWRNcEJ2cERYcWZTSGg4UnpyZFFTVjlnejd6M2IxTEI?oc=5",
+      "sourceName": "GOV.KZ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EUGt1WDF5Qmw3TldJLVFoSWpEVm83V0NRZXhHdHl5bWpsY25mZzJIcHJUUldtV1FncmZoY09tVkVaSVJEdTJZdVc2aTR4dU9zUkcyNnJGZDI4dW1YWmNMbF9JX2Y0U0QyUDhNUG1DYWZqUQ?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-01T06:44:00Z",
-      "likes": 8
+      "publishedAt": "2026-12-01T13:00:15Z",
+      "likes": 67
     },
     {
-      "id": "p_reading_news_3142186762",
-      "title": "Дональд Кнут приостановил обработку новых сообщений об ошибках в своих книгах из‑за наплыва AI‑отчё…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Хабр.",
+      "id": "p_reading_news_2182685789",
+      "title": "В ТУРКЕСТАНЕ ЧИТАТЕЛЯМ ПРЕДСТАВИЛИ НОВЫЕ ОБЩЕСТВЕННО ЗНАЧИМЫЕ КНИГИ - GOV.KZ",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: GOV.KZ.",
       "emoji": "📖",
-      "sourceName": "Хабр",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE52aWtOSTdwcnlDakxmSjVsbUkwQm1RLUMzTUY4V1kwT21WWUJrQjRNUGoxY3dJZGlPdlJya2FHVm9KOHZ6VkhYTHFDSEswd9IBWEFVX3lxTE83NkluYWdZcS1kVFdqd0N4NjYxMm9mMHJZUHZTYXQ2c3dGcEFfRDJsQXFaWVRwbDlEdXB2SnpJbHRLSkRYbXpwU0d2bTlHSmFueWU4Um9meXY?oc=5",
+      "sourceName": "GOV.KZ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xaEppcEJsNE9lZERkRTRUbndoSnFYMm4wWW9XeWR4UWY3MXRHcUtFU2hoRm9zQTZEY3R0SjNBZXh5MXJiQmVHVjBKV0I0alRlb3pzUTBwZDl0QXNqMnkwR292eEdMa1VOQ3JSVE1ORFJ2ZlZv?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-01T06:23:08Z",
-      "likes": 67
+      "publishedAt": "2026-12-01T12:56:14Z",
+      "likes": 34
     }
   ]
 }

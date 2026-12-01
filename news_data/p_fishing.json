@@ -1,18 +1,18 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-01T09:23:18.993202Z",
-  "source": "google-rss",
+  "updatedAt": "2026-12-01T16:02:42.783966Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
     {
       "id": "p_fishing_news_4030237497",
-      "title": "Минсельхоз утвердил новые ограничения на вылов горбуши и креветки на Сахалине - www.sakhalin.kp.med…",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: www.sakhalin.kp.media.",
+      "title": "Минсельхоз утвердил новые ограничения на вылов горбуши и креветки на Сахалине - КП-Сахалин",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: КП-Сахалин.",
       "emoji": "🎣",
-      "sourceName": "www.sakhalin.kp.media",
+      "sourceName": "КП-Сахалин",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lWWY1Yk96UHFBZHpqZlN0eG4zT3ZiTWN3RURXU0FrSm00bjhleGNJc0pZZFozZ0xoYUNrMm5oRWVKUGdJcUJhUU5mREpDeERBTUluRHN0bk8zTGswTlJF?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-01T09:22:48Z",
+      "publishedAt": "2026-12-01T09:28:57Z",
       "likes": 57
     },
     {
@@ -49,15 +49,15 @@
       "likes": 15
     },
     {
-      "id": "p_fishing_news_1776395243",
-      "title": "Изменились правила для участников аукционов на право промышленного рыболовства - LIGA360",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: LIGA360.",
+      "id": "p_fishing_news_1754987638",
+      "title": "Лунный календарь рыбака на декабрь 2026: когда рыба будет клевать лучше всего",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: РИА URA.RU.",
       "emoji": "🎣",
-      "sourceName": "LIGA360",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM1l0ZVJlVWVvWDBNYmVtVE9mX1JMWU1xblZxYUJ6VnFQR3ZBY3Rtb1lVMVg1MzYyOUVySUF3Z2JHSFBjSVBkZUJKcU00ZU4yZ3p2Ulg0dU9mcndzS0MwQWRFdnRwV0NZbjZXUXlFdF82UGFzWl9JTW5QNDZYMWxic1hha19kMFgtWmdfZ2MxRk9nal9tZEl4cnVzZ2FiM2pVYlgtNFJNSHBYQzZkZmlQS21ubTQ3eXhFcjdsWkl5dw?oc=5",
+      "sourceName": "РИА URA.RU",
+      "sourceUrl": "https://ura.news/articles/1053146621",
       "tag": "Природа",
-      "publishedAt": "2026-11-30T15:08:08Z",
-      "likes": 48
+      "publishedAt": "2026-11-23T08:55:00Z",
+      "likes": 72
     }
   ]
 }

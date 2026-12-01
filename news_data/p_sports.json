@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-01T09:23:18.993202Z",
+  "updatedAt": "2026-12-01T16:02:42.783966Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_3876270289",
-      "title": "КХЛ определила лучших игроков ноября - https://www.championat.ru/",
+      "id": "p_sports_news_1635134392",
+      "title": "Тренер «Вашингтона» Карбери пропустит матч с «Ванкувером» из‑за болезни - Матч ТВ",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
+      "emoji": "⚽",
+      "sourceName": "Матч ТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQjZuRzFTNGZIS0ZndjQ2Z2lMYThFUmRJSW9LZlQ2RkFWTDFFNmltYUFGdW1WeFRKbWE1ZHNQR1N4alB6U05VakNQWVFTYWxjTHg5eFRTZktzRkthcUxXeC13V2g3TlMwZ1dsaC1kOWlMbXF2Q2ZwOUh4RmZObmNHemhEeXFtV2xiV3RrM2ZuYU5VZ1N6RzNDMExyUXRDelpkUGdHaUVZVGUyOGI0UVFKLUpTSGh3dVU?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-01T15:55:32Z",
+      "likes": 21
+    },
+    {
+      "id": "p_sports_news_1038716767",
+      "title": "«Вашингтон» Овечкина остался без главного тренера перед матчем НХЛ - Sports.kz",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sports.kz.",
+      "emoji": "⚽",
+      "sourceName": "Sports.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTndxWldHeHd3Tk16YjhZaXBudjFPX2FsNG9SRXk5Q09xckpCMlcwd1lkS0RlMXBsRTAxTThNY3c1WUVkX1Z3M3VpUndZYzZ6aG1GYm5TN2V6UGVKMmo5Zi1vbVJqWnpfcjN6d0JQblQtUElGQ1p5WTRUWUtDWEZtVWNfRlZKcG5vZzZxaUdqOUZ5VWlhQ09PU1ZJMA?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-01T15:45:04Z",
+      "likes": 80
+    },
+    {
+      "id": "p_sports_news_2014217875",
+      "title": "«Был пьян и ехал безрассудно». Убийца хоккеиста Годро сядет на 20 лет? А грозило под 100! - https:/…",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
       "emoji": "⚽",
       "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2dtamRxX3pfek9UMUNPdGJiVXprUmY0bzNXUnRXbThxUWlzR0toSjdoQ2lqUDBuUXVoQlZlT0x0Z2hjUU5TY3ZPNGVWVHNKMWpEY1Qwdjd3RngtRnNnbnZaUndwLWpwbGRENVc0ZW9aMWJadTZubXJJdVNISzM0Vzl4cDY4QUZ5Rmt4eVdyRG9RVlJMVVE?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdVNDVi1DQlVvaTJ2UkNpRUF6eUl3SDNRcEdITklHWUtHNzdoZE5EdHQ3MkJ0WnQydk9wbVo5eG14eXoxOXRJMjh6TkVZbTVtdjVVa004cmtpeFg0ZDY3N0hFbXdPWHNWS1dBUTlJbE53U0lxZ3FGclM0d2pkRzNZc242N2wwQlVweng5dmRxZ3BxRGcyVWVoYUphZWd1MlBFTkZSUXVjZXY3OXNJczZNVHBMQ0VES05NLTNCVmstNjRGNTJBVFBGOGF2UzhtWXQ1OEVRdkROeF9feWZNaFFDMnNR?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-01T09:20:04Z",
-      "likes": 4
+      "publishedAt": "2026-12-01T15:15:05Z",
+      "likes": 69
     },
     {
-      "id": "p_sports_news_970893466",
-      "title": "Журналист The Hockey News не верит, что Бориков закрепится в \"Юте\" после двух удачных матчей в НХЛ…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport5.by.",
-      "emoji": "⚽",
-      "sourceName": "Sport5.by",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNkpYVEUtdW9POVNaVUttRl9HMEdGSmhaMVBWTVpZZlBEUWpLelgwQ3d3MXFpTHh1eGhlRmlVMDQtZkNIMmIyV0FyV2ppQWRwWXlPQkhaWktZbUdHTzlmYjZrRTQ0djFZQTJnTHZBR0RjdGZpWW9jXy1NVmM1MDNhT3hkWDJOOXNPMkkwZHNsazN3SlBFVlhwMVFCaVVaMENVSUIzT1FqM09HRHhmem9lY0xUS2p5MkxwbXRieWVjYWplZWs?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-01T09:17:51Z",
-      "likes": 71
-    },
-    {
-      "id": "p_sports_news_908620097",
-      "title": "КХЛ назвала лучших игроков ноября - Рейтинг Букмекеров",
+      "id": "p_sports_news_2487703741",
+      "title": "Александр Овечкин не забил ни одного из 69 последних голов «Вашингтона»: шайбу капитана против «Ван…",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
       "emoji": "⚽",
       "sourceName": "Рейтинг Букмекеров",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAwcWRFYUQ5SnlwX1JaaGNRU0Utcnc1N005dWVXazhlbEFkemNNN2R1SWFEWFdkUDE4cFBYNXRXNnZVRDFfcDF6TUFwNzBtbnZrMGxhWWJ3Y2FPdFNhdzlibWtiZUlJMFpfTkdYR0VJN2pMOEI1cmVfWTZmeVY?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTnk2c1VBZVgxbnJIY2tWdUZtb3FCejBQUWlCSlBUeVJkalV2bF9WcjVaQVkzc0wzUXhRNjJ3NmdQeU1UbVZwdmhHRXUwT3hPckhoS2IzeWoxMWl0NE8xWUpsNlF5RmRzSmlKSnc0VTYtaWphdnRtdzY2dDZRX3VJSDZGUjlRQ0piUm5UcmF5VDNtUDcwUFBVNU8tbWpiWTlCckhYdW15UGlMOFBaV0xwdDRVM1d2NWs?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-01T09:16:53Z",
-      "likes": 72
+      "publishedAt": "2026-12-01T15:15:00Z",
+      "likes": 32
     },
     {
-      "id": "p_sports_news_1553595753",
-      "title": "статьи: Время берет свое: почему последний сезон Александра Овечкина в НХЛ складывается так тяжело…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: NHL.RU - территория НХЛ.",
+      "id": "p_sports_news_744464439",
+      "title": "Фетисов и Каменский поддержали Овечкина после 19 матчей без голов - airpress.kz",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: airpress.kz.",
       "emoji": "⚽",
-      "sourceName": "NHL.RU - территория НХЛ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00cXpJTG5DWjFyS1JGUFRXcmtJZmxKQTFBYWZNX2Joc2otM3poamlqTkhpMEFuS2tVVHdNRUdSZzZ5RXhjcjZ2WEVNR3BJSWlt?oc=5",
+      "sourceName": "airpress.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kTlhFT3ZHZGFEa3hldENyRElpMFBJRnVQbUk5bXpTbjZxbzhBNHV5TVpNRlBicnY1LXBVSkUtbm96djBndTdsNC1peWd5V2VyRTVIWld2ZUR2ZGFoYm9XV2M1SURvcGxqNnh4cWdsdllpTzAz?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-01T09:15:43Z",
-      "likes": 23
-    },
-    {
-      "id": "p_sports_news_1025792586",
-      "title": "НХЛ, расписание и результаты 2 декабря: «Вашингтон» — «Ванкувер», «Анахайм» — «Миннесота». Все матч…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
-      "emoji": "⚽",
-      "sourceName": "sport-express.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbVFXZlRQRUNQa1JGaFpZVzdHOGFuRXMtNXJNbF9zblJaTTNIZUloRmZ0cVZBZXVGckdrekVmYncxbVY4b0FaS29ObXRPTlFhVFF6UUROMkF4Q2RNMEpJTGxFNHpwRWpMbzhrQ2dHdFBrUzJ6NXMza25iUzF3d0dXUVpGeFZBZk5UVFNSTTkwdDMzV0RPbUxPcmR0QXkwVGRDN1BiSDdKMXV3bHhlUXlZbTUwMWUxNXpTUlM5MEpETTZ2QTZFdVA5RGdPaVo0Uk5sbTlaNTRnUm1hLUJMbjMwT3NoUTRsaW5pM0hQNnZBdzVIMXozdHpDWTN5QQ?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-01T09:15:01Z",
-      "likes": 10
+      "publishedAt": "2026-12-01T14:56:48Z",
+      "likes": 86
     }
   ]
 }

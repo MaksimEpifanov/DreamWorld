@@ -1,9 +1,42 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-01T09:23:18.993202Z",
-  "source": "google-rss",
+  "updatedAt": "2026-12-01T16:02:42.783966Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_nature_news_3273704788",
+      "title": "В Кандалакшском заповеднике появятся звери из бетона и дерева - Severpost.ru",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Severpost.ru.",
+      "emoji": "🌲",
+      "sourceName": "Severpost.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBudmdnRWlOM3Jhdk9DZlhqMWFKclllV25Fbkd5a1FCRHNzSmI2U3dNdXI3VW9XbWZMdEFjTk5fSVd3emJLYk9fNA?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-01T12:50:52Z",
+      "likes": 67
+    },
+    {
+      "id": "p_nature_news_2708648192",
+      "title": "Олени, гигантские птицы и грызуны. 10 животных, которых хотели возрождать в Башкирии - Пруфы",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Пруфы.",
+      "emoji": "🌲",
+      "sourceName": "Пруфы",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOME85dmp6a2h6TzhieHJMLS1JLTUyWVlRbFVURW1DNEYwNDlOSW94UzlYNHZ4SDJ6QkFjVUtlc1UtVVhhZmRBay1kaXl5eU5pVnFtTUFScnpNZDhCUHhVZFR6cEQ0aFRHTVlmc25UOERPNFZTb1dWRnB1aDFIbmlYZG1JQXctYU50M3JGU0FweUEwYVB4azg2dEt0NUYtNGNXckNQMVliVGg1V3l4RzA2TnNXWkdNSDE4aFJtbW5nWUZoZjhQakpCUmpkY9IBywFBVV95cUxOME85dmp6a2h6TzhieHJMLS1JLTUyWVlRbFVURW1DNEYwNDlOSW94UzlYNHZ4SDJ6QkFjVUtlc1UtVVhhZmRBay1kaXl5eU5pVnFtTUFScnpNZDhCUHhVZFR6cEQ0aFRHTVlmc25UOERPNFZTb1dWRnB1aDFIbmlYZG1JQXctYU50M3JGU0FweUEwYVB4azg2dEt0NUYtNGNXckNQMVliVGg1V3l4RzA2TnNXWkdNSDE4aFJtbW5nWUZoZjhQakpCUmpkYw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-01T10:34:01Z",
+      "likes": 65
+    },
+    {
+      "id": "p_nature_news_1685266698",
+      "title": "Зимняя подкормка зубров началась в заповеднике «Брянский лес» - Ведомости",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Ведомости.",
+      "emoji": "🌲",
+      "sourceName": "Ведомости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaGpScG9NQ0NlT2psTjRXZzRYYkxYNHpvWTJVbndkNG1GcDItNVVPbjE1aG16Rll3YkRpQlZGdVdLVTlUbDBiTEsxV2FEMHBPc0JGTXoyNlRJRzJoYlhLcC1odS12UDF5UzQtYW4xSjE1Zzd2cXFQSEhuWW4tVHYyMm5aNzdYamJhMHRtdjZEQUxRM1RUZm5XYV9XalNNTW1V?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-01T09:49:53Z",
+      "likes": 65
+    },
     {
       "id": "p_nature_news_141707309",
       "title": "Почему нельзя кормить диких животных: правила для туристов в Канаде, Японии и США - TravelPress.kz",
@@ -16,48 +49,15 @@
       "likes": 20
     },
     {
-      "id": "p_nature_news_2411299800",
-      "title": "Радиация или природная особенность: в Чернобыльской зоне заметили необычную дикую лошадь - 44.ua",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: 44.ua.",
+      "id": "p_nature_news_1770780882",
+      "title": "Шэньчжэнь показывает странам АТР пример гармоничного сосуществования человека и природы",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: steppenews.",
       "emoji": "🌲",
-      "sourceName": "44.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTURoRUFzdHEtem9UNmV4bElheE12ZHlpSjR5b1hDZlVmSU5NeWszb2VDUXhqS1hUbEhMYVplVkJGeWZ3Q1ZFQ0Fyd3FyTERLRkMxVWhBcl9iVkswdEdUeDVYMmJ2MXRPcUpiQVU0WFZGZ2phSnpYaTBxdlh5MW9DczJaWXNrS0RVcTFEUGpHUExucEpFaGJKRmZXZldPRnlNUGlRb2dnWUZZaks3OEgzQ2ZqeUhUM3pfRlHSAb8BQVVfeXFMUDdvTm9VbURHV3ZxWXFqNlZ3c3ZVQm1PTVFURlc0Z1p6eTJIb0VjTl9EeHF1TDhCWXQ2T1FMVFFEMHF6aDFvcERKZnNhb0VoTkpOcGRyRF9Ed21teWR3ck1vUllWazM2OHlyN28wVEJtTGlLZTNfYkpXSkw0VlV4Qm16S1lrTFBFOUlBd1FwNUVGLW5yZHFKdDREZnpad2x5UDM4TG1UdWE4dDdTRFBWdERnNEp2ZGREZWJaMlVIRmc?oc=5",
+      "sourceName": "steppenews",
+      "sourceUrl": "https://steppenews.kz/aktualnoe/shenchzhen-pokazyvaet-stranam-atr-primer-garmonichnogo-sosushhestvovaniya-cheloveka-i-prirody/",
       "tag": "Природа",
-      "publishedAt": "2026-11-30T15:08:12Z",
-      "likes": 66
-    },
-    {
-      "id": "p_nature_news_2976341336",
-      "title": "Плутоний из бомб 1960-х стал инструментом экологов - НИА «Экология",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: НИА «Экология.",
-      "emoji": "🌲",
-      "sourceName": "НИА «Экология",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9zUng4U041dU5VTFF5S1lFejFYN21pcEVCanU0b1BRaGRhR080eXF2MlloRWlVd21kbUluUEdvMFhsRHg5eGVHMlVn?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-30T14:35:51Z",
-      "likes": 71
-    },
-    {
-      "id": "p_nature_news_2772230474",
-      "title": "Под наблюдением косуль: в Карпатском биосферном заповеднике пополнили кормушки для диких животных -…",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Uzhgorod.in.",
-      "emoji": "🌲",
-      "sourceName": "Uzhgorod.in",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQzk3aUpPcHNsUTZuU1MzTzNhNlJBUFBscTB4RzB4OXhHX1pWM0VVYnBNdjFGNlk3ZkdrWkZBNlYxbU9VU1ZGQTVkUnFtWVdfN3JYVXRTWFNib2VJQmJsODFWMkxFeFdCdkxheXVYd0QwNFZCLXNQdkl5UlQ3ZUw1UnVtSHduTDBlVmY0OXBBTnBTSHNldGVMdkpIOHB5dmFHTUxRa2QyRl9FOWRielRITk5zcVdQaTlwbjZIZWFQZks?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-30T14:06:43Z",
-      "likes": 40
-    },
-    {
-      "id": "p_nature_news_1750195055",
-      "title": "Израненный чеглок прибыл к волонтерам из Воронежского заповедника - Блокнот Воронеж",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Блокнот Воронеж.",
-      "emoji": "🌲",
-      "sourceName": "Блокнот Воронеж",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbzJvODk1MFktdWdIM21QY2lLYmxNa0F6X0dOMVZqTnl1WEs2Tm1UMnJvWi01V2lHNG1GYzdxa19nZzRkOXozajd2TEVhZ0ZYbzJqUExKdWFJR1FuaVcxV2pQSXkzODlFU1pCajdGTzRYSnJmVktGY010SDVqYnIybm05dzRkZlg5a0NjbE5lb1BMcVE1UHc?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-30T09:42:52Z",
-      "likes": 38
+      "publishedAt": "2026-11-23T16:00:00Z",
+      "likes": 58
     }
   ]
 }

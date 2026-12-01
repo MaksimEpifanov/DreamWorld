@@ -1,9 +1,53 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-01T09:23:18.993202Z",
+  "updatedAt": "2026-12-01T16:02:42.783966Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_music_news_3332654304",
+      "title": "Саундтрек GTA VI – первый игровой альбом в топ-20 Billboard 200 - carexpo.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: carexpo.ru.",
+      "emoji": "🎵",
+      "sourceName": "carexpo.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ1ZiUWVWX2hEOG5LdlczNkhXT0I5VV9MMDFnOThfVE05N1VsU3ZYN0NDdHhHSmFzVGtRU0o1enRhQUtkaGZ6aE5jRXVNYjkzWU5jWFY5Q0tzU29TeUxSc1BSdlpMeEZEUjExTllBb2tDNHFxeWhyUmNWQXdldE9pYWMtZzEzdWF1a1E?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-01T15:26:09Z",
+      "likes": 64
+    },
+    {
+      "id": "p_music_news_1559988040",
+      "title": "​14 новых альбомов декабря - Soyuz.Ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Soyuz.Ru.",
+      "emoji": "🎵",
+      "sourceName": "Soyuz.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OLVNCa2tJcU9HeGRZZzZteUVZNmw2d2dNcTEwNGxaelMtNUJBQ3FLS2w4bm1ZYmZsdkdra0syRHpqaGRPNWZMclNVSHY5U1VmQzdOdnZwUFFRQU1SQmlhUEdTLTl0VzdBZTduMw?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-01T13:45:12Z",
+      "likes": 72
+    },
+    {
+      "id": "p_music_news_1244155998",
+      "title": "Ариана Гранде, Макс Барских и Black Sabbath. Главные музыкальные анонсы декабря - РБК-Україна",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: РБК-Україна.",
+      "emoji": "🎵",
+      "sourceName": "РБК-Україна",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeVl2RHlqMkYyRC1nZ2dYMkJxdnhvUzFkVVN1OEhfeGFRbkVSd1o1OUliaTFCUzJsTWdkZ1NOcTJIcHRzdERUd1Q4RU0weWQ0WDZDcjVHd282QkFKQ3ltd0VQUFQxcHkyZ2JMNDlLS3V0YjQ5SDNIVWxOYmFDakhwVXRMOXBac29mbHBCT0k2S3h6eV9HVF9RRXJzTdIBmwFBVV95cUxOeVl2RHlqMkYyRC1nZ2dYMkJxdnhvUzFkVVN1OEhfeGFRbkVSd1o1OUliaTFCUzJsTWdkZ1NOcTJIcHRzdERUd1Q4RU0weWQ0WDZDcjVHd282QkFKQ3ltd0VQUFQxcHkyZ2JMNDlLS3V0YjQ5SDNIVWxOYmFDakhwVXRMOXBac29mbHBCT0k2S3h6eV9HVF9RRXJzTQ?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-01T13:06:56Z",
+      "likes": 50
+    },
+    {
+      "id": "p_music_news_3371881199",
+      "title": "Сургутские музыканты представили новые релизы ноября - UGRA.RU",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: UGRA.RU.",
+      "emoji": "🎵",
+      "sourceName": "UGRA.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR1hheGpYcEFFa3RFX2NBdWlhakpib05NYzdPT1hTeGRncFNWNjlfRktZZFZxNjlXdDBrMDJSSUhnNHpJREQ2a1dTTV9MbHVLYnlFTmRZX055MTg3SmxyYm1vVXFjYzdHVWEtSTFnMUUtejJzZUI5NU14cVZsNHR5MmdkZnBfY09mOUVYaG5BSEhITjJiV1E?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-01T10:07:55Z",
+      "likes": 77
+    },
     {
       "id": "p_music_news_1198760663",
       "title": "Amazon Music назвала самых популярных исполнителей и песни 2026 года - ПрессОрг 24",
@@ -14,50 +58,6 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-01T07:09:50Z",
       "likes": 38
-    },
-    {
-      "id": "p_music_news_1166233497",
-      "title": "Amazon Music назвала самых популярных исполнителей и песни 2026 года - Українські Національні Новин…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Українські Національні Новини (УНН).",
-      "emoji": "🎵",
-      "sourceName": "Українські Національні Новини (УНН)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZVJiMW5VbFJ4Y2NycDJSbkJIby00LXVqcmxqaVJzbXp1dlQ3UUt2SUpQOXUxM2ZEaW53WTBLTk1MUW4tRjdfalA0N21nZndiYzFXNzg0ZTJsTTRtY2MzSC1vWlNSMVJSS1c0dmJ3ajZXUGZUY1Z1ZjM5Y2dfc3Y5VmFHV2pfMEFYVVZ5TmNIX1k4c2p5QnBZOGxn0gGYAUFVX3lxTE1WcXctb2d6OUFYMS1Za3Q5cnlZZjhLV1QyRE1rcDRqcW5teFRIQWtSMi1EcUtJX1VmZVRsaGpGam9kWWtFT3VJd3JCZkI2ODZ5WmtBYmozNjNqSndVRHo1cnpBeU04RjZMR3FqVnVybzRoQmJUcDFpZzBpMTZHRWRYR2pmZ3RfVHVudHNjZGN1OVdkUVNHVlp2?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-01T06:54:45Z",
-      "likes": 22
-    },
-    {
-      "id": "p_music_news_1923312316",
-      "title": "Создана группа реагирования на проблемы с криптографией, выявляемые при помощи AI - prospect.com.ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: prospect.com.ru.",
-      "emoji": "🎵",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWC1jeXgxakRLOGVYUVhGdXpQV20xWWRWZWluenBZNUV3QTR1NXFMUEVYdUxlRlp6Tm9qaDFhME9uTmZzb2FYOHF5Z3dLVXZ4dkEyazg2RGtJUEFBM21qM1ZMbmo5MFRlX2tGdEpOV25Mc2puNVE0Z3AwSEZRN1ZhVnRVLW1NbHpENWdVQTRHU0RHTEhYRXI1anNuZ3NBUmFKVW5OTHJOYzVncnhIX2xBMkRVZ25ZWGNlS0oxbk5XU1dMMUJtSFE?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-01T03:32:06Z",
-      "likes": 87
-    },
-    {
-      "id": "p_music_news_2882797581",
-      "title": "Уроженец Братска ICEGERGERT получил две награды VK Музыка за 2026 год - Глагол. Иркутское обозрение",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Глагол. Иркутское обозрение.",
-      "emoji": "🎵",
-      "sourceName": "Глагол. Иркутское обозрение",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10b3dJRGMyX2xrZDJ0ckFlbWctLWxqQkhiNVhwZmRQRmJiLTFranpvSndFdnJzZXRhVkFGbFZUS2M4OHlFZVgzbG96YmZtcWlp?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-11-30T20:15:35Z",
-      "likes": 13
-    },
-    {
-      "id": "p_music_news_3516127517",
-      "title": "Лана Дель Рей пишет новые альбомы и отвергает слухи о разводе · EIA - eia.media",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: eia.media.",
-      "emoji": "🎵",
-      "sourceName": "eia.media",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZTcxdHJycjc3TFY3S0RIZ0Q1TkU3Q01yR1Ytb2diNGh5T1VuZElWcS05WVVOUjZEdUItR3E3enlMbEFQMkFXOF9kZFpHUGxULXE4cWsyUGhEcjVYb183bGNzMWtjZzIwNkdWZGE3SDVpcllQLVRlRmtYN2VUamFmOTNyRTN6dkRKeXAxcFJqWmdFWkVvMlBmeGhfN2hkdjQ?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-11-30T17:29:59Z",
-      "likes": 60
     }
   ]
 }

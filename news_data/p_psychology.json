@@ -1,30 +1,52 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-01T09:23:18.993202Z",
+  "updatedAt": "2026-12-01T16:02:42.783966Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_psychology_news_2685474772",
+      "id": "p_psychology_news_2155207473",
+      "title": "Психотерапевт Никитина рассказала, когда можно вступать в новые отношения после развода - Новости С…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Новости Саратова сегодня | Саратов 24.",
+      "emoji": "🧠",
+      "sourceName": "Новости Саратова сегодня | Саратов 24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTWpoZUY5Y3FzZmNmc0d6RUF5V1BTa2Yzbzlud19FVTBZNXhpR3pMbVhUSjlFRWpxeE1iZTVLZTFUMWdnbm5VdEdqUUtkMWFqczRfQXVhVUJxUFJtX2ZFUWhwT3J3X1RGQ0t5NVZjQm1zb3ZmT1ZsNnR5M2FJc1AzNGREbVNrZjRYbTlxb3diVzNuUVl4dTVuMmtaQWlfOFp4TngzS0RiOWFUdlhHYnBVbF9Jai1sV2PSAbwBQVVfeXFMT1FWNlprYktKUEM1aUM4QUVHRml0R3BaalhuU0VjVzJqZVc3RFdPcWZtekxOclBNMVV6dUk0NkVzS3N0R2VRWmJXRXQ2SWFBRy0xbVhOeHFzS2pBQUh2SUt1UVMzWHN4TVoxendYMDNNbTZ6blJ6SWRteHNEc2o4RnhHeWY2aDlORS1sM2N5WUFrRTFpbGtCTFJwTFhUVDl3MjFCbnBUNTRJYlFhczhwYnNVZGkyNXk0WWQxSng?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-01T12:16:00Z",
+      "likes": 72
+    },
+    {
+      "id": "p_psychology_news_357727215",
+      "title": "Режиссер Дархан Тулегенов о фильме «Кіндік», семейных отношениях и границах родительской любви - We…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Weproject.media.",
+      "emoji": "🧠",
+      "sourceName": "Weproject.media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTEk4MGVrN2JURUZpS2Uwb0pvNGVPYTVIdFZhYTV1TC12bTdCTDVtdVJxLUdnYUpMOWN2N0FBaF9YT2hjSmxTUnBKNzVtTjk0Y082dEg4enBjNDVnSHRGTExXdDc4QWViTEhHSkhPVVg3eEd4cHluSFRuTW9KcGRmYk4yaURUb0ZQT2hZeTBicnhyWGR4RldmU2tZRzhGaHBCWkRwUV9OSk9PZ2pkTGVncmhjQWxScWVJWURlYU1TMHZvQ2lpWTZGN2FIenJ0RHBmajMyZEFn0gHeAUFVX3lxTE9wS1BlMnc1dW5pcW9rc3pJUF9ZNGttemRraFVkZzYzODlFQUE3Y1JSQ211TF9OZVBNcHJMSEQyeldWY21VZzFwR3VGelJZNGJQMHhlM0hOcjJDVm4zalhYS2dSYXdSLVJFNlJ4SktwZ1NzQXh4SDlIZFlManZORTM0dWhSLXJfT0gzNzd4U2NIWUhBelN0RE5aX3FZY3ZDcVJrRWRpZnBKcjBYNzQ2N2t0cklNX01TamNCVmhCRDFNZ0xUVk1JcVFSUGZJX1VmOHR5VXAzVktVbkZVUld2dw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-01T10:30:00Z",
+      "likes": 58
+    },
+    {
+      "id": "p_psychology_news_2321246418",
+      "title": "Замуж, когда «далеко за»: Психолог объяснил, чего ждут от брака состоявшиеся женщины, как Степаненк…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Life.ru.",
+      "emoji": "🧠",
+      "sourceName": "Life.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSlVCTzd5aEw4ZnEyZVJGUEpXLW00UEdpX3d2UkhySkJJVV9kRFRQd2RXSW1hMno0cktEQ2w5REhid2lzeVg3U2VpRE55a1pxWlNiQ2pfX0pJcFR1WVNOOGRDUkEtVzh1OGpiMFpNTjJhcHJGN0JuZUU2Y1lZblZ3ZnlaUG9HNEdHMjYxd3dqdTRfWF9ySzBsNlQ1bw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-01T10:14:50Z",
+      "likes": 50
+    },
+    {
+      "id": "p_psychology_news_3965207304",
       "title": "Слова мужчины выдают детскую травму: какие фразы разрушают отношения - Знай.ua",
       "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Знай.ua.",
       "emoji": "🧠",
       "sourceName": "Знай.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbk1VQ2xZOXFta0ttb2xJWEJFY2hRQng3eVZLZm1oR194ck85MGpMeURtVW1Ra3AtbUFKTGRBaG1rZl9tNzdZNVd6RGFsc203enU0TUl2NzI4V3pRZUtnYVk1TW12VVhqcDViOFdPcXdwUkthNHB5ZVJwZE0xMUpoMmVYZnFzWjJ0UUJvbnZtSkJTTFBjQ0J0YUwwSjZpZE5D0gGmAUFVX3lxTE9TYXdWQS03bkgtUk9WZ1QzRGx3aDN1YmhqSHJfN3NCMEE3aXhzdDdPdHRIeE1CNVhDVW1oUUJ6cnpPZDhzRVRERGlITFNpU19hWWYwd0xrdHRsWkJkUFAyd2NxMzd0WnhaaGY5cy10eURYeEU0cGtzcUMyYmE0UWcwTDRscjh0Ujc4MlVudjdVcDI3ZktaTlJzai0yTHU3X25vUGFDbnc?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU2F3VkEtN25ILVJPVmdUM0Rsd2gzdWJoakhyXzdzQjBBN2l4c3Q3T3R0SHhNQjVYQ1VtaFFCenJ6T2Q4c0VURERpSExTaVNfYVlmMHdMa3R0bFpCZFBQMndjcTM3dFp4WmhmOXMtdHlEWHhFNHBrc3FDMmJhNFFnMEw0bHI4dFI3ODJVbnY3VXAyN2ZLWk5Sc2otMkx1N19ub1BhQ2530gGmAUFVX3lxTE9TYXdWQS03bkgtUk9WZ1QzRGx3aDN1YmhqSHJfN3NCMEE3aXhzdDdPdHRIeE1CNVhDVW1oUUJ6cnpPZDhzRVRERGlITFNpU19hWWYwd0xrdHRsWkJkUFAyd2NxMzd0WnhaaGY5cy10eURYeEU0cGtzcUMyYmE0UWcwTDRscjh0Ujc4MlVudjdVcDI3ZktaTlJzai0yTHU3X25vUGFDbnc?oc=5",
       "tag": "Книги",
       "publishedAt": "2026-12-01T08:50:00Z",
-      "likes": 61
-    },
-    {
-      "id": "p_psychology_news_2378900384",
-      "title": "Психолог ответила, почему зимой появляется раздражительность - NEWS.ru",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: NEWS.ru.",
-      "emoji": "🧠",
-      "sourceName": "NEWS.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcmpaSUdvQ1BGNVlwMF9SY3JCblhiRzdjS0liSmtyenRWOTBHRHVmV1lud19USEhkVkpQZ0xUVFU1b3J0V3g0TVlRN3lfVWZPdUFmZ25fT0FLcTBDckNZclpSWTI5VUZsV0JMY0V3V2xPeHhWcVN4ZW9QTk5lSTNGY25Bbk82VlFQSEFPYzIyU3RSSmpZMnpxNFFkc3prZ9IBowFBVV95cUxOS0dDMDJjX0hMMncxUlVzOGdKbnNNUm90V3lMc0xzdndPckVfLXljWTR2cVhIeXg2Y1hSTkFjVWZJUUItOHVLbjhnZzNOU2h4aS1Pc09mTEdWUkp2TEZxb3FMZ1MyOGtDOExtQm93bW9RRFl0MVBSUUV5c0VOM2JDZzBBN0dzTUFnbFdQMWg2TENoV191RXhqa3Q4MXhsVjRfSExz?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-01T07:19:00Z",
-      "likes": 64
+      "likes": 87
     },
     {
       "id": "p_psychology_news_938011387",
@@ -34,30 +56,8 @@
       "sourceName": "MarieClaire.kz",
       "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JZjhiNE81V0FPOXM3UFQ0aV80cHlZNzJBREpvZWhLalR1Tnp4eURTTW95VmFjak1BdE1ZTFVVMC1vV2R0cFNqaHBhU3dBeEJGenNOYzVfWXdtTG9XNTJDaUNtVGhCMkhwTkkxRngwV0ZqMWVrbnF5Z1h4QQ?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-01T07:04:27Z",
+      "publishedAt": "2026-12-01T07:17:59Z",
       "likes": 39
-    },
-    {
-      "id": "p_psychology_news_3898942501",
-      "title": "Психолог Миллер: папины дочки могут обесценивать партнеров в отношениях - Дзен",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Дзен.",
-      "emoji": "🧠",
-      "sourceName": "Дзен",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBYWUM5SnY5TDhQOE1fUmRjd3RPeklubmRNZjNFdFd3Zi1TTGsxSlRlWUI1SW9OX2p6RTdHM0dtVDJ4LUZGVkJkSVRR?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-01T05:34:01Z",
-      "likes": 25
-    },
-    {
-      "id": "p_psychology_news_4146229279",
-      "title": "Психолог рассказала о скрытой опасности сильной привязанности дочери к отцу - NEWS.ru",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: NEWS.ru.",
-      "emoji": "🧠",
-      "sourceName": "NEWS.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLUViRzd4U3NPSTdGSDZNOUg0U3otampnc1RnbERsUW9pM0o2dFNZVFpBbEt4LUtMcnZDeDNDUTh5SXo3WFFaRk96YkIyRXJla09HRmpqN3EwOGxNSmpneGtLMGpucXh5c2xHMENLa2dZUUQyeUhFN2hSVDc5YUJMTHR3bFpyRTkybjY0eGNIYk41aFlzNDJ2bDNMQzVOWjFHTkdJUjZHUUZ3d9IBqgFBVV95cUxOLUViRzd4U3NPSTdGSDZNOUg0U3otampnc1RnbERsUW9pM0o2dFNZVFpBbEt4LUtMcnZDeDNDUTh5SXo3WFFaRk96YkIyRXJla09HRmpqN3EwOGxNSmpneGtLMGpucXh5c2xHMENLa2dZUUQyeUhFN2hSVDc5YUJMTHR3bFpyRTkybjY0eGNIYk41aFlzNDJ2bDNMQzVOWjFHTkdJUjZHUUZ3dw?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-01T05:00:53Z",
-      "likes": 37
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-12-01T09:23:18.993202Z",
+  "updatedAt": "2026-12-01T16:02:42.783966Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gaming_news_1656210785",
-      "title": "JETRO привезет 40 японских инди-игр на фестиваль AGF 2026 в Корею с 4 по 6 декабря 2026 года - GoHa…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
-      "emoji": "🎮",
-      "sourceName": "GoHa.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQktxOUhrOVNxbXpJX1BLQ1FQODN0c3ZtSEJOWjdmQ2dkR3N4Z1l5T1pjXzgxN1g0aGw0Z1hqc0V2eTNNTUJKYnozR0htQjh2SWk4d3BXTXJtZ0JuOUtzMXZSbXFTVXZLS0taa3BWX250MU9sZ1Jqd0Y3U2dUdzRwU2FNcXZwc25uVktzVk8yVmVpVHdzcTc1RFFISDhJWElaSmc1NGl1UGtNdVhkWUlqUGdrRzRxVXdhSGgwd2h3?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-01T09:23:30Z",
-      "likes": 36
-    },
-    {
-      "id": "p_gaming_news_929753340",
-      "title": "Симулятор скупщика краденого Probably Stolen неожиданно собрал 186 тысяч игроков в Steam - Shazoo",
+      "id": "p_gaming_news_3528623453",
+      "title": "Фанат Fallout 4 решил узнать, как часто геймеры попадаются на уловку Паркера Куинна – и выяснил, чт…",
       "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
       "emoji": "🎮",
       "sourceName": "Shazoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQY291TDh6R0pyRk44Y1F3c2NRVmpXR2JPYzNwZ3JoMl82VS1CNUFWSTFRZ1BvbkxyTTY5YnBLdEcwTDdJMV9pNVBGZmVRd0laNVplX0ZrU24yZjhxRF9za0dYcmpLenhicUxnRWd0RkVvalc2QzUyTWRZdWNMTV9ZNUdnSEFybWUtUEMxU1VDcVhsZG92RE5IV0dCRWZVVUZKU20zaldBYVNYOGRQYV8yT3ZKRjlKTWEzUXNGclM5ck41dWlCbzM0?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNR3hhT2ZRRVdyWnc2YkpVS1JwR202bEdDcGVvTmtEc0FUNC1pMU1CZ0Fzb2VTTnpDU2dwN3JGd2UzTE5MVjRhSlNYYlRnZUxMRm5nYlp2YXFqcWgzUFhJSllOWTVSbzJIWHloeG9xTEk4VTQxajYydHlhWlpPYTRqel9Pb0c3a3dlN3VTMVlreUxhVzF6cFhVS1luOUtZSmhvMVFKbmd6cFNzZmxwc21ITGFndGdiSHNETHU5VkFNbXRyRnFrZVhfbTRobENsSTllemNJdzljWUZYUVpYYl9sekdaWUlrWkEtRFBUb2xwczBHa3RPM0M0N3NkeGNOWGQ1d1lfd0JLUDR0SEE?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-01T09:20:00Z",
-      "likes": 49
+      "publishedAt": "2026-12-01T16:00:00Z",
+      "likes": 66
     },
     {
-      "id": "p_gaming_news_1952865144",
-      "title": "В Path of Exile 2 появится детальный разбор смерти в релизной версии 1.0 от 11 декабря 2026 года -…",
+      "id": "p_gaming_news_4207609096",
+      "title": "Объявлены номинанты на PlayStation Blog Game of the Year Awards 2026, голосование открыто - GoHa.Ru",
       "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
       "emoji": "🎮",
       "sourceName": "GoHa.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWWFjamo5UTY1bmhPNmxZS2lrTm0zdWdvNmZtNE1DTV9ZM3ViRnljbVVEeTU5eGx6Uk5WOEg2YmxhM1gtTm5yZThOWGN0dGhFa2RkRlliZ085MDdGZ21KWkNOX2lLWGl3WEszOVhsQldIWFVCUHktNWp3OUR5V1hRSUl1bkU3V2kwbnM2OWJZeE1pdjdUZ2dZMUJSaURJa2hNNkVlampQRW8wbVRhMl8yTkoxN2tWSVNldTNoNUF3QTBpUQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWURMSzB3LVQzWVc2NGN6YnpKdjhXMmxXQkdNeWhpeGhVVnFPWVdPc1M4T0t0amdRUmxvMFFCRlNtR1RacWtVSGpqbTB3OXlTRkJFOThWak1OOXBzVEtXczJ1VUNYTEtPcTJsUkpDZGVMbXZiVWFieWZMcnowd1ZRMTQycHkwd1o5a2lpMmlxNGpPYzJwdG5BVDhUU0hLMFIwUDhYU0stN2J2Y1NFTUVmSFcwYkQ2QQ?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-01T08:44:15Z",
-      "likes": 32
+      "publishedAt": "2026-12-01T15:38:33Z",
+      "likes": 17
     },
     {
-      "id": "p_gaming_news_2753340247",
-      "title": "Сантехник разнёс трубы в GTA 6 и предложил Rockstar нанять его - Shazoo",
+      "id": "p_gaming_news_693762536",
+      "title": "«Корея. Серия игр Ил-2»: открыт предзаказ дополнения «Палубная авиация - GoHa.Ru",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
+      "emoji": "🎮",
+      "sourceName": "GoHa.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTFlYVnN5MEJiSWo0NjdtQWNaMldJNVZDaG5iUWZueFFEbWRwZllZaUVaaFdrcjVBMUVTdmJoNUF1NWV3V0hCcW96cUdQQjhMc1VRU2FUQUxLZmh1VGVaeFlMMDZaaFUzSi1kUWZEMHJYQ1JxNjlYcUszV3ZNclhGVUVuMXBJbUltSVQ2OTJtTjhXTTdOLVc3YlRnTUpJZw?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-01T15:25:00Z",
+      "likes": 65
+    },
+    {
+      "id": "p_gaming_news_1574570114",
+      "title": "Поклонница Skyrim показала зимний косплей на Эйлу Охотницу – геймеры восхитились проработкой костюм…",
       "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
       "emoji": "🎮",
       "sourceName": "Shazoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcDFLRFZiajZaSTQ0alEzeW9ralZjZk1nNjR5dnN1dDM2T1JjSVU5blFTd2hFckJpQlhJcllqUUZWWnZhQTFCUDU2SUM0V1oyTnZyVGZCOVJlSzZLNmh4MU9QQlhhVkxzR2FzMm5kUXUxV0ZaNUFOZU53a0p4bmx5ZWROVVZaZ3pPRm9QSDdJaEViMmtrRnd4b0JFNlgzYTg?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNUXNaS2s2NjZFektNd1l2eGpfM05rek95bHVrb0U1YmpHbmt1dG5rdjVRSkcyWVhpRmFUYmh4aHlFdGIzMDJfZVhoQlJLQk83U0dxNW1jOFpjX2lpemNkTUZOTkFmclZSYTdJcnVrNlhmdDQ2SkFhOWpNOGRTX1dTLWk4cDFLQjRDTl90N2toTFotdm5VbDZ3Q2RvM0FxTDRFVVdOQnJCZDhRV2FoaldlSnRfeGZBWmVacUZCakxmMmlqTGxVRHlod0xnZ0hGSm1VWm12RkJqenhzRDlrZGNSZWR1NzJLUnc2REZHUWs4dC13X2UtOGxRekRCcDJ1V3owbm5DcDJ2MXhUOGZT?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-01T08:40:00Z",
-      "likes": 63
+      "publishedAt": "2026-12-01T15:20:00Z",
+      "likes": 82
     },
     {
-      "id": "p_gaming_news_832425528",
-      "title": "Red Dead Redemption 3 не станет следующей игрой Rockstar – бывший сотрудник студии удивлён ожидания…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
+      "id": "p_gaming_news_1882312205",
+      "title": "«Игры рукой не было». Аршавин — о неназначенном пенальти в матче «Факел» — «Спартак» - https://www.…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: https://www.championat.ru/.",
       "emoji": "🎮",
-      "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZ0l2QWZ6SnFob3ZpSDJTM0VVVEZTUjlnNmx3Yk9zR1VTd0FkV04wTlA5dzRwa1dfbWw5WTZhcHBLR01HY1lIMjEyMHphN2pZNk9EelRUX1FnamFmWVYtNXpKalMyb3M0QUVQalRqbzdXaW5sc1k4Y0pjOFZWQWhDbmpqQ1JjT0tVRVptWElOLWlhbW9Fck9kaUlySFkxem9QcTRQOXhRaWR3MTdxVU9lLV83ZWtXZ0ZiN3hNMUpOM0xDN09LNmJoYnZPZFB6aWlHdVFMR0ZxdmszY1BIQkt2LVZuZW_SAeoBQVVfeXFMTThXekpTWmllbDVIWnFCTWpqSjZuZF9KcGRXUEFoRjdlVlFHQUpJNWhKVFE0cEpITk1hVVpSbXJEWE5yeGUtV3VYR3BQWWpRUWsyemxUX0RqQzFjdFRLbmtUdjlOOEdmTVg1RTV3YklmZVJUYTZkN2Q1OXlMVkdGc0JqRjlXekJtM2l4a3dETUM4QjU2bEdQT0dvaEg0alR3WDEyaUlpSmw1cUU5X2dYZ0t6LThNTDZBeV9tdFdzU0RXQ01Wc2JUcno5V3hhd25RWEFWVlFSZjdKbW51YTZSRDJXbHJvbTdxU3BR?oc=5",
+      "sourceName": "https://www.championat.ru/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTm5JcGx4MEtZZ2pjNWJoWmxtMTN1UU10ZmpGLUQ3bUpaZlVxOEIxSW44cWdNbnV0UnR3SEFvckd1OHM0WnE2YklWcVE4Z05nYS1VNklCVGdXdHVOYnNLZUw4Z21oM19uTk9nTG5NYVJBN0pDdW9UMXdNNXJ4QXEyZ2FoRFR1WW56R21BR2lpM3ZuOWV2QVA4bVFZdmNLU2p2RFVzeFBRVGFPZG4xaHZiQ0wzRHA4YmZldUJmLXBXQndycTFlUGFn?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-01T08:38:00Z",
-      "likes": 32
+      "publishedAt": "2026-12-01T15:05:04Z",
+      "likes": 12
     }
   ]
 }

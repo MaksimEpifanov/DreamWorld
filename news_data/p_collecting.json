@@ -1,9 +1,53 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-01T09:23:18.993202Z",
+  "updatedAt": "2026-12-01T16:02:42.783966Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_collecting_news_358818246",
+      "title": "Германия вернула картину из собрания еврейского коллекционера - Лехаим",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Лехаим.",
+      "emoji": "🧩",
+      "sourceName": "Лехаим",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUXdOVDFLYVBJcXdVaks4amJ1cXBFekFsTDdaQzFfWktDV19mOHprUlBFeHNyTm9zejFDRklhRDZtRkdDS29oSHNyZkMyS2lfUzY1ek1hWElDUlUyRldzUDl1Zlp5Y1FDNzl0RHJnZ2JBVElzMy1IYmx0SXBkWEpDc1ZOU0ZhNEFhc1lUNkE0dUlNMmM?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-01T15:00:26Z",
+      "likes": 13
+    },
+    {
+      "id": "p_collecting_news_2991959940",
+      "title": "На аукционе в Петербурге продали автографы Гагарина и Высоцкого - Piter.tv",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Piter.tv.",
+      "emoji": "🧩",
+      "sourceName": "Piter.tv",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMmlMcUVPWDUwX05vOXY5QXRqWWNrX1Bsako2RlRYTTNSOHlyRlh4LWNlSnRoaHpiOXFEdmppaDUzMVI4WGVhRm1yVUE1WXpQZnlmS295eUdrUGIwVjBvNFp3N2YzZ3RZaVdpZDJTaDcyQUd2ZUU0WVlYVUdVMUM3TWh4bGN4Rm1jeWUyODkzcmE?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-01T13:57:11Z",
+      "likes": 72
+    },
+    {
+      "id": "p_collecting_news_2204658966",
+      "title": "Стоят как настоящий автомобиль: какие игрушки времен СССР ищут коллекционеры - Главред",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Главред.",
+      "emoji": "🧩",
+      "sourceName": "Главред",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc2ZGNUZGQV9kaV9WUkFZR0NEZmVqVXRiREFOdERWMVpaOUtXQTM0SC1FckdyalJwTE13R0RTcmtad3hDZTZpTG56d0JSNldZZ1Y2TXBDWERYeXU1WGJLelpqOVNkblNwSGZiMGRrSjFhM3IyNU1obk1RRGhZT1hxRXkxV3J2eDVCU2VLQmJ3VlRqTVJQcnRyNUdhdzdKc3poZDNWZkJCUHZMaER1M2Y1NFNKLVV3M3Ff0gG-AUFVX3lxTE5QYXhVWWVFaDFWLVhiMUV1OXNYTDFSY2xhcE92WHg4Uy1zVlIxbjdYUEwtNDRXM05fWnBWakhMZW1Ib2dlRjktLXp0ZXpOSmtURG5SeDV1UVRQcWVGVFZPSVM4MFVMZW92TmE2Nm1OQm8zNEhkYzFFUzBnSmp3TGZldnlCSTJJd0dnejVMWm4zT2lpMnB5Y2RGaWJvdXlILUxXMUtZNS1CVVJZZVhTUnc3ck9XelpubmpqV1JuaVE?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-01T12:04:00Z",
+      "likes": 12
+    },
+    {
+      "id": "p_collecting_news_710250432",
+      "title": "Игрок, прошедший GTA 6 на 100% за 150 часов, поделился советами по сбору коллекционных предметов -…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: PlayGround.ru.",
+      "emoji": "🧩",
+      "sourceName": "PlayGround.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeUdpTUJlaWxkVm16dDZ3WU15S2FhbExhOENEYzJlZ1ZqV1ZqQTV6OW9jZnN1N1ZwNGtrTGt0aDF3SkhlMUc4Z2p6MnlMekY1MFptcHhUcVpLN2pGQjRxSEVVcmdwc0doeXhMQVpRWmZzbVdVcU5RVWM0N0RkMDM5TTkzbWJpaEQwNWx6UlZzb203cTRFNnR2alNHMTBDR0VQb3g2QkJUM2RXazhwZXF0d3RLakkxejNfUlZZbVZCUGxDVVBUUkljYlZBMFBfeURjTWI2Rk9aWEQ5TzA?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-01T12:03:16Z",
+      "likes": 81
+    },
     {
       "id": "p_collecting_news_3419932342",
       "title": "«Антиквар года», «Ювелир года» и «Коллекционер года» награждены дипломами за высокое качество - Реа…",
@@ -12,52 +56,8 @@
       "sourceName": "Реальная Россия",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMFpnYkVJVzNiRTRrTlQ0LWpGOUxzaGRSRERxRkF3MW5JSnFHTlBwNGRIQjBWcHp6R2VQUFg4QXAxcnNqczUtQktkeU9yYmltcHpFSnhfSjgxajFpU1R2WWJDN3ZvLVBiQUx3WWdTMkUzV0k1amQtMmU1UXBxNlBGdTdoc3hDNlJ2dGdRUzVQQkJKQTlJSmxHLUJBSlp6V19IelhyV05mY016V2RieVM0OHVSdEVpbVl5S3o3QXdmOVFvd2N2eVBGbnFHcVBPNGZmNHRObA?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-01T09:25:53Z",
+      "publishedAt": "2026-12-01T12:01:00Z",
       "likes": 27
-    },
-    {
-      "id": "p_collecting_news_122768449",
-      "title": "300 ключей, 157 чашек и открытка без адреса: какие коллекции бережно хранят жители Полоцка и Новопо…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Gorod214.",
-      "emoji": "🧩",
-      "sourceName": "Gorod214",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOb0RBRG02M0FGQmt0MWJsMFNrS0UzT2xGNjFiWlV1S2tEZWktVGRpaTIxZWdzWjhjZndTRVRSWGRLeXlNSkJHSkk2S1VfRGRqUi11Nkx1OFA3UDMzNzkwMlNFVFZVR1ZMb1JvM3ZxSVZaalh1ZTdtVGJnbjI5VmVEN3IxWEx2N0I3SnZzZkVHNmd3MEw2ZVRGYllmUnVwYm1kY2V3QlhNNnQ1eEJTT0FjdG1lQ2Vid01MSUs1bEhpSlFyd0ZMYXFkNWNQQTdwR0s3R3BDOEpHRk9nSFVpblc4Wnc5dlUyVVVLTE4wRnZKS00wMEd4ei1ZbGhXUlhsY0M3dWhoT1NDbTFwZmVKdVJoZEVHT1ZESkhiTU5kanFpaThfbDFDR2dLSURpMTJ5Z1FMNXAzT2xaaDJHSTBPRi1Ka2dn?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-01T08:57:00Z",
-      "likes": 68
-    },
-    {
-      "id": "p_collecting_news_2128163567",
-      "title": "В Павловский дворец спустя почти 100 лет вернули шесть книг из собрания Марии Федоровны - spbdnevni…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: spbdnevnik.ru.",
-      "emoji": "🧩",
-      "sourceName": "spbdnevnik.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV2ExcWlVRzVwSUtUSVg1NzNib0FzYzVCR3A2d2N3WDRWVlRSTUhiemVTSlBFTkFZcVBQMWZVbzVTSXcwR0ZwS3JnLWdBNzlqLVVaUzVvODBGQXNRRmdUSDJxd09QUHBLM3h2bWNYSm1NRlVMc2FiTEx6NFY2dlBJWEF1Z0tXSDJfcmlVTVkzRG1YbHd2TDBYeWRxRVNYVWlaUjBCQnpWVDV4UURsM0gtZURKREtNdGRPam9CLWpGN3dueDZ6?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-01T08:31:06Z",
-      "likes": 21
-    },
-    {
-      "id": "p_collecting_news_1710191598",
-      "title": "Коллекционер из ЛНР собрала более пяти тыс. советских новогодних игрушек - Луганский Информационный…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Луганский Информационный Центр.",
-      "emoji": "🧩",
-      "sourceName": "Луганский Информационный Центр",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTkJMY19GbVRubTh2MU1TOXlIZV8zSklDb2t3M3dkUXc1alVKdzVrREYzQkJqMi1ZdjRoRWNDZDlyR3hQUEN6OTZYVUZsenlzRm53WHliSC1PXzFNRm45VkNYM01oY2ktbnlhOEZkTmUxWllNZVI3X25aRkNmVTZfWWN4d0xiVjRDU3hpYWVXLVZpYUpDZVAxb2pIZHd0Wk1Cdnc?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-01T07:34:04Z",
-      "likes": 37
-    },
-    {
-      "id": "p_collecting_news_855266620",
-      "title": "Маленькие игрушки, большие воспоминания: коллекция, возвращающая в детство - Интервью и мнения - Лу…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Луганский Информационный Центр.",
-      "emoji": "🧩",
-      "sourceName": "Луганский Информационный Центр",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQXNpSzFEbENQT2xMRmtMZ1kwWnVkd2I1TjBFLWFCSHhpajBBY1hWOXpzbEpaOEJIRzltdTZXSnMyenZwaUd5N1U2a2ladGRHLVZLOEV3VEZsS2lqdWdEdEZNaDJrdnBNblFhdlJiMUNYMVpmazFuajFaSThLQnJvN0lVdWIxS3JtcVRwUGxBb1otLXhUb0lSUmxhSTY1YWRLUmd5TG5fQWNnY2VndlE?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-01T06:58:56Z",
-      "likes": 83
     }
   ]
 }

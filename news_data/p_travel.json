@@ -1,63 +1,63 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-01T09:23:18.993202Z",
+  "updatedAt": "2026-12-01T16:02:42.783966Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_travel_news_2837967064",
-      "title": "Тайская авиакомпания запускает маршрут в Дананг, предоставляя влиятельным лицам возможность познако…",
+      "id": "p_travel_news_2599852096",
+      "title": "За въезд в Европу придется платить?: какие изменения ждут туристов в 2027 году - ТСН",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: ТСН.",
+      "emoji": "✈️",
+      "sourceName": "ТСН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN1g2YlhyMnA1TUdhU3otS0VnQ1k1UDBaLUc4alNqWF90TUIxVFl1bjRqWjNQWlJ1NmRpM0NSQzUyODYyWWhGamktWHhxMmdqMFdCLTA0NzRzZzY4UGlZU0F0X1oxRUJ6a2ZRcm9aNHpUQmczclpxdlp1VnpVMWE3YUVOd25DODcxcGZXSUVjNlJDZ2V2emJwVmdELWRJMFVCajNiRGlQNnBkMkNMYjh4dFhyQdIBuAFBVV95cUxQV2JpcnZIdEdLVEo2MHc5a1RDWUlOYmZJeHVmWnZIUGFyUXItcmtaczEtTkpnX0MwRVo4akc3ZlM2MGtfWURWMGYzMFY2RVdqUmo2OVU0U1pWb2ZtTnB6M2FmWWtzWkFROUpPSGw2bmNWd2tpUktjdEpCVW52Sk5ENXFHaWQ2SThPZFQwanBtR2JaUmZvdTVkTjlWdy04T3pxREpyQVhCcEJDT25PMFJVd2JUOTdkb3ZI?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-01T13:27:15Z",
+      "likes": 5
+    },
+    {
+      "id": "p_travel_news_906551771",
+      "title": "Промышленный туризм в Брестской области: куда можно попасть на экскурсию - NPR.BY",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: NPR.BY.",
+      "emoji": "✈️",
+      "sourceName": "NPR.BY",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEUzVSdWUzc0IxcmItUnJTdjZLRGRvUVBOT0VBTVZrLU83SkZyQm1hZ2FRTFZ2eDZRUEtBREZzWVE0bGxVWVdZZGhUOUdjdnh0OHlRMlo4Z3pOOEE?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-01T12:38:48Z",
+      "likes": 39
+    },
+    {
+      "id": "p_travel_news_3034177741",
+      "title": "Биюк-Исар, Верблюд и Ай-Петри: крымское отделение РГО собирает молодёжь на заповедную экскурсию - Т…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Туристический портал Республики Крым.",
+      "emoji": "✈️",
+      "sourceName": "Туристический портал Республики Крым",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YZl9sQ0p3MXlTUVE3OGZIdDgta19jaHNXd0J5eTlWR3hOWllfRnpjdW95SGYzNHVkMmdDWHBBUWlyUXVNZHdoMVVmME9CcmxqeXVmNlR1OUQ1bjBsWU5uY2lTM0U?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-01T12:20:00Z",
+      "likes": 49
+    },
+    {
+      "id": "p_travel_news_4006407099",
+      "title": "В рамках подготовки к Фестивалю фруктов 2026 года город Бакнинь организует 93 бесплатных автобусных поездки для туристо…",
       "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
       "emoji": "✈️",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNmhkdHdHVWs0a0hmMjc2b2QtV0JCTzdzZW9zeUEwanJkMHZmcnZES1hvR0FYNFBmbDlMLTNscE5WcjZydlgtSnFCTXNPR3FmLWFHN1lvSGZHQlZhMzBtZnJEMk96TGRoekwtam90bTlrdVBtMVdieFYycEpiclNYNWFmZHM4b3pOdFBVdzZETEpDZm5KV1ZiaGJyVmtrQ1VvdV8wU2ZjLUlEa2V5elYtU19R?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTEE1SHdva2N3aWgzUzFZYVdrOHhiVVBUcjBtekZMWFRiX1RqZEplLUdpem5CZXpsR2g2Z0toNzhmcFJ1b2RXeE9WbzVFV1hrUFE3MGpWbXREUWF0aXBBZ1pabUE5OU9yTGZETnNSWEt0LU1pREpvTF9GV0t3ZWxGT0Zpb05td3RnOVQ0UXg4ZlpUcHFLT2RzSTR0U1BpUmFUM280?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-01T08:39:55Z",
-      "likes": 70
+      "publishedAt": "2026-12-01T12:13:21Z",
+      "likes": 29
     },
     {
-      "id": "p_travel_news_1945839321",
-      "title": "Ханой: Ведутся исследования по разработке туристических пакетов для привлечения транзитных пассажир…",
+      "id": "p_travel_news_298965676",
+      "title": "В период проведения Фестиваля фруктов 2026 года в Бакнине предлагается 93 бесплатных экскурсии. - V…",
       "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
       "emoji": "✈️",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdG5XX2FrdnNFNkJSd2pmb0hVQmIwRkt3X0R4YklDbW5DUHNvRjJrNmVHQXBGTDdBa3p6STlUSl9ldVNuZ3YwVlRvTllTX3dZZEpSOUVGdGRLQ2lZOVhvSGI3YnlIME1Ia2QyN1pjdmMtWkVGbVlEeHFWdktUckVIeWZzYnBjOEFZU0lj?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdFFlSVFabUVDNXJ1WVBkVWN6Uks0dkVLcXVoSmtqQkRCQ2N3d2tBeDQwTUMzdWszOVh2S3JtdEdhYkhvendISkFlTUF5Y0NnWnFpdjBGeDZqRDU0SU9YV2xVTkY3UXFUU2o5c3ZaNVM0VllldEo4Tmh0a3lvNFJPQUFIZXZpQQ?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-01T06:49:43Z",
-      "likes": 7
-    },
-    {
-      "id": "p_travel_news_1789482827",
-      "title": "Семья из трех поколений потратила 222 миллиона донгов (приблизительно 100 000 долларов США) на путешествие на автомобил…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
-      "emoji": "✈️",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZXFmRkRGM3N0a0FaVnY4UlBodUN2T1V4VEM3SHhUVTBQYWxrRlNzc29ial90a0hCWFBxbk45QldvNG96SV93akN1Nk96SlZCc1NjWTZzTzhyajdtR0xlVXR4WWhZQmN5UUI0Z0Q4TnJ4aGx6THdqaUFsQ2FGLVdkUlB1ZXRGazl6dTlxZ2hjZmU?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-01T05:17:21Z",
-      "likes": 86
-    },
-    {
-      "id": "p_travel_news_1516089760",
-      "title": "В ГД предложили создать маршруты по местам съемок известных фильмов и сериалов - Финансы Mail",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Финансы Mail.",
-      "emoji": "✈️",
-      "sourceName": "Финансы Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQzUxbkFHeFcxMkZzc3BaQWE2dW81U05wZWREb0E0N3VHU2hyNW1TZTk4Zk1mZ295bkN1aDh0OHB5S25PeHRiRzA5WEhvaHg5MTZ4RTZtSk83c0E1eExvRVR0TnRiTXJCdnpicGE5R01JTDZSTGgyVjUwX1Z3V1VzaDVTanhWSkxSSjc1RXhHamxlN1ZVWk5mRDNlLUp5LXRuMVRrVDdaUjVqWloydUlyQUxEM1JRSTJhblBaSEhR?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-01T05:07:41Z",
-      "likes": 8
-    },
-    {
-      "id": "p_travel_news_1379521908",
-      "title": "Компания Phat Hoang Long Travel расширяет свою сеть маршрутов, связанных с историческим наследием.…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
-      "emoji": "✈️",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ0RCekl6alVkSVNYaWRDUEdQWG1SNnJuV3JDWWh3S2YtVjJ1MGlOczE2Yl9OMlFRUXdnN1k2SVpONXZJZkI1enZMM0ZSLU1FSTZJdzN1TDVaOFREQ2dQQ01CemFLRURBOGtQX3l3ZmdaQVFPU1JJTDY0c016Ym9YWGREbi1JYWppZXc?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-01T02:54:32Z",
-      "likes": 22
+      "publishedAt": "2026-12-01T11:55:11Z",
+      "likes": 21
     }
   ]
 }

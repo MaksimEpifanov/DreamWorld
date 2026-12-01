@@ -1,63 +1,63 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-01T09:23:18.993202Z",
+  "updatedAt": "2026-12-01T16:02:42.783966Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cars_news_1191900856",
-      "title": "Большая зимняя распродажа: названо самое выгодное время для покупки нового автомобиля - Автоновости…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
+      "id": "p_cars_news_3551880969",
+      "title": "Hyundai анонсировала новый ралли-кар i20 N Rally2 Evo - Autosport.com.ru",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Autosport.com.ru.",
       "emoji": "🚗",
-      "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ORmZDdE5ub2EzcndKSUxaQU5kS1JONFdiMUlRNnRheG1Zc3JyYjd6aXVCNm9SUzROVXptemFhTENuOWZUNlpPSmYyV291MDjSAVRBVV95cUxNVmFiYWJYckk2U2c2ZnZIWF9PTlJaQUVYT3FpQnFRTFlmUUJxMHA1T0VORTBVTjlsNTNKOVBuRThrQmZ5cTBYM2NodkJ4UkRUX1V5WUE?oc=5",
+      "sourceName": "Autosport.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTHFFMXhVc2JxZTNpQW1jNFVxRlZaUVZUY0FyQzJXWll3VHdoNlFueFNmbXAtOUpNalZ6V1dXVUg2TVdQRGc1NjZ5OFZzVHVlbVVhbjU3RHdJSjl0dC1lWXBxMTFEamJSVEhUVmUxUXdJXzNVQWticUhCQnBCdUpUQmNUc3I2QVE3blBlLWhRVENubjItcXc?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-01T08:44:44Z",
-      "likes": 35
+      "publishedAt": "2026-12-01T13:17:18Z",
+      "likes": 28
     },
     {
-      "id": "p_cars_news_1419025804",
-      "title": "Lada Azimut 2026: тест-драйв новинки, цена, комплектация, дизайн, механика, стоит ли покупать, обзо…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: https://lenta.news/.",
+      "id": "p_cars_news_2267787596",
+      "title": "Как Rockstar переосмыслили автомобильную культуру в GTA 6 и превзошли любую игру про гонки - PlayGr…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: PlayGround.ru.",
       "emoji": "🚗",
-      "sourceName": "https://lenta.news/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IQkhSTEptNmVKdmlNMnRYTUgzVkxReFd4TXN1VnE1VzZWYUpkWFh3eWxBN2JzU0ZjT2FIc0JQVlFsOEdXdGdvZEVmOXhtdHJFVHlhajgxSXMzN0FyX2Nicw?oc=5",
+      "sourceName": "PlayGround.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYUZPanRzYjhTY0wtQXlpWGlMWmh6X3lzNVhlUjlGa2xEY3dETjd4SG1jOFh6akViUmF1b2ZDZHVKQWlVREhkVEstUkpnWUpHS21KamFuaWhDQzZEWm9HeHhWbXZlZE5DTm9MWllBalVtS0wxUnBrSDc5bXdIYkVMZlVLMDhJNFZ5dGVYN0kyTnFZYkJkdVFscjlZSWF3UWtHUlljNVZIcWVHaGV2REs1YUZnMWFQWTFIRWtkTlZiUGFRUXQ5RUdGOW9hTERTYzFMT3RsMXM4Zw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-01T08:21:00Z",
-      "likes": 61
+      "publishedAt": "2026-12-01T09:30:02Z",
+      "likes": 47
     },
     {
-      "id": "p_cars_news_2516028972",
-      "title": "Взяли на тест Lada Azimut — как он едет? - prospect.com.ru",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: prospect.com.ru.",
+      "id": "p_cars_news_3985105706",
+      "title": "РСА назвал регионы с максимальной частотой страховых случаев по ОСАГО - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
       "emoji": "🚗",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMWFaSWRXa0pfS1dZZ0RPWVJjUWthVFBQQmRqUEdjZ1gtWkJlaXhUeVNMeTNrUWY4YWY4RmNlNzIybVhBc1dGRVFidFVNd194aXpFQlF1dlB5bnVCamVfa0dGUFFRR0N0MVFVbDJRTFNZZTRDWHZMVXVMWnFDS1doRmhYNGM1cTQ?oc=5",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeXpvTTY3bWI2cWhVV3pkbEFoS3JLSmZBN0VhanljLUkyQURGdG5vMU5EMVZRUXR6OGUtZU5rYlgzZTQxWk9PdVQ0akRTeXRiRm1QSE01NTEwbjNYWXVFQnBldURHN010UUJTMl93aFNSV2Z5eXkzcm9nc3RUbW9IRWQyZ0w5SzRTUWZDWjF0a2N0cm12NXF5UWk4eHpoX0tuQm5JQmJMd3V6TG8xU1HSAa4BQVVfeXFMUHl6b002N21iNnFoVVd6ZGxBaEtyS0pmQTdFYWp5Yy1JMkFERnRubzFORDFWUVF0ejhlLWVOa2JYM2U0MVpPT3VUNGpEU3l0YkZtUEhNNTUxMG4zWFl1RUJwZXVERzdNdFFCUzJfd2hTUldmeXl5M3JvZ3N0VG1vSEVkMmdMOUs0U1FmQ1oxdGtjdHJtdjVxeVFpOHh6aF9LbkJuSUJiTHd1ekxvMVNR?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-01T08:02:41Z",
-      "likes": 24
-    },
-    {
-      "id": "p_cars_news_619472429",
-      "title": "В России вернулись госскидки на новые автомобили до 40%: как получить льготный автокредит с 1 декаб…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
-      "emoji": "🚗",
-      "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uR3FDS3NaNm9QWEhXNWY3aWdCZGRQM3JmMVAzWm5GSUdsbEJzbGRfZ1h6ZmFOZFNaME9RX1lCS2pLc2J1MHBZcUItQ2l3UGx4UWdTNdIBVEFVX3lxTE1uR3FDS3NaNm9QWEhXNWY3aWdCZGRQM3JmMVAzWm5GSUdsbEJzbGRfZ1h6ZmFOZFNaME9RX1lCS2pLc2J1MHBZcUItQ2l3UGx4UWdTNQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-01T07:53:48Z",
-      "likes": 12
-    },
-    {
-      "id": "p_cars_news_3389329644",
-      "title": "«Лада» против Toyota и Volkswagen: названы самые продаваемые в России автомобили с пробегом - Автон…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
-      "emoji": "🚗",
-      "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpcXdUTkV6ME9nMS1GQUlMbjEwUWh1QVBpcExhUTRDTThhTHpxd1lOQXlZSnRqSF9vREVHU3QwNVkzcC1nQjFlRGI2ZUxhekxqbTM1SkxDVWg3aGlwd3FpTGFmMGFPWkpPR0I1clNLam0tUzJVczFRdtIBeEFVX3lxTFBpcXdUTkV6ME9nMS1GQUlMbjEwUWh1QVBpcExhUTRDTThhTHpxd1lOQXlZSnRqSF9vREVHU3QwNVkzcC1nQjFlRGI2ZUxhekxqbTM1SkxDVWg3aGlwd3FpTGFmMGFPWkpPR0I1clNLam0tUzJVczFRdg?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-01T07:32:55Z",
+      "publishedAt": "2026-12-01T08:53:06Z",
       "likes": 7
+    },
+    {
+      "id": "p_cars_news_3682902250",
+      "title": "General Motors может возродить Chevrolet Joy в виде электромобиля - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "emoji": "🚗",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYzg2VXRldk02WVdGbk1QWHppMVVrdTNlRGNlY1JyR2s4VUl1VG1mWXlKWC1TM2xqbmlZejVGeWxiNTBZdlFZYTN0Z3VVYm43b2x4TXhVLVdlekVtcFMtQ29zWG41X1RrYmNuMzdtQXNHQ3dJTTZVWGxSWGJWVjR4eTk3UUk5M1VTaGFvOUl6YUNlbTUtcDg5VlBsNU44QVE5N1QwYdIBqAFBVV95cUxPcFEyc1laY3BWa2J1UnBXRGRvVjBHWUpCMXlVUDhGQkN1bkRIamFUc05kMGxsMUw5TjVaVy1EX3ZvQVp5b2JxdDgxckdSQ2V0aDhlTEd3WmJObVhvbnFfUWJJYUdWZGNjeEludWNTdkJ2N1M1VDVHN21GYkJ0anZXNE9kUGhWT2FuTnNYeF9vc2tIMk5DNDREYkF0SnExVmdwSzFkdVJRVHY?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-01T07:51:55Z",
+      "likes": 49
+    },
+    {
+      "id": "p_cars_news_555759478",
+      "title": "В России предложили уточнить порядок выплат по ОСАГО при ремонте дороже 400 тысяч рублей - Тарантас…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "emoji": "🚗",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYXhpczVTZkRodFRkSjRHWmg0VDNYYWRoZDFEWnRLYmtGUE5LMWVzNVhDNV9TSF9Ed3BTTE5yTjlWQm1Sb0J3RWNVYkhTTUJyN0UzbXZQVnZhTU45VEhLbzFFajVNQ09xRDYwS1B6cTZzTEVPM29pbkNHTzdFTzVWUkdmSEtUYk1EeDY2UUY3a1QzS3ZLQ1EwSXdRR0dlVVlQM0hIYUtUNzlid3ljdGF1VkFpU19GcnBQa1gyNjhsWVkzVDJCSmE2b9IBzAFBVV95cUxQd2w4WXVKV3hMeXhkNmkyLWZpakF2UnpHMFVRMjF5YmhwNkd5NG9RcnNhUlZ1X0xXdGN2RW85clVuaVZnVUtkeU1XUnN4LURHZ3dWdUxoQllqTlcwbGdjcS12RlZZWklqdXBwWkMzZHQ5UFluQVFqai0yYkFzRFpyV3pQQlNZNkRzRG9VSUlxREtTenVtVVJVdWZjZF9LUFhPMlpJVG5wUnc3ZmM0QTY5Wkl4eHBObGtBYmNZVWpMaTFJbzZIU2E0b190UHE?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-01T07:25:17Z",
+      "likes": 90
     }
   ]
 }
