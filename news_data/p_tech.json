@@ -1,19 +1,52 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-01T06:58:56.631161Z",
+  "updatedAt": "2026-12-01T09:23:18.993202Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_3202491815",
-      "title": "HyperPC: Высокопроизводительные серверы становятся мейнстримом в России - prospect.com.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "id": "p_tech_news_4068271509",
+      "title": "К 2030 году ульяновцам обещали массовое внедрение ИИ - Рупор 73",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Рупор 73.",
       "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR09BQ1p1NU1FS0RxV0w2WldnM2VWRVY5aGN6UnJxSEpsZDJ5WlVWNXhROEhLQmotYU84YjZ4UURxck1tUXhpeHRqT2hsMmxzS3FLNWtDQnZaajhfVWE1X1ZreUplUlh5bFBtNDdDM1VkRTY2bEFBV0ZxQmtPNlpHWFFReTAxZmNGUFZJNTNVak5aV044eW9JX2w1cEZoR3hIa2M2NXNnQTV2VWFMTEt3MGFBMA?oc=5",
+      "sourceName": "Рупор 73",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMTc1WGxlQ0twTHJJVEp6Yzd5d1IxbDBsMmVZU2dIXzhscVlCaG9POFhhZEFjWERaelJpTjMwWlh0WU10aEF0d2stT3d0M0VKS2ZMWnJsWEExM01nTDNVQTBKeFZRUGVRVTRDNWsxcDlPU0dRaVN3YklIRkM5N0ZpMl9PZ3czcExpQURPMG9RWFVHaTZLT3FpbENPczV6TTNR?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-01T06:23:22Z",
-      "likes": 74
+      "publishedAt": "2026-12-01T09:19:37Z",
+      "likes": 52
+    },
+    {
+      "id": "p_tech_news_4248915284",
+      "title": "Как настроить Android, чтобы смартфон автоматически блокировался при краже - iXBT.com",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
+      "emoji": "💻",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZHQxUWFMQ0dfNnYyUWlxTWc5cDR1VlNxN2pvRTlST2o2QWlvaTZuS2x6S2Npd3BYZFNyYjg2b29ZS2Y4YVlUV1paYnphbWNIRkdMV3RzUzE4UHo5ZGZIdmVPdXZiWDNGQmJJSFBQZ01qTV9hQ1RjVzV0YmRHbjNYa2t0Y1M0M2NFTmExUzM0N0h2Qk5KcFRPc0ZXUVdDYllLMDd2VVZTcUE4NGRMaDkwbEtLTFgzY1loLUHSAboBQVVfeXFMUGR0MVFhTENHXzZ2MlFpcU1nOXA0dVZTcTdqb0U5Uk9qNkFpb2k2bktsektjaXdwWGRTcmI4Nm9vWUtmOGFZVFdaWmJ6YW1jSEZHTFd0c1MxOFB6OWRmSHZlT3V2YlgzRkJiSUhQUGdNak1fYUNUY1c1dGJkR24zWGtrdGNTNDNjRU5hMVMzNDdIdkJOSnBUT3NGV1FXQ2JZSzA3dlVWU3FBODRkTGg5MGxLS0xYM2NZaC1B?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-01T09:01:46Z",
+      "likes": 76
+    },
+    {
+      "id": "p_tech_news_750494317",
+      "title": "Снятие наличных больше не будет прежним: Сбербанк запустил ИИ-банкоматы по всей стране — вот что он…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Банки Юга.ру.",
+      "emoji": "💻",
+      "sourceName": "Банки Юга.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9JNlZHZEJiUFMwZFhKUnctZnlzNXRkT0pfanZYZlJlS1VzU1BPcWR2QkdUUHVrVTFBODJrVkFkbnFpOElBUWtteFNuLUbSAVJBVV95cUxQeWxXQXRCcHQwQ1pOU2RoOWkyb2RaaWRLclRsMUFJYnh1dEJ6X0IwOXhHSUJXeGREeVBFNmVsME95d29GUlR2Z3NFaVAtd1BHZzZR?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-01T07:55:04Z",
+      "likes": 66
+    },
+    {
+      "id": "p_tech_news_2453470321",
+      "title": "Nothing Ear (note) выйдет 8 декабря с приложением Essential - itzine.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: itzine.ru.",
+      "emoji": "💻",
+      "sourceName": "itzine.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaWRxMEpsWVlCMHJVU2szNVZjWWliLU9zSlpiNER6dHp5THBtM09ZSk90d3NvSkE0aTFHNmdHTGt3b1lyakFjZ1liMXp1VGY5NlJZX1lxVHFzb3dBOEhkczZBakwyYUg0SUdBWEhJc0hMYTF6VGZ2Yko2dGF4ZU0xYmpBR0x0TGNMbk8td3RqN3NYZ9IBmgFBVV95cUxPZ0lGbWdrQzFER0VkTGtUTlhIdzh5R2d3YUgtWVBsM0VaX040T2ZsZUdUbUNDS09KUmhlTW5Xakg4djZCQVptVXdDWVB1LXNQSEJkUmcxZ0RBQXV6ZmstT3FNWWdRR1I5cVVTaXJ6WFVIekJlQ09vdkRZYzZHX0o5UmFpT3dmRGM1QkxTb1lkci1wUW5tSFVraEV3?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-01T07:07:45Z",
+      "likes": 29
     },
     {
       "id": "p_tech_news_3604214573",
@@ -25,39 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-01T05:54:59Z",
       "likes": 3
-    },
-    {
-      "id": "p_tech_news_2859036390",
-      "title": "Топ-13 нейросетей для создания музыки в 2026 году: бесплатные сервисы для генерации песен - skillbo…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: skillbox.ru.",
-      "emoji": "💻",
-      "sourceName": "skillbox.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzOTUtX1lESnROanVvQkdoMkJCUEhKX1VTSVBfY0lHY0xJSl85VUlCTHpad0FySEJCRF9RZlRQNk5wSmhseXZuUk54emFKT1hUMm1tUWROV1ZsLWpqUEtRNTl3eDkxc0dVaHB2Znhmb1RLR2RIMlQzbw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-01T05:32:04Z",
-      "likes": 63
-    },
-    {
-      "id": "p_tech_news_3912289887",
-      "title": "Башкирские электросетевики внедрили цифровые ИИ-технологии - Resbash.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Resbash.ru.",
-      "emoji": "💻",
-      "sourceName": "Resbash.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVnNwNTk0UDY0cjI0dGJOOEZVcURBOE82eHViSTBtbGh2VkQzbmFpVW94UkpYS0FIZkIxaVBBV192azFPWHFfVkJia0tadnFBaHQzSXJIRzBKU3R5bUpmY0dJMnk2TXZVZkJqQmdDMnhkc1hsYzUtNEl3MVdCMVVLeHBfZlVqQTdnTW5zNFF1bk1FTEtHZVc2QWFvQ3oxRmRTcVFFOEJ4blhUbFRpUVE5WVZRRm83UQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-01T05:02:27Z",
-      "likes": 62
-    },
-    {
-      "id": "p_tech_news_3842279904",
-      "title": "ASUS: новые ИИ-угрозы требуют новых подходов - PROFIT.kz",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: PROFIT.kz.",
-      "emoji": "💻",
-      "sourceName": "PROFIT.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOODNaU3REUF83cUlMWmo4Y3dzLTZIWWw2WnAwWUluTkpJUmFFUXphLVVZYk9WV2FDYWtMMkVkOFB3c2haTDB4Ql92TWRsa1VDZF81WHpHWllfSFhza1F0cV80bm8xaXNGc3BqaG5TSzVycFhJVmdYXzc0b3paR2hFNlhSUHlFQ0E?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-01T04:00:00Z",
-      "likes": 4
     }
   ]
 }

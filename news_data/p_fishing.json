@@ -1,9 +1,31 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-01T06:58:56.631161Z",
-  "source": "google-rss+bing-rss",
+  "updatedAt": "2026-12-01T09:23:18.993202Z",
+  "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_fishing_news_4030237497",
+      "title": "Минсельхоз утвердил новые ограничения на вылов горбуши и креветки на Сахалине - www.sakhalin.kp.med…",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: www.sakhalin.kp.media.",
+      "emoji": "🎣",
+      "sourceName": "www.sakhalin.kp.media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lWWY1Yk96UHFBZHpqZlN0eG4zT3ZiTWN3RURXU0FrSm00bjhleGNJc0pZZFozZ0xoYUNrMm5oRWVKUGdJcUJhUU5mREpDeERBTUluRHN0bk8zTGswTlJF?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-01T09:22:48Z",
+      "likes": 57
+    },
+    {
+      "id": "p_fishing_news_780034218",
+      "title": "Десять стран согласовали общие правила преследования судов за незаконный вылов рыбы - НИА «Экология",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: НИА «Экология.",
+      "emoji": "🎣",
+      "sourceName": "НИА «Экология",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1mSkM5SVZJSEZiNVFZeVBMTEtJQVVybEZGRUI5OXRTTEhTYWJnUDVQZ3hBWXFyRk85YzY0OFMwSkdiWFQ3RERyZ3hR?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-01T08:04:39Z",
+      "likes": 7
+    },
     {
       "id": "p_fishing_news_3831052065",
       "title": "Рыбаков Дальнего Востока ждут изменения правил - Fishnews",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-11-30T15:08:08Z",
       "likes": 48
-    },
-    {
-      "id": "p_fishing_news_112397020",
-      "title": "10 крючков на жерлицах: что нужно знать о зимней рыбалке новичкам - КУ66",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: КУ66.",
-      "emoji": "🎣",
-      "sourceName": "КУ66",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWjd6Y3l3ZHNOb0pQdVlZamhDdVFjQmxzYzdjM0UwSFphM3ZHQmszQ01nMU4tV2dnQndJUlF4SnZ6Q0FLNWdLdU9RYS1ieE51ak4tMFpEZDdfaUFubmkxVlBSc2M0UmxtTnRMNVdXTUFnUFQ1YkE4SDRUd2lDdGlaZTB6d01VY2dtc3J1X2hHS3dnS1pVbmRN?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-30T10:05:31Z",
-      "likes": 41
-    },
-    {
-      "id": "p_fishing_news_1754987638",
-      "title": "Лунный календарь рыбака на декабрь 2026: когда рыба будет клевать лучше всего",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: РИА URA.RU.",
-      "emoji": "🎣",
-      "sourceName": "РИА URA.RU",
-      "sourceUrl": "https://ura.news/articles/1053146621",
-      "tag": "Природа",
-      "publishedAt": "2026-11-23T08:55:00Z",
-      "likes": 72
     }
   ]
 }

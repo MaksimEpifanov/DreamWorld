@@ -1,63 +1,63 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-01T06:58:56.631161Z",
+  "updatedAt": "2026-12-01T09:23:18.993202Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_animals_news_3758191777",
-      "title": "Приют «Ковчег»: шесть лет спасения животных, которым больше некуда идти - Economist.kg",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Economist.kg.",
+      "id": "p_animals_news_783240288",
+      "title": "Трагедия в Гостомеле: ночной пожар в приюте унес жизни десятков животных, выжили всего восемь кошек…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: ТСН.",
       "emoji": "🐾",
-      "sourceName": "Economist.kg",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcTZQVEhCRG9qRVZYMjhiemVWbE5nRTc4SllzcEdndzNNX2N0XzFSWWxzMGRqOTliTUZ4ZG1nUHJRU05TeUd5N1ZoUmF3Q0ZBX0djVzUyTy1jTDJQdS1EenE0Nzk5TDdvcDNYd2J6VFFHY3gxUmUxZVJua2Q0NWQ1WFR3?oc=5",
+      "sourceName": "ТСН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdERzd3lFdWVQQkdLZGM2VFhtRmZiU0JValRlZmpXU21kb3F3NUMzUHVNQVJnU3piM3dEZ3U2cXNiMFo1VEtMRFhHMk5FUWpULVlXNzMwd2Uyem54MW15WVRWTk9RSF9EVk0zbF9SUGoxMktRUUV6c1NSSEF4UE14aDFkalJ0NjY0ekY5Qm5nMzVtcTlPamJNczlDTGpFMHFuMHd3Q0x0NXQ4UnhxQzF0STAxY1RZTmctZTJTQmV4U0JBLVNPM211enJpSkNhX1BINlBsWFE5a0JBVDRkMXpj0gHkAUFVX3lxTFA5bjh6VVhENm42TlBkTFNnemtOZ0pYaURxS0JqendfZ0E5OGkzUWxUdW82bDlvQ1dlQ2tDNVNFMG1kTTFuVGZreDFBSWFwNS1XMmFRbFJjcnhtUzdsX0pCS2c1Tk9KV0xkbklxS01pZ0lXX1ZNeFd6ZW5pNXlmTzBVTFZWZVlESEtnUVM3TENUQmJKOHdkaVU1aWZiRzFTcER1aEhEd0NpRVEtU2l2Vk5ubnFWc3B6V0xwMXlDaWdUZGZQS2FVd2dFMHc0T3I2SXNRWnpBR1RCYmtlMTZza1Itak1HRw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-01T06:26:20Z",
-      "likes": 37
+      "publishedAt": "2026-12-01T08:51:50Z",
+      "likes": 69
     },
     {
-      "id": "p_animals_news_2271798039",
-      "title": "Погибло большое количество животных: в приюте под Киевом вспыхнул пожар - Главред",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Главред.",
+      "id": "p_animals_news_2150268340",
+      "title": "Таймырский колледж собирает помощь для кошачьего мини-приюта - Новости «Северного Города»",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Новости «Северного Города».",
       "emoji": "🐾",
-      "sourceName": "Главред",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR0dnY2MzS0VhSGh2Y29uTlBkY2o0bktXWEJ0WVhXQkpqMEJaTllXckd0YnFuYkJobGdYVXRoXzNobExPaTc5VGFZTnl6VHpoV05YT1NKeDRqQlZQRUx5UGVTQ0VxLXVZZ20zTk03bjNxaEJIZGxsempxcHdhYlZMN1RsbWdlcENsSzkzb3lpdk8taGhuWTNhb3ZkdWFtTnUzTVYzVTVQNkpmSTIzNmZsR3g1NEQ2MEpYYXM3QUFOc9IBxAFBVV95cUxQcUhLQkZUWVVUNkVCWnd1MzBOWE5HTzB2Zk56YXpqM2xpMW5vRUhQYjlVQkpjVjE4bnB5eFRGeW13MjFOZzBRMmVqVjVMaXpIVnk1RGs2TVVhNDVaQXpYWm9RZFNoOVMySkpjMUJfYmlqRmlldzNBdXNZMVZyaFZOeE5UWGNPQUxKRXNtOXd5a0xoSE1nNk53T2c1VnV5MXVGeVBhRnc5UzFXS3R4azJiWVQ0cVNrak1fMDRJRG9jNGUxcXdF?oc=5",
+      "sourceName": "Новости «Северного Города»",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRzNZNG1nQ2M2X3VLcTBIY1JVQUU3V0JUY3JzV1RhdkJ0ODBESnowUmpfYTRsckJBLXhrX0tXcHc0a1dtM2VZWFYwREtycHRBTHRGZktwaTYzTkx2cFRNaWhnaVhFRGdOSnFrSFpyd1B4S3ZNcDl6QWNqUVlYNVdzbEREdENVbW1vOHYtWDRKM1NfMEhFUlI1OGFzT0c3M21rdFRKaGZB?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-01T05:27:00Z",
-      "likes": 77
+      "publishedAt": "2026-12-01T08:20:00Z",
+      "likes": 29
     },
     {
-      "id": "p_animals_news_2075456142",
-      "title": "На Киевщине горит приют для животных: на месте работает ГСЧС - Novyny.LIVE",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Novyny.LIVE.",
+      "id": "p_animals_news_1229440212",
+      "title": "«Ковчег»: шесть лет спасения животных, которым больше некуда идти - 24.KG",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: 24.KG.",
       "emoji": "🐾",
-      "sourceName": "Novyny.LIVE",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRFVzbjJlbUZnaDU2Y0R0SXZMN2RENVU0TjJrWEtMRU5ESDIwTmV4MUl4TE1Rc3hjWHhXd281M0lKYnd2WEo5QlBIYjVHU3o5d1V6Z05vbWgta19RVGVnN0NqdG1yT2FWVkE5Y0F6OVljTk1UblNuV2xUamdoTk9jT2ZENkpnRkhCSURLTHVubTFGWmdPaVc3NjhPTkdDeU52NnNJZ0hrSmF3dXPSAbABQVVfeXFMTk5tZGZKbi1PYnRCODFPXzg2ZFdlUzhaS1l5SUNjdHJSQVJwY3FoMGNFTTVkRGdYa2kzck5YYlR1QTA0dlhqY29aQjc2U3d0MjZWSVRJRjMtVHRfMGVENEh5Z0RyRHlmQU1CdFdKWFp3aVNadEFUS1NBUFRLd3FuNUpTOWVkYzJoM3oxbXpYcDVQcUdVWXhuTzVrYTE2aGZIeXc4LUFKbm53YzNlMFFONnI?oc=5",
+      "sourceName": "24.KG",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWF82LWZFV3poSXQ1UVJSUDFCQXBwS1otSzE3S1VaRndVcGhJa2tWVVNTRmJOV0NJcmpSRTZvQzdtdV9xTTVHODdRYjQyeXIzSXJGeGlxRUNmSWR0N21hLXM1V2dHeHlELTdzZlJIc29SNWJxNWVuODhlcFp6WFo5a3lPWkZycTV6OC1ORUx2OA?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-01T04:01:50Z",
-      "likes": 10
+      "publishedAt": "2026-12-01T08:16:41Z",
+      "likes": 78
     },
     {
-      "id": "p_animals_news_757660357",
-      "title": "Слепые коты и животные с тяжелой судьбой обрели второй шанс в Брянске - Брянская Губерния",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Брянская Губерния.",
+      "id": "p_animals_news_3021011705",
+      "title": "Сотни щенков и взрослых собак в Нижнем Тагиле ждут новых хозяев - GOVP.info",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: GOVP.info.",
       "emoji": "🐾",
-      "sourceName": "Брянская Губерния",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hZE0xMXVTczJleDhBYTl0SFIxMXpTT3pWbFV5bEhqYUk5ak9UWWRfX0Z6WFREZEt6TXgzZGZFbHcwaXdpWktQdkRjQ1JMRGs?oc=5",
+      "sourceName": "GOVP.info",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE1kalpyMUstWkFGdllpMl9kZWNldy1hSVpqTl9FZG5WR2Q5enUzWjRlRXlJWkRpX3JXLWVucg?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-30T17:27:36Z",
-      "likes": 90
+      "publishedAt": "2026-12-01T08:12:48Z",
+      "likes": 35
     },
     {
-      "id": "p_animals_news_927539592",
-      "title": "Пожарные МЧС Москвы вспомнили истории спасения собак, кошек и попугаев - Newsroom24",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Newsroom24.",
+      "id": "p_animals_news_1088768543",
+      "title": "Живыми остались лишь восемь котов: подробности разрушительного пожара в приюте под Киевом - ФОКУС",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: ФОКУС.",
       "emoji": "🐾",
-      "sourceName": "Newsroom24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56UzZsUjhHZEp2MGgzd25RcnhZLXRtVURCYmNsNDVKLWt0aEx0X1ZqTmwxUHdqcXctS3ctQmpqOUpYWUg3cG1RQlNoeGROTnNoTHZ2LTRwYmVqWVB1S3dlUm5HZ1BTbmc1OUlMeg?oc=5",
+      "sourceName": "ФОКУС",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSFBYRUtHd3BzeHJwY0Zoc2VUODJlZXBjbl9FaEF0cnMzQWpwTjZqbVk2MWh6R203OHFnT1NtSWlJWW5qUnJ0OWM1YkluN0tmYlNiazJqTkF0TmozQk5ldl9wVExmMEg2LXliTUFQQmlvSjdjZGpGOEJLNk1ZM2ZnV0hLbU9kOFB6NDc00gGQAUFVX3lxTE1BNGwyejFkZWxTMUd1bWp0RjRPbE9EekFnalhIMzh5QklyMENsQmlQQ1ZLZUJZX2tieUdKTVBtMGh4dWJKMTN5aHdNU0NwZGpnZVVJaVZYRUkzbDVCZnhJX01sZTdpamM0ckNPdkRsM3FBTnc2Nmlidkw2VkJHUWRaRlZHQUJqQ3lPWjFhMlllMg?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-30T16:55:06Z",
-      "likes": 26
+      "publishedAt": "2026-12-01T07:41:13Z",
+      "likes": 22
     }
   ]
 }

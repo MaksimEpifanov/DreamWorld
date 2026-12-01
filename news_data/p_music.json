@@ -1,9 +1,20 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-01T06:58:56.631161Z",
+  "updatedAt": "2026-12-01T09:23:18.993202Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_music_news_1198760663",
+      "title": "Amazon Music назвала самых популярных исполнителей и песни 2026 года - ПрессОрг 24",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: ПрессОрг 24.",
+      "emoji": "🎵",
+      "sourceName": "ПрессОрг 24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43aHBxUzZtT1FjOFU4dGJPTXQ2WEtpWll6ZmZHTEhfelB4SGtzaHM0U3M4VklrUlZIZEFYMXViV045aTVsN2VLT3Jfc2hEdw?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-01T07:09:50Z",
+      "likes": 38
+    },
     {
       "id": "p_music_news_1166233497",
       "title": "Amazon Music назвала самых популярных исполнителей и песни 2026 года - Українські Національні Новин…",
@@ -16,48 +27,37 @@
       "likes": 22
     },
     {
-      "id": "p_music_news_3422492797",
-      "title": "Саундтрек к GTA VI установил рекорд, возглавив альбомный чарт Billboard 200 - LIGA.net",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: LIGA.net.",
+      "id": "p_music_news_1923312316",
+      "title": "Создана группа реагирования на проблемы с криптографией, выявляемые при помощи AI - prospect.com.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: prospect.com.ru.",
       "emoji": "🎵",
-      "sourceName": "LIGA.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOHZUU1FmbGY1eXdfTUhMY3RCODQ0SjFSZlR1d3VfNHhneWVQN1p4ZWRtem1mQ1pqdUhqdE5JdkdrcEdLM2pZLXRvNW5VMzhJNUU3NWFETHctY1pMZ3FqTW1RR0xJQlk0ejlCX01wb2ZJc3AwdUwyNnMwRmlnNzBRT2lDVUlnRHBKVk9feS0zZXAwaFZkbC13MWRDNllJcHlHLWxyUzMxZDZUSlZpQ1l3T3R30gG3AUFVX3lxTE9SUzBUX1BHVDNZa19MOUtGQW1OZ3ZraFR4ckhEaUhNbzNxbkJweDdXUWxQS1FQaGVLZkRxQUlVLS1UbjQ3SGt0MnRYN1F3NHBVVUFKT2RrNkFjNUQ1OEc4YUVub25Cb3lfWDFuQnAzLXc4bjV6V24wSnZqcHFaRUY5N0NLY19kRDB3RXdITG1zV2ZBWThVUkxPV0c1MWxTc3hIbGpXdFQ3OHZlS283NHREVFZhUkFOWQ?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWC1jeXgxakRLOGVYUVhGdXpQV20xWWRWZWluenBZNUV3QTR1NXFMUEVYdUxlRlp6Tm9qaDFhME9uTmZzb2FYOHF5Z3dLVXZ4dkEyazg2RGtJUEFBM21qM1ZMbmo5MFRlX2tGdEpOV25Mc2puNVE0Z3AwSEZRN1ZhVnRVLW1NbHpENWdVQTRHU0RHTEhYRXI1anNuZ3NBUmFKVW5OTHJOYzVncnhIX2xBMkRVZ25ZWGNlS0oxbk5XU1dMMUJtSFE?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-11-30T14:51:19Z",
-      "likes": 20
+      "publishedAt": "2026-12-01T03:32:06Z",
+      "likes": 87
     },
     {
-      "id": "p_music_news_2195613435",
-      "title": "Музыкальная вселенная «Технолайка» расширяется: вышел альбом «ЛАЙК Vol.2» - Пресс-релиз.ру",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Пресс-релиз.ру.",
+      "id": "p_music_news_2882797581",
+      "title": "Уроженец Братска ICEGERGERT получил две награды VK Музыка за 2026 год - Глагол. Иркутское обозрение",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Глагол. Иркутское обозрение.",
       "emoji": "🎵",
-      "sourceName": "Пресс-релиз.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KREh1eXBHNVQwNmREM1VnTlVpWHFBdlgwNjlfamM0cm5IYlhKeElXNmFCZU1TckVwMlNuVVptYzk5ekpaMGNBaEp2SWhfLXU0Y2RJS1BWQ0Rxb0xhUjJ0MVppVEJ1TkZxemtEeWtrUW1NWWVjUXNkb1Rraw?oc=5",
+      "sourceName": "Глагол. Иркутское обозрение",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10b3dJRGMyX2xrZDJ0ckFlbWctLWxqQkhiNVhwZmRQRmJiLTFranpvSndFdnJzZXRhVkFGbFZUS2M4OHlFZVgzbG96YmZtcWlp?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-11-30T14:48:56Z",
-      "likes": 83
+      "publishedAt": "2026-11-30T20:15:35Z",
+      "likes": 13
     },
     {
-      "id": "p_music_news_318965090",
-      "title": "Музыка из GTA 6 возглавила чарт Billboard 200 — это первый подобный успех саундтрека к видеоигре -…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Дзеркало тижня.",
+      "id": "p_music_news_3516127517",
+      "title": "Лана Дель Рей пишет новые альбомы и отвергает слухи о разводе · EIA - eia.media",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: eia.media.",
       "emoji": "🎵",
-      "sourceName": "Дзеркало тижня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSXJHVGlkWWtHY0p3bnp4UGF2Xy03VWZLZ0JxZU1uS1hXQUF5MHo5SnJqa05oOGJ3SF8xUHFRci1uNEl4WUFURmQwbzM5MzF1R0xwb3RSQlAxd2NIMUtVdEdLbU9vMWdzazhkcmcxMm1BcGpnRVp4a185NDRzMkIzMWQzVWNIOWxCNy1tNU41Z19lMVk4eEZ4dnZveldCNU5VeHNRUUdQbVNQclJ0RHFqVTNEcmxqNGhGRmZ3NHg0TzdKSjBOSVE?oc=5",
+      "sourceName": "eia.media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZTcxdHJycjc3TFY3S0RIZ0Q1TkU3Q01yR1Ytb2diNGh5T1VuZElWcS05WVVOUjZEdUItR3E3enlMbEFQMkFXOF9kZFpHUGxULXE4cWsyUGhEcjVYb183bGNzMWtjZzIwNkdWZGE3SDVpcllQLVRlRmtYN2VUamFmOTNyRTN6dkRKeXAxcFJqWmdFWkVvMlBmeGhfN2hkdjQ?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-11-30T14:43:23Z",
-      "likes": 11
-    },
-    {
-      "id": "p_music_news_1358064162",
-      "title": "Новый проект Вакарчука KOLO: песни, клип и дата выхода альбома - newday.kherson.ua",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: newday.kherson.ua.",
-      "emoji": "🎵",
-      "sourceName": "newday.kherson.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uNWMzQTM0QjlOUGp2UUNmb1ViZ1lsWkpiV2FXS292dThLUHN5NTJZRVNDekVPRWNhQkFicTZDV2dEX2xhSkJFSmp6TVdVWVdDdzZicUE2UGt5R1dyTExibg?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-11-30T13:35:27Z",
-      "likes": 74
+      "publishedAt": "2026-11-30T17:29:59Z",
+      "likes": 60
     }
   ]
 }

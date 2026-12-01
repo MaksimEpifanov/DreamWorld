@@ -1,63 +1,63 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-01T06:58:56.631161Z",
+  "updatedAt": "2026-12-01T09:23:18.993202Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_art_news_227844781",
-      "title": "4 декабря в Пермской художественной галерее откроется выставка «Императорская Россия» - 59.ru",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: 59.ru.",
+      "id": "p_art_news_1178829755",
+      "title": "Пора по домам: почему квартирные выставки и музеи снова в моде - Forbes.ru",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Forbes.ru.",
       "emoji": "🎨",
-      "sourceName": "59.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NWGJWZW15RmhtT3VOdDhzMENSeHBaR1daaENoclNOS1VhV2tOQk9XemM0OV82c1p1ZHN1ZmNubDdUaWhaenoxaThPRHNLeUs5SFJrZU5URTE0STd5alRobFZYOVhwcDlBSy10WVZLNA?oc=5",
+      "sourceName": "Forbes.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbnQxTVEtSzNuNU90cHZKQmhDRjlPeGNiMGxMR0tTaHdwQmgyU0xhRTdXMGFhN0NneXhIS3V5Y3czTkR2SldpMU4wWkZIU1JXSVZsRzdPOGJlTEJ3UVQxNzVWT3YtYm8zT2FPb1FDNjFLZ2lwcmJrWmVvQlZxMGlsWDRzZTloajNydGlvbFZ1Rnlwd3psS1ZhMDQwdXBuYzhja2tv?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-01T06:37:02Z",
+      "publishedAt": "2026-12-01T08:00:00Z",
+      "likes": 15
+    },
+    {
+      "id": "p_art_news_4176091941",
+      "title": "Персональная выставка Сергея Элояна - Твой Иркутск",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Твой Иркутск.",
+      "emoji": "🎨",
+      "sourceName": "Твой Иркутск",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tcXpfa2lLT0UtNFNUQkJFSVZBZ0dSLWtTbG5uZWVHUWZuZllNN202blpvUEFtYnRqZ0hTcjFTMTZOYWVQRm04UkFjUDBfRDU1YlhJSzRB?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-01T07:39:41Z",
+      "likes": 7
+    },
+    {
+      "id": "p_art_news_606961277",
+      "title": "В Русском музее обратятся к Василию Кандинскому - Культура Петербурга",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Культура Петербурга.",
+      "emoji": "🎨",
+      "sourceName": "Культура Петербурга",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSEk2aV9Gcjl4N0FVdE4yMmFnMUozM1ZuaTBTYVUwT0twdDdLYjc3WWNCaHE4N1pfc0NfTWZ4eDB3aTBTZ3ljYUExZGtEUXBDcmhJTldfdlU5aDlyTUdqdXdpb242bW5Xb25Sb1E1WjdjaW1HS0dUS1hWOFU2TDFnZlBHQ09ZQWFXT1pZ?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-01T07:33:15Z",
+      "likes": 86
+    },
+    {
+      "id": "p_art_news_611573605",
+      "title": "Выставка народного художника Сергея Элояна откроется в Иркутске - Первый Байкальский",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Первый Байкальский.",
+      "emoji": "🎨",
+      "sourceName": "Первый Байкальский",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmRBMjN4NjRYWER1bXAteEJYakpWUTVFSmtzT29MT05uSE5vMzRKbndxOW42YUQtbThQVE5LRHU1WXhGOXNZRTMteXVJYWhsUmZfQ3NaUl85a2dFY3lQNkN5UWJsU1B5UmZPZGJtLVg0bnVta0tSOHJzRGJwNVNsOFlVV0NJUWxnTVZiSTlsaDZNaGYxWklIdDRQSQ?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-01T07:07:42Z",
+      "likes": 74
+    },
+    {
+      "id": "p_art_news_1653599405",
+      "title": "«Искусство присутствия»: выставка ВЭБ.РФ объединила 16 художников - АртМосковия",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: АртМосковия.",
+      "emoji": "🎨",
+      "sourceName": "АртМосковия",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOU5xYUs4aWJVOEkxUmFvckVuQTlMZmtqbU43YUM2VmJhQ2dHLVNqbzNEUTNnckRkc2xQM3Bma2MwWmxkbjc5WFA4clViMC1CdUNPd3o5TTdNUnpkaE9Ea3ZDNU1KWTFFYU9odF9Jcl9ac2JER2NQVjdoVmZYNC1YemlocDFKTXh2eFp6U192T3lsbjBDRGc?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-01T06:50:17Z",
       "likes": 92
-    },
-    {
-      "id": "p_art_news_2421074160",
-      "title": "Арт-квартирники и спорт среди картин: что ждет посетителей «Московских мастерских» в декабре - mos.…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: mos.ru.",
-      "emoji": "🎨",
-      "sourceName": "mos.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDZ3NfRFR1QnNXQTFOTFdHNFFCT0FxckFlNXBGOE5DeUs0eVNyMHpZTkJIRl9VRGRFOU84S1RFd29IMC1RdkY2UzFTZE1GWGY5?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-01T04:04:01Z",
-      "likes": 78
-    },
-    {
-      "id": "p_art_news_1853086838",
-      "title": "Выставка белорусской декоративной резьбы XVII—XVIII веков открылась в Национальном художественном м…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: eia.media.",
-      "emoji": "🎨",
-      "sourceName": "eia.media",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fREN1LXJIZGlxbHdnQVpuWUNGdHZpRllialVOOTJSX3JpVnI0dWlxVThPVVVZQ1R5VjlDejFuUF9Jc1UyS1I5SjlzOFJSekVrclBqQURITzJ2bTdPVTh6WHBPLVg5UQ?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-01T04:04:00Z",
-      "likes": 57
-    },
-    {
-      "id": "p_art_news_326443665",
-      "title": "В музее Бремена картины повесили на уровне глаз такс - Европульс",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Европульс.",
-      "emoji": "🎨",
-      "sourceName": "Европульс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVUJ4M2tISEE4LVpXOFZieFBxUHpsd05XZFNhb1ZfRE9fb012R3ZUOHhkWWtabTFkTVAydDlGWHduNHYtbHUxcXIyb1NUdlVBdDN1V3BYWnA3aVR3cWtha21KREZiajVieEIza3FYczZQdExfc29qX09aOFdsd3pockRRTWdXcDVfU3A0QVVTVWNEaHBkWTRSOFpVWQ?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-01T04:02:09Z",
-      "likes": 84
-    },
-    {
-      "id": "p_art_news_3365671059",
-      "title": "На выставке Клуба молодых художников 2026 года представлены 136 картин, скульптур и керамических ра…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Vietnam.vn.",
-      "emoji": "🎨",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVXZNRHgySDZ6NjJ3SnY4T1BUTlk5Ri1qS0doMzhwdW9XWnFiU1U2dDdCTjZIalBqQlNQMXNrdFNyekZPTlQ0UFVraGVOYlFOZV9SZlpxZUlXWXotRFlkSEs1VV8xOEo2T1JXbEJwcU15cnV4RDhMdUhJbXl0NnVqeTJ0d1ktY3FpMmx6WXlQdFpyOHNXb3VEWUlHMlFubEtlRE0wLVNvSkVTdnpiMjMtSHk5eTc3OE0?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-01T03:38:48Z",
-      "likes": 24
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-01T06:58:56.631161Z",
+  "updatedAt": "2026-12-01T09:23:18.993202Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cars_news_3593760622",
-      "title": "В Forza Horizon 6 добавили новые машины и возможность менять двигатели. Полный список изменений - i…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: iXBT.games.",
+      "id": "p_cars_news_1191900856",
+      "title": "Большая зимняя распродажа: названо самое выгодное время для покупки нового автомобиля - Автоновости…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
       "emoji": "🚗",
-      "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ0NpQklkNS1ockVBSEpKcE12MWdud3ZUelpSM3BFVjJfNTh6WUJJUUc1NXJ1T2haWnM1MHl2THptODFuLXViV3N1U1RLTHpvaTl5ZEJSRFFqLVU0YkFnTWh2NThGay1Cc0VZcVFMdmFub28tVlMxaF9wcWpyVGhLYWRaQnVnQkdhMmVsT3NvajdOOGRwYVZTemc3YzM1Z0NNNUVrc2xwOVo3WFlfdkcweV96c3BaSjU5a0w5LW05TFdtMVRGbFJFRzVIbDFTd9IB0wFBVV95cUxQMFpmOFdXcWhqQ1V5emhpOG4zanBpMHNsVmpWb0F3ZU0xbWRDZnhURUxqVW5VYml5UTVjYlRLRmlTcUllbncyUG9sdnc5TjQ3SjFHMmRaTGh6NXhSZzVhNHJjQnh6WFE4MlpETjU4MjhVUUwxM2hLXzYzZERpSlNxT3hKelMwd2c5cjdBY2ZpZEVLdV85V3lRaUpSSWtxcmFMbGhPckFzeVk0Wnh3UGtZdE1FbjB5dXJZc1VPajdjcnRCQlpTbDVBUENIRkpCRHdiV1E0?oc=5",
+      "sourceName": "Автоновости дня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ORmZDdE5ub2EzcndKSUxaQU5kS1JONFdiMUlRNnRheG1Zc3JyYjd6aXVCNm9SUzROVXptemFhTENuOWZUNlpPSmYyV291MDjSAVRBVV95cUxNVmFiYWJYckk2U2c2ZnZIWF9PTlJaQUVYT3FpQnFRTFlmUUJxMHA1T0VORTBVTjlsNTNKOVBuRThrQmZ5cTBYM2NodkJ4UkRUX1V5WUE?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-01T04:20:00Z",
-      "likes": 45
+      "publishedAt": "2026-12-01T08:44:44Z",
+      "likes": 35
     },
     {
-      "id": "p_cars_news_869408435",
-      "title": "Evolute и Сбер разработают голосовое управление автомобильными сервисами - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "id": "p_cars_news_1419025804",
+      "title": "Lada Azimut 2026: тест-драйв новинки, цена, комплектация, дизайн, механика, стоит ли покупать, обзо…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: https://lenta.news/.",
       "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZi1SV2NiOURkb1BzZlZrZVN4NEowY3B3UGl2cXljM1pwNWtOem1yNmhfV2VURy04aVF6dnBmWjQzZ2Y2Y3ZhbVdaeXpIRjUyQV9rTGZBZjNoTFpRRjYxd2FuUUJZZDFMWnotdy14eVN6TGhIY1VDMkJiQzRkMHpXLWVVRV8yS29ScmdHNGJCVGtoLWpxOXE2aVk1TmItaHl5YTZFQjd5NFVTVUpf0gGwAUFVX3lxTE0tbmdSdnpVaGthVkVVQWtjdl93U2tJTHRuSGRnbXF5bmhaS2tHSl9lcHl5T2VXSWowWmRCVW16bXBsVXB2ZjFXekdDNThENlRXa0xIZE1MWEJtQzE3RVRLYmJMOHk3dHhYT3Rvcy1zb2NlOHd6MDlUclJ6M0V5QWZvcnRGSHI5dDkwMnZ0UzU2Vkdnc0RyOXpLZGhhUFVVMTJNSk9hMnF6MVhtLUpFT0ZD?oc=5",
+      "sourceName": "https://lenta.news/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IQkhSTEptNmVKdmlNMnRYTUgzVkxReFd4TXN1VnE1VzZWYUpkWFh3eWxBN2JzU0ZjT2FIc0JQVlFsOEdXdGdvZEVmOXhtdHJFVHlhajgxSXMzN0FyX2Nicw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-30T19:31:57Z",
+      "publishedAt": "2026-12-01T08:21:00Z",
+      "likes": 61
+    },
+    {
+      "id": "p_cars_news_2516028972",
+      "title": "Взяли на тест Lada Azimut — как он едет? - prospect.com.ru",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: prospect.com.ru.",
+      "emoji": "🚗",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMWFaSWRXa0pfS1dZZ0RPWVJjUWthVFBQQmRqUEdjZ1gtWkJlaXhUeVNMeTNrUWY4YWY4RmNlNzIybVhBc1dGRVFidFVNd194aXpFQlF1dlB5bnVCamVfa0dGUFFRR0N0MVFVbDJRTFNZZTRDWHZMVXVMWnFDS1doRmhYNGM1cTQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-01T08:02:41Z",
+      "likes": 24
+    },
+    {
+      "id": "p_cars_news_619472429",
+      "title": "В России вернулись госскидки на новые автомобили до 40%: как получить льготный автокредит с 1 декаб…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
+      "emoji": "🚗",
+      "sourceName": "Автоновости дня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uR3FDS3NaNm9QWEhXNWY3aWdCZGRQM3JmMVAzWm5GSUdsbEJzbGRfZ1h6ZmFOZFNaME9RX1lCS2pLc2J1MHBZcUItQ2l3UGx4UWdTNdIBVEFVX3lxTE1uR3FDS3NaNm9QWEhXNWY3aWdCZGRQM3JmMVAzWm5GSUdsbEJzbGRfZ1h6ZmFOZFNaME9RX1lCS2pLc2J1MHBZcUItQ2l3UGx4UWdTNQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-01T07:53:48Z",
       "likes": 12
     },
     {
-      "id": "p_cars_news_287487521",
-      "title": "Полицейский «Гелендваген», 1000-сильный Aston Martin и Mini с мотором от Tesla: главные премьеры тюнинг-шоу в Эссене -…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: RuNews24.",
+      "id": "p_cars_news_3389329644",
+      "title": "«Лада» против Toyota и Volkswagen: названы самые продаваемые в России автомобили с пробегом - Автон…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
       "emoji": "🚗",
-      "sourceName": "RuNews24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdDF2RmNUcHlVYy1uQVdkeGRQRTZHa18tY2dwSTlnRkV3ZnVVUW50UDN1QTV3eFRTck9sNDRRRnRwUk9SUnVFR1d2OEctem5qVkp0dnlVRmlraXV5c2ZaV2xiMEYwc216a1J2RE1pTnp1UjJjV1VqVUwzM2pwYkIzZVRZTnlDS09mZzY3RExtQ0x5cnNlTWJLbmpHUzlRWFVDOHNkMHNvaWNwSDlkLV9CUld1SlFkbWtTTjJrclo0R2ZqQkV0Q0d2MkdZRDYyOVNtazY0Ulg2a2puWGRoQmp6VGRjbG0xSlU?oc=5",
+      "sourceName": "Автоновости дня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpcXdUTkV6ME9nMS1GQUlMbjEwUWh1QVBpcExhUTRDTThhTHpxd1lOQXlZSnRqSF9vREVHU3QwNVkzcC1nQjFlRGI2ZUxhekxqbTM1SkxDVWg3aGlwd3FpTGFmMGFPWkpPR0I1clNLam0tUzJVczFRdtIBeEFVX3lxTFBpcXdUTkV6ME9nMS1GQUlMbjEwUWh1QVBpcExhUTRDTThhTHpxd1lOQXlZSnRqSF9vREVHU3QwNVkzcC1nQjFlRGI2ZUxhekxqbTM1SkxDVWg3aGlwd3FpTGFmMGFPWkpPR0I1clNLam0tUzJVczFRdg?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-30T17:22:00Z",
-      "likes": 38
-    },
-    {
-      "id": "p_cars_news_1259205396",
-      "title": "Tesla в сочетании с Mini и Brabus без крыши. Необычные тюнинг-проекты Essen Show - togliatti24.ru",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: togliatti24.ru.",
-      "emoji": "🚗",
-      "sourceName": "togliatti24.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN28wM2ZFMEJIMncwYVJzUDNOSUdnQ3BrakJSMTFRaENCd0w3cXZSZ01hTUR4eVRKekhpZDJmaG1kWS1NZV9FRERlSlVqVXh0Wl9OeTFmY2NIY3hwQmV6SW9vem56ZXgtWjdKcVowQkFPMUFFcXV6S0FsWVhwMWsyZXVBNWw5d09zWHkzbE1TSHFwR3htd011VWlKbTVlQi1DMkxGaUdkYnd0WXIwSmpMZnNR?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-11-30T14:26:22Z",
-      "likes": 83
-    },
-    {
-      "id": "p_cars_news_197324430",
-      "title": "АВТОВАЗ объявил цены на LADA Azimut: от 1 899 000 рублей - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
-      "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMkhtSG4xQ0YwM2VjR0NyRnJSY29ad04yVFM0N2t6N3BtRHhWbU83NU0wNkdZbU45MklqWVZlR1hiLXNQTUNXUldhY2xJWHdnWUh6WjYtVDRUVEFzVm9YQ1QtSm11aGUxbF9PMEdzdFBoR0NwcHo1SmpnbzNHSm1TQTBIUVU3Z3hrMlhBTU9sd0QxOXBQRGlj0gGbAUFVX3lxTFA0Y015OE9VeUJKQkF3VV9ES19INzdJU0JTamp2em1VTDZfdDQ3amU0OU5fTUgydlZ4QjRwUGEwWWRpNG8tUUptY29rdVRObUFPalpja3VhR213dGEyc2FDd1I2SGNoeGNpTWJocEpGaV9Qb0MtT3ZOLVkxeldScTMxRnBlcEprWms2Q3ZGSHd4VHEtRk91bllpa1dz?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-11-30T13:35:07Z",
-      "likes": 31
+      "publishedAt": "2026-12-01T07:32:55Z",
+      "likes": 7
     }
   ]
 }

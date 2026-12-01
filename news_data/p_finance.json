@@ -1,9 +1,42 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-01T06:58:56.631161Z",
+  "updatedAt": "2026-12-01T09:23:18.993202Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_2615994584",
+      "title": "Собянин подписал закон о бюджете Москвы на 2027–2029 годы - Ведомости",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Ведомости.",
+      "emoji": "💰",
+      "sourceName": "Ведомости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZWtkaURSWnh5V3FkLWpRdElWRlhualFqbFI1MFRjQnpjQnpWWG1vS2I2OFdCM0FPTDMwaE8wOTZDVk5IUjZaN0QzS3FONDA0TDZjZ0xsdWVlNEpuVkdGSDlmRXdnOWVHdkp5dU40YkpvRWdVcVpBZmJmUGlVbDM1U093?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-01T08:56:05Z",
+      "likes": 60
+    },
+    {
+      "id": "p_finance_news_3089407976",
+      "title": "«Финансовый десант» высадился на северо-западе Башкирии - Янаульские зори",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Янаульские зори.",
+      "emoji": "💰",
+      "sourceName": "Янаульские зори",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaFJCazdWRkt4QmdST0k2NHZOZXloSnB1NzBnQUFFT2lqYi1UaUZNY2NWeS1wbU15dEdZbks4TjROaWcwSXZBM0J2Z3ZrN0YtSzhZMmFTV3dwSk5jVDFBTWxZWVUxZGNlZFpLSmtiaDdSZFpYekhmQ0VEVTZVT185dVNmZ1F2YmxtcHVWY2w3NXVCNThWeXZnS0JvclpyRVFhWWRQWTJvNDlORWFDTnc?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-01T08:54:39Z",
+      "likes": 21
+    },
+    {
+      "id": "p_finance_news_4214491044",
+      "title": "«С 314 миллиардов до 1,5 триллиона»: как олимпиада в Сочи стала самым дорогим уроком экономики для…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Smart-Lab.",
+      "emoji": "💰",
+      "sourceName": "Smart-Lab",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1FVkZDOWo2ajFhWDI4Vk9sYWpqMURPdmhZQ1lVUmRNZHBuQlR3NWlhT3E5S0pJWURCT2U4cGd4ck9iSDN6QmF0RE50bnB1dw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-01T08:42:22Z",
+      "likes": 7
+    },
     {
       "id": "p_finance_news_4268524908",
       "title": "Изменение условий займа «Бюджет» (ООО МКК «Бюджетру») - Банки.ру",
@@ -12,7 +45,7 @@
       "sourceName": "Банки.ру",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5laFdOT2dFa21rbXZCNEFYUkVhRzdzVjM0VEROOURCVHNNdF9qM0NzaUVPWnZsWXdGNUNncG1lWHlZcmJJc2o2aE1zOFpacWV6V1d6T1Jn?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-01T05:00:00Z",
+      "publishedAt": "2026-12-01T05:34:30Z",
       "likes": 78
     },
     {
@@ -25,39 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-01T04:35:00Z",
       "likes": 63
-    },
-    {
-      "id": "p_finance_news_2033250583",
-      "title": "Компания Home Credit увеличивает инвестиции в обучение и расширяет возможности для развития своих с…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
-      "emoji": "💰",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLVNaNzM5dGJjMmtSbzBjS2JhOFU0RE4tMXoteDZ4RkpDTzRMaUdibFc4YVRucy13QVgwTlhXa2ZVZk1wQzJPMGJpTTlOa3ZHTDB4QUxGbG51Rk8ySHRyVjN0blpSLXhXS0h1Zmx0aG1YeGpiS0tSTXdUUGpYeVJmU0ZKY0lySkJlUTNQcXpIeE9YanlrZlNva215X0R2Zw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-01T04:14:44Z",
-      "likes": 80
-    },
-    {
-      "id": "p_finance_news_3345554328",
-      "title": "Общие доходы государственного бюджета Ханоя за первые 11 месяцев превысили годовой прогноз на 6,5%.…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
-      "emoji": "💰",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYVQ0NmFYY3Z0UUVoZ0tPXzMtM08xRHZYRWpYY0cyaTRMZmJSMXRMSngyc2RlUk9jQmVxS2pGaHJxT2E0ZjU2eElTMVc5V3BNalRQaEhCblg2dkswU0g5UGsxdVAwWWVnRG84dDlvZlZNbmJBLXEtak4zVFJsUU1mTDJtYjNMYndmc18zRDJjUG8zMFJCQ1RfMHpBakUyczBPeWxDQmpB?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-01T02:59:05Z",
-      "likes": 46
-    },
-    {
-      "id": "p_finance_news_868132762",
-      "title": "Льготный кредит на авто, технологический сбор и ЭКО для семей военнослужащих - Реальное время",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Реальное время.",
-      "emoji": "💰",
-      "sourceName": "Реальное время",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYnlIczFaRThQaXEtMUNXOTJ3MVhPVnlKZWJkX1FUMTJNcHhxdHFaR21iMFVBRHExbnl1M2tqUkFZYkNQMnBtM2RCMXNrbV96b01hVkdqemUzYXRHRkxmLUxqeDV1RDJLVTB4SW91eVlTNXZNb0dEZ25PbExDVWV4Mk4xWlczNFEtWmFFZ0I5TkxyaEpIb1AxWktKZERPUGt0QTIwTzZHMms?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-11-30T21:00:00Z",
-      "likes": 46
     }
   ]
 }

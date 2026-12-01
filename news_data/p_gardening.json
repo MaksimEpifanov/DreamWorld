@@ -1,9 +1,20 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-01T06:58:56.631161Z",
+  "updatedAt": "2026-12-01T09:23:18.993202Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_2754208962",
+      "title": "Грядки те же, а мешков с картошкой всё меньше: профессор назвал главную ошибку дачников - NewsInfo.…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: NewsInfo.Ru.",
+      "emoji": "🌱",
+      "sourceName": "NewsInfo.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BTDBURzBzV3BpOWdKWThvbko0TlQyTm9MYnNlSEJIYXRRc3VSZmNaUEVTdnZncGlhdjJvUThyUDNDN3loRTRQZEhCZmwyeFBjVlUzRTZwdlNYd092ZXhRZmdyakkyOUIz0gFuQVVfeXFMTnE4YlRGM2d2amdvT2twWjBWeDdfbHVfZzhNdl8xSEdrSmo2RjVfR3IxZU51cVg5RE5GdExjeVh3ZWlLbHF0MGFhejV3N3BkQTlVcDhhaGxQcUlveTFLR2pVOXpVWGE0b0lVd0cta3c?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-01T05:19:04Z",
+      "likes": 16
+    },
     {
       "id": "p_gardening_news_1441517924",
       "title": "Как не испортить виноград обрезкой? Советы опытного садовода - Новости Беларуси | БелТА",
@@ -38,26 +49,15 @@
       "likes": 21
     },
     {
-      "id": "p_gardening_news_1294370025",
-      "title": "Клубника до заморозков — 7 сортов на 2027 год: собираю ягоды с грядки с июня по октябрь - EAOMedia",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: EAOMedia.",
+      "id": "p_gardening_news_1094547225",
+      "title": "До 10 кг с куста: умные садоводы закупают уже сейчас — 3 мегаурожайных томата, с которыми все лето…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Vluki.ru.",
       "emoji": "🌱",
-      "sourceName": "EAOMedia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ZeEtFajV2ZGk0VUlTelZSSFVxTEwxYnpzb093U0FFY2tCdnVMZWxsSi1Ja2w3Z1RlSU9ZeWRMWEhLNkVUeTlZRw?oc=5",
+      "sourceName": "Vluki.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBOZ0ptRjd6WFZPYl9WV2tGdlhWMjVkVHY1TWYwOUJ4Vk1MYnh6RHg4Ul95MkhTdzlOQk1Odnp6cVZQdw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-30T19:15:00Z",
-      "likes": 13
-    },
-    {
-      "id": "p_gardening_news_2501465734",
-      "title": "Лунный посевной календарь на декабрь 2026 года: что посадить и какие работы выполнить зимой - Главк…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Главком.",
-      "emoji": "🌱",
-      "sourceName": "Главком",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbkNFR2pLNkY5NWk4QTEtdVN3LUNUQXd5M0NMNEwyOXRSWnNqODRQQmlWbDREN2V3UUhidDFpOVpDNWdCZlVoVEp6ZVEtTWdJU3BVMFhuZHpaMWFYdXAzTVFGQ3Ricnhid19lN19tSmsxZklLdnRheEFDRXJLc1RieFlaSzRKdEJfV3hGX242Z0Vhc1h2TWs2MnlEV3ZsQ0NxMFRod0E5TVVoQWF6amVHUWU1czlTLTk4ZndtaTh30gG-AUFVX3lxTE9uQ0VHaks2Rjk1aThBMS11U3ctQ1RBd3kzQ0w0TDI5dFJac2o4NFBCaVZsNEQ3ZXdRSGJ0MWk5WkM1Z0JmVWhUSnplUS1NZ0lTcFUwWG5keloxYVh1cDNNUUZDdGJyeGJ3X2U3X21KazFmSUt2dGF4QUNFcktzVGJ4WVpLNEp0Ql9XeEZfbjZnRWFzWHZNazYyeURXdmxDQ3EwVGh3QTlNVWhBYXpqZUdRZTVzOVMtOThmd21pOHc?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-30T18:01:52Z",
-      "likes": 69
+      "publishedAt": "2026-11-30T22:06:54Z",
+      "likes": 38
     }
   ]
 }

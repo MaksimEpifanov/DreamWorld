@@ -1,63 +1,63 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-01T06:58:56.631161Z",
+  "updatedAt": "2026-12-01T09:23:18.993202Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_food_news_798609238",
+      "id": "p_food_news_4049348210",
+      "title": "Оливье и «Шуба» отдыхают — готовлю салат «Красная жемчужина» за 5 минут до Нового года: сёмга, яйца…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Про Город Киров.",
+      "emoji": "🍜",
+      "sourceName": "Про Город Киров",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1NSGFHZE1Md3htR0M1Y0lsTi1tZlB3QzRfQ1BBck1XeVFnMEZEaDNuaTJXS25rMDRZQVF6NGdnbTF0eklJbENIRQ?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-01T09:04:04Z",
+      "likes": 75
+    },
+    {
+      "id": "p_food_news_4007816871",
+      "title": "«Вкус Якутии»: гастрономическое путешествие в ресторане «РекаОзероЛес» — Якутия.Инфо - Якутия.Инфо",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Якутия.Инфо.",
+      "emoji": "🍜",
+      "sourceName": "Якутия.Инфо",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR2dQR3VGRWVvWTF5MVNaenAxbTVUTTJGM0M4aXd5VnRMQ0Q2c0tuZ0hZVGJTOHhjYTNhcHlCZG5hajJqRFdjWFRQZF9la1pnN1N5WXR4MEZoUFRJaUJnTWFacEVhTUl1NjdQaHFlMUFsaVk5N0FYbGxPbDY0eXZuVGZ6SDFYSlRLOU11NmNkcDdUZXAtMks1VjRsNmVOOWI0OXpv?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-01T09:04:00Z",
+      "likes": 33
+    },
+    {
+      "id": "p_food_news_990337299",
+      "title": "Голода нет: как заменить майонез в оливье и селедке под шубой для пользы и вкуса - Новости Хабаровс…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Новости Хабаровска.",
+      "emoji": "🍜",
+      "sourceName": "Новости Хабаровска",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQdm1IblZyU0JWQU9QZ1J5ejRFY2dqRmVCSFZ5VXhUUGMxR1pRZTRLV25yTEJ1UmV1dkZNM05hQzVWVWtzNEdFVkVwWlpPWTZtdmtrdnctc2VyYVl5?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-01T07:02:51Z",
+      "likes": 92
+    },
+    {
+      "id": "p_food_news_4191825648",
+      "title": "Еда из «Гарри Поттера»: что из любимых продуктов волшебников можно найти во ВкусВилле - ВкусВилл",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: ВкусВилл.",
+      "emoji": "🍜",
+      "sourceName": "ВкусВилл",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbGhCMWJwcmFOY3NrRmhZUm9CaTNKSldKS0dDSGxTTUhLUXhZS2k4RGs4eE5Ba2liR0szbXNtaThDUlJ5Y3FodHlpZ3RIREJhbEswNzNtUDlvc1ZKMjFvX0dMS3Bka2xWWXRYbzNvekpfb3hxa29YYUJ4Qng0TVBKYWdGVWVWVXJUSjNMM3JYUUlUb2JmUXhiSzVXLTBuX2hvXzRsSkxJQ245WEFZUXRKMzBhYkw3V0NsS29IYXhaNnVJQUxB?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-01T07:00:00Z",
+      "likes": 37
+    },
+    {
+      "id": "p_food_news_1790336658",
       "title": "Как Россия веками присваивала украинский борщ и почему эта кулинарная аннексия потерпела крах - 24…",
       "summary": "Рецепты, вкусы и уютные ужины. Источник: 24 Канал.",
       "emoji": "🍜",
       "sourceName": "24 Канал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTzhDNHpmUnp5R05yZmdxT3p4Tl9zRFdNS1k1OWpYZm8wTDRrNExnaFFqYjV2aS1ESjJLaGVVWkNLVFBoWnMtYXpoRC1uS0NWRVVXQXRJbVBNdlh3SkswUW9GN21qVkRJRkh1WkdWTzFwNTZqMU9GdjBfYnc1c2s2MHlDMW43VzcwVzRqam84M0dUOUpZSW1TatIBngFBVV95cUxOZXBKRi1VVnJjeHhKeEFPWUtjWnFoQWpKM0VrT1ZZYUFrcEliSXlpQVV5NmsweFBOOHFEUFd0dVNPNXRrSUdHRktmbWNCbjJnUi1qVFhYRGJjQ240a1VON3pUWjRDZWU3U2VqTG5UU0lta1NQeHAxS0tud0ZGSmVzUmktSUFLQmt1UUFDd01MU1lWb1EwQWtDU0hjUi1UQQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZXBKRi1VVnJjeHhKeEFPWUtjWnFoQWpKM0VrT1ZZYUFrcEliSXlpQVV5NmsweFBOOHFEUFd0dVNPNXRrSUdHRktmbWNCbjJnUi1qVFhYRGJjQ240a1VON3pUWjRDZWU3U2VqTG5UU0lta1NQeHAxS0tud0ZGSmVzUmktSUFLQmt1UUFDd01MU1lWb1EwQWtDU0hjUi1UQdIBngFBVV95cUxOZXBKRi1VVnJjeHhKeEFPWUtjWnFoQWpKM0VrT1ZZYUFrcEliSXlpQVV5NmsweFBOOHFEUFd0dVNPNXRrSUdHRktmbWNCbjJnUi1qVFhYRGJjQ240a1VON3pUWjRDZWU3U2VqTG5UU0lta1NQeHAxS0tud0ZGSmVzUmktSUFLQmt1UUFDd01MU1lWb1EwQWtDU0hjUi1UQQ?oc=5",
       "tag": "Кулинария",
       "publishedAt": "2026-12-01T04:50:00Z",
-      "likes": 63
-    },
-    {
-      "id": "p_food_news_3414748878",
-      "title": "АСТВ объявляет конкурс рецептов: поделитесь любимым блюдом и выиграйте аэрогриль! - АСТВ",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: АСТВ.",
-      "emoji": "🍜",
-      "sourceName": "АСТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTjZLQ0xfSW9RaV9PcldIU1NEZUNyRWhwRXBiSHBYRjhSV3hob29MbnlERl9PUmY0NVAyeFlJdGpFSHZuMmN5UFFxTzBwM2lrQUh4MVBwUHJZZmdlZ0t1Q0NxbEk4dXdZclVxaC0zSmxrWkxwTzV3dWM2ZnRCVGttWkc4UGxmZDJoZ2RvazFxam1xZ1ZXakM0cG00ZW1PcFlVWWJiSklmSjI1RnVRdEpkZDdLNjJ6LUhUMFB4STBlVUFhR1U?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "likes": 51
-    },
-    {
-      "id": "p_food_news_2106664479",
-      "title": "Украинский Сочельник идет в ЮНЕСКО: какие блюда объединили три народа - MY.UA",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: MY.UA.",
-      "emoji": "🍜",
-      "sourceName": "MY.UA",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTUMxYkpJdWQtVVZQbjFrNTgwYjJvRnYzdXpLcXNxbHZRZGxxM0tnRFo5TXZfSTA2WDJva0JJNm5Tei1IZEJOVmVrcHp5S1p6X2dITUdTZV9jRTgxMEFoUnlWcXlKMGlqcEtrS2dISUdqVVloMDdMTVp6b0otbkJyRnZQdnZvdk93TUl5VzN5eU9lenZEYi1hWkN1OGJqajJxdnRKb0R1eTlOX3fSAbABQVVfeXFMTXBkWlFjRkxkYklIZFVfUzZUVGd4SkdyU3p3MUN5c0Jnb2QzNmFSQmZBX1lTVThvWWtkc1FxMGdqeXlRMDdmZ2t5dXRQNkFyWDVyRjE4dlhxYTdvZWF2aWZfcksybXhHSXItZ2lqT3ZMUThHMmlRT3ZxdHpxVDNEYzRkb2FGNm4tTldjZXc3Tl9vN0p3YmhjWUlBUDM3dFEybjJnX2lsX25Fam1pRDUyWHo?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-11-30T19:23:51Z",
-      "likes": 77
-    },
-    {
-      "id": "p_food_news_2105903057",
-      "title": "Новогоднее меню 2027: какие блюда приготовить для семейного праздника - 5.ua",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: 5.ua.",
-      "emoji": "🍜",
-      "sourceName": "5.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxVEx4V0ZKUHp3eVJzX21HSU1SYmIxbE04eXpHR281RUppQ19YR3FsY1p5dWR5NVc3RWM2MTZHV1dSSFRUTm5TQzNn?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-11-30T18:02:00Z",
-      "likes": 66
-    },
-    {
-      "id": "p_food_news_3188668114",
-      "title": "Вкуснейший хит новогоднего стола 2027: у гостей сведет слюни от этого салата - ProGorodNN",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: ProGorodNN.",
-      "emoji": "🍜",
-      "sourceName": "ProGorodNN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9tV3ByY1ZnWFE2OThneGw2UHNMLTBjV1hvM0xDRjFLQkhvdHAxWVFmbUNRWkRVbDNLRXRad3JoMjNjS0xRNDJFbQ?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-11-30T15:55:44Z",
-      "likes": 85
+      "likes": 4
     }
   ]
 }

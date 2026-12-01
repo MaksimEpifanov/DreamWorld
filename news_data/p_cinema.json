@@ -1,63 +1,63 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-01T06:58:56.631161Z",
+  "updatedAt": "2026-12-01T09:23:18.993202Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cinema_news_3416969562",
-      "title": "10 сериалов декабря 2026 года: от сериального «Гарри Поттера» до финала «Эмили в Париже» - TVCenter…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: TVCenter.ru.",
+      "id": "p_cinema_news_85741251",
+      "title": "Сериал \"Плохая обезьяна\" с Винсом Воном продлен на третий сезон - KinoNews.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: KinoNews.ru.",
       "emoji": "🎬",
-      "sourceName": "TVCenter.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZGJBN2VvYVIxRVdJdE1BUExna0VwMDNCNXpTOEtFbTNjcXpjdVhnUUo0OTVMbUhyUFZXOFJyV2RCeGkxdkJCcy1NMy00Yy1uUXEzTDFoenZoRk5GVWd4TXZWSklWOUhzQkYwRHdjbXVnQ3lBcGVzcnUtWGtXODFfM1VHeThnRUFjZTFzVjA1OUg5bXRJZWI5dVU3TTlLWDlnT2I0ZFB2a3R4d3BKUjNoaGhpQ05iVEQy?oc=5",
+      "sourceName": "KinoNews.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4ekZkVXRHZDJpdUoxVWNoOW9UTktVaUFKVG5jZnJ2Rmk1b1RuNGRKZjFiU19BNnluOHAxclhiNFhhSnR4X0J4NHI0YmhLVUNkWlHSAVJBVV95cUxQeHpGZFV0R2QyaXVKMVVjaDlvVE5LVWlBSlRuY2ZydkZpNW9UbjRkSmYxYlNfQTZ5bjhwMXJYYjRYYUp0eF9CeDRyNGJoS1VDZFpR?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-01T06:02:55Z",
-      "likes": 6
+      "publishedAt": "2026-12-01T07:40:21Z",
+      "likes": 5
     },
     {
-      "id": "p_cinema_news_2904088040",
-      "title": "Новые «Ландыши» всё ближе: Wink представил первое видео из специального сезона сериала - susanin.ne…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: susanin.news.",
+      "id": "p_cinema_news_1396816481",
+      "title": "Чем закончился 1-й сезон сериала «Алиса в Стране Чудес. Безумные приключения» и каким был финал - К…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино Mail.",
       "emoji": "🎬",
-      "sourceName": "susanin.news",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9pMlo3SXhCd19pYm9maWFVVTdQUHBpY3RCU0NuMGx3LU92UFJSNVZPaWQ0VUdleTIyMmpMQzI0OTM2cmNqMGJjMWxBbzZSdmU2U1J0aW5oaGlJR09HZmg0dU93?oc=5",
+      "sourceName": "Кино Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZVV2Q3NhVmlwLWF6bVA3Z0xUUEQtTEYyQmtxM181S0lmUW0wdWlTYVljRlBRNS1TOGk3X2sweHlHZFhIZ2pfRWxRZzlwVmZoNWtuRVJhUXFNdHlRVFBnLWpSYlF5T0RDak9yR193b0xfNkdPTm9JS3J4TFg1RDBNdXNVSU1PZmluWHUyWlA1cTQ4NW8wTTQ2Um9SVU41Y3RfdmdFQmJrYlQxZjNselhlUkl4MA?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-01T05:39:25Z",
-      "likes": 55
+      "publishedAt": "2026-12-01T07:38:31Z",
+      "likes": 4
     },
     {
-      "id": "p_cinema_news_33849441",
-      "title": "«Доктор Икс» (Doctor X: Mafia in White): сюжет, актеры - kinoryad.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: kinoryad.ru.",
+      "id": "p_cinema_news_1175715549",
+      "title": "В кресле пациента: известна дата премьеры четвертого сезона сериала «Триггер» с Максимом Матвеевым…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: http://tricolortvmag.ru.",
       "emoji": "🎬",
-      "sourceName": "kinoryad.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRkxYNU1laUppZlItZ3ItUWxlc21MQlNmaU9vZ0g2Q1lDSURsQzlLN1QyLUQ1Uk9HZW1ZTS1iQTBLM1lPTmtrYy12ZGo0SjlvTV8yQnF1ZXAzdVlmNTVvczMwU1BuajFwVkJ1UERFaGFuUEFOVUxVa2w0dmZzWGlTT3I2NDNvZUVwZC1ETg?oc=5",
+      "sourceName": "http://tricolortvmag.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQkw3dnY3eng0TW9xYzNhX2Vvd0JiQlhIajVJbzh1UVF0d1FqYlQ4RVhXNVVISVpNSGVheklsNkkxQUV1ZUpWbzlXd0VqWDd2VWVOV1YxWVRzdE9OSFIySHB2OFRCWWJTNllNdkFSZl80dWpMczczeG94TlZSNU9MQnBFTk5QdDBlM1BEWnoxTnZkWTB5SG1Kc3poLU5aWGtPa3B0MFUtRkU1WXBnMlU4cWxrWkJpa0k?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-01T04:54:08Z",
-      "likes": 9
+      "publishedAt": "2026-12-01T07:35:33Z",
+      "likes": 28
     },
     {
-      "id": "p_cinema_news_3673351517",
-      "title": "Любимые герои возвращаются: 6 сериалов, продолжения которых ждали годами - 24 Канал",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: 24 Канал.",
+      "id": "p_cinema_news_2267086944",
+      "title": "Бесплатное кино в Красноярске: выбираем фильмы на декабрь - Trk7",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Trk7.",
       "emoji": "🎬",
-      "sourceName": "24 Канал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTVFKRWtwendCX3VPT2ptUWllYzh3ZWRodnpQc3p1V1NQY0dfTFpxVVo2NGY3bkVUMzM4NkFSVFVpWEJsZ2xEcER1T2h2VHJ3OTE1RG5pN0RMcks3UnFSUmRGc3VhOVhsYWw4UHNlWnpKeDF4Mms1ZHlSY0FpN0Q5TU51VHp6dkFXNVFtT2UwY2VwTmpXazlB0gGcAUFVX3lxTFBTcTI0ZW9Zc28xR2thdG5tYmJlNVp1SUJYRFhVV1oxbG55OEJVOWMyRjBrOTNPNFByMjFNSTR5eFNLbnRxbHNwZC1LOXBWMXJrRjFqdlRBb1Y2QUJlX3IwOWlPN2FBMDRveWE1RkRiUkd4a1RVMnRfQk8tbkZJM1RTQU8zSDBTYzJEdUFaZVJCWmlJY29zZDVwSEZuSA?oc=5",
+      "sourceName": "Trk7",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBBWmRvS0RCcnJCWHM3Vm9fSlZsZDlUZWFoMjhOdjFQYlFoZ3N4elRWZFBWY0syakFRMGJHUldVc29sTG92Q2lJ?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-01T04:30:00Z",
-      "likes": 89
+      "publishedAt": "2026-12-01T07:23:15Z",
+      "likes": 92
     },
     {
-      "id": "p_cinema_news_390599432",
-      "title": "Исполнитель роли Берии в сериале «Сталин» рассказал о своем отношении к вождю - prospect.com.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: prospect.com.ru.",
+      "id": "p_cinema_news_2521648409",
+      "title": "«Коммерсант» и «Отпечатки» возглавили рейтинги самых популярных фильмов и сериалов - irbis.spb.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: irbis.spb.ru.",
       "emoji": "🎬",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa0Jub3RPaW9qNHVYblhmRWFvTHV6UUpCUjRlUklwZnpIcXNHakF2UnJ3T1ZjdVVFTWYyTTdkalJ4S0I0T0R5eWEtT25DS1hCQ3NWQ2JXUTNwenEzTGt3a1gzbjF3QWM4akFvQ040VE9ITFoxSFpqRDVoeFFOcmNxSS1iMGdnX1N3S0hKVzBOQUN2ekpNUlNFNDk1TjBuMTVQQlk0ZGZQQnRzXzlDdG9CWjdkZE5QQm1DeWc?oc=5",
+      "sourceName": "irbis.spb.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObmRuYS1qZUd4YjhZMXFPSVNEWDNBSzVydXJMZ3pKVXU5Qm5EX1pOM2ZMQVRtc1B3ZXo2Z3p4bEZQTnJnQjlaNGZMcEtMbnZWTURUOGU2UEg5LUlVeDRwc2dGMnNIOXNhVENQaWU2SXg1d3JTNUNaX3hvZU1jSE0xV0F5cHgwRU1sVEFZVTJsWk9WMDZNOHZTLXJIQUdzdnhnU2RtbFNDZ3NSR25OalIybWlNRGJiLXVIR3c?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-11-30T23:41:58Z",
-      "likes": 24
+      "publishedAt": "2026-12-01T07:11:31Z",
+      "likes": 27
     }
   ]
 }

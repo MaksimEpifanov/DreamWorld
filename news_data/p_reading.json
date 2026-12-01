@@ -1,9 +1,31 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-01T06:58:56.631161Z",
+  "updatedAt": "2026-12-01T09:23:18.993202Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_reading_news_2067722087",
+      "title": "В Баку состоялась презентация книги «Военно-стратегический анализ войны в Карабахе: 2020–2023» - ФО…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: 1News.az.",
+      "emoji": "📖",
+      "sourceName": "1News.az",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZWdfalppS2JWWk1lLW9UVGhmMjRKcGtEY0hqYmlkaF9EY2JmQWdHdkhmWjZrN0lyMzJwOTFkUVQzN3pQU19oTUUzOWt5WGZ3WS03cFdnRkM1VjE5NXFMQmV6M0lWUkJEMExwc0VoQWhZbG5pclhDaVo3YXd2ZjV5TmhjMk1CUU5BMkRJTjVpT2J5azZQVzFBT1BEcWtWZy1IbUpvZHctSlk2b1FCLURIUTE2RncybXdsNjJrX3dRTUR6dWFRaDZ2TVF6TzdXVXlMOUxwM2E1dw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-01T07:14:00Z",
+      "likes": 36
+    },
+    {
+      "id": "p_reading_news_1756225783",
+      "title": "Новый филиал библиотеки имени Н.А. Некрасова откроется возле станции метро «Рижская» - mos.ru",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: mos.ru.",
+      "emoji": "📖",
+      "sourceName": "mos.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ScTktUEotY2NGb19ocGhRdFVtSWlFSXplVnpuU1B5YXBqQXR5QnBOR2w4Y0pHV1VPbHJYRGFOdW5RNGYtUTFkblo1bUxqWGd6?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-01T07:02:03Z",
+      "likes": 39
+    },
     {
       "id": "p_reading_news_1170264476",
       "title": "Декабрьский выпуск каталога «Библиогид рекомендует» – 2026 - Российская государственная детская библиотека",
@@ -16,48 +38,26 @@
       "likes": 25
     },
     {
-      "id": "p_reading_news_2873562213",
-      "title": "Башкортостан получил статус «Территория книги и чтения» - Молодёжная газета",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Молодёжная газета.",
+      "id": "p_reading_news_1955026123",
+      "title": "Пекинская городская библиотека открывает новые возможности для читателей - Жэньминь жибао",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Жэньминь жибао.",
       "emoji": "📖",
-      "sourceName": "Молодёжная газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeW55Mm16UlBhM2UtZWQ3ZXoxTlZUYWZIRjVjSUtleVUtc1IwMFRsamc1WjhIZk5mcTdiRnBoNDNvYVhMV1RJcEl1bFI0d0ZwRlZ5WVRDbUlsOFdHemJxRzI2RjR3Z0Vyb3JlY0g2OUFVUDFXaEhQN1I2cEwzVEx5dlQ1bHhxR003S04tdDlRcDBOdk9FeWsxWERqdzI5bWd2eEhtX0lUTVFaTllxLXNR?oc=5",
+      "sourceName": "Жэньминь жибао",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzOTczaE5tX0JEbnBjTnlYdWJqUF81bFNBUmRFa2p1b3FTSGd0QnVwZ19UdGhfWGJWYkV6S2FfYzJBaDgzeURxREJuZlhpLXVjSWRNcEJ2cERYcWZTSGg4UnpyZFFTVjlnejd6M2IxTEI?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-01T05:42:00Z",
-      "likes": 86
+      "publishedAt": "2026-12-01T06:44:00Z",
+      "likes": 8
     },
     {
-      "id": "p_reading_news_2697045876",
-      "title": "Библиотеки Казахстана собрали 6,1 млн читателей - Mustafin Magazine",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Mustafin Magazine.",
+      "id": "p_reading_news_3142186762",
+      "title": "Дональд Кнут приостановил обработку новых сообщений об ошибках в своих книгах из‑за наплыва AI‑отчё…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Хабр.",
       "emoji": "📖",
-      "sourceName": "Mustafin Magazine",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeC1BRUlmTHB5Ykw2Z3ZieFd1Q21HQ250WjhjVUZfVFJMWW9iRE1abGw3UE1ES0JUVk50cFh5RHM3eEM2SUpSYWFiRTVURmNsTWlDeUFRNWJiU205dmFwMTZxZkxyT0FpWW1OekxPTy1USnA1VnB2YVNiZlVmRzhCUVpEcVVIZUE5RXFv?oc=5",
+      "sourceName": "Хабр",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE52aWtOSTdwcnlDakxmSjVsbUkwQm1RLUMzTUY4V1kwT21WWUJrQjRNUGoxY3dJZGlPdlJya2FHVm9KOHZ6VkhYTHFDSEswd9IBWEFVX3lxTE83NkluYWdZcS1kVFdqd0N4NjYxMm9mMHJZUHZTYXQ2c3dGcEFfRDJsQXFaWVRwbDlEdXB2SnpJbHRLSkRYbXpwU0d2bTlHSmFueWU4Um9meXY?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-01T05:36:47Z",
-      "likes": 82
-    },
-    {
-      "id": "p_reading_news_2039050634",
-      "title": "Книги дорожают, библиотеки сокращаются: как меняется культура чтения в Казахстане - КАРАВАН",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: КАРАВАН.",
-      "emoji": "📖",
-      "sourceName": "КАРАВАН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLU4yc3VMWjc5WnNSQ3ozc0tRYXdsWVh4QjZoUmN4YUd2UGxZUzZWUmNhY1RWbkZxZ2NsS2pENjFkY3FIbFI1NnNFR3R4RWtFWjl2MkZtbG5yWGRuS3diaFo3RDVXY2NDVV9XWHV6VnB6SElGRnBiaWpUSjIzWVhxaVEwQVNFWmdDRWRmQnY5WmJ5SzNTQko1ZFprU2Q2dE5oeE9fNzRsYTV1SERWVUFkYnFGTkhyZ3hrbU9Xbl9BNA?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-01T05:24:42Z",
-      "likes": 51
-    },
-    {
-      "id": "p_reading_news_2566762242",
-      "title": "Число читателей библиотек превысило 6 млн человек - Жайық Пресс",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Жайық Пресс.",
-      "emoji": "📖",
-      "sourceName": "Жайық Пресс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ1RTSlhCRkNCZ2RyNFhZcW1Oa1NrMnpCMzU0NERuNEItYWlZQ01XRUVqUWFLaHRLRTJ2TXR0UjNTUG1BenVuOFRNaVUyZHJzTGxZdGhVSFdZSXB3ZWZpMmd3M1B4TV9xbzdoRzBMQVY2X3VHeFdGOGJNUFNhbEZRdDNWYmItamM0R05j?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-01T05:13:10Z",
-      "likes": 28
+      "publishedAt": "2026-12-01T06:23:08Z",
+      "likes": 67
     }
   ]
 }
