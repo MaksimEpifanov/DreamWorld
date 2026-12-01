@@ -1,63 +1,52 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-11-30T09:37:59.612972Z",
-  "source": "google-rss",
+  "updatedAt": "2026-12-01T01:54:34.861798Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_nature_news_2636841422",
-      "title": "На Дальнем Востоке у инспекторов заповедника появился необычный союзник - ХабИнфо",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: ХабИнфо.",
+      "id": "p_nature_news_2411299800",
+      "title": "Радиация или природная особенность: в Чернобыльской зоне заметили необычную дикую лошадь - 44.ua",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: 44.ua.",
       "emoji": "🌲",
-      "sourceName": "ХабИнфо",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5NUjFZdG4xd3lTT2Y3NTZhMzZ6dHlRem54ZzVKdWtfT0RsYXp6T2JWdndfMW1sQjREWkh1NngzVFdnVWc?oc=5",
+      "sourceName": "44.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTURoRUFzdHEtem9UNmV4bElheE12ZHlpSjR5b1hDZlVmSU5NeWszb2VDUXhqS1hUbEhMYVplVkJGeWZ3Q1ZFQ0Fyd3FyTERLRkMxVWhBcl9iVkswdEdUeDVYMmJ2MXRPcUpiQVU0WFZGZ2phSnpYaTBxdlh5MW9DczJaWXNrS0RVcTFEUGpHUExucEpFaGJKRmZXZldPRnlNUGlRb2dnWUZZaks3OEgzQ2ZqeUhUM3pfRlHSAb8BQVVfeXFMUDdvTm9VbURHV3ZxWXFqNlZ3c3ZVQm1PTVFURlc0Z1p6eTJIb0VjTl9EeHF1TDhCWXQ2T1FMVFFEMHF6aDFvcERKZnNhb0VoTkpOcGRyRF9Ed21teWR3ck1vUllWazM2OHlyN28wVEJtTGlLZTNfYkpXSkw0VlV4Qm16S1lrTFBFOUlBd1FwNUVGLW5yZHFKdDREZnpad2x5UDM4TG1UdWE4dDdTRFBWdERnNEp2ZGREZWJaMlVIRmc?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-30T01:16:01Z",
-      "likes": 25
+      "publishedAt": "2026-11-30T15:08:12Z",
+      "likes": 66
     },
     {
-      "id": "p_nature_news_968181913",
-      "title": "В Чернобыльской зоне зафиксировали редкую лошадь Пржевальского, которая исчезла из дикой природы по…",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: GreenPost.ua.",
+      "id": "p_nature_news_2772230474",
+      "title": "Под наблюдением косуль: в Карпатском биосферном заповеднике пополнили кормушки для диких животных -…",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Uzhgorod.in.",
       "emoji": "🌲",
-      "sourceName": "GreenPost.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONm1haW9LU1BwRlEtaXNybENicDR3cnhFZFBYUFNvX3V3SzdIX1pKMUNqb0d1WGFKenJod3czV3h0OC03VER4ZDVqZU5uc3hlYTBDU0ZEdTNfWDJmeXd5M2VBZWlsdmt5amtwQ0gzeEZmcmtsei1PRUJkbUwwUnBQOURvalJKUzZveV9tNUotbWxtcEgxbV9McHBTWFVxMFVZV2dMLTdESDlETnpSN1lxX2tMVkNlZjNUc2ZKbEQ2Z2pBM2pVS2xLbzF1cGtOLWpq0gHWAUFVX3lxTFBYU2pPdU0zYlItaFNaQ2RudnBoMklBNFpBNzdYd3ZWLWlqUm5fWW52czZfX0xYa0M3LVU3clc1U3dwUzJnb2EyTUZCeHF5MXdfSzRXaXZibTdrUkI0OGwwdTZ0NWJYei1STkZNS3ZHaWxNdFlZUDJCdWRleFo0ejhPZWk0cll3UWhGSnBFMjJQNzdCTFpRWmRrVDdvMVVXT3JnLS1nU1I0OGMwWkVLVGxNU2ZMOVBScGE1Ri10VjlmbzNqaGhXbEZSTVNmWXdWN0U2dE5RNFE?oc=5",
+      "sourceName": "Uzhgorod.in",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQzk3aUpPcHNsUTZuU1MzTzNhNlJBUFBscTB4RzB4OXhHX1pWM0VVYnBNdjFGNlk3ZkdrWkZBNlYxbU9VU1ZGQTVkUnFtWVdfN3JYVXRTWFNib2VJQmJsODFWMkxFeFdCdkxheXVYd0QwNFZCLXNQdkl5UlQ3ZUw1UnVtSHduTDBlVmY0OXBBTnBTSHNldGVMdkpIOHB5dmFHTUxRa2QyRl9FOWRielRITk5zcVdQaTlwbjZIZWFQZks?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-29T19:13:57Z",
-      "likes": 71
+      "publishedAt": "2026-11-30T14:06:43Z",
+      "likes": 40
     },
     {
-      "id": "p_nature_news_4073476102",
-      "title": "Слоновьи бивни и шкура льва: в Кении задержали директора заповедника, где обитают последние северны…",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: NEWS.am.",
+      "id": "p_nature_news_1750195055",
+      "title": "Израненный чеглок прибыл к волонтерам из Воронежского заповедника - Блокнот Воронеж",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Блокнот Воронеж.",
       "emoji": "🌲",
-      "sourceName": "NEWS.am",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBaS2lnR2dtdFMxNTh4Y1BIMHJ5NHd1WFZHeTA2TG16OUJ0OWQtZlYzaUR6OV9EOXVpOUNwaERJUDJNR1g1R0E?oc=5",
+      "sourceName": "Блокнот Воронеж",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbzJvODk1MFktdWdIM21QY2lLYmxNa0F6X0dOMVZqTnl1WEs2Tm1UMnJvWi01V2lHNG1GYzdxa19nZzRkOXozajd2TEVhZ0ZYbzJqUExKdWFJR1FuaVcxV2pQSXkzODlFU1pCajdGTzRYSnJmVktGY010SDVqYnIybm05dzRkZlg5a0NjbE5lb1BMcVE1UHc?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-29T17:22:00Z",
-      "likes": 27
+      "publishedAt": "2026-11-30T09:42:52Z",
+      "likes": 38
     },
     {
-      "id": "p_nature_news_2705733575",
-      "title": "Встреча среди лесов и болот: исследователи Чернобыля опубликовали видео с гигантским животным - 5.ua",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: 5.ua.",
+      "id": "p_nature_news_1770780882",
+      "title": "Шэньчжэнь показывает странам АТР пример гармоничного сосуществования человека и природы",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: steppenews.",
       "emoji": "🌲",
-      "sourceName": "5.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE94Vzdnalc5R1ZRTTB5SERsYmlTaU1wcDhfbmFlVVlUcW5KR2daVk83ZjFUOHZwcHU3M25aRkJmSzJESXkxeXU2X282aw?oc=5",
+      "sourceName": "steppenews",
+      "sourceUrl": "https://steppenews.kz/aktualnoe/shenchzhen-pokazyvaet-stranam-atr-primer-garmonichnogo-sosushhestvovaniya-cheloveka-i-prirody/",
       "tag": "Природа",
-      "publishedAt": "2026-11-29T15:42:00Z",
-      "likes": 25
-    },
-    {
-      "id": "p_nature_news_484496407",
-      "title": "Дикие животные заселяют запретную зону Чернобыля - DW.com",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: DW.com.",
-      "emoji": "🌲",
-      "sourceName": "DW.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcUFjNENmc2JKTnI3YzNSdmllV0ZHY1VqOHRnTElXVzdnYUNzY3M5QWtrU21VYzJWTEszb3VRS0xzTXA5MmZwTDRCODFEeE00QUNNOFJ0T3hTRWVCWHZ1YkhqWkNPampCTUkzSmJzQ3c4MkJwVnZGeUlpc0syVmVSUkQ0aUJZRmZq?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-29T14:14:23Z",
-      "likes": 74
+      "publishedAt": "2026-11-23T16:00:00Z",
+      "likes": 58
     }
   ]
 }

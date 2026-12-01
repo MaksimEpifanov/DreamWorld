@@ -1,63 +1,63 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-11-30T09:37:59.612972Z",
+  "updatedAt": "2026-12-01T01:54:34.861798Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_travel_news_2816688173",
-      "title": "Бюро по туризму Азербайджана провело роуд-шоу по городам Беларуси: Брест, Гродно, Минск - Республиканский союз туристич…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Республиканский союз туристических организаций.",
+      "id": "p_travel_news_294622850",
+      "title": "В декабре красноярцев приглашают в бесплатные походы и на новогодние экскурсии - Newslab",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Newslab.",
       "emoji": "✈️",
-      "sourceName": "Республиканский союз туристических организаций",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTG13NjM3WmtQcmwtSU1ZSlVpcHpwcnBkU0RIYVg4cFF6OW45eGg5Q0tlZk9qZVBiWmRoWG0zY2hDRnhzS0d3MEpkQmxmaEk3ekxuVWgwcWxtUFNzd1BkUGxJT0FfM2hzcmRjd045X3ROWXVCX3ZqbXQ4d195aEt5X2hKRmtyUUxWUm9QcUFrb29jeW9PQXpia1EtSGlpcFVCNUVMb0gzcmUxUG5HTUdxLTJJR1lIYlREZzNRbV9YbjhoQQ?oc=5",
+      "sourceName": "Newslab",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE11N0RMREVWVVBPdi15WlhINlNsMXVtMjRUZEtBc2ozZFlBa1pOelZERVo3RmwxRUdPbVVHOTR2alJrZHRha0HSAVpBVV95cUxQa3RqSURLY1Q0cld3elZVbWd4UWxQSFBSTmhmbV9MTnR0NVRjZUxFQ1gwemRFblJRRnhqbldDeDZUOE5DVUI4TXlIMVkwNTB3b2ZPLU5ZVkl0SUE?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-11-30T09:11:33Z",
-      "likes": 33
+      "publishedAt": "2026-12-01T01:00:00Z",
+      "likes": 12
     },
     {
-      "id": "p_travel_news_1366688603",
-      "title": "Итоги туристического сезона: где и как отдыхали россияне? - UfacityNews.ru",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: UfacityNews.ru.",
+      "id": "p_travel_news_3484356315",
+      "title": "Соединение Центрального Вьетнама и Центрального нагорья, расширение туристических возможностей. - V…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
       "emoji": "✈️",
-      "sourceName": "UfacityNews.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeXUwY0ZVZWE1emljUFE5em11LTlvS0NlRmF4akxKS3lBU2szRThJYW1zWUh4SVVSVDVkN0hXOFBXQlBUdnBFbk84M0lJNkhKQUw0MTVGbGZmTVhwWHdLdEpDQ3RqNW0zYmhzOElaY0FPeU5xaUNoZld2Z1piLURveVRBSTRhdlVzMDAxQzRCdlZNVE4zeE5jSWlEdEc4X1JV?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMUlHQkNEX0FVYmhONGRGVUFkX3JNREstRTIzT0p1YVk3aU5kVFpaaHl1b1k1NjdvWFJ6MXl3OU1NYUlpc1VkX3pxeUlFM1R4MHpTcXhwN3VSTHp4bWVDQThjZGQwRjhCekFZYWNPRlEwcGRkZFhvVFgxS2Z1NmtVNjZGVWQ3TnRLblE?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-11-30T08:09:21Z",
-      "likes": 84
+      "publishedAt": "2026-11-30T23:32:18Z",
+      "likes": 59
     },
     {
-      "id": "p_travel_news_2631365973",
-      "title": "СинТЗ провел первую экскурсию для туристов промышленного маршрута - Официальный портал Каменска-Ура…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Официальный портал Каменска-Уральского.",
+      "id": "p_travel_news_3793245476",
+      "title": "Ночь в поезде, день в сказке: 5 зимних маршрутов, где засыпаешь в Москве, а просыпаешься в чудесах…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: irbis.spb.ru.",
       "emoji": "✈️",
-      "sourceName": "Официальный портал Каменска-Уральского",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbmFvWGxGZGRoRk1OTGNIMXB1dlB2cWQ0RlRuVU1NcWpFVUpRUl9WTlIzNzFZZlR5X0p0amRUSmluSy1rNTVpZ2FTWGxrVnBHMzNrdHh1M3F6bk5VQkNQQ2NIQ3BfZC1kU3hST0NJQ1ZXeVMtWExFYkdzMl9kV19qSHhzTnRiWUQ2Q2pYMG9ocTBwaVFZakhfV21GSEN6dXJQTklCTm1KRVA3WlNPYndsOGw4bUc4WFdzQnhUOTVhT1NmZ0hzMzIzMVFxbE5VR3lS?oc=5",
+      "sourceName": "irbis.spb.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaVh2RGpjQmlNOVlCdzFKRjVoV0RIdDJHdmtjRzlGSTV4Y3otcklUZnpzU0ktS215aG9qREI2Mmh0eldpSm5sdjRoLUt0UW9BbGZqVXRoM1RhckRpRGh2WUJmdldOTzlOd0hyY1J1bU42U05DSUhpRUdzOVhCZ0NIcHZjSVdySkU4YTA4eC1YTGszZjR0RlZfaW5mRzFCS2NtY0dWU3lTYnVWbDBpeXYzZmxNMTNHbWQtTFZDWGtkTy1aMjY2ZHRucEpJWXpzdFJB?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-11-30T07:08:00Z",
-      "likes": 58
+      "publishedAt": "2026-11-30T21:30:50Z",
+      "likes": 21
     },
     {
-      "id": "p_travel_news_1317311817",
-      "title": "Дороги к туристическим жемчужинам Казахстана обновляют перед новым сезоном - Inbusiness.kz",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Inbusiness.kz.",
+      "id": "p_travel_news_299160056",
+      "title": "Airial – планировщик путешествий с ИИ, персональные маршруты и планирование поездок по контенту из…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: quasa.io.",
       "emoji": "✈️",
-      "sourceName": "Inbusiness.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT01QNFV3d1lCWXNUb3V5THFHOWVBd0tFQk41dzNlSG1CLVZYXzNrcXFGa2NBTGNrSDI5ZmdVdGJjdmozX3VhS0pCUGplNlR3UzRlVjcxLWtCakM2bUktbTRoYlBfUEplOGR1MVNzY1A2Snp5OXZXNDR1Ul9ZNmwyYlFjX1lVeGNxVGtQTWV3MS04WDNEQWpfT3lIWUV6aE15bk0tZHFPSEo5bEJLSnJR?oc=5",
+      "sourceName": "quasa.io",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYTN3VE16ZVhRWUVkTEw4ZjFxbDRXekJoSWRIallsRWxYbkhFeXA5VnNZbTJmdU9oeU8xR1VYS25FVXFHaEc5N0xqYS1BdkN2a0FIQTVCOEc4SWtkNU9yYUNfbVRWSHZLWjRVY2pRMUJLZ3JESHpIREkwcnFqN3ZzRzI0XzBjeWY2Z09rQ0tYRzI0QjNoV0tQa2R1UnNwYlgtclVfZ2ZLa1JPR2JIWlJIaUpuM2lJMVFSb2VpcTVSRFBBeGJDQ0pVRTZaNjVxc3c?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-11-30T06:34:00Z",
-      "likes": 5
+      "publishedAt": "2026-11-30T20:07:00Z",
+      "likes": 57
     },
     {
-      "id": "p_travel_news_2178199249",
-      "title": "В Китай на своей машине: россиянам хотят открыть границу для автомобильных путешествий - TKS.RU",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: TKS.RU.",
+      "id": "p_travel_news_4052650265",
+      "title": "Каскад.тв - Железнодорожные экскурсии, чемпионский транспорт и жизнь с ИИ. Новости 30 ноября - Каск…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Каскад.тв - Калининград.",
       "emoji": "✈️",
-      "sourceName": "TKS.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTldhVW1idnRJUnpEdVZDZUhIRk4zT3drR3BCalo5Y0VQTUZ6LWp5YnAtbTJHWWRMZ1BIQklnRF9WVXU5ak44X3g2SnAxX3dORXVyM2RRMzlWVnBzVnhmdkF5eFBCYlBIRVVfUy1tamVRZERuYUNad2xFUFlueWMxSlNHZ3kzcGI0T19TT0ZKZWJiLVd2NVdybnlNcEV4Z0pSZlZWNnRlUFVzY2E5cUt6ZHhwZUpUbGFoMVVVbW94bVJRd1ZZWXdDWFFMNmhSWnoycUE?oc=5",
+      "sourceName": "Каскад.тв - Калининград",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLWVUWUFRWWcwYkNRanhKTlRJVEFpcmp2dEdHUG92dkJhUXRsOUlzNzdRNHpob1RwVGIxNjVtMG9YWlhEVjNzQVRSNHU2Z2wybElPMnpaRjBQc2lGa1ZkMi1FTUZ5VlNUX3htQ1pHODJobzJqdURPT3NZSnNlS0w3QW9rcXVDdkhrbmNKRjhGNmIzYjNrSDF4S2JtbGY3MXlTSV9qWGpqMWVyQXJFSzlaZ0NsX0RZeTc4X0ww0gG7AUFVX3lxTFAtZVRZQVFZZzBiQ1FqeEpOVElUQWlyanZ0R0dQb3Z2QmFRdGw5SXM3N1E0emhvVHBUYjE2NW0wb1haWERWM3NBVFI0dTZnbDJsSU8yelpGMFBzaUZrVmQyLUVNRnlWU1RfeG1DWkc4MmhvMmp1RE9Pc1lKc2VLTDdBb2txdUN2SGtuY0pGOEY2YjNiM2tIMXhLYm1sZjcxeVNJX2pYamoxZXJBckVLOVpnQ2xfRFl5NzhfTDA?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-11-30T06:14:32Z",
-      "likes": 75
+      "publishedAt": "2026-11-30T19:30:54Z",
+      "likes": 69
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-11-30T09:37:59.612972Z",
+  "updatedAt": "2026-12-01T01:54:34.861798Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_2220485995",
-      "title": "В Казахстане читателей становится больше, но книжные фонды библиотек сокращаются - Inbusiness.kz",
+      "id": "p_reading_news_2826280853",
+      "title": "Как вернуть интерес к книгам и внедрить полезную привычку - 1obl.ru",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: 1obl.ru.",
+      "emoji": "📖",
+      "sourceName": "1obl.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaVFPMTZ6MEhwRVFvRi11M3U1bEcxOUx5cFY5NXNGWE1keFR1Zmx2eXN5SUdoMWJFMDQ0b1c3Rmh4N0k2MHp2V1pBVUxFa2pucTVBYjRMMWxfeU4tTE1YWDM1VjNlR1c1SWRPRlJkTXhYeUFPTXFMdGc4TF9URTNlaVBJdVRTN0J4eTRPY2hRSXJxUmEtcHUwX3lR?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-11-30T22:09:01Z",
+      "likes": 28
+    },
+    {
+      "id": "p_reading_news_114309832",
+      "title": "Читатели выбирают книги на казахском, но библиотеки получают их все меньше - Inbusiness.kz",
       "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Inbusiness.kz.",
       "emoji": "📖",
       "sourceName": "Inbusiness.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLTN5X19yMFVtY0N2NE0wYmJHUGhuUkZ0MmdIZGQwTXFSR05VdXl4ZXdPTFlSc1dxbU9rcDcwQl9xNnl2ckZqQXUwVkJQS2d4T25FamRHN3Q1MGNLbUxWUXZ0VUpHVVVrSEt6ZWVPSnV0eWM0VjM4SG42RVpxZ2piWXMtNDd6TUN0Wk5Wblg1ZzhGVm9ldmRtb0lNeGw1aU8wZ3hTQzRsSElVX0VwN3JLR3dNVks2dw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUEtTOTZORzZCdGRPaGV3NHMycnZibEd1TDlNdWpzbzdDUUIyOEVoTWRpdHN1YWg1WnBva2E2bXdNMk1CaURHcDVpd0oybl9BV2ZqWjFHUFQ2THB0OEFZbTNLdFN5aHFSM2txY1NtSjhfV2RiTmRBbkZRdUFXTWJnQkZFbkMwQXBzZDhHcE1nUGlvM2FnOThGeFpwbnVNMFBBeDZmd3hMUFJuemc?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-11-30T08:26:00Z",
-      "likes": 84
+      "publishedAt": "2026-11-30T22:08:42Z",
+      "likes": 28
     },
     {
-      "id": "p_reading_news_2457811003",
-      "title": "В России учредили Всероссийский день детской книги - KudaGo - продвижение событий и мест в Интернете",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: KudaGo - продвижение событий и мест в Интернете.",
+      "id": "p_reading_news_3684036257",
+      "title": "Юные читатели Биробиджана в библиотеках готовились поздравлять своих мам с праздником - prospect.co…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: prospect.com.ru.",
       "emoji": "📖",
-      "sourceName": "KudaGo - продвижение событий и мест в Интернете",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZXM1OXFpRzAxX29IM0hGYkJRNlI5aVhmUE1MT1Fick9RdjZXa2RZM0lZeXI4d29LcVlDV0dKZHhXSjBxN3RDenhFR01McndBVTQtWVRwSGh3VzB1YXFISFJGSnVMV2pubVAwRUdEbThKcTZnM08zTXhEbkVLNUJvbW5tdUdFUQ?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPalNyOWFjOW9DRGJuY1lSS0x5bktHbDgwTVctREFYcGFEUF9WZ01BYThKWFZNei1xNy1vWHoteHBDVU5sS1FScFRRNGlHSUtDRTJISVJ3RXZfdm9DUkh2TFgwYnBfbXJHOXlsQ1ZVeFVPLS11QkFLY0RYY19URVpSeXdwMXZXMGVwZ05yb3NBSGNpeTFRSThqdlpnd0piY1VSUXg1RDVPd2dUNWFTM0Z0Rmo3SzMtUS12UHdkNjNSRkVUU2NOUXlF?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-11-30T07:14:38Z",
-      "likes": 35
+      "publishedAt": "2026-11-30T16:21:37Z",
+      "likes": 48
     },
     {
-      "id": "p_reading_news_2726876935",
-      "title": "Зухра Абульханова открывает зеленодольцам дверь в большой мир литературы - газета Зеленодольская пр…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: газета Зеленодольская правда.",
+      "id": "p_reading_news_1903635694",
+      "title": "В Российской национальной библиотеке открылась выставка о повседневной жизни библиотеки с 1795 года…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Санкт-Петербургские ведомости.",
       "emoji": "📖",
-      "sourceName": "газета Зеленодольская правда",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzlWRTI2eFFNb3JiRmRxVDZRZmdlSnh6T1hqdnkxcWVQVnExSFA2UGU4TDNVeS11T0ZGUllEb1dFcFJwTS1IR2w0Uk40d1RKVHhyVjRoSDRBQ3hKc0xtSjNOc0hwc3pIVUZjSFA4ZHlFbGh2NGY0a19HQTJ2bTdmLVYydGEwdG9pSU9jblV0M1F5Z2dWejBDek53RkNTdFNqM0E?oc=5",
+      "sourceName": "Санкт-Петербургские ведомости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY0VNYVFrVXhka0F1R1dpdVgwTEMyRWttM1F1Q25hMzA1OG5uNTg3cklhYkdNbEdwN3BTemgwSWV0U3BjbEszNzgxY19RRFFfSTMyeEQxT0Y4UXZVeHFmMmdDVXBsTnE3OFppNGliYkUzZURwakFmSFNpZW9yNzJqckpTckd2OXFoNUhFLVZLSEpLVmdVRmpyeWdSWWRDa2gxSGptWTF4MER2X3gyRU1XQTVDaTdSZUJtdGxnMUlGVUR6cUQxREdDams0R3BQNXUxaWc0?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-11-30T07:03:05Z",
-      "likes": 86
+      "publishedAt": "2026-11-30T16:15:43Z",
+      "likes": 18
     },
     {
-      "id": "p_reading_news_1907118465",
-      "title": "Библиотеки Казахстана теряют книги на фоне роста числа читателей - DKNews.kz",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: DKNews.kz.",
+      "id": "p_reading_news_2341064205",
+      "title": "Читателей больше, новых книг меньше: что происходит с библиотеками Казахстана - Kursiv Media",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Kursiv Media.",
       "emoji": "📖",
-      "sourceName": "DKNews.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOckpBTWJoeTBONzJzZVdrSjlNZFpETVVOSm5vY2ZKb1ktbkhNaDhoR1hLVDEyNEpSR1lxaHQzdGc4V3kzbXBGZENreHo3T0R3bEdsOXN6Z0Y5SG9SaUJZZmFGcGEtOTFaZGxTTEN3OTFGLTNNbFBqVzF5ZWhCUjlOTk9iQVJEdndGSnBHczZ4eVQ?oc=5",
+      "sourceName": "Kursiv Media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcmFlX1pHZTdBM0JUUVZRTF9saExkbDV5cmRaSHc0Sl9yRU9teUJ2ejREN2txdTVtZ0ZJZ1FUTWpPcThjTHIycVlMWU05R1g2bnZITTZzVjgyWVZuc2tsZFpFRno5UVZfLXl6WUY2d0xYTU9JMVlrd2JzNGpyZjExd2QzV0ZKYjJmM2lSSFVyU1JEbFgzVVNFcnJTR2pCc1VGUU9lOElZMEd5OGJDVVl2N1NDZjMzWnFHVGc?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-11-30T07:02:00Z",
-      "likes": 29
-    },
-    {
-      "id": "p_reading_news_4035173813",
-      "title": "“Новая книга” - 45/26: Лонг, Сара Шахинканат, Григор Мурадян - Armenpress",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Armenpress.",
-      "emoji": "📖",
-      "sourceName": "Armenpress",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zSzQ4M252N3ZiS29ycEhseWZvUlFnTlhZaTZoVG5SOUp6X2h2NmgxMGRuUXotWG1EalRkN3ZKN1RKTGlxX242UjdKWktZNXA1eVHSAVdBVV95cUxNOXlUei1GT0F0YUN3S1FIcVBEejRMbG92SElISEI4eWVZa1lTOEpJZXluci1OdW9HbDRQcl90ZVlBMy12RG1BMkw3c2dXNTBrNnBCNHhVdzQ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-11-30T06:16:00Z",
-      "likes": 7
+      "publishedAt": "2026-11-30T11:46:43Z",
+      "likes": 48
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-11-30T09:37:59.612972Z",
+  "updatedAt": "2026-12-01T01:54:34.861798Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_3897764773",
-      "title": "Гонка бомбардиров НХЛ: Макдэвида не остановить, Левшунов помешал Капризову сохранить вторую строчку…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport5.by.",
+      "id": "p_sports_news_2026807649",
+      "title": "Гавриков и Свечников устроили массовую потасовку в НХЛ - StavkiPrognozy.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
       "emoji": "⚽",
-      "sourceName": "Sport5.by",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZDRjSHU4cUdUb0JLX2g0NHFaMWptemR6VHg2VlJER3JENGVQQWlxQlJRQXFWWHFxc3I5SVp4TUhzVVYyUlIzVEUzNkZOUWxYZ0dBZUtVVFM3OTJQYUkxU3JBSjdrVUx0NnNDdXBWWHRQamxrNExTQ2l3cFhUV0hVaXFFekktNWh1X3hHb3dpUVhJZjVoNWZPQktZanV6TmNQZklwNEl1Vk9UUDl3aW5pQ1ZOcDNxRjd5NmFFS2xNZmVTdDVPNThKcmx6Yw?oc=5",
+      "sourceName": "StavkiPrognozy.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOUFxSkY3SVlCNmpfaVVHSHotbDNPcHVZWVhhZlFOdEZiTFplSzJkQzJNa1JrSnRtVTJOUUQ4dGx4NFJUS0duWWFTNXlKQkg1M21HMVFSZS1oSUZTS2lCZkhOUEg3RHRKZVlCNW11V2NfcGt6Vm9KUFk3cklvN2lITVBLT2dVMmNBdEF1YlFUVWRCMzF1TGwyeHp3VmZOVW8?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-11-30T09:29:31Z",
-      "likes": 46
+      "publishedAt": "2026-12-01T01:56:05Z",
+      "likes": 39
     },
     {
-      "id": "p_sports_news_1910668671",
-      "title": "Тренин не забил 28 матчей подряд в НХЛ - https://m.nashhockey.ru/",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://m.nashhockey.ru/.",
+      "id": "p_sports_news_3009010554",
+      "title": "Гавриков опрокинул на лед Свечникова в матче «Рейнджерс» — «Каролина» - sport-express.net",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
       "emoji": "⚽",
-      "sourceName": "https://m.nashhockey.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1RZGd6eEhZdmxtTlBReDZBV05oR2c5S2pTZG9qNzBFbFNnSjZPZXRxc2Fscjhha2Nyc09ZWEN4TTJMdlJwNlVCVEpKdkwwQQ?oc=5",
+      "sourceName": "sport-express.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNeFVEYzRGSnFSb1NGWHRHOENsYlRtSnUxVVVKd1ZFTUlKcF83cWdnVmhNRGxYNm5WclpCRjRxZDRGQ3dZNHhaM3FmaFFfaVBnZ0hsYUVZd0RKQXdIcGxqckg0SU05bzAzV084eElHVVF5bXFGSWRtMlRZSm1jRW53d3dZbzY4NE9HSXphclNsRFZ6OW1QR0wtMF9Ca3U5NURrMmZGcjZ2bmd0LTVfTFliODhlRnczOG40cVRST1FxcXBFVXVVU2x2T3BPbWlOQXNqUlEtWjgzZW5HcTZpVmFYYlFWNTFyTms0OGUtZy1CbHFpdXowc0hLRg?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-11-30T09:05:01Z",
-      "likes": 62
+      "publishedAt": "2026-12-01T01:37:00Z",
+      "likes": 87
     },
     {
-      "id": "p_sports_news_2057018411",
-      "title": "Бостон Брюинз победил Ванкувер Кэнакс в НХЛ - https://m.nashhockey.ru/",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://m.nashhockey.ru/.",
-      "emoji": "⚽",
-      "sourceName": "https://m.nashhockey.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1STmpUeVptMXNRdlF0dTBxWTM0UlNRTE5oQVVJR3FJZGZTcDNvc1ZHLWZDaXI2eWxwcll6dFcydDh1ZTlZS1JJTTE1RGR6dw?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-11-30T09:05:01Z",
-      "likes": 86
-    },
-    {
-      "id": "p_sports_news_333934177",
-      "title": "Национальная хоккейная лига, Ноябрь - Матч ТВ",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
-      "emoji": "⚽",
-      "sourceName": "Матч ТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRlBNMUo4SDgtVkZmR0VTVElVX3c1Und4bmFpVFJsRENBQVZDTFUxX0NoMmpyVlNOVzNKSGZvVEhTMjAtNlZFaGRZd3FiVFdaS3NhYVNOYnVTTEprZklFbDJaMUdkRllRQ0FxMnVLcHk4d3VqMXdPN1RwbnlOaGVXZ3UzaWJDb2wzZG9kVA?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-11-30T09:00:46Z",
-      "likes": 13
-    },
-    {
-      "id": "p_sports_news_396167425",
-      "title": "Расписание матчей НХЛ в ночь на 1 декабря 2026 года - https://www.championat.ru/",
+      "id": "p_sports_news_2404244731",
+      "title": "Малкин вышел на шестое место в истории НХЛ по голам среди игроков не из Северной Америки - https://…",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
       "emoji": "⚽",
       "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTk1kaGVJc2w1N0s5VjRKdTlNZnluV0djNDc5c0tLdk9nZXYyUXd5aklXaUhPaVJoTk04aFREY0pNZUZNUWZCY1RDVnVhcWRkRmMyM21YdDUtelZsNGtreGpqNXpVb0EwSENzekR0YldFZXY4WXhKd1JmQUFrcFZnT0NZOFJseVR3dFIwVnJHcnpMUnNLWkpjeVpPMS1kUWpXV01RbzJEOA?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZ3JDWXRyVkRPb1ZBU3BubHl6Q3hNN2dzQXhlZ2Z0RFFNWlpwdmdNMGlnUDdTVlVodjdPX3hpbFN5UXFONDhHNThHcHFaVjZDdWZOMTM5alpOYmR2NUZvMHZvUHBncDNxYnZNa0llcnh6LTQ0UWc4Q2gyWlBSSHl5by1UcGI2ZW90MEZiTXU4cmc1a2pwZ0tXTjZWdk9VcXVTbEtETmVMdUlvSVZrQzBSQnhzcVhZTVJka2Ywdm9adVkydFVvSk51Vk9WcDZTcEJTOEduN0RFZWo?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-11-30T09:00:05Z",
-      "likes": 71
+      "publishedAt": "2026-12-01T00:55:57Z",
+      "likes": 6
+    },
+    {
+      "id": "p_sports_news_2717727881",
+      "title": "Малкин забил 9-й гол в сезоне НХЛ - sport-express.net",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
+      "emoji": "⚽",
+      "sourceName": "sport-express.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMlNYdG0zNE9zWWxZejlNNlg5RDR1MGdjWjFUWTVZdF9BYVNrdnBuY012VUVFa3preHl3a2FsbjBsTjhJa1VLUzFIN3VDd1hwMERKYnZmZWZFdlJpYy1rN3g0YkJTZmQyWjItekhWa3pwcl9rdWhTaWNDZVBhb0YyekF5RjhUS3hoanFtUjVMR21iTkpPMTE1cUxJQzJLNmJSOTF6U2dVYko3dmdSSktRZWNpbUw0LWxwSzZzZVJ5MndSOVNySHZBMTlpbV9CbE15Tm9KbFRjQXFLOEFy?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-01T00:43:00Z",
+      "likes": 84
+    },
+    {
+      "id": "p_sports_news_2243141082",
+      "title": "Малкин, Кросби и Летанг в шаге от рекорда по количеству игр в одной тройке в истории НХЛ - https://…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
+      "emoji": "⚽",
+      "sourceName": "https://www.championat.ru/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMS1MNU5iZWhXb0NxUDZWWnpJT2E3RlZURWtIaUdJSUxwMTBYTDVrTlctRm5wM1M5YWI0NklsUm56WmEzazMzSF9Ba0VKY1oxVVZuVWtRZUw1MklPNXBxTzNNS095TTdhZmU2bktjTmFHVklaOWVuUklvdDFwWTR5eF9UTmZlTHZOby1EUEkybUgyenV5SVZNbUEzRlVueTF2NXBXeVgzQU9DcnJnTkRZakVsbUFnUDdMRGExcE14Z29UYmRpLUxIM0Zaci10SzIycDZueUJtOA?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-01T00:41:32Z",
+      "likes": 68
     }
   ]
 }

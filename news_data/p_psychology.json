@@ -1,63 +1,63 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-11-30T09:37:59.612972Z",
+  "updatedAt": "2026-12-01T01:54:34.861798Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_psychology_news_1039852021",
-      "title": "Денег нет, а кофе по расписанию: психолог объяснила странное поведение - Om1 Новосибирск",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Om1 Новосибирск.",
+      "id": "p_psychology_news_4197270072",
+      "title": "Врач объяснил, почему к концу года накрывает депрессия - NewGrodno.By",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: NewGrodno.By.",
       "emoji": "🧠",
-      "sourceName": "Om1 Новосибирск",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWmRkSlVxaE1KMzhFdHZUSlZYN090Q01xdUhBbjFNSU9HcS1kdnJwcHNJN09Xcm9tZC0yTzNJcDFrQ3lFR2pVelR2NVRKeUR3ci1hZ1drS1A0YlBVdm9sUURhcnlLR3ZwXzk1UmVIdXJLTndEUjdQYVpUVkJpRWVNWW9xWXFiQXdEcWduNmFBXzFvN2Uyakk5LVNJdENfcFBGZVFIMFBXQzk0eEowczhjY05Ub0Y?oc=5",
+      "sourceName": "NewGrodno.By",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaFl6NHgtRVBRRFBTSDJTSmc5RFVuRnNWWlRnZTRUUzRLX3EwYm1UaDRpc1R0MHlQV3VHZ2VpQmQ0aGRGT1pPWHNMVGpaZUVPbnQ3a29qVC0wSlQzRjFCNGZBN2ExRjFwdy1lWlpJalZWRFpVTTVsWGV2YnVRMXMySnNPaTRIbUVhaFpKUHdxbXXSAZYBQVVfeXFMT3p6WW52TlREeHUzdm8zQU8wZEpjWl9BeXVsNnlLX2NaRXB1M3FRZUszUTNRYXF1Y2p4eTQ0RWhfUkduQndoVmFjbEpFNWNoa2FyRE1qdjNDSHBjMDhrVTBGSGFzUC1hQW1BNENrWUxkdjRFenpJY3hvWTB5d3h2OWdYbUdOMGtudXhRMmI0QU56YmxlUXNn?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-11-30T08:37:00Z",
-      "likes": 69
+      "publishedAt": "2026-11-30T15:51:18Z",
+      "likes": 8
     },
     {
-      "id": "p_psychology_news_2830526570",
-      "title": "Психолог развеяла главный миф в отношениях мужчин и женщин - https://www.gazeta.press/",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: https://www.gazeta.press/.",
+      "id": "p_psychology_news_1337368366",
+      "title": "Психотерапевт: вступать в новые отношения после развода можно не сразу - Санкт-Петербург.ру",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Санкт-Петербург.ру.",
       "emoji": "🧠",
-      "sourceName": "https://www.gazeta.press/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Mb19LZmJRdEVLd1RHaVpLMUF4dkh5WjBPNDZjNzlGVXdzLS1POXZUNnJHekFrVm9LNUNmMzdFcHRseXpPVlBXWDdfaDZ1aUtPQmdlbEVLenA0cjJkY1ZiWTJGeW9XbHhWUHZDRXRacw?oc=5",
+      "sourceName": "Санкт-Петербург.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JaFNXX0NHclpEWGRUN253Q1IyWVE2YncwN3dwdG5IaThmcVBiT3N1Vzl2MDYycXNiRUVJdGtOQzRpVlJQejJPcWZReEROcncxa1pEWllULVZvQ21KVWc?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-11-30T06:49:08Z",
+      "publishedAt": "2026-11-30T15:16:34Z",
+      "likes": 80
+    },
+    {
+      "id": "p_psychology_news_133258839",
+      "title": "Настоящий паралич воли без смартфона: клинический психолог раскрыл маркеры опасного сращивания с ИИ…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Правда.Ру.",
+      "emoji": "🧠",
+      "sourceName": "Правда.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ncXNvY2dCUk9KenBXR3JZV1dGbXB4dWJtRGg0RWtwYTk5QWNJTWIyWHVGWEZlUXNkMnItcmJCMzhrY0w1SFJwbUw5VFd2M3AwRzRXVWREVTU3U1BmQ25sMVlVNUc1RmNfNW5HOEczeENTc1FuQ3RuU0dpWVZzQQ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-11-30T14:23:00Z",
       "likes": 60
     },
     {
-      "id": "p_psychology_news_2976382580",
-      "title": "Умерший человек снова снится - психологи объяснили, что это значит - Cursorinfo",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Cursorinfo.",
+      "id": "p_psychology_news_2089269649",
+      "title": "Феномен психики: почему россияне, беднея, покупают более дорогие товары - INFOX.ru",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: INFOX.ru.",
       "emoji": "🧠",
-      "sourceName": "Cursorinfo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSnR1NjZ2bzR0WDBCUUE3ZFFvYi1XN2JxOHdINEUxT3VZTEp4UXMyZlNrQ3Q4ejFsV0kzUDNjdGZUQmpIb1dMcm4zbXhfZXRwd2d5TEV4N2pEdlJHQ0IwMkt5M2xKNWg1Y2d0Sm9iMTVSaEowT09leVo3c0ItNWVBVjBtYjZxdTRzQkdYOHlnZDdndTg4a1ozUHdWaVc5OXZyMWxINmxuc0JVQzjSAasBQVVfeXFMTUp0dTY2dm80dFgwQlFBN2RRb2ItVzdicTh3SDRFMU91WUxKeFFzMmZTa0N0OHoxbFdJM1AzY3RmVEJqSG9XTHJuM214X2V0cHdneUxFeDdqRHZSR0NCMDJLeTNsSjVoNWNndEpvYjE1UmhKME9PZXlaN3NCLTVlQVYwbWI2cXU0c0JHWDh5Z2Q3Z3U4OGtaM1B3VmlXOTl2cjFsSDZsbnNCVUM4?oc=5",
+      "sourceName": "INFOX.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb2dsVHFNQ1ctOHdDcnViYzZGOVBXcjZJR1dJNHhoTk5menlkSmV1ci12WGlCZ2RmMmQxbDQ4V0MwQW0tbW5BRkY0dTVPUmw1dVdvZDdPbEFTOGNXZV83UzhIeHJGTUctWTdQNlZPYWU4R2RYa0R6ZzJfdnp6Qzhlb3JuejU1c21UMlFDWnRnNnFITm9jTGl2QVYyV1F2VXJiNUNBNXpTVkHSAa4BQVVfeXFMTi1sTk1DbG1mQS1ZZUFqTF8wS3dCdFR3UTlwMzlBQjBfTF9laWJlVkhlcmNuczZ1dzdHNU1ONFE1alB4bjBRaFRjeHRmZFMtX3dYaEdNQnU4Z2lpWlU5WnBpdVVCR3lySTRHdUdGWlZ1MlpvVElwZ3hBLUktVkM2d1NyLUtvODM3MnhWQUVJWG9xcGROYjhlempqTFlYYlhQbnF2bDZMZXFDb2VCY1VB?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-11-29T18:00:08Z",
-      "likes": 45
+      "publishedAt": "2026-11-30T11:48:22Z",
+      "likes": 88
     },
     {
-      "id": "p_psychology_news_3815462815",
-      "title": "Психолог из ДНР Татьяна Рязанцева рассказала, как изменились требова� - Донецк Медиа",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Донецк Медиа.",
+      "id": "p_psychology_news_536624019",
+      "title": "В Каргинском техникуме имени В.Е. Теплухина прошла Неделя психологии - s-vedomosti.ru",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: s-vedomosti.ru.",
       "emoji": "🧠",
-      "sourceName": "Донецк Медиа",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOFZLVF9Na29rOFdiYk81b01vWm9zU3lreE5ZNGNRTW5iTFNzUk1fOFFRQUs4WEphVG9xVzRoVnduOElNazlPM0FYeHVZMi16M2RwaTJ2OTdjMmVxM09kZ2FhX1dyck95RE5EcEZhUXhoNlJhb3dhUy1TRnVLeWhVbWNSN09KQ0hJV2hNQ3RKSllheGdfQWljQ014REhVS0M0LXJnZzMzNUNHRXFES0dtbnlwVXNUV1RoaXBIeXVac3lBaVk3MHcw?oc=5",
+      "sourceName": "s-vedomosti.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZW1tTHVsV0NqSDRnVzBMYlRpdC1mX1NCc0tXRlFUMXVNQzJmOGpRNllIOFVPTzE0QTRkUjRkQkxjRTJYYTJVcThtTnNHU3ZEV3RCcHZCUmlhamhhTzJpbHBodjNaX0tGWUZhYTJkTHF3YVhPMUYyRTFraXdzNlhKZFZwbw?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-11-29T16:04:11Z",
-      "likes": 44
-    },
-    {
-      "id": "p_psychology_news_3252746615",
-      "title": "Психолог объяснила, почему женщины любят животные принты - Магнитогорский рабочий",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Магнитогорский рабочий.",
-      "emoji": "🧠",
-      "sourceName": "Магнитогорский рабочий",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTFlWeGlQSUFiSHJqOWE1cHBpS00xbDA0bGF3RTBGTDVFSWd5dDFTQ1g1R0x6OGljZEpaTkNWbGlNdnYtYjV6a1A5Wl9uN1VSVU1CQVhUbWtRQWE3V0hVNHpfSVZEVWl3cmUtYnVIdEcxNXE4bUY2WXd2c2M3em9JcXpxM0NvMzJzYS1JWU9KcTRwYmZvN2xtcmlVdmVubEhQSHVuTlczajBRREQ0RVZVd0N0LWlPaHdBWmdKNHZtMmhiSlRtcXdBckQ2bTlWRE16SnQ1MEtn?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-11-29T14:18:13Z",
-      "likes": 25
+      "publishedAt": "2026-11-30T11:30:00Z",
+      "likes": 35
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-11-30T09:37:59.612972Z",
+  "updatedAt": "2026-12-01T01:54:34.861798Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_animals_news_1913439697",
-      "title": "Приюту Ķepu-ķepā нужна помощь – им не хватает средств на содержание животных - DELFI",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: DELFI.",
+      "id": "p_animals_news_757660357",
+      "title": "Слепые коты и животные с тяжелой судьбой обрели второй шанс в Брянске - Брянская Губерния",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Брянская Губерния.",
       "emoji": "🐾",
-      "sourceName": "DELFI",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQWlEelZlNF94TWJHbUFaRHMtQWNnd29WcVBFQlBlZWhuNks2cFFta0tZanNtcUR1Y1p6UHZoSFFDYlJMZ2FrTE95RWhZMlBMZmc0bW9MRUVtNHY3ODh6U0dPb2VWWHk4aGNJZkxQNnBjUzJHS3cwaXVzai1laEhYM0w4eUktTTdJeHlkd3NKYTR1cmhnNGdxNjdqa01GT2R2Mko1ZFBMUjhTZGFsMVR0aUd0dWlISDlnV3g0NHMtODREdw?oc=5",
+      "sourceName": "Брянская Губерния",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hZE0xMXVTczJleDhBYTl0SFIxMXpTT3pWbFV5bEhqYUk5ak9UWWRfX0Z6WFREZEt6TXgzZGZFbHcwaXdpWktQdkRjQ1JMRGs?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-30T08:33:15Z",
-      "likes": 65
+      "publishedAt": "2026-11-30T17:27:36Z",
+      "likes": 90
     },
     {
-      "id": "p_animals_news_3007905043",
-      "title": "Иван Телегин приехал в Тулу ради помощи приюту для бездомных животных - Тульские известия",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Тульские известия.",
+      "id": "p_animals_news_927539592",
+      "title": "Пожарные МЧС Москвы вспомнили истории спасения собак, кошек и попугаев - Newsroom24",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Newsroom24.",
       "emoji": "🐾",
-      "sourceName": "Тульские известия",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0yYXE3NDVvNXhyXzBVNDlOMWVad1RfSzVvRnU5akUzV0dtZ1F3RkE3MDI1RGY0ZWVJMWUwUno4Unl0QQ?oc=5",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56UzZsUjhHZEp2MGgzd25RcnhZLXRtVURCYmNsNDVKLWt0aEx0X1ZqTmwxUHdqcXctS3ctQmpqOUpYWUg3cG1RQlNoeGROTnNoTHZ2LTRwYmVqWVB1S3dlUm5HZ1BTbmc1OUlMeg?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-30T08:32:19Z",
-      "likes": 15
+      "publishedAt": "2026-11-30T16:55:06Z",
+      "likes": 26
     },
     {
-      "id": "p_animals_news_3449023734",
-      "title": "Активисты «Единой России» Восточного Измайлова передали помощь приюту «Домашний» - Единая Россия",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Единая Россия.",
+      "id": "p_animals_news_1403151671",
+      "title": "В Азове стартовала ежегодная акция помощи бездомным животным - ruffnews",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: ruffnews.",
       "emoji": "🐾",
-      "sourceName": "Единая Россия",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaGlCYTdkMjN3Zjdza3J6TDg4NTNXSGNnWndRUlpWVi1QTHFBVUdmMGhsRVNJSjRqaldfWHBMNDQtb3B3SUcwYmpIejVlbVpYSm9RekhjekxjYzRzRWFBWTdPZ3puSkpRZUxhM3J6ZERlMjl0NERvT3VtdUI5ZHRsOUtuLXdhUEQwWXotTkcwZE5taFhKZFZ3V2tqdjFmajV0VDRkNzIzMVVOb2tia0tMNHlxdkY?oc=5",
+      "sourceName": "ruffnews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYVdBN2JaZjZuUXVETi04YU5UVzQ3VUtVa2xCTjlTbmlqLU9YUWVKYXBQUk1kU21iNGZxLUotOXlYck00bDI2NmdId2wtdFZBSm5YWHhDR2x6OXVaNWpvYnR3OFRYbUcybzM0TGVnVWN3SmZoc0h2UUE4dk5Bdnk2OXJEdkNYR2wwMTJGdG9FQlJSM0FxclRaV0pxTFLSAaIBQVVfeXFMT3N3QlRMZ2c5bDBzekRWWVgwc1Nubk4yWnJFZ1B6aUFUZlp2LWpnNHhOcEYzSnFUaUdIa2RnNXR3Y3ZPbzZ3alhVQUxLcjdiZi10SmQtbzA2VHN1VklqXzZ1Y2xsU2Uzc1VYR3FQUjdvUVdzMW5FWnQyS1M1SWxkbnVwVzh0WnlfaVJZSjUyV3pLdU45TVBoYm5sWUdpdm1JQmx3?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-30T07:39:47Z",
-      "likes": 83
+      "publishedAt": "2026-11-30T16:20:27Z",
+      "likes": 85
     },
     {
-      "id": "p_animals_news_369512768",
-      "title": "Более 130 подопечным приюта для животных \"Ķepu‑ķepā\" необходима помощь общественности - Novaja.lv",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Novaja.lv.",
+      "id": "p_animals_news_2285882472",
+      "title": "Более 300 животных нашли новых хозяев в Нижегородской области - https://zur-nn.ru/",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: https://zur-nn.ru/.",
       "emoji": "🐾",
-      "sourceName": "Novaja.lv",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNajdzWDNNXzF6LVhlR2Y5a05SeEdiRV9jRjZ4NmI1YldubFR0SkRQdWtjQkFLN044MGpLaVo0VTgwaWExUFAtZUg1aUFBMnQyS1hxLVdrUUJfUkUzNGx5bDh0NVV3MmxGOW5hVFI5YlpsVWtTazBuVzBwUmNzdFdWLTUxZzB2aUxMVFJUSjBBWGFEZ0VDdEFwb0VWWkJCQW9CTXJ1Y29lVEExelBWd2Y5X3R2NU9JQmlUSjlnRXVxSzNKWGJqcGhnTHNETS1MbTk0?oc=5",
+      "sourceName": "https://zur-nn.ru/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa1dfN1RzRTgyUWt3U3R0WlczelhnNkZjRFdhMDR1MXNYemJmYkE4NHVnakczV3Y3Tll1YThqZXpHUS1TR1pYQ0o4c1g5SWVWOUN3MkVuU21DY3c2TmlJb3I5VTM2b1BBQ3JCbGhvR1FWQ3MxNUNFRjgzeVhPczVCQTNhVEZyOHh2WTJOYTF4TGtSMkFQOTFqTEU5SlNsVkhQRU1BUw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-30T07:37:56Z",
-      "likes": 78
-    },
-    {
-      "id": "p_animals_news_2703918310",
-      "title": "Финансирование отлова бездомных животных в Татарстане сократят почти втрое - Челны-ТВ",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Челны-ТВ.",
-      "emoji": "🐾",
-      "sourceName": "Челны-ТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTBBQlRfUUlFLWJNaWlEaGQ0ZHJrRlN6bUZ0NHZVUTY4cUhQeW5SUm1yM3FmUzZmLTZFQ3RLWXRlNWdMMVpvNzdQdGp2NWVrb3Y5aXFhS3UzSmtJa3R1SE53RDdlbHZEZFlrel9jbXhNbGkwRmVhU005NTEtZmlUS2lkUEpMY0lVazhlcFAwYWktd09ZM2FlNXB3NWoxV1dnbGNaaENySFh1WG56akhaa1g4dnR2OW1m?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-30T07:18:45Z",
+      "publishedAt": "2026-11-30T16:17:46Z",
       "likes": 61
+    },
+    {
+      "id": "p_animals_news_728225553",
+      "title": "Более 300 животных забрали из нижегородских приютов с начала года - Время Н",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Время Н.",
+      "emoji": "🐾",
+      "sourceName": "Время Н",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBXalFCTTN5dWNzclJ6S2FSTExMbnJKWWhBcGpUVUdFVXk4M0t1RUpsMDFSOElpTjItTDJzQzh3SHBwWEU0QnZORVln?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-11-30T16:00:00Z",
+      "likes": 48
     }
   ]
 }

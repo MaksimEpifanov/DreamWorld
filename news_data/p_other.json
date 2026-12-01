@@ -1,6 +1,6 @@
 {
   "planetId": "p_other",
-  "updatedAt": "2026-11-30T09:37:59.612972Z",
+  "updatedAt": "2026-12-01T01:54:34.861798Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
@@ -12,19 +12,8 @@
       "sourceName": "irbis.spb.ru",
       "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSzd2NjFiSnYzWGZJdWNDMlhzUTJDOXFQempTUkhkVnBjQ182NlJpSF9rSkpuX1U2WDQtZVJqYTRQTzdneGx2S1RaNkRPd0xkNFoxN2pGT0RiQnBhMWxSdmhaRFVCTXZfc1RYWTBxaFYzanhMLWJVa2dfdVR0UzA2SDdPWHBtU2hXNExEVHlfS1cyWXZfTi1pZ3dSSGFoRUlvXzVjbThsQ3VVNWFnaHZsYlhXN2p6V3NFbTQ4bFlpQmFFWXZn?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-11-30T08:15:07Z",
+      "publishedAt": "2026-11-30T10:05:12Z",
       "likes": 84
-    },
-    {
-      "id": "p_other_news_3996954925",
-      "title": "Соискатели указывают в своих резюме необычные хобби, чтобы доказать, что они не используют ИИ. - Vi…",
-      "summary": "Необычные увлечения и темы вне списка. Источник: Vietnam.vn.",
-      "emoji": "✨",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeTZwM2RrUEdDUTEtc3dSMjhUcW5hbG8zVmNOaWtZclZwaWxMaDR0cnBHUko2NE9CNmVOTnBlQm1maWFzMVF0cVhvTzdQUUF0RUpHYmxuX21zQ2ZuTTRVelZsVGpVdmFxS1o0MU9RNmdmamlQMlZaOUMxeDRzVXpBcWFIbXRuVHB0YW91M1ZWOUkxR3hDNGI2UUhBWjEyUzBkSEE?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-11-29T12:24:30Z",
-      "likes": 82
     },
     {
       "id": "p_other_news_1240198456",
@@ -58,6 +47,17 @@
       "tag": "Игры",
       "publishedAt": "2025-07-18T23:49:00Z",
       "likes": 11
+    },
+    {
+      "id": "p_other_news_2598521672",
+      "title": "Марафон «Комсомолки» о самых необычных хобби россиян стартует в «Одноклассниках»",
+      "summary": "Необычные увлечения и темы вне списка. Источник: Komsomolskaya Pravda.",
+      "emoji": "✨",
+      "sourceName": "Komsomolskaya Pravda",
+      "sourceUrl": "https://www.kp.ru/daily/27665/5016372/",
+      "tag": "Игры",
+      "publishedAt": "2024-11-25T21:55:00Z",
+      "likes": 49
     }
   ]
 }

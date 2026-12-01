@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-11-30T09:37:59.612972Z",
+  "updatedAt": "2026-12-01T01:54:34.861798Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_3151583618",
-      "title": "Представитель магазина FPT: «Инновации в пользовательском интерфейсе определят ход гонки высококлас…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
+      "id": "p_tech_news_2859036390",
+      "title": "Топ-13 нейросетей для создания музыки в 2026 году: бесплатные сервисы для генерации песен - skillbo…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: skillbox.ru.",
       "emoji": "💻",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYU9kYk05MUd6VTU0TFhrekw2aWhybUozczd6S2FpZGZkUC13cnJQdmVROXVEb190ZllxMzdGSmYwTkRlSDJTekZJbjdyX3NDZ1ZhZDJHUGllZ1Qxek0xMkhsU29BaEFFcXlMX1FyUmFYbV82VG96RmZTS2s1QUxSTGlEcjhGYXJqeUppb2lzMHB0cTNwR0d1cjhrYlA4T014bFZlcnFoYw?oc=5",
+      "sourceName": "skillbox.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzOTUtX1lESnROanVvQkdoMkJCUEhKX1VTSVBfY0lHY0xJSl85VUlCTHpad0FySEJCRF9RZlRQNk5wSmhseXZuUk54emFKT1hUMm1tUWROV1ZsLWpqUEtRNTl3eDkxc0dVaHB2Znhmb1RLR2RIMlQzbw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-30T09:32:03Z",
-      "likes": 40
+      "publishedAt": "2026-11-30T19:33:48Z",
+      "likes": 63
     },
     {
-      "id": "p_tech_news_516918302",
-      "title": "Более 30 новых функций обнаружили в первой бета-версии One UI 9.5: Galaxy S27 смогут создавать роли…",
+      "id": "p_tech_news_2644059071",
+      "title": "Эксперты предупредили о рисках смены ролей в отношениях родителей и детей - Дети Mail",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Дети Mail.",
+      "emoji": "💻",
+      "sourceName": "Дети Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVGFzUFo1eDhqdGZCejA0OEVBX3ZXdmRCOV9mOC1mUDRjeXJ1RkJaZzR4M0xZOUlsaGplWFF4dXB5OXdPaHoxU25yeF9lb19nYzJmOEhFM043SU1RRmt6SnNRRXV6dUhuQ3J2MlRIU016ZjBKdkljdy13R255YWpaUWh2Y0E?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-11-30T17:57:12Z",
+      "likes": 14
+    },
+    {
+      "id": "p_tech_news_3861741918",
+      "title": "Учёные обсудили, может ли ИИ выжить без человеческой инфраструктуры - iXBT.com",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
       "emoji": "💻",
       "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPQ1RsQ3NJTjBSbXd0S1I0Unc3Q0tVSUZmbG1iNVVDQndnenRkOXpabFczb2R0ZkVYYUprV1ozYXhodm9hcWY0eEE1clFMSkppdGNEbjBFTjlDa0dZbmp1ZGZ5Q0x1MXVVM0FpTHRBb0ZYS2JhUnowekE5cXhyREhpaU9rV2JMckVINk84LUVGSWZ0Q0wyaXo1dU5mckoxZ2hRMWVUZTA5SEswc0xEMUJRQkpvUjdVRnNIa05NMnB6dUZGMTNGRklUTDIyc2gxUXp6ejlRT253ZGxqanJKc3dXRkxwR1Y4Ti1EUDJmSWZHcktVYWRZc2swZ0g0WVpyY05ZOGI0V1lwbmFlRUd6dEliYWZpVTlVU1XSAZcCQVVfeXFMT0NUbENzSU4wUm13dEtSNFJ3N0NLVUlGZmxtYjVVQ0J3Z3p0ZDl6WmxXM29kdGZFWGFKa1daM2F4aHZvYXFmNHhBNXJRTEpKaXRjRG4wRU45Q2tHWW5qdWRmeUNMdTF1VTNBaUx0QW9GWEtiYVJ6MHpBOXF4ckRIaWlPa1diTHJFSDZPOC1FRklmdENMMml6NXVOZnJKMWdoUTFlVGUwOUhLMHNMRDFCUUJKb1I3VUZzSGtOTTJwenVGRjEzRkZJVEwyMnNoMVF6eno5UU9ud2RsampySnN3V0ZMcEdWOE4tRFAyZklmR3JLVWFkWXNrMGdINFlacmNOWThiNFdZcG5hZUVHenRJYmFmaVU5VVNV?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVm52TklMREl0VkZTQlJnU0lsZ3BUaHVFOURRWkJ2OUdDc1QxSndLOHVLWG9CT3FpVG1pVjBLNklHVEswdlVXTE9rcUhZeUtGNkpLTXViQUFRcnItM2F6ZmJOM1JzWXlQS2lwa0EwYm15dFpmZGFfZkhIeGRjbW9ub29ZZEZzbDR3T1I4dmlwN3BQTE1kT1hGNGdNQVMxVVV3NGg5UWFMdlc1ZmI50gGsAUFVX3lxTFBWbnZOSUxESXRWRlNCUmdTSWxncFRodUU5RFFaQnY5R0NzVDFKd0s4dUtYb0JPcWlUbWlWMEs2SUdUSzB2VVdMT2txSFl5S0Y2SktNdWJBQVFyci0zYXpmYk4zUnNZeVBLaXBrQTBibXl0WmZkYV9mSEh4ZGNtb25vb1lkRnNsNHdPUjh2aXA3cFBMTWRPWEY0Z01BUzFVVXc0aDlRYUx2VzVmYjk?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-30T09:26:28Z",
-      "likes": 41
+      "publishedAt": "2026-11-30T16:14:33Z",
+      "likes": 29
     },
     {
-      "id": "p_tech_news_3530035089",
-      "title": "Инженеры изобрели насадку на зуб для беззвучного общения с ИИ - Нож — Интеллектуальный журнал о кул…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Нож — Интеллектуальный журнал о культуре и обществе..",
+      "id": "p_tech_news_912928122",
+      "title": "OpenAI подала в суд на Apple, обвинив компанию в попытке помешать выпуску ее первых ИИ-устройств -…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Клуб DNS.",
       "emoji": "💻",
-      "sourceName": "Нож — Интеллектуальный журнал о культуре и обществе.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV09KSmpHZ0hidDk3ZDl4SkhyNWtrV192b0x6eUc4cno2MElnR2I2dUp2MXlGR3lydVZRNEF2S0YyUjN6WUlZQUFtaktHalE4NUpzLXJXb1hzN3FjMTdYU3ctOWNYc3FoRHIzWkZCS3YyNXJXc1luaDdYNUNJbjJ6OUs1ODBubGZzUzNqc05QWE1QUQ?oc=5",
+      "sourceName": "Клуб DNS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMkVQZ29XbWJhS25OTjFQQnNaV29DNTVfSGhRWjA1XzBiaU1hQ1FLMURZMzA0VmZoM1cyclZPcmYxNWVWMktHNmxHMURSbllPeWhCbXd2OHJxUzZjUHdhNjRuRDYxMXNuT1djb3pJSk96aFlDVnJWV3Vzb0hOQmRVNlFDbFdwdXZQTXd0ZDlTNEtKWFJ5bGFPUHZ0bGxMc3ZuVTFIVVRIMkl3UV9uUmfSAa4BQVVfeXFMTzJFUGdvV21iYUtuTk4xUEJzWldvQzU1X0hoUVowNV8wYmlNYUNRSzFEWTMwNFZmaDNXMnJWT3JmMTVlVjJLRzZsRzFEUm5ZT3loQm13djhycVM2Y1B3YTY0bkQ2MTFzbk9XY296SUpPemhZQ1ZyVld1c29ITkJkVTZRQ2xXcHV2UE13dGQ5UzRLSlhSeWxhT1B2dGxsTHN2blUxSFVUSDJJd1FfblJn?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-30T09:15:49Z",
-      "likes": 68
+      "publishedAt": "2026-11-30T15:36:02Z",
+      "likes": 23
     },
     {
-      "id": "p_tech_news_2214541491",
-      "title": "Good Lock на смартфонах Galaxy станет намного проще в использовании: Samsung готовит настройку инте…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
+      "id": "p_tech_news_2663616206",
+      "title": "Пользователей СИМ в России приравняли к водителям транспортных средств - dp.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: dp.ru.",
       "emoji": "💻",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPMDI4WTRmX0x1LTJiakNtRXhQNTZ3akI3bkVLeGVES2dMb1NTMUVzRE0yak0wQ084aTNXNUN6LVpRR1NOOEpseWRGU0VkN0NEaEVoc2UtZDlYcFJKc2hoWmpSd3kwbFhPTk02Rk5HU1hHeE12eFRicF8zOXVRbTdkSFo1Tko5Tmwwb3NyV1IwWW9YZzR5ZTZvOG9VZ0tUak9HQmtGcXA5ZHd4TkJQTW5nX3k1dl9CNEk5RHZDU0RRTndLbDlmVnFjLVZGZV9SYXBZakRFWjA0TFp0V1BVNDgzRnFhZ3VRLXRRcEpfV1lTdzRyNUIxUDBIQzZnX0ZMVG9xcUdlamdrTEJ2eWotM0t4YVdqY9IBkwJBVV95cUxPMDI4WTRmX0x1LTJiakNtRXhQNTZ3akI3bkVLeGVES2dMb1NTMUVzRE0yak0wQ084aTNXNUN6LVpRR1NOOEpseWRGU0VkN0NEaEVoc2UtZDlYcFJKc2hoWmpSd3kwbFhPTk02Rk5HU1hHeE12eFRicF8zOXVRbTdkSFo1Tko5Tmwwb3NyV1IwWW9YZzR5ZTZvOG9VZ0tUak9HQmtGcXA5ZHd4TkJQTW5nX3k1dl9CNEk5RHZDU0RRTndLbDlmVnFjLVZGZV9SYXBZakRFWjA0TFp0V1BVNDgzRnFhZ3VRLXRRcEpfV1lTdzRyNUIxUDBIQzZnX0ZMVG9xcUdlamdrTEJ2eWotM0t4YVdqYw?oc=5",
+      "sourceName": "dp.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RVXNHVnhfbXJGMm1zRHpoNUVnQmRhaWFqUWlVdDYwRnlJb2FBTjZ0Y3pZZmw1cG9RV0c0YURWUXROS2hhNi1Pc05POFJielZvT2xJRGxHWWJTS0xjdXdtSllJS2x1cm_SAXJBVV95cUxNZ1JOSHVhTjhudHl4cWd3NlZCZjNITkRDakw4dVNwMUhGWXJJRUlGemxXTkFCY2t6X3NOSFZ6UEtVcU52c3ljVG5rclVoWEhNOF9GYm9seWVhWVl0VzNMTjBPRmxGemJtM3dQQnllRlFDc0E?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-30T09:05:11Z",
-      "likes": 43
-    },
-    {
-      "id": "p_tech_news_2688541991",
-      "title": "Samsung покажет первого человекоподобного робота на выставке в январе - Самара онлайн 24",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Самара онлайн 24.",
-      "emoji": "💻",
-      "sourceName": "Самара онлайн 24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR0QwQXJmTnRRbFB1NnhQNDM2VWVXLXR1S2thRzhuSnA1UmFQX2dDOHV2b3JEZnkxRE1wZDNaU294TU0wSVBhb1Foc0ZmN0RLWEtXR3RaVUFaT18tRDFCV1Jhb3JEX256SDFaVzlxOTM3Ty15Tm94ZUVLVlY3a0Y0ZzhkazhfRk9ndnRyVzFvcjlrdnR3RG1JOFZ3SjltTnhfaHU1UTdXazlDOEtTSVd2OWFhOA?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-11-30T09:01:17Z",
-      "likes": 34
+      "publishedAt": "2026-11-30T15:36:00Z",
+      "likes": 53
     }
   ]
 }

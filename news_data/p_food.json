@@ -1,63 +1,63 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-11-30T09:37:59.612972Z",
+  "updatedAt": "2026-12-01T01:54:34.861798Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_food_news_1518988043",
-      "title": "«Щедрая Якутия» в «Чукче»: как попробовать Север на вкус — Якутия.Инфо - Якутия.Инфо",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Якутия.Инфо.",
+      "id": "p_food_news_2478273610",
+      "title": "АСТВ объявляет конкурс рецептов: поделитесь любимым блюдом и выиграйте аэрогриль! - АСТВ",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: АСТВ.",
       "emoji": "🍜",
-      "sourceName": "Якутия.Инфо",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUHJJbTR3eUpYVHpnQUR6WGg3U1FIWDZQNkRQa3dVVlVqRW1kV3dkWDJDWHhGSUJBbmR0UFdXemgtaXJYMFE3TE9WLUM0VVpzN2xYLTZ1QWtnbGlOb05XNGVabFg5MVRzZmk5cTdhOXJYWG83cWZhOFdsSzVoeEotcmpkNVhCaU9kWC1RZDdPZFg4ZFJzWWc?oc=5",
+      "sourceName": "АСТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbG1vS3VCQ2VmMTg2b0U3c2NtSW4tblRBaENWSFRTc0dxZU1sU1lwQ0lGbmJSVjJiNjlJR3Rkd1h0RmdFc2FQc3RWZTRucE9jQmU4TGEwMHJGRGFEcG50QlBMbnAxdVRISkVmeVgxYTZreW52R3Y3ajhkcTI1aXhlUE82ZEFpNWtfalpBN2p2ZllIMHRFM0pVRmtIcDhtQXJEUi1fcjBmcWw2OXhmU1NVRHI4eFdzT1h2aDRkbFRR?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-11-30T09:11:17Z",
-      "likes": 35
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "likes": 44
     },
     {
-      "id": "p_food_news_2732624064",
-      "title": "Какие блюда можно приготовить на новогодний стол для встречи 2027 года - Толк – новости Барнаула, А…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Толк – новости Барнаула, Алтая и Алтайского края.",
+      "id": "p_food_news_2106664479",
+      "title": "Украинский Сочельник идет в ЮНЕСКО: какие блюда объединили три народа - MY.UA",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: MY.UA.",
       "emoji": "🍜",
-      "sourceName": "Толк – новости Барнаула, Алтая и Алтайского края",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaF9nTG1mLV9QZ3ExSVc4cFpQdDlPVXo1SFZ6ekdzdUptR0RyYTZVSDNFNmpXZGlWZWJvcy1PRjZyOTVTQUZSbF9LWE9UZlBvUm41WHptRGdYV0hESkFqUUNRUnNJUTgyY2dfMXZPX0V1TUZjRDlxRzBfdW9DR2w0d0FZdnFLQVlDX2VzZHNZUklzeHI5cE00RGlqc0M0NUpzdFhmdkdlRdIBrAFBVV95cUxNMVVoem5Nakl0WkZoMDBBY2tLekhxWHR5dHhqTjBsUnZpZzRhc25PWno4SjV1N1g0dy03bVNvTWctTkJPUktnNDhlWGJJdzRENC12aWZmRnNxem1nR1ZfenlVb0owMnFfYW83dV9VUG4zYWJDd3YwWFZLYTdyVFhLWEZTazdmRlRjd3V0dlFUOElCdXZJbENKS2VHOTBOSXNFRXZRSExoYXZzT0cw?oc=5",
+      "sourceName": "MY.UA",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTUMxYkpJdWQtVVZQbjFrNTgwYjJvRnYzdXpLcXNxbHZRZGxxM0tnRFo5TXZfSTA2WDJva0JJNm5Tei1IZEJOVmVrcHp5S1p6X2dITUdTZV9jRTgxMEFoUnlWcXlKMGlqcEtrS2dISUdqVVloMDdMTVp6b0otbkJyRnZQdnZvdk93TUl5VzN5eU9lenZEYi1hWkN1OGJqajJxdnRKb0R1eTlOX3fSAbABQVVfeXFMTXBkWlFjRkxkYklIZFVfUzZUVGd4SkdyU3p3MUN5c0Jnb2QzNmFSQmZBX1lTVThvWWtkc1FxMGdqeXlRMDdmZ2t5dXRQNkFyWDVyRjE4dlhxYTdvZWF2aWZfcksybXhHSXItZ2lqT3ZMUThHMmlRT3ZxdHpxVDNEYzRkb2FGNm4tTldjZXc3Tl9vN0p3YmhjWUlBUDM3dFEybjJnX2lsX25Fam1pRDUyWHo?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-11-30T08:58:03Z",
-      "likes": 12
+      "publishedAt": "2026-11-30T19:23:51Z",
+      "likes": 77
     },
     {
-      "id": "p_food_news_417680687",
-      "title": "Пензенский «Караван» опубликовал гастрономический рейтинг в месяц русской кухни - Пенза-Взгляд: нов…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Пенза-Взгляд: новости Пензы и области сегодня.",
+      "id": "p_food_news_2105903057",
+      "title": "Новогоднее меню 2027: какие блюда приготовить для семейного праздника - 5.ua",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: 5.ua.",
       "emoji": "🍜",
-      "sourceName": "Пенза-Взгляд: новости Пензы и области сегодня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWnozeGo5STVHbDVBdnRGc1p6UUxjczZyMzZvUG5MMjhLZXYzMHFqcXJESlp3TTZHM0tsVzl4WjBnWjlLMEJUTDV1OGtWVXM2QXF4RFNDakNXMENtN1AybHZrVDNEd3F6YkNuMzNmZFdZSVVXeXVfMDN4NWtZdW9VSHJlNlkwb0xpbGh3MTUwLTdRNi1kRWpmSXBnaWJGUDJaZUdDeG1hSW0yME1uZTJmVUxLSnFmZw?oc=5",
+      "sourceName": "5.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxVEx4V0ZKUHp3eVJzX21HSU1SYmIxbE04eXpHR281RUppQ19YR3FsY1p5dWR5NVc3RWM2MTZHV1dSSFRUTm5TQzNn?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-11-30T08:11:00Z",
-      "likes": 78
+      "publishedAt": "2026-11-30T18:02:00Z",
+      "likes": 66
     },
     {
-      "id": "p_food_news_141309132",
-      "title": "Месяц русской кухни в «Караване»: составлен народный рейтинг блюд - ПензаИнформ",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: ПензаИнформ.",
+      "id": "p_food_news_3831821367",
+      "title": "В 2027 году ГОСТ на русскую кухню расширят почти вдвое - Санкт-Петербургские ведомости",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Санкт-Петербургские ведомости.",
       "emoji": "🍜",
-      "sourceName": "ПензаИнформ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONWV3ZjBOTGhqRFJQUnNlTzhCRXluMF9oVXFDVVRmbVdSeWU2RHVNVzZHS24wdmpFaFlEVnB1UlY2NDJNZno2NGpSY0pBdEtuOFlPbDlvRnhQY09iZnhhdDBJWUlnZFdSMUhfaXBORFYtcmdHNDBDVENqWGpBcGlxc1FONmprVjhWcGV6ZE5fcVduV3I2WUdUSXJUV25LZWN5RllEZWRuWGRzeXlKbXVXV3NlNVk3MEUwX3BDdg?oc=5",
+      "sourceName": "Санкт-Петербургские ведомости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM2k2RGNuN0FTODZSa0lTdmV5UTJoNURrMmx4X21ET203UkN1VFQ0YWxSOFFWNTJiN2hfM2o4SFFVd2FnOWRGdHJpUmhKTi1KM2lnWmlhcjRJZTVwU0s2Rko1RTYxUkpyOUJNaXMzM2ZQblB2YnBtTURxSldWcnJUTEtSNnJxZ2lFV1lXV1RlbnF3ejF3VEFmVVVLN2JZNTV1a0lMTXUwOXo4MlRX?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-11-30T07:41:55Z",
-      "likes": 40
+      "publishedAt": "2026-11-30T15:16:54Z",
+      "likes": 91
     },
     {
-      "id": "p_food_news_1243645415",
-      "title": "Кулинарные секреты декабристов и дворянские ужины: в Кургане устроят гастрономическое путешествие в…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: URA.RU.",
+      "id": "p_food_news_3353517752",
+      "title": "Крабовый салат готовлю без риса и яиц: хрустящие листья, нежный сыр и спелое авокадо - 24Smi",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: 24Smi.",
       "emoji": "🍜",
-      "sourceName": "URA.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE94bXowaFY4dVZMX1RIWUZfcnVrWkdpbEU3NEJzeEtpNzM3cXREYlVZUjVkRy1UeUpXMGlvUFRJS3pjcE5zMWUw?oc=5",
+      "sourceName": "24Smi",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMjE1WGZsWGNGOW15bWZPSnN5TGZBc183WklOamF1YnFqMFE3a3Exam9lNXVKN0tnTnViUE56Z0M2TzhMeGY5MTBsdnJYTTBxUDM5aWMzamc4ZGFLTEdSb0RQUUpJR1NuNnp2UDFSRWFUUFBIbUpwWHB1a19Jd1pKVF8tblNjc1daUlQ4VVhFVXBrZw?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-11-30T05:16:00Z",
-      "likes": 82
+      "publishedAt": "2026-11-30T14:08:05Z",
+      "likes": 50
     }
   ]
 }

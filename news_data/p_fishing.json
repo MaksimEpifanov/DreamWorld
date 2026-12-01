@@ -1,9 +1,42 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-11-30T09:37:59.612972Z",
+  "updatedAt": "2026-12-01T01:54:34.861798Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_fishing_news_3831052065",
+      "title": "Рыбаков Дальнего Востока ждут изменения правил - Fishnews",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Fishnews.",
+      "emoji": "🎣",
+      "sourceName": "Fishnews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBGMmhGMlExY3ZYZ241cXlmbTZScmVlRVliakhMN3JpYWtwb0NlRHQ5TDBCeWtzSWhHUFNtOHlsSVdSRHBy?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-01T00:24:01Z",
+      "likes": 18
+    },
+    {
+      "id": "p_fishing_news_1776395243",
+      "title": "Изменились правила для участников аукционов на право промышленного рыболовства - LIGA360",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: LIGA360.",
+      "emoji": "🎣",
+      "sourceName": "LIGA360",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM1l0ZVJlVWVvWDBNYmVtVE9mX1JMWU1xblZxYUJ6VnFQR3ZBY3Rtb1lVMVg1MzYyOUVySUF3Z2JHSFBjSVBkZUJKcU00ZU4yZ3p2Ulg0dU9mcndzS0MwQWRFdnRwV0NZbjZXUXlFdF82UGFzWl9JTW5QNDZYMWxic1hha19kMFgtWmdfZ2MxRk9nal9tZEl4cnVzZ2FiM2pVYlgtNFJNSHBYQzZkZmlQS21ubTQ3eXhFcjdsWkl5dw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-11-30T15:08:08Z",
+      "likes": 48
+    },
+    {
+      "id": "p_fishing_news_112397020",
+      "title": "10 крючков на жерлицах: что нужно знать о зимней рыбалке новичкам - КУ66",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: КУ66.",
+      "emoji": "🎣",
+      "sourceName": "КУ66",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWjd6Y3l3ZHNOb0pQdVlZamhDdVFjQmxzYzdjM0UwSFphM3ZHQmszQ01nMU4tV2dnQndJUlF4SnZ6Q0FLNWdLdU9RYS1ieE51ak4tMFpEZDdfaUFubmkxVlBSc2M0UmxtTnRMNVdXTUFnUFQ1YkE4SDRUd2lDdGlaZTB6d01VY2dtc3J1X2hHS3dnS1pVbmRN?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-11-30T10:05:31Z",
+      "likes": 41
+    },
     {
       "id": "p_fishing_news_1571307330",
       "title": "Запрет на вылов щуки вводится в Астраханской области и Калмыкии - КаспийИнфо. Новости Астрахани и р…",
@@ -25,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-11-23T08:55:00Z",
       "likes": 72
-    },
-    {
-      "id": "p_fishing_news_1926519892",
-      "title": "Бесплатная рыбалка в Подмосковье: 22 секретных места, где рыба клюет всегда",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: REGIONS.RU.",
-      "emoji": "🎣",
-      "sourceName": "REGIONS.RU",
-      "sourceUrl": "https://regions.ru/obschestvo/besplatnaja-rybalka-v-podmoskove-22-sekretnyh-mesta-gde-ryba-kljuet-vsegda",
-      "tag": "Природа",
-      "publishedAt": "2026-11-16T05:14:00Z",
-      "likes": 84
     }
   ]
 }

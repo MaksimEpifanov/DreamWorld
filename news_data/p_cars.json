@@ -1,63 +1,63 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-11-30T09:37:59.612972Z",
+  "updatedAt": "2026-12-01T01:54:34.861798Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cars_news_2624661629",
-      "title": "Honda Freed I Рестайлинг, 2014 - Авто.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
-      "emoji": "🚗",
-      "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IeFhOOGxPQ25GS1g2NGtsMXZkZXRNdEVPZ2llN1hURi1VOFZyQ2ptMFpCdHNxX21BcWRZWTNmRG1RcG05OFpabkdUZDkzX2hZcnhtLVFfTXhjZFZVUjk5VHMteEJkMl9UMUg3QkpBNmE?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-11-30T09:09:43Z",
-      "likes": 75
-    },
-    {
-      "id": "p_cars_news_3948739183",
-      "title": "Минивэн Hyundai Custo преобразился снаружи и внутри - КОЛЕСА.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: КОЛЕСА.ру.",
-      "emoji": "🚗",
-      "sourceName": "КОЛЕСА.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV01vdkVNSTc5NzZEZGhnaVVJSlpja0NQa3JzekRaZUxZMFdwYWNmMDAzcW11b3dyT0dVMEt0SDNZcVpXa1c5V3A2ZHc0cm9MMjMwU0RUT1lFRDBVU2dJWnBVX2pEOXAzX3AtWFd1a2RSMkV1ODltNUJBdEN1ZTBzVExiNXFVZw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-11-30T08:24:02Z",
-      "likes": 75
-    },
-    {
-      "id": "p_cars_news_1832753865",
-      "title": "В конце года вьетнамский рынок наводнит волна электромобилей. - Vietnam.vn",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Vietnam.vn.",
-      "emoji": "🚗",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNLTh1SmtiZEoxWWZqOHVnTk5KaldBSXRENldsS25rUDZCRUpiVnZmeFZNRFdtQ3FsQjhMWVNZR0dLOWY3ZUdfQmpMNWU3Ql82LUY4OWRBYnU3cy00UF9LcVBWdzdIdkhUeGRIeUNoMV9nX1VCQlE0YWd5X3JoQWJfWTc4Zw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-11-30T07:57:42Z",
-      "likes": 54
-    },
-    {
-      "id": "p_cars_news_2222608366",
-      "title": "TENET T4L зимой: проверили кроссовер на снегу и гололеде - Первый Байкальский",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Первый Байкальский.",
-      "emoji": "🚗",
-      "sourceName": "Первый Байкальский",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdGk1R2YzZDlrZVZ3cXJfaVpVYUJpQ3gzakhQU0R3bTF6T3ZLY2Z5MjZlaW5tRzBpbVZWTWNPNV9NRTZDU0l4d1V0N08zUUI2dFVWS1lzc3o5cC1qRUJDNWcxUkFLbzh1YXFBeHZSczRCc25veDh1bmN6WjVqdmNpWWg1eFR5ejRRbncwcVVOSTRuVE14N21xaVZHM0YxUzI3ZnRPWHRuRzdnYXg5aFFvRmpCYVBvUTQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-11-30T07:51:39Z",
-      "likes": 45
-    },
-    {
-      "id": "p_cars_news_493707198",
-      "title": "Бренд Dongfeng и Huawei привлечёт роботов к продаже автомобилей - Тарантас Ньюс",
+      "id": "p_cars_news_869408435",
+      "title": "Evolute и Сбер разработают голосовое управление автомобильными сервисами - Тарантас Ньюс",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
       "emoji": "🚗",
       "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRXRtUWNIeGkwZ0N1NzhWUHdBNTVmSGxobVFmQ0EwZTVvWjI4ZERkOFFndWpHb0xoSWR1bmVPX0tERE5xN2ozSFlPSE44NXM1a0p2d3BldTFUNWVMOXBPVWIzTEZDcG9jY2hGODdwWFRUb1EyOWJuNnd0OXBaTG5CbW8yeENrdTlqdi1KNGtDUm95SzAtaXZBei1PVHlhd0ctdUJv0gGnAUFVX3lxTE9VcDh3WEZwaGJtQ0FUa1ZlUFFqdGxFdUtyeUFkcnlJbEswNlJIUkpkZ2ZpU3BlOGJPcXZLMGZkc2FhVlFZWkRrV3p1Q3h1ZmNSRDRxbzdraUNlbWNpd1M5NEVER2R6RnROZUpNbjdnNTdqSVRjVjlDRDRRZmt3dGtwdWNabVdtVFRDaWp1TUFYYTNzZzBqYTUzMnpPMFpEWTY3bHo4c2Qw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZi1SV2NiOURkb1BzZlZrZVN4NEowY3B3UGl2cXljM1pwNWtOem1yNmhfV2VURy04aVF6dnBmWjQzZ2Y2Y3ZhbVdaeXpIRjUyQV9rTGZBZjNoTFpRRjYxd2FuUUJZZDFMWnotdy14eVN6TGhIY1VDMkJiQzRkMHpXLWVVRV8yS29ScmdHNGJCVGtoLWpxOXE2aVk1TmItaHl5YTZFQjd5NFVTVUpf0gGwAUFVX3lxTE0tbmdSdnpVaGthVkVVQWtjdl93U2tJTHRuSGRnbXF5bmhaS2tHSl9lcHl5T2VXSWowWmRCVW16bXBsVXB2ZjFXekdDNThENlRXa0xIZE1MWEJtQzE3RVRLYmJMOHk3dHhYT3Rvcy1zb2NlOHd6MDlUclJ6M0V5QWZvcnRGSHI5dDkwMnZ0UzU2Vkdnc0RyOXpLZGhhUFVVMTJNSk9hMnF6MVhtLUpFT0ZD?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-30T07:07:24Z",
-      "likes": 36
+      "publishedAt": "2026-11-30T19:31:57Z",
+      "likes": 12
+    },
+    {
+      "id": "p_cars_news_1777567846",
+      "title": "До 2,44 миллиона рублей за «Статус»: «АвтоВАЗ» раскрыл все цены и секреты своего первого кроссовера…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: RuNews24.",
+      "emoji": "🚗",
+      "sourceName": "RuNews24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOTlpyLUFGS3NpME5LYVA3ZUNUWGpfX19WSEJUcnVwQXdkQ0NxcWZmWGRPY1dTUk1jWFZiME5xR2RSTlFNaWFzckxxTGhzUjRXWklES3NCSmlzODVheUlfMy02VWhZMXFaQ25ieXIwQXVQdnpzc3ltQktLUXJyUUZjMENmWC1oVDFnWDY2b3FaUkNUU0lkNlZGWU14RGVoUmNOck9hYjlLaENsMU9UQS14M0ZUckNRQXdVTGZPc05XLW9BY1hIV1FpaVNpZVZMUHR5TUVGOTdQa3JhMkt2eHZmRFlQbWJmazROV0VCOU1KNTZ1cDBfMjI3NEMtTzZHUQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-11-30T17:15:00Z",
+      "likes": 44
+    },
+    {
+      "id": "p_cars_news_1259205396",
+      "title": "Tesla в сочетании с Mini и Brabus без крыши. Необычные тюнинг-проекты Essen Show - togliatti24.ru",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: togliatti24.ru.",
+      "emoji": "🚗",
+      "sourceName": "togliatti24.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN28wM2ZFMEJIMncwYVJzUDNOSUdnQ3BrakJSMTFRaENCd0w3cXZSZ01hTUR4eVRKekhpZDJmaG1kWS1NZV9FRERlSlVqVXh0Wl9OeTFmY2NIY3hwQmV6SW9vem56ZXgtWjdKcVowQkFPMUFFcXV6S0FsWVhwMWsyZXVBNWw5d09zWHkzbE1TSHFwR3htd011VWlKbTVlQi1DMkxGaUdkYnd0WXIwSmpMZnNR?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-11-30T14:26:22Z",
+      "likes": 83
+    },
+    {
+      "id": "p_cars_news_197324430",
+      "title": "АВТОВАЗ объявил цены на LADA Azimut: от 1 899 000 рублей - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "emoji": "🚗",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMkhtSG4xQ0YwM2VjR0NyRnJSY29ad04yVFM0N2t6N3BtRHhWbU83NU0wNkdZbU45MklqWVZlR1hiLXNQTUNXUldhY2xJWHdnWUh6WjYtVDRUVEFzVm9YQ1QtSm11aGUxbF9PMEdzdFBoR0NwcHo1SmpnbzNHSm1TQTBIUVU3Z3hrMlhBTU9sd0QxOXBQRGlj0gGbAUFVX3lxTFA0Y015OE9VeUJKQkF3VV9ES19INzdJU0JTamp2em1VTDZfdDQ3amU0OU5fTUgydlZ4QjRwUGEwWWRpNG8tUUptY29rdVRObUFPalpja3VhR213dGEyc2FDd1I2SGNoeGNpTWJocEpGaV9Qb0MtT3ZOLVkxeldScTMxRnBlcEprWms2Q3ZGSHd4VHEtRk91bllpa1dz?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-11-30T13:35:07Z",
+      "likes": 31
+    },
+    {
+      "id": "p_cars_news_3906390665",
+      "title": "Nissan начал продажи гибридного NX7 в Китае от 1,48 млн рублей со скидкой - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "emoji": "🚗",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQajRQYXpCbXVYbTNvSmwtZmRGZ2xRVEx6cGExcWFGMDMwcVVMaUd1RzNDYkx5MkxUWFVHcUNBd1NGaTNhbjN0b1owX19ER3JUM1drNTdHRzZmelBGaDlqQjVpMDg2Vm9NdFhqMGdpeTdNMUZ1NzRSUDlTVTlXMnNrbUNGMGFqTEtCR3ZyU19SNXl1cU5pT1VjV0Ntd29oRGhqWXptMlREcEtXOGdFVExLNdIBtAFBVV95cUxNQlM5SDFHaW4yYW5LUFZYR1hOTjVEMHBSNzNLUmxTOEEwZm9xS1NhelpUZ05ObVg5TjZIbk5IdEgxa295LWZQX1ZxOU5OMURhc2NrNG5IODJLejJNVVRnSlBrSkpSRHFfUWJleXBpTVJ6am1ia24ySlZmWnYwTzJMejF0cnc2SHRFQk9aWjdQQ2tJSmRXc0dHbWlWZ2RHNWlvdFZPV25fRXp2b000M1Fvek5vU2M?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-11-30T11:56:22Z",
+      "likes": 39
     }
   ]
 }

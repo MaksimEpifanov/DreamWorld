@@ -1,63 +1,63 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-11-30T09:37:59.612972Z",
+  "updatedAt": "2026-12-01T01:54:34.861798Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cinema_news_4254207599",
-      "title": "Рождественские фильмы Netflix: настолько плохие, что вызывают привыкание. - Vietnam.vn",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Vietnam.vn.",
+      "id": "p_cinema_news_390599432",
+      "title": "Исполнитель роли Берии в сериале «Сталин» рассказал о своем отношении к вождю - prospect.com.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: prospect.com.ru.",
       "emoji": "🎬",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCUVZUdEhFR3pKRWYwcHBOUDVvYlZNbGRsWFZfbXRDX0E3alZIV0FrbHZWQzNFOU9LeFpvSXB2WG9IbUk0bDJZTzFDcUVQYXoyMzVielBBU2FtTW54VTd4M1JqUWYwSEFvQTgwaUo3UjBraWJKOF9rLXBTdw?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa0Jub3RPaW9qNHVYblhmRWFvTHV6UUpCUjRlUklwZnpIcXNHakF2UnJ3T1ZjdVVFTWYyTTdkalJ4S0I0T0R5eWEtT25DS1hCQ3NWQ2JXUTNwenEzTGt3a1gzbjF3QWM4akFvQ040VE9ITFoxSFpqRDVoeFFOcmNxSS1iMGdnX1N3S0hKVzBOQUN2ekpNUlNFNDk1TjBuMTVQQlk0ZGZQQnRzXzlDdG9CWjdkZE5QQm1DeWc?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-11-30T08:11:43Z",
-      "likes": 12
+      "publishedAt": "2026-11-30T22:22:49Z",
+      "likes": 24
     },
     {
-      "id": "p_cinema_news_548338027",
-      "title": "Что смотреть в декабре 2026: самые ожидаемые фильмы и сериалы - theGirl",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: theGirl.",
+      "id": "p_cinema_news_1224621838",
+      "title": "Все кадры из сериала На новой земле / Unaccustomed Earth (2026) — фото со съемок и эпизодов (17.12.…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: KinoNews.ru.",
       "emoji": "🎬",
-      "sourceName": "theGirl",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6SDREMm1fNl9xcVB4SUw3a2duOUY3ZVd4aS1LRzhNbXZSS2NHT29BTUxhcUFYVUVWU2Fid293Tmp5T242MHAtajNsWFVCM2VNVWY5QmVTUE9INHdkeW5lVVRTWWVuV0FCa1JQbFd0MFZFNlU?oc=5",
+      "sourceName": "KinoNews.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40MDZiNHk2RTdUdmVqSUdjbmJMa3N5U242OXNVRTFTRlJpemhncVVLaHRkUWEyRFlXcmc3blFLYUNUWFlrUnJxak5ZUXg0U2ZJUXBZ?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-11-30T08:00:37Z",
-      "likes": 30
+      "publishedAt": "2026-11-30T18:47:22Z",
+      "likes": 24
     },
     {
-      "id": "p_cinema_news_1018743995",
-      "title": "Лучшие выставки, фильмы, сериалы и музыка в Европе на этой неделе - Euronews.com",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Euronews.com.",
+      "id": "p_cinema_news_825083526",
+      "title": "Все кадры из сериала \"Кто, черт возьми, такой Хэмиш?\" (2026) - KinoNews.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: KinoNews.ru.",
       "emoji": "🎬",
-      "sourceName": "Euronews.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLVRkX2xEdEExbTdickFlYWdfSVpCa1AzZ3ozNVI3dmt3TTVWYkx2RTNLTlM2elVCQzZtOFNVNHBFRGJPRGpTRi1xM0V5TnBiNUowakpkTU5QZ2NLb1VDdWVheWZnY3E5MHVIaHh5MkUyUkU4OWZYUUt2S3FrUk95TVl2OV9FYjBBSmYyUURMXzBsRHo5VmFHWFVscGZzLUdYVjZpZ2FTM05JS3lTaVZYanNLakxtYlRTeTVndjhLUXF3M0E?oc=5",
+      "sourceName": "KinoNews.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QOW94MXM1czc4N0F6RXZzTEpqOHlGMWlLc1phWEJBSzZsUDFtdG9JN09ZMUhsZjFBYy1BNmdMTEJ6b3FENG1PWFRPLUVwUUZCNWlj?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-11-30T07:58:18Z",
-      "likes": 40
+      "publishedAt": "2026-11-30T18:47:22Z",
+      "likes": 8
     },
     {
-      "id": "p_cinema_news_1885972260",
-      "title": "Аниме «Детсадовские войны» получило первый проморолик и дату премьеры - irbis.spb.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: irbis.spb.ru.",
+      "id": "p_cinema_news_4065898189",
+      "title": "Все кадры из сериала \"Джонбенет Рэмси\" (2026) - KinoNews.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: KinoNews.ru.",
       "emoji": "🎬",
-      "sourceName": "irbis.spb.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS0o1Q0RCNlBwTjZWZlg1MzZteS05YVBOb1RlVXFrZUxjbjl3czlWakFTNTN6N3BqMDVYMUdRZW9PakUyOHFIX1lqbW5NanpBYXcyTzJ4ay10MjFVUFROVktPYmZTMktINEw4d0E4SE5VZlZjdE5CdzVwMVdHVlJGZVIzZGR3aF9nOGVZaFlCdnlaYVpnZDVYeTdtbzF6WncxV0tIS1hhdVdLdw?oc=5",
+      "sourceName": "KinoNews.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44Vy1iTUlzT2hPbjlUUEtNeEhyOUdRODhyYV9FdUVobUl6cGktT3d1elBYbWRTZnZIVW0zM0dLNUtRemtIbC0tcWdSa2pMUzY2Nm9Z?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-11-30T07:45:07Z",
-      "likes": 73
+      "publishedAt": "2026-11-30T18:47:22Z",
+      "likes": 47
     },
     {
-      "id": "p_cinema_news_246618833",
-      "title": "Новая подсветка на Терренкуре напомнила алматинцам американские фильмы о Рождестве - Kursiv Media",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Kursiv Media.",
+      "id": "p_cinema_news_1873876277",
+      "title": "Новые «Ландыши» все ближе: Wink представил первое видео из специального сезона сериала - iKirov.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: iKirov.ru.",
       "emoji": "🎬",
-      "sourceName": "Kursiv Media",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWFd1Tk02dG5QdjljMk55XzJGYWl3RXlCRVRtLWJYU29lWGFDQnlpMGhBRy1yZEJkMXRDS0hzU2hsUW1HZ1lYOFQ4SGRxSVdzMDh2NU50MFpWdXdMVEVIRHQ5SzhQRHJEQnMwLWp0eGsxSmVaUndVVmNfbVBwV25WNGhNazJjTHNxb0RUNjFiLTZXN1kyLXlBNXYza01iWmV6VG9NRDhHN3NTUHhELW1mOHVn?oc=5",
+      "sourceName": "iKirov.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR01zM3JYb2tSeWlDYlB5cm02VTBXanJ5aVZCUE54WVp4RzZSZVl5b1hSNWVvNW93cElWZ09GTkpYN2IxdVFHbzhVMUFVRUpTMjJsZExDMV9IeWlETi1wZGxobjVfbVpDZUtqUkI5c1VhREQtQUpqOUtPYWdSRl9PNVhxZ3lLcnpSb2FmNVQ3aVp0eC1xU21nLWFrWHJBTmd2TERPb2xTQTF2V2RaWUFTZW12RTVxeXY0aEE?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-11-30T07:43:06Z",
-      "likes": 40
+      "publishedAt": "2026-11-30T17:15:39Z",
+      "likes": 79
     }
   ]
 }

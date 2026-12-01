@@ -1,6 +1,6 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-11-30T09:37:59.612972Z",
+  "updatedAt": "2026-12-01T01:54:34.861798Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
@@ -16,37 +16,48 @@
       "likes": 29
     },
     {
-      "id": "p_selfdev_news_994133228",
-      "title": "Соревнование создает мотивацию для успешного выполнения задач. - Vietnam.vn",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Vietnam.vn.",
+      "id": "p_selfdev_news_2288468143",
+      "title": "Саморазвитие: Почему оно важнее, чем когда-либо⁠⁠",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: pikabu.",
       "emoji": "🚀",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE43Um5qdG1WVUkwN1FVY3BKNGt0bXlheE4xMzVWMUpMTHFTR0h1WnlweWFvaEdaeTBtakowTGs4RHQ0OGdtYnJOc1ZYOU5oQk04ZEN1dlZCazRrSHlKSm1SeHVMeGZHNlFSdkZabGNJS0FrT3NPazBRTzRR?oc=5",
+      "sourceName": "pikabu",
+      "sourceUrl": "https://pikabu.ru/story/samorazvitie_pochemu_ono_vazhnee_chem_kogdalibo_12302659",
       "tag": "Книги",
-      "publishedAt": "2026-11-30T01:02:09Z",
-      "likes": 56
+      "publishedAt": "2025-01-26T22:51:00Z",
+      "likes": 85
     },
     {
-      "id": "p_selfdev_news_1623008222",
-      "title": "Тамбовским студентам рассказали о семейных ценностях и саморазвитии - Тамбовская жизнь",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Тамбовская жизнь.",
+      "id": "p_selfdev_news_2561145541",
+      "title": "Саморазвитие не работает",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: habr.",
       "emoji": "🚀",
-      "sourceName": "Тамбовская жизнь",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNVpFSzdUbDVhWGxncEgzbWFtcHVjYWRYUmg3ZEI2Vl9XY0F1Q21XdmNiMEJtb2Q1U01qLUFaVDQyaWhuSmo2YUtyam1MaFl2TmRrRnYtd0dCaTZjNzVWTmJsSzdRaDl3dTg1OUQ2ZGZraWdrQTJYbnlFWnNWSVN3c2I3cURrcFUzOV9Ic0hWdEd0ZzlTSEd2M2dIODROYjdRV2JUcjNEM3lXc1B6LTZpUTBaUW1JamxpTUtn?oc=5",
+      "sourceName": "habr",
+      "sourceUrl": "https://habr.com/ru/articles/868722/",
       "tag": "Книги",
-      "publishedAt": "2026-11-29T16:19:00Z",
-      "likes": 8
+      "publishedAt": "2024-12-22T03:37:00Z",
+      "likes": 46
     },
     {
-      "id": "p_selfdev_news_3632344574",
-      "title": "Раки: от неопределенности к продуктивности — гороскоп на неделю - MY.UA",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: MY.UA.",
+      "id": "p_selfdev_news_4197845330",
+      "title": "Саморазвитие: пять способов инвестировать в себя",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Учительская Газета.",
       "emoji": "🚀",
-      "sourceName": "MY.UA",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdndRenlfV0d4TGY4em13QVMwN3RKYkZkMTRHTVdHM0RtR25oNzQ1b3ViUEt6dVBfOFZqUE9lRGd1NXpya191b0VUV2xNTnYyR1huM2g5X01tN29kM0t6SnpkMDJKZzhxNngyOUNMLS05RFNhQ05JUU1Nb21qbF94SHZUYTRPMmJMY0VfQkRkQTRCcnB1TThTYVFLbkRBX2xD0gGmAUFVX3lxTE9KM2dMRncxSG1WZDJNNER2TjVHUkZZYVlGcmlWTDZjMWJJYmRBNWVyT3hFM2h3TlFVRG1fZjQyLVhOZEpldURzQWFvUE5NUDJDVEhsQ0dPc1JENC14eEJsOTFxLTh1NmtnMEVjeGpaY2ZEVFdSZkU1Vk5mekhlNC0tU19QSTZYUlk5Y3hTV2hvUXJfZWtJWUFLWU4zRG5wVWwxOW9wSnc?oc=5",
+      "sourceName": "Учительская Газета",
+      "sourceUrl": "https://ug.ru/samorazvitie-pyat-sposobov-investirovat-v-sebya/",
       "tag": "Книги",
-      "publishedAt": "2026-11-29T12:28:45Z",
-      "likes": 27
+      "publishedAt": "2023-11-26T07:32:00Z",
+      "likes": 84
+    },
+    {
+      "id": "p_selfdev_news_2409537725",
+      "title": "Что такое саморазвитие личности",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: woman.rambler.",
+      "emoji": "🚀",
+      "sourceName": "woman.rambler",
+      "sourceUrl": "https://woman.rambler.ru/love/51683663-chto-takoe-samorazvitie-lichnosti/",
+      "tag": "Книги",
+      "publishedAt": "2023-10-30T07:53:00Z",
+      "likes": 61
     }
   ]
 }
