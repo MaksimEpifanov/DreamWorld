@@ -1,63 +1,63 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-01T01:54:34.861798Z",
+  "updatedAt": "2026-12-01T06:58:56.631161Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_art_news_3716157906",
-      "title": "Какие выставки стоит посетить в Париже в ноябре 2027 года? Следуйте за гидом! - Sortir à Paris",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Sortir à Paris.",
+      "id": "p_art_news_227844781",
+      "title": "4 декабря в Пермской художественной галерее откроется выставка «Императорская Россия» - 59.ru",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: 59.ru.",
       "emoji": "🎨",
-      "sourceName": "Sortir à Paris",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUHR3d21DTGtFVnJTS2xpS0VqdzFEbF9MNVZOeFNYLTB3RWNsa0U1aWNGbUhGTG8tNmo4YVIyc1gyX2ZqaURwZGN3OG90VjdVbndBY3FHdDlOQW1VMUFXbnJGd3UyZGdiek9nTVp0NGcxOXVMNmJ4WnhvZlVORklxak9nMDM4NnJiNy1OQkVYNmZXUzhIdER3QjJIX2N2eE40R1FPeGhiMFBnNzJnUktGYjVnYTFGUGxTY3J4cHE3eUJsRm1iSWY3ZzdDdFpYbE1Bc3V6LTRscHJmREJydjJsb1lJX1dFQm5pV29FX3pqVUptdGM1U0Zz?oc=5",
+      "sourceName": "59.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NWGJWZW15RmhtT3VOdDhzMENSeHBaR1daaENoclNOS1VhV2tOQk9XemM0OV82c1p1ZHN1ZmNubDdUaWhaenoxaThPRHNLeUs5SFJrZU5URTE0STd5alRobFZYOVhwcDlBSy10WVZLNA?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-11-30T21:03:40Z",
-      "likes": 85
+      "publishedAt": "2026-12-01T06:37:02Z",
+      "likes": 92
     },
     {
-      "id": "p_art_news_3165068634",
-      "title": "От поморского быта до библейских мотивов. Выставка Анатолия Сергиенко открылась в Мурманском област…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: ГТРК «Мурман.",
+      "id": "p_art_news_2421074160",
+      "title": "Арт-квартирники и спорт среди картин: что ждет посетителей «Московских мастерских» в декабре - mos.…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: mos.ru.",
       "emoji": "🎨",
-      "sourceName": "ГТРК «Мурман",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORFBrMGcyNloyRG5ZY05DcnJHaS0yRlNWbWJORkJ6NmpRWk1uc0tWS0JLLUtUVENmbm1WeGJIbTJDSFdhbEVLdHB0SnpMbFI1ME94NTAtX2Vtd3o4ZlFEdllJVGxjaFVmRF8wNjBKeEJQSHRRQTF3X3VKQTdFckU4YjRqc21DNjNCb2lmYzZ4VlJKNE9EYm9lWmFrVm8yTHBWX3dKcEpQbEkzLU15WWFRN0JFTXZ5dGZGUnpwYWpjN1Y4SXBoclBxQzZuRGZPNWctT2VBM1IxdGxza3BfUllzOTQ2Wks3NmhlZkhQMkFR?oc=5",
+      "sourceName": "mos.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDZ3NfRFR1QnNXQTFOTFdHNFFCT0FxckFlNXBGOE5DeUs0eVNyMHpZTkJIRl9VRGRFOU84S1RFd29IMC1RdkY2UzFTZE1GWGY5?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-11-30T19:29:07Z",
-      "likes": 27
+      "publishedAt": "2026-12-01T04:04:01Z",
+      "likes": 78
     },
     {
-      "id": "p_art_news_1553346525",
-      "title": "Работы художника вдохновляют школьников - Вечерний Ставрополь",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Вечерний Ставрополь.",
+      "id": "p_art_news_1853086838",
+      "title": "Выставка белорусской декоративной резьбы XVII—XVIII веков открылась в Национальном художественном м…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: eia.media.",
       "emoji": "🎨",
-      "sourceName": "Вечерний Ставрополь",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jLWc3Q1paZHRZdHlBT0pWMEdvLWt4Z0xZcDEyNUQ0YVVzdnJxTGRqX1JSamthYlFGYWtFaEtsQmhJSVVGaFdLNjdpVmU5b001cFdlcGZJeWMxQTc5NWxib09oXzRLVmJzN1N3aW02S2QteWNrQ21HMDBB?oc=5",
+      "sourceName": "eia.media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fREN1LXJIZGlxbHdnQVpuWUNGdHZpRllialVOOTJSX3JpVnI0dWlxVThPVVVZQ1R5VjlDejFuUF9Jc1UyS1I5SjlzOFJSekVrclBqQURITzJ2bTdPVTh6WHBPLVg5UQ?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-11-30T19:22:35Z",
-      "likes": 38
+      "publishedAt": "2026-12-01T04:04:00Z",
+      "likes": 57
     },
     {
-      "id": "p_art_news_1285843178",
-      "title": "Музеи Московского Кремля анонсировали выставки 2027 года - Газета «Культура",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Газета «Культура.",
+      "id": "p_art_news_326443665",
+      "title": "В музее Бремена картины повесили на уровне глаз такс - Европульс",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Европульс.",
       "emoji": "🎨",
-      "sourceName": "Газета «Культура",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdldXNGFIWlRsczVSZGVpRGZZeU8xNWVNS0RUcW1xUlRNZWZSVmhlVDFhcW9MUlM0czdjakEzVGZrT2E3NUxrSENxVUtrSWktZ28yRmx5VDE4dVAxcFFsTXItaHNRZFR0UllVVzhwOGo0Nm9LWFlIYUpuZTlJd2FpZzFhcWNlR25RMXg5cXVVWlRGWFBuU2Q0cVZ2c2VZYUI4Uy1XakxQY1A?oc=5",
+      "sourceName": "Европульс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVUJ4M2tISEE4LVpXOFZieFBxUHpsd05XZFNhb1ZfRE9fb012R3ZUOHhkWWtabTFkTVAydDlGWHduNHYtbHUxcXIyb1NUdlVBdDN1V3BYWnA3aVR3cWtha21KREZiajVieEIza3FYczZQdExfc29qX09aOFdsd3pockRRTWdXcDVfU3A0QVVTVWNEaHBkWTRSOFpVWQ?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-11-30T17:14:06Z",
-      "likes": 10
+      "publishedAt": "2026-12-01T04:02:09Z",
+      "likes": 84
     },
     {
-      "id": "p_art_news_1318906297",
-      "title": "Обзоры - Выставки Казани в декабре 2026 года: что посмотреть в музеях и галереях - РЕВИЗОР.РУ",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: РЕВИЗОР.РУ.",
+      "id": "p_art_news_3365671059",
+      "title": "На выставке Клуба молодых художников 2026 года представлены 136 картин, скульптур и керамических ра…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Vietnam.vn.",
       "emoji": "🎨",
-      "sourceName": "РЕВИЗОР.РУ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUi1lWFhXdWtSQnFlcHdxOFNUZDhua2xiV1hmYmZ0ektHWEljUFV6UUxVNlllY3Z2N00tZnZjRW9UaEl1cW5pUHJTUDZYdDlYYmxhWTNfZnFvaG1lcnBkbXpiMWdvZ3VIcXp0Y053MXo0M0JTR3JRZEZXcDIwM1FMU3F3?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVXZNRHgySDZ6NjJ3SnY4T1BUTlk5Ri1qS0doMzhwdW9XWnFiU1U2dDdCTjZIalBqQlNQMXNrdFNyekZPTlQ0UFVraGVOYlFOZV9SZlpxZUlXWXotRFlkSEs1VV8xOEo2T1JXbEJwcU15cnV4RDhMdUhJbXl0NnVqeTJ0d1ktY3FpMmx6WXlQdFpyOHNXb3VEWUlHMlFubEtlRE0wLVNvSkVTdnpiMjMtSHk5eTc3OE0?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-11-30T16:57:27Z",
-      "likes": 61
+      "publishedAt": "2026-12-01T03:38:48Z",
+      "likes": 24
     }
   ]
 }

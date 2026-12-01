@@ -1,9 +1,42 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-01T01:54:34.861798Z",
+  "updatedAt": "2026-12-01T06:58:56.631161Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_3758191777",
+      "title": "Приют «Ковчег»: шесть лет спасения животных, которым больше некуда идти - Economist.kg",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Economist.kg.",
+      "emoji": "🐾",
+      "sourceName": "Economist.kg",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcTZQVEhCRG9qRVZYMjhiemVWbE5nRTc4SllzcEdndzNNX2N0XzFSWWxzMGRqOTliTUZ4ZG1nUHJRU05TeUd5N1ZoUmF3Q0ZBX0djVzUyTy1jTDJQdS1EenE0Nzk5TDdvcDNYd2J6VFFHY3gxUmUxZVJua2Q0NWQ1WFR3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-01T06:26:20Z",
+      "likes": 37
+    },
+    {
+      "id": "p_animals_news_2271798039",
+      "title": "Погибло большое количество животных: в приюте под Киевом вспыхнул пожар - Главред",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Главред.",
+      "emoji": "🐾",
+      "sourceName": "Главред",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR0dnY2MzS0VhSGh2Y29uTlBkY2o0bktXWEJ0WVhXQkpqMEJaTllXckd0YnFuYkJobGdYVXRoXzNobExPaTc5VGFZTnl6VHpoV05YT1NKeDRqQlZQRUx5UGVTQ0VxLXVZZ20zTk03bjNxaEJIZGxsempxcHdhYlZMN1RsbWdlcENsSzkzb3lpdk8taGhuWTNhb3ZkdWFtTnUzTVYzVTVQNkpmSTIzNmZsR3g1NEQ2MEpYYXM3QUFOc9IBxAFBVV95cUxQcUhLQkZUWVVUNkVCWnd1MzBOWE5HTzB2Zk56YXpqM2xpMW5vRUhQYjlVQkpjVjE4bnB5eFRGeW13MjFOZzBRMmVqVjVMaXpIVnk1RGs2TVVhNDVaQXpYWm9RZFNoOVMySkpjMUJfYmlqRmlldzNBdXNZMVZyaFZOeE5UWGNPQUxKRXNtOXd5a0xoSE1nNk53T2c1VnV5MXVGeVBhRnc5UzFXS3R4azJiWVQ0cVNrak1fMDRJRG9jNGUxcXdF?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-01T05:27:00Z",
+      "likes": 77
+    },
+    {
+      "id": "p_animals_news_2075456142",
+      "title": "На Киевщине горит приют для животных: на месте работает ГСЧС - Novyny.LIVE",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Novyny.LIVE.",
+      "emoji": "🐾",
+      "sourceName": "Novyny.LIVE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRFVzbjJlbUZnaDU2Y0R0SXZMN2RENVU0TjJrWEtMRU5ESDIwTmV4MUl4TE1Rc3hjWHhXd281M0lKYnd2WEo5QlBIYjVHU3o5d1V6Z05vbWgta19RVGVnN0NqdG1yT2FWVkE5Y0F6OVljTk1UblNuV2xUamdoTk9jT2ZENkpnRkhCSURLTHVubTFGWmdPaVc3NjhPTkdDeU52NnNJZ0hrSmF3dXPSAbABQVVfeXFMTk5tZGZKbi1PYnRCODFPXzg2ZFdlUzhaS1l5SUNjdHJSQVJwY3FoMGNFTTVkRGdYa2kzck5YYlR1QTA0dlhqY29aQjc2U3d0MjZWSVRJRjMtVHRfMGVENEh5Z0RyRHlmQU1CdFdKWFp3aVNadEFUS1NBUFRLd3FuNUpTOWVkYzJoM3oxbXpYcDVQcUdVWXhuTzVrYTE2aGZIeXc4LUFKbm53YzNlMFFONnI?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-01T04:01:50Z",
+      "likes": 10
+    },
     {
       "id": "p_animals_news_757660357",
       "title": "Слепые коты и животные с тяжелой судьбой обрели второй шанс в Брянске - Брянская Губерния",
@@ -25,39 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-11-30T16:55:06Z",
       "likes": 26
-    },
-    {
-      "id": "p_animals_news_1403151671",
-      "title": "В Азове стартовала ежегодная акция помощи бездомным животным - ruffnews",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: ruffnews.",
-      "emoji": "🐾",
-      "sourceName": "ruffnews",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYVdBN2JaZjZuUXVETi04YU5UVzQ3VUtVa2xCTjlTbmlqLU9YUWVKYXBQUk1kU21iNGZxLUotOXlYck00bDI2NmdId2wtdFZBSm5YWHhDR2x6OXVaNWpvYnR3OFRYbUcybzM0TGVnVWN3SmZoc0h2UUE4dk5Bdnk2OXJEdkNYR2wwMTJGdG9FQlJSM0FxclRaV0pxTFLSAaIBQVVfeXFMT3N3QlRMZ2c5bDBzekRWWVgwc1Nubk4yWnJFZ1B6aUFUZlp2LWpnNHhOcEYzSnFUaUdIa2RnNXR3Y3ZPbzZ3alhVQUxLcjdiZi10SmQtbzA2VHN1VklqXzZ1Y2xsU2Uzc1VYR3FQUjdvUVdzMW5FWnQyS1M1SWxkbnVwVzh0WnlfaVJZSjUyV3pLdU45TVBoYm5sWUdpdm1JQmx3?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-30T16:20:27Z",
-      "likes": 85
-    },
-    {
-      "id": "p_animals_news_2285882472",
-      "title": "Более 300 животных нашли новых хозяев в Нижегородской области - https://zur-nn.ru/",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: https://zur-nn.ru/.",
-      "emoji": "🐾",
-      "sourceName": "https://zur-nn.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa1dfN1RzRTgyUWt3U3R0WlczelhnNkZjRFdhMDR1MXNYemJmYkE4NHVnakczV3Y3Tll1YThqZXpHUS1TR1pYQ0o4c1g5SWVWOUN3MkVuU21DY3c2TmlJb3I5VTM2b1BBQ3JCbGhvR1FWQ3MxNUNFRjgzeVhPczVCQTNhVEZyOHh2WTJOYTF4TGtSMkFQOTFqTEU5SlNsVkhQRU1BUw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-30T16:17:46Z",
-      "likes": 61
-    },
-    {
-      "id": "p_animals_news_728225553",
-      "title": "Более 300 животных забрали из нижегородских приютов с начала года - Время Н",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Время Н.",
-      "emoji": "🐾",
-      "sourceName": "Время Н",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBXalFCTTN5dWNzclJ6S2FSTExMbnJKWWhBcGpUVUdFVXk4M0t1RUpsMDFSOElpTjItTDJzQzh3SHBwWEU0QnZORVln?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-30T16:00:00Z",
-      "likes": 48
     }
   ]
 }

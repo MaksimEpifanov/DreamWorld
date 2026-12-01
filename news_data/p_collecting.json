@@ -1,9 +1,53 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-01T01:54:34.861798Z",
+  "updatedAt": "2026-12-01T06:58:56.631161Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_collecting_news_855266620",
+      "title": "Маленькие игрушки, большие воспоминания: коллекция, возвращающая в детство - Луганский Информационн…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Луганский Информационный Центр.",
+      "emoji": "🧩",
+      "sourceName": "Луганский Информационный Центр",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQXNpSzFEbENQT2xMRmtMZ1kwWnVkd2I1TjBFLWFCSHhpajBBY1hWOXpzbEpaOEJIRzltdTZXSnMyenZwaUd5N1U2a2ladGRHLVZLOEV3VEZsS2lqdWdEdEZNaDJrdnBNblFhdlJiMUNYMVpmazFuajFaSThLQnJvN0lVdWIxS3JtcVRwUGxBb1otLXhUb0lSUmxhSTY1YWRLUmd5TG5fQWNnY2VndlE?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-01T06:58:56Z",
+      "likes": 83
+    },
+    {
+      "id": "p_collecting_news_847150978",
+      "title": "JoyToy показала распаковку фигурки Вулкана — примарха «Саламандр» из Warhammer: The Horus Heresy -…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: iXBT.games.",
+      "emoji": "🧩",
+      "sourceName": "iXBT.games",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaTFLQlI4TU5kb1FCelJONWh5NVpyQklIZnlqaHNGb2t5ZjVWU2dsZHVIblIzNEEwVkpyYXQyU2lRVkwzWVR1bGJfTU9mTHVtYTB1RXl6dWNjMmJva0puX0hPNFNVOXlucVdFeUhZbXBVeHFhTjRKVExiNThfUnFrYkk2TWQ1VTE3c2ZYV2lYS2MxdDdmcXA4VDVCQm5xSTVOQ01NVHJZY09fVHRoTU1Hc3hVTHFYa21ZR3hfTVRqcjlKc3JwV0xKaU5JONIB0AFBVV95cUxNMmxrSVNDRUU0bGh6RHRzci0tMGpBNG9yQnlfckFMT05BQ2NGWk9UdUhxRUQ2a3JuNjgtaHVrTzZ0RmZnTlcyUzdBbHEwemh6NjJITUM0clBkSzlGbVJMa3BPYzIzV3EyOUc0V1BxbkswSjg1aFR0a2FpZGstRGYzeWJCdmQzOUNvOTdEWWJPMnBlRjBOSHRLdkY1TEpRM0lDaFV1Y2lwWXBIMjdNbmtXcm5kdnhLczFvaFdOSGlNaEduMzRiX0hWVWNOSE9NMHR6?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-01T06:27:00Z",
+      "likes": 59
+    },
+    {
+      "id": "p_collecting_news_2058118707",
+      "title": "Помыл монету 1845 года — и не испортил ли цену: коллекционер показал, во сколько оценил серебряные…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Банки Юга.ру.",
+      "emoji": "🧩",
+      "sourceName": "Банки Юга.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vekd0QVktWjFYTi1ZbE5oQUZtYXlXQlFtSUV5ZFNlWnhkdFBNcU5NczJwRmFXajlZTXdmVWctM2JnOEJtZWxEaW1pX3jSAVJBVV95cUxQLWRLejVCTEg1TncyNjVoOEJ2Y1BjOWt0VF9NVU95UG9qaVBwYnhHUnBaNEMzbENiNks1ZnB0TlNleVVPQml2T1ktQlM1Z1ctYTFR?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-01T03:43:54Z",
+      "likes": 86
+    },
+    {
+      "id": "p_collecting_news_1981293043",
+      "title": "Эти монеты 1991 года могут стоить десятки тысяч: за какими экземплярами охотятся коллекционеры - pr…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: prospect.com.ru.",
+      "emoji": "🧩",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOY2N6RDdrY0xJNG1zNzV3WTlNTVhEcWJzRVpYR19aWDFxVjR2VzZmM2tmeFBmQ01WTkxnNVhHMkdFcE96a1oxSVNxNVhsUGdRaWpMQmwtQUhxaUxlSDdsWElLRDlmUG03LVdSUUs4eG1NWklRbUdZZVJ3X2VxMWJUUlc2Q0RqWndTRXFQY2QyZVJzYkZNNW1lY2pBczNGVWwtbG1IZHBxRDg3WUpvbENZV3kzdFlsZ1hjMDlNOTRQUmNIRWFPSFJncDVhS25yRFVtSTI1N2NGRlk?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-01T03:42:06Z",
+      "likes": 32
+    },
     {
       "id": "p_collecting_news_1784571543",
       "title": "Средняя цена бочки на крупном винном аукционе в Бургундии снизилась почти на 8% - Vinetur",
@@ -14,50 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-11-30T20:08:48Z",
       "likes": 82
-    },
-    {
-      "id": "p_collecting_news_729981327",
-      "title": "Компания Christie’s купила один из старейших британских аукционных домов - officelife.by",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: officelife.by.",
-      "emoji": "🧩",
-      "sourceName": "officelife.by",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOFR1Z1JycFNMVUM4X2RWNWZWWWh1NXByRlV3TEJYM3ZBc1JxUjlOU0JSdDFSbUlZa09KQ3N2cWNmOWJvRnNXa2NCVzhUR0NzYVBxdU5mc2NxLW9fSWtyMTRYSTA5dDRIUUNkNGFTcG02U2tMc3ljRE51dGdfLTZMSWdQVG9wdU96bWUwNFQzU01HU3dFMldraGJtM1UyRFZLb0NzVFpXbnhEVW9rLWtkaDVkdEhXRnNMOFFyOHhJWUU?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-11-30T17:01:00Z",
-      "likes": 25
-    },
-    {
-      "id": "p_collecting_news_2708111784",
-      "title": "Трудовые книжки СССР стали предметом охоты коллекционеров - KamchatkaMedia",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: KamchatkaMedia.",
-      "emoji": "🧩",
-      "sourceName": "KamchatkaMedia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzZjQ3ZHNzRElZbDdBektFQ0VLRnRJM1NjNUJ5T0ZfU05ZS2txOWV1cS1qTExOOHNad1JfMnM2S0FlVndyUXcwMGMteE0zb3pt?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-11-30T16:30:00Z",
-      "likes": 65
-    },
-    {
-      "id": "p_collecting_news_2594323937",
-      "title": "Эти монеты 1991 года могут стоить десятки тысяч: за какими экземплярами охотятся коллекционеры - 24…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: 24Smi.",
-      "emoji": "🧩",
-      "sourceName": "24Smi",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWVNkRHZXWkkyMlNZNXNJYzFBc29rR0dHS3ZyT2lRLWd2Wm5DbWxYT1kxek05NVFfb29WeXpFbkN2VDdYLUI4bHhWUUZpTk5Nakc4dFlzVGNGODVjMjhiUmluc2R3S2JCQlZZdks1SzhLR3ZFT054dldVcmk4MDYtVDhrSXQ3LVVjRzRlVjJrWnM?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-11-30T16:10:08Z",
-      "likes": 9
-    },
-    {
-      "id": "p_collecting_news_660338329",
-      "title": "Проверьте старые вещи дома: за советскую марку заплатили 1,3 млн рублей — какие предметы из СССР се…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Peterburg2.ru.",
-      "emoji": "🧩",
-      "sourceName": "Peterburg2.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdUV3MllmbVJDNnZaalNaNnFTZ2hLV2xWREg4UnIyQkprR1liMk83NW5wMWMzSlVKUFl5U3FxMHlSMXF3SXN6YmRDSEVmRm1fTTRRS2RZNzU4REsyVmxiekZVV00zTkdJem1WM0xlRmVBZmlSa2FCbmx2dTVJVmRlWnpsRjhoWmVMM3JMLVJ4WVR1b1JGY0NrcmtCSlVpelpBdGliWF9tWGRFQ2pPUmI1bk9FV2tQbHPSAbcBQVVfeXFMT3VFdzJZZm1SQzZ2WmpTWjZxU2doS1dsVkRIOFJyMkJKa0dZYjJPNzVucDFjM0pVSlBZeVNxcTB5UjFxd0lzemJkQ0hFZkZtX000UUtkWTc1OERLMlZsYnpGVVdNM05HSXptVjNMZUZlQWZpUmthQm5sdnU1SVZkZVp6bEY4aFplTDNyTC1SeFlUdW9SRmNDa3JrQkpVaXpaQXRpYlhfbVhkRUNqT1JiNW5PRVdrUGxz?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-11-30T14:02:00Z",
-      "likes": 91
     }
   ]
 }

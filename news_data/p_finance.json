@@ -1,9 +1,53 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-01T01:54:34.861798Z",
+  "updatedAt": "2026-12-01T06:58:56.631161Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_4268524908",
+      "title": "Изменение условий займа «Бюджет» (ООО МКК «Бюджетру») - Банки.ру",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Банки.ру.",
+      "emoji": "💰",
+      "sourceName": "Банки.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5laFdOT2dFa21rbXZCNEFYUkVhRzdzVjM0VEROOURCVHNNdF9qM0NzaUVPWnZsWXdGNUNncG1lWHlZcmJJc2o2aE1zOFpacWV6V1d6T1Jn?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-01T05:00:00Z",
+      "likes": 78
+    },
+    {
+      "id": "p_finance_news_3331741791",
+      "title": "За 9 месяцев инвестиции в экономику России сократились на 8,5 из-за кредитов, роста НДС и утильсбор…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Капитал страны.",
+      "emoji": "💰",
+      "sourceName": "Капитал страны",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNd0tRMHhMZy1pa3d1eTlkS2lNbVNoMGRyUC1sWThXbUU1OGlIM194SkNjS1dPUzZMUnExeFBfT01hWTVUN1daZmpuT2lSeUVma0hzSEtVNkFFZmhoRldseVNCYWlJelBOMjRweUV3QTJCbWg0WUVWUjYwQ21iYjZEQXFlOS1rUWJZSTdQV05kVDhkY3d5WmQ1REZpRWNnMFBFR1pQY0ozaw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-01T04:35:00Z",
+      "likes": 63
+    },
+    {
+      "id": "p_finance_news_2033250583",
+      "title": "Компания Home Credit увеличивает инвестиции в обучение и расширяет возможности для развития своих с…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
+      "emoji": "💰",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLVNaNzM5dGJjMmtSbzBjS2JhOFU0RE4tMXoteDZ4RkpDTzRMaUdibFc4YVRucy13QVgwTlhXa2ZVZk1wQzJPMGJpTTlOa3ZHTDB4QUxGbG51Rk8ySHRyVjN0blpSLXhXS0h1Zmx0aG1YeGpiS0tSTXdUUGpYeVJmU0ZKY0lySkJlUTNQcXpIeE9YanlrZlNva215X0R2Zw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-01T04:14:44Z",
+      "likes": 80
+    },
+    {
+      "id": "p_finance_news_3345554328",
+      "title": "Общие доходы государственного бюджета Ханоя за первые 11 месяцев превысили годовой прогноз на 6,5%.…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
+      "emoji": "💰",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYVQ0NmFYY3Z0UUVoZ0tPXzMtM08xRHZYRWpYY0cyaTRMZmJSMXRMSngyc2RlUk9jQmVxS2pGaHJxT2E0ZjU2eElTMVc5V3BNalRQaEhCblg2dkswU0g5UGsxdVAwWWVnRG84dDlvZlZNbmJBLXEtak4zVFJsUU1mTDJtYjNMYndmc18zRDJjUG8zMFJCQ1RfMHpBakUyczBPeWxDQmpB?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-01T02:59:05Z",
+      "likes": 46
+    },
     {
       "id": "p_finance_news_868132762",
       "title": "Льготный кредит на авто, технологический сбор и ЭКО для семей военнослужащих - Реальное время",
@@ -14,50 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-11-30T21:00:00Z",
       "likes": 46
-    },
-    {
-      "id": "p_finance_news_3830537946",
-      "title": "Игорь Лашманов: Владимирская область выходит на профицитный бюджет к 2029 году, оставаясь социально…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: http://vladimirnews.ru/.",
-      "emoji": "💰",
-      "sourceName": "http://vladimirnews.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aSFJ2NnlrSndHOWJIVEZMc0cxWmNhSjJyMW9IYUlvZFFTSk9sVTNzaHpFUFB5T2JpU2FRUnlkZ1RvM3NxbkJUZ083Y3luNGhr?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-11-30T18:43:35Z",
-      "likes": 81
-    },
-    {
-      "id": "p_finance_news_2234386862",
-      "title": "Ассоциация городов Украины призвала Раду закрепить 65% НДФЛ за местными бюджетами - РБК-Україна",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: РБК-Україна.",
-      "emoji": "💰",
-      "sourceName": "РБК-Україна",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY3ZCal9KUFc4ZnZjdGdrY3ZXT0MtRnRzb3lzR3gxcjQ2N0JqU0VBMkNWV012SGdIanRnd2lpZU9PVW1hUEUwQ0l4a1psUS1XYXl3amNXQm41RFNvcjRsNVVndXBuZ2RFZ21fZUFoLXVZMkE2bWIzYVJ4Z3Vrbm91N1dQMmhRVmZ3NlhOZTl30gGTAUFVX3lxTFBBLXBBX3NTa2VHYVJ1UjJGU2VFS3RTdGoyMXV3Vm5Uc2trVFdYRjg5YS14YVlvN0luWEpDTlI4MVN2X3JQX3drc1VQUGZad0s1a0c2OUh5Z2dxVGFhRG1DVmZ1Ml9kUnppWDRmZDdZalhNS1BrY3I2aW1BRzNlZmJLVVBoeUVtYl85UzNfOUtFdmVJVQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-11-30T15:06:24Z",
-      "likes": 17
-    },
-    {
-      "id": "p_finance_news_219493124",
-      "title": "Бюджет доверия: что бизнес финансирует и как оценивает - Пресс-релиз.ру",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Пресс-релиз.ру.",
-      "emoji": "💰",
-      "sourceName": "Пресс-релиз.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16MEZmOFZmbFA5MkpjZkNqRjFNNnVGVkNsaVJ5NWRTSVplbV9BUTVvTXNhcnJtQTRzMVlSYnVFeVZYd1BHa1hwTUdhMDB5dFZNS0c3d0lxcVkwUXFocDkwV29jX0VuVGM1NmVITE9YX0g1dDQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-11-30T14:47:11Z",
-      "likes": 79
-    },
-    {
-      "id": "p_finance_news_3081254039",
-      "title": "Повышение эффективности управления бюджетом и использования государственных инвестиционных средств.…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
-      "emoji": "💰",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRzY3YkUyUzhBNGhVbE5oWVlkampXZWF0WURDQS1CTlVEMVRhTXNmRzh3ZUFxZzFwZVM1ZEw4eEtsaG9mWGRWVHhXZ09za0EtSUJwX1hCUnVzaWxmcU0tX2dFbFRqQ2VTTDRlMlpoRENzWDF0OHJvRDNpZjA5Yk5jOFpQa0YxenZQYWpOS1RyeWVsZw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-11-30T12:14:44Z",
-      "likes": 34
     }
   ]
 }

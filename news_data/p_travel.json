@@ -1,63 +1,63 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-01T01:54:34.861798Z",
+  "updatedAt": "2026-12-01T06:58:56.631161Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_travel_news_294622850",
-      "title": "В декабре красноярцев приглашают в бесплатные походы и на новогодние экскурсии - Newslab",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Newslab.",
+      "id": "p_travel_news_3408243664",
+      "title": "Мир посмотреть, Атырау показать: история местного путешественника - Прикаспийская коммуна",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Прикаспийская коммуна.",
       "emoji": "✈️",
-      "sourceName": "Newslab",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE11N0RMREVWVVBPdi15WlhINlNsMXVtMjRUZEtBc2ozZFlBa1pOelZERVo3RmwxRUdPbVVHOTR2alJrZHRha0HSAVpBVV95cUxQa3RqSURLY1Q0cld3elZVbWd4UWxQSFBSTmhmbV9MTnR0NVRjZUxFQ1gwemRFblJRRnhqbldDeDZUOE5DVUI4TXlIMVkwNTB3b2ZPLU5ZVkl0SUE?oc=5",
+      "sourceName": "Прикаспийская коммуна",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUzN1T3ZweHRPRk9RS2tPb0kyVnhCRTVwWWZZalpDTzhQVVJkNWRVUU15WUEzTnRzZFZkMjhtT0hDUmZJNGlkTE5kUkgzdjVHZ3R4emhKMnNHaW9oZ2dfdnM5SDMtdW1XUEg2UjR0U1F4aXBvRTFBaDlCNXh2Ujk4ZkFaMWNENVAtZHVrcjVGdU5Yb3BxNmFvVGRSRQ?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-01T01:00:00Z",
-      "likes": 12
+      "publishedAt": "2026-12-01T05:28:36Z",
+      "likes": 78
     },
     {
-      "id": "p_travel_news_3484356315",
-      "title": "Соединение Центрального Вьетнама и Центрального нагорья, расширение туристических возможностей. - V…",
+      "id": "p_travel_news_2518223910",
+      "title": "Туристы массово отменяют брони в отелях Нарвы из-за закрытия границы - Главный Региональный",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Главный Региональный.",
+      "emoji": "✈️",
+      "sourceName": "Главный Региональный",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONENoN0VsX3NVd0thaXJxT1h3SWJJUVJ5UUgwZkxBcTVkZVhBYl9SYXFtMkZ2bm5PNV9uUWw0clNfXy1UQ1oydFpDV2EyLVh5UFk3OU9zR0x6Zm42OU1aQ1J5UkNKbFpKZ1BJcXkyRG11UTVZWVh3ajJHbGZCSU9QWWI1ek5uY25UbmVxQ20tYjM2MnV2WVRnNVRGdXh1NnN4YXhnM0hDZE02akx3UXJESnpIdWNxbmM2SUtnS1h2Zw?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-01T05:25:43Z",
+      "likes": 15
+    },
+    {
+      "id": "p_travel_news_1516089760",
+      "title": "В ГД предложили создать маршруты по местам съемок известных фильмов и сериалов - Финансы Mail",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Финансы Mail.",
+      "emoji": "✈️",
+      "sourceName": "Финансы Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQzUxbkFHeFcxMkZzc3BaQWE2dW81U05wZWREb0E0N3VHU2hyNW1TZTk4Zk1mZ295bkN1aDh0OHB5S25PeHRiRzA5WEhvaHg5MTZ4RTZtSk83c0E1eExvRVR0TnRiTXJCdnpicGE5R01JTDZSTGgyVjUwX1Z3V1VzaDVTanhWSkxSSjc1RXhHamxlN1ZVWk5mRDNlLUp5LXRuMVRrVDdaUjVqWloydUlyQUxEM1JRSTJhblBaSEhR?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-01T05:07:41Z",
+      "likes": 8
+    },
+    {
+      "id": "p_travel_news_1379521908",
+      "title": "Компания Phat Hoang Long Travel расширяет свою сеть маршрутов, связанных с историческим наследием.…",
       "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
       "emoji": "✈️",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMUlHQkNEX0FVYmhONGRGVUFkX3JNREstRTIzT0p1YVk3aU5kVFpaaHl1b1k1NjdvWFJ6MXl3OU1NYUlpc1VkX3pxeUlFM1R4MHpTcXhwN3VSTHp4bWVDQThjZGQwRjhCekFZYWNPRlEwcGRkZFhvVFgxS2Z1NmtVNjZGVWQ3TnRLblE?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ0RCekl6alVkSVNYaWRDUEdQWG1SNnJuV3JDWWh3S2YtVjJ1MGlOczE2Yl9OMlFRUXdnN1k2SVpONXZJZkI1enZMM0ZSLU1FSTZJdzN1TDVaOFREQ2dQQ01CemFLRURBOGtQX3l3ZmdaQVFPU1JJTDY0c016Ym9YWGREbi1JYWppZXc?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-11-30T23:32:18Z",
-      "likes": 59
+      "publishedAt": "2026-12-01T02:54:32Z",
+      "likes": 22
     },
     {
-      "id": "p_travel_news_3793245476",
-      "title": "Ночь в поезде, день в сказке: 5 зимних маршрутов, где засыпаешь в Москве, а просыпаешься в чудесах…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: irbis.spb.ru.",
+      "id": "p_travel_news_117221503",
+      "title": "Походы с фонариками, прогулки по скалам и экскурсии по елкам: как красноярцам провести декабрь - НИ…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: НИА-Красноярск.",
       "emoji": "✈️",
-      "sourceName": "irbis.spb.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaVh2RGpjQmlNOVlCdzFKRjVoV0RIdDJHdmtjRzlGSTV4Y3otcklUZnpzU0ktS215aG9qREI2Mmh0eldpSm5sdjRoLUt0UW9BbGZqVXRoM1RhckRpRGh2WUJmdldOTzlOd0hyY1J1bU42U05DSUhpRUdzOVhCZ0NIcHZjSVdySkU4YTA4eC1YTGszZjR0RlZfaW5mRzFCS2NtY0dWU3lTYnVWbDBpeXYzZmxNMTNHbWQtTFZDWGtkTy1aMjY2ZHRucEpJWXpzdFJB?oc=5",
+      "sourceName": "НИА-Красноярск",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3cVBsZUprR0pKWFVkblAzWnhCNGtNSEo2bVkyakgxMjFHRkdvUkY1aXFlUDBhY3FQTjFjVEpvOGJDX0tyQmxwOFduVkxlZ2VFX0tr?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-11-30T21:30:50Z",
-      "likes": 21
-    },
-    {
-      "id": "p_travel_news_299160056",
-      "title": "Airial – планировщик путешествий с ИИ, персональные маршруты и планирование поездок по контенту из…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: quasa.io.",
-      "emoji": "✈️",
-      "sourceName": "quasa.io",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYTN3VE16ZVhRWUVkTEw4ZjFxbDRXekJoSWRIallsRWxYbkhFeXA5VnNZbTJmdU9oeU8xR1VYS25FVXFHaEc5N0xqYS1BdkN2a0FIQTVCOEc4SWtkNU9yYUNfbVRWSHZLWjRVY2pRMUJLZ3JESHpIREkwcnFqN3ZzRzI0XzBjeWY2Z09rQ0tYRzI0QjNoV0tQa2R1UnNwYlgtclVfZ2ZLa1JPR2JIWlJIaUpuM2lJMVFSb2VpcTVSRFBBeGJDQ0pVRTZaNjVxc3c?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-11-30T20:07:00Z",
-      "likes": 57
-    },
-    {
-      "id": "p_travel_news_4052650265",
-      "title": "Каскад.тв - Железнодорожные экскурсии, чемпионский транспорт и жизнь с ИИ. Новости 30 ноября - Каск…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Каскад.тв - Калининград.",
-      "emoji": "✈️",
-      "sourceName": "Каскад.тв - Калининград",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLWVUWUFRWWcwYkNRanhKTlRJVEFpcmp2dEdHUG92dkJhUXRsOUlzNzdRNHpob1RwVGIxNjVtMG9YWlhEVjNzQVRSNHU2Z2wybElPMnpaRjBQc2lGa1ZkMi1FTUZ5VlNUX3htQ1pHODJobzJqdURPT3NZSnNlS0w3QW9rcXVDdkhrbmNKRjhGNmIzYjNrSDF4S2JtbGY3MXlTSV9qWGpqMWVyQXJFSzlaZ0NsX0RZeTc4X0ww0gG7AUFVX3lxTFAtZVRZQVFZZzBiQ1FqeEpOVElUQWlyanZ0R0dQb3Z2QmFRdGw5SXM3N1E0emhvVHBUYjE2NW0wb1haWERWM3NBVFI0dTZnbDJsSU8yelpGMFBzaUZrVmQyLUVNRnlWU1RfeG1DWkc4MmhvMmp1RE9Pc1lKc2VLTDdBb2txdUN2SGtuY0pGOEY2YjNiM2tIMXhLYm1sZjcxeVNJX2pYamoxZXJBckVLOVpnQ2xfRFl5NzhfTDA?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-11-30T19:30:54Z",
-      "likes": 69
+      "publishedAt": "2026-12-01T02:51:14Z",
+      "likes": 71
     }
   ]
 }

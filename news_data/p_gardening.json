@@ -1,19 +1,41 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-01T01:54:34.861798Z",
+  "updatedAt": "2026-12-01T06:58:56.631161Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gardening_news_1094547225",
-      "title": "До 10 кг с куста: умные садоводы закупают уже сейчас — 3 мегаурожайных томата, с которыми все лето…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Vluki.ru.",
+      "id": "p_gardening_news_1441517924",
+      "title": "Как не испортить виноград обрезкой? Советы опытного садовода - Новости Беларуси | БелТА",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Новости Беларуси | БелТА.",
       "emoji": "🌱",
-      "sourceName": "Vluki.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBOZ0ptRjd6WFZPYl9WV2tGdlhWMjVkVHY1TWYwOUJ4Vk1MYnh6RHg4Ul95MkhTdzlOQk1Odnp6cVZQdw?oc=5",
+      "sourceName": "Новости Беларуси | БелТА",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNkFLTnZCNHhoY2FaY1ZDVEo0dVNXVWRvbkE5S1Zld0Q1MVNaWFl3NG1QSGQ4VFNncW1iRWZHOVQ4UjhtbHJVUlgyaDFCMWxRQTVWaVgxQW1MSUZyZ0l2MkxyeEprRXh0MWNNbW5zbFM5ZU9nRWJqNFFoU1B2XzhkRmR5QndjMWU0?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-30T22:06:54Z",
-      "likes": 38
+      "publishedAt": "2026-12-01T04:36:13Z",
+      "likes": 3
+    },
+    {
+      "id": "p_gardening_news_2418237653",
+      "title": "Лунный календарь садовода и огородника на декабрь 2026 года: благоприятные дни и дачные работы - Sm…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Smartpress.by.",
+      "emoji": "🌱",
+      "sourceName": "Smartpress.by",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOd3U1dkp2MUMwMFU1LWFVV0g3WFFGYkdEN1BZMGhwS2tETDJjYUdjckZCOGdBZkd2YXpCZ3RkT1AwVjlNbmNuS2h5cHlueXVlbDVaWXdETl9sTU1aR05lX0dWVEpLSVoyZWprV3A2VVhINHBmU2NBU1NaQWdQcG1HSGttS2FQTDE1Q1RZS2ZXVXdBN3dFck53cWFOR1lkd3dMeWR4TzdsdmpaRmlrTl9ZN0M1Wk5FMVBPekVqRzBUa3MtcDR6eWFBWGpoTlg?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-01T03:10:35Z",
+      "likes": 7
+    },
+    {
+      "id": "p_gardening_news_370316075",
+      "title": "Лунный календарь садовода и огородника на 1 декабря 2026 года - Погода Mail",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Погода Mail.",
+      "emoji": "🌱",
+      "sourceName": "Погода Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SY3R3RzVxTEg0NXQ1UEpPRnlUZEY4THFwazU0SXI3NmM2blJCa0Z2bTZfNFVMcXZLTDdiVzBDdzZuUnBMY2V5c09GQ3NsQQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-01T03:00:04Z",
+      "likes": 21
     },
     {
       "id": "p_gardening_news_1294370025",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-11-30T18:01:52Z",
       "likes": 69
-    },
-    {
-      "id": "p_gardening_news_3500431010",
-      "title": "Дачники зря тратятся на химию: слабую почву возродит 1 простое удобрение - KrasnodarMedia",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: KrasnodarMedia.",
-      "emoji": "🌱",
-      "sourceName": "KrasnodarMedia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KVF8wSzVQOS1sWlh3UDZaZ2xmdkZPSVdDR3I0UjVMVnZKTXJ3TXdaaS1KRHZ4YmFQMmdWc3hkQWZBMnlSRlIzLXJQUjV4R0Vx?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-30T12:20:00Z",
-      "likes": 57
-    },
-    {
-      "id": "p_gardening_news_2909481259",
-      "title": "Посевной календарь на декабрь: что делать на огороде, а в какие дни лучше не сеять - Politeka",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Politeka.",
-      "emoji": "🌱",
-      "sourceName": "Politeka",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOHZYazJQVm1vWXl5QkVJQ21TN2s2enpXZkhGanV6Mk9nclNwd0tNNE5QNkdSci16dXpXXzFSWG5RVFhOMWc4VHFVUFBjeElYbGp4ZTBZaE55T3pmeHJYZmhLR0RoZGpiQW1pRmVRRTVOUXZ2LTA2dzI4eG9BY0dualFZektjcmNTcGVRSzVaNmZzR1diYVBhUGxObE9rVlZocUhmcXpKUDhIODhKUDNweVlVcGVBdU9VTHfSAb8BQVVfeXFMTXk1WnEwM0k1Y2JrVm9QWEh6cmJtNXdHSUNBVjJ1d01yeWJnZUdScUJ6akxXc3pfOGlObmdvWUhaN0tnLU8yUTVoNkE3bnZudGJIUEVTUHRxOUZTck1xbDdPMkdBa1ZnbmpSdXpIYVE3QXRGZ2daWHVBU25yc1JyWTF2QnVDUld2RGNtSlluN3VzMDlUVjdfX2N5N095RnBHUlFob3RBcE5fTjlHVjJfd3RsZDJqZjJTd2ZYVWFJcWc?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-11-30T09:40:00Z",
-      "likes": 89
     }
   ]
 }

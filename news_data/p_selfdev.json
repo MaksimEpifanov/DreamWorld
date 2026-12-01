@@ -1,9 +1,20 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-01T01:54:34.861798Z",
+  "updatedAt": "2026-12-01T06:58:56.631161Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_selfdev_news_3827828133",
+      "title": "Лауреат премии «Женщина года — 2023» Нина Митракова — о своем пути к профессиональному успеху - Нов…",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Новости Нижнего Новгорода сегодня — В городе N.",
+      "emoji": "🚀",
+      "sourceName": "Новости Нижнего Новгорода сегодня — В городе N",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNekRFTDd5OW5nX2V1MkRVeWtOQ09oM29DN19JRWRXaW14YjRfaGFHNlE0c2E0SlI2WHNyZUEzeVl1cGhpRnJqZU80bFNLUGxwdDlKanAwSkdEbHVXNTVJWkdnMm5vWHFfdGYtamJDelZfX2l4SWlMY2cwcFNYUk1aNlJoU2hoMklqYzRtTTFDZEtWSGUwbjVGQ01kWWtFZ2NBS1JSNFdYS0JuZWtFVVZia1JjcU0xU25sMWNFQlNBVkE0RE9FWHZRVg?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-01T06:56:00Z",
+      "likes": 61
+    },
     {
       "id": "p_selfdev_news_4103509813",
       "title": "Саратовские ученые придумали, как повысить продуктивность телят и ягнят - Национальные проекты Росс…",
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2023-11-26T07:32:00Z",
       "likes": 84
-    },
-    {
-      "id": "p_selfdev_news_2409537725",
-      "title": "Что такое саморазвитие личности",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: woman.rambler.",
-      "emoji": "🚀",
-      "sourceName": "woman.rambler",
-      "sourceUrl": "https://woman.rambler.ru/love/51683663-chto-takoe-samorazvitie-lichnosti/",
-      "tag": "Книги",
-      "publishedAt": "2023-10-30T07:53:00Z",
-      "likes": 61
     }
   ]
 }

@@ -1,9 +1,53 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-01T01:54:34.861798Z",
+  "updatedAt": "2026-12-01T06:58:56.631161Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cinema_news_3416969562",
+      "title": "10 сериалов декабря 2026 года: от сериального «Гарри Поттера» до финала «Эмили в Париже» - TVCenter…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: TVCenter.ru.",
+      "emoji": "🎬",
+      "sourceName": "TVCenter.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZGJBN2VvYVIxRVdJdE1BUExna0VwMDNCNXpTOEtFbTNjcXpjdVhnUUo0OTVMbUhyUFZXOFJyV2RCeGkxdkJCcy1NMy00Yy1uUXEzTDFoenZoRk5GVWd4TXZWSklWOUhzQkYwRHdjbXVnQ3lBcGVzcnUtWGtXODFfM1VHeThnRUFjZTFzVjA1OUg5bXRJZWI5dVU3TTlLWDlnT2I0ZFB2a3R4d3BKUjNoaGhpQ05iVEQy?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-01T06:02:55Z",
+      "likes": 6
+    },
+    {
+      "id": "p_cinema_news_2904088040",
+      "title": "Новые «Ландыши» всё ближе: Wink представил первое видео из специального сезона сериала - susanin.ne…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: susanin.news.",
+      "emoji": "🎬",
+      "sourceName": "susanin.news",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9pMlo3SXhCd19pYm9maWFVVTdQUHBpY3RCU0NuMGx3LU92UFJSNVZPaWQ0VUdleTIyMmpMQzI0OTM2cmNqMGJjMWxBbzZSdmU2U1J0aW5oaGlJR09HZmg0dU93?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-01T05:39:25Z",
+      "likes": 55
+    },
+    {
+      "id": "p_cinema_news_33849441",
+      "title": "«Доктор Икс» (Doctor X: Mafia in White): сюжет, актеры - kinoryad.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: kinoryad.ru.",
+      "emoji": "🎬",
+      "sourceName": "kinoryad.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRkxYNU1laUppZlItZ3ItUWxlc21MQlNmaU9vZ0g2Q1lDSURsQzlLN1QyLUQ1Uk9HZW1ZTS1iQTBLM1lPTmtrYy12ZGo0SjlvTV8yQnF1ZXAzdVlmNTVvczMwU1BuajFwVkJ1UERFaGFuUEFOVUxVa2w0dmZzWGlTT3I2NDNvZUVwZC1ETg?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-01T04:54:08Z",
+      "likes": 9
+    },
+    {
+      "id": "p_cinema_news_3673351517",
+      "title": "Любимые герои возвращаются: 6 сериалов, продолжения которых ждали годами - 24 Канал",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: 24 Канал.",
+      "emoji": "🎬",
+      "sourceName": "24 Канал",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTVFKRWtwendCX3VPT2ptUWllYzh3ZWRodnpQc3p1V1NQY0dfTFpxVVo2NGY3bkVUMzM4NkFSVFVpWEJsZ2xEcER1T2h2VHJ3OTE1RG5pN0RMcks3UnFSUmRGc3VhOVhsYWw4UHNlWnpKeDF4Mms1ZHlSY0FpN0Q5TU51VHp6dkFXNVFtT2UwY2VwTmpXazlB0gGcAUFVX3lxTFBTcTI0ZW9Zc28xR2thdG5tYmJlNVp1SUJYRFhVV1oxbG55OEJVOWMyRjBrOTNPNFByMjFNSTR5eFNLbnRxbHNwZC1LOXBWMXJrRjFqdlRBb1Y2QUJlX3IwOWlPN2FBMDRveWE1RkRiUkd4a1RVMnRfQk8tbkZJM1RTQU8zSDBTYzJEdUFaZVJCWmlJY29zZDVwSEZuSA?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-01T04:30:00Z",
+      "likes": 89
+    },
     {
       "id": "p_cinema_news_390599432",
       "title": "Исполнитель роли Берии в сериале «Сталин» рассказал о своем отношении к вождю - prospect.com.ru",
@@ -12,52 +56,8 @@
       "sourceName": "prospect.com.ru",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa0Jub3RPaW9qNHVYblhmRWFvTHV6UUpCUjRlUklwZnpIcXNHakF2UnJ3T1ZjdVVFTWYyTTdkalJ4S0I0T0R5eWEtT25DS1hCQ3NWQ2JXUTNwenEzTGt3a1gzbjF3QWM4akFvQ040VE9ITFoxSFpqRDVoeFFOcmNxSS1iMGdnX1N3S0hKVzBOQUN2ekpNUlNFNDk1TjBuMTVQQlk0ZGZQQnRzXzlDdG9CWjdkZE5QQm1DeWc?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-11-30T22:22:49Z",
+      "publishedAt": "2026-11-30T23:41:58Z",
       "likes": 24
-    },
-    {
-      "id": "p_cinema_news_1224621838",
-      "title": "Все кадры из сериала На новой земле / Unaccustomed Earth (2026) — фото со съемок и эпизодов (17.12.…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: KinoNews.ru.",
-      "emoji": "🎬",
-      "sourceName": "KinoNews.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40MDZiNHk2RTdUdmVqSUdjbmJMa3N5U242OXNVRTFTRlJpemhncVVLaHRkUWEyRFlXcmc3blFLYUNUWFlrUnJxak5ZUXg0U2ZJUXBZ?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-11-30T18:47:22Z",
-      "likes": 24
-    },
-    {
-      "id": "p_cinema_news_825083526",
-      "title": "Все кадры из сериала \"Кто, черт возьми, такой Хэмиш?\" (2026) - KinoNews.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: KinoNews.ru.",
-      "emoji": "🎬",
-      "sourceName": "KinoNews.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QOW94MXM1czc4N0F6RXZzTEpqOHlGMWlLc1phWEJBSzZsUDFtdG9JN09ZMUhsZjFBYy1BNmdMTEJ6b3FENG1PWFRPLUVwUUZCNWlj?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-11-30T18:47:22Z",
-      "likes": 8
-    },
-    {
-      "id": "p_cinema_news_4065898189",
-      "title": "Все кадры из сериала \"Джонбенет Рэмси\" (2026) - KinoNews.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: KinoNews.ru.",
-      "emoji": "🎬",
-      "sourceName": "KinoNews.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44Vy1iTUlzT2hPbjlUUEtNeEhyOUdRODhyYV9FdUVobUl6cGktT3d1elBYbWRTZnZIVW0zM0dLNUtRemtIbC0tcWdSa2pMUzY2Nm9Z?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-11-30T18:47:22Z",
-      "likes": 47
-    },
-    {
-      "id": "p_cinema_news_1873876277",
-      "title": "Новые «Ландыши» все ближе: Wink представил первое видео из специального сезона сериала - iKirov.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: iKirov.ru.",
-      "emoji": "🎬",
-      "sourceName": "iKirov.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR01zM3JYb2tSeWlDYlB5cm02VTBXanJ5aVZCUE54WVp4RzZSZVl5b1hSNWVvNW93cElWZ09GTkpYN2IxdVFHbzhVMUFVRUpTMjJsZExDMV9IeWlETi1wZGxobjVfbVpDZUtqUkI5c1VhREQtQUpqOUtPYWdSRl9PNVhxZ3lLcnpSb2FmNVQ3aVp0eC1xU21nLWFrWHJBTmd2TERPb2xTQTF2V2RaWUFTZW12RTVxeXY0aEE?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-11-30T17:15:39Z",
-      "likes": 79
     }
   ]
 }

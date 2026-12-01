@@ -1,19 +1,30 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-01T01:54:34.861798Z",
+  "updatedAt": "2026-12-01T06:58:56.631161Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_food_news_2478273610",
+      "id": "p_food_news_798609238",
+      "title": "Как Россия веками присваивала украинский борщ и почему эта кулинарная аннексия потерпела крах - 24…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: 24 Канал.",
+      "emoji": "🍜",
+      "sourceName": "24 Канал",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTzhDNHpmUnp5R05yZmdxT3p4Tl9zRFdNS1k1OWpYZm8wTDRrNExnaFFqYjV2aS1ESjJLaGVVWkNLVFBoWnMtYXpoRC1uS0NWRVVXQXRJbVBNdlh3SkswUW9GN21qVkRJRkh1WkdWTzFwNTZqMU9GdjBfYnc1c2s2MHlDMW43VzcwVzRqam84M0dUOUpZSW1TatIBngFBVV95cUxOZXBKRi1VVnJjeHhKeEFPWUtjWnFoQWpKM0VrT1ZZYUFrcEliSXlpQVV5NmsweFBOOHFEUFd0dVNPNXRrSUdHRktmbWNCbjJnUi1qVFhYRGJjQ240a1VON3pUWjRDZWU3U2VqTG5UU0lta1NQeHAxS0tud0ZGSmVzUmktSUFLQmt1UUFDd01MU1lWb1EwQWtDU0hjUi1UQQ?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-01T04:50:00Z",
+      "likes": 63
+    },
+    {
+      "id": "p_food_news_3414748878",
       "title": "АСТВ объявляет конкурс рецептов: поделитесь любимым блюдом и выиграйте аэрогриль! - АСТВ",
       "summary": "Рецепты, вкусы и уютные ужины. Источник: АСТВ.",
       "emoji": "🍜",
       "sourceName": "АСТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbG1vS3VCQ2VmMTg2b0U3c2NtSW4tblRBaENWSFRTc0dxZU1sU1lwQ0lGbmJSVjJiNjlJR3Rkd1h0RmdFc2FQc3RWZTRucE9jQmU4TGEwMHJGRGFEcG50QlBMbnAxdVRISkVmeVgxYTZreW52R3Y3ajhkcTI1aXhlUE82ZEFpNWtfalpBN2p2ZllIMHRFM0pVRmtIcDhtQXJEUi1fcjBmcWw2OXhmU1NVRHI4eFdzT1h2aDRkbFRR?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTjZLQ0xfSW9RaV9PcldIU1NEZUNyRWhwRXBiSHBYRjhSV3hob29MbnlERl9PUmY0NVAyeFlJdGpFSHZuMmN5UFFxTzBwM2lrQUh4MVBwUHJZZmdlZ0t1Q0NxbEk4dXdZclVxaC0zSmxrWkxwTzV3dWM2ZnRCVGttWkc4UGxmZDJoZ2RvazFxam1xZ1ZXakM0cG00ZW1PcFlVWWJiSklmSjI1RnVRdEpkZDdLNjJ6LUhUMFB4STBlVUFhR1U?oc=5",
       "tag": "Кулинария",
       "publishedAt": "2026-12-01T00:00:00Z",
-      "likes": 44
+      "likes": 51
     },
     {
       "id": "p_food_news_2106664479",
@@ -38,26 +49,15 @@
       "likes": 66
     },
     {
-      "id": "p_food_news_3831821367",
-      "title": "В 2027 году ГОСТ на русскую кухню расширят почти вдвое - Санкт-Петербургские ведомости",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Санкт-Петербургские ведомости.",
+      "id": "p_food_news_3188668114",
+      "title": "Вкуснейший хит новогоднего стола 2027: у гостей сведет слюни от этого салата - ProGorodNN",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: ProGorodNN.",
       "emoji": "🍜",
-      "sourceName": "Санкт-Петербургские ведомости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM2k2RGNuN0FTODZSa0lTdmV5UTJoNURrMmx4X21ET203UkN1VFQ0YWxSOFFWNTJiN2hfM2o4SFFVd2FnOWRGdHJpUmhKTi1KM2lnWmlhcjRJZTVwU0s2Rko1RTYxUkpyOUJNaXMzM2ZQblB2YnBtTURxSldWcnJUTEtSNnJxZ2lFV1lXV1RlbnF3ejF3VEFmVVVLN2JZNTV1a0lMTXUwOXo4MlRX?oc=5",
+      "sourceName": "ProGorodNN",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9tV3ByY1ZnWFE2OThneGw2UHNMLTBjV1hvM0xDRjFLQkhvdHAxWVFmbUNRWkRVbDNLRXRad3JoMjNjS0xRNDJFbQ?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-11-30T15:16:54Z",
-      "likes": 91
-    },
-    {
-      "id": "p_food_news_3353517752",
-      "title": "Крабовый салат готовлю без риса и яиц: хрустящие листья, нежный сыр и спелое авокадо - 24Smi",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: 24Smi.",
-      "emoji": "🍜",
-      "sourceName": "24Smi",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMjE1WGZsWGNGOW15bWZPSnN5TGZBc183WklOamF1YnFqMFE3a3Exam9lNXVKN0tnTnViUE56Z0M2TzhMeGY5MTBsdnJYTTBxUDM5aWMzamc4ZGFLTEdSb0RQUUpJR1NuNnp2UDFSRWFUUFBIbUpwWHB1a19Jd1pKVF8tblNjc1daUlQ4VVhFVXBrZw?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-11-30T14:08:05Z",
-      "likes": 50
+      "publishedAt": "2026-11-30T15:55:44Z",
+      "likes": 85
     }
   ]
 }

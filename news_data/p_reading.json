@@ -1,63 +1,63 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-01T01:54:34.861798Z",
+  "updatedAt": "2026-12-01T06:58:56.631161Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_2826280853",
-      "title": "Как вернуть интерес к книгам и внедрить полезную привычку - 1obl.ru",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: 1obl.ru.",
+      "id": "p_reading_news_1170264476",
+      "title": "Декабрьский выпуск каталога «Библиогид рекомендует» – 2026 - Российская государственная детская библиотека",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Российская государственная детская библиотека.",
       "emoji": "📖",
-      "sourceName": "1obl.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaVFPMTZ6MEhwRVFvRi11M3U1bEcxOUx5cFY5NXNGWE1keFR1Zmx2eXN5SUdoMWJFMDQ0b1c3Rmh4N0k2MHp2V1pBVUxFa2pucTVBYjRMMWxfeU4tTE1YWDM1VjNlR1c1SWRPRlJkTXhYeUFPTXFMdGc4TF9URTNlaVBJdVRTN0J4eTRPY2hRSXJxUmEtcHUwX3lR?oc=5",
+      "sourceName": "Российская государственная детская библиотека",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOHpIUVRtVUlobXpRMjBqQXM1YWlja0dlaXdxbTNFaUNwajBaYkZLWFdtSWhkVnhOYzE4YnJ6SS1GMTlNVmo4SGc4NEtzcU5JbEU1dF9oamxKb040LXJvY1FTM3VIbEtITUQwTUpDYkNsS0xjZ3NzZzVScXBnSS1iZVJfX3pWZlBKeTdSQ0gxd3JFYUtFbFVwWHB2VjBPZkJ6ZnEtRGczak14aWx6SkFnMVNKcDkxb1hRRk9KeGswMXhycHZBazU2Zko0b29QOGx0OWlSdHFoZm5DXzhM?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-11-30T22:09:01Z",
+      "publishedAt": "2026-12-01T06:56:55Z",
+      "likes": 25
+    },
+    {
+      "id": "p_reading_news_2873562213",
+      "title": "Башкортостан получил статус «Территория книги и чтения» - Молодёжная газета",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Молодёжная газета.",
+      "emoji": "📖",
+      "sourceName": "Молодёжная газета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeW55Mm16UlBhM2UtZWQ3ZXoxTlZUYWZIRjVjSUtleVUtc1IwMFRsamc1WjhIZk5mcTdiRnBoNDNvYVhMV1RJcEl1bFI0d0ZwRlZ5WVRDbUlsOFdHemJxRzI2RjR3Z0Vyb3JlY0g2OUFVUDFXaEhQN1I2cEwzVEx5dlQ1bHhxR003S04tdDlRcDBOdk9FeWsxWERqdzI5bWd2eEhtX0lUTVFaTllxLXNR?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-01T05:42:00Z",
+      "likes": 86
+    },
+    {
+      "id": "p_reading_news_2697045876",
+      "title": "Библиотеки Казахстана собрали 6,1 млн читателей - Mustafin Magazine",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Mustafin Magazine.",
+      "emoji": "📖",
+      "sourceName": "Mustafin Magazine",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeC1BRUlmTHB5Ykw2Z3ZieFd1Q21HQ250WjhjVUZfVFJMWW9iRE1abGw3UE1ES0JUVk50cFh5RHM3eEM2SUpSYWFiRTVURmNsTWlDeUFRNWJiU205dmFwMTZxZkxyT0FpWW1OekxPTy1USnA1VnB2YVNiZlVmRzhCUVpEcVVIZUE5RXFv?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-01T05:36:47Z",
+      "likes": 82
+    },
+    {
+      "id": "p_reading_news_2039050634",
+      "title": "Книги дорожают, библиотеки сокращаются: как меняется культура чтения в Казахстане - КАРАВАН",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: КАРАВАН.",
+      "emoji": "📖",
+      "sourceName": "КАРАВАН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLU4yc3VMWjc5WnNSQ3ozc0tRYXdsWVh4QjZoUmN4YUd2UGxZUzZWUmNhY1RWbkZxZ2NsS2pENjFkY3FIbFI1NnNFR3R4RWtFWjl2MkZtbG5yWGRuS3diaFo3RDVXY2NDVV9XWHV6VnB6SElGRnBiaWpUSjIzWVhxaVEwQVNFWmdDRWRmQnY5WmJ5SzNTQko1ZFprU2Q2dE5oeE9fNzRsYTV1SERWVUFkYnFGTkhyZ3hrbU9Xbl9BNA?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-01T05:24:42Z",
+      "likes": 51
+    },
+    {
+      "id": "p_reading_news_2566762242",
+      "title": "Число читателей библиотек превысило 6 млн человек - Жайық Пресс",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Жайық Пресс.",
+      "emoji": "📖",
+      "sourceName": "Жайық Пресс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ1RTSlhCRkNCZ2RyNFhZcW1Oa1NrMnpCMzU0NERuNEItYWlZQ01XRUVqUWFLaHRLRTJ2TXR0UjNTUG1BenVuOFRNaVUyZHJzTGxZdGhVSFdZSXB3ZWZpMmd3M1B4TV9xbzdoRzBMQVY2X3VHeFdGOGJNUFNhbEZRdDNWYmItamM0R05j?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-01T05:13:10Z",
       "likes": 28
-    },
-    {
-      "id": "p_reading_news_114309832",
-      "title": "Читатели выбирают книги на казахском, но библиотеки получают их все меньше - Inbusiness.kz",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Inbusiness.kz.",
-      "emoji": "📖",
-      "sourceName": "Inbusiness.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUEtTOTZORzZCdGRPaGV3NHMycnZibEd1TDlNdWpzbzdDUUIyOEVoTWRpdHN1YWg1WnBva2E2bXdNMk1CaURHcDVpd0oybl9BV2ZqWjFHUFQ2THB0OEFZbTNLdFN5aHFSM2txY1NtSjhfV2RiTmRBbkZRdUFXTWJnQkZFbkMwQXBzZDhHcE1nUGlvM2FnOThGeFpwbnVNMFBBeDZmd3hMUFJuemc?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-11-30T22:08:42Z",
-      "likes": 28
-    },
-    {
-      "id": "p_reading_news_3684036257",
-      "title": "Юные читатели Биробиджана в библиотеках готовились поздравлять своих мам с праздником - prospect.co…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: prospect.com.ru.",
-      "emoji": "📖",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPalNyOWFjOW9DRGJuY1lSS0x5bktHbDgwTVctREFYcGFEUF9WZ01BYThKWFZNei1xNy1vWHoteHBDVU5sS1FScFRRNGlHSUtDRTJISVJ3RXZfdm9DUkh2TFgwYnBfbXJHOXlsQ1ZVeFVPLS11QkFLY0RYY19URVpSeXdwMXZXMGVwZ05yb3NBSGNpeTFRSThqdlpnd0piY1VSUXg1RDVPd2dUNWFTM0Z0Rmo3SzMtUS12UHdkNjNSRkVUU2NOUXlF?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-11-30T16:21:37Z",
-      "likes": 48
-    },
-    {
-      "id": "p_reading_news_1903635694",
-      "title": "В Российской национальной библиотеке открылась выставка о повседневной жизни библиотеки с 1795 года…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Санкт-Петербургские ведомости.",
-      "emoji": "📖",
-      "sourceName": "Санкт-Петербургские ведомости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY0VNYVFrVXhka0F1R1dpdVgwTEMyRWttM1F1Q25hMzA1OG5uNTg3cklhYkdNbEdwN3BTemgwSWV0U3BjbEszNzgxY19RRFFfSTMyeEQxT0Y4UXZVeHFmMmdDVXBsTnE3OFppNGliYkUzZURwakFmSFNpZW9yNzJqckpTckd2OXFoNUhFLVZLSEpLVmdVRmpyeWdSWWRDa2gxSGptWTF4MER2X3gyRU1XQTVDaTdSZUJtdGxnMUlGVUR6cUQxREdDams0R3BQNXUxaWc0?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-11-30T16:15:43Z",
-      "likes": 18
-    },
-    {
-      "id": "p_reading_news_2341064205",
-      "title": "Читателей больше, новых книг меньше: что происходит с библиотеками Казахстана - Kursiv Media",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Kursiv Media.",
-      "emoji": "📖",
-      "sourceName": "Kursiv Media",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcmFlX1pHZTdBM0JUUVZRTF9saExkbDV5cmRaSHc0Sl9yRU9teUJ2ejREN2txdTVtZ0ZJZ1FUTWpPcThjTHIycVlMWU05R1g2bnZITTZzVjgyWVZuc2tsZFpFRno5UVZfLXl6WUY2d0xYTU9JMVlrd2JzNGpyZjExd2QzV0ZKYjJmM2lSSFVyU1JEbFgzVVNFcnJTR2pCc1VGUU9lOElZMEd5OGJDVVl2N1NDZjMzWnFHVGc?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-11-30T11:46:43Z",
-      "likes": 48
     }
   ]
 }

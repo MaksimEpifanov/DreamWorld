@@ -1,9 +1,20 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-01T01:54:34.861798Z",
+  "updatedAt": "2026-12-01T06:58:56.631161Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cars_news_3593760622",
+      "title": "В Forza Horizon 6 добавили новые машины и возможность менять двигатели. Полный список изменений - i…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: iXBT.games.",
+      "emoji": "🚗",
+      "sourceName": "iXBT.games",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ0NpQklkNS1ockVBSEpKcE12MWdud3ZUelpSM3BFVjJfNTh6WUJJUUc1NXJ1T2haWnM1MHl2THptODFuLXViV3N1U1RLTHpvaTl5ZEJSRFFqLVU0YkFnTWh2NThGay1Cc0VZcVFMdmFub28tVlMxaF9wcWpyVGhLYWRaQnVnQkdhMmVsT3NvajdOOGRwYVZTemc3YzM1Z0NNNUVrc2xwOVo3WFlfdkcweV96c3BaSjU5a0w5LW05TFdtMVRGbFJFRzVIbDFTd9IB0wFBVV95cUxQMFpmOFdXcWhqQ1V5emhpOG4zanBpMHNsVmpWb0F3ZU0xbWRDZnhURUxqVW5VYml5UTVjYlRLRmlTcUllbncyUG9sdnc5TjQ3SjFHMmRaTGh6NXhSZzVhNHJjQnh6WFE4MlpETjU4MjhVUUwxM2hLXzYzZERpSlNxT3hKelMwd2c5cjdBY2ZpZEVLdV85V3lRaUpSSWtxcmFMbGhPckFzeVk0Wnh3UGtZdE1FbjB5dXJZc1VPajdjcnRCQlpTbDVBUENIRkpCRHdiV1E0?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-01T04:20:00Z",
+      "likes": 45
+    },
     {
       "id": "p_cars_news_869408435",
       "title": "Evolute и Сбер разработают голосовое управление автомобильными сервисами - Тарантас Ньюс",
@@ -16,15 +27,15 @@
       "likes": 12
     },
     {
-      "id": "p_cars_news_1777567846",
-      "title": "До 2,44 миллиона рублей за «Статус»: «АвтоВАЗ» раскрыл все цены и секреты своего первого кроссовера…",
+      "id": "p_cars_news_287487521",
+      "title": "Полицейский «Гелендваген», 1000-сильный Aston Martin и Mini с мотором от Tesla: главные премьеры тюнинг-шоу в Эссене -…",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: RuNews24.",
       "emoji": "🚗",
       "sourceName": "RuNews24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOTlpyLUFGS3NpME5LYVA3ZUNUWGpfX19WSEJUcnVwQXdkQ0NxcWZmWGRPY1dTUk1jWFZiME5xR2RSTlFNaWFzckxxTGhzUjRXWklES3NCSmlzODVheUlfMy02VWhZMXFaQ25ieXIwQXVQdnpzc3ltQktLUXJyUUZjMENmWC1oVDFnWDY2b3FaUkNUU0lkNlZGWU14RGVoUmNOck9hYjlLaENsMU9UQS14M0ZUckNRQXdVTGZPc05XLW9BY1hIV1FpaVNpZVZMUHR5TUVGOTdQa3JhMkt2eHZmRFlQbWJmazROV0VCOU1KNTZ1cDBfMjI3NEMtTzZHUQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdDF2RmNUcHlVYy1uQVdkeGRQRTZHa18tY2dwSTlnRkV3ZnVVUW50UDN1QTV3eFRTck9sNDRRRnRwUk9SUnVFR1d2OEctem5qVkp0dnlVRmlraXV5c2ZaV2xiMEYwc216a1J2RE1pTnp1UjJjV1VqVUwzM2pwYkIzZVRZTnlDS09mZzY3RExtQ0x5cnNlTWJLbmpHUzlRWFVDOHNkMHNvaWNwSDlkLV9CUld1SlFkbWtTTjJrclo0R2ZqQkV0Q0d2MkdZRDYyOVNtazY0Ulg2a2puWGRoQmp6VGRjbG0xSlU?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-11-30T17:15:00Z",
-      "likes": 44
+      "publishedAt": "2026-11-30T17:22:00Z",
+      "likes": 38
     },
     {
       "id": "p_cars_news_1259205396",
@@ -47,17 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-11-30T13:35:07Z",
       "likes": 31
-    },
-    {
-      "id": "p_cars_news_3906390665",
-      "title": "Nissan начал продажи гибридного NX7 в Китае от 1,48 млн рублей со скидкой - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
-      "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQajRQYXpCbXVYbTNvSmwtZmRGZ2xRVEx6cGExcWFGMDMwcVVMaUd1RzNDYkx5MkxUWFVHcUNBd1NGaTNhbjN0b1owX19ER3JUM1drNTdHRzZmelBGaDlqQjVpMDg2Vm9NdFhqMGdpeTdNMUZ1NzRSUDlTVTlXMnNrbUNGMGFqTEtCR3ZyU19SNXl1cU5pT1VjV0Ntd29oRGhqWXptMlREcEtXOGdFVExLNdIBtAFBVV95cUxNQlM5SDFHaW4yYW5LUFZYR1hOTjVEMHBSNzNLUmxTOEEwZm9xS1NhelpUZ05ObVg5TjZIbk5IdEgxa295LWZQX1ZxOU5OMURhc2NrNG5IODJLejJNVVRnSlBrSkpSRHFfUWJleXBpTVJ6am1ia24ySlZmWnYwTzJMejF0cnc2SHRFQk9aWjdQQ2tJSmRXc0dHbWlWZ2RHNWlvdFZPV25fRXp2b000M1Fvek5vU2M?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-11-30T11:56:22Z",
-      "likes": 39
     }
   ]
 }

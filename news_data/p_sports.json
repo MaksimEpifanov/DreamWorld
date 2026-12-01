@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-01T01:54:34.861798Z",
+  "updatedAt": "2026-12-01T06:58:56.631161Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_2026807649",
-      "title": "Гавриков и Свечников устроили массовую потасовку в НХЛ - StavkiPrognozy.ru",
+      "id": "p_sports_news_4222137856",
+      "title": "Форвард Эвандер Кейн объяснил драку в первом матче за ХК «Сибирь» - Все новости Новосибирской облас…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Все новости Новосибирской области.",
+      "emoji": "⚽",
+      "sourceName": "Все новости Новосибирской области",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd2VHU3ppamFrQmJZb1VOa0R5Mjh2QlFlTXE4ajVlcFRQTDBmSEZuMmhSMjJ6cDdDM0w4dGVEbWJqZnRNWjF4V093cjdkUU5VQnJIZHYxWlJIWWFRRFVRelZKYTBOTmVYWlQ5NVBYOTRxcWtmT25OTWFaenFWN2pERU1oZkh4U3VHV25rQtIBlAFBVV95cUxQOWpTazlFNy1SQ2N2ZWc0SXBpOE9MSUJVZzF1VkhDUkpqQUlKRURDc3BTU2tLR0ZKanNjTENxMHp1Q3RTUWI1MnNjRzdtSWZJY3pRem5kQ0l4UFYxM0xkOWR0ekRtdTVBc3pXRDlMNWNIQ1FXOGJwT0R5eWJYc01KUHphUDh3eGlrTmtTeVRBSlRGa2Y0?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-01T06:48:51Z",
+      "likes": 66
+    },
+    {
+      "id": "p_sports_news_2807893148",
+      "title": "Овечкин пожертвовал $ 200 тысяч на исследование детской онкологии - Советский спорт",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Советский спорт.",
+      "emoji": "⚽",
+      "sourceName": "Советский спорт",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOE1mRVIyNnlxWENyWWpjaUd5d0twaHpTLUl1dUZrcXRjVFRuXzkzNGtrcGw5Ym14bGt2MF9TNC1Pc19EZXNtT2o2aFBmNzhpdldQRVBZMkM0eGZBZkFybHdWODg2RmVYUk83Z1hIYVFvNkM5ZjBmeUlhRURYeEcydnQzRGVKWTFCRklDRnNmSDZMaklWeEYxS0hFYWtnRzdzLVZkOUt3?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-01T06:47:00Z",
+      "likes": 61
+    },
+    {
+      "id": "p_sports_news_2942535860",
+      "title": "Малкин вышел на чистое 34‑е место в списке лучших снайперов в истории НХЛ - Матч ТВ",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
+      "emoji": "⚽",
+      "sourceName": "Матч ТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMXZpc2gzYTgxMzhuU052Y0IwbmpiNjlSUWkzbzRiT1c0NzJCc1h2b0I4MG1ZTkh2aUw2cThXX1BTcDI3NW1YWHd1ejdMS19mRHcwVnpVZFVxQkRGV0FKYUFWYk5YZ3VOSVJfeC1pR3B6bkZpVXRwYk9LT0l3al9YOHEzUlFtWUg5Vmlqcng5QW5xQk5ibmlEM2Z1cjRTemdRdkxOanNLMmJHS1h2ckwxclM2cEhNSE9kTmlzZE9SSjhZSlJORHc?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-01T06:46:04Z",
+      "likes": 49
+    },
+    {
+      "id": "p_sports_news_3880326290",
+      "title": "Свечников и Лафренье сцепились в игре НХЛ - StavkiPrognozy.ru",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
       "emoji": "⚽",
       "sourceName": "StavkiPrognozy.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOUFxSkY3SVlCNmpfaVVHSHotbDNPcHVZWVhhZlFOdEZiTFplSzJkQzJNa1JrSnRtVTJOUUQ4dGx4NFJUS0duWWFTNXlKQkg1M21HMVFSZS1oSUZTS2lCZkhOUEg3RHRKZVlCNW11V2NfcGt6Vm9KUFk3cklvN2lITVBLT2dVMmNBdEF1YlFUVWRCMzF1TGwyeHp3VmZOVW8?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYTYwamZfamtSR1BrYnVjclpmeVNwRDlVNWM2UmJGZFdVbWp5ZDN3RWlSQ3hibVo1emNueXdGSGJXS0ZEMjUtRlNFUEF5TEVpaXBpeW5TMlpWNm16WW0wNmVMZk8tMWUzSHlwMVNxZTJabVF4N3otYzNObWI1c1NCVjVGdFQ0cjJiZHAw?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-01T01:56:05Z",
-      "likes": 39
+      "publishedAt": "2026-12-01T06:45:38Z",
+      "likes": 66
     },
     {
-      "id": "p_sports_news_3009010554",
-      "title": "Гавриков опрокинул на лед Свечникова в матче «Рейнджерс» — «Каролина» - sport-express.net",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
+      "id": "p_sports_news_118810217",
+      "title": "Малкин вышел на 34-е место в списке лучших снайперов НХЛ - Советский спорт",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Советский спорт.",
       "emoji": "⚽",
-      "sourceName": "sport-express.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNeFVEYzRGSnFSb1NGWHRHOENsYlRtSnUxVVVKd1ZFTUlKcF83cWdnVmhNRGxYNm5WclpCRjRxZDRGQ3dZNHhaM3FmaFFfaVBnZ0hsYUVZd0RKQXdIcGxqckg0SU05bzAzV084eElHVVF5bXFGSWRtMlRZSm1jRW53d3dZbzY4NE9HSXphclNsRFZ6OW1QR0wtMF9Ca3U5NURrMmZGcjZ2bmd0LTVfTFliODhlRnczOG40cVRST1FxcXBFVXVVU2x2T3BPbWlOQXNqUlEtWjgzZW5HcTZpVmFYYlFWNTFyTms0OGUtZy1CbHFpdXowc0hLRg?oc=5",
+      "sourceName": "Советский спорт",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUkRFajV5VWlMVjdzMG1wOEZQRjFDUjJxYi1TMGJ6YUVLNkpNRkxKT3o3R0FSM0hNZHQ1eExWSFVxdS1FdXZpVXNndWZkZ3pEUUZFSDZ6N3MwbU1rNUVDTml1b1JaTUNPdnZSTG1PSEx2RVdOUE15T0xaUVRyMm9mcW1FZjRfbF8zOFVpc0FJSU9jRVVDLVR1MzB0aw?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-01T01:37:00Z",
-      "likes": 87
-    },
-    {
-      "id": "p_sports_news_2404244731",
-      "title": "Малкин вышел на шестое место в истории НХЛ по голам среди игроков не из Северной Америки - https://…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
-      "emoji": "⚽",
-      "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZ3JDWXRyVkRPb1ZBU3BubHl6Q3hNN2dzQXhlZ2Z0RFFNWlpwdmdNMGlnUDdTVlVodjdPX3hpbFN5UXFONDhHNThHcHFaVjZDdWZOMTM5alpOYmR2NUZvMHZvUHBncDNxYnZNa0llcnh6LTQ0UWc4Q2gyWlBSSHl5by1UcGI2ZW90MEZiTXU4cmc1a2pwZ0tXTjZWdk9VcXVTbEtETmVMdUlvSVZrQzBSQnhzcVhZTVJka2Ywdm9adVkydFVvSk51Vk9WcDZTcEJTOEduN0RFZWo?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-01T00:55:57Z",
-      "likes": 6
-    },
-    {
-      "id": "p_sports_news_2717727881",
-      "title": "Малкин забил 9-й гол в сезоне НХЛ - sport-express.net",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
-      "emoji": "⚽",
-      "sourceName": "sport-express.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMlNYdG0zNE9zWWxZejlNNlg5RDR1MGdjWjFUWTVZdF9BYVNrdnBuY012VUVFa3preHl3a2FsbjBsTjhJa1VLUzFIN3VDd1hwMERKYnZmZWZFdlJpYy1rN3g0YkJTZmQyWjItekhWa3pwcl9rdWhTaWNDZVBhb0YyekF5RjhUS3hoanFtUjVMR21iTkpPMTE1cUxJQzJLNmJSOTF6U2dVYko3dmdSSktRZWNpbUw0LWxwSzZzZVJ5MndSOVNySHZBMTlpbV9CbE15Tm9KbFRjQXFLOEFy?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-01T00:43:00Z",
-      "likes": 84
-    },
-    {
-      "id": "p_sports_news_2243141082",
-      "title": "Малкин, Кросби и Летанг в шаге от рекорда по количеству игр в одной тройке в истории НХЛ - https://…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
-      "emoji": "⚽",
-      "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMS1MNU5iZWhXb0NxUDZWWnpJT2E3RlZURWtIaUdJSUxwMTBYTDVrTlctRm5wM1M5YWI0NklsUm56WmEzazMzSF9Ba0VKY1oxVVZuVWtRZUw1MklPNXBxTzNNS095TTdhZmU2bktjTmFHVklaOWVuUklvdDFwWTR5eF9UTmZlTHZOby1EUEkybUgyenV5SVZNbUEzRlVueTF2NXBXeVgzQU9DcnJnTkRZakVsbUFnUDdMRGExcE14Z29UYmRpLUxIM0Zaci10SzIycDZueUJtOA?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-01T00:41:32Z",
-      "likes": 68
+      "publishedAt": "2026-12-01T06:31:00Z",
+      "likes": 54
     }
   ]
 }
