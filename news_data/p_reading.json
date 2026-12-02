@@ -1,19 +1,41 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-02T16:05:41.564770Z",
+  "updatedAt": "2026-12-02T21:37:33.515217Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_3203819120",
-      "title": "Книги «Библиотеки Десятилетия науки и технологий» представили на VI Конгрессе молодых ученых - Ведо…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Ведомости.",
+      "id": "p_reading_news_3127820238",
+      "title": "Анна Джейн и феномен популярности подростковых романов - SteppeNews.kz",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: SteppeNews.kz.",
       "emoji": "📖",
-      "sourceName": "Ведомости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbENXbW5pdFZrZEsxNVFsMVo0bl9RQ0FIbVd1TjlRbmNzdWl6eEJ2eHo2T01tMjdBd0dVNnExckhFZU84UFI1MHU4LVFOMWtsSE5WNXhmTWtwRkJWOXY4b0J1UHVrYW1mVnBSY004N19STUNDV2VTODZFMTNUS21zRklEZjQ5ZEl1MnE1TkozdXFrY2stakJ0Z1JhZHA5eVpNeFlfRkFSZFZrWU9zWmdDMC12MlA4NnBYajMtSlZFUS1SVVRiT3AyYkFQSXZIZFZ0WjA0Mzg5OW85ZXpH?oc=5",
+      "sourceName": "SteppeNews.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeTZTdFQ0bnBYUktBU21iUGhJdE5vNDZDWF81SHpaVnMtVjZzZmtkTzdqUWo2RnMxSTVzejJjRDNvS2xYNl80RzA1Nzd3aGFwQzBPYjgzQTQ2WlJvTXF4T1J2LVQzTXBzdHYtOEJFRVlXUV9ub3A2OGYtRmd0Y2lDaldVa2NPa2lROHBYbg?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-02T15:24:03Z",
-      "likes": 17
+      "publishedAt": "2026-12-02T18:17:27Z",
+      "likes": 27
+    },
+    {
+      "id": "p_reading_news_1358043306",
+      "title": "Профсоюзы Брестчины пополнили книжный фонд областной библиотеки - 1prof",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: 1prof.",
+      "emoji": "📖",
+      "sourceName": "1prof",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUWh6dmFsTndWNW5fd3VudS10UEszOS1uM0JBMkNCMndJaV82YTRpYnlLME1rTS1ELV8yNGRMZGtQVWRielp2N3R0RlROWk1tdW1UZ0pLVG1vVmZzX0txTHI2NHZLWVJhLVZRWFpPQkFsM1VDMTN6NFBNbWJoc1VnSE9ZREgyUnJyZmYxUnNQeThES1V2aVZKaGkyQVdXNlFYTmhxbEtLeHdmb1FwWUpfX2o2UDR0QVJj?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-02T17:18:37Z",
+      "likes": 56
+    },
+    {
+      "id": "p_reading_news_2479885158",
+      "title": "/ВИДЕО/ «Книга нас объединяет»: Румыния передала библиотекам Молдовы почти 4500 новых изданий - TV8…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: TV8.md.",
+      "emoji": "📖",
+      "sourceName": "TV8.md",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV2Z6M2F5b2dLNkh1NHpMTzczRWhQUUtYTW9GQnZIUlQzNm05OTlMQ1FqOUN4dkw2QWFWT3c2SF9Kbl9QWmhFcjhkUTdOdWNWSlg1SXp6NkRybkVRZjVmMVlBY2JCek9XbUdkYjlpRXBUeWgybTJTUGw4aURTaVUwN2NaQmEwVzQybkx4am9HMUw3eVNLMExtSl9UelQ2TjE5Y0JyRV8tWFFLM0ZYZmtjcHpjMlJHMi15WGRGNXAzRmNJWXdSN2c?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-02T14:50:25Z",
+      "likes": 46
     },
     {
       "id": "p_reading_news_3539458080",
@@ -23,41 +45,19 @@
       "sourceName": "Ratel.kz",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbUZqVHZ4dVVfRkYzcDhqMG53dHJUZmc4Qjk3Wk1udkYwME5pQjNlZllLbWh4NGQ3QkRTUVFBWDhHR0VVbHhpNGphbFZ5MUVteTRFaHVrX05TR2FNYWNSTDlGa0RMekNHd1lmSi1lU1VmYXZZVEpYR3R1a1ZabnN6NHEyUmFnd0ItX01XZElYbmFGT1VNcnQxU0phY1dPbnRJZVFxYXI3YllmQQ?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-02T13:41:15Z",
+      "publishedAt": "2026-12-02T13:41:31Z",
       "likes": 17
     },
     {
-      "id": "p_reading_news_4088038657",
-      "title": "Новое поколение авторов. Новое поколение книг - Т—Ж",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Т—Ж.",
+      "id": "p_reading_news_601541842",
+      "title": "Как привлечь читателей с инвалидностью в библиотеку - Справочник руководителя учреждения культуры",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Справочник руководителя учреждения культуры.",
       "emoji": "📖",
-      "sourceName": "Т—Ж",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZZ0c5dmFHVDYwbHN4UEdIcWZzMk9rbWdyQmJTOWJQSmc1V3hpNEpNRkpMcjE0Y1lMS0pwR01ULWZKQ0tlVmpjVE5Fc21hdkNmYnFhSDNPS1hKZjRJeklaZ21hQ0M5N3c1TUN6TA?oc=5",
+      "sourceName": "Справочник руководителя учреждения культуры",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcGZrV3E5ZnMwUlZvUXYxQ3F0LWFJeXNWSVpCLWNjQnVETEtibzhZNFJDRWhlZzRKZzlSeEN4b1NoN2lEa0hsNm9yOW95LUpKT1d0Mzh5eXUzQUpueWtjdlM2T0pKZTFPVE5scnJJRDBBTU5PekpaVkptTlpIZjc3U2RsUWVQOXlPZzF5V2hCaGlxZE5jSk50Wg?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-02T12:12:56Z",
-      "likes": 34
-    },
-    {
-      "id": "p_reading_news_1730931927",
-      "title": "«Нишевый», «ожидание» и «неопределенность»: эксперты и читатели назвали слова 2026 года - Газета «К…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Газета «Культура.",
-      "emoji": "📖",
-      "sourceName": "Газета «Культура",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdmpreG0yaTZ1VjJHb1V5NUpER2ZNUkFCZUJXUkhiWkpHNE5heEJuWWhKb3ZPaEtTV0kxTXFqNU5Nc2l0ZmdndFU0X1d4cUhCd0JMQU56VnJoTy1IQ1loVmJKakFuRFNaakx2QVdJOV9RR0JFUS02bnRpZ0hFaEZkOHdjUjFUNm8wS3dINXdBZ3czYlFXbVhrT3pfU0huRzZ4ZjNOV3NLa01YRVQzOWtjM3QwTmYwRmpldFBiWUdrZ0lUdk5BTGY2Ug?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-02T12:07:36Z",
-      "likes": 36
-    },
-    {
-      "id": "p_reading_news_2779615160",
-      "title": "В Узбекистане планируют учредить президентскую премию «Книга года» - Repost.uz",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Repost.uz.",
-      "emoji": "📖",
-      "sourceName": "Repost.uz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5obE5ITWY4SG1VSmxRemlMYkY2TXdsbml2elR4NXoxX0xINGZkWF9LTjVnelBWQmU3akZEY2RjNDBkc3NlWjI3a3UwNFRpYnRs?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-02T11:56:00Z",
-      "likes": 84
+      "publishedAt": "2026-12-02T13:00:00Z",
+      "likes": 44
     }
   ]
 }

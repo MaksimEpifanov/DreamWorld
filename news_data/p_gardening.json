@@ -1,19 +1,30 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-02T16:05:41.564770Z",
+  "updatedAt": "2026-12-02T21:37:33.515217Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gardening_news_1094547225",
-      "title": "До 10 кг с куста: умные садоводы закупают уже сейчас — 3 мегаурожайных томата, с которыми все лето…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Vluki.ru.",
+      "id": "p_gardening_news_957916400",
+      "title": "Ягоды собрали, а работу бросили: одна ошибка в конце лета лишает землянику части будущего урожая -…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: NewsInfo.Ru.",
       "emoji": "🌱",
-      "sourceName": "Vluki.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBOZ0ptRjd6WFZPYl9WV2tGdlhWMjVkVHY1TWYwOUJ4Vk1MYnh6RHg4Ul95MkhTdzlOQk1Odnp6cVZQdw?oc=5",
+      "sourceName": "NewsInfo.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wdVZ1Rk5ldmVEangxR2gwQ3ZhZWJPdE5zMVdOejdfSU5VRHd2YjcteVZYNDk4V3liVXhSOEc5ZUNQOU94eEhjZkRwOHdXd2E1Zll2LURQTWJFMUI4dmZPY0s4WVdSS2hMS0thOdIBckFVX3lxTE1iQXZEMUFiczNCLWNrSFFrTFZucW1wNGJ3VkNSbm5nMEtuejZWejJDeTJKaVNBb3RxaUNEOTRIX0JXdVktd3Bmb2tETDM5U0ktMkZVSUMzMHJYUVpHWkNHeUtLR0xvUDR5clIyZi1ReTVzdw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-02T11:56:35Z",
-      "likes": 38
+      "publishedAt": "2026-12-02T18:30:36Z",
+      "likes": 34
+    },
+    {
+      "id": "p_gardening_news_2489274922",
+      "title": "Пока лопата ещё входит в землю: что внести в грядки в начале декабря для будущего урожая - Правда.Ру",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Правда.Ру.",
+      "emoji": "🌱",
+      "sourceName": "Правда.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qYTZPeXhlOGp3UVM4MXpHZ3dJSXdxcXBkaDJXU0lDbjVZaUh0VUU3c2NpZm1HNDhpRllnU2FUeUEydHdjYXlIX1VIYmdZQVhvYXBMdGp3a0ZpQjJWM0lOOVYtSFpqSW01alhaVk9FcVNjam9weFllOE5zT0c?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T11:52:00Z",
+      "likes": 17
     },
     {
       "id": "p_gardening_news_3365687837",
@@ -27,17 +38,6 @@
       "likes": 47
     },
     {
-      "id": "p_gardening_news_3353355509",
-      "title": "Хотели напоить землю, а получили болото: снег в теплице способен нарушить планы на ранний урожай -…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: NewsInfo.Ru.",
-      "emoji": "🌱",
-      "sourceName": "NewsInfo.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zNkFZVWZRNFFkNFo4NHk5VFlYV1JiRFNLYWFMc1hCWVNzekJzd0RqU2w4enFueFc1NW11MnhpaXhRS0xGMDBxRUNMR0V4dGlSWGR6XzQzRmpxQkFraFFMZ1BkajFOY205UHJKS3plN1HSAXZBVV95cUxPMGVTQjBhZVBJNUR4YzRqSFlka3ZmMlc3bzdwbjVNX1NQNmFGNUJFYWc0UTlHaGJFV1V3amY4LTR3WDdIVkFSTDhzOXl2QlRQb3VYQ2h1VkFoZF9Ib3p3NjdKZ0JCLWxHcHJtNnRPX281TlpyR2Z3?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T08:37:30Z",
-      "likes": 68
-    },
-    {
       "id": "p_gardening_news_1755013331",
       "title": "Крупнее кулака: 10 сортов кабачков, которые наливаются на глазах при одном условии - обязательно к посадке в 2027 - Про…",
       "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Про Город Ярославль.",
@@ -45,7 +45,7 @@
       "sourceName": "Про Город Ярославль",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1KZF9aTTlNS05yT2RYRlFGOVFQT3ZlU0otbThRZU5TX29XN2l0UzRQYUNJTHAzUHRrcEFFZG1zMk5TTHl3STJUMw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-02T07:49:28Z",
+      "publishedAt": "2026-12-02T08:00:24Z",
       "likes": 79
     },
     {

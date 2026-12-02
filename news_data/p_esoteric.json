@@ -1,9 +1,31 @@
 {
   "planetId": "p_esoteric",
-  "updatedAt": "2026-12-02T16:05:41.564770Z",
+  "updatedAt": "2026-12-02T21:37:33.515217Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_esoteric_news_563865493",
+      "title": "Финансовый гороскоп на декабрь: что ждет все знаки зодиака - ukranews",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: ukranews.",
+      "emoji": "🔮",
+      "sourceName": "ukranews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOUdCbkdsZEhQSUFYNjY4OEpyQmFsQWRIc3hPYzR1MTRsSnB6REwtOUtiYkJIUmQ1eGM1OHpwVTVlSzdLWURkUmFIa0RzZG1RNk1KWHZHR0J4M2ljYWJrZVB2c1EwSjQxeDd6YV9UWGFIZElMU1d5NkJMZkNob2RQdjVPRmpPOEstQllhYnR0dmFhRzhVZTBqM2tzejDSAZwBQVVfeXFMTTlHQm5HbGRIUElBWDY2ODhKckJhbEFkSHN4T2M0dTE0bEpwekRMLTlLYmJCSFJkNXhjNTh6cFU1ZUs3S1lEZFJhSGtEc2RtUTZNSlh2R0dCeDNpY2Fia2VQdnNRMEo0MXg3emFfVFhhSGRJTFNXeTZCTGZDaG9kUHY1T0ZqTzhLLUJZYWJ0dHZhYUc4VWUwajNrc3ow?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-02T19:00:13Z",
+      "likes": 5
+    },
+    {
+      "id": "p_esoteric_news_3579204112",
+      "title": "Гороскоп на декабрь по картам Таро: Рыбам - преодолеть страхи, Стрельцам - признание - УНИАН",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: УНИАН.",
+      "emoji": "🔮",
+      "sourceName": "УНИАН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa0Q3WEt2aXRqa3FsVE95MzZVMGwybmRnaHR5N3VMNVlOOUlMSFFJdF90bXpkOGczcGlINUFhelBJa2xCUkZYVFNBdENJWktNeEFuSzU3T0M0MzJjNWhkQVVDc2pSelVDZ0VnTGZRSm5FU3I5c2ZCY1F3OE12N0dfekFHNW1FQk1Sd2d5V2pLTkRsNm43aVc3UWNIenU1UE16RmdXODNpcTlqdGtZNVJUYnB3RjNWcTJPTHfSAb8BQVVfeXFMUHRYVThjcU8tRHB0VkU0VVk5UUNXVHFXUGZ5Ymlkdk4yQ0RuRk5PVXROMTRYR1ZSXzVWcU1HcVdJU3JtRGRtSHdqUlU1ejRBNkFxcGFtWGtkNDBTQWhoMm5GVFhQSlktMm1neWJtVGNLQlRpQWFrT2ZEd1Nsejh6WE53d1RmWWZZaVBtUXlORWl1R2xNcGtkS25EbXJ4MGxBcGdQZkJScFRFTkhma21xYUZkVkFEOEV4ZWU3eExjZ3c?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-02T18:40:00Z",
+      "likes": 60
+    },
     {
       "id": "p_esoteric_news_2904559975",
       "title": "Гороскоп на 3 декабря по картам Таро: Козерогам - повод гордиться собой, Близнецам - трудности - УН…",
@@ -36,28 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-02T08:33:00Z",
       "likes": 54
-    },
-    {
-      "id": "p_esoteric_news_2397080884",
-      "title": "Гороскоп Таро на 2 декабря 2026 г. Овнам — гармония, Ракам — радость - Meta.ua",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Meta.ua.",
-      "emoji": "🔮",
-      "sourceName": "Meta.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWWthcUFlRWl0VHkwNkNFUGtRbi1uczZzOVRVRFBfMk9YRWM2SU8wUE42eU1nOUVwLWZ1dzBtcVN6TUpQbm1rTm1QN2sxUDdSek5Rc3hfMk5wdXl4ZVdPMjkxSlZHajlwSXZETEU0U21zMUpSUUFtYlRXWEV1MjdpMDQ1NFdwVDVrUllYckhXajB2ZDRqdGExd3doOU1TOTlENmc?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-02T07:50:00Z",
-      "likes": 39
-    },
-    {
-      "id": "p_esoteric_news_2896509985",
-      "title": "Таро-прогноз с 30 ноября по 6 декабря 2026 года: деньги, любовь и важные решения - ТСН",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: ТСН.",
-      "emoji": "🔮",
-      "sourceName": "ТСН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWEdvZU5DUTFEYllCX1pXZzJ2QkJRaDNIeVNEdVJQaEhHT1c3NHo1WFN0YUZQLXVNcmlsbUdKSkgxQUtPaUNKdWpZdEpBZFl6NUNBQTBVU00yQnJyX1VWVmxObzNGaEtUcUZqYTlCbFhFOW9TYm1STmwxdGUwSm9kWmZmbUpFaW9iZ1diNTNiUVFGamQtdXdBN082blFJVnpsWDl3djlCaDAxMTVDLTNSMWZGdVVNNGF0U0xNSDJIN0dFSGpEUDF4aVo3a9IB0AFBVV95cUxQUWRuMkpKQnNaQlJJUE1FdlZreE96bGtSQlU5MUZYeTdSbzM4cVhQbms3SHRvSWtaalIwcG5YUGlrOC1qOElRLXRJN19adHpldHhhZWVwQVczTzJIdU5Kc3Mtcm5aczZZRmFub25fUGNTRzhMQVdtWkVwamNhM2lrSk5oUy0tMDRqNVhObzlWalA4NW5sbFlWbmxrZnN2LTBpOGhZLWhpNlNmSVNTbDJoeVNpTjBxcHl2WWVWU25PeHdMUmtpMFlncmVrN1NCbDZB?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-02T07:42:57Z",
-      "likes": 17
     }
   ]
 }

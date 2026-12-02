@@ -1,63 +1,63 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-02T16:05:41.564770Z",
+  "updatedAt": "2026-12-02T21:37:33.515217Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cinema_news_3654842503",
-      "title": "\"Жена и пес\": вышел полный трейлер нового фильма Гая Ричи с Бенедиктом Камбербэтчем (видео) - УНИАН",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: УНИАН.",
+      "id": "p_cinema_news_3796224725",
+      "title": "HBO объявила время премьеры сериала «Гарри Поттер и философский камень» - irbis.spb.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: irbis.spb.ru.",
       "emoji": "🎬",
-      "sourceName": "УНИАН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXpod0ltQmRiNmFCUGFYRzhVN3Q3RVRRc205VGdXVEJhNGpZZWJzTUJ0RFB3bXpDWm4wR3d6S213bklzZEhLVXJMYW9Pb0hiVUVsZnZqbVp6MTh2NFdNTHMxR1hBa2xKVGs1YkZQT2JOWU44TEs3dFVQS1dsblN6U0hqRWhvU043bDNTRzRsZHk5bmtEcXdqb09hcnBOUFdnSXZkclUwX2M4cWY5c01rStIBtgFBVV95cUxPTXRVczI4RHAzSkhBWTlWeXpSTGlicDVudWdnZ29JdzR0X2lvT0l6dEh2cjVwN3FQcF91aG52V29NTE9yUkt0Sk9SeDN2czZ1d1VtU1Vqd2w2cWJQVnZGdkp4Z3R0VV9rWnVSMzgxeFpHSE9GU2Rwd3FKRk1IVlU2V18tQ29TSGh0aUEwMjVqRGhUY3RrV0NXOVVTWUcxTXp1aUFEQVkzMXdFME9tZFdxeXV5aGg5dw?oc=5",
+      "sourceName": "irbis.spb.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdDlEY2p0RTBsM0xTN3ZnYnB5Y2p3Q3RtRUNaQUM2RjNZT2lCTG5sMWczdEVXQlhzamlhZ1RFeExXR1dtcDNBcElfb21GX2lTZnNRaTVuc2VfMFdJX3o0Z01YYUh6bTdVZXJKSWtsZE5qV0FOQU4zdlU3bkZtdlo2ck5IYTVMcXRVZElUQ0tmRzR2VG9WakVwU0xrUVpPZm1iTm9mOUtBRV9lUkk?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-02T15:37:00Z",
-      "likes": 40
+      "publishedAt": "2026-12-02T20:06:59Z",
+      "likes": 85
     },
     {
-      "id": "p_cinema_news_1827482614",
-      "title": "Вышел полный трейлер финального сезона \"Эмили в Париже\": он выйдет уже в декабре (видео) - УНИАН",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: УНИАН.",
+      "id": "p_cinema_news_1801654371",
+      "title": "От «Мавки» до сериалов на Netflix: на какие украинские фильмы, шоу и мультфильмы выделяло средства…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Судово-юридична газета.",
       "emoji": "🎬",
-      "sourceName": "УНИАН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcjlhMWJTMlRkb1YxTVVKUkxKaWUtYmszeU02Z0F0UFN0bEhfRll5bkVLZElUZVpEbm5WMlp4R1RhbU9VTlc5TDdMdXZCb0JwTVgtWnpaTjJPRmVOYmZJZlEzb3ZjODU1VDJhNUF1QXFHMl9pTzVTTEZXemdobkU3YTNFcmVGczh4WEd2ZXdUdk9wSlc1UnUxVVhvaUxLNWs2T1BxaTA0bVczTWpGUlBnRXA2SWxDMjFta2l5bWhJZHRmZkM3WWktTnZQdm5STXdxNGFLekNB0gHbAUFVX3lxTE1PQ3hmdVUzNEV3VDRKVm0zdXFQRWdySFgxQWwycmRNcDZpb1JzdkV1ZklBWWpnXzhPclpMSmxkaEJWSkw2dHFfNlBUNm9LbGlqVk9aMzFEWUcxSjR1ZXZzd2VjblFBeFNId21uZUZWYUthYVVtRllFTlBLeTFOSjdnbktwdFdNN190YThIUGY5RlhQWVNlS29ld3VyRndZd1JabkVLZHNLeWl2ZUpqSGdpOGhLVkhBcHNVVmppLTRXWGdLdGFoZlZoT0wyaUplVXVDejFoWFpCdFNKcw?oc=5",
+      "sourceName": "Судово-юридична газета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRVk5blQ0YW55bEU3a2dOVlhDOXVnRnlaT1RmR0VyaFBQRWVFcHlMR2lKSGR0X3BMRXVOekJtOFRfOEt3X3RyYWVnck53a1pkQTZrVFZtMlZxc1BCZUtOYlMtbXVIT1p3TlBSZjRGSndvLUFMZDJTNEI4TFlqLXM1WWV5VEozcWwtQjhtdWtfOVVDekhkdzF6QjBJLU5UWW1CNXhHTktBY2xDQ0tsd1NWNjE2eGd4dTBYQ0NFcGVFRGR4Y0xxSHp3WTI4Nm4xUXFvNjdOVkp3?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-02T14:46:00Z",
-      "likes": 91
+      "publishedAt": "2026-12-02T18:00:00Z",
+      "likes": 24
     },
     {
-      "id": "p_cinema_news_1144052672",
-      "title": "Какие сериалы смотреть в декабре 2026-го: новые «Каменская», «Гарри Поттер» и «Гордость и предубежд…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Sport24.ru.",
+      "id": "p_cinema_news_4078125464",
+      "title": "Rolling Stone назвал лучшие фильмы 2026 года - Сноб",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Сноб.",
       "emoji": "🎬",
-      "sourceName": "Sport24.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OLXlhOURXYmo3N0V5cHRqcFpSNkdyekZWUnI0WGVRcnNpZWZNS0pfR0pvYkotUnlYd2NuRWVNUHl1OGJVVjdiUnIyRjBUejdBeWJpa05nUXVOS1FBSUt5UTJDTldiNVMzNEpIRldUQ3UzMHJBNjRHOU1oTVlFclHSAYQBQVVfeXFMUHhnM0FKMHFRLW4xcVdvaWJQTHBRaG5NX3NWWEZvOVQ1NmY4Tm5YYl9FR0N2Xzd3MmxqU2xkdUR5Y1dJTk1TSDhEUFZFaGRKTURwaHZzZWdaWTZad3gxM3ViWFUyc3pKckRNNC0wamZKanViYW9fWEFkNVZ1Nk83Z05Najda?oc=5",
+      "sourceName": "Сноб",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1scnJWQk5ySXo0VlBQajdjbzZrMGN0eDR3d1d5V3FjWVFVaGtLTVJValljU0l1VFZWRkZpTGtJMmpiTzg5OHJMMG5EX3g1V2M0c3c5RW01amVPeUgwTElyc0MzOWlPdGs0REd5VndmdGdZbVZlM3fSAUJBVV95cUxNZG42emQ4Wm1mbmlTRkUyWFJkWV91amtvMDBlTGlZekt6Q0tyNTV0a2tqMDJncllscERSX0c1ZVlYQ1E?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-02T13:35:00Z",
-      "likes": 42
+      "publishedAt": "2026-12-02T17:55:19Z",
+      "likes": 12
     },
     {
-      "id": "p_cinema_news_3208316511",
-      "title": "Телепремьера сериала «Трудно быть богом» состоится 7 декабря - Кино-Театр.Ру",
+      "id": "p_cinema_news_134830051",
+      "title": "Ночная страна: 6 сериалов, где за расследованиями скрывается нечто большее - Кино-Театр.Ру",
       "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
       "emoji": "🎬",
       "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA1cUVQbXZMLUVlczd3VmpYSHZLMHJhdlNTNzFRYk55NUZSSEFrclJnbm8wSUdRZTk3ay14SFNXbUR3bjJJeUEyYU9nalpka0JaNUhsTjNPOWFUM1BuVmdieDFlTQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JaUxteHMzMW05TUJHMmlMaUFoSlNRZy01QUMyNnBhVnZ2Qy1rU1pwb01qS3VlNlVYNmozNDVnUDVnTV9UTW1qNDQzZ1BzcXF4MmtkdkxCdmJyMEE?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-02T13:15:11Z",
+      "publishedAt": "2026-12-02T17:41:07Z",
       "likes": 49
     },
     {
-      "id": "p_cinema_news_2986070973",
-      "title": "«Трудно быть богом». ТВ-ролик - Кино-Театр.Ру",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
+      "id": "p_cinema_news_1680114246",
+      "title": "Вышел первый трейлер фильма «Вольтрон» - игрового продолжения анимационного сериала 1980-х - prospe…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: prospect.com.ru.",
       "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTSkhlRUJqbWlPX2NGMko0c01KdGRWcm5WV1BuZHNfZWpiYmpIbmh4NXplZC1xNTQzZXQxalRtQWZxSVc4NGVlSTFoVFhCbUU?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbm9YNUQtMDJrdVVBU21xR1MzYkh5ZjhRRVI1dXZWVTE2c3Q3dEhEbWtGS3o5bF9fR09wUFZPcjUzZVlEZER2R3haYjFpV24zRElMVTVvdWM4LW9GRVdyRjNheG5jTzZoRXpjM1U2ai1LNnJUdV93MEtoXzZrdHR4TDNIT1hkZzVBcDQyckczYW9XYlBvamlmaFBjbWNkY0JoSmpza0VrRTdFQUdOVl9FcWVnRDRnNGFvdERObzdrSHZub2diOFhj?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-02T13:15:11Z",
-      "likes": 88
+      "publishedAt": "2026-12-02T17:01:04Z",
+      "likes": 59
     }
   ]
 }

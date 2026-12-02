@@ -1,9 +1,42 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-02T16:05:41.564770Z",
-  "source": "bing-rss",
+  "updatedAt": "2026-12-02T21:37:33.515217Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_selfdev_news_452751871",
+      "title": "Почему мотивации мало: новые данные о устойчивости к тренировкам - Правда.Ру",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Правда.Ру.",
+      "emoji": "🚀",
+      "sourceName": "Правда.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRWFYTTRDcnpfRDFNS2h0RDdiclNUelAtajA4WkF1RG9fVm0yQVRUQkJGamRncGtSd29PaHByM3plRjB5LXdSUURHb1ZJb2FoWlR2VEp0OEhoZHNDWEt4RFRraHRsWEJid2RpNjFnMUpSZEVDVHF4eEoyRjJvM2E5NmYtUi02czJF?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-02T17:55:00Z",
+      "likes": 16
+    },
+    {
+      "id": "p_selfdev_news_2711585647",
+      "title": "Яковлев о матче «Спартака» с «Динамо»: «Мотивация будет максимальная» - irbis.spb.ru",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: irbis.spb.ru.",
+      "emoji": "🚀",
+      "sourceName": "irbis.spb.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTWN2ejZ3QjREakFYUHhiU2NVMndhOUtPWkk3T0llSkR5ZmtxTG02S2N2WTVMMEdWRUFJWlBuMUhPQUJZU3lqa0lLSWZOUWNzME4wVmlmN1l1QWIwakxJYlBSVlhCeHc2bk4yUkVWc0tlV3hlOVgzMUptQ21iUkl0TXRONGdvRExsTFJKSWFzSElFWE9qVGwwelAyaHhBa3UzVWx6OEN5U2U?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-02T16:44:19Z",
+      "likes": 7
+    },
+    {
+      "id": "p_selfdev_news_976457366",
+      "title": "Саратовская молодежь перешла от саморазвития к улучшению жизни региона - Новости Саратова — Регион…",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Новости Саратова — Регион 64.",
+      "emoji": "🚀",
+      "sourceName": "Новости Саратова — Регион 64",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYmQ3WUZsY0JjYV9lRW4zejJHZHc4NXRaM3dsTWg4ZUR3T3RiSE9MOUZ4b0w3Qm1pRjJMaDE0LXktLU5LWmRFcE45X2dzV084NnVYUkd2emU3WUxfT0N3bmRadnB2SkNnQWZDNlJhM19EMTdtUElGWXEwSE15YTdqZ3NlMV9RYlppdE40RENWVFNCTm9hNkE1V09WbE1NelhiZk9oT1JVUGE?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-02T09:18:00Z",
+      "likes": 58
+    },
     {
       "id": "p_selfdev_news_1876664063",
       "title": "5 признаков того, что ваше саморазвитие стало побегом от реальности",
@@ -14,50 +47,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-01T05:05:00Z",
       "likes": 69
-    },
-    {
-      "id": "p_selfdev_news_2561145541",
-      "title": "Саморазвитие не работает",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: habr.",
-      "emoji": "🚀",
-      "sourceName": "habr",
-      "sourceUrl": "https://habr.com/ru/articles/868722/",
-      "tag": "Книги",
-      "publishedAt": "2024-12-22T03:37:00Z",
-      "likes": 46
-    },
-    {
-      "id": "p_selfdev_news_4197845330",
-      "title": "Саморазвитие: пять способов инвестировать в себя",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Учительская Газета.",
-      "emoji": "🚀",
-      "sourceName": "Учительская Газета",
-      "sourceUrl": "https://ug.ru/samorazvitie-pyat-sposobov-investirovat-v-sebya/",
-      "tag": "Книги",
-      "publishedAt": "2023-11-26T07:32:00Z",
-      "likes": 84
-    },
-    {
-      "id": "p_selfdev_news_2409537725",
-      "title": "Что такое саморазвитие личности",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: woman.rambler.",
-      "emoji": "🚀",
-      "sourceName": "woman.rambler",
-      "sourceUrl": "https://woman.rambler.ru/love/51683663-chto-takoe-samorazvitie-lichnosti/",
-      "tag": "Книги",
-      "publishedAt": "2023-10-30T07:53:00Z",
-      "likes": 61
-    },
-    {
-      "id": "p_selfdev_news_2164035750",
-      "title": "Развитие и саморазвитие: в чем разница? Что дает приставка «само-»",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: lindeal.",
-      "emoji": "🚀",
-      "sourceName": "lindeal",
-      "sourceUrl": "https://lindeal.com/trends/razvitie-i-samorazvitie-v-chem-raznica-opredelenie-i-sootnoshenie-processov",
-      "tag": "Книги",
-      "publishedAt": "2022-12-06T23:02:00Z",
-      "likes": 19
     }
   ]
 }

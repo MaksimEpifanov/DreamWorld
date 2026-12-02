@@ -1,63 +1,63 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-02T16:05:41.564770Z",
+  "updatedAt": "2026-12-02T21:37:33.515217Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_travel_news_1407578794",
-      "title": "Куда поехать на новогодние каникулы: 9 маршрутов со сказочной российской зимой - Доктор Питер",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Доктор Питер.",
+      "id": "p_travel_news_2402041389",
+      "title": "Всероссийский Дед Мороз начал предновогоднее путешествие по Африке - saomos.news",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: saomos.news.",
       "emoji": "✈️",
-      "sourceName": "Доктор Питер",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWTBCcW9sQV9PWk9mdzZNUTc0cVV1ZXp1a2dWOXBRbFlJVlRhc0RieHVmU0dyU3I1UFJPbjZHSHpiZTVQS0hHNTF1XzBqOHRKN1NEbzdWVFlOeTFDTEdfVXlVbFZoYkIyRWU2VVVnTUdheUtpdWdHckNWd0xDdnVkeHlESWI5Zi1heU1nY283ZkFUX3JiTFdHSVdoeWxsQ3dYNF91ZzBXcWFIbU9jU25nX2pGQVA2R1Y3RHh2OHV1V2I3Z3B2a1E?oc=5",
+      "sourceName": "saomos.news",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeGFEeDZqOTk2SkdBZWJ3RWxVS3JuVlFfN29rQldZdzlGX19sWkI0QUF4NUJCazFPVjZ0ZlpuUFNXMFhaY3J1alR2UWc5ajZ6aV9uaEFaT2dvZktjN2RGYjZDU2Q2WnZwQmFnM2FFVG5XZ053TVhNVnVVaEZqTWYyUWhRc2lWZkUwQW9fQXN5QWlJc2tJcEVxUWtPeHdicU9TNUp3cg?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-02T13:41:59Z",
-      "likes": 69
+      "publishedAt": "2026-12-02T19:36:15Z",
+      "likes": 62
     },
     {
-      "id": "p_travel_news_2460187375",
-      "title": "Ко Дню Героев Отечества в Симферополе организуют бесплатную экскурсию - Туристический портал Респуб…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Туристический портал Республики Крым.",
+      "id": "p_travel_news_143357696",
+      "title": "Дананг стремится стать одним из ведущих и привлекательных туристических направлений в Азии. - Vietn…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
       "emoji": "✈️",
-      "sourceName": "Туристический портал Республики Крым",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4dnppY0xSQ0oyRjlmOHlLd3JjRTVGZjFXNmNqVm94eTVwX3B4Um8xOVpkS1RNYWVyS2tCaDkzVVQ5M2x1ZGpIcU9Ia0h6d19lX0dGbmRtYkNaOEt1UXN3Mk1QcFA?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTkhEX1NzVy1SMGpmZExtRFJuUlhUZjlHRENHRzItczJqRlZrRGVPSVBLQkxOV25NSkJVMVlCN2xRN2NYcVlHeVVLblQ3NnpJbHFkY1A1eGRVYnpNcmk4cldlalNFcmgzM04yd0szMlBXWFpBTFlld0dlajNjUTk3Sm1EbkdMTExoZTNRQlRseDJqOXdMMlRiNXk2Rko1UQ?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-02T12:30:00Z",
-      "likes": 41
+      "publishedAt": "2026-12-02T17:53:15Z",
+      "likes": 48
     },
     {
-      "id": "p_travel_news_4011200757",
-      "title": "Пока Петербург мерзнет, в Абхазии зреют мандарины: 5 мест для декабрьского путешествия - 47Channel.",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: 47Channel..",
+      "id": "p_travel_news_515823919",
+      "title": "Правительство рассмотрит нулевую ставку НДС для экскурсионных услуг - Реальное время",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Реальное время.",
       "emoji": "✈️",
-      "sourceName": "47Channel.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaURMVEgxM0M4THZrWXNVX2hIWkxMbzlnTllkS2wtSGc5dWw0OVNwVHZ5UnlLc3FfcFRNdGZiSEVQakcyeGdOYno0R0swMnlVcVlDMmFncEZWRmhlYTV2X0JQdzA4Q19YbkJTMkJyT041Mkx6OGd4QXJaUXk1MFNMZnF6YkhoaVdEc1JFRkZKRkRpQldKOUhpUHk4MHAwTjVvaE94SThUQ1VEMF9yM1luUndORQ?oc=5",
+      "sourceName": "Реальное время",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONzVfOFhlMzcxVk1SaWdLM0FPaVR5bUpwVjIzRE42Qm42b21LQ3Vpb1pkSG84QzI5UG1LaElZN1pNeGxnNXRaZUhZanZ5V0JrZ1U5TTFGcjFJbmZ4MFhPUjJBeWJBU1ZxRl9PbmFVdWpMZVJkcy02cnRXQ0I3bE1hYmFuTHNCdWo4aHc2Wm91WXVMXzNBM2lmVG5mSTJFN0hUa0dBcl9VUXY?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-02T11:58:12Z",
-      "likes": 20
+      "publishedAt": "2026-12-02T17:30:00Z",
+      "likes": 6
     },
     {
-      "id": "p_travel_news_2430432155",
-      "title": "Не вечеринки и бассейны: какой необычный отдых выбирают молодые туристы на лайнерах - 24 Канал",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: 24 Канал.",
+      "id": "p_travel_news_372490609",
+      "title": "Таганрогский художественный музей проведёт в декабре четыре пешеходных экскурсии - газета Таганрогс…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: газета Таганрогская правда.",
       "emoji": "✈️",
-      "sourceName": "24 Канал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMkd0R0xQTms3dkpfMWlyQWVHUjhoazhBYnpJNVVuS1VRNnNPMHphSUZDT2h0V25UUEthV3dYVU5kakdtTUZKeU9WcllxV1c0d1JmSG1LX0VBVHJuQlQwT3N2NmV6RGlZbnVTZFNnNVdMT29xWWE2dU1OM1hxUUNMUnIycUZLMklwLTd2bTRrM2tUeDRLaHoyeUN2bUxCekFWQmFyMFdhWVHSAa4BQVVfeXFMTkRQTVMtSWdUcE5EWHZkZzlIS1VHdlFmb3VlVk41U3FOMXY2YUZic01SUEpLTC1JVVRfR2ZZUjd4amFIS0YzSHp0RXZYdkg4MVEtVlhnLTVnU3cyR25GUmRRdFEwUWp1M0FIS1h1bGR3MGE4TnNRaWRLMWh0RXNDQ0g5Q3cwQ05pc1ZWZHpMd2FCRkkzVmdsdkV6RVBhT1FpTnhjV25Hd0pPcTh1dUd3?oc=5",
+      "sourceName": "газета Таганрогская правда",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQl84bk55cmFmT2QyMkI2d1laUGlaWEVCN2dlWFZObnZCV1pIMGhuRXNNZVZVV1gtMy1FdjY5STI1RHB4ZWM0TmM0cTdjaFZQVXc3QUE3NnpGVHZpMlA3V2tjY1BOSUlBM3JyMDRZSElaQVZMVGIxSlNxTVVKWDFselRDNm9VYnVFQXlybWZMbTA0eDRmTmo4eGdOZWZqWGJmYkJsWVRhYTJfT0g5Snc?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-02T11:16:00Z",
-      "likes": 30
+      "publishedAt": "2026-12-02T16:27:22Z",
+      "likes": 29
     },
     {
-      "id": "p_travel_news_974193770",
-      "title": "В Мончегорске появятся новые экскурсии - Kn51",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Kn51.",
+      "id": "p_travel_news_1886594164",
+      "title": "Абхазия в декабре: топ-5 мест для путешествия без летних толп и суеты - Телеканал ЛенТВ24",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Телеканал ЛенТВ24.",
       "emoji": "✈️",
-      "sourceName": "Kn51",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wc1ZxcVhVV25RX3poQWxLa0J2Qnk4UUJvak1PSm40Q1I1Q2dLdzBzaFdwVFlUcmozSGs0QU56SWt4T09WMmw2R1kzU2lidUxPTm9fT3JDdUQxOXJJTUNrSG9WM2xMX0lMYkRxcE1mWTBzcm1zcFl5enVn?oc=5",
+      "sourceName": "Телеканал ЛенТВ24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQclpxZENQam5PSzNVR0tfY0FjM3RUaVFmam9xcnlRaDF0VnA5YTc5V09ndXdhRnc4YzR1T2hBVlB3UTk0X1lOblFSM25KUmpDMXlKTGhDWWJ2bWVSNUFndlRMR0xVYl8yV0ZYZmxhUHhuQUU5S0NuMDR0QnNoclUxZk9XQUVnb0FxOGZKSk9hV010QW9YbW9Fanl3?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-02T10:08:14Z",
-      "likes": 85
+      "publishedAt": "2026-12-02T15:23:31Z",
+      "likes": 77
     }
   ]
 }

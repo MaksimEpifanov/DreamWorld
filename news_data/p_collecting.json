@@ -1,19 +1,52 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-02T16:05:41.564770Z",
+  "updatedAt": "2026-12-02T21:37:33.515217Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_collecting_news_4153937917",
-      "title": "Почти без пробега: трековый гиперкар Bugatti Bolide пустят с молотка за более 4 миллионов евро - 24…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: 24 Канал.",
+      "id": "p_collecting_news_1619806277",
+      "title": "Очереди и хаос за $60: покупатели устроили массовые драки из-за новых карточек с покемонами (видео)…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: ФОКУС.",
       "emoji": "🧩",
-      "sourceName": "24 Канал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVG9RQjhRZERJQTJkYTJRRk9zS1VPR0VJb29aWWxOVWVtRWk5bFdBNmlFdnhlazlhZERmVnF4RUhONEw4Y0ttcV80aEF5bWtSR2xHV0VHV09tSlRXWVNwMVp2V1cxa2ZOTnF4TG5CaVRNbUkyeWhScEt1NWd0OTQ4Ri1HVmFfaUVvVm5NdHVBMEFJNnJwM2FhNFV4SVRVVXpZcm5LQ3NUVjFvMFZSbWlHZk9YNkZMdk5zdUhyVVRPbWFWZkE50gHKAUFVX3lxTE9EenV0VFBQUkNfdDFBaHcwOUVRWkZIcWRDMi0xYlctTEUta1N4ZmZEOVpXSDFMcFQ4bG9uVVNvT0tvMnRVZTdib3J5SDdYckpoVFppMWlYMTdPWS1ZRkRuak9DM0lMOXZ1YzBsUERaMnhCQms0RnZXMHcwOUtkell6YVM3ZzlOREJJVjlibTFHOHNnMDNPY1p3cVRJaDlWNG9LNmpHZmhITWhKdVJicGRQUWN3czR0U2xsbmp3R0J6SksxUzhhWHVEVXc?oc=5",
+      "sourceName": "ФОКУС",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObzM3OWQwcmR4cWxsTFNpNXZOMDk5ZnRuNnhDblQwT2lhcW5mRDFseElXdndTNXpVNDhRMGhzMmdsWi1WcUFJN1gzQkI5ZFB4YkVZNEx5VmVlNmVjRmw3eWNhQ2p4OFREQlZwbkV0WTJhSW1xRGdHVHlQQ0FXQkhPckNsU3pWUXNval9zcFBkM3o1Tm5vMFA2U3pDT3BNNFViOUtHMW54TmVjaDd6Q01tc3NWZHR6VFlSUHpwLUk5Q3pPUdIBwgFBVV95cUxObzM3OWQwcmR4cWxsTFNpNXZOMDk5ZnRuNnhDblQwT2lhcW5mRDFseElXdndTNXpVNDhRMGhzMmdsWi1WcUFJN1gzQkI5ZFB4YkVZNEx5VmVlNmVjRmw3eWNhQ2p4OFREQlZwbkV0WTJhSW1xRGdHVHlQQ0FXQkhPckNsU3pWUXNval9zcFBkM3o1Tm5vMFA2U3pDT3BNNFViOUtHMW54TmVjaDd6Q01tc3NWZHR6VFlSUHpwLUk5Q3pPUQ?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-02T15:15:00Z",
-      "likes": 80
+      "publishedAt": "2026-12-02T16:59:41Z",
+      "likes": 22
+    },
+    {
+      "id": "p_collecting_news_3442862543",
+      "title": "Старые часы \"Ракета\" снова популярны: за некоторые модели коллекционеры готовы платить тысячи долла…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: News Telegraf.",
+      "emoji": "🧩",
+      "sourceName": "News Telegraf",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQX3A1Vll4N1V2cWwzSEVDblN4aVNNdlFDUHhwX0VMalk3OGxsWjh2ZEVPdUFtNHBCVlJkVjEzakZZTXNVdmlLOXB4cW5KU08xV2pGQi1NRlJqSTd2d2FPUzd1cEFTNE9wQmY2RUVPZ0x5OFQ2RUZJNkxNS3p6QnVSdkM4RkRGQjJGcXIxdmNjMm1XdFYtbV96ZUU3cEJBMkg1dUZkWnBCZjBnRWxTRDQ0b3JFdTRsLWRoRi1BUEpheGxJZHFnYlhBV0NIakRvVkZGYmxnT3lKQkt0LVBrME9lZ0xLdVFtSkpuekxv0gHwAUFVX3lxTE5fNEk2RjZTejAtVnlJUzFuUHNaT1RFR0VJRVdtLU5sNlF3OUVlb3dtdW42VWJDZlFBel9pTFRWZUo1ajFmdFp5UUJVNHFOb2dEQzVSWkw3NkxoU1VhT3BRdktmTm5IWG0taGRraERsZkZnblZhV24wNjE0OW9zNDRzU2Y4cUprV1Faa3p2TXZlUUpHRnBwNHJQRnFVejNQQ2dIbFNnaWwtYlMxS1JCeW03akl3aG5rMVlCOWxObHA2T0c2a1ZHR2tMV0dpRFMwcHFWZEF4WGZCNnZYS1NsV1JXWXhuWGVSdlhPWXpkQ3R6bw?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-02T16:54:49Z",
+      "likes": 50
+    },
+    {
+      "id": "p_collecting_news_3621107633",
+      "title": "От музеев и аукционов до черного рынка: как и почему в Китае до сих пор исчезают национальные сокро…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: ФОКУС.",
+      "emoji": "🧩",
+      "sourceName": "ФОКУС",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR25wOW9Bd3lveVNURUF1WEpBMXJfLWx3OGNCUlBVX2hRMUF2RTdJSjdKYzF6d2NDRTFyenJuUDh0dGtFNU5RdGpWbjAzSjVGTGFCUEdvRHVtSHBSVlNsVTdZd0FpblFMUWd5N2dMLTVwSmpYTERad2hMa19HWTlHMzZqMnpyT0ZvRnFCbmJ6V0xHdmNSSFM4N01lcXptQ2tYZUlibEJIekR5N0RaMDJnOEJhZ19ndEFsa3EyYWl0Q0prd1hxcE9MSHNPd1l2aFnSAdQBQVVfeXFMT0V3ZEZjQjY2RFhMeGtueGVPNW9wR0tZdm1CcE1rZHhyMVlTVE5WVmJBaEV1ZDlDV0xESHRsRGNOYnUtSm1SWjV2YWZSWDlUQ29QUTB1TTJqa2JMY3oxQzlfVndjM1JLN1pncTBwalQ5enVrUUw0bGVnekYyN3F6VllZMmRJZFg4VFBXQS1hVGJkWXhmTHdNbEpGT1RNVXM2UEllRzN6eHk3THUxRlkxYy1jdllYUEhMbmtHSXFuSEUtbXhPNmM3Rlo4a2ZYaVFvN3FtenU?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-02T16:45:00Z",
+      "likes": 5
+    },
+    {
+      "id": "p_collecting_news_738993402",
+      "title": "Анна Брынцалова: коллекционер и директор галереи Set Projects - Сноб",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Сноб.",
+      "emoji": "🧩",
+      "sourceName": "Сноб",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9YWEg1RFJsaWxtWjB0bEh6VXN0R0hGbE5uZWFJMDYtRmNZMlByYnN4aEdFYURNRlZsbHdaR0VWZW5tVUU?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-02T15:55:40Z",
+      "likes": 39
     },
     {
       "id": "p_collecting_news_3007844963",
@@ -25,39 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-02T14:43:00Z",
       "likes": 46
-    },
-    {
-      "id": "p_collecting_news_3470323382",
-      "title": "Как устроена легендарная парижская ярмарка фотоискусства Paris Photo и почему это главное событие д…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Правила жизни.",
-      "emoji": "🧩",
-      "sourceName": "Правила жизни",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPOFdhTHZYOXFVQ1dnanpNV0NYRjNOUHRrNUFMNjF1NlR1dkhoVml1WTFYRDRrYmVqZ2FjUXkzMHVnRUw3MGtkVE1vclJ4dWZfYjcxRmZFcHVGenUwTUhoZk5fUFo3c1k2U1d6VUFiV2pXRVZ6dVEyMzZKbUFPcjBJa2N0bTVNZ2ZtdnZkMGpyeEd4aFprUjVvaWZjVk5tZGdSUTlzUTRBSU9RdzhKdHlDRVpkN0xWN3lfMGE0cEZPdWF2Mnd5Y2x1ZkRlV1hRQ0xVZGJiZDl5OE56aEU3ZjFEa0pFUG04cXVSelpSNlNscjdmVHR2dnNjVWo2dDdkUFM5Ylh6ZG9kMC14YWNjeC1n?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-02T13:53:00Z",
-      "likes": 62
-    },
-    {
-      "id": "p_collecting_news_2231070301",
-      "title": "Советские вентиляторы снова популярны: какие модели интересны коллекционерам - News Telegraf",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: News Telegraf.",
-      "emoji": "🧩",
-      "sourceName": "News Telegraf",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMHFnRUdJVDNCYURqdWkzSVJhUVhCeGFLRWRoVUcyNXR3d2tiVVFpeGFvMUZYR0tQLUR0QlN0THpXMjNpdVdDck42V29YelZTZzgyOXFMV2xoTHZlelVnSTlDa05zV2V0Q0x5SkJXT1hwaF81UmdZQjBCUzdOY3NwT0tUTnZ4aWNlZmVRdUxnQzA4eHpGMlI1NTF2RUlUM0dCSjdIenAwZms2Y0V2c2ZoaHdoeUtCSXhWa0h3RDd2cGJweFdQ0gHEAUFVX3lxTE0wcWdFR0lUM0JhRGp1aTNJUmFRWEJ4YUtFZGhVRzI1dHd3a2JVUWl4YW8xRlhHS1AtRHRCU3RMelcyM2l1V0NyTjZXb1h6VlNnODI5cUxXbGhMdmV6VWdJOUNrTnNXZXRDTHlKQldPWHBoXzVSZ1lCMEJTN05jc3BPS1ROdnhpY2VmZVF1TGdDMDh4ekYyUjU1MXZFSVQzR0JKN0h6cDBmazZjRXZzZmhod2h5S0JJeFZrSHdEN3ZwYnB4V1A?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-02T13:30:14Z",
-      "likes": 73
-    },
-    {
-      "id": "p_collecting_news_4081090932",
-      "title": "JoyToy открыла предзаказ на новую фигурку чумного космодесантника «Гвардии Смерти» из Warhammer 40,…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: iXBT.games.",
-      "emoji": "🧩",
-      "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUXlrcEMtMTlGQzE1Ym44dU1LN3VGNHRFNzROMWpENGJPUFpkQkhwZi1CX09BQUlDX1FHYWMwY0JzWVJlX1R6YmptOWpXbUI0TG5va1g0UjROajVnTHJMaXhqYkwweDJGdjViYW1FOTktWkRnQkFsLUtyUm04ck9lRDY5NlhWTzhndVdxRFBPaFlMemsyRld5RkRyYWJzcUpPX2RFaU1vaWU5QTZ6cy1zVWZoZmY5QkVJZVJnTXdocHJCR28yZkx5UnZVemNOUzNfR2VHZnZSb9IB3AFBVV95cUxQRHEyVjV1S2pjUmg3TTdSOW9yUFJkYmFSR0JSaGdXWEEya0U4UFg0c2hVemY1S0tvcFdFNDdSbm9EMm53OHh5NEpJT1MyRDhnNndKX2ZlV1Y0UENtdFNHclBWNVJIeWVuS2drWERPb09obWRkMW82Q3EzbkhUeTR0b3BOWm1jODNaRnh0SzBaNzlmNzRHendLWGVzb1M1eGlRaDdnVUpDR29tcGNiUHZ5UE1oMXJHLUtkNlFXY0R5aUFTTVY3Y0dNQXR0c2otaHREUENyNG9TaVdtUFhX?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-02T13:12:00Z",
-      "likes": 65
     }
   ]
 }

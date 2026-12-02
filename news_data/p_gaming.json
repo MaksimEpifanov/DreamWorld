@@ -1,62 +1,62 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-12-02T16:05:41.564770Z",
+  "updatedAt": "2026-12-02T21:37:33.515217Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gaming_news_2003323295",
-      "title": "«Спартак» победил в Омске, перевернув игру за 99 секунд: Новости - KHL",
-      "summary": "Кооп, рейды и вечерние катки. Источник: KHL.",
+      "id": "p_gaming_news_1245433209",
+      "title": "Xbox упрощает разработку игр для своих платформ - Клуб DNS",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Клуб DNS.",
       "emoji": "🎮",
-      "sourceName": "KHL",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10WE1NcTFyWmh3T0FYVWRFZllqZUxPTjY3U0hxVTRieEh6WWQ3bHkxVDJZbjBsUDJVZWE1VUZXZFZrQUtJYjZ1Qk1qNk53WlNBSFFQWEpMT25vdw?oc=5",
+      "sourceName": "Клуб DNS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9venQ0ZUJBZXpMYkstakFJVFZ4VWoxMlRWUXQ0VWN0cm9lSDhKZ29IN1BrMnQ2WGszYjI2RzVxci1tdjh1UGZ4dW1EOTBvQdIBmgFBVV95cUxPYVlFMVlXRkVBN1JCdUxYZkVYc1liYXlTeFNEZk5GVnlnbUlUV2oxTWdycTRuXzdYOGpUZEREa1dmcGpPNW5HVTI1bE5vc3ZOQ1VsTExVTGR3cUpsbEpYRmtxSE9vSlFkOTY1OFVFeEIzZnNDdXkyb1RrdFgxa3VZTWtwVjByc1dxVFdQcVZSeTI5Q1h3QXN4cFpn?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-02T16:00:32Z",
-      "likes": 16
+      "publishedAt": "2026-12-02T20:53:19Z",
+      "likes": 30
     },
     {
-      "id": "p_gaming_news_3142674866",
-      "title": "«Брентфорд» — «Арсенал»: ставка Романа Павлюченко на игру АПЛ - https://www.championat.ru/",
-      "summary": "Кооп, рейды и вечерние катки. Источник: https://www.championat.ru/.",
+      "id": "p_gaming_news_724494503",
+      "title": "Сооснователь Rockstar Games Дэн Хаузер готовит две крупные игры с открытым миром при поддержке Smil…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GameMAG.",
       "emoji": "🎮",
-      "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVmxyeDBhMnRpZDZib0FVTFBza1c0OVVQVjV0X0wxSGdvTi1mT2VvXzZMQS1Sb1hGYW9pSXVBUlp1dE9QOFRUaktLRU1MT25Oc21xT0E2aEtjdWk4X01UR0NsVmNpTmFNVHF3LTlPQ1k2akNPZENPV19ucHB6NlpKekNoRWh6Y0lpZ3I4bDhteDFtLUUtMjF4NWkwRGJxUEdEUVBEQlVjdF8?oc=5",
+      "sourceName": "GameMAG",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOVVFM09uUjhhb1NTN2pqYWZpZEh0d3cwU1F0aWdPVEdXWUxZaDBoS2dzSUdudEVDeHdTVG5PZlB0aFhiejZTRHNYTGFYbkJ6MjlXYjJwQjh5U3Y5d2ZpenJFVERGbkxJdmtCNlBVQ0lEWUZsNXVncnNYMnYyUE9DSXZLanZVdmN4cWM4aTRGRWNRenQ1WkZORWVob3lSUEF0NW83UGUxVVV0YkNfTDBNYk9aM0pOVjB5akFJTjBCZXd0VUNoN2dFTUEtaw?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-02T16:00:04Z",
-      "likes": 8
+      "publishedAt": "2026-12-02T20:36:00Z",
+      "likes": 40
     },
     {
-      "id": "p_gaming_news_469811237",
-      "title": "Батраков об уровне игры Педри: Это космос - Рейтинг Букмекеров",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Рейтинг Букмекеров.",
-      "emoji": "🎮",
-      "sourceName": "Рейтинг Букмекеров",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbXc4Z3dwMVBKMEV0YkRzMkdkMk1vMnRBTm9pT25nMERHbm1MSHh0aGMyWE92VF96QkR0ZmRTYjhGMGFaSVRVT0hKdlF3WlR0SVAzcVQ5T2RYVnREbl9kSHR5alpWYmFqY2JCbmIzNUVjMXR2d2dZQTJ6dEdpYW93WQ?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-02T15:57:07Z",
-      "likes": 10
-    },
-    {
-      "id": "p_gaming_news_573744538",
-      "title": "Зомби-выживач State of Decay 3 получил дату релиза в раннем доступе - iXBT.games",
+      "id": "p_gaming_news_2652613332",
+      "title": "Домина Блоулайв вступает в игру: третий сезон «Магии и мускулов» получил новый трейлер - iXBT.games",
       "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
       "emoji": "🎮",
       "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZXY1LVVaVk9DYUtXVzhkdlU0QjhhSjVWVW03X3lsekpxUHJnbEkwOXgtSU9ibHdTTE1yd0QxS0ZSQllTNGRTXzRRR29RWVFGZ2g4dS1wODlxTzAwOVB0QjFsVXEwWGFfaXQxREJOUThLeldFOEFhTV9IenR6WHhFTXNIb0xiMEY3Q25QckxnRXVjM29sYlpBcllVSUswaGtfQ3NtSHBNV1lmQVHSAbABQVVfeXFMTTFRQ0l4ajlNNC0wWWx0bW9BM2xXbUotSktvUUlKQzBuVFBOWHlGUkhDbzBvWW10elBGSjJwRENNRVRhckdoUEtGQ2xYOXlZd1VJS0J5bEhJSUQyU3ZOak03RlRTTXBsQXV0WUhHMU1paVdzcGpqaHRwV1FmbFVCMjFsTjNkMVh2Z193RGlGU2gzU3VGZlYxR0JkNlhGOUxPeGZkWlNlcjFPTGdOeGhDMDA?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbkdoeFhfMG5sOWVmU2pTc3R0MnRsVmJlRGI1ZGplQVlRQWQ2ZE9DZWZsSU82bXNQeENRbmROTkZRUGFTTjRJVUhGbGZqU3FPWjJtZ2RuM1Y1azBwQko3eERRRjg0STZnNFhpcHFaRmcwYXJTVXk5UGZVbnFLODFJT3ZtZHVUTWh4UlBpVHVwMlVyZjNqbkppOTcyRXVpYW9OZ2Q1N0FDOWpVVkRIdk9YX1ZaMmFOOTR5TDF5b3I3a1HSAcYBQVVfeXFMTmxlR1NmeTdMajdMNGVHa0FIQWp4NXhKX201YmJpOXhoZkwtMUhUNWZld1FKT0VscVJIaFhEZnFhQ052Ni00bjVrNXVfdlYyN0o5T25kSGRYRjc2TkItM1h5Yl9QZGZmVi1tb1pySk9ONWIzZ3RlQzE5a2JsajQ2Yl9acEp1OFotYUNwcUdUbGFJWGZQbFJtMm1DN1ViR0U3QkNxMkZxeFlzMWFqc2pISG9CWFgtN09TdGxOVDFpQUR3UE9MSF9B?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-02T15:47:00Z",
-      "likes": 85
+      "publishedAt": "2026-12-02T20:16:00Z",
+      "likes": 83
     },
     {
-      "id": "p_gaming_news_3115757541",
-      "title": "Sony запатентовала систему, которая заметит желание бросить игру и поможет одолеть сложного босса -…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
+      "id": "p_gaming_news_4066854759",
+      "title": "«Наша худшая игра в сезоне». Тренер «Адмирала» Браташ — про 0:7 от минского «Динамо» - www.champion…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: www.championat.ru.",
       "emoji": "🎮",
-      "sourceName": "Shazoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaERfMnZIeWJqOFVzb0V2N1UySS1qZHJJa1RwaG9WZDR2N3lGUEJkZXJfb1VvZXJqV0ZuS0I5MEJwWkdVYWFXVEFtdnhkYmVZTWlXTkgyWFhHcEVPdzRoa09mWURXMW9yb2hkTjFjaXRGVmxHNWd5YkxqOVRPSHJLcWV5VlEtOFdfcl90WUxuenJDQ2ViYU5iZmNtdGVfeUpodWRnWmpjVS03WVZ1UFRGQ0dWZi1OTEk3TkQ0YUlWdWRaWW1iMFItX3BIdw?oc=5",
+      "sourceName": "www.championat.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNHIzbEVnOFNIWGVTbFJ2T0kwa3JkRG9Ga2xJcDI0d2lpS2dDV2xvbkFmRDBIRG1iMzZNeW82MkhPb3dtNDhoSmlQMjFHOXZEUjlGZFJMSDJqYUd3R2pwSi1uMW4zR3VWT3BlME5sOU40TDVnaEszREpYTnR1bDExXy0yS2prUER1RXp1QWxISURmNFdZWmNseDRnRzNtTFUxSXBHdUZhTERVVkpnM25SaUdSdlUtSHlUcUxoUzlkbnc5UVBkQ1hnOGtB?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-02T15:40:00Z",
+      "publishedAt": "2026-12-02T20:10:04Z",
+      "likes": 90
+    },
+    {
+      "id": "p_gaming_news_905743871",
+      "title": "Вы обижаете святого Гейба: 69% пользователей Steam покупают ключи на сторонних площадках - GoHa.Ru",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
+      "emoji": "🎮",
+      "sourceName": "GoHa.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbnBoVUZfNDVTa0lubm9teW1oYkRSX3FvZzhwU19nMFlPYmFoVWpRaWh3SG5vbzBxMXNpN0VRQS10ZXJmVFJtY1ljaGs2WjBaTEJqU1RwZnhGWm9GWmRZamVzeWdUVGlZYndrY1c1RWIwSFp0aGVHSzVISHY0VGw0Tl9zclFMS2h3WUtFSjNhYlQxcml6WURMZUNQcVh4YklZZUs1OTgwNVZSMjAyY2JxNGoxVmI3MjdfRUcw?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-02T20:07:55Z",
       "likes": 52
     }
   ]

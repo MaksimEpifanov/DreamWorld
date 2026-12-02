@@ -1,20 +1,9 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-02T16:05:41.564770Z",
+  "updatedAt": "2026-12-02T21:37:33.515217Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
-    {
-      "id": "p_fishing_news_561815822",
-      "title": "Запрет на вылов раков в Полтавской области 2026–2027 — сроки и штрафы - Кременчуг Онлайн",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Кременчуг Онлайн.",
-      "emoji": "🎣",
-      "sourceName": "Кременчуг Онлайн",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcTVxaTlsaEI1eUZfVlNyQXJKckVuOWdkdGduVDRTRVlKbzZlbnJISkp6WHd2Qm1BSVZtZ2hjRlAydG1BYkVjWVhQbFhmbFVOV1VRT19BZmVKLWI4bU5LaWNRM1JzOE9YREVBWWtUQzY1WUJqc2lkbEJ1NmxBdGlQT1ZYdUNFdkJSak1iSA?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T15:08:10Z",
-      "likes": 30
-    },
     {
       "id": "p_fishing_news_4006147362",
       "title": "Штрафы до 85 000 грн: новые правила для рыбаков с 1 декабря - Novyny.LIVE",
@@ -25,6 +14,17 @@
       "tag": "Природа",
       "publishedAt": "2026-12-02T12:10:00Z",
       "likes": 53
+    },
+    {
+      "id": "p_fishing_news_561815822",
+      "title": "Запрет на вылов раков в Полтавской области 2026–2027 — сроки и штрафы - Кременчуг Онлайн",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Кременчуг Онлайн.",
+      "emoji": "🎣",
+      "sourceName": "Кременчуг Онлайн",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcTVxaTlsaEI1eUZfVlNyQXJKckVuOWdkdGduVDRTRVlKbzZlbnJISkp6WHd2Qm1BSVZtZ2hjRlAydG1BYkVjWVhQbFhmbFVOV1VRT19BZmVKLWI4bU5LaWNRM1JzOE9YREVBWWtUQzY1WUJqc2lkbEJ1NmxBdGlQT1ZYdUNFdkJSak1iSA?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T08:08:09Z",
+      "likes": 30
     },
     {
       "id": "p_fishing_news_822580814",

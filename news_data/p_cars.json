@@ -1,9 +1,31 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-02T16:05:41.564770Z",
+  "updatedAt": "2026-12-02T21:37:33.515217Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cars_news_3594280373",
+      "title": "В Россию хлынули сотни новых Mazda CX-5: сколько стоит самый популярный кроссовер параллельного имп…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
+      "emoji": "🚗",
+      "sourceName": "Автоновости дня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5udmRHSFNsejJ5TWU3VWZqWldBLXRRb3RSbU5oeW1BcE1HYnNjbEFkaU5zVTFxeE5xdXZnV2E5RGxiQXBkaWtRQUdOTzRlbnJhd0ZDUXkwNThqekhE0gFcQVVfeXFMTm52ZEdIU2x6MnlNZTdVZmpaV0EtdFFvdFJtTmh5bUFwTUdic2NsQWRpTnNVMXF4TnF1dmdXYTlEbGJBcGRpa1FBR05PNGVucmF3RkNReTA1OGp6SEQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-02T16:16:20Z",
+      "likes": 8
+    },
+    {
+      "id": "p_cars_news_3407263287",
+      "title": "Обновленный Toyota Yaris Cross, тест-драйв - 9 Канал Израиль",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: 9 Канал Израиль.",
+      "emoji": "🚗",
+      "sourceName": "9 Канал Израиль",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE41dThXUGZuTExUVWNROFRmUUdEeTQ1TktnSGgtamFCQ1hJV3hLTnlSbVVFVEJKN3BvRXNyYXVTeW96N3FPaU85Xw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-02T15:59:00Z",
+      "likes": 68
+    },
     {
       "id": "p_cars_news_1563615859",
       "title": "BMW Alpina назвала имена первых моделей: седан B7 и кроссовер XB7, премьера в 2027 году - КОЛЕСА.ру",
@@ -16,39 +38,6 @@
       "likes": 51
     },
     {
-      "id": "p_cars_news_446652935",
-      "title": "Смотрите, какая машина: Hyundai Creta I 2018 года за 1 710 000 рублей на Авто.ру! - Авто.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
-      "emoji": "🚗",
-      "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBINTBSYlgtOVpRaGc5SjJUNVhDRXpOeXVtRl9ONV9BYVR4LUQ1S2ZSemY3T2FScDlTcWlERzU0LU9iSVlnejdWME5kdF8yZ3RHWWdhSFowYllPTkc2dE1QSjE5S2lvU2l4YUNsU1Fta29LQTQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-02T13:24:11Z",
-      "likes": 38
-    },
-    {
-      "id": "p_cars_news_1214380386",
-      "title": "Lada (ВАЗ) Kalina I, 2010 - Авто.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
-      "emoji": "🚗",
-      "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tUWVVR0N5MXJJZksxOXVfTW1TblVFU3kzN1o0aWx3SzViQXV5NkFZSk00R0lsZHdkeWRJRjg3Q1o1a2RHTnVORVRvbGg5NmwzYldyS0hBMHNmbG9feHpXR0Jibm1la2pFXzdLWlE4OA?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-02T13:18:09Z",
-      "likes": 88
-    },
-    {
-      "id": "p_cars_news_220600396",
-      "title": "Hyundai Solaris I, 2013 - Авто.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
-      "emoji": "🚗",
-      "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0ySFhNeDFyRTREdG1hLUpZLVF4aGg4bHJINFBSQWxQMW1RajRJQ2xxQU5FekwtLUFCWjBhTTJaUzg5aHN3V05TV2RaR0xFb3Z0dHN3b3hCaW1GSE9zb2dkY3ZtTzFHTUZSdDFkQkNvbkZUNFVZNHc?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-02T13:15:48Z",
-      "likes": 6
-    },
-    {
       "id": "p_cars_news_2408597057",
       "title": "Нейросети назвали лучшие автомобили в России: кто обошел Geely и Chery - Автоновости дня",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
@@ -58,6 +47,17 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-02T12:43:42Z",
       "likes": 23
+    },
+    {
+      "id": "p_cars_news_559987160",
+      "title": "Ford отзывает 704 тыс. автомобилей из-за риска отравления угарным газом - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "emoji": "🚗",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdHptdktFWXJfNzZjWkdNaWtBdVNfcUlHYnhZcTh3cHZtOTgzclNfOVNMOVVDTk5VX0NCb0xjbHk2TGNPb2o3cGN3cUxQRllIUzJEd2pvdG9oNmk5OWRIZE40anpfQnMyQ2c1WUVGRXV1SjFxQjZsd1QxZWpRVUwzbW44VkVnakRzcklLMUZnM3RtNXZzTVhBVWsxcG82X0N0dDVEN1hUTUVDMjTSAa8BQVVfeXFMUGpKcnk0VURaXy1ZaWVNNE9tLTBwNUhiWjlVQktDS0JtNDUyUkkyNTRIX2s0MjdRalNfU1N0VW04V0J1LWpaSFVWbEl6Mi1fQUNvb3lYSWVQTTlsRURhMGtxclo4NDFTRnEzbm8wSTRYNW5aTHhyQWdGR201bTBzUDVxUnkta2JKczdMTVJRZzkweGNCMHJvNUlVVVhOQy10U0h5b0NqZENmLTdXaF96aw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-02T11:41:02Z",
+      "likes": 14
     }
   ]
 }

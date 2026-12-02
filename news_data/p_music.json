@@ -1,9 +1,31 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-02T16:05:41.564770Z",
+  "updatedAt": "2026-12-02T21:37:33.515217Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_music_news_679145045",
+      "title": "От Тейлор Свифт до новых сенсаций: артистки, покорившие музыкальный мир в 2026 году - 24 Канал",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: 24 Канал.",
+      "emoji": "🎵",
+      "sourceName": "24 Канал",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeHJ6OGE3RXRxNXpFSUhSQTJjT19sZ3VacjNZU1lVbExDS2dwYVRGY04tLXdnZmhmcURQdENVb2x4NjhkSFlvd3daZWl0YUxiWkhlcmQxclZuN1pfTFRneHR2VmFxeEhEVmNXdzFlYWc0Z1lORjhPRlVYQnpwejFDcnNScXAyeWtSS0hsT0d5UmxBOU4zSzA4STNyYkV3THpPb2JtekM1N2VYc1pSYTZiVV9Dc2xoNllYUU1oRtIBwgFBVV95cUxOWHRRdG5YaWQyQk92UzBINHFMajVGVlMxQ2M3SDJHZ1RreUZRZ25aWW5BVzZtZGxRYVhZLV85WUk2alh2RG04SzZCNGxyQk1rQUVITHdKeFFreUpNTGR3ZUFrZGVESmNqMzNTSWY5TmtBcXlZTmlVOXFWSjNlTlEzRXZiWlQtOU9MUncwdUl0OXRYT3FUVTVKeUFHQmw5LUhiT2VvUGdyc2hXMHl5bnFoUFplSkw1b1cxajRtZVRrVmN6Zw?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-02T20:00:00Z",
+      "likes": 27
+    },
+    {
+      "id": "p_music_news_2827830814",
+      "title": "Группа «ДДТ» запустила краудфандинг на выпуск трёх альбомов - prospect.com.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: prospect.com.ru.",
+      "emoji": "🎵",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQmlGdXBZU0l2dEJKSkhwMGc5XzE0X0ZaUm5HQ1VCamszaGhTa3JERExkSndwZzRieWVaVVVsZ041bkpoTElLY29VSGplZERMczRqcFBIcGtrMFRJbk9jSEo3RkQ2cVJMV01oVVYybjR1Q0tESGVWT05DZEhEVGFyaVNDYV8ybVJIRDRnUnhQR0J5Uk0yUE1fRlp1MzhTRkE?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-02T17:01:05Z",
+      "likes": 37
+    },
     {
       "id": "p_music_news_840826804",
       "title": "ДДТ анонсировали новый альбом «Херь» — НАШЕ Радио - НАШЕ Радио",
@@ -36,28 +58,6 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-02T07:49:21Z",
       "likes": 84
-    },
-    {
-      "id": "p_music_news_528211489",
-      "title": "ITZY: 5-летняя история в одном альбоме… Выходит японский сборник лучших хитов «All In - 스타뉴스",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: 스타뉴스.",
-      "emoji": "🎵",
-      "sourceName": "스타뉴스",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FcGFtajRUUTdFb09LNG1VSGpXNmQ5ZkZFWTRMYVhfY0tJdjNCYlU2RXBtTmpoTlBYSXZHS0ZEU0VoSHVsT2tTeW41QUNHR0plVTJCSko5MVJ1M0h5ZzlSSlhIZDkyMlFHVkJQQldXVHgzd0ttZGtrSg?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-02T06:44:30Z",
-      "likes": 77
-    },
-    {
-      "id": "p_music_news_1550633303",
-      "title": "Ирландский диджей ELDN выпустил альбом с искитимскими частушками в Новосибирске - Все новости Новос…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Все новости Новосибирской области.",
-      "emoji": "🎵",
-      "sourceName": "Все новости Новосибирской области",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcnpSbXhReTFVRlJNMzIxeC14NnJiY1lnNVFGbjdobHhqeXBLWUloN1BkYmhCX0tEM0VTSzBEeGpLMTNIWVRRZnpGNWJ2ek9aeUlpOWw2TkpYa3Itc2JOYjFveFJvV2xXLVZRSHVMdVY4RWR3Nl9NV05LdTU0YkY4Z1J6eTI0ZENtaTUzOFdSWVhocUxLcGg2MC14bzJXYnc1UnVN0gGrAUFVX3lxTE9rM05tTExqTkVtWXIwVVlHS1JvcHZ6emIxa1k1V1JGZmgwNlVBSXBpTGdXSVVQM3NIeEdXZXFFdVFhZWR1V2lOa2lyWFlBRWFNM21yYUdjR0ZoVFlMYnoyc3I1TUI3V1pnU2NGbnNyYVJWOG1QOXhvTW92cDlpc0YzNnh3ckZ3cVNoMUJkLTBUUDhCd2htZHFxek43UEZZTHZ1dkR5X0hlbHpNdw?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-02T05:01:37Z",
-      "likes": 56
     }
   ]
 }

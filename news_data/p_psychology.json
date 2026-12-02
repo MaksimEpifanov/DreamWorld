@@ -1,9 +1,31 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-02T16:05:41.564770Z",
+  "updatedAt": "2026-12-02T21:37:33.515217Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_psychology_news_1624139864",
+      "title": "Почему мы каждый год просматриваем \"Один дома\": психологи объяснили эту привычку - Главред",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Главред.",
+      "emoji": "🧠",
+      "sourceName": "Главред",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZUFTMWdGb3RoOXBEN2tzNU5DaUktZTN1ZFFmM2JQR2pUd21yZF9UOWRPUTNmMmhMOFZTUzg2Uk1xSVVjM21wVmw4MDV3MUh3b2tvZXU1MHVnU1hBNDZ4RHJvMVVzMXlVM29fdWhuMkswRW9Sd1VURXl0NmRxVTVXMm5pRUxkOEFaRzRzWTk2RjRua1lFVmowM1ZIRzNMaFdYcnhkNExBV055NlFoQmNtcjcyVVlLWHBpMXF3WnNtbEgtZ9IBwgFBVV95cUxNZUFTMWdGb3RoOXBEN2tzNU5DaUktZTN1ZFFmM2JQR2pUd21yZF9UOWRPUTNmMmhMOFZTUzg2Uk1xSVVjM21wVmw4MDV3MUh3b2tvZXU1MHVnU1hBNDZ4RHJvMVVzMXlVM29fdWhuMkswRW9Sd1VURXl0NmRxVTVXMm5pRUxkOEFaRzRzWTk2RjRua1lFVmowM1ZIRzNMaFdYcnhkNExBV055NlFoQmNtcjcyVVlLWHBpMXF3WnNtbEgtZw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-02T17:58:00Z",
+      "likes": 31
+    },
+    {
+      "id": "p_psychology_news_1767040440",
+      "title": "Фразы, которые могут разрушить дружбу, назвал психолог - новости Израиля и мира - Cursorinfo",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Cursorinfo.",
+      "emoji": "🧠",
+      "sourceName": "Cursorinfo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZHR2MG9jbWcyZDBTT0lHS29WQ05Bdjh6XzlWUGtiWWNlSFBVN29yRC1BWDA3eVBmYmNXeGJtdklpMHhkcklPeVRWVDYzSVc5RmhsQndkQ0t2ZVYya1Rxdlg2Qk5BYzRxeHJSQ0VJNVF1X1hPVk5laHlGeDBSeldWalYtU0JCRVljemZ0TERSZHVxd9IBlwFBVV95cUxQM1Y4N0lBR2V2dHJCOGdkQThnbUpFTFVDc0dEV2ZqcWNyd2tJUkRIbHVmTEdzMGVCY0tWLXNpTGFyTVRTUGV6RkU3RXdMVlJNSUM0SmpmV2VhNExPdDVlbEhQOFlnbDFNUXExTFdmV0RhTkozZHN5WnkwekZIZmdzWlpBWjE1ei1SX3pJci1wRzU0ZzFxd0w0?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-02T17:00:26Z",
+      "likes": 88
+    },
     {
       "id": "p_psychology_news_3232931441",
       "title": "Новый труд профессора Тайфуна Догана — путеводитель по психологическому благополучию - Üsküdar Üniv…",
@@ -16,6 +38,17 @@
       "likes": 41
     },
     {
+      "id": "p_psychology_news_210495241",
+      "title": "Психолог объяснил, что пищевые привычки говорят о человеке - Ukr.net",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Ukr.net.",
+      "emoji": "🧠",
+      "sourceName": "Ukr.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6SzY1RG9fN09YMFNpdlRYeldaSkpTY29YWFhRMVNMMXRRVERfZENrZFRaRkhCeGhXQ2htRERBcXJTOVIxWmE1RnFlUlc0OEpsR1pfUnhGYXZVRmw4V1BXRFdQTnM?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-02T13:24:59Z",
+      "likes": 46
+    },
+    {
       "id": "p_psychology_news_3117045695",
       "title": "Психолог Миллер рассказала о скрытой опасности синдрома \"папиной дочки\" - Новости Саратова сегодня…",
       "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Новости Саратова сегодня | Саратов 24.",
@@ -25,39 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-02T12:40:00Z",
       "likes": 17
-    },
-    {
-      "id": "p_psychology_news_3726054023",
-      "title": "Исследование японских психологов выявило связь цвета лица и дружелюбия - Брянская Губерния",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Брянская Губерния.",
-      "emoji": "🧠",
-      "sourceName": "Брянская Губерния",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwRkRYSzJYYWFMTTBDSjh1SjBDZVVYalVjMHp1SkRMUkt6NzNSQjBTajNJN1JTbS1nSUo3MllDdDEtTENiNlJYLVpEeFV2Yjg?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-02T11:06:46Z",
-      "likes": 13
-    },
-    {
-      "id": "p_psychology_news_3270232317",
-      "title": "18 — 20 декабря. Казань, online - Психологическая газета",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Психологическая газета.",
-      "emoji": "🧠",
-      "sourceName": "Психологическая газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5QWnZaVHR3QUY2ZmpOa0NHa2MzLW5FYzZlVjAtVlRxbERSSHhJYk1PLW9kU0RQUXNHTExYOVQ3U3F5X21ES3Zv?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-02T10:15:22Z",
-      "likes": 58
-    },
-    {
-      "id": "p_psychology_news_1050471209",
-      "title": "Брянцам заявили о признаках зависимости от покупок на маркетплейсах - Брянская Губерния",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Брянская Губерния.",
-      "emoji": "🧠",
-      "sourceName": "Брянская Губерния",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wVGlVeTdiWTlOZEV5MVZDMnFKV01uOXMyVUhEYXktZkdkbW53MTJPbzBqMGdjV2lPalNNc3VLUlA0c0IyTFdNM1hQcE01bFU?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-02T05:45:10Z",
-      "likes": 63
     }
   ]
 }

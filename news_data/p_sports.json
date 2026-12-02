@@ -1,62 +1,62 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-02T16:05:41.564770Z",
+  "updatedAt": "2026-12-02T21:37:33.515217Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_3304104290",
-      "title": "«Спартак» обыграл «Авангард» в матче КХЛ благодаря дублю Джоуи Кина - Рейтинг Букмекеров",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
+      "id": "p_sports_news_3975900064",
+      "title": "Экс-форвард «Вашингтона» резко ответил критикам Овечкина - Sports.kz",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sports.kz.",
       "emoji": "⚽",
-      "sourceName": "Рейтинг Букмекеров",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV21pTTl3MjV6X0VwQ21Fb2FJRWp5ekR1QVJvUURYWDF0ek45QVRYZTN1MFBxeHF0dU15MmRZSzdUaVBLWTlyLUQtTXZqV25OS3FCM2c3TkJIQTFiR3lJZlIzRklBaktUaDFTbFhGc3Fvams4MmZTbEROM19XdGphTFhSd1o0b1VRQUVtTXYyX1hEcjdTcGtnVDF0ZnVQdktEQ29MaA?oc=5",
+      "sourceName": "Sports.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUnVEemJmeTZhdjFMY2lkbERfSDdJT3V5M1RJWnBkcDFSSU90UmFrNFBDSUFEazBCUzFRQ1Z3dzJHQzdpM1V3aWp6OU5VXzZpS2RjNW5GazZTdzU3TUlqQndTXzVDWEtHQl9xc0RSalBlV2VPMm9BWmFycWVXc1NReXZlNEZFRmxXYkI4?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-02T15:59:59Z",
-      "likes": 59
+      "publishedAt": "2026-12-02T21:36:45Z",
+      "likes": 8
     },
     {
-      "id": "p_sports_news_3999686300",
-      "title": "Александр Кожевников предположил, кто не попадёт в плей-офф в Восточной конференции КХЛ - https://w…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
+      "id": "p_sports_news_380803952",
+      "title": "Кучеров пропустит матч с «Монреалем» из-за травмы - Newsroom24",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Newsroom24.",
       "emoji": "⚽",
-      "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaUZ0dVZXWk9aSDVNa3hSSWx3ZVR2VS1lWmFhMUJfTGxLVExkdHZYYUVxcUl5NFhkdmZoUHFnWUpjUzJnN3NJcEFHUFVYRHBiY1M2aGJBUHlsRnlOdG1SV1BtVnd0UHZYOHFIZHNKeUhPWm1OMW1pUEtfM2ItbWJUbU90MXZSeVg5SDJEVWdQc0c4S3dBaWU2LWdZTTRiQ2ptdTIyN2NhX3NRckJYZzV5THBzeTFrT1FMbGdldGE1RldoX29wUENnUnBtUklmSlk5SjFEdTlad00?oc=5",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWNWJKbnBnX0xNUzdtQlBRRGNraE9rTl9pMEMwMDZ6Qk9PNDRHYnNzeE1taVFoNnNQeW5CQkFOUWMxMW1wanloM2drZDExSkVRT3VYYTlBNWVSSmdXaHpKdEhheGNweEJX?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-02T15:31:05Z",
-      "likes": 45
+      "publishedAt": "2026-12-02T21:19:19Z",
+      "likes": 88
     },
     {
-      "id": "p_sports_news_1094429906",
-      "title": "Агент Плотникова высказался о возможном уходе хоккеиста из СКА - Рейтинг Букмекеров",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
+      "id": "p_sports_news_1206097922",
+      "title": "В США отреагировали на поступок Александра Овечкина - Sports.kz",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sports.kz.",
       "emoji": "⚽",
-      "sourceName": "Рейтинг Букмекеров",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdHAxQ2RFWkE3Tmd1ak1KblZINzhpZ0p5M04xVXBQVV9tTk5MSkxxa01Vd2tDVDBjRW9JOXA5MFloRHg5dDVuUzFQalBiQ1o5amN0S3VfdWk1YmRSMjFZUWdCSFRKVkxfTXdrVE1LaVdqeTFza2MzdVUyM0pxdVJ5d0duQk1TSlRoSVc4OXhzZjhCYVZRNlJGWkw1TUdFakRu?oc=5",
+      "sourceName": "Sports.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTjhteTJueTB1eV9rLXJZdlN1MmM2UkgzUTlpSzNWanByRDBBdUZKOThoQVV4VVhGVVhRbEVnZjItTnR5NmtQeTVULW9ZTC1EazZIREhqeE5hTFI1ZGlmd2ZSU2FXRzNYdEU5UUJsbnVLZ2UyRTJFMm9QZnJNdXJ4Q2RiYnJ1MHM?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-02T15:18:18Z",
-      "likes": 73
+      "publishedAt": "2026-12-02T21:09:53Z",
+      "likes": 64
     },
     {
-      "id": "p_sports_news_3769741896",
-      "title": "Брэди Ткачак стал шестым действующим игроком НХЛ с двумя и более голами в 600-м матче - sport-expre…",
+      "id": "p_sports_news_3062210613",
+      "title": "Первое золото России на ЧМ по плаванию, «Спартак» остановил «Авангард». Итоги дня 2 декабря - sport…",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
       "emoji": "⚽",
       "sourceName": "sport-express.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOYmV1ajlRNjB2VUFxcTZnbEFPT09HbXJIM2tiaFlsYzlZV1J3U1ItUktaYUhXMWFoM2pnOXUya2xwUkNROXdLQlZPdVJ3c3pIZmRmQmt0NENpbXVlN3FHNHVUdGRCZi1rcG9TNFVOdFQtU0RLU183eWxLV0ZkSXNXMzJmcEdqMENybWpvajN4QjdIeUdhV3g2TzNoMmNPTFR0ZzZjSnd0TWR1U2xHR1JUODUxbzJ6WXVwNjBkeXR1WlBwVTZXMWJSUlJMSWo5eXV3RkdfcHFVUzA0Wm9wNnBrX0ljb3pyb2dSckR2Yk5Hd0ota29jNFh3Qi1JamhMV0Jj?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUXNnd21BOTEtUFVOTDQxVW05V0JRZDZtZVBnSEp2V1JySmxwYXU2YUZPYmlKaGJ2b3A1ZEZzQ0gzTTh4Q2VkRTlrYl9aU1MzRXVCekNuY1k1V1JKSzhVVlp5NGs3SUw0YzhpMVdSNkZqdElvWkVGNXJxdVNGU2FvaXJMOWMxRWJFdVp1SVhia1VzeHlpR3IxSmt1OWpQd3pfYml3YXVaTlJtanRYY0FKUkV4TmppWHBoN0ZzT3p0LXp4Y3F0SUw2VXl6bkhtWGVDRXFROC1OLXJEOWgyMWN5aUw1c2dyekhxYld0VVc3ZndSVmZNOVBWMjgxcw?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-02T15:18:00Z",
-      "likes": 78
+      "publishedAt": "2026-12-02T21:00:00Z",
+      "likes": 51
     },
     {
-      "id": "p_sports_news_245873149",
-      "title": "Андрей Баландин: Если в НХЛ есть задача, чтобы Овечкин побил рекорд, он это сделает - Рейтинг Букме…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
+      "id": "p_sports_news_3395883472",
+      "title": "Легенда НХЛ, уход из СКА, продажа недвижимости: как живет Игорь Ларионов - NEWS.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: NEWS.ru.",
       "emoji": "⚽",
-      "sourceName": "Рейтинг Букмекеров",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY0RXNVBMVF93cndheVY4b0YtZTE0Z2dmLV9Kc1R0NXQyMmY3emJ4YzlMNjlyLU9zQUlyMEtRaUJzSVdwdldOWVZpMXlsQnFmZzRnejFOQ1hzZ2UySkF0elBFUHY4TF84MVlpR1NGUE5MWU5ua182RFRXdl9kdjJtelBidFQwMjI2VkVKTWZXM19oRE92NUVyd2duRzVmUVlzZmZwaFJPclZGb09RVVBpdG1qbF9zVHFV?oc=5",
+      "sourceName": "NEWS.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ2piMGhkalRscmdheVMtQVFETXZIaG1JMWpqeWVRckQzUTZOYUpxU3FUaGRvaHkya3VaOXBuLVc5b0M3TVhZX2pyQ3pwT0ZQeHktVUZYcV9NcXR3ai1MMmVqWDdzakhHaUlEbDVkUEYwd1lYX1p0bHlFVFZ0dHFETXVseTI3dzhmdTdLeF80X0dGeHNUbGZlLdIBngFBVV95cUxPbXpNNGZKbzdUcTJtZjUzOUpIQUh1VUF0UHhTY0R1NGtUdVJJRUNnOWxWakpDX0VWNV8wWmxsb2dKdDN3eFRwLUkzRFhYRDRlcHdrM1V4Wng3ejRwdUJKb3pCaFpqYnBnSDlfU1czOEt0X0tpMldUamdTQm56TjZ0SVBtT2gwQjNSQVBfSTByMVlua2h0d0daSkJraXVNdw?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-02T15:08:24Z",
+      "publishedAt": "2026-12-02T21:00:00Z",
       "likes": 31
     }
   ]

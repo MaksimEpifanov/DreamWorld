@@ -1,9 +1,20 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-02T16:05:41.564770Z",
+  "updatedAt": "2026-12-02T21:37:33.515217Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_nature_news_2681183065",
+      "title": "Хищник вёл себя как домашний кот: почему видео из лесов Приморья поразило мировое сообщество - Прав…",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Правда.Ру.",
+      "emoji": "🌲",
+      "sourceName": "Правда.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42Zk5DWVpnS0F1N2NyM2ktUklzV3dIaFpSaVhKcVZ1WTRNM2lObTg3UU9LcHNsY1BXR2NzN0NHSVkzSmNtdE5sazNKeEZrcHVvYUtjbm9KM01HOFBoMXFuUlQ3ei1aM0p2Q0hCUkNIVkhnRGhOZWc?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T13:44:00Z",
+      "likes": 48
+    },
     {
       "id": "p_nature_news_2367942602",
       "title": "В Кыргызстане увеличивается численность диких животных - АЗИЯ ТВ",
@@ -46,17 +57,6 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rVWhUV0RaRmtkcV84bFZQLXBscWdybExfaFF1dWYyOTNtWmZvUEFIaG11Wk94QjJJYVB5a0VwZmxNc1RyQmRmMS1KdnRMbEZxZ3g2X1VqbkZlNWNvSWl1MmRfazBLNHk2dWJpRmc3cU8?oc=5",
       "tag": "Природа",
       "publishedAt": "2026-12-02T05:06:54Z",
-      "likes": 81
-    },
-    {
-      "id": "p_nature_news_2206830459",
-      "title": "В заповеднике «Брянский лес» зубров перевели на зимнее питание - Интернет-газета «Брянские новости",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Интернет-газета «Брянские новости.",
-      "emoji": "🌲",
-      "sourceName": "Интернет-газета «Брянские новости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV3V3YnBkdTBYUjNtYVR6REpha3BVSjJlNEFZOW9pN08ybEhPdGh3aDE3X1VsV0lWcjVzYUFFMzNBdzVMeW9hVFFZQlpZeWFIcUhDMGhsbzBIcm9rUV9zVlRfY1FpMDRfMmoyaTZVUmUxQ1ljd2x3ZEF2Vnd6d2NTemdUb0R5d3lweE1RZGwzb1FBRjEwUWQ3aFZvVVc1b0lGMDhHM2lR?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T04:15:00Z",
       "likes": 81
     }
   ]
