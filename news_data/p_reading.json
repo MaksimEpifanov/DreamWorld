@@ -1,63 +1,63 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-02T10:47:40.164556Z",
+  "updatedAt": "2026-12-02T13:57:38.577917Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_75053609",
-      "title": "Знакомство с книжным миром. Ивьевская районная библиотека организовала встречи для дошколят - Редак…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Редакция газеты `Ивьевский край`.",
+      "id": "p_reading_news_3539458080",
+      "title": "Казахстанские писатели открывают школьникам Алматы мир литературного творчества - Ratel.kz",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Ratel.kz.",
       "emoji": "📖",
-      "sourceName": "Редакция газеты `Ивьевский край`",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZWtxZUtTSVJRV3JEVjVVLXhkelZad3JocnNRVnBKY2U2SndKTTc1WlFqNDhieFNrR1lBelc2ZVo0a2NfOFgxcmJ0R0syS0E0QkZCUWI2d3NpR3NPekpJODBOQ09nWFY4d0ZBMVlhODVyUUg0RWlULV9rYnc5em5ZLVI3WHNmaGlUemMyZS04RXZzVUNUQ3d5ZTB0cHhKbXkyMXMzUUJ3RGk2VmdUcGl4bk5paGdWbzRh?oc=5",
+      "sourceName": "Ratel.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbUZqVHZ4dVVfRkYzcDhqMG53dHJUZmc4Qjk3Wk1udkYwME5pQjNlZllLbWh4NGQ3QkRTUVFBWDhHR0VVbHhpNGphbFZ5MUVteTRFaHVrX05TR2FNYWNSTDlGa0RMekNHd1lmSi1lU1VmYXZZVEpYR3R1a1ZabnN6NHEyUmFnd0ItX01XZElYbmFGT1VNcnQxU0phY1dPbnRJZVFxYXI3YllmQQ?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-02T10:00:00Z",
-      "likes": 91
+      "publishedAt": "2026-12-02T13:41:15Z",
+      "likes": 17
     },
     {
-      "id": "p_reading_news_331124636",
-      "title": "Россия и мир - Путь автора и книги: сквозь время и испытания - к читателям - tikhvin.spb.ru",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: tikhvin.spb.ru.",
+      "id": "p_reading_news_2880105811",
+      "title": "Книги «Библиотеки Десятилетия науки и технологий» представили на VI Конгрессе молодых ученых - Наук…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Наука РФ.",
       "emoji": "📖",
-      "sourceName": "tikhvin.spb.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE51UnhVemRscmlhWm5tSmJyN1hXOVUwT1JhWmhKQ1lMZ2Y3Z19SRXNFR2RrN3Mtd1ZzTFNfYmkwMTBGZDBKYU9ORDdGYw?oc=5",
+      "sourceName": "Наука РФ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN0doell0WmEydlNMOXhSc2dPSGFWQ003b3RSVzFaTk9xUUlqeFM2WDNkMGw4amVSUUxrOGZRaWhpVWI1SVBBU3Q2d3Q2T2ZEQXV0ZEkxa3oyUGxUZDY4aDBNQ1NqQTlRSTNOd09feFpCbUpURUZuZjFLSU15eEx0eDVkLTNudXI1VzlQZTlqOHFpeFpUVkwxVzZQRVRHN25ndlNmajQ4SUJjYW5DTTVuS2xORHNJb29XX0hfbG9abHE4NW82VjdmTzFrQWJXZw?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-02T08:09:32Z",
-      "likes": 87
+      "publishedAt": "2026-12-02T12:29:39Z",
+      "likes": 57
     },
     {
-      "id": "p_reading_news_2201211412",
-      "title": "Библиотека Сбера передала более 100 книг в дар ВДЦ \"Океан\" - PrimaMedia.ru",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: PrimaMedia.ru.",
+      "id": "p_reading_news_4088038657",
+      "title": "Новое поколение авторов. Новое поколение книг - Т—Ж",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Т—Ж.",
       "emoji": "📖",
-      "sourceName": "PrimaMedia.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEWDdjTm5PZWpxaHQ4YVpoT0h2Y2ExV1dPZEtlbGE0N3JXa0IzcnloVHRub0hLX3ZxSEJGb2QtYWpUVEF3TENXYzU2NA?oc=5",
+      "sourceName": "Т—Ж",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZZ0c5dmFHVDYwbHN4UEdIcWZzMk9rbWdyQmJTOWJQSmc1V3hpNEpNRkpMcjE0Y1lMS0pwR01ULWZKQ0tlVmpjVE5Fc21hdkNmYnFhSDNPS1hKZjRJeklaZ21hQ0M5N3c1TUN6TA?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-02T07:38:00Z",
-      "likes": 27
+      "publishedAt": "2026-12-02T12:12:56Z",
+      "likes": 34
     },
     {
-      "id": "p_reading_news_2038247436",
-      "title": "Читателей становится больше, а книг — меньше: что происходит с библиотеками Казахстана - Otyrar.kz",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Otyrar.kz.",
+      "id": "p_reading_news_2779615160",
+      "title": "В Узбекистане планируют учредить президентскую премию «Книга года» - Repost.uz",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Repost.uz.",
       "emoji": "📖",
-      "sourceName": "Otyrar.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR0VEN1FNMXNDcHVfbURjY0Q2empBRnZZaGkzdHBZZjVTM0E3eWV0eDByUkRNaWNjek1KRWJHN3VkUjRhMGo0Wl9DMWluM2NRSDdmemxZdE50Um5qQ1hCcXM4bThOSkx6bDU3dlJia1ByZ3ZIUTBMaDNGbC1yVFU4YW5HcHREX09VaGV2bnNzZFJpd2NZMHk3UEJKRFlLNEhMbWdCU1M1dW4xTVZXQVRpZnlR?oc=5",
+      "sourceName": "Repost.uz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5obE5ITWY4SG1VSmxRemlMYkY2TXdsbml2elR4NXoxX0xINGZkWF9LTjVnelBWQmU3akZEY2RjNDBkc3NlWjI3a3UwNFRpYnRs?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-02T07:30:09Z",
-      "likes": 51
+      "publishedAt": "2026-12-02T11:56:00Z",
+      "likes": 84
     },
     {
-      "id": "p_reading_news_18640429",
-      "title": "Издательство выпустит историю русской литературы в восьми томах - Newsroom24",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Newsroom24.",
+      "id": "p_reading_news_819710472",
+      "title": "Проект «Читающая нация»: глава региона встретился с книголюбами - GOV.KZ",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: GOV.KZ.",
       "emoji": "📖",
-      "sourceName": "Newsroom24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjOVk3enFneXpVRkdqZVIyVUlXalVoUWxwS0lSRFpQYXMyZy1zNG5YWDFIQkktWUVYSEs2cW9qdk1UYXFNVWJLRWJUVEFoU2h2dnEydmNNVlVGVTBWNUlHN29n?oc=5",
+      "sourceName": "GOV.KZ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTDZGbEpqRndDeEZxR0tYM3QzREp5Tl93eXRFOC1GVkVhY0xUTVVmbVo0dlpCMERDcVpBSHhEM0xaSjVRSkY5NlMteGpva3NfMUlVVmx5dWJETXpQZFBuX2x0SFNQaF9ZV2RIMG9aaDQxOHRtNTR6QjljWndwZks3eGpsSQ?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-02T06:50:25Z",
-      "likes": 82
+      "publishedAt": "2026-12-02T10:53:08Z",
+      "likes": 73
     }
   ]
 }

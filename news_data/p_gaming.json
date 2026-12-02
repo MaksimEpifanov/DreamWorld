@@ -1,63 +1,63 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-12-02T10:47:40.164556Z",
+  "updatedAt": "2026-12-02T13:57:38.577917Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gaming_news_3448364444",
-      "title": "Рогалик GrimKeep получил первый балансный патч — ранние противники стали слабее, а навыки дешевле -…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
-      "emoji": "🎮",
-      "sourceName": "GoHa.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOHBnc1piR1kydWppRDRYenFKdktIbkdzc2dNZVFzcklPa29zUkdYdWZoUTh5d2JKNDVVRTAyR3M1ZnB4RjFiRDh0ZGk0cjRNd1pBQ2ViSVNMRU5ZeHVvaklTQzVlT2VIdy1IZ3Z5djVRZVFXek1TNkZtaXdoVm04OUFTUFNiTlBvS25KNHdqMmxoN2hmNjh2TFFzcTNURm83VHlldXFGRUI2TE9WLVQ5cEI2Y2NzSTVSWU9JcEs5SDZOQQ?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-02T10:44:38Z",
-      "likes": 72
-    },
-    {
-      "id": "p_gaming_news_3184083015",
-      "title": "Реализм GTA 6 удивил настоящих геологов и монтажников вышек - Shazoo",
+      "id": "p_gaming_news_2837415434",
+      "title": "itch.io анонсировала свой фестиваль новых игр сразу после отмены февральского Steam Next Fest - Sha…",
       "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
       "emoji": "🎮",
       "sourceName": "Shazoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNejBnY0pPbjBpVXM3bWZkVG5fSml0MFg4SjNzeEQ4MmRGX05GV2Q4ZkZHaFBRU1A3emx4ZVExSFkxMlpSUGxFS0hnMEYwTzdINVYwREp5eTNlSmtKck9JdEtuY0VqTlBmZ0RrZGdSdnZURjdiaXdqc0s3T0lib1R5WXlneU02dU9JM3ctcmZCNkxCZXhfWGJRc3BUWmdVNEk?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ2RIS3o2X05WMVZIdTdJMTZDNG9qbzdSYVd0LUpOMV9mVHl1NVQ5Q2pFcUNLcFptYmlWT0JUOHNnaklER3hQRjVFSGtNcWVQLWRETFdxdEpPcU54NjZqUmxfbm1UZUlURklraGZwTWxPQ1Q3bEhZdlV0Wjhod1c1dzdWbG90SVJqNk5naVFNYnpXOWlsYUJWUVlsLTBua1V2NmRRZ3o0eW4zeVdObzBwMW1YVkQ0RC1VakVwbFFMNU9BNjdq?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-02T10:40:00Z",
-      "likes": 3
+      "publishedAt": "2026-12-02T13:30:00Z",
+      "likes": 20
     },
     {
-      "id": "p_gaming_news_2264410427",
-      "title": "GTA 6 запустили на 10-летней видеокарте GeForce GTX 1060 - Kursiv Media",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Kursiv Media.",
+      "id": "p_gaming_news_2339138399",
+      "title": "Разработчик неофициального ПК-порта GTA 6 растратил корпоративный лимит токенов Claude и лишился до…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
       "emoji": "🎮",
-      "sourceName": "Kursiv Media",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUWRXMmtvV2NUU1ZkN3VmUUlpU05ZbVliYW94QnlQX3JfSHhuby1UZzhxUi1FOG1URFE4cllLUEpUd3BGbldEZFJWa0EwZk9qVGo1TGFXYzFHLV9ob1pJeENBZDlzNTRKc1BjUFZLYWFaX3gwQlZNZWhrREdTb0NiVzVUMElLM0YyX01MOTl1M0Vpd1dpRjRxY1Y0WU1iQQ?oc=5",
+      "sourceName": "Shazoo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPb2N5RDI2QzRsSGJMcnQ1WUx4STAyRW5xMXA4R1lJaXVkUUlkUmxxV0xSWUFHM25jSnJkd1BLZU9UOGlWOFp6N0FNbkFlX25oYzluWXQyV0YzM2tzYWdxUGhjajdTNnZMMG5TTFZyZ0lMdzZjc3RWbHRGcU5kOGhpenVUVlVGNlR0VENTdlNnejg3LWpMOGhNd2NTWjRrTFBCR1dDMHZKMzlqd01XNkZXV3lVdVlwQ2dPcURVc3dsVlhwZDdOeVJicVo5YWlyenpJd0FFa3BZMjZZc0xGY1E?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-02T10:34:17Z",
-      "likes": 4
+      "publishedAt": "2026-12-02T13:20:00Z",
+      "likes": 9
     },
     {
-      "id": "p_gaming_news_3874969343",
-      "title": "Студия Siberian Koala и издатель Spaghetti Cat объявляют дату релиза Going My Way? - Компьютерра",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Компьютерра.",
+      "id": "p_gaming_news_994593262",
+      "title": "GTA 6 назвали лучшей игрой 2026 года — составители рейтинга восхитились графикой и открытым миром -…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: rb.ru.",
       "emoji": "🎮",
-      "sourceName": "Компьютерра",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRUJGamRWN2dSZWYwZWJFZDkxbFhzUjN2Um04azZiUmgyVHJQT1JHY2JlZFJHNTNZWFBpS19iSGk5Y2dlQzJCRmpvUEZ5TU1jUERUZERoUE0wVmQyVUpzbUt3WE5OTmxJb0tNNUZvcU91WTRrZDU5ZnRLdGRyNnBGUlhHRmprSTVuZWRfbUpQSlVZM1ZrMndMR2hjOFVnSjFyLVJhemZZcXZwekpydzFoLTAyeHV4eGhH?oc=5",
+      "sourceName": "rb.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLUlxQzE4M1RTdUZaS29XWjRYQ3pWelBaNFk4ckk1V1h4aldtUjliclJMR2RCelZRdW1qQV9YYXFHOTJWR0hIZFVMWmNydjJXclAzMmliWmtQMnJneXJ5NTZmNnZ2ZXpqdzdMOEpwWlgwbDByaUtpSlYxU0JiM3FxVm04UUxkMkwyRnBWakdJOThXdjU3eG1DQlJ4bDdLQy1LdklFTUJiS3dzSjE1aUlWeHlRUHBnRUE?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-02T10:30:10Z",
-      "likes": 16
+      "publishedAt": "2026-12-02T13:15:00Z",
+      "likes": 23
     },
     {
-      "id": "p_gaming_news_965783737",
-      "title": "Креативный директор Lords of the Fallen 2 Райан Хилл объяснил отличия игры от Dark Souls и FromSoft…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
+      "id": "p_gaming_news_802100675",
+      "title": "В России выйдет настольная игра «Властелин колец: Враги Средиземья» - Мир фантастики и фэнтези",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Мир фантастики и фэнтези.",
       "emoji": "🎮",
-      "sourceName": "GoHa.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUk1vUVlFaDljRnJkUWZfdmFwa1MzelhYM2dRaWMxR1pLN29JenM5NFJ3NVBVMFVoMUdNME5LbjV6OFNENlZpS09tR0cyR0lxUDF3YnJMTEY1S25uakRQaXc0VVJwLU9zRi1KU3hnZ0V1OV93YmgxU1NzdzNOUDduRGJuSEtxV04zeEtrXzNvQzl0Q3FQWVJ1elZHQl9JVmNrUU9HTjlfRy1sS2JrSXZXNEFzdGtKUy04dmk2bEpxbGF6MVlXMHhpYTBzVmI?oc=5",
+      "sourceName": "Мир фантастики и фэнтези",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdUlhQmlCUHRKc3hJWnVKNTJfNnhpSGQ2NlR2Y2RVU2szYmhTR2tkY19fN0xSTkNNQVA1SjZ3UDQtVGpBakVVWFFTQjZHOXZlT1BFdk15VDNJZW1hVVN2eHpVWGp6Sk9wVnJnWi1LbE51Qmg1VW9wdVVQbHpMN1ExTHlORHpnZkh1QU5JMHpXLXZRY3c?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-02T10:30:00Z",
-      "likes": 35
+      "publishedAt": "2026-12-02T13:01:16Z",
+      "likes": 7
+    },
+    {
+      "id": "p_gaming_news_4191557636",
+      "title": "В Москве актеры хоррор-квестов смогут касаться игроков с их согласия - Newsroom24",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Newsroom24.",
+      "emoji": "🎮",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tdU00T1MwWTlVeWpZTkU0OWNNQ2gtYmIwRVlsUDVnT3M3S0MzaWdMalJkYUstdzhTTjRGeXVWWFJhcTIxWllnZlZCeHJhLXhJQjhka0hBQXZwRnJOZF9FWjdlNlZjTUxEVEtR?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-02T12:56:44Z",
+      "likes": 64
     }
   ]
 }

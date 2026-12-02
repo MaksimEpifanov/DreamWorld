@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-02T10:47:40.164556Z",
+  "updatedAt": "2026-12-02T13:57:38.577917Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_1117108781",
-      "title": "Овечкин занял лишь шестое место среди нападающих «Вашингтона» по игровому времени в большинстве в н…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
+      "id": "p_sports_news_717966561",
+      "title": "Александр Кожевников назвал двух лучших россиян в НХЛ - www.championat.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: www.championat.ru.",
       "emoji": "⚽",
-      "sourceName": "Рейтинг Букмекеров",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRzBnUnZYcUk4VFdFQW54S1JDMXQwWDRNWmFDN0ZCOTVuUFVaM2c0elVoYXYtaDZBOVdDSFQteWJ2VXBHYmdpd0pLbFJHeHBfdkZOMExCRWJsdWZkV3RNNXp2Z0xiaWpoeWdFWnFoY3lVYXFwYkl5SVl0cEVab0hpbVJHaExPWXVScVNKUlFiSE51ZkthNVdZdDFHM1NQSzAwMGo0Q01RWWVyaWFHOC01T1Jua2JRb25SakoxNEdQSFI1SzVJNGpvNEJoV3V1T2dXSWlmMFd3bjBKc21hNWc?oc=5",
+      "sourceName": "www.championat.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWHFBMndwZW9FTzFsZUZJT05taDVPMG9PWmgxZEE0WnZEbkE1UWdzSERpczJnR3ZRZ0NPMHFIeHBuMEdPazJpd241dnR4b3plV1JEa2FxZWRWcWhRMEQ0UV80Wlc2TV9TR2ZnbnZhVEpHVUp2TXBhZnlJc3h6RHJrRHczSjh0bFRkU1l3Rl9NV0ZxOFNyS0J2cVNaVFRLYy1XTDhEcURHbVdsa3BV?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-02T10:21:39Z",
-      "likes": 61
+      "publishedAt": "2026-12-02T13:48:05Z",
+      "likes": 40
     },
     {
-      "id": "p_sports_news_3579586290",
-      "title": "Петерка - пятый немец, забросивший 100 шайб в НХЛ - Allhockey.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Allhockey.ru.",
+      "id": "p_sports_news_1587079930",
+      "title": "Овечкин и Бобровский попали в пятерку разочарований сезона в НХЛ - Sports.kz",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sports.kz.",
       "emoji": "⚽",
-      "sourceName": "Allhockey.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZkNxVDlUaGlWT0JiQnpZVG1PZnMzZ0JtWmwzRm9oSXZQSmFnZWlwaXhHSkd0R0xhaERLTXJ5Z0JwVXVBSXg4Z1I3VVBGZDZ0eUx3eFA0SVNHQmU0aWN3YlRUXzhuZFZsN3o0a2k4QzlpckRoRkQ1YkJPXzFPdUQzU1lNV2czb2hfcWE5NTJEb3A?oc=5",
+      "sourceName": "Sports.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczNDTV82R2dka0NaUEQyTFZRYTZQQTlRTTc3emVSeDJPaG9kMFV0WUpBS2ZHeHpFRGJvNk9GczJBX2plUG13UlhQRnRCTk0tUlg2ci04alZuT2hGVmQzMm5NR3RKMFU5R2htZXZadkhYalZWQ1UtV00yV3ZkVk9ldVZzM2c2M1Z3bVRwVTFGVmRwYThER2NIVjdB?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-02T10:07:00Z",
-      "likes": 61
+      "publishedAt": "2026-12-02T13:45:50Z",
+      "likes": 6
     },
     {
-      "id": "p_sports_news_1693051816",
-      "title": "Стали известны стартовые составы команд на Матч звёзд КХЛ в Минске - https://www.championat.ru/",
+      "id": "p_sports_news_2800797832",
+      "title": "ЦСКА — «Северсталь»: онлайн-трансляция матча КХЛ начнётся в 19:30 мск - https://www.championat.ru/",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
       "emoji": "⚽",
       "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVUJGbHlYWGY5elZ2SlAyOTIxTS02dEF0UjFrRXBIVjZkTWYtYWMtZXlQNmZmRDlXNDNyOUctbmhYUmpRczFWaE8ySEloV1ZKS1gxMk5JbzZfSGdFMkoxYzhBNGRvMmwzb0VqeUN3Z05nWXdMbGhZbGRNVW5idEZrZDB2cGxqS3RLVFFXakswb3pncDNrb1VSVm1PbV9vQmR2UTdQVHM5dG1sSDRiZll4d0QtWTJVY24tT1lV?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM2ZPZWoyNEJld2xCSTd0cjhkb2QtSDlyS3hmY1dXM2VGR0pyb3FSZlJBZXJpMlZsQXJNSm1TOFk4MFExMUhPMWNDOFJZRE9OUTh4elRtTFdwejA5aDhPNTg2NGc0Q1M3RUVmdVFQVVhpclNPSW83QkZmS3M0bDlTVmRFTzA4TjdrRDl5eG1GaTJvZU5vY2piYmJISkJDSS1XbkJxMUZEY29JUW9VUWdZVEQ2SXVtelZSRmJCbTdIYnhqNTVZMEloYzZIcWNtaWYtWmc?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-02T10:05:19Z",
-      "likes": 49
+      "publishedAt": "2026-12-02T13:30:04Z",
+      "likes": 13
     },
     {
-      "id": "p_sports_news_3293256497",
-      "title": "Коннор Макдэвид увеличил отрыв в гонке бомбардиров НХЛ - 1istochnik",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: 1istochnik.",
+      "id": "p_sports_news_3858581818",
+      "title": "«Локомотив» — «Динамо» М: онлайн-трансляция матча КХЛ начнётся в 19:00 мск - https://www.championat…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
       "emoji": "⚽",
-      "sourceName": "1istochnik",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5oTVYwVjEyeWV2aWIteG9lVFROU2V2eEl6dm8xVkdYSnZJT2hjUzIxYUN3MllFR3NRSmY2amQxYkhXUUJaWFpiSXh3?oc=5",
+      "sourceName": "https://www.championat.ru/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQUtnUHU5XzlDQTkyb2lIOV9tb3lEWEFOX2ZDVDBlcExsbDA5T3BhRy1JOExIcXBGT1B5SmFacWVkVHFnUXVsSDlSd3BfMlhjdUtPVWtFOWZHbVEtdFlPTTdKWXlweEJ0TnNSdVVjc2NHbGJiUlJlU2dwX043LU1LV1VqSGMzdHhUWnpoR0N5bXRPTWxJaHNteE1EVDB2MS15bllUNHhmQm02UFU0b3RPWjBBQ2hJTUxLMGZmeEJzOHYwRm50cUdURmZVVVA1TFc1S1ZUdFVQVQ?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-02T09:42:00Z",
-      "likes": 74
+      "publishedAt": "2026-12-02T13:00:06Z",
+      "likes": 12
     },
     {
-      "id": "p_sports_news_1135498554",
-      "title": "Олимпийская чемпионка Мельникова посетила матч с участием Пинчука, но болела за другого - Sport5.by",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport5.by.",
+      "id": "p_sports_news_3379384846",
+      "title": "Канцеров стал третьим россиянином в НХЛ с достижением Овечкина и Малкина - Sports.kz",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sports.kz.",
       "emoji": "⚽",
-      "sourceName": "Sport5.by",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWURDWmhRWDQyOW94WE4zZXQtb0RLWGxFUDVVQmc1amxwcVlhQVRZbVJVaThGWXFidmhGX1kxb0NWN2RtaWFrT0l1clEwMDVoeG5nbDhSeV9HRFBBRWJ0ZVpSUmpIQUVXRkVoMjVCbzl5Z2tsRUlpTl9rQTFZdkVkdFZvQUEzMXliTy1mRUFhaHJOcVNyNDJLNUUyVVNNTVB6Rkk1dTBwUVpRcGNK?oc=5",
+      "sourceName": "Sports.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRXpyTlkxR3YxSVdscVdfWC1mT1VidWhuUVowc1JNcVhnenhPQ0YzM0w2U0JuNG1oajdCSXA3YlpjcDZadGJuTGtoa19raktHSW11SzhHRS02Mnh4QXc4dWdMX3N2TmVLM0lMcVdOUndRNm9saWQ4ZXlXc254bFFwNjJVVTRqZ0VlcVM1RGtJV3Ruam9KY0VEdmlnTEpnRlU?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-02T09:36:07Z",
-      "likes": 27
+      "publishedAt": "2026-12-02T12:56:02Z",
+      "likes": 46
     }
   ]
 }

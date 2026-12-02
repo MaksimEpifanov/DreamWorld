@@ -1,63 +1,63 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-02T10:47:40.164556Z",
+  "updatedAt": "2026-12-02T13:57:38.577917Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_travel_news_974193770",
-      "title": "В Мончегорске появятся новые экскурсии - Kn51",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Kn51.",
+      "id": "p_travel_news_1407578794",
+      "title": "Куда поехать на новогодние каникулы: 9 маршрутов со сказочной российской зимой - Доктор Питер",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Доктор Питер.",
       "emoji": "✈️",
-      "sourceName": "Kn51",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wc1ZxcVhVV25RX3poQWxLa0J2Qnk4UUJvak1PSm40Q1I1Q2dLdzBzaFdwVFlUcmozSGs0QU56SWt4T09WMmw2R1kzU2lidUxPTm9fT3JDdUQxOXJJTUNrSG9WM2xMX0lMYkRxcE1mWTBzcm1zcFl5enVn?oc=5",
+      "sourceName": "Доктор Питер",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWTBCcW9sQV9PWk9mdzZNUTc0cVV1ZXp1a2dWOXBRbFlJVlRhc0RieHVmU0dyU3I1UFJPbjZHSHpiZTVQS0hHNTF1XzBqOHRKN1NEbzdWVFlOeTFDTEdfVXlVbFZoYkIyRWU2VVVnTUdheUtpdWdHckNWd0xDdnVkeHlESWI5Zi1heU1nY283ZkFUX3JiTFdHSVdoeWxsQ3dYNF91ZzBXcWFIbU9jU25nX2pGQVA2R1Y3RHh2OHV1V2I3Z3B2a1E?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-02T10:08:14Z",
-      "likes": 85
+      "publishedAt": "2026-12-02T13:41:59Z",
+      "likes": 69
     },
     {
-      "id": "p_travel_news_2135679195",
-      "title": "Маршрут КФУ «Искра физики» стал победителем конкурса научно-популярного туризма - Казанский (Привол…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Казанский (Приволжский) федеральный университет.",
+      "id": "p_travel_news_2460187375",
+      "title": "Ко Дню Героев Отечества в Симферополе организуют бесплатную экскурсию - Туристический портал Респуб…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Туристический портал Республики Крым.",
       "emoji": "✈️",
-      "sourceName": "Казанский (Приволжский) федеральный университет",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaEZSUFU0VXBBTjlqMDhSWmpHdGpBY1dBeGZwTEppQTBwSkxWejhjbXUzZ2VtVkdOUVpVbldrYjJBMU5yQ0lLdXd1cDdCMk95NWxxNVlKcEdfeERSd3RCU3ZSVHQ4cWRIS3Z6TUtKczFoeEJBN2tIY1RyTXNpOWo2NWpSMTQtUFBGRmNsWXdNZWlZNHRrRUczMFh1M1UtdnR0UDVKX29IMDlyVEU?oc=5",
+      "sourceName": "Туристический портал Республики Крым",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4dnppY0xSQ0oyRjlmOHlLd3JjRTVGZjFXNmNqVm94eTVwX3B4Um8xOVpkS1RNYWVyS2tCaDkzVVQ5M2x1ZGpIcU9Ia0h6d19lX0dGbmRtYkNaOEt1UXN3Mk1QcFA?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-02T10:02:39Z",
-      "likes": 58
+      "publishedAt": "2026-12-02T12:30:00Z",
+      "likes": 41
     },
     {
-      "id": "p_travel_news_2894502550",
-      "title": "По следам Чингисхана: Туристическая тропа с 12 сакральными скульптурами получила национальную преми…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Life.ru.",
+      "id": "p_travel_news_1886594164",
+      "title": "Абхазия в декабре: топ-5 мест для путешествия без летних толп и суеты - Телеканал ЛенТВ24",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Телеканал ЛенТВ24.",
       "emoji": "✈️",
-      "sourceName": "Life.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTF9mWFRoNm9NVFktWG1LdVd6TEpzVkZfY2g2QjRFanN6dnpwSWxvTFRlNWxuZ1dtUndBWmw0RVdjRjRrYVE2NEppSENPLXQ2eEZUR0hVTjM4dHpnaHBReEZFNnVBXzlrUnctZVNNRmVwZU50NVNyd3I5UmxKOWJpT094SERRR2g4NjByMVdraDRFUjg?oc=5",
+      "sourceName": "Телеканал ЛенТВ24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQclpxZENQam5PSzNVR0tfY0FjM3RUaVFmam9xcnlRaDF0VnA5YTc5V09ndXdhRnc4YzR1T2hBVlB3UTk0X1lOblFSM25KUmpDMXlKTGhDWWJ2bWVSNUFndlRMR0xVYl8yV0ZYZmxhUHhuQUU5S0NuMDR0QnNoclUxZk9XQUVnb0FxOGZKSk9hV010QW9YbW9Fanl3?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-02T10:00:51Z",
-      "likes": 75
+      "publishedAt": "2026-12-02T11:59:57Z",
+      "likes": 77
     },
     {
-      "id": "p_travel_news_1808528132",
-      "title": "Путешествия по Европе в 2027 году: готовятся новые правила для туристов - Mixnews",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Mixnews.",
+      "id": "p_travel_news_2430432155",
+      "title": "Не вечеринки и бассейны: какой необычный отдых выбирают молодые туристы на лайнерах - 24 Канал",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: 24 Канал.",
       "emoji": "✈️",
-      "sourceName": "Mixnews",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUW5fMGhNSjkzbnlEN20wMWR3aFV4Y091eW5KVHkwYmVDR1pPRXlmR3UzNUdQTVFYYVhkUXp5NWZqNjRlU3NJdi1vTE5oOENjUG4tZWJPTzN5NzNoMGRDX091eVBMOVliZ01XOFJxMVNkYTBPdzhfR0xBNGJzWWNXN3VCQmhSTm5Pa3lHZ0RieFZ2ZkVuVDVuZkNHMWFLN2I3eDlUbTRZOW5vQWpORWVYaG9sMA?oc=5",
+      "sourceName": "24 Канал",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMkd0R0xQTms3dkpfMWlyQWVHUjhoazhBYnpJNVVuS1VRNnNPMHphSUZDT2h0V25UUEthV3dYVU5kakdtTUZKeU9WcllxV1c0d1JmSG1LX0VBVHJuQlQwT3N2NmV6RGlZbnVTZFNnNVdMT29xWWE2dU1OM1hxUUNMUnIycUZLMklwLTd2bTRrM2tUeDRLaHoyeUN2bUxCekFWQmFyMFdhWVHSAa4BQVVfeXFMTkRQTVMtSWdUcE5EWHZkZzlIS1VHdlFmb3VlVk41U3FOMXY2YUZic01SUEpLTC1JVVRfR2ZZUjd4amFIS0YzSHp0RXZYdkg4MVEtVlhnLTVnU3cyR25GUmRRdFEwUWp1M0FIS1h1bGR3MGE4TnNRaWRLMWh0RXNDQ0g5Q3cwQ05pc1ZWZHpMd2FCRkkzVmdsdkV6RVBhT1FpTnhjV25Hd0pPcTh1dUd3?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-02T09:34:08Z",
-      "likes": 55
+      "publishedAt": "2026-12-02T11:16:00Z",
+      "likes": 30
     },
     {
-      "id": "p_travel_news_859822052",
-      "title": "Какие приложения скачать перед поездкой в ОАЭ: 12 полезных сервисов - Полис 812",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Полис 812.",
+      "id": "p_travel_news_1523266209",
+      "title": "Южноуральцы чаще летают осенью: топ-10 стран для путешествий - mir74.ru",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: mir74.ru.",
       "emoji": "✈️",
-      "sourceName": "Полис 812",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORmJzejRVZzUyM2hrSHVfSWM3Q0xhQ3dfa2t0Z2Y4ejdzLVYtRGxjZUtJSXdwOGdTRmd3a1BoanVyU1BWNHlsZEhOMFBPZ1poQVVBbW03YlllamxlYzRsTExNeU05b0Y0S3BuMjBvYzRkZ182X0pxX1hWY3pNWm4wNVR3RGlka3R3QzFtUnpqTUpzZWJRVmlUUHl3?oc=5",
+      "sourceName": "mir74.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWEV6QkVka2lZeU5iWkhqUTBpVEFoalNieEVka2c5QzJ4Z2UzWE81OE55MHdyRDZ4NmRmeFR3eXZqWWp0MDhERzd3RnBSS183eWZkU0FMWUQwZjY0Sm5kZUZNdzlIVGNMRndTQUs5T204bmhXbFp3UXU5c09JTTJiUmRBZzg1OFdvcUFxYTYzZ0hHc2N3UGdjSklfTQ?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-02T08:24:14Z",
-      "likes": 75
+      "publishedAt": "2026-12-02T10:40:57Z",
+      "likes": 21
     }
   ]
 }

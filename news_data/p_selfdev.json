@@ -1,52 +1,63 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-02T10:47:40.164556Z",
-  "source": "google-rss+bing-rss",
+  "updatedAt": "2026-12-02T13:57:38.577917Z",
+  "source": "bing-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_selfdev_news_2021006579",
-      "title": "Anthropic поставил на паузу обучение новой модели Claude из-за риска бесконтрольного саморазвития И…",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: журнал Infocity.",
+      "id": "p_selfdev_news_2922329795",
+      "title": "Мотивация должна быть всегда! Мотивацию надо ПОНЯТЬ!",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: vc.ru.",
       "emoji": "🚀",
-      "sourceName": "журнал Infocity",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMkNmeWcwQTNGSzBmSEhvRHdsSWxoYXVXdnFmR09URU13RnBOM25VZnI5U2ZoLV85TUlwSExwN1doWkNaOVBMVjZzTG5yWGE4QkI5aDRtOE0zMkVqdVB5ZUJ3ZTlPY1lpdll6bkEzbEY0bS1aR0k4VmIwUzhBYzlYZUVoMWtHMk5abjJ4N0RqME8zblFaanZUSnVCbTdja0lWYmdySk0ya2gxSmhfWS1wNXc1YUNZdDhIZkNyRmc5a2hQdENycjJmaEFUS1k?oc=5",
+      "sourceName": "vc.ru",
+      "sourceUrl": "https://vc.ru/opinions/3291684-kak-ponyat-motivatsiyu-i-dostich-uspekha-v-zhizni",
       "tag": "Книги",
-      "publishedAt": "2026-12-01T12:39:41Z",
-      "likes": 40
+      "publishedAt": "2026-12-01T07:43:00Z",
+      "likes": 17
     },
     {
-      "id": "p_selfdev_news_2818061228",
-      "title": "Пограничная служба провинции Лайчау: повышение качества политического образования и идеологической мотивации. - Vietnam…",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Vietnam.vn.",
+      "id": "p_selfdev_news_675557265",
+      "title": "Хачанов — о цели вернуться в топ-10: у меня есть мотивация, я заряжен на это",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Championat.com.",
       "emoji": "🚀",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTXFWR25RaGN6WXJxQXdqdlZCN1M3V3ZZV1d3UWRodS1sb1piRThoNnJmWnQ2bEFHR25TMFNvSV91Zmd5TTkyWXg5aUthUHd5NzRtYVJYeVBmUmdmSVg0UWhHdVJQeEtySm13MVFBWHktNkdBSlZQMTNXWlo4Q2ptRV8zM21nLW10cDlqZ2ZlMHJVY1RXc1pMa005eFdYRUczb0Nmckh6a2cxNFo2S2xwbTc5a1dRUQ?oc=5",
+      "sourceName": "Championat.com",
+      "sourceUrl": "https://www.championat.com/tennis/news-6124736-hachanov-o-celi-vernutsya-v-top-10-u-menya-est-motivaciya-ya-zaryazhen-na-eto.html",
       "tag": "Книги",
-      "publishedAt": "2026-12-01T11:43:03Z",
-      "likes": 33
+      "publishedAt": "2025-08-13T16:55:00Z",
+      "likes": 16
     },
     {
-      "id": "p_selfdev_news_2263867233",
-      "title": "Обесценивание в соцсетях и отказы в аренде жилья подрывают мотивацию военных защищать страну – мнен…",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Інтерфакс-Україна.",
+      "id": "p_selfdev_news_2523892415",
+      "title": "Мотивация и дисциплина: как сохранять настрой и достигать цели в спорте",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Sports.",
       "emoji": "🚀",
-      "sourceName": "Інтерфакс-Україна",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5SUpudExBRzNKYTVXX3lmaWJPY20xZ1ZCNGFtSFZaWEJYTklManRicUlmVnFvdlk1WmxvWDR6Z0g1anduam1kaEFUSk45TFJWQ2Z2bWxLVWhDbjZLYmttVldsd3lpcGvSAWdBVV95cUxQOUlKbnRMQUczSmE1V195ZmliT2NtMWdWQjRhbUhWWlhCWE5JTGp0YnFJZlZxb3ZZNVpsb1g0emdINWp3bmptZGhBVEpOOUxSVkNmdm1sS1VoQ242S2JrbVZXbHd5aXBr?oc=5",
+      "sourceName": "Sports",
+      "sourceUrl": "https://www.sports.ru/heavyathletics/blogs/3281290.html",
       "tag": "Книги",
-      "publishedAt": "2026-12-01T11:07:11Z",
-      "likes": 11
+      "publishedAt": "2024-11-25T12:45:00Z",
+      "likes": 90
     },
     {
-      "id": "p_selfdev_news_1876664063",
-      "title": "5 признаков того, что ваше саморазвитие стало побегом от реальности",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Psychologies.ru.",
+      "id": "p_selfdev_news_2625825147",
+      "title": "Мотивация, цель, успех: как руководители столичных школьных спортивных клубов воспитывают ...",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: vm.",
       "emoji": "🚀",
-      "sourceName": "Psychologies.ru",
-      "sourceUrl": "https://www.psychologies.ru/articles/5-priznakov-togo-chto-vashe-samorazvitie-stalo-pobegom-ot-realnosti/",
+      "sourceName": "vm",
+      "sourceUrl": "https://vm.ru/news/1156910-motivaciya-cel-uspeh-kak-rukovoditeli-stolichnyh-shkolnyh-sportivnyh-klubov-vospityvayut-pobeditelej",
       "tag": "Книги",
-      "publishedAt": "2026-12-01T05:05:00Z",
-      "likes": 69
+      "publishedAt": "2024-08-10T05:28:00Z",
+      "likes": 39
+    },
+    {
+      "id": "p_selfdev_news_1022168475",
+      "title": "Что важнее, дисциплина или мотивация — почему важно соблюдать дисциплину",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Championat.com.",
+      "emoji": "🚀",
+      "sourceName": "Championat.com",
+      "sourceUrl": "https://www.championat.com/lifestyle/article-4724443-chto-vazhnee-disciplina-ili-motivaciya-pochemu-vazhno-soblyudat-disciplinu.html",
+      "tag": "Книги",
+      "publishedAt": "2022-06-14T14:44:00Z",
+      "likes": 46
     }
   ]
 }

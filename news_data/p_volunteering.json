@@ -1,41 +1,41 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-02T10:47:40.164556Z",
+  "updatedAt": "2026-12-02T13:57:38.577917Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_volunteering_news_2135990860",
-      "title": "В Самаре прошла ярмарка волонтёрских идей \"Крылья Добра\" - Волга Ньюс",
-      "summary": "Помощь людям, приютам и природе. Источник: Волга Ньюс.",
+      "id": "p_volunteering_news_3444667352",
+      "title": "Жители Татарстана могут рассказать о добрых поступках в соцсетях - Челны-ТВ",
+      "summary": "Помощь людям, приютам и природе. Источник: Челны-ТВ.",
       "emoji": "🤝",
-      "sourceName": "Волга Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JMFdXWnBhYW9rX2l2TjA1aU1VYUVNeGtTaktjTXZzVnBrbUh5UU9ia05CV0czaEFGSmxUNzJZMVJ5cHBIMXZfeTFnUThaNVk?oc=5",
+      "sourceName": "Челны-ТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWGoyZ1pISlcyMmk1SnpLb1NRZ19jSm1VekJ2QXY1ME5oV0MtTHJzVGh4aHoxUEJQSm9fZGExQWZzZ0plOXdqSlhTQy1UM3N4aU50NWNaZGRmTnh1REFGNU5PTUlqaEhBN0lCZHkyS01CX3BPWlExWklQb016R0NHa1JDaFJDaU1PQS1oUjBoV1dxQks2ekZPLTVmTjBTUTNTcm5xNm5TMklXdw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-02T10:33:00Z",
-      "likes": 22
+      "publishedAt": "2026-12-02T13:01:52Z",
+      "likes": 49
     },
     {
-      "id": "p_volunteering_news_71302948",
-      "title": "В Курске за год волонтеры собрали 343 кубометра мусора в рамках акции «Вода России» - Курские Извес…",
-      "summary": "Помощь людям, приютам и природе. Источник: Курские Известия.",
+      "id": "p_volunteering_news_2900150005",
+      "title": "Марафон добрых дел: в республике продолжается акция «Будь добрым! Татарстан» - Новости Кайбицкого р…",
+      "summary": "Помощь людям, приютам и природе. Источник: Новости Кайбицкого района.",
       "emoji": "🤝",
-      "sourceName": "Курские Известия",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LdHFpUWEwa3dTSGlQYWswajIyV0N6ZWYtUi1Oekx3MUJNVm5HNXkzdU5Ba0NhUEF2MUZCRHBYbjZ3d2tfNUhXY19hRjRac2Fs?oc=5",
+      "sourceName": "Новости Кайбицкого района",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeVBtVEItVkJneU9aMlhzc081cFYtcW1YeG52aGxkQ0xOMVVIams4REdsNDQ0Qll4TVpuaDNhTG55VEFJMHgtcUVKdkV6Ym5RbGNQcnNLMk50OHM3LUxqdUYySXRzY1NZaWY0N1pZTDhqT3dnbDlGeXRTLXZvMnlsNFU4b0w0cEV0cS1CRU1xSmtocG1xVGc5UXZvcHU1dE9mRnZadG9INUc?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-02T09:41:00Z",
-      "likes": 6
+      "publishedAt": "2026-12-02T12:50:44Z",
+      "likes": 72
     },
     {
-      "id": "p_volunteering_news_1543082465",
-      "title": "Итоговое региональное добровольческое событие года стартовало на Среднем Урале - Информационный пор…",
-      "summary": "Помощь людям, приютам и природе. Источник: Информационный портал Свердловской области.",
+      "id": "p_volunteering_news_2973617136",
+      "title": "Жителей Татарстана приглашают поделиться историями добрых поступков в соцсетях - Новая жизнь (Яна т…",
+      "summary": "Помощь людям, приютам и природе. Источник: Новая жизнь (Яна тормыш).",
       "emoji": "🤝",
-      "sourceName": "Информационный портал Свердловской области",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BanVJWXo5alhBNmI0Vmdmc1E1X00xTVY1TDdwd2l1THA5NmhrWWR4NVp5WlBYV21HQWRIaXJOX1NYY1N5dmxZVEpnZmdSRzA?oc=5",
+      "sourceName": "Новая жизнь (Яна тормыш)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWko2S2JXQk8tTUFEN2FpZ3ZpdmNwdzhjNk5RZldoRERPUW1ncURVZ0w0SklUX0xqUXVDb0VMcEh0VTQ1ZVB6VC00Q3Ftc3JtcmVfVXVwZWpoZU5zektjVERMNkNhYTFrei12T1R0MFZnR2tUbW9YeFFtdDNPSEV3azNNWTJvTnByc01NaDNxU3czSi1WVXh5Y1ZOb0ZUZUMxTGpMQXo0UGp5MUlPeDFXbXlVVmd0UlE?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-02T09:28:01Z",
-      "likes": 81
+      "publishedAt": "2026-12-02T12:50:14Z",
+      "likes": 34
     },
     {
       "id": "p_volunteering_news_2366066116",
@@ -49,15 +49,15 @@
       "likes": 9
     },
     {
-      "id": "p_volunteering_news_2937946366",
-      "title": "Курорт «Мрия» объединил 200 добровольцев Крыма и Севастополя на волонтерском форуме - Новости Крыма…",
-      "summary": "Помощь людям, приютам и природе. Источник: Новости Крыма | КИА.",
+      "id": "p_volunteering_news_70007033",
+      "title": "«Полёт добрых дел»: аэропорт Сочи помогает собакам из приюта находить новый дом - Кубань Информ",
+      "summary": "Помощь людям, приютам и природе. Источник: Кубань Информ.",
       "emoji": "🤝",
-      "sourceName": "Новости Крыма | КИА",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMFA2cVM2amROYVhHUGxISTR5ZmdpNkdoalFna1R3ZnVMSzBOR20wWnlEYWJLVEJNNjNXN3d3Z1FNNUJKWmpKd1J6X0FlRm1EMjlMRElrZk4tdkJKa1pISE9lLS1RTDRuM2trY2daTGE4WW9IS3lhZS0yWVp4V0FldDJjeVRhMm9OYkJjSjNTYnVLR2d6TXRHcDAtOUN5QzBpSEg0b01QRmQ5bk9TdHc?oc=5",
+      "sourceName": "Кубань Информ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd1NMRUlyaXYtYURudHY3V1ZzRGFycTN5T3lGRUZmRi1VaV9waFoyMDQ2NFNpR2NVZk11c3BCM3VEcXpSaEx0cmNkZ2pqdTFVODF5alBaZi1LUFY2QjRpY1NUeXpYYjdKMUNDTjJzY0NmdzJ0S1RWbFZ6NmR1b0lUSU5hbXZMVzJzWmVVbkRzQWNqR2NkMWJFZFhJeEswMGtqNGJuRmt1cFNPajdz?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-02T08:50:33Z",
-      "likes": 89
+      "publishedAt": "2026-12-02T07:45:58Z",
+      "likes": 9
     }
   ]
 }

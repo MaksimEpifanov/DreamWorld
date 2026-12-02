@@ -1,63 +1,63 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-02T10:47:40.164556Z",
+  "updatedAt": "2026-12-02T13:57:38.577917Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_animals_news_1112601417",
-      "title": "Экологи Татарстана рассказали дошкольникам об уходе за животными - Телеканал Татарстан 24",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Телеканал Татарстан 24.",
+      "id": "p_animals_news_1464414724",
+      "title": "«Взять нового члена семьи я не могу. А вот чем могу – я помогу». В Бобруйске открылась фотовыставка в помощь приюту для…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Magilev.by.",
       "emoji": "🐾",
-      "sourceName": "Телеканал Татарстан 24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOEJPbGFsbFZ0SDNPRXMzTDFaOHZPcENwc05qTDZfUkhnYXZ1M2FFeEo4eUZGSzJaTDFuN3Q5LVo5T1cxZVl1aThoOGFDamVGWlFWSWZyc2g5c2doWTFrUk82cjFWNV9kZUk2akN5R3ltU193ZFAtRU1hQk9DM2NETXh5cmNBcm15Mm1UWkxFVU1Ja3o0bTc4X1dBNzU0NVEw?oc=5",
+      "sourceName": "Magilev.by",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ21nNmFXTjl3WU1ocmNiOUlnMm9STllqZjNmeS01NDFwZUVSYzItMTR5Z21aRkpOOE5RMF9Sa0VjY2ZGeTcyaFFNS2NSanlya1pzSWktSVdlaTRDSkRYbkxLZnNIWjVTZ3dBUU9MUWJvOGNkb3hLUmVYdWdYRzdsTGwzT0p0OEhxSG9SNWtYYlNRNG5paDZ6eWxNd1ViSEU?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-02T10:43:00Z",
-      "likes": 27
+      "publishedAt": "2026-12-02T13:10:00Z",
+      "likes": 33
     },
     {
-      "id": "p_animals_news_329150805",
-      "title": "В ЯНАО волонтеры ищут шестерых кошек после пожара в приюте «Умке» - muksun.fm",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: muksun.fm.",
+      "id": "p_animals_news_1497861896",
+      "title": "Депутаты Петросовета привезли помощь бездомным животным из приюта в Петрозаводске - Интернет-журнал",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Интернет-журнал.",
       "emoji": "🐾",
-      "sourceName": "muksun.fm",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbEhmZU0zZmNlTWxJRzNvdjFvU0FLU002ZkhWTzA4VE1jZ2lsaTRaQlJvaDVZdlRqVDhTMUZGRS1WTU5ibDRFelVpRlZKcUxicEhqQS0wMHBYNXJXYzdlTFdCWHUtRDk1a1NjLVpaSFpfMDRBUGEzN1N2OFRTQmFQZW1zUmt1eTJLLUFycVBOT2ZZREhxZFZkcHRqZ2NNdWM3QjNEZW8yRGdac3pPN0lIMUR3?oc=5",
+      "sourceName": "Интернет-журнал",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2FWbzlITjVhcmpxc0V0a1YwaW5ZOUotRnY5Rl9yWEktbDRpSWRRbmw1OEQ2OEE4VENrcjJ0WGd2YTFJUnRrZDE4MGhXQ094ZXlUeDhQQ21NcmJsTXAzblFrd21kMTAxRVR4ZTFEM09INHB5bERmcGxHVXZ6SkxHN1l0N1Z4T0lmNWhZci1FclVqT1h4OEQyVk1xcGtEYlVyYW15OE5yTzlqc1lITE5PamhVLXU?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-02T09:57:00Z",
-      "likes": 86
+      "publishedAt": "2026-12-02T12:48:16Z",
+      "likes": 83
     },
     {
-      "id": "p_animals_news_3740413219",
-      "title": "Фонд «Ника» запускает сбор в «Курсе добра»: мы построим современный Центр заботы о животных - Т—Ж",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Т—Ж.",
+      "id": "p_animals_news_1275850897",
+      "title": "Т-Банк удвоит пожертвования клиентов на создание Центра заботы о животных - Банки Юга.ру",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Банки Юга.ру.",
       "emoji": "🐾",
-      "sourceName": "Т—Ж",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IUnBMUEMyZE5TSEpsVjNGbDQtYmRRZ0ZvN3VEcklZTUJHbXUxdE1yV3A2OWc4elBrSmhfRXBoS1J2SmFBcGhnNzdZQWdIeERW?oc=5",
+      "sourceName": "Банки Юга.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UMWdpODNNUWZsMkJoN2VYVGhIMHJrSm5ZYTlrUWJENzJzQXFlcmhUcjNPM0JWYnJBX1lVSm96bHpRWFR0dlNucm5EYmdoZnFQ?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-02T07:51:55Z",
-      "likes": 23
+      "publishedAt": "2026-12-02T12:23:38Z",
+      "likes": 77
     },
     {
-      "id": "p_animals_news_665122052",
-      "title": "«Единая Россия» поддержала проект юных омских экологов по помощи муниципальному приюту для животных…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Вечерний Омск.",
+      "id": "p_animals_news_2867921096",
+      "title": "В Москве создадут многофункциональный центр заботы о животных - Lenta News",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Lenta News.",
       "emoji": "🐾",
-      "sourceName": "Вечерний Омск",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQlV5R215bXdMc2h1MlBiUUN2YjM3eXhwaU40UE41VUEzdUlxME5jTlp6NUFtUlZqUjlEbmRDN3JnQnFEcmdWTHZld2F0dmZYbDVJeXdPd2pQbTFmUkIzM3B1ODVqQVpCbTBfazJWd1dWT2lBcjFtMHlHS3JjUm5ieGFObkpEVUVDRzlEdkN6NUVSbTVYQmgyV0pLUGdUamZoblFGS3N4NllQc00yR2hQSXFvN05FTzRjekpIbG5rNUlTU3VQZUI4X21OeGlSR1FCZ2xhRF8tektzQS1HbkNV0gHkAUFVX3lxTE5SQXFKYktyb2V5OS1MVldXRlNTMWJ1Q2FZTDdkX2FrVzh3U3o2R2NSQTc2YUhDNnI4cE1aS00xUmhMSWg1US1mdTlnOVNYUUJLWVRnSkZ1TGJYLVJaWlhOUWo5VWZsS3U0RmdCZVBwRFdzcGpCRDV5UHlCUE9tYUVSTWJmSDhLamplLVd3UlVCTVJIMXY2SzlUUFp3UW9qeVZRdWp1OU0tX3BhQVIwVkhlbWZ0WS1leUJmVHlvSnI4Z0ZDNGMzZFZsZWhjTk00MWJGY3B3R1pVTVZ6ak9CdDR3RXVLNg?oc=5",
+      "sourceName": "Lenta News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR05SZmltMjNkWVNTRzl4TG9RenB4MGloNE53UTlBYmxHQ1FNbWxQSE85VEFIeTFjSWFSWHZnemF1Snc5WGV0d245WjB2Y1FpeTQ0czRmQVlCcGNiM21LaHl4ME1WNXpQLWxnSTBwTktwV2ZRZUdtOG9DNkpQSDljLUo0OHBuTGItYjVEejZCTTh2ZktSeVBielNQaVQ3SG91RUxaeUdR0gGmAUFVX3lxTE1HTlJmaW0yM2RZU1NHOXhMb1F6cHgwaWg0TndROUFibEdDUU1tbFBITzlUQUh5MWNJYVJYdmd6YXVKdzlYZXR3bjlaMHZjUWl5NDRzNGZBWUJwY2IzbUtoeXgwTVY1elAtbGdJMHBOS3BXZlFlR204b0M2SlBIOWMtSjQ4cG5MYi1iNUR6NkJNOHZmS1J5UGJ6U1BpVDdIb3VFTFp5R1E?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-02T07:34:59Z",
-      "likes": 27
+      "publishedAt": "2026-12-02T12:20:00Z",
+      "likes": 20
     },
     {
-      "id": "p_animals_news_2084921816",
-      "title": "Fallout 76 превратила домашних питомцев в полноценных спутников - авторы представили детали обновле…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: PlayGround.ru.",
+      "id": "p_animals_news_449907569",
+      "title": "Сбор дня. На строительство Центра заботы о животных фонда «Ника» в Зеленограде - Большой город",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Большой город.",
       "emoji": "🐾",
-      "sourceName": "PlayGround.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNR1pKRlFHNENiekZxbzQ2SnAxeUtFQUc2akJBX0EtWVdQM0RWdjNYd0RXQk5WaTJXWlVxU3JpM1I5dXFpTzBrSG5xY0xkUTBCZ1hvc1Y3UTF1LWwtZk5ZVTN5dFZwU21lSS1oN2VnM1Z5UFlrVmxDLXF3T2Z5dWhUZ1dVa0tUdkdJRi1QS294T3NqTUdnWkVkMlY1cGNhdEU5MmdhVDdEc29zaDB5U2Z3Y2RhVV9RbVJ3OXA3OVJRTEhOVjAzMzg4aEtoSW5CNWJTRWxLR2oyUm11cUp0V21iR1l0T1hrNGEzbXc?oc=5",
+      "sourceName": "Большой город",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85cWVybmZYUkJWUHIxejZpd1cxWDhMUWNkUTlFVnZpZGE2UHRfUjN2eXVtYkpaU3VKNEFtdEQzWXpYaDBMb0g4X2lZSEhZZWZONE9zbS1icTVlbklTY3VkdnRtS0YzcEE?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-02T07:09:28Z",
-      "likes": 42
+      "publishedAt": "2026-12-02T11:02:30Z",
+      "likes": 21
     }
   ]
 }

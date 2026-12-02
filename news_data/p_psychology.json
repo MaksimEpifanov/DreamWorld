@@ -1,9 +1,20 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-02T10:47:40.164556Z",
+  "updatedAt": "2026-12-02T13:57:38.577917Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_psychology_news_3726054023",
+      "title": "Исследование японских психологов выявило связь цвета лица и дружелюбия - Брянская Губерния",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Брянская Губерния.",
+      "emoji": "🧠",
+      "sourceName": "Брянская Губерния",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwRkRYSzJYYWFMTTBDSjh1SjBDZVVYalVjMHp1SkRMUkt6NzNSQjBTajNJN1JTbS1nSUo3MllDdDEtTENiNlJYLVpEeFV2Yjg?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-02T11:06:46Z",
+      "likes": 13
+    },
     {
       "id": "p_psychology_news_3270232317",
       "title": "18 — 20 декабря. Казань, online - Психологическая газета",
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-01T22:04:27Z",
       "likes": 70
-    },
-    {
-      "id": "p_psychology_news_4125365677",
-      "title": "Как не позволять худшим людям портить вам жизнь – психологи - Cursorinfo",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Cursorinfo.",
-      "emoji": "🧠",
-      "sourceName": "Cursorinfo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSWVFQzgxTk1Ec2lESkVHMnE0RGNRaUdpS3hybjc0YVdOZ1NrOTlSS2U4dTRJX3BWSWVYeFA0M3dmNzlHeE8yTkFCbmVHU1NMV3JzNFFrQnNVTDJqaDVENEZoODBQVXhXZDJTa2I3cWZkMDkzUkZLT3VBSUxOOVBGcUtuUEhrQzFhcEpJY3BEbllFclhHYW5OMnRVTFNhUlnSAZ8BQVVfeXFMT0llRUM4MU5NRHNpREpFRzJxNERjUWlHaUt4cm43NGFXTmdTazk5UktlOHU0SV9wVkllWHhQNDN3Zjc5R3hPMk5BQm5lR1NTTFdyczRRa0JzVUwyamg1RDRGaDgwUFV4V2QyU2tiN3FmZDA5M1JGS091QUlMTjlQRnFLblBIa0MxYXBKSWNwRG5ZRXJYR2FuTjJ0VUxTYVJZ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-01T19:30:23Z",
-      "likes": 73
     }
   ]
 }

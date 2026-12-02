@@ -1,20 +1,9 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-02T10:47:40.164556Z",
+  "updatedAt": "2026-12-02T13:57:38.577917Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
-    {
-      "id": "p_gardening_news_3321773718",
-      "title": "Не теплица, а конвейер урожая: 5 гибридов не подведут даже в поганое лето - зеленцы прут как на дро…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: KrasnodarMedia.",
-      "emoji": "🌱",
-      "sourceName": "KrasnodarMedia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBnQk1MVWQ4YjBEMmw1MjBzckllclNiOGgyb0xEWEx1aE1SMU5wMVprdnVZWFA1aTZKYi1EWTZRczNidlVPd09jeG5vOUNmZnRM?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T09:29:02Z",
-      "likes": 55
-    },
     {
       "id": "p_gardening_news_1094547225",
       "title": "До 10 кг с куста: умные садоводы закупают уже сейчас — 3 мегаурожайных томата, с которыми все лето…",
@@ -23,8 +12,41 @@
       "sourceName": "Vluki.ru",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBOZ0ptRjd6WFZPYl9WV2tGdlhWMjVkVHY1TWYwOUJ4Vk1MYnh6RHg4Ul95MkhTdzlOQk1Odnp6cVZQdw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-02T08:55:48Z",
+      "publishedAt": "2026-12-02T11:56:35Z",
       "likes": 38
+    },
+    {
+      "id": "p_gardening_news_2489274922",
+      "title": "Пока лопата ещё входит в землю: что внести в грядки в начале декабря для будущего урожая - Правда.Ру",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Правда.Ру.",
+      "emoji": "🌱",
+      "sourceName": "Правда.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qYTZPeXhlOGp3UVM4MXpHZ3dJSXdxcXBkaDJXU0lDbjVZaUh0VUU3c2NpZm1HNDhpRllnU2FUeUEydHdjYXlIX1VIYmdZQVhvYXBMdGp3a0ZpQjJWM0lOOVYtSFpqSW01alhaVk9FcVNjam9weFllOE5zT0c?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T11:52:00Z",
+      "likes": 17
+    },
+    {
+      "id": "p_gardening_news_233556296",
+      "title": "Лучше три грядки, чем шесть соток каторги: какие овощи стоит выбрать для первого огородного сезона…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: NewsInfo.Ru.",
+      "emoji": "🌱",
+      "sourceName": "NewsInfo.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TSlpXU1pONE9xdE0zVHNTTHN1bEIyVWdZMDNmRWxocDRDYWd5bkYxZWlNd1I5eFBPTE5veUd5TmJZWE9iVmwyVHQxYW5DRTFfaGUyb1hQMUJNdERxNlRnU1ZfbHNHRkd00gFuQVVfeXFMTVRTcUNDSFNlVjdONVZIYWpidE5tUGpRdXBWZnVGZGRKT3BNajdRWGpVY29UdGlPT1VMd0VjOVpJVkhfUmEycmVlbm9zMGZSWTBKTXJDcElUQklmR1dDSHBMbUNOWlJDRUprMVpiQlE?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T10:37:01Z",
+      "likes": 90
+    },
+    {
+      "id": "p_gardening_news_3365687837",
+      "title": "На Львовщине хозяин выращивает возле дома экзотические растения, для черенкования использует старые…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: www.seeds.org.ua.",
+      "emoji": "🌱",
+      "sourceName": "www.seeds.org.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWkVQZy1nYkh0VzJMXzlQRmJqSHVpY0Z6eDNqRVhQcTdWQW5fa215OV9JT0V1LU94eWE1UjdCbExZRnZPOVBVcXp3S3RwWGxoYVZzRFAyM01QMC01RWVDTURqeEtJaDNvdTNiUHhuVllSdDNmeVZoOGk0U051QTgzUjZKa1JnM01QakFuaGZ2TkFfRndMN1FPUjAzcE9kZGZoV0FnN21CUXNUWEtDX09WM3Q5U1NQeWMtYlVzTm9fTGtHUHVhVjZfaG85WUp3Unc0T00zOTV5WWFKektV?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T10:32:57Z",
+      "likes": 47
     },
     {
       "id": "p_gardening_news_1755013331",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-02T07:49:28Z",
       "likes": 79
-    },
-    {
-      "id": "p_gardening_news_2264713972",
-      "title": "На 50% больше огурцов: «Родничок», «Кураж» и «Герман» уступили место сибирской новинке — кусты усып…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Про Город Ухта.",
-      "emoji": "🌱",
-      "sourceName": "Про Город Ухта",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9OWkxYaS0tWjNPNkdpVjhFRkZNMDJVN2pJdkIzR2txVF84VzdNd1dNVnNzNUtodWhfem1HZlJ6MENSZ2JKZ0xrVENn?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T05:13:15Z",
-      "likes": 71
-    },
-    {
-      "id": "p_gardening_news_8828978",
-      "title": "В Украину идут страшные морозы: как правильно защитить сад и огород - Novyny.LIVE",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Novyny.LIVE.",
-      "emoji": "🌱",
-      "sourceName": "Novyny.LIVE",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWDNpSGFJT3hkZUNQOVVtRklKaVdydWd4WFQzZGNhRENFTjJCS1dFQk5KME00S0F1Q2QwLTl3andJYnZXSHE5QjFubmhQLVhvaVZMMTJTNEppT0NLVlA4U2x4bTZJR2ZGOEwxWENOLU5yOTk2X1pBOF9HeWNqM1o4SmxhRDNpM3FFeE5vQnVoSFFVY0JaT1pQTGFHNnJuM2hYUlllQ1gwTjM1UjdnMEN0Y0JOU3RKOFFm0gG4AUFVX3lxTE1YM2lIYUlPeGRlQ1A5VW1GSUppV3J1Z3hYVDNkY2FEQ0VOMkJLV0VCTkowTTRLQXVDZDAtOXdqd0lidldIcTlCMW5uaFAtWG9pVkwxMlM0SmlPQ0tWUDhTbHhtNklHZkY4TDFYQ04tTnI5OTZfWkE4X0d5Y2ozWjhKbGFEM2kzcUV4Tm9CdWhIUVVjQlpPWlBMYUc2cm4zaFhSWWVDWDBOMzVSN2cwQ3RjQk5TdEo4UWY?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T04:43:00Z",
-      "likes": 31
     }
   ]
 }

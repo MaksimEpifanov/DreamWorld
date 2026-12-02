@@ -1,63 +1,63 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-02T10:47:40.164556Z",
+  "updatedAt": "2026-12-02T13:57:38.577917Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_art_news_2225401732",
-      "title": "В Костроме впервые выставили подлинники знаменитого грузинского художника Нико Пиросмани - TOP24 •…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: TOP24 • Кострома.",
+      "id": "p_art_news_886027890",
+      "title": "Новая эстетика соавторства: художник и ИИ - Сноб",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Сноб.",
       "emoji": "🎨",
-      "sourceName": "TOP24 • Кострома",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSndoaExHdzY0bENjOXRib1hrNjBBMjZyY3Zrdk1BOGNodjJpQTBSdGFaY1RVRGJrTDE4X3NOeWF3OW1hUHJnTFh6cWdDWGNaQ2dpb0ljbmJ6TDRoOHYyUHc2M05EQ2gwZ0VfUVRkTWYyZWg4ZDk3NkttQW1tTDdFaHlGSHluUlNYVEJCVXo3cEs3RE96RzBBZllGVnVwd2c4WEhocjNsVXJ2N012aVZHdmxwU21DQ3I4SWFZZFBpNy1WNndl?oc=5",
+      "sourceName": "Сноб",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oVzdqRjVGQ2RDcFlzX0tHYVdTUU40TG9MM2V0WEVIaEFjNmQ2NlVUU00wMmUxVnZ2VXIxNGRyaDdjX2VnZWpWSmNnekkyU01wZ1ZPS0tKRdIBSkFVX3lxTE5SeTBMaWE1VFc1dTBoMmFmRWF5Qmt4Tk5jY3FJeXhsUVZtNmFrdHhXUVc5U0JaMUxsRlIxQTRfZTd0Zi04RHFZU1Rn?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-02T10:28:24Z",
-      "likes": 25
+      "publishedAt": "2026-12-02T13:15:46Z",
+      "likes": 64
     },
     {
-      "id": "p_art_news_1433586423",
-      "title": "От абстракции до реализма: в Мраморном дворце научат понимать современное искусство - rosbalt.ru",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: rosbalt.ru.",
+      "id": "p_art_news_1395972638",
+      "title": "Выставка «Замри и радуйся!» - Улпресса - все новости Ульяновска",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Улпресса - все новости Ульяновска.",
       "emoji": "🎨",
-      "sourceName": "rosbalt.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONE1vRklDYUpIRmxhYnBQTGtfSnFsWlRpcUtsNFRKeDZjMkVWUWlzSVIyaUdSR0hUS1pnX1dfQmNJMjZuSWxHdm01YTFOd0ZCTTNxbjJSYTZTTGNtQ2NNTHVwRWFSN0pJaDUwbHdHREw5c3YwaEdtOFU0OWdkVXJoSVpicGk0OVNwMTc0WS1RUnFQdnpEV1paMUZIMUlzenpJZ2JsUEdybzY4N1JOc0owYmtidHJoMzZlM3JCY3pUQXpPVG9Mc3M5UGlaVQ?oc=5",
+      "sourceName": "Улпресса - все новости Ульяновска",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yZXE5SXIyVzQxd3JfQ19LeGxEVjZUN2cxdzZ6Y1Y2MGFUSTZ0cEN2Uk41RDBfemdHN0R4bjV5OXFaYVVvZFVpWWc3TGwzY1ZjQUZKYWV4cnRhTllkTFFMUm1sMWhYdlkyMTNKcjdTOHk?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-02T09:45:00Z",
-      "likes": 72
+      "publishedAt": "2026-12-02T13:10:32Z",
+      "likes": 91
     },
     {
-      "id": "p_art_news_2224033445",
-      "title": "Музей Ротко начнет зимний сезон шестью выставками. В день открытия вход будет бесплатным - Grani.lv",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Grani.lv.",
+      "id": "p_art_news_65252007",
+      "title": "Петербургский художник написал Норильск землёй Норильска - Заполярная правда",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Заполярная правда.",
       "emoji": "🎨",
-      "sourceName": "Grani.lv",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcjBJRVU2bmktQ1A2ZmhwdWlrNlc2Tjc5Wm5IelduV3lhNkViLWlWNUxoRl9WUnRQZGlhZk9FamxCd2dfeG5kNXJEU21VSXFLUnZrTDJmekZETmZrOTRtYnRvU3pTbTN0dDJLNWdZdTZpN2hpd1NsQkY0VlppM3BuTnE5cmFYMTctemxKMjAtSmoxaFZ2clU2RUlXZ295VWJYVVFmZWJxUEhFX04yMnhjX3A0Z3otNDVmOUd1R2xLTDlnQ1JPS3pDWg?oc=5",
+      "sourceName": "Заполярная правда",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZDE0d0pXaUF6d2FIdDJ5U0dqZjNkc1NWLU03d1pobnBNMG00OG0yN2xZT0FnWnF6ZkR6QmNUWVY3UHBRRXVNeXlZZFMzXzhKU2V1RVJJYkZWOU5MZUgxd2dTNEJkWWtrakV5bUZmRnBzRFhCV1h2Y1dKT3lEdHB3cEo2UWlfMjZIejllMncyUHZEX1V1a2c?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-02T09:29:06Z",
-      "likes": 44
+      "publishedAt": "2026-12-02T13:02:00Z",
+      "likes": 68
     },
     {
-      "id": "p_art_news_2504197090",
-      "title": "Не поцелуй и не спектакль: пять картин с неочевидным сюжетом на выставке ВДНХ «Искусство сцены. Ака…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Официальный сайт ВДНХ.",
+      "id": "p_art_news_403805340",
+      "title": "В Музее-квартире Александра Блока открылась выставка работ художников начала XX века - Санкт-Петерб…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Санкт-Петербургские ведомости.",
       "emoji": "🎨",
-      "sourceName": "Официальный сайт ВДНХ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBNWFB2bDNCWGhYM0hrQXZ3UVF6OEZQU01EUDJIZkNzYUt4RTJFQ21xdVhZQzVJX0hWa3B4bFB3?oc=5",
+      "sourceName": "Санкт-Петербургские ведомости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOanlRTUtvQ3NxeHhPOGVlaDlEZzlKV01DdFk0bmR6blNFNmJ5MzFrZ1V3SGZhbkVwUTFWbks4aUZmQWx5RTBXb3hBZmFkbUxFYmotcFdmb0hjdlV6eGpaaHltcjdQWV9SNmhaNGhDdUEyQUJidV9rTTgwTjc0Q2tETTJjZlExejg5RkMzcWF2ZmVjdFUwOVdDQVVBVzlQVFhndE9aVHlwVEpxNm12dGRXTnV6YlRydEh4MVhTTV8zMWlfdw?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-02T08:48:31Z",
-      "likes": 27
+      "publishedAt": "2026-12-02T12:26:54Z",
+      "likes": 29
     },
     {
-      "id": "p_art_news_2365010032",
-      "title": "Обновленная Мытищинская галерея искусств стала площадкой для разговора о народных промыслах / Новос…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Администрации городского округа Мытищи.",
+      "id": "p_art_news_751254056",
+      "title": "«Райский сад» в Альметьевске: выставка, объединившая историю и современное искусство - Реальное вре…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Реальное время.",
       "emoji": "🎨",
-      "sourceName": "Администрации городского округа Мытищи",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZG0xWkduSGhfcHdYekVPTUg1djYweDUwTWVYbG9fYXV1amt3WTZ5Rmh6MEtRTTBsUzg2cGFHQ3FxamdWRGhKUzhLUjNTNmMzUzFzemI5aDNWcDNleXRfUVhiMzlCSlRXajJwaWpKM3FlcUNJTDRFUy1mUUJGV2U1MlQxbkV3U0JJZUxoaFVDZE03b3diQVpjNmFPN19qWUNvM29jTkVJQkFYd3FITnVxV1FHeGhRbHhkaEtlWVhKOG42aFRTVk5vbjlHYlp3QQ?oc=5",
+      "sourceName": "Реальное время",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTXkyOUFqeS1vVjJuelB1QURsRk1uQkJxWlV6dndCaEpuYXJjWmtsNWc2LWxYeXdGa0RQUFUxZ215VFFzX2NfMXUyNVljbnk4YU9HZDNIYV9WejZOMXhWWTA4dGhJRzAzeGFMUFdTOVllMkttaGhNMjBXTnU2MDlLeUFZVmVGbE1MLVBmQ2c3VUxoV21POHV4Mlh2Qm9kcC1mWHBNLXRQNlRkLXY0?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-02T08:27:15Z",
-      "likes": 84
+      "publishedAt": "2026-12-02T12:20:00Z",
+      "likes": 6
     }
   ]
 }

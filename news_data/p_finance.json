@@ -1,9 +1,20 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-02T10:47:40.164556Z",
+  "updatedAt": "2026-12-02T13:57:38.577917Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_1463373631",
+      "title": "Экономисты и чиновники оценили резервы роста российской экономики без увеличения инвестиций - Извес…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Известия Мордовии.",
+      "emoji": "💰",
+      "sourceName": "Известия Мордовии",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbHp0Zzk2TGdUVkVoWktTX1NISmJfOW90OUM5MHlCaU1PcFhvU2JyWUhtQ1EzUEowYnNoZGlKbWhEVUhsOGEzMUx4cnVlMm9QRHNiNEJTWHhpN0xEbXJjZHJJTl9XNXlyWmhTZWdyYW1DY1N2Q2V6R2JvV1JLMFpYYTFoN1FyRkNBWFBuUU1pSVNTYlVmM01oVjNMd00wZC1GVDdpakRQNV9IQm8xRmFUZ2tRbGlvSVZXSkVBM0JoOXFFaUFNaGFqM183WllHQQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-02T13:50:03Z",
+      "likes": 24
+    },
     {
       "id": "p_finance_news_852818132",
       "title": "Заксобрание Петербурга утвердило бюджет на 2027 год и последующие два года - InvestFuture",
@@ -38,26 +49,15 @@
       "likes": 21
     },
     {
-      "id": "p_finance_news_1294412365",
-      "title": "Банки, инвестиции, финтех: 10 вузов с онлайн-программами - Клерк.ру",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Клерк.ру.",
+      "id": "p_finance_news_2146923699",
+      "title": "Состоятельные россияне увеличивают долю инвестиций - РИА «ТОП68",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: РИА «ТОП68.",
       "emoji": "💰",
-      "sourceName": "Клерк.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zN0pPSmxFblFzbVVnZnFVRG1LS0J6c3RBZ0VMRXdfbmw1Zkp5c09pMGZmaFEwY3ZyYzZENUgwSmllS3o0bThYczBheGpoM1pJT2lr?oc=5",
+      "sourceName": "РИА «ТОП68",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZEpheFpsbS0yX0tZS1pnUEZkUmhaRGhQLVVPa2NLQkVmN3FIUHVKdTU4bVpQM00tM3pQb3VNV3VFS2Jxek5vTnJ3YnU4U3NKVmVWaU5laHVrX01XVEFiakNSbU1NSzdTc3AyWU00cm5taXhLY1h4MEF0R01BamdzM2VZTHhoZC1Gb1hZb0lXb2dfUWJBSy1PellkM09UOXZPcC1UYTFR?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-02T09:12:00Z",
-      "likes": 8
-    },
-    {
-      "id": "p_finance_news_3410761630",
-      "title": "На форуме ВТБ обсудили рост экономики и инвестиции - Дальневосточное обозрение -",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Дальневосточное обозрение -.",
-      "emoji": "💰",
-      "sourceName": "Дальневосточное обозрение -",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdkpiS3ZkTG90YmJ0UWpCNHg4dkxCbmtqUDZzcmVzb3ZEQkRjcUx0TllVRjVIblRrbnRJamwwR0dEdVRkVTVDMUJ5a1BqU3R4b1dTci1TSEdPXzBiU2ZYQVdMLWZNb1ZUQVlQMEcwOC04eHJRTVJrcS1PZk4wTGNUQlZfeUJTUXFUOHRTbVQtc3psWFJUeUpKV1FTdFppZDNNT1Y4aEg3OGYyZjVwblVKWlM3MEJPUVVITHVPdVBrT0RoRWc?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-02T05:33:31Z",
-      "likes": 30
+      "publishedAt": "2026-12-02T09:21:00Z",
+      "likes": 9
     }
   ]
 }

@@ -1,9 +1,20 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-02T10:47:40.164556Z",
+  "updatedAt": "2026-12-02T13:57:38.577917Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_music_news_840826804",
+      "title": "ДДТ анонсировали новый альбом «Херь» — НАШЕ Радио - НАШЕ Радио",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: НАШЕ Радио.",
+      "emoji": "🎵",
+      "sourceName": "НАШЕ Радио",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqVDY2RWc5MXhLX3NRamNzZWRIMVo2T2xKN0JxRDZxT2stRzg5NzIybnAxTXVNeGYyRmNGQjB6RVhfVTZnN2JGWDh6VUo0TWwwYW9aWGVlSnkzczFPVGhFT3UyZm9HckExanptRmhraU_SAXBBVV95cUxQalQ2NkVnOTF4S19zUWpjc2VkSDFaNk9sSjdCcUQ2cU9rLUc4OTcyMm5wMU11TXhmMkZjRkIwekVYX1U2ZzdiRlg4elVKNE1sMGFvWlhlZUp5M3MxT1RoRU91MmZvR3JBMWp6bUZoa2lP?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-02T10:51:50Z",
+      "likes": 37
+    },
     {
       "id": "p_music_news_3628067159",
       "title": "Terelya: «Ничего не страшно в мире, если об этом можно написать песню» - Большой город",
@@ -27,37 +38,26 @@
       "likes": 84
     },
     {
-      "id": "p_music_news_3843392040",
-      "title": "Группа UB40 анонсировала новый альбом Unstoppable - Hi-Fi.ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Hi-Fi.ru.",
+      "id": "p_music_news_528211489",
+      "title": "ITZY: 5-летняя история в одном альбоме… Выходит японский сборник лучших хитов «All In - 스타뉴스",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: 스타뉴스.",
       "emoji": "🎵",
-      "sourceName": "Hi-Fi.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9sc1NMaGtFVktsbXM0NE1XVHkxemxlUzRyb0NheUhrUVBIZzdlMG9IZ0ZmZHN1NWdRSDJiSkxReXQwVjZsMnQ0?oc=5",
+      "sourceName": "스타뉴스",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FcGFtajRUUTdFb09LNG1VSGpXNmQ5ZkZFWTRMYVhfY0tJdjNCYlU2RXBtTmpoTlBYSXZHS0ZEU0VoSHVsT2tTeW41QUNHR0plVTJCSko5MVJ1M0h5ZzlSSlhIZDkyMlFHVkJQQldXVHgzd0ttZGtrSg?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-01T17:41:07Z",
-      "likes": 35
+      "publishedAt": "2026-12-02T06:44:30Z",
+      "likes": 77
     },
     {
-      "id": "p_music_news_3332654304",
-      "title": "Саундтрек GTA VI – первый игровой альбом в топ-20 Billboard 200 - Carexpo.ru_ все авто на одном сай…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Carexpo.ru_ все авто на одном сайте.",
+      "id": "p_music_news_1550633303",
+      "title": "Ирландский диджей ELDN выпустил альбом с искитимскими частушками в Новосибирске - Все новости Новос…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Все новости Новосибирской области.",
       "emoji": "🎵",
-      "sourceName": "Carexpo.ru_ все авто на одном сайте",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ1ZiUWVWX2hEOG5LdlczNkhXT0I5VV9MMDFnOThfVE05N1VsU3ZYN0NDdHhHSmFzVGtRU0o1enRhQUtkaGZ6aE5jRXVNYjkzWU5jWFY5Q0tzU29TeUxSc1BSdlpMeEZEUjExTllBb2tDNHFxeWhyUmNWQXdldE9pYWMtZzEzdWF1a1E?oc=5",
+      "sourceName": "Все новости Новосибирской области",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcnpSbXhReTFVRlJNMzIxeC14NnJiY1lnNVFGbjdobHhqeXBLWUloN1BkYmhCX0tEM0VTSzBEeGpLMTNIWVRRZnpGNWJ2ek9aeUlpOWw2TkpYa3Itc2JOYjFveFJvV2xXLVZRSHVMdVY4RWR3Nl9NV05LdTU0YkY4Z1J6eTI0ZENtaTUzOFdSWVhocUxLcGg2MC14bzJXYnc1UnVN0gGrAUFVX3lxTE9rM05tTExqTkVtWXIwVVlHS1JvcHZ6emIxa1k1V1JGZmgwNlVBSXBpTGdXSVVQM3NIeEdXZXFFdVFhZWR1V2lOa2lyWFlBRWFNM21yYUdjR0ZoVFlMYnoyc3I1TUI3V1pnU2NGbnNyYVJWOG1QOXhvTW92cDlpc0YzNnh3ckZ3cVNoMUJkLTBUUDhCd2htZHFxek43UEZZTHZ1dkR5X0hlbHpNdw?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-01T15:26:09Z",
-      "likes": 64
-    },
-    {
-      "id": "p_music_news_1559988040",
-      "title": "​14 новых альбомов декабря - Soyuz.Ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Soyuz.Ru.",
-      "emoji": "🎵",
-      "sourceName": "Soyuz.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OLVNCa2tJcU9HeGRZZzZteUVZNmw2d2dNcTEwNGxaelMtNUJBQ3FLS2w4bm1ZYmZsdkdra0syRHpqaGRPNWZMclNVSHY5U1VmQzdOdnZwUFFRQU1SQmlhUEdTLTl0VzdBZTduMw?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-01T13:45:12Z",
-      "likes": 72
+      "publishedAt": "2026-12-02T05:01:37Z",
+      "likes": 56
     }
   ]
 }
