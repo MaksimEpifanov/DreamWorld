@@ -1,63 +1,63 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-02T05:44:55.117456Z",
+  "updatedAt": "2026-12-02T10:47:40.164556Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_travel_news_2899767349",
-      "title": "Есть замечание: ИИ в «Экзон» прокладывает маршрут к нарушению - prospect.com.ru",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: prospect.com.ru.",
+      "id": "p_travel_news_974193770",
+      "title": "В Мончегорске появятся новые экскурсии - Kn51",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Kn51.",
       "emoji": "✈️",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVlRsRU9MOW52Mjg4VkJsb0tQdkZDbERnM1pIWEFPanVMWk1rdHVpQUZWdmMwdlV3Mnp3VW8zcnhyY2Vkdkh3aUZMQVJZQ1JPRjRsdFdEOS1XdFlndUJGYURfNUVBbW81ekFpaC1ZZFlveURpdEwtRUZjRXJlTUFUYnZrMjBmNE1wSkdCbEJMdDBQNXg1ME1XbjF2WDFJYlJtdy02WVF3?oc=5",
+      "sourceName": "Kn51",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wc1ZxcVhVV25RX3poQWxLa0J2Qnk4UUJvak1PSm40Q1I1Q2dLdzBzaFdwVFlUcmozSGs0QU56SWt4T09WMmw2R1kzU2lidUxPTm9fT3JDdUQxOXJJTUNrSG9WM2xMX0lMYkRxcE1mWTBzcm1zcFl5enVn?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-02T04:36:08Z",
-      "likes": 68
+      "publishedAt": "2026-12-02T10:08:14Z",
+      "likes": 85
     },
     {
-      "id": "p_travel_news_835533267",
-      "title": "Почему резко возросло число филиппинских туристов, посещающих Вьетнам? - Vietnam.vn",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
+      "id": "p_travel_news_2135679195",
+      "title": "Маршрут КФУ «Искра физики» стал победителем конкурса научно-популярного туризма - Казанский (Привол…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Казанский (Приволжский) федеральный университет.",
       "emoji": "✈️",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wQTJtTHkzMWMtdWd1T2t6bzdUVVpKeXdwTXRqdEJjT2czalhCN3hJUXNzVnhIVFZTWXdUTWRSSU41UFJoeVRJUDZTREJDWWY3SkpkS0Y3S2xvOTdVUGJfWU9YeDJWWThSdW9XeFJGaVdENEVWQWFrMWJCdnI?oc=5",
+      "sourceName": "Казанский (Приволжский) федеральный университет",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaEZSUFU0VXBBTjlqMDhSWmpHdGpBY1dBeGZwTEppQTBwSkxWejhjbXUzZ2VtVkdOUVpVbldrYjJBMU5yQ0lLdXd1cDdCMk95NWxxNVlKcEdfeERSd3RCU3ZSVHQ4cWRIS3Z6TUtKczFoeEJBN2tIY1RyTXNpOWo2NWpSMTQtUFBGRmNsWXdNZWlZNHRrRUczMFh1M1UtdnR0UDVKX29IMDlyVEU?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-02T03:59:12Z",
-      "likes": 12
+      "publishedAt": "2026-12-02T10:02:39Z",
+      "likes": 58
     },
     {
-      "id": "p_travel_news_2560032825",
-      "title": "Около нуля: в Петербурге не ждут туристического бума этой зимой - dp.ru",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: dp.ru.",
+      "id": "p_travel_news_2894502550",
+      "title": "По следам Чингисхана: Туристическая тропа с 12 сакральными скульптурами получила национальную преми…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Life.ru.",
       "emoji": "✈️",
-      "sourceName": "dp.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TWFZ3a3hMSi1BV1lnaV9vY3Y0LVhDSUlQQkxuaG91T2tkY1ZkYVlVOHhNWUVublhBMHFVWk5aaHNEM2tyTmd3cnFTSlc3T3hleHlxQ3RsZnVfY0l0WTh6Rm5EUWVOSllyX1HSAXRBVV95cUxQY2p3cHB3aEgyWUpUUU9HWW1QWkkzOXFDdTNMaWZQYl9mbC10dXd2cVlIR2IyOWZiTVo4aGhraG9xdmt5X2dfVEh0V0dBY0NhWGFkb01tdkxkdFoyZUdWOTZuY2xTbVFyd3cxWjhIZFZUdHRaUg?oc=5",
+      "sourceName": "Life.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTF9mWFRoNm9NVFktWG1LdVd6TEpzVkZfY2g2QjRFanN6dnpwSWxvTFRlNWxuZ1dtUndBWmw0RVdjRjRrYVE2NEppSENPLXQ2eEZUR0hVTjM4dHpnaHBReEZFNnVBXzlrUnctZVNNRmVwZU50NVNyd3I5UmxKOWJpT094SERRR2g4NjByMVdraDRFUjg?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-02T03:40:00Z",
-      "likes": 51
+      "publishedAt": "2026-12-02T10:00:51Z",
+      "likes": 75
     },
     {
-      "id": "p_travel_news_959478090",
-      "title": "В Мурманской области опубликовали перечень турмаршрутов, на которые нельзя отправляться без специал…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Хибины.ру.",
+      "id": "p_travel_news_1808528132",
+      "title": "Путешествия по Европе в 2027 году: готовятся новые правила для туристов - Mixnews",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Mixnews.",
       "emoji": "✈️",
-      "sourceName": "Хибины.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQanRxcm42OVRmRlI0Q1hhY0pmMm1xU2dQdjZKMHllU1VTdDZXcUROSHV4R2JqYUtlSEtoR2hYOFdOUzlpbXJ3TzctSDdwYWFCamZ0Z3R6VElXTkFnSzcxZjMyMTBfTWI4TGR0bVcwY21oYklMWDE4T25SX0RZZWdMTlJNNWNQajVKRnNOUHVLZ3dZbW45dXVJQjd5ekxsNlhzUTdGM1VhZm10Um5xdUtsNGM4NWpsRXlNbE5OSElMeXhQZ1gxMVI3eXFKbGpkZzc5ZE5rLVpINVBuQTBGSUVsM1B3S1ZtdkJsZ0o4c05uWDI5UjVWN3lfS2R5eVoyd1U1VEVROHRrdw?oc=5",
+      "sourceName": "Mixnews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUW5fMGhNSjkzbnlEN20wMWR3aFV4Y091eW5KVHkwYmVDR1pPRXlmR3UzNUdQTVFYYVhkUXp5NWZqNjRlU3NJdi1vTE5oOENjUG4tZWJPTzN5NzNoMGRDX091eVBMOVliZ01XOFJxMVNkYTBPdzhfR0xBNGJzWWNXN3VCQmhSTm5Pa3lHZ0RieFZ2ZkVuVDVuZkNHMWFLN2I3eDlUbTRZOW5vQWpORWVYaG9sMA?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-02T03:38:00Z",
-      "likes": 45
+      "publishedAt": "2026-12-02T09:34:08Z",
+      "likes": 55
     },
     {
-      "id": "p_travel_news_3994118390",
-      "title": "В 2027 году туристическому маршруту \"Золотое кольцо\" исполнится 60 лет - MagadanMedia",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: MagadanMedia.",
+      "id": "p_travel_news_859822052",
+      "title": "Какие приложения скачать перед поездкой в ОАЭ: 12 полезных сервисов - Полис 812",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Полис 812.",
       "emoji": "✈️",
-      "sourceName": "MagadanMedia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1CN0NPd2VRU0Q5YnJTZGlGYVVtcXZxdHBLbDlBcVR3YkJWRmUydk1JdXZMcXFseXNwVEJVWlE5ZlRaalZsRVk3T1JxSkd3QQ?oc=5",
+      "sourceName": "Полис 812",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORmJzejRVZzUyM2hrSHVfSWM3Q0xhQ3dfa2t0Z2Y4ejdzLVYtRGxjZUtJSXdwOGdTRmd3a1BoanVyU1BWNHlsZEhOMFBPZ1poQVVBbW03YlllamxlYzRsTExNeU05b0Y0S3BuMjBvYzRkZ182X0pxX1hWY3pNWm4wNVR3RGlka3R3QzFtUnpqTUpzZWJRVmlUUHl3?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-02T01:38:00Z",
-      "likes": 41
+      "publishedAt": "2026-12-02T08:24:14Z",
+      "likes": 75
     }
   ]
 }

@@ -1,9 +1,53 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-02T05:44:55.117456Z",
+  "updatedAt": "2026-12-02T10:47:40.164556Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_852818132",
+      "title": "Заксобрание Петербурга утвердило бюджет на 2027 год и последующие два года - InvestFuture",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: InvestFuture.",
+      "emoji": "💰",
+      "sourceName": "InvestFuture",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMkRPa1RyY04zeFEwNjBadTZoY0VmZFN0SVY3eXNuQXlvemhVMXVFUXZhM0RLOFRGbE5mbWswYVhtQUNleW44OTFvRDhQUnpWMjI0bmhTbDRpU3NnTDBNMDhzZGRfUUJsYkZMRGxKM3lKV19aeEF5T0NiS1N0TFZlTGViNE0wUHpNcXk2aS0zcHBfMkprRnFUZjhFc1JRT05Xd0s0QjJWNlFyRkUyS0FxVU9pZnpIenUzQjNoaE5adkJ0UnM?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-02T09:46:56Z",
+      "likes": 56
+    },
+    {
+      "id": "p_finance_news_2195952835",
+      "title": "Бюджет с человеческим измерением: Севастополь направит 42,6 млрд рублей на социальную сферу - Новос…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Новости Севастополя.",
+      "emoji": "💰",
+      "sourceName": "Новости Севастополя",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbWJLcjBzWlJzU2J6RTRGZm5SZEV2SEZfRkotakNoVlVJVU8taTNpVjhGWFNIZnUxbTJnNzZNYVRKTndXUEJ4LThBQ1BuajNNNkJFM2ZYejJjTjVMbXRGbXZrQTdySk1zaFBSRHpDcUQxZUlNREQ2R0g3Y2xrczRJSl9TOW5VaWVxUUhjYmVIZzZXdjdaMHNSdFZLM3ZLandFT1FHa1EtcGN4Ync5dG1lZ0c5QUJqVmR5dDhUNw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-02T09:45:17Z",
+      "likes": 88
+    },
+    {
+      "id": "p_finance_news_3869322747",
+      "title": "Необлагаемый налогом доход по вкладам в 2027 году составит 160 тысяч рублей - skillbox.ru",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: skillbox.ru.",
+      "emoji": "💰",
+      "sourceName": "skillbox.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSE0xcG0ybk1HaWlZLVYtYnNRSUZDOEVJcUUxclUzcjdZSVY5bTBiUUlnQXFyLWxPX0dibk1EU2I0MldiY1pDRmdSbHZkdkgtVUltM2dMSjlZNWROakc4X3gxNGR1S3UwMkdnejJZcFJwVXMtdmxjdnNRVG5QQml2Y0hVRkQ5MFh1dlMwb2J0TF9KcjBNcGkwdzhaZWpNaDRwSW1BdzcwcmhBaWctWjJz?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-02T09:28:07Z",
+      "likes": 21
+    },
+    {
+      "id": "p_finance_news_1294412365",
+      "title": "Банки, инвестиции, финтех: 10 вузов с онлайн-программами - Клерк.ру",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Клерк.ру.",
+      "emoji": "💰",
+      "sourceName": "Клерк.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zN0pPSmxFblFzbVVnZnFVRG1LS0J6c3RBZ0VMRXdfbmw1Zkp5c09pMGZmaFEwY3ZyYzZENUgwSmllS3o0bThYczBheGpoM1pJT2lr?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-02T09:12:00Z",
+      "likes": 8
+    },
     {
       "id": "p_finance_news_3410761630",
       "title": "На форуме ВТБ обсудили рост экономики и инвестиции - Дальневосточное обозрение -",
@@ -14,50 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-02T05:33:31Z",
       "likes": 30
-    },
-    {
-      "id": "p_finance_news_3311536358",
-      "title": "Состояние экономики, инвестиции и цифровые активы: О чем говорил Путин на форуме «Россия зовет!» -…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: adi19.ru.",
-      "emoji": "💰",
-      "sourceName": "adi19.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZkU2TDd5TWJmdnV2WFFRNmxMdExvcmRzcm1zRlA2aTI3azlkTmZidXVkdThicVRmTmxreGNfWWJzNk9rNGIwWll1T0ZtWC1PRnFmVHo5YnJRMHJvZlJBdUd1RW1YT1BCU2xRSG1ydV95RTFZOHNXdEdXWEZkenhRX3p2NDFsZ3FTRXg1eHhHRzNMei1JRTgyMmFCa3kycW82RjF4MXloZVVPMVdIN3FZR3g2U1dUNGx1aEVjNw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-02T00:32:21Z",
-      "likes": 21
-    },
-    {
-      "id": "p_finance_news_893861828",
-      "title": "Экономисты и чиновники оценили потенциал роста экономики России без наращивания инвестиций - ПЛН",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: ПЛН.",
-      "emoji": "💰",
-      "sourceName": "ПЛН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qNTMzZHNxMVVlNWFld05GMGhFVkUzLUV2Z1ExVHluYmFXSXcxUFFSXy1xNjFJYURLNGFEaTVzbGtfWVU3cXY5NUNMSDYzQUhkNGZB?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-01T16:49:12Z",
-      "likes": 5
-    },
-    {
-      "id": "p_finance_news_182586368",
-      "title": "Кто профинансирует рост экономики — итоги форума ВТБ «Россия зовет!» - Эксперт",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Эксперт.",
-      "emoji": "💰",
-      "sourceName": "Эксперт",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoODhEZFczUHJ6ZEp4a1RYRzF6Z00yVUI1aTl4Rm5NdUpjSUNMeV9CRjdKdzNYWDAySlJQaFRWV1pVS1lOczQ3M0hEOU9oS2lGVDlLVkNnM1BTQnptTnBlRF9IQjY1U3AybEhEMndweUo3UQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-01T15:33:00Z",
-      "likes": 55
-    },
-    {
-      "id": "p_finance_news_2181211617",
-      "title": "Экономисты и чиновники оценили резервы роста экономики без увеличения инвестиций - НИА «Нижний Новг…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: НИА «Нижний Новгород.",
-      "emoji": "💰",
-      "sourceName": "НИА «Нижний Новгород",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAta1VweHRLdUxBY01aRTVIbHdqaENCS3FsS1ZmZlBrbHllQXJSbFcwZzZvWnZockt3UmREWWZabnFsUk51YWc?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-01T14:56:00Z",
-      "likes": 89
     }
   ]
 }

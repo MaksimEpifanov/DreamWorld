@@ -1,63 +1,63 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-02T05:44:55.117456Z",
+  "updatedAt": "2026-12-02T10:47:40.164556Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_animals_news_313492144",
-      "title": "20 кошек и собак улетели из Хабаровска за границу в ноябре - Новости Хабаровска",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Новости Хабаровска.",
+      "id": "p_animals_news_1112601417",
+      "title": "Экологи Татарстана рассказали дошкольникам об уходе за животными - Телеканал Татарстан 24",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Телеканал Татарстан 24.",
       "emoji": "🐾",
-      "sourceName": "Новости Хабаровска",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ydEsxYzZCRlI0a1RvQnJOTGFGeGlVRm9mYzd3a1NNV3NaaDFIbUM3NkQzV0dfTkNzS0c5MHFMV21sN1U3NFN4WXhjN2FXZVcyamVtMXBjMHBueHdy?oc=5",
+      "sourceName": "Телеканал Татарстан 24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOEJPbGFsbFZ0SDNPRXMzTDFaOHZPcENwc05qTDZfUkhnYXZ1M2FFeEo4eUZGSzJaTDFuN3Q5LVo5T1cxZVl1aThoOGFDamVGWlFWSWZyc2g5c2doWTFrUk82cjFWNV9kZUk2akN5R3ltU193ZFAtRU1hQk9DM2NETXh5cmNBcm15Mm1UWkxFVU1Ja3o0bTc4X1dBNzU0NVEw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-02T04:56:02Z",
-      "likes": 21
+      "publishedAt": "2026-12-02T10:43:00Z",
+      "likes": 27
     },
     {
-      "id": "p_animals_news_3109228148",
-      "title": "«Росводоканал Барнаул» запускает предновогоднюю акцию в поддержку приютов для животных - Алтапресс…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Алтапресс — новости Барнаула и Алтайского края.",
+      "id": "p_animals_news_329150805",
+      "title": "В ЯНАО волонтеры ищут шестерых кошек после пожара в приюте «Умке» - muksun.fm",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: muksun.fm.",
       "emoji": "🐾",
-      "sourceName": "Алтапресс — новости Барнаула и Алтайского края",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSlB2cnY2N2lFS0o5MmZoMlF0enhWRUFaZlY2Ukc3ZWVORzZCY2pfdktmQ3NpVE5LNHFKVUxQUUhhZHdITGVuOEFpQ2ZncTFoeW1Hd2hBSmNBclJuczFvZ3p3ZXlPdElJVkFDMGZldzU5N25XVWJkaWd3eTR2aTJOc1c0VUZ2SGZrQTcxQUgxeGNzdGRDajk4V2JkOEN4N1E2X2pWWUhnajhIRnBXS19ILTB6UG5WUjJZSUphSnY4VGpNLW44?oc=5",
+      "sourceName": "muksun.fm",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbEhmZU0zZmNlTWxJRzNvdjFvU0FLU002ZkhWTzA4VE1jZ2lsaTRaQlJvaDVZdlRqVDhTMUZGRS1WTU5ibDRFelVpRlZKcUxicEhqQS0wMHBYNXJXYzdlTFdCWHUtRDk1a1NjLVpaSFpfMDRBUGEzN1N2OFRTQmFQZW1zUmt1eTJLLUFycVBOT2ZZREhxZFZkcHRqZ2NNdWM3QjNEZW8yRGdac3pPN0lIMUR3?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-02T03:12:00Z",
-      "likes": 25
+      "publishedAt": "2026-12-02T09:57:00Z",
+      "likes": 86
     },
     {
-      "id": "p_animals_news_311107698",
-      "title": "Отлов безнадзорных собак усиливают в Ширинском районе - adi19.ru",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: adi19.ru.",
+      "id": "p_animals_news_3740413219",
+      "title": "Фонд «Ника» запускает сбор в «Курсе добра»: мы построим современный Центр заботы о животных - Т—Ж",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Т—Ж.",
       "emoji": "🐾",
-      "sourceName": "adi19.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX2s3eHZkVkRiR3Q5dkxTWjd4UFNfRlh2aS1hLXNTaHhUSVEwdEFTaFN1eUhiTnhyMTdseDZlSEtTbHFyUjZjVDF1VTFrTTk0TEI5Mi1yY1NhSWRmWEN0eTZxeWw4ZVdlUllfT0FXY1gydWVrQWZ0RTNxbDlOYTlwUm8yYlRBOS16ZEE?oc=5",
+      "sourceName": "Т—Ж",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IUnBMUEMyZE5TSEpsVjNGbDQtYmRRZ0ZvN3VEcklZTUJHbXUxdE1yV3A2OWc4elBrSmhfRXBoS1J2SmFBcGhnNzdZQWdIeERW?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-02T02:52:49Z",
-      "likes": 31
+      "publishedAt": "2026-12-02T07:51:55Z",
+      "likes": 23
     },
     {
-      "id": "p_animals_news_2124260172",
-      "title": "Книжная \"гаражка\" в помощь животным пройдет в Томске 5 и 6 декабря - РИА Томск",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: РИА Томск.",
+      "id": "p_animals_news_665122052",
+      "title": "«Единая Россия» поддержала проект юных омских экологов по помощи муниципальному приюту для животных…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Вечерний Омск.",
       "emoji": "🐾",
-      "sourceName": "РИА Томск",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObVJRbHhjX09wYjdneEZTX0hyRUQydVZ5N1dsYS00U01Jb1ZMYk1kLTVDNkJrREthX0hwLWFBbkJOYmxlaGk5NjlnMlpqd0xmOVMtTldSaGxFR29ERjdYQWVIZ2ZOeG5WN282U0hUS0l0by03a290QU9WWjFpRWhWVnVDQ2pmREd4WkxDcHlEOGZwWGhQTVZ4eXltZ19uTHVqREJXYVFxUXdQUTVIOUxtUQ?oc=5",
+      "sourceName": "Вечерний Омск",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQlV5R215bXdMc2h1MlBiUUN2YjM3eXhwaU40UE41VUEzdUlxME5jTlp6NUFtUlZqUjlEbmRDN3JnQnFEcmdWTHZld2F0dmZYbDVJeXdPd2pQbTFmUkIzM3B1ODVqQVpCbTBfazJWd1dWT2lBcjFtMHlHS3JjUm5ieGFObkpEVUVDRzlEdkN6NUVSbTVYQmgyV0pLUGdUamZoblFGS3N4NllQc00yR2hQSXFvN05FTzRjekpIbG5rNUlTU3VQZUI4X21OeGlSR1FCZ2xhRF8tektzQS1HbkNV0gHkAUFVX3lxTE5SQXFKYktyb2V5OS1MVldXRlNTMWJ1Q2FZTDdkX2FrVzh3U3o2R2NSQTc2YUhDNnI4cE1aS00xUmhMSWg1US1mdTlnOVNYUUJLWVRnSkZ1TGJYLVJaWlhOUWo5VWZsS3U0RmdCZVBwRFdzcGpCRDV5UHlCUE9tYUVSTWJmSDhLamplLVd3UlVCTVJIMXY2SzlUUFp3UW9qeVZRdWp1OU0tX3BhQVIwVkhlbWZ0WS1leUJmVHlvSnI4Z0ZDNGMzZFZsZWhjTk00MWJGY3B3R1pVTVZ6ak9CdDR3RXVLNg?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-02T02:43:00Z",
-      "likes": 24
+      "publishedAt": "2026-12-02T07:34:59Z",
+      "likes": 27
     },
     {
-      "id": "p_animals_news_2788873482",
-      "title": "\"Росводоканал Барнаул\" приглашает помочь приютам для животных - Amic.ru",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Amic.ru.",
+      "id": "p_animals_news_2084921816",
+      "title": "Fallout 76 превратила домашних питомцев в полноценных спутников - авторы представили детали обновле…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: PlayGround.ru.",
       "emoji": "🐾",
-      "sourceName": "Amic.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbmtiQjlaYXRBS1JhaHE4a2p1QzBraERuQmd3N1h5bXl6T1pFeWdhR1hBM1VGUHJpV1VfSTRabFAxdU9hZTBNSUlyQ0NIcTVOZUdDeUhjRmtjUlNVOFJ1NVo4ei15UEhzOWNIRDFqQzh0TG9XSDVNb1ozaThsOVdOX3NpS0wzVXpBNEhEYmVJMUVuU3g0V1lDTzZjS0ljTUtrX3g4aHhBeFNWTzdaeFQyTXpjNNIBS0FVX3lxTE1DeWZ5MXdFcDR1dkdwUXRTSmZiTjVlaFc4Tk1wMzJ5RUdxRWhHNmtmeTlkYWpuMk5tN3hVWFhUZ1o3WHpsbTBvUDFhbw?oc=5",
+      "sourceName": "PlayGround.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNR1pKRlFHNENiekZxbzQ2SnAxeUtFQUc2akJBX0EtWVdQM0RWdjNYd0RXQk5WaTJXWlVxU3JpM1I5dXFpTzBrSG5xY0xkUTBCZ1hvc1Y3UTF1LWwtZk5ZVTN5dFZwU21lSS1oN2VnM1Z5UFlrVmxDLXF3T2Z5dWhUZ1dVa0tUdkdJRi1QS294T3NqTUdnWkVkMlY1cGNhdEU5MmdhVDdEc29zaDB5U2Z3Y2RhVV9RbVJ3OXA3OVJRTEhOVjAzMzg4aEtoSW5CNWJTRWxLR2oyUm11cUp0V21iR1l0T1hrNGEzbXc?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-02T01:45:00Z",
-      "likes": 10
+      "publishedAt": "2026-12-02T07:09:28Z",
+      "likes": 42
     }
   ]
 }

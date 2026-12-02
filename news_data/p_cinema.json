@@ -1,63 +1,63 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-02T05:44:55.117456Z",
+  "updatedAt": "2026-12-02T10:47:40.164556Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cinema_news_1717128314",
-      "title": "Сериал «ФГУП ЛУЧ» выйдет в декабре - prospect.com.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: prospect.com.ru.",
+      "id": "p_cinema_news_3671915915",
+      "title": "«Этим летом я стала красивой»: дата выхода, актёрский состав и первые подробности о фильме - Sortir…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Sortir à Paris.",
       "emoji": "🎬",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMVJaOGRWMWZKQnp5cWtmRnlULUYzMTVtaURBRUJnLWQxX3VVN21EODUyWEJGUGNqMW56NFR1ek5CRW1Wam1QV3FpenpxSHhPWXZPck5PVllkckRPQkROeVlQOEpzaGtBLUw4TnlCMVFUTThhcHBZOFRfcHAwZXEzNQ?oc=5",
+      "sourceName": "Sortir à Paris",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOenFXaTFuRWpSMVJTQTJvWUNjZ2lOT2FuQVVqYWNSWHpfdVZkc0N2bFJkdmR4bk1GMlRYT3VUYzQ0eEFQcXBzSDdmSkJaWUlQYlNsNFdoR2lvQl9HSjNhWG5DRlJITzdvVDlvUzZhREs0OTl5dVdNOXhWMnRXa29XNlAtWHFOY2c4M2Z1MUl3YURkSUJvZmt6cmRUR05rU2NKRklxcUNYQ2s0a29CMU9UcmU3UXhKbkEtWW5CLXBCYnltRXYwVk1uZUdNSUFZVEJpOU9QZGd5bXQ0QzA5dWtReWFfY1ZZMUI3eHZTYUpfRnA1QlMxamVz?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-02T01:56:03Z",
-      "likes": 23
+      "publishedAt": "2026-12-02T10:43:03Z",
+      "likes": 46
     },
     {
-      "id": "p_cinema_news_1092610120",
-      "title": "HBO объявил расписание выхода сериала \"Гарри Поттер и философский камень\" - KinoNews.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: KinoNews.ru.",
+      "id": "p_cinema_news_3009661520",
+      "title": "«Гарри Поттер» — график выхода всех серий нового сериала HBO в России - Канобу",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Канобу.",
       "emoji": "🎬",
-      "sourceName": "KinoNews.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HX2hyZ1NvWTF3dUlOa3FwRU8yWTJSbXF6Z2xVS1NTOE9OYUUwTHFTSEJMS09VM0FqZ2xDaGdVd1hnRVhiUzR2ZnFFdFBOTGRCYnfSAVJBVV95cUxPR19ocmdTb1kxd3VJTmtxcEVPMlkyUm1xemdsVUtTUzhPTmFFMExxU0hCTEtPVTNBamdsQ2hnVXdYZ0VYYlM0dmZxRXRQTkxkQmJ3?oc=5",
+      "sourceName": "Канобу",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQTNpMFJhWlFFQThJZENPZ040LVNhVlVpVjJSRGF6d0paVGRFQ1dMWi0xNzg2LUJHdXNyYklpaVVlQXB0TTRLWUh6Uk5abVJRdm9VS0tkdVhEUVBmMGdJRVZGVEtPT2NMTE8yOGNuNllJOGE3OGVyY0Vud2Nkeno3VXFVSGxxb2ZURFRSd3kybEllZVA3QW85RDZXT2Y2Z2lINnpz?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-01T21:16:45Z",
-      "likes": 72
+      "publishedAt": "2026-12-02T09:58:17Z",
+      "likes": 9
     },
     {
-      "id": "p_cinema_news_1669555025",
-      "title": "Гарри Поттер возвращается: когда ждать премьеры нового сериала - BES.media",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: BES.media.",
+      "id": "p_cinema_news_2972086260",
+      "title": "Рождественские фильмы 2026 года: новинки, которые можно посмотреть в стриминге - Sortir à Paris",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Sortir à Paris.",
       "emoji": "🎬",
-      "sourceName": "BES.media",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTU52Z0JSb3hQSmtEbUZ5ZUY2M3RlX2lZbzVyS2xkd20xckF5TmdnX1laMlNmcE9QdEtnaklqaFRmcXh0NXAyV2dGVDdxRTJ3TWRNajY1Z2I3M2x4YmlYV01CREZvYmdPODJySkVoNXY2eUhBeVhIMXYwZ1o3aG1YeVBsR3BOQVpDUjVXNmU0SdIBjwFBVV95cUxNTU52Z0JSb3hQSmtEbUZ5ZUY2M3RlX2lZbzVyS2xkd20xckF5TmdnX1laMlNmcE9QdEtnaklqaFRmcXh0NXAyV2dGVDdxRTJ3TWRNajY1Z2I3M2x4YmlYV01CREZvYmdPODJySkVoNXY2eUhBeVhIMXYwZ1o3aG1YeVBsR3BOQVpDUjVXNmU0SQ?oc=5",
+      "sourceName": "Sortir à Paris",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPLUJKOUxfSGlDM1hsY1NRNnZqbVptNm9EdjJ5T0RCbjUyYzB5azlBVFp0ZEhqMjNwT2U4bEVOYjkwc0l6Uk9JbzlNQmJRcHlrNnplQTNFZklORl9vLWl2MUNRbXFHT3BmNXUzbjdZQlZ1WkdjZFlFZmdXaHEtU2pKS1g4N1h6cFl6bEh6NlNlSnl5Vy1jVDVMRVdGaVFoWWdJT2JwUFhWR0xoMG5DUF9zSzJaRTU2dXp6dFNSVnFzMmJHREkyX05Jb2tEMFFMTFdtRzhqTFd3Wk1Bbm1ESEJBSWJsUFB5UC16OFpZ?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-01T20:00:00Z",
-      "likes": 84
+      "publishedAt": "2026-12-02T09:56:56Z",
+      "likes": 91
     },
     {
-      "id": "p_cinema_news_952400672",
-      "title": "HBO объявил дату и время премьеры нового сериала о Гарри Поттере в Украине - Українські Національні…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Українські Національні Новини (УНН).",
+      "id": "p_cinema_news_1144052672",
+      "title": "Какие сериалы смотреть в декабре 2026-го: новые «Каменская», «Гарри Поттер» и «Гордость и предубежд…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Sport24.ru.",
       "emoji": "🎬",
-      "sourceName": "Українські Національні Новини (УНН)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSzk3QzBVWWJEM0dCM1BSdGdYczVpamFEMTFES0dILUt2M2ticm9YVW1JTHJuaXRJS3prNWhHU1kyaW9qTk9oaXFQOEVsdG5jX2hyUG9yalc3OHV5UGlKSzZFWmxkY08zVXczbEd3cXlKNVRIYkJtT1Z2R1VmaFF5MkZScFhPcURXZXpsd1cyOXgxTWdObVVrRndYWXBFUdIBnAFBVV95cUxORnJFYnNvNWNhaUlpQ3VpeXdaaVFlaE5ySUo4UWpBSXBjdkNqMmNfdUQ2ME10QmJMLUtqbGdzV3ZlUmhVQmpTNFUwTlNaYWpWTzZFb0pvYU5mdGE2a0ZhNFNkNDV6UXAzN0FfUVFIdnhma1RCZk9IQl9tcUljVkRzRG9xVEw4enR1NkNLTHBsOElrcXpXUWRaM296VWQ?oc=5",
+      "sourceName": "Sport24.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OLXlhOURXYmo3N0V5cHRqcFpSNkdyekZWUnI0WGVRcnNpZWZNS0pfR0pvYkotUnlYd2NuRWVNUHl1OGJVVjdiUnIyRjBUejdBeWJpa05nUXVOS1FBSUt5UTJDTldiNVMzNEpIRldUQ3UzMHJBNjRHOU1oTVlFclHSAYQBQVVfeXFMUHhnM0FKMHFRLW4xcVdvaWJQTHBRaG5NX3NWWEZvOVQ1NmY4Tm5YYl9FR0N2Xzd3MmxqU2xkdUR5Y1dJTk1TSDhEUFZFaGRKTURwaHZzZWdaWTZad3gxM3ViWFUyc3pKckRNNC0wamZKanViYW9fWEFkNVZ1Nk83Z05Najda?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-01T19:30:13Z",
-      "likes": 56
+      "publishedAt": "2026-12-02T09:50:00Z",
+      "likes": 42
     },
     {
-      "id": "p_cinema_news_657057906",
-      "title": "Телеканал назвал график выхода серий сериала о Гарри Поттере - Newsroom24",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Newsroom24.",
+      "id": "p_cinema_news_2651122130",
+      "title": "Где и как смотреть онлайн новый сериал «Гарри Поттер» в России? - CyberMeta",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: CyberMeta.",
       "emoji": "🎬",
-      "sourceName": "Newsroom24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CODN2bUJYdDdickVqbXRKU3lNMEVUSGtmSmxTYk16X05PSnkxYUpXMEVQdXg4aFFxLTdJRkxhNUFORlZzbU13NGI2a3pPamdFUjNIWlZuejhsZ1p2MTIxRHdB?oc=5",
+      "sourceName": "CyberMeta",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb1BvZUdOeEZBQkdIYWJPTW9zbUhXTFgxMkFEenFKb2RjLU9uZG9pODFrRlRHR1lUclVYQ3dybEZpNjBXU1lrcUVPbXNLVkw4Tmdob2JqU3hrVXgydC1wVkFTSmNHaEQyZDBpcmJqQW1kVXdOZ3Y4SnVIWlJ4Uzc1cXBhTkVIUTV5cDA0UnpvT095bzFMOGc?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-01T19:22:26Z",
-      "likes": 19
+      "publishedAt": "2026-12-02T09:15:00Z",
+      "likes": 30
     }
   ]
 }

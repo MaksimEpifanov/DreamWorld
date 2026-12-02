@@ -1,9 +1,20 @@
 {
   "planetId": "p_other",
-  "updatedAt": "2026-12-02T05:44:55.117456Z",
-  "source": "bing-rss",
+  "updatedAt": "2026-12-02T10:47:40.164556Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_other_news_2593777223",
+      "title": "Лунин раскрыл необычное хобби, которым увлекается с сыном - Meta.ua",
+      "summary": "Необычные увлечения и темы вне списка. Источник: Meta.ua.",
+      "emoji": "✨",
+      "sourceName": "Meta.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZl9RNHZ3WENfdjJPWGJaMnpqU2NyeVBBUmhRWHF2Rkc5REtaYTZsS1ZMTS1IZVdtd2dvMWxfdm5WT2pMYXU1SUtQUzctX1B1UVJjTTJpWlMyTVdVbHMtRG1vNGkwakR1RXd5QzRyV3VtV1ZtY2pFS19BT1ZwUnlWdFZUYWw5X2JtRlE2eG9CaUZtZVRBNXpqMHRIQQ?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-02T08:57:00Z",
+      "likes": 17
+    },
     {
       "id": "p_other_news_1240198456",
       "title": "«Хобби — это социальный лифт»: почему бизнес выбирает падел и триатлон",
@@ -47,17 +58,6 @@
       "tag": "Игры",
       "publishedAt": "2024-11-25T21:55:00Z",
       "likes": 49
-    },
-    {
-      "id": "p_other_news_1588390584",
-      "title": "«Хочу, чтобы хобби делали меня загадочной»: как зумеры выбирают себе увлечения",
-      "summary": "Необычные увлечения и темы вне списка. Источник: daily.afisha.ru.",
-      "emoji": "✨",
-      "sourceName": "daily.afisha.ru",
-      "sourceUrl": "https://daily.afisha.ru/infoporn/28098-hochu-chtoby-hobbi-delali-menya-zagadochnoy-kak-zumery-vybirayut-sebe-uvlecheniya/",
-      "tag": "Игры",
-      "publishedAt": "2024-10-11T09:30:00Z",
-      "likes": 57
     }
   ]
 }

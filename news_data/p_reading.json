@@ -1,63 +1,63 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-02T05:44:55.117456Z",
+  "updatedAt": "2026-12-02T10:47:40.164556Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_703730427",
-      "title": "Абай на португальском: казахская литература покоряет новые горизонты - DKNews.kz",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: DKNews.kz.",
+      "id": "p_reading_news_75053609",
+      "title": "Знакомство с книжным миром. Ивьевская районная библиотека организовала встречи для дошколят - Редак…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Редакция газеты `Ивьевский край`.",
       "emoji": "📖",
-      "sourceName": "DKNews.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPczc3T1o0Vy1zbHhzNDByVkptaUo2SHFaeHViUTlQNTZSeGw4b1RfblllQkY3SC01d1RKYldoR3d1bzFxcXZRcFhqYkJOalR5R2dDN3FRX3VteUVyRy02Nk05LXdsMGk1aUV1TlF6VEtYLUJraGVBS2VpRkRCUEJGNzJZU3J6U0hUNkdKTFpJV2dWZw?oc=5",
+      "sourceName": "Редакция газеты `Ивьевский край`",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZWtxZUtTSVJRV3JEVjVVLXhkelZad3JocnNRVnBKY2U2SndKTTc1WlFqNDhieFNrR1lBelc2ZVo0a2NfOFgxcmJ0R0syS0E0QkZCUWI2d3NpR3NPekpJODBOQ09nWFY4d0ZBMVlhODVyUUg0RWlULV9rYnc5em5ZLVI3WHNmaGlUemMyZS04RXZzVUNUQ3d5ZTB0cHhKbXkyMXMzUUJ3RGk2VmdUcGl4bk5paGdWbzRh?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-02T02:14:00Z",
-      "likes": 44
+      "publishedAt": "2026-12-02T10:00:00Z",
+      "likes": 91
     },
     {
-      "id": "p_reading_news_1280780220",
-      "title": "Взял книгу в Москве — читаю в Благовещенске: амурчане получат бесплатный доступ к уникальным фондам…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Амурская правда.",
+      "id": "p_reading_news_331124636",
+      "title": "Россия и мир - Путь автора и книги: сквозь время и испытания - к читателям - tikhvin.spb.ru",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: tikhvin.spb.ru.",
       "emoji": "📖",
-      "sourceName": "Амурская правда",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPbl9kQjUwRlZsWkJubjRSdFpuMzcyMWxyc3lobjdnSUxoTjFIZmVRNTMyY0Y2bUcxU1BlZVBvZUx2TUJsb2FaeFIwaEs3X2sydVZuTWl0TERpdjU3X2JiYWVxcXhjY2dlQ0VieG1ndWZBWnVzbHBNUTRYZGFCckRMSjlDRlZaQjRDLXBsWDF6RHhmSUlmVUxJVUpoWU5Fdlluald6Y05HSkRvUTRPbTRUekkxZXNjaWFBaE4xYVRGVk4taFNBMWU3SUx3WE5CS3E4ZFN0cnBnRFd1WlJOcVNFb2Y0SDhrYm85UzhTRW1Pb2ptWUQwYS1ya1VReU03WTgzQVE?oc=5",
+      "sourceName": "tikhvin.spb.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE51UnhVemRscmlhWm5tSmJyN1hXOVUwT1JhWmhKQ1lMZ2Y3Z19SRXNFR2RrN3Mtd1ZzTFNfYmkwMTBGZDBKYU9ORDdGYw?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-01T23:05:00Z",
-      "likes": 86
-    },
-    {
-      "id": "p_reading_news_2421972592",
-      "title": "Минкульт объяснил, почему в Казахстане продают книги с российской цензурой - Newtimes.kz",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Newtimes.kz.",
-      "emoji": "📖",
-      "sourceName": "Newtimes.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWVJmZHA2SGNoUUZzc0NDNmRDNjVuMldDYzl6UGVQQmRPbS1Db1daVmJmMVQ3OUhrdExrQTBFemd5dFdvQjlaOHpERHRQaUtiaFFubVNvaUk2b244bUpSbk5rNWdKbVljVHYza3I3RlNUVjljRlliaTJPV1BhOHRIeXlqaWREUmhJRnJjRnZ3bzZucm56QXlDQWk3bURQRzd3T2kwZWE2ajY2NHEzOUZlLTdLYlJ2UQ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-01T17:14:00Z",
-      "likes": 47
-    },
-    {
-      "id": "p_reading_news_2182685789",
-      "title": "В ТУРКЕСТАНЕ ЧИТАТЕЛЯМ ПРЕДСТАВИЛИ НОВЫЕ ОБЩЕСТВЕННО ЗНАЧИМЫЕ КНИГИ - GOV.KZ",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: GOV.KZ.",
-      "emoji": "📖",
-      "sourceName": "GOV.KZ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xaEppcEJsNE9lZERkRTRUbndoSnFYMm4wWW9XeWR4UWY3MXRHcUtFU2hoRm9zQTZEY3R0SjNBZXh5MXJiQmVHVjBKV0I0alRlb3pzUTBwZDl0QXNqMnkwR292eEdMa1VOQ3JSVE1ORFJ2ZlZv?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-01T16:11:14Z",
-      "likes": 34
-    },
-    {
-      "id": "p_reading_news_4172980265",
-      "title": "Ренессанс чтения: как издательство Clever поспособствовало росту интереса к книгам - Forbes.ru",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Forbes.ru.",
-      "emoji": "📖",
-      "sourceName": "Forbes.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdjY1eUo4Q0t0NHduSk1aX2xuZ04yWVRVaVJMSnNtSzR2MmcyajNmdV9zMmE0amQyempZVFdWYkxOZ01wVHdIU214dmFib21aWk1DODdqS3JwLTNkWmZ1Y01RUlNMcUVpdGxGeGlicmgzZjZoSk9RT2k0VnBuLWxtTTFoRHhVN1VQcV90NzNxTk9IMVpsaVhIdkJmVW1Yem84S0hZYng5WnliU1JMQUxINVdSbFhTNFlhRmE4UUFFWFZvQkpiSkZVczRVUnJGZHgtRmZJSGM0N3c2cm5lTnA2MC13?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-01T16:03:27Z",
+      "publishedAt": "2026-12-02T08:09:32Z",
       "likes": 87
+    },
+    {
+      "id": "p_reading_news_2201211412",
+      "title": "Библиотека Сбера передала более 100 книг в дар ВДЦ \"Океан\" - PrimaMedia.ru",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: PrimaMedia.ru.",
+      "emoji": "📖",
+      "sourceName": "PrimaMedia.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEWDdjTm5PZWpxaHQ4YVpoT0h2Y2ExV1dPZEtlbGE0N3JXa0IzcnloVHRub0hLX3ZxSEJGb2QtYWpUVEF3TENXYzU2NA?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-02T07:38:00Z",
+      "likes": 27
+    },
+    {
+      "id": "p_reading_news_2038247436",
+      "title": "Читателей становится больше, а книг — меньше: что происходит с библиотеками Казахстана - Otyrar.kz",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Otyrar.kz.",
+      "emoji": "📖",
+      "sourceName": "Otyrar.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR0VEN1FNMXNDcHVfbURjY0Q2empBRnZZaGkzdHBZZjVTM0E3eWV0eDByUkRNaWNjek1KRWJHN3VkUjRhMGo0Wl9DMWluM2NRSDdmemxZdE50Um5qQ1hCcXM4bThOSkx6bDU3dlJia1ByZ3ZIUTBMaDNGbC1yVFU4YW5HcHREX09VaGV2bnNzZFJpd2NZMHk3UEJKRFlLNEhMbWdCU1M1dW4xTVZXQVRpZnlR?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-02T07:30:09Z",
+      "likes": 51
+    },
+    {
+      "id": "p_reading_news_18640429",
+      "title": "Издательство выпустит историю русской литературы в восьми томах - Newsroom24",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Newsroom24.",
+      "emoji": "📖",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjOVk3enFneXpVRkdqZVIyVUlXalVoUWxwS0lSRFpQYXMyZy1zNG5YWDFIQkktWUVYSEs2cW9qdk1UYXFNVWJLRWJUVEFoU2h2dnEydmNNVlVGVTBWNUlHN29n?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-02T06:50:25Z",
+      "likes": 82
     }
   ]
 }

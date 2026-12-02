@@ -1,63 +1,63 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-02T05:44:55.117456Z",
+  "updatedAt": "2026-12-02T10:47:40.164556Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_art_news_973196205",
-      "title": "Выставка к столетию со дня рождения Михаила Воронько откроется в Иркутске 3 декабря - НИА-Байкал",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: НИА-Байкал.",
+      "id": "p_art_news_2225401732",
+      "title": "В Костроме впервые выставили подлинники знаменитого грузинского художника Нико Пиросмани - TOP24 •…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: TOP24 • Кострома.",
       "emoji": "🎨",
-      "sourceName": "НИА-Байкал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE05am5tdkZsamVRdDFoc3k1SFlGNEN2Ny1iNnNoQldFOWMycHdtNTlSVjRteWptUFlEZUdzUG1rSnZHYWJWZm9fMw?oc=5",
+      "sourceName": "TOP24 • Кострома",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSndoaExHdzY0bENjOXRib1hrNjBBMjZyY3Zrdk1BOGNodjJpQTBSdGFaY1RVRGJrTDE4X3NOeWF3OW1hUHJnTFh6cWdDWGNaQ2dpb0ljbmJ6TDRoOHYyUHc2M05EQ2gwZ0VfUVRkTWYyZWg4ZDk3NkttQW1tTDdFaHlGSHluUlNYVEJCVXo3cEs3RE96RzBBZllGVnVwd2c4WEhocjNsVXJ2N012aVZHdmxwU21DQ3I4SWFZZFBpNy1WNndl?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-02T04:52:26Z",
-      "likes": 78
+      "publishedAt": "2026-12-02T10:28:24Z",
+      "likes": 25
     },
     {
-      "id": "p_art_news_510544904",
-      "title": "Международная художественная выставка (Вьетнамско-корейский обмен) скоро состоится. - Vietnam.vn",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Vietnam.vn.",
+      "id": "p_art_news_1433586423",
+      "title": "От абстракции до реализма: в Мраморном дворце научат понимать современное искусство - rosbalt.ru",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: rosbalt.ru.",
       "emoji": "🎨",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYUlZc2p6b0JDNzBlVzdvS3VWQXNiMkNTS0lnN1Q2dDFWRHlPUHJBMC11cms5VFdfaVRDZWZiUE1KYWI0d185bk9WVFQzeVM2ZXVMc0pwdnZNaVpJbzEwcW1YenNjRjhOOF90ZTl0UmRyV05wREI3b09JSFpNbTlPZDlhVExxd0tPUFVyb0YxN0ZQcmJLeU1rZw?oc=5",
+      "sourceName": "rosbalt.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONE1vRklDYUpIRmxhYnBQTGtfSnFsWlRpcUtsNFRKeDZjMkVWUWlzSVIyaUdSR0hUS1pnX1dfQmNJMjZuSWxHdm01YTFOd0ZCTTNxbjJSYTZTTGNtQ2NNTHVwRWFSN0pJaDUwbHdHREw5c3YwaEdtOFU0OWdkVXJoSVpicGk0OVNwMTc0WS1RUnFQdnpEV1paMUZIMUlzenpJZ2JsUEdybzY4N1JOc0owYmtidHJoMzZlM3JCY3pUQXpPVG9Mc3M5UGlaVQ?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-02T03:59:06Z",
-      "likes": 7
+      "publishedAt": "2026-12-02T09:45:00Z",
+      "likes": 72
     },
     {
-      "id": "p_art_news_788189938",
-      "title": "Премия СКАН открыла прием заявок для художников Сибири, Урала и Дальнего Востока - Newslab",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Newslab.",
+      "id": "p_art_news_2224033445",
+      "title": "Музей Ротко начнет зимний сезон шестью выставками. В день открытия вход будет бесплатным - Grani.lv",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Grani.lv.",
       "emoji": "🎨",
-      "sourceName": "Newslab",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBlZ0NwQ3hHQXhSSXg2Y0F5M0t3d0xWTzBqUXppUnhldko4X2g1QjZNQ0J2eXNsd2RybWRBQUVYMUdhbVFWY2fSAVpBVV95cUxPNk9lcjhnVVhrYzBvZGt1VDZpcFZ3QTd4dDA5cUVQTnBOb0hRVXFhNUlWZ1lJQU5yNmJZOHBPVTNKTmlWdElvVzMwLVhhTXJVZE9aVGNnRjNwWFE?oc=5",
+      "sourceName": "Grani.lv",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcjBJRVU2bmktQ1A2ZmhwdWlrNlc2Tjc5Wm5IelduV3lhNkViLWlWNUxoRl9WUnRQZGlhZk9FamxCd2dfeG5kNXJEU21VSXFLUnZrTDJmekZETmZrOTRtYnRvU3pTbTN0dDJLNWdZdTZpN2hpd1NsQkY0VlppM3BuTnE5cmFYMTctemxKMjAtSmoxaFZ2clU2RUlXZ295VWJYVVFmZWJxUEhFX04yMnhjX3A0Z3otNDVmOUd1R2xLTDlnQ1JPS3pDWg?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-02T02:56:00Z",
-      "likes": 52
+      "publishedAt": "2026-12-02T09:29:06Z",
+      "likes": 44
     },
     {
-      "id": "p_art_news_773951303",
-      "title": "В Музее декоративного искусства 10 декабря откроется выставка «Платье как событие» - Москвич Mag",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Москвич Mag.",
+      "id": "p_art_news_2504197090",
+      "title": "Не поцелуй и не спектакль: пять картин с неочевидным сюжетом на выставке ВДНХ «Искусство сцены. Ака…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Официальный сайт ВДНХ.",
       "emoji": "🎨",
-      "sourceName": "Москвич Mag",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdkRpamp4Y2QwTlUzRzZxcDd0WGRhOVhYaWdrN0FVeGFkeEZaWWYzNHllSXo3SWJoVEdYbGJleklLa21fY2FyQnFFRFE5RmlJZlNUT3JMZW51OEJHMVJXblJBc25IQ2JNQlFWRWs1c3JuX1l1WEpfVjZPRGtEWGlYRVFUREpwQXlsc1dRTmRqTGQ3SnM5OGlGNjMxMU5iQUNJRkR2TTVjbGFEYktXMG9yTA?oc=5",
+      "sourceName": "Официальный сайт ВДНХ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBNWFB2bDNCWGhYM0hrQXZ3UVF6OEZQU01EUDJIZkNzYUt4RTJFQ21xdVhZQzVJX0hWa3B4bFB3?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-02T02:54:52Z",
-      "likes": 16
+      "publishedAt": "2026-12-02T08:48:31Z",
+      "likes": 27
     },
     {
-      "id": "p_art_news_3589590434",
-      "title": "Храним подлинные вещи: репортаж из музея Рериха в Новосибирске - Новосибирские новости",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Новосибирские новости.",
+      "id": "p_art_news_2365010032",
+      "title": "Обновленная Мытищинская галерея искусств стала площадкой для разговора о народных промыслах / Новос…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Администрации городского округа Мытищи.",
       "emoji": "🎨",
-      "sourceName": "Новосибирские новости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbnFuRDk2WDFDWVFKYkVmWnJURkRwZjlXY3lqWW1WQXRkcmJZbnZaZ0YyQXJ5LTlTMTB2QnRBWkdnRVg5N1VlRm1Ub1hkampzbGxtRHlEaTFaY2Q5dFdVTmdvZjdoMnlxTm93SUtTSUlaTVBySXNZZzU0VGhqWENONXAwWk9ka3cwOVNQTFFqME92djg?oc=5",
+      "sourceName": "Администрации городского округа Мытищи",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZG0xWkduSGhfcHdYekVPTUg1djYweDUwTWVYbG9fYXV1amt3WTZ5Rmh6MEtRTTBsUzg2cGFHQ3FxamdWRGhKUzhLUjNTNmMzUzFzemI5aDNWcDNleXRfUVhiMzlCSlRXajJwaWpKM3FlcUNJTDRFUy1mUUJGV2U1MlQxbkV3U0JJZUxoaFVDZE03b3diQVpjNmFPN19qWUNvM29jTkVJQkFYd3FITnVxV1FHeGhRbHhkaEtlWVhKOG42aFRTVk5vbjlHYlp3QQ?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-02T01:30:00Z",
-      "likes": 56
+      "publishedAt": "2026-12-02T08:27:15Z",
+      "likes": 84
     }
   ]
 }

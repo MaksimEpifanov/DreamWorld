@@ -1,9 +1,42 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-02T05:44:55.117456Z",
+  "updatedAt": "2026-12-02T10:47:40.164556Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_collecting_news_1168038052",
+      "title": "Лисичанские игрушки отличаются матовым покрытием — коллекционер из ЛНР - Луганский Информационный Ц…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Луганский Информационный Центр.",
+      "emoji": "🧩",
+      "sourceName": "Луганский Информационный Центр",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSEZlX1RaT2RpVDNaRFcwdjlpTm1ESnBRLTZjaHVyR0NuanMwM2FkTk9IUkxlQlMtaWxpaUN2Q2VKeU1RNUZwUUF0WV9nVHprR0k3YTR1eFNveGZNQ3NnVjlCclIxY2k0TEFuSVk3WU10QWtjWHdHNUw3UXMxNVAzQjI0RFZsRi10UFBsc3d2Mko3MmZpcEhxcnNwT013Yi14TlE?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-02T07:10:23Z",
+      "likes": 25
+    },
+    {
+      "id": "p_collecting_news_1060842108",
+      "title": "Стать маньяком играючи: чем напугал алматинцев спектакль “Коллекционер” - Mustafin Magazine",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Mustafin Magazine.",
+      "emoji": "🧩",
+      "sourceName": "Mustafin Magazine",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRXNGUGhJN2NGcG9KSGZkOXdTNmY3TTBOU1RwRENobXJ4OF9adGRuS2hpc1NDbk10by1OU0tVR0d2b21rT05STVNUZmR2OHBuVVduUFpvUHBlVEhscmRFaFRkZXRvX05mdVhIRWplZG5sMklRWE1ReWtpZ3R0YnhMRDIySEdBemlpTGJWQmkwb1UwQVlhcmxPVzZjckhLcWJ5YmltbV96MVo?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-02T06:08:23Z",
+      "likes": 57
+    },
+    {
+      "id": "p_collecting_news_3123326099",
+      "title": "Коллекционеры и инвесторы ищут пути экономической устойчивости объектов культурного наследия - Стро…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Строительство.RU.",
+      "emoji": "🧩",
+      "sourceName": "Строительство.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOODRtNVlDaVBfRDFVOEJNaEpTY0FtSkY5T0dVZ013UzFEcXlrMFUtWTRRYmNVbXV1SGs3bzFwQmVhRG56V1ItTUo3VUNST2xYSkFxUFZiOEthUEI3eW1HU1hOU1B4cWE4SWlPWlliM2dyVkNRbk8wRGR3WEw2NVFPZVFiLXRzR19OU0s5eDhmcVNtemotWWVPUFVEeTRZMmRUV1Y3ZE8zU0tyQjNINGczTDA2THJKMGpsVnVyeXFUdURSb3pxOTlLbmpTNDBsb0xzX1E?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-02T06:01:49Z",
+      "likes": 25
+    },
     {
       "id": "p_collecting_news_4137623788",
       "title": "За ними охотятся коллекционеры: 7 вещей из бабушкиного серванта, которые ошибочно считаются мусором…",
@@ -25,39 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-02T05:00:00Z",
       "likes": 36
-    },
-    {
-      "id": "p_collecting_news_1104356442",
-      "title": "Помыл серебряные 10 копеек 1845 года — и не прогадал: коллекционер показал монету и назвал её стоим…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Peterburg2.ru.",
-      "emoji": "🧩",
-      "sourceName": "Peterburg2.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM0E0eVJOVTZDSUd4TmtkY1pCZWgtVnZIYTI5eFFRb01mbjNkaUJlc1I3NTNaRmVoM0JqaFRLVXVfWEluVHl3TlpRcGRudVpESGFsNmowcGJzai1lNDNnS01vNndjcWdJM1ZuQzRfa3M2bm5XR0lYNU9xSloxSGwyZzZhR0xrRlVUYlBoVWJNamRKdEpldU15N3daUjB1alZ2RThQVC11anhRa0ROdFhLV2lDNy1NVWV6QXlhdmRn0gHDAUFVX3lxTE93Z3Fza2JqTlFWbWktRWRONVRpRTlUQXBOUEhBM1hnbkxWcGliRlZkNGNMQW9Rb2dDVklBcDdJbWtsSlFGLVB4b0FHUEZ5M0YycjlVM3NqZVBMenFJSjVjeWNEM2RBRkdycERSM0FiOVZJNWcwdUFmTXNvb2pMVjZxbi1yMkVveWlhY0Mtc2x5LXJPY1dYNGJZRjdfem41QVBtcFpXSDdyeFk5SFA4U1pUbFpCTW5KMjZXR3hNVWtEQmFhWQ?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-02T04:41:15Z",
-      "likes": 56
-    },
-    {
-      "id": "p_collecting_news_3287590623",
-      "title": "От коллекции предпринимателя до музея Гитлера: уникальную картину XVII века вернули наследникам (ви…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: ФОКУС.",
-      "emoji": "🧩",
-      "sourceName": "ФОКУС",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMmpqeHJNSTZ2NTNUMDVzdzZSM3ZXaTRWby12VVFCZ2RSSk4tMHJyRkRnaHF5bE02WVFZdDVyUUtENzBaZzFEX1hrVURXRk4yWm9jaXQzRjZGamNTcTF6Wk1GaU1CNjN5MFJwRUJHZ1BseDNJbGk1RFFFZXFoNU9FbXdPMFl2d0k5elRzMnNkbmFmZFpsR25FSTYyZ1FqTWdma3RmUzJXVW1vdlFGTUV0NEp1dk9kS09NSVBRQzRuRE5aMUsxR281UUdPcE0zQUXSAdQBQVVfeXFMTmdUa3hnSVpDV3Zoc3Q3ak5uZTBKcmxzZEVQOGVPZEYzN0NGbWxWUERLdGJvUmZTeWtNOEtFSVE3N05Nel9HMzltbUJRSEwtaW03ZHVuUUFOYlY1ODF1bnNhNDItaDVqOGpfalNGVHVia2FzcEwtRDUxNFd0U2RtS0MtSFZEaHVsU1FKNXNEQnhrbGhycFdlUVotU2JZeHFHYjJRWkZOSzhMMERRZUoxWHh0RU55WGp3TElXX3psckFtWDY3ejRNYWxLX0lIUHJzRzNDTEs?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-01T18:39:00Z",
-      "likes": 77
-    },
-    {
-      "id": "p_collecting_news_526173192",
-      "title": "Subnautica 2 получила большое обновление 2.0 с новым регионом и более опасным Левиафаном-коллекцион…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: iXBT.games.",
-      "emoji": "🧩",
-      "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbXV2dUtkbEx2NDFMenVjbmFFZFRHOHk5cVZHc0hVMjlwWGlHc0FmTks0aHluWFlNOG1SeVF1ZWxaMXRsX2R1WVJLOWRSVzNob0FhYVdwR2VES1FSekgxQzNpaHJ2SS1FNFpjSVZ6b1lkQUd6Sm16VXdVNWpWODBlSktpd3NBQi1hcmo0ODN3TGxKUlkyYUZGT2FlTi1fSHZwWEJua1NLMjlNRTdYLWpXR3lDUU9xcVd2SkdrbGFidEpkX0RBdGNnZmtMSzU0NjMzdmZvR3hXZlPSAd4BQVVfeXFMTVJ0UnFrYlRKVDItakk2WTN2WFJvS2pBSXRNTXRQb0tXYU9WN0ZoNmxEU2dxdWo2ckUzdHJTWDBiMkozTjRxR0thM3kyRENJTndLWEhIR2tIdjJpbzM5WTFpajJwYUlJM0RVZXg3M2lWMVZxWWctRUl1X3N4QXJEYTlmVmU4dFlFeGxFcWNCTkltazROcHlEaTU2M1F4dUVCdUdISDJjbzMySHRHMktMVGluUjlCeW5SS0FuYVJsMEZaZlU4RkozeGkySGJ5S1RRNDVqTHIyNzVhRldhZFdn?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-01T18:10:00Z",
-      "likes": 25
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-02T05:44:55.117456Z",
+  "updatedAt": "2026-12-02T10:47:40.164556Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
@@ -36,17 +36,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-01T11:07:11Z",
       "likes": 11
-    },
-    {
-      "id": "p_selfdev_news_3507711180",
-      "title": "Лауреат премии «Женщина года — 2023» Нина Митракова — о своем пути к профессиональному успеху - Нов…",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Новости Нижнего Новгорода сегодня — В городе N.",
-      "emoji": "🚀",
-      "sourceName": "Новости Нижнего Новгорода сегодня — В городе N",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa3RvZlJHTkRRczJKM2pvanF1eXVfNUZsYlgxMEJ5NGMyQXlwMkd3cVl6blpCeVRFOXo5cnJZeHZSbWZjWTRRUlJzOTROeHRvdGJGaFc5NGFQZl9nNHJHUHhOdW1mSFVLS05xdGNVZ0xYcll5NlQ1eXktSEdDWWpPdVVFVGNoVUlOSUNwRHlnT28yZjRFUW5rN1JXS3A4VVBoaVlQS1hwQk9sTEhobThCSW83QkMyX3hqNUt0UnpfRDBxd3dzUFcxRW93?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-01T06:56:00Z",
-      "likes": 61
     },
     {
       "id": "p_selfdev_news_1876664063",

@@ -1,9 +1,31 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-02T05:44:55.117456Z",
+  "updatedAt": "2026-12-02T10:47:40.164556Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_music_news_3628067159",
+      "title": "Terelya: «Ничего не страшно в мире, если об этом можно написать песню» - Большой город",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Большой город.",
+      "emoji": "🎵",
+      "sourceName": "Большой город",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xWF9QNm9iS1FGYlRNRzlDTXlfVXhCN3lYNmF3NGZ6MEtHaXRBNmxUZDYzOTJTODIwVEVIRUJpbTRfSnBQbW5yR1lONWJLRzdaUUNqRktUNUJpaHZI?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-02T09:22:38Z",
+      "likes": 3
+    },
+    {
+      "id": "p_music_news_3849480816",
+      "title": "Стив \"Зетро\" Суза планирует записать альбом - castlerock.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: castlerock.ru.",
+      "emoji": "🎵",
+      "sourceName": "castlerock.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaEJLVUNxSzNQWnZGazU2SEMtOFZrcmtDMVpGblhrWXZIVHVkRGZ0UXV0SklHaXBDc1Q3VFdqN09oWGlnTGJSU2pRNkdCRzgyU1NmemozeHptRm0xUHhveVlFQThIdngwRXVqT3pnbExaN21JUmVGdkljTGFEcDBrU0ZVaGZJR2ZGVm1KX21DblplZw?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-02T07:49:21Z",
+      "likes": 84
+    },
     {
       "id": "p_music_news_3843392040",
       "title": "Группа UB40 анонсировала новый альбом Unstoppable - Hi-Fi.ru",
@@ -36,28 +58,6 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-01T13:45:12Z",
       "likes": 72
-    },
-    {
-      "id": "p_music_news_1244155998",
-      "title": "Ариана Гранде, Макс Барских и Black Sabbath. Главные музыкальные анонсы декабря - РБК-Україна",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: РБК-Україна.",
-      "emoji": "🎵",
-      "sourceName": "РБК-Україна",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeVl2RHlqMkYyRC1nZ2dYMkJxdnhvUzFkVVN1OEhfeGFRbkVSd1o1OUliaTFCUzJsTWdkZ1NOcTJIcHRzdERUd1Q4RU0weWQ0WDZDcjVHd282QkFKQ3ltd0VQUFQxcHkyZ2JMNDlLS3V0YjQ5SDNIVWxOYmFDakhwVXRMOXBac29mbHBCT0k2S3h6eV9HVF9RRXJzTdIBmwFBVV95cUxOeVl2RHlqMkYyRC1nZ2dYMkJxdnhvUzFkVVN1OEhfeGFRbkVSd1o1OUliaTFCUzJsTWdkZ1NOcTJIcHRzdERUd1Q4RU0weWQ0WDZDcjVHd282QkFKQ3ltd0VQUFQxcHkyZ2JMNDlLS3V0YjQ5SDNIVWxOYmFDakhwVXRMOXBac29mbHBCT0k2S3h6eV9HVF9RRXJzTQ?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-01T13:06:56Z",
-      "likes": 50
-    },
-    {
-      "id": "p_music_news_3371881199",
-      "title": "Сургутские музыканты представили новые релизы ноября - UGRA.RU",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: UGRA.RU.",
-      "emoji": "🎵",
-      "sourceName": "UGRA.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR1hheGpYcEFFa3RFX2NBdWlhakpib05NYzdPT1hTeGRncFNWNjlfRktZZFZxNjlXdDBrMDJSSUhnNHpJREQ2a1dTTV9MbHVLYnlFTmRZX055MTg3SmxyYm1vVXFjYzdHVWEtSTFnMUUtejJzZUI5NU14cVZsNHR5MmdkZnBfY09mOUVYaG5BSEhITjJiV1E?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-01T10:07:55Z",
-      "likes": 77
     }
   ]
 }

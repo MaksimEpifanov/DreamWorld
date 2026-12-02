@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-02T05:44:55.117456Z",
+  "updatedAt": "2026-12-02T10:47:40.164556Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_2764591935",
-      "title": "Samsung придумала новую линейку телевизоров с ИИ: Core, Pro и Ultra - iXBT.com",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
+      "id": "p_tech_news_3967090813",
+      "title": "Ученые разработали устройство для бесшумного общения с ИИ - INVOLTA TECHNOLOGIES",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: INVOLTA TECHNOLOGIES.",
       "emoji": "💻",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM183T0FlRFo5Y0gyU2RJM0Ffc2twYldwNXRoWV9lSG9fRUhrV005OF9yR0VsY21jQUFuR1FOejhLY2tISEVCZmlxZ2M1NTFBenF0MzJZckN1bHBuS2ItNTNyUzhmekFqSWQtZVJob2t3ZkI1WVFqMDF2akRZOXlJM0g5dUQtRHdLYjJZYmlUVWxIQ0lYUEt0dnlfdUFveXYta3c2aW9JNNIBpwFBVV95cUxQM183T0FlRFo5Y0gyU2RJM0Ffc2twYldwNXRoWV9lSG9fRUhrV005OF9yR0VsY21jQUFuR1FOejhLY2tISEVCZmlxZ2M1NTFBenF0MzJZckN1bHBuS2ItNTNyUzhmekFqSWQtZVJob2t3ZkI1WVFqMDF2akRZOXlJM0g5dUQtRHdLYjJZYmlUVWxIQ0lYUEt0dnlfdUFveXYta3c2aW9JNA?oc=5",
+      "sourceName": "INVOLTA TECHNOLOGIES",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUDZ2dFY5M3N6M1NXRkM0MWpwcmp4LUc4QWR4cjBQUUVGWHZOTmdHbWtmV01UVXA5bW1uTllRUU55a3RIcFRNYWp0ekozdTg4cUVzUk52TUhLQ1l6V3FaUEMyc0N5OG01VEpUcTNEaG9LYmVBYVRwVXFnZXRGMmdiQUVKb3ZvZEZvZFZpS1Z0dkppblRHNjZDX3hxUTVkS2FxbV9iamZDOA?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-02T05:41:22Z",
-      "likes": 76
+      "publishedAt": "2026-12-02T10:49:00Z",
+      "likes": 39
     },
     {
-      "id": "p_tech_news_3858629933",
-      "title": "Джеймс Бонд обзавидовался бы. Учёные спрятали интерфейс для общения с ИИ прямо во рту - SecurityLab…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: SecurityLab.ru.",
+      "id": "p_tech_news_1142773893",
+      "title": "Технологии искусственного интеллекта расширяют возможности мониторинга и ухода за пациентами на дом…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
       "emoji": "💻",
-      "sourceName": "SecurityLab.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRMFNqNno0NFJ0LTJ6emgzWFpZcGRwSG0tMFhoQUVtT2gydERoYW5zSGZKREhmYnZ6VG9MR1BnZ1F4a2J5VnllRkRSajdOTjJsTVZBUg?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNzlUS05IN0NZRDgxQWNkM1JFOWlYbHVKeGx4YzBfMWxUMG9hN2dQaHFJNk52aVpuR3pFN2l0bTNLb1BjU25oVXlkNzlmbG9JcXJXWnpxQVJkeHJwbWY1dGdpU054T3dHb0o0ZTVzZjJHdkx0Ykw1VTF2U0RwUlZORmw2WHFQd2tiMzRrZER5b1hqY3E1ZGprRFZRcw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-02T05:33:10Z",
-      "likes": 90
+      "publishedAt": "2026-12-02T10:00:29Z",
+      "likes": 59
     },
     {
-      "id": "p_tech_news_3921131632",
-      "title": "От смартфонов до агродронов: как меняется сельское хозяйство - DKNews.kz",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: DKNews.kz.",
+      "id": "p_tech_news_1123654923",
+      "title": "Начиная с декабря, колледж предложит дополнительные программы обучения в области искусственного инт…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
       "emoji": "💻",
-      "sourceName": "DKNews.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVHhkYVFHQ1B0WERDMGRjWTh2ZFBUalA1VWpuNHBnakMwLTVnbVZVSnZVTXp1U0xiaFRYOGlkdU5GZjZhdzZYcWh1XzJBWFBtd2twMjRyVUVlN29kelctekNPam5pNU5QZmNlN3RhVEFKMHpBbUkxOTBlOGdnS2s0cVNaemEyYm9WcmpIZGNYNDdaQQ?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSFJ3YlZkSTRLN1QwMnhfZXlkZHQwWTF6bnpuY3NQS2tSUk9RMm1fdGVwdU9qY043cDU1QldxZWdDT1JBb0RGeXFwdDRwd2pLZlEtSUxjTm5nWlh4TVV6cWdHSFhoVnpmOFQzVDJEaE5UYWJOMlhrMVF4SUgwM0czbVBGUVVqT3B2TUQ2X2xUQXhLSFh2U2lj?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-02T05:15:00Z",
-      "likes": 57
+      "publishedAt": "2026-12-02T09:32:20Z",
+      "likes": 45
     },
     {
-      "id": "p_tech_news_2984599448",
-      "title": "Устройства с ИИ могут заменить смартфоны, сообщают СМИ - Самара онлайн 24",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Самара онлайн 24.",
+      "id": "p_tech_news_3920439486",
+      "title": "В ВКТУ открылась академия робототехники и искусственного интеллекта NEXT Academy - PROFIT.kz",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: PROFIT.kz.",
       "emoji": "💻",
-      "sourceName": "Самара онлайн 24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRGJ5T3ZvQkhiMEJEXzhiQmdRR2xQY01JV1JaU2NPU0FDUlpaLXlzajRmLUF1RTVNZmdoYmFBSk9TTDgtOTNGd0ZkR1V6eEthbzVSa1RBdjN6aVM4WU90ZGpfWm4zR1E1ejJLYUsxbGZGRGNENWdlWGNMU1I4TEl5WHFrN0hNYVRNQS1fcmIwazNXeFNlblR5cVF4eFQ?oc=5",
+      "sourceName": "PROFIT.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUVNGdWQ0MnRZUGxCVHctYXgwZ1FqUW5wb1ZlLXhmNU5wamhwSkxrbHMtclB1TUtoMzhqdEgzTzBkdlpsamtVMVRsZElUckVfRFNCRzFnYVZwc2tkMER6UHBZRUFfRDQxWHhVaDdRN3hGcGE3Z0FjZ1RIb1dMVllVUTc1NU5ldnhEd2tCLWJZMXRSWGZSMmpjRFZVMWhsakN0UHo5UHMzbUh3bFhGT3BvNQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-02T05:03:15Z",
+      "publishedAt": "2026-12-02T09:30:00Z",
       "likes": 10
     },
     {
-      "id": "p_tech_news_577249534",
-      "title": "В ОАЭ предупредили о влиянии ИИ на развитие детей - Russian Emirates Family",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Russian Emirates Family.",
+      "id": "p_tech_news_4067640898",
+      "title": "Сначала смартфоны Pixel, затем другие Android-устройства: Google выпустила обновление с новыми... -…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
       "emoji": "💻",
-      "sourceName": "Russian Emirates Family",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWkQtZTA4MHF3R2Nvb1FzLTZaeFp6bVpvandkTGxKRlFjX2RXX3pYWnhCZHVVUmhjVWZIaFctclhLWU84Rm95aWE5cXZZMkxBRlVsejZLVGE5NjMzYXQ4WnVaYUZpY3VrVkdpdG02OTJvbFp1YzJNTWdZcDM5ODZ6VnBZN1lVMGZwOHY5M2dOeGZSS29fOHo0UFkwZ1kwQ0xYcmc?oc=5",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNM0NLS3B0YWQtc0xpUzdfcHFQdU1wbmhQaE9XeHVGaVVmVE1uelRaUnhvNThVRHBRTFlpRXg5WWFxNjA2SFk4RVBXeUhLdHRQYVlwUHB1LWg0Tzc4bG5Mbmk1ejhiSXZoTjMwOEV5Wks3ajF2NFhRNy0zWjEwenpmUGNRS0owQzRya0tLVm9UNjhNZWRpQjNlZG1odWY1bVpPXzdsMERTOURUU256RHMxZF9TQi1ieHlHdmZaOHhfaHFNdnF3cnhQaVh4aU8tek96QnpMcnNsRFVJWnFBODZMRzlLQzRoaExvZUJ4dmhpTjk3RDhLV2pncWNLdTd3dkFIVjdNcG9yNXpmS01xam9vUm1nLXFVdVHSAZcCQVVfeXFMTTNDS0twdGFkLXNMaVM3X3BxUHVNcG5oUGhPV3h1RmlVZlRNbnpUWlJ4bzU4VURwUUxZaUV4OVlhcTYwNkhZOEVQV3lIS3R0UGFZcFBwdS1oNE83OGxuTG5pNXo4Ykl2aE4zMDhFeVpLN2oxdjRYUTctM1oxMHp6ZlBjUUtKMEM0cmtLS1ZvVDY4TWVkaUIzZWRtaHVmNW1aT183bDBEUzlEVFNuekRzMWRfU0ItYnh5R3ZmWjh4X2hxTXZxd3J4UGlYeGlPLXpPekJ6THJzbERVSVpxQTg2TEc5S0M0aGhMb2VCeHZoaU45N0Q4S1dqZ3FjS3U3d3ZBSFY3TXBvcjV6ZktNcWpvb1JtZy1xVXVR?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-02T04:55:44Z",
-      "likes": 69
+      "publishedAt": "2026-12-02T09:24:58Z",
+      "likes": 39
     }
   ]
 }

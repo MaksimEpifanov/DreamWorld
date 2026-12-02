@@ -1,63 +1,63 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-02T05:44:55.117456Z",
+  "updatedAt": "2026-12-02T10:47:40.164556Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gardening_news_11002405",
+      "id": "p_gardening_news_3321773718",
+      "title": "Не теплица, а конвейер урожая: 5 гибридов не подведут даже в поганое лето - зеленцы прут как на дро…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: KrasnodarMedia.",
+      "emoji": "🌱",
+      "sourceName": "KrasnodarMedia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBnQk1MVWQ4YjBEMmw1MjBzckllclNiOGgyb0xEWEx1aE1SMU5wMVprdnVZWFA1aTZKYi1EWTZRczNidlVPd09jeG5vOUNmZnRM?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T09:29:02Z",
+      "likes": 55
+    },
+    {
+      "id": "p_gardening_news_1094547225",
+      "title": "До 10 кг с куста: умные садоводы закупают уже сейчас — 3 мегаурожайных томата, с которыми все лето…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Vluki.ru.",
+      "emoji": "🌱",
+      "sourceName": "Vluki.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBOZ0ptRjd6WFZPYl9WV2tGdlhWMjVkVHY1TWYwOUJ4Vk1MYnh6RHg4Ul95MkhTdzlOQk1Odnp6cVZQdw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T08:55:48Z",
+      "likes": 38
+    },
+    {
+      "id": "p_gardening_news_1755013331",
+      "title": "Крупнее кулака: 10 сортов кабачков, которые наливаются на глазах при одном условии - обязательно к посадке в 2027 - Про…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Про Город Ярославль.",
+      "emoji": "🌱",
+      "sourceName": "Про Город Ярославль",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1KZF9aTTlNS05yT2RYRlFGOVFQT3ZlU0otbThRZU5TX29XN2l0UzRQYUNJTHAzUHRrcEFFZG1zMk5TTHl3STJUMw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T07:49:28Z",
+      "likes": 79
+    },
+    {
+      "id": "p_gardening_news_2264713972",
+      "title": "На 50% больше огурцов: «Родничок», «Кураж» и «Герман» уступили место сибирской новинке — кусты усып…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Про Город Ухта.",
+      "emoji": "🌱",
+      "sourceName": "Про Город Ухта",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9OWkxYaS0tWjNPNkdpVjhFRkZNMDJVN2pJdkIzR2txVF84VzdNd1dNVnNzNUtodWhfem1HZlJ6MENSZ2JKZ0xrVENn?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T05:13:15Z",
+      "likes": 71
+    },
+    {
+      "id": "p_gardening_news_8828978",
       "title": "В Украину идут страшные морозы: как правильно защитить сад и огород - Novyny.LIVE",
       "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Novyny.LIVE.",
       "emoji": "🌱",
       "sourceName": "Novyny.LIVE",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQazQwamNmVVg1eTdRY1pVWUR2Y1FzM2tRWG5aeGpHZnlRRnBYeU44X3lscGhmWG1LaGhudlVsRm5XVFJrRUsxTEp1Njl6VmpIeU96R0kwVXdjRUlZVnJJeFBkc2ZWQmNmdHF1dFBfLV91dmxPYlNfNXc0bDVQY0RVNW9ybm83NW5WT1czRU9YU0d3ZkRZbGRKMGtCbUVkUi1ELVNKWUJFazRuVk80X0pCSjUwa9IBuAFBVV95cUxNWDNpSGFJT3hkZUNQOVVtRklKaVdydWd4WFQzZGNhRENFTjJCS1dFQk5KME00S0F1Q2QwLTl3andJYnZXSHE5QjFubmhQLVhvaVZMMTJTNEppT0NLVlA4U2x4bTZJR2ZGOEwxWENOLU5yOTk2X1pBOF9HeWNqM1o4SmxhRDNpM3FFeE5vQnVoSFFVY0JaT1pQTGFHNnJuM2hYUlllQ1gwTjM1UjdnMEN0Y0JOU3RKOFFm?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWDNpSGFJT3hkZUNQOVVtRklKaVdydWd4WFQzZGNhRENFTjJCS1dFQk5KME00S0F1Q2QwLTl3andJYnZXSHE5QjFubmhQLVhvaVZMMTJTNEppT0NLVlA4U2x4bTZJR2ZGOEwxWENOLU5yOTk2X1pBOF9HeWNqM1o4SmxhRDNpM3FFeE5vQnVoSFFVY0JaT1pQTGFHNnJuM2hYUlllQ1gwTjM1UjdnMEN0Y0JOU3RKOFFm0gG4AUFVX3lxTE1YM2lIYUlPeGRlQ1A5VW1GSUppV3J1Z3hYVDNkY2FEQ0VOMkJLV0VCTkowTTRLQXVDZDAtOXdqd0lidldIcTlCMW5uaFAtWG9pVkwxMlM0SmlPQ0tWUDhTbHhtNklHZkY4TDFYQ04tTnI5OTZfWkE4X0d5Y2ozWjhKbGFEM2kzcUV4Tm9CdWhIUVVjQlpPWlBMYUc2cm4zaFhSWWVDWDBOMzVSN2cwQ3RjQk5TdEo4UWY?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-02T04:50:32Z",
-      "likes": 18
-    },
-    {
-      "id": "p_gardening_news_1398606291",
-      "title": "Капуста вырастет плотной и крупной: одна простая хитрость при посадке обеспечит рекордный урожай бе…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: ProGorodNN.",
-      "emoji": "🌱",
-      "sourceName": "ProGorodNN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xU1l5Q1pGNlVoY0VWS0dQeEt3M3VLaEhzb040Nk43aVR4eUlnQVNhNXloU2stcFZaWDhKY0YxbV9sWDJNVy1tNQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-01T19:26:43Z",
-      "likes": 43
-    },
-    {
-      "id": "p_gardening_news_2059881920",
-      "title": "Жару переносит, похолоданий не боится, а огурцы без горечи: чем удивляет урожайный гибрид «Хрустящи…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Peterburg2.ru.",
-      "emoji": "🌱",
-      "sourceName": "Peterburg2.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYi1EMDVLWnEyMHhKOEJoLVQ4SnVqTEw1WkE2VjdNOWFwYTRWRHRIRXBHZTBZVVJEYXA4bUxhblF5bjcwbUNYdDFMNk4tVWJOTHpsM0VTVVBGckdWUDdQY1ZxeTk5azYwVkNJWEhJWU1HZmx4emJ0UGRLVm9xTmV3WGI4NGtqRlQwNUhza2dmSE1ET3gzS3lURUVhcGJIZm_SAZ8BQVVfeXFMT2ItRDA1S1pxMjB4SjhCaC1UOEp1akxMNVpBNlY3TTlhcGE0VkR0SEVwR2UwWVVSRGFwOG1MYW5ReW43MG1DWHQxTDZOLVViTkx6bDNFU1VQRnJHVlA3UGNWcXk5OWs2MFZDSVhISVlNR2ZseHpidFBkS1ZvcU5ld1hiODRrakZUMDVIc2tnZkhNRE94M0t5VEVFYXBiSGZv?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-01T14:02:00Z",
-      "likes": 51
-    },
-    {
-      "id": "p_gardening_news_674791417",
-      "title": "Спасите розы от весенних ожогов: всего три простых действия в марте обеспечат пышное цветение всего сада - ProGorodNN",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: ProGorodNN.",
-      "emoji": "🌱",
-      "sourceName": "ProGorodNN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PVHMwQzdDOXBSZXlrNUJBWUJncmNzVEI5cWpBaWNvcmtRelBMUFhLSU5DTUZrOFFSTl9EQ2VkdGRXdWJSQVJIeA?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-01T12:56:41Z",
-      "likes": 43
-    },
-    {
-      "id": "p_gardening_news_875870574",
-      "title": "Размер XXL: эта тыква поразит воображение огородников – 18 кг совершенного вкуса - Городовой",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Городовой.",
-      "emoji": "🌱",
-      "sourceName": "Городовой",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUldfZ0RtaVRnUmd4MnNRZEtUU2hnUzA5NWd2QXF0TWF3aTFVdXVBXzBRSHNLaDlBdVdhRVJWRmUyOWJvQ2JpZGFQd2hzdTRPODlaRjNqSXZ1dTh2UnlPN1JDZXNqaFdZUDZMU21TdFRlQjRxWTc2Y2dWaW5TZ29iZkI1T05XRnFXZzdrUXMyLW8xX1JDOHRDRWhSUUpUSTlsRXZKc0lHYkhjbHp0UEwwdWdwbTBhMkdjN3F2cmxiZjBPb2h5MEU4XzFGTl8?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-01T11:07:00Z",
-      "likes": 50
+      "publishedAt": "2026-12-02T04:43:00Z",
+      "likes": 31
     }
   ]
 }

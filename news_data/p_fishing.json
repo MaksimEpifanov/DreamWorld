@@ -1,9 +1,53 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-02T05:44:55.117456Z",
-  "source": "google-rss+bing-rss",
+  "updatedAt": "2026-12-02T10:47:40.164556Z",
+  "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_fishing_news_1558710858",
+      "title": "Ограничьте вылов рыбы в реке, разрешая ловить рыбу только в праздничные и фестивали, чтобы защитить…",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Vietnam.vn.",
+      "emoji": "🎣",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbW95S2U0dFF2WVVubXh5TmJNWUt0Y0JaRzh0cTVzSzI3NWdnVUZzb1Jfa21UdXZlOGc5WEtSaXVFN0JaVS1wZWR6VTNqY3poZ09LUHNaVkFxUHFCX20xLTl4ZE5jNjNiR3VheV9Dcmd5U3QtRklKcU9NR19jV0VsZW9vWXRRMl8wUmlUbl9JZGctcl91bVhHV2xzeHpjVzBrcUs5R1JwODE4TWVmTkNjUWFn?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T09:32:22Z",
+      "likes": 11
+    },
+    {
+      "id": "p_fishing_news_822580814",
+      "title": "В провинции Анзянг запрещено использование многих видов рыболовных снастей. - Vietnam.vn",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Vietnam.vn.",
+      "emoji": "🎣",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOWduNUhmempFZU9oUDJLeTVIWGZQbHFId19wWHhKbU9HM2daalFXRWZGUEdxUHdveHFnRm13MHN1d1JsQUNkRThDbnJqTXZhT3NoYnFrZmxJS2tvRFQ2LWhnTGUtQ0JrdXdYSkw3bmtQdUV5YnVsbVk1ZHVCUDlrenlGZUI?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T06:55:16Z",
+      "likes": 51
+    },
+    {
+      "id": "p_fishing_news_4158522294",
+      "title": "С 11 декабря рыбаков Хабаровского края ждут новые правила - PROKHAB.RU",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: PROKHAB.RU.",
+      "emoji": "🎣",
+      "sourceName": "PROKHAB.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWEZnSklQM2FfTC1rcEdPYUZiWWZFUlFiR1RzY3YyTUtRNUtfNklISWhKSlEwX3BmN1kyY2t1X2RNdWszWHhTUmVpV2VvaVJVd0U0aXR6VTFrYXRpNkk0X1hJUExEVEZGMmEyckxia3k0OXZxVFJXQWtGMExCRVlFOFJUamQxUQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T06:11:41Z",
+      "likes": 71
+    },
+    {
+      "id": "p_fishing_news_2784311870",
+      "title": "Новые правила рыболовства на Сахалине: что ждет рыбаков? - АСТВ",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: АСТВ.",
+      "emoji": "🎣",
+      "sourceName": "АСТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdHJPTWs1OExfNmZ6Y21ndFVpa3ZmbUF6QVM3ekYtQlBHV2tkclJXRGo5UjdRM29Wdm5OVDduVEVGbW5IMjNScHp4RW1nQ0J0bWpUSk1QZVJNT1VQY1ZYODlKYWJQWjc1aG4xczRFOXhEU1lHb0hobjY0aS1SWXhzaXRZQS1vQ2Z0UGlJS1NLd2xtTU41VWZsZU5qaFo?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T05:52:00Z",
+      "likes": 80
+    },
     {
       "id": "p_fishing_news_249574475",
       "title": "Рыбаки из Находки добились своего: лимиты на вылов красной рыбы в Приморье увеличат - ОТВПрим - ОТВ",
@@ -14,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-01T23:33:00Z",
       "likes": 44
-    },
-    {
-      "id": "p_fishing_news_4030237497",
-      "title": "Минсельхоз утвердил новые ограничения на вылов горбуши и креветки на Сахалине - КП-Сахалин",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: КП-Сахалин.",
-      "emoji": "🎣",
-      "sourceName": "КП-Сахалин",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lWWY1Yk96UHFBZHpqZlN0eG4zT3ZiTWN3RURXU0FrSm00bjhleGNJc0pZZFozZ0xoYUNrMm5oRWVKUGdJcUJhUU5mREpDeERBTUluRHN0bk8zTGswTlJF?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-01T09:28:57Z",
-      "likes": 57
-    },
-    {
-      "id": "p_fishing_news_780034218",
-      "title": "Десять стран согласовали общие правила преследования судов за незаконный вылов рыбы - НИА «Экология",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: НИА «Экология.",
-      "emoji": "🎣",
-      "sourceName": "НИА «Экология",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1mSkM5SVZJSEZiNVFZeVBMTEtJQVVybEZGRUI5OXRTTEhTYWJnUDVQZ3hBWXFyRk85YzY0OFMwSkdiWFQ3RERyZ3hR?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-01T08:04:39Z",
-      "likes": 7
     }
   ]
 }

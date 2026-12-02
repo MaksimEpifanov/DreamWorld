@@ -1,63 +1,63 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-02T05:44:55.117456Z",
+  "updatedAt": "2026-12-02T10:47:40.164556Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_volunteering_news_4114779087",
-      "title": "200 тысяч жителей региона объединило добровольческое движение - Бердск-Онлайн",
-      "summary": "Помощь людям, приютам и природе. Источник: Бердск-Онлайн.",
+      "id": "p_volunteering_news_2135990860",
+      "title": "В Самаре прошла ярмарка волонтёрских идей \"Крылья Добра\" - Волга Ньюс",
+      "summary": "Помощь людям, приютам и природе. Источник: Волга Ньюс.",
       "emoji": "🤝",
-      "sourceName": "Бердск-Онлайн",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWTFVYTF0X1hoTS0wRnpFbVpBYmphTGlQaEROeTZ6YjdMRGs5TldhWGMtVjhSNk1WOTZEbWJsLWNXUVduYUdrTXNCTHRIcTQxbmdJODZudy1VdDhSUXdPempIMGwwYnJNMTl5VTBCaFZiQ1Jabk9XdWpXVVZlUl9xUDMyZk1wUUotUFdTNnBjX2hNa3NSdGE0OTNDY3hrN2UtTmlPSWdIV1pKRXdHdFBieQ?oc=5",
+      "sourceName": "Волга Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JMFdXWnBhYW9rX2l2TjA1aU1VYUVNeGtTaktjTXZzVnBrbUh5UU9ia05CV0czaEFGSmxUNzJZMVJ5cHBIMXZfeTFnUThaNVk?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-01T11:37:31Z",
-      "likes": 68
+      "publishedAt": "2026-12-02T10:33:00Z",
+      "likes": 22
     },
     {
-      "id": "p_volunteering_news_1597591266",
-      "title": "\"Новые люди\" открыли эстафету добрых дел и предложили льготы для волонтеров - prospect.com.ru",
-      "summary": "Помощь людям, приютам и природе. Источник: prospect.com.ru.",
+      "id": "p_volunteering_news_71302948",
+      "title": "В Курске за год волонтеры собрали 343 кубометра мусора в рамках акции «Вода России» - Курские Извес…",
+      "summary": "Помощь людям, приютам и природе. Источник: Курские Известия.",
       "emoji": "🤝",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRmtZNVpoLU1wWUw5ejhIVWo4RjJsTms1NDhxSV80VVdSczVqcmJQYnkwZjFtd3hBeC10ZGlWV2VTWHREQldMSkh5akM5TGkzYlRTT2xJVzFkWnlRWDg5Q0FSc0h1ZXR1dEtuNGl5cUxpNXhScHFQR0llTHZXa041SVo1alZGWWFTQXdOcndZTWpERV8tS2xpc1NLX3I1Y0VJVWFNX0JMY0wwa3owREIyT05xazdrQlU?oc=5",
+      "sourceName": "Курские Известия",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LdHFpUWEwa3dTSGlQYWswajIyV0N6ZWYtUi1Oekx3MUJNVm5HNXkzdU5Ba0NhUEF2MUZCRHBYbjZ3d2tfNUhXY19hRjRac2Fs?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-01T10:52:47Z",
-      "likes": 72
+      "publishedAt": "2026-12-02T09:41:00Z",
+      "likes": 6
     },
     {
-      "id": "p_volunteering_news_2898683681",
-      "title": "В Ждановичах стартовал сезон добрых дел для детей‑сирот и ребят с особенностями здоровья - ОНТ",
-      "summary": "Помощь людям, приютам и природе. Источник: ОНТ.",
+      "id": "p_volunteering_news_1543082465",
+      "title": "Итоговое региональное добровольческое событие года стартовало на Среднем Урале - Информационный пор…",
+      "summary": "Помощь людям, приютам и природе. Источник: Информационный портал Свердловской области.",
       "emoji": "🤝",
-      "sourceName": "ОНТ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNjJCbnozMFhBX09BQ0JXX3E1ZERGLU1lU0FOeF9rRGx0dUlXRTBQaDdHRmtJWXVJUlkzbTRoRWFxakZUelU2NjVPcnMzWkhhZTlvUy16aS1RbHZNZHdQWUJFSHJXc0lhTEpmZWdJUVVFbTlTS3JPRFpIRVNEcHdXbi1oVDhhMEhadnpOTlFLeC1UMWx5SVRYYi14U01wYXdBb1pvR3dTaGphQmFRdVUxcVRzNXJ5X0RidjBRTGJSenMwcUxxam1INTBZT0FQa0dIOFZIWHN3?oc=5",
+      "sourceName": "Информационный портал Свердловской области",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BanVJWXo5alhBNmI0Vmdmc1E1X00xTVY1TDdwd2l1THA5NmhrWWR4NVp5WlBYV21HQWRIaXJOX1NYY1N5dmxZVEpnZmdSRzA?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-01T08:59:17Z",
-      "likes": 50
+      "publishedAt": "2026-12-02T09:28:01Z",
+      "likes": 81
     },
     {
-      "id": "p_volunteering_news_3576025211",
-      "title": "Волонтёры из Гомеля присоединились к республиканскому волонтерскому марафону «ДОБРО.ЖИВОТНЫМ» - КУП…",
-      "summary": "Помощь людям, приютам и природе. Источник: КУП \"Гомельское городское радио\".",
+      "id": "p_volunteering_news_2366066116",
+      "title": "Добрые дела на всю страну: четыре проекта из Подмосковья вышли в финал премии #МЫВМЕСТЕ - Официальн…",
+      "summary": "Помощь людям, приютам и природе. Источник: Официальный сайт Правительства и Губернатора Московской области.",
       "emoji": "🤝",
-      "sourceName": "КУП \"Гомельское городское радио\"",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORUVmaXlhOUxseDI2cGNxS2Vwc0FEU0hHTXI4Zm1XMUswUVVHeE1NdWp3MWs0bmxZdkgtcnhVYlZmeGRfT09yZlU0VlcwaHpOLXA5bjVvZ0ZTSDZVdm9iNUt4dUsxYlZjTzNDdXJvSEZROXhOV2dyQzh6V3h5UE1NR0VaaF9nM0RrWDVWSURqYXZrSG9aVlFPRGo1XzBNVXZDR2VwUTZaR1VqT05BdzREcTFCTVRublYzUXgtSC1HN0hQQnhxRnlz?oc=5",
+      "sourceName": "Официальный сайт Правительства и Губернатора Московской обл…",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZGF5dmQ4QUEtQndhOVUzdEc3WEFZbnRrLVFNcXMzV2c0TWdENllkR2RkYzRWZEV4UXpiOHVqVFhxa2NDY1pEV3lqXzh1aDBmVndUTmU4ZVRqS1kydzJicVVROGYtVnFWb0gxbWRLMFlGeWFzTVdHTTZTcWJUdjNuN3hOLXYwSHRvazV0NF9vNnpsejlDMDliVUlOc1NvbThiWlREd0dwd2pFYkhtdmpHdkVVNTZTdXoybGhJWmxWcHo4X1R3NFd1SV9qMDlBVy03U3pnR3hoWlNydw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-01T08:43:57Z",
-      "likes": 43
+      "publishedAt": "2026-12-02T09:16:00Z",
+      "likes": 9
     },
     {
-      "id": "p_volunteering_news_2051953620",
-      "title": "В преддверии Международного дня добровольцев Абакан подвел итоги года - ИА Хакасия",
-      "summary": "Помощь людям, приютам и природе. Источник: ИА Хакасия.",
+      "id": "p_volunteering_news_2937946366",
+      "title": "Курорт «Мрия» объединил 200 добровольцев Крыма и Севастополя на волонтерском форуме - Новости Крыма…",
+      "summary": "Помощь людям, приютам и природе. Источник: Новости Крыма | КИА.",
       "emoji": "🤝",
-      "sourceName": "ИА Хакасия",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRzVpdWFPeDEwUXJoSU1NRnpKU2FKMWRtM0F1NEVfaEptZl9SakItbktTdTRuU1ZGdXVOZzBGdVVrVFcySUtpM2FVbUdMSXBxNDhROFdTa1FfSHNRUGVEeW85dTFzaHFfWnAwSTF3YnBYMDZmcFhBdTFhaDRjYVNkaEh3eHNFVVBpemdEQlg4dFk0UjhFbGZaa3dVRWhmRmRscWlvcWp4aXJ0MXprcjdSTw?oc=5",
+      "sourceName": "Новости Крыма | КИА",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMFA2cVM2amROYVhHUGxISTR5ZmdpNkdoalFna1R3ZnVMSzBOR20wWnlEYWJLVEJNNjNXN3d3Z1FNNUJKWmpKd1J6X0FlRm1EMjlMRElrZk4tdkJKa1pISE9lLS1RTDRuM2trY2daTGE4WW9IS3lhZS0yWVp4V0FldDJjeVRhMm9OYkJjSjNTYnVLR2d6TXRHcDAtOUN5QzBpSEg0b01QRmQ5bk9TdHc?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-01T08:10:17Z",
-      "likes": 27
+      "publishedAt": "2026-12-02T08:50:33Z",
+      "likes": 89
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-02T05:44:55.117456Z",
+  "updatedAt": "2026-12-02T10:47:40.164556Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_food_news_3445987294",
-      "title": "\"Я это во Владивостоке попробовал\": как \"Приморские муссоны\" делают кухню края узнаваемой - PrimaMe…",
+      "id": "p_food_news_3982325184",
+      "title": "Чаба Бакош поделился рецептом идеальных творожных пирожков к утреннему кофе (ВИДЕО) - Телеканал Дім",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Телеканал Дім.",
+      "emoji": "🍜",
+      "sourceName": "Телеканал Дім",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ3ZBeTN0Zm9ENXdTdVhzajlLV1lTUXZPSEluM25PRU5YcEtMeGk5RE1vdDBRMkZkakxiZXFlVFl0OFBfQy1ra0JjWldudzNrajZxczZVcGh5cGZQb0ZYMTNpSWNXSkw3ZUlFNEhyanUwbHhBdlRGdnpvREFBdFhhNE12NmplckIya183ZlRfaHd6NFAtYXBOelY5X2xocFVzckRNTkhBbHZ0RXk5N2Fr?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-02T09:56:11Z",
+      "likes": 12
+    },
+    {
+      "id": "p_food_news_825083287",
+      "title": "Что приготовить на Новый год 2027: лучшие блюда, чтобы задобрить Красную Огненную Козу - Улус Медиа…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Улус Медиа | Новости Якутии.",
+      "emoji": "🍜",
+      "sourceName": "Улус Медиа | Новости Якутии",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWUFEV1diVG5BQzlnUEdjcGQ5T2w3ZDV1ZkRYQWRtM1o0bV9xX3NRSUZxWUs4M3d0SVZCTU1VRlhQdm5NUy12ck9VZ1EwTlRQZkdYVXp6UG51VUwtbmRVbnRBV25yaEhaZ1VUMWtsa25yYkRxSmRiWnBwZU5IMTNGQWhVRE1IV09mdHRKTGFTYjlQS2lRNFl3SnBreU0xa1VtNk5Ya2hZdm5vQmowakVEdUprZE1VWm5qdzFCbg?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-02T09:30:16Z",
+      "likes": 33
+    },
+    {
+      "id": "p_food_news_2744009950",
+      "title": "Закуски на Новый год: что приготовить с копченой сельдью — читать на Gastronom.ru - Gastronom.ru",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Gastronom.ru.",
+      "emoji": "🍜",
+      "sourceName": "Gastronom.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWXFyTGMxbmxZTFdnMWM0QmJOUEQxX3FDalFUbHdtZDliOGdEbWpPRVhld1pGaWxHaFlRa1lNcDdfTGgwOERraUs4VFM1VjVyYnNzSWtmY1NVYmZUcExFVnJwM1dOTXJLLVdNRmdrN2dhaURmTUZCMnlQR0g3OGVUd3Q5d0F1cE45S2pubVkzNmZodmktc0hyVQ?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-02T08:56:49Z",
+      "likes": 54
+    },
+    {
+      "id": "p_food_news_520783124",
+      "title": "По рецептам семьи Корлеоне: ресторан Tiama отпраздновал двухлетие во Владивостоке - PrimaMedia.ru",
       "summary": "Рецепты, вкусы и уютные ужины. Источник: PrimaMedia.ru.",
       "emoji": "🍜",
       "sourceName": "PrimaMedia.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JbERROTE5TGFKQjNZYnRpNFdvaGZHZ0F4WGRZRDBMTUJXc2hsTTI5Q3JyRHlsVmQydlU3VUZ4XzFXTEZoSWF2Vm9KSQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBwbnI5R21vZm9yRURvZ2N3NkhCUlladWdvOWY5WVRMSHU0Tzg2czljc0tpbjd3Q3JnVUxvSnpkbWJuMmlmX2JIZVZmQQ?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-02T04:57:00Z",
-      "likes": 67
-    },
-    {
-      "id": "p_food_news_1379138898",
-      "title": "Мартин Ян: Ценность вьетнамской кухни заключается в семейных кухнях. - Vietnam.vn",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Vietnam.vn.",
-      "emoji": "🍜",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZHpUWHp2dWRCcmNYME95MlpRSHBDYWFneHNUT3d6Ny0tRnhxUHlzb2o3Z2F4RHRzZTlyLWhkTmI4R3pEM3FHVTRqWmdmMVNnMkdnYUZjZXVBcUxQVExWVkJDb3U3dEJreUZ0RlFYdXRaeTRSbUNjbmVlVXpWR29Peng3SkFZdk5vbnlpbVBBQ2w?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-02T04:37:40Z",
-      "likes": 50
-    },
-    {
-      "id": "p_food_news_466608726",
-      "title": "В России Роскачество напомнило о сроке хранения готовых блюд вне холодильника - Newsroom24",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Newsroom24.",
-      "emoji": "🍜",
-      "sourceName": "Newsroom24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53WjdDckppdkR0U0pmRlFhLUstV1d0YU5DZ0RNSFEwaFZjX1hVbHczSzZUUm0wZ0xycE1NZlg3TkxfS1oyV0ItRXVOc0RDUFJjRnJNOE5jRXZLX2lqZ2ZWY0R0bXdpQ1U?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-02T04:35:47Z",
-      "likes": 43
-    },
-    {
-      "id": "p_food_news_2319820916",
-      "title": "В Провидения готовятся к новому гастрономическому празднику \"Нунивак Фест\" - ИА «Чукотка",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: ИА «Чукотка.",
-      "emoji": "🍜",
-      "sourceName": "ИА «Чукотка",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWDZCNmVGQUdtcjFCUjhQSzRhU2tzSF9JaDhyYnVxZVFUaTNoRGtOWlJadVlUTW5xYmt1VGdpb2pudlJXR2RHbzVqZ3VmOHBIaE5qSTFaSWpLMlpsUjlGRjBVNms0bzAwbWZ5Q3ZBeXZVSENvS3JzWnpXYWFlRkxDSlpGQ1JkUHZ2NFI3X0g5ZmNpcGp5S19HVjNwMHRJQVlZMkc1d3VTdVZHak1sd2w0c1hBUQ?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-02T01:00:53Z",
+      "publishedAt": "2026-12-02T08:00:00Z",
       "likes": 57
     },
     {
-      "id": "p_food_news_2969585939",
-      "title": "Названы три главных блюда новогоднего стола 2027: а что будет на вашем? (Опрос) - PNZ.RU",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: PNZ.RU.",
+      "id": "p_food_news_2049665454",
+      "title": "Готовая еда в опасности: что стоит за инициативой Роспотребнадзора строго регламентировать магазинн…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: У74.",
       "emoji": "🍜",
-      "sourceName": "PNZ.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON1Z3M0RSbkpsQm1WY1ZiTHFOeXR0V0p4eEVlOTlyMTFhTEN0UjJueDE0MHNGQlc0MF8zNmhFVmppRkQ2VnZoOG4xVnUtOEo3SGM2S2pTaUNQUnEwcTRlaEZ2Y1o3dk9DM1p2Y0FZTU9Mc2U0Q2xVZ3lhYndOeVJrdldJZFRVOTNyZzBTdDNrM0F6YUxpVmF4NndYbmFaSk5ZN2c?oc=5",
+      "sourceName": "У74",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSzF1Sm1MYUJ5WDUtT3RBM09IRHJIa1ZSNzBzQzlIMTk4VkYxclpZZEVHWjdlelZsNjRUOWtJZGt3b052ZXlmWmg1U0VqaTQzTGx0ckJrTE5QYnJvUDJtdVY2VnkyTklDcndiMGd3a0tpSE9PeWpTMkF5LUVKV1VWeU5XS1M1YmR3dmY1RXNPQzA0VVQ3alNXbHZaQnVsdFRFZGVJMG0zRTQ3eUNFVHdiTWhMLUdfX3lmT29pblViRUUzVjItTWhkLWQ5VVN1REZnU0c5UHBlZ1FxM0xT0gHcAUFVX3lxTE5LMXVKbUxhQnlYNS1PdEEzT0hEckhrVlI3MHNDOUgxOThWRjFyWllkRUdaN2V6Vmw2NFQ5a0lka3dvTnZleWZaaDVTRWppNDNMbHRyQmtMTlBicm9QMm11VjZWeTJOSUNyd2IwZ3drS2lIT095alMyQXktRUpXVVZ5TldLUzViZHd2ZjVFc09DMDRVVDdqU1dsdlpCdWx0VEVkZUkwbTNFNDd5Q0VUd2JNaEwtR19feWZPb2luVWJFRTNWMi1NaGQtZDlVU3VERmdTRzlQcGVnUXEzTFM?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-01T15:00:00Z",
-      "likes": 59
+      "publishedAt": "2026-12-02T06:56:01Z",
+      "likes": 89
     }
   ]
 }

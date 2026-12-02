@@ -1,9 +1,42 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-02T05:44:55.117456Z",
+  "updatedAt": "2026-12-02T10:47:40.164556Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_nature_news_2367942602",
+      "title": "В Кыргызстане увеличивается численность диких животных - АЗИЯ ТВ",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: АЗИЯ ТВ.",
+      "emoji": "🌲",
+      "sourceName": "АЗИЯ ТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOVhWejlRTndaemFTYVhieTdlMUowSjBWWm9Bd3duN2U3VUdod1RfQklBWWtFSjBtWHdIYmM2TUMzQXNxTlMyOEdOVEFfZkNhbDRibmFOWG9ld1NvckhPXzJSLXU4c1RUYVBmUVc1enhoYmVSU1g0eFRKU1BLbzZBMDNQaWdVeGZXQTFwaXRGbw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T07:07:19Z",
+      "likes": 68
+    },
+    {
+      "id": "p_nature_news_351859112",
+      "title": "Фотоловушки заповедника «Хосровский лес» зафиксировали самцов безоаровых козлов - NEWS.am",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: NEWS.am.",
+      "emoji": "🌲",
+      "sourceName": "NEWS.am",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBrVUlDMzRWd2syMnBxM0pRMjBMYVRITUtaUTlfZEl0VmVGMUtPQVBPNFdYdmUyb2RqcU43ZW82MTVBRHJ2aHc?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T06:52:00Z",
+      "likes": 41
+    },
+    {
+      "id": "p_nature_news_3539088716",
+      "title": "Лисицу сняли в природном резервате «Акжайык» - Central Media 24/7",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Central Media 24/7.",
+      "emoji": "🌲",
+      "sourceName": "Central Media 24/7",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mVk5rNHYyYkFRNXBNRFNlOXh0Sy1mUUgwV3JYdUtmdVlSNnJyOUZDcXh5eVpIMTFRV1VDVW12Slg3b01jRllfWndZVkFkRlFiRWhMQXVsNFJxVTh3QzJ2UElOdnY0YnJZMW43Y2dlelZfNkg4dWxvaWVFVEs?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T06:15:47Z",
+      "likes": 27
+    },
     {
       "id": "p_nature_news_2067716329",
       "title": "В Кыргызстане за шесть лет выросла численность горных козлов, снежных барсов и маралов, - Минприрод…",
@@ -16,17 +49,6 @@
       "likes": 81
     },
     {
-      "id": "p_nature_news_3306431016",
-      "title": "В Кыргызстане увеличивается численность диких животных - K-News",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: K-News.",
-      "emoji": "🌲",
-      "sourceName": "K-News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTU9SWk1zMDRRYWxWV0J5Ymw5U2hIQkNnQ2NzSVZzMUtTTXZTV1hHa3RhRmZOd3hreUtjN1doYXJVT3NNT0I0Y0RMaWpZbGU0VXBhaDVCWUM2Y2d6ZlN4SzlaVWR5V0oxdVFwbEowN29BbEk3MlRPaV9pMmRMTkR1dmZMNzgxWUFUdXVBWXVrTQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T05:02:00Z",
-      "likes": 80
-    },
-    {
       "id": "p_nature_news_2206830459",
       "title": "В заповеднике «Брянский лес» зубров перевели на зимнее питание - Интернет-газета «Брянские новости",
       "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Интернет-газета «Брянские новости.",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-02T04:15:00Z",
       "likes": 81
-    },
-    {
-      "id": "p_nature_news_3273704788",
-      "title": "В Кандалакшском заповеднике появятся звери из бетона и дерева - СеверПост.ru",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: СеверПост.ru.",
-      "emoji": "🌲",
-      "sourceName": "СеверПост.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBudmdnRWlOM3Jhdk9DZlhqMWFKclllV25Fbkd5a1FCRHNzSmI2U3dNdXI3VW9XbWZMdEFjTk5fSVd3emJLYk9fNA?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T00:24:10Z",
-      "likes": 67
-    },
-    {
-      "id": "p_nature_news_758942999",
-      "title": "Аскания-Нова — старейший степной заповедник мира под угрозой из-за оккупации - Inkorr",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Inkorr.",
-      "emoji": "🌲",
-      "sourceName": "Inkorr",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU2NzamRraTEtekg5c0lIMGQ2RE9YVzJseGN6VWtOLVU0U1NPX2oxS25US1MxVGh5SnI3V2FBTDQ5dWcyNno4WGFCYklUMHBNekdYM3J0ZUY0REdHeFdyQWpKdFB5RlZZbVk1dTRWTkxfVDlteGhxUkZVdVFwR3hpbk1wMHV6THZmWDRDcVcwSzQ5UlptbjdyRlVKUWhsUVdHVXF2OXViX012TzVBUnJDY0lRZk5NdDU30gG-AUFVX3lxTFAtZVMtYlc3T1o2YkF1cUVmRk1nVG54YXoteXd6NTl6czl4T0ZZYXp1VU92eVNLb01lS2g5SnUzQUNnQUNxUkIxajJVQlVXb2VXYzEya3IyMzRhM21hb2Z6a1VueHd6X202bkhWMndGbWg0Q3RsZDU0bFJHeVpMUVJ5d1AtT0JwV2pmbDZqbUw1cHdnekdaV1NjWk9UZ1JIQUctYnJyYVpQVWhNanN4alVsX2hTU09Vem5DNFA3ekE?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-01T11:04:28Z",
-      "likes": 91
     }
   ]
 }

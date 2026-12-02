@@ -1,9 +1,42 @@
 {
   "planetId": "p_esoteric",
-  "updatedAt": "2026-12-02T05:44:55.117456Z",
+  "updatedAt": "2026-12-02T10:47:40.164556Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_esoteric_news_1323945287",
+      "title": "Реально лучшие гороскопы до 6 декабря. Скорпионам — харизма, Рыбам — романтика - Meta.ua",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Meta.ua.",
+      "emoji": "🔮",
+      "sourceName": "Meta.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUVU2RkQxREk0aWdOSUJzNUlqNExKdUxmY2J4YmpGajlFdFRqTTYxRVZRY3N5RE9mRE1kbEN2aGdwTzVNRktvSzV4MVRyVXY0cXB0dVgySEplMGpKLUhueFJtME1ReUR1Z3dUSWswd2JGTU9WYi1vSGJpYjRQbVdud2p6SGNoUzRzSjVUVVRLa0NuTUJKM0J5MzNTeUhJQko3Mi1mdTJVNW1DT1Y2R0F6SU1Cdw?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-02T09:32:00Z",
+      "likes": 70
+    },
+    {
+      "id": "p_esoteric_news_2397080884",
+      "title": "Гороскоп Таро на 2 декабря 2026 г. Овнам — гармония, Ракам — радость - Meta.ua",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Meta.ua.",
+      "emoji": "🔮",
+      "sourceName": "Meta.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWWthcUFlRWl0VHkwNkNFUGtRbi1uczZzOVRVRFBfMk9YRWM2SU8wUE42eU1nOUVwLWZ1dzBtcVN6TUpQbm1rTm1QN2sxUDdSek5Rc3hfMk5wdXl4ZVdPMjkxSlZHajlwSXZETEU0U21zMUpSUUFtYlRXWEV1MjdpMDQ1NFdwVDVrUllYckhXajB2ZDRqdGExd3doOU1TOTlENmc?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-02T07:50:00Z",
+      "likes": 39
+    },
+    {
+      "id": "p_esoteric_news_254129879",
+      "title": "Гороскоп на 2 декабря по картам Таро: Ракам - радость, Девам - перспектива - УНИАН",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: УНИАН.",
+      "emoji": "🔮",
+      "sourceName": "УНИАН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQzFGNzF6WjVZVXI2YlFwemFma2dQWWJmMlhWQ2ZLUGNhU0lWbnlZcnZhQUJXYldiSFluQWplRHU5Ym9ZWEY4WWR3X1BncUh6d2hKd0p5elBFaFVPREk5NEo0RnMtQW5ZTnRwcFBhRHlDNXNNaUNVZGpvNndEU0p1cG4wbVJZSVMxU2gtQVJEMmpKV255bVNzZUQ4TWZPOFEtZjdvTGt3SExSd2FIWlZwZGV4QXlnN2JCQ0ZpN9IBwgFBVV95cUxObzI3ZUxMNzM0ZkxwSTZkWnByVjNLMWpuZGthM19XZUZpME9wMzNhYTNUVHJ4X2NUVE1VMnpub2ZxaWtUOWhKMFptUFoyLWRMeDlRMnNEVmdDY3NzeVVpRGMxUE53QmpST3RzX05ubVpGZUUtZHhzSjZJOTlkeGNTUF9nM3ZnZEMzZVJJSXN2VHpWZFN5Q0xvbWpWUDlPSEl3V3p4ak5CNHZBSWpGbkQ1UHE4ZUxDUGY1cXJ2b2dpNC1CZw?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-02T05:20:00Z",
+      "likes": 34
+    },
     {
       "id": "p_esoteric_news_385319561",
       "title": "Гороскоп здоровья на декабрь 2026: кому — следить за давлением и сердцем, а кому — забыть про диеты…",
@@ -25,39 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-01T16:04:24Z",
       "likes": 75
-    },
-    {
-      "id": "p_esoteric_news_254129879",
-      "title": "Гороскоп на 2 декабря по картам Таро: Ракам - радость, Девам - перспектива - УНИАН",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: УНИАН.",
-      "emoji": "🔮",
-      "sourceName": "УНИАН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQzFGNzF6WjVZVXI2YlFwemFma2dQWWJmMlhWQ2ZLUGNhU0lWbnlZcnZhQUJXYldiSFluQWplRHU5Ym9ZWEY4WWR3X1BncUh6d2hKd0p5elBFaFVPREk5NEo0RnMtQW5ZTnRwcFBhRHlDNXNNaUNVZGpvNndEU0p1cG4wbVJZSVMxU2gtQVJEMmpKV255bVNzZUQ4TWZPOFEtZjdvTGt3SExSd2FIWlZwZGV4QXlnN2JCQ0ZpN9IBwgFBVV95cUxObzI3ZUxMNzM0ZkxwSTZkWnByVjNLMWpuZGthM19XZUZpME9wMzNhYTNUVHJ4X2NUVE1VMnpub2ZxaWtUOWhKMFptUFoyLWRMeDlRMnNEVmdDY3NzeVVpRGMxUE53QmpST3RzX05ubVpGZUUtZHhzSjZJOTlkeGNTUF9nM3ZnZEMzZVJJSXN2VHpWZFN5Q0xvbWpWUDlPSEl3V3p4ak5CNHZBSWpGbkQ1UHE4ZUxDUGY1cXJ2b2dpNC1CZw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-01T16:00:00Z",
-      "likes": 34
-    },
-    {
-      "id": "p_esoteric_news_134499921",
-      "title": "Гороскоп на ретро Марс в Деве, Льве: амбиции почти бремя. Скорпионам действовать, Рыбам беречь силы…",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Meta.ua.",
-      "emoji": "🔮",
-      "sourceName": "Meta.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcUpLSFVmYWtHU1dRdE1zNlpKRkh4Z2k0c1V4M0tVOVgySUowS1hmU2xVQ0RKMWZRWW1wTDRnNms2MWhYTTlrOTZrUFhac1BQaGJmeEF3LUhsdG5FZkhiaXFhMjAyZVl2Z1lscDhqVm5qNmhKVk8tWjJ1TXBhbjhRd0dIeG9ja0RpamppU0EzSFc5QkpKQnR1MEpwM0NMTENpd3QtbjI1OURwR3JveThjQXZubF9tbDF4enRwWEtuUXhiUVZTc3NpN0pTYUpRMkFQVGE0bQ?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-01T14:19:00Z",
-      "likes": 18
-    },
-    {
-      "id": "p_esoteric_news_2374345776",
-      "title": "Знак зодиака решает, кто вы в отношениях: опора или звезда. Телец — скала, а Лев — звезда, а другие…",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Meta.ua.",
-      "emoji": "🔮",
-      "sourceName": "Meta.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOa29hVjdzMnUxZnBhbUY0V0tTUTRuZEVwaGhmSFBzN1ZEdUxPbk02WWlFc044YXRIa1BtdTd0MzJBMHBjUWRSQXN4dDIwTkk0OWdHeEdKY09sbUtZUVppcldIeVdJc3VpZEhKWnNfU1VHTktCVGFmSVd1d1J6anNWcmJWNXdhTlAzR1JCT1FGelVDb2l0alRnNy1vUWpUSUNHNHNIR1FwX2pOQmt3MmtuSEFjRmMweDdxdWF3Qm5DNmFsQjJYVUpfakVvekJOR0x0eXc?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-01T12:39:00Z",
-      "likes": 69
     }
   ]
 }
