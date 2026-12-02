@@ -1,20 +1,9 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-01T22:41:54.232256Z",
-  "source": "google-rss",
+  "updatedAt": "2026-12-02T05:44:55.117456Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
-    {
-      "id": "p_selfdev_news_2562647955",
-      "title": "Адам Арутюнов заменяет цели ежедневным планированием - news.lavx.hu",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: news.lavx.hu.",
-      "emoji": "🚀",
-      "sourceName": "news.lavx.hu",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUTdIckoxOHk3SEFaY09sZER0RkJlTnhNaVNORENIbUVoNXAzdjlZUkQ2QS1XRXN5eXlYcVpFbXYzc3lBbXpKT3NyZ3plaGtmQU9aTXBBR0dHWU1EeS01aXBWbnc5aUhjZXVDeVpiRVNZTm1TOVdUNno4RHN1SG9naUFVNWYwLVVuTEpmU3NiOWpMUQ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-01T13:15:31Z",
-      "likes": 19
-    },
     {
       "id": "p_selfdev_news_2021006579",
       "title": "Anthropic поставил на паузу обучение новой модели Claude из-за риска бесконтрольного саморазвития И…",
@@ -58,6 +47,17 @@
       "tag": "Книги",
       "publishedAt": "2026-12-01T06:56:00Z",
       "likes": 61
+    },
+    {
+      "id": "p_selfdev_news_1876664063",
+      "title": "5 признаков того, что ваше саморазвитие стало побегом от реальности",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Psychologies.ru.",
+      "emoji": "🚀",
+      "sourceName": "Psychologies.ru",
+      "sourceUrl": "https://www.psychologies.ru/articles/5-priznakov-togo-chto-vashe-samorazvitie-stalo-pobegom-ot-realnosti/",
+      "tag": "Книги",
+      "publishedAt": "2026-12-01T05:05:00Z",
+      "likes": 69
     }
   ]
 }

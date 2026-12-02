@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-01T22:41:54.232256Z",
+  "updatedAt": "2026-12-02T05:44:55.117456Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_32277910",
-      "title": "Капризов вошёл в топ-3 лучших игроков ноября в НХЛ - https://www.championat.ru/",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
+      "id": "p_sports_news_2239269442",
+      "title": "НХЛ. \"Нью-Джерси\" Владислава Колячонка не испытал проблем с \"Сан-Хосе\" - Прессбол",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Прессбол.",
       "emoji": "⚽",
-      "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNU9hRVljTkhENVVPalI4OEEtaTZVVW5qSE5wa2RfbklKdjBlZnEzLUc2eTB4MHZhQ3VtN0I2V3JNa3I1ZVd1U2ZPejZPTmljSTViT2poNzVIdWVuY2FncEhEMGdRcWZIWVkxVlVwd2pnRXdid1pnMVdydDJodEpvdkN1eUZwNEk5amlIM3luM2JoVXVYbHhSNmRDVGRieGZpdmVOZC1OdVFPZnc?oc=5",
+      "sourceName": "Прессбол",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZVJSN1hQZlZrdUJ3V3JDMjkyU1YzUzBDZEtiUGRWRGhHZC1JcWY3S0xLSFhnWnJyQS1rcFFtck1ia2pINzVXa0lkRk1mUE42RmM4V2NHT1FFUWVVSEduTENKS3k5T0M2R2l3dnlCS1VpQ3VsQldTRGZTR012VHpOZ1Q3SVM4SXBtMmFSZENUQW5NbFVZbFdqeTFndmFyX1VkeUNJdA?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-01T22:36:04Z",
-      "likes": 34
+      "publishedAt": "2026-12-02T05:46:32Z",
+      "likes": 35
     },
     {
-      "id": "p_sports_news_3919964521",
-      "title": "Вашингтон – Ванкувер: смотреть онлайн трансляцию матча НХЛ в прямом эфире 2 декабря 2026 - Metarati…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Metaratings.",
+      "id": "p_sports_news_2585589459",
+      "title": "Кузьменко не забрали с драфта отказов. «Питтсбург» может отправить Андрея в АХЛ - БО Спорт",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: БО Спорт.",
       "emoji": "⚽",
-      "sourceName": "Metaratings",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT1B2NV9qWVFJSmVITTdqNjZVcW0zZFZMS3d3YWRzNlU4TjNUNDl6U2hFUkdxNnRWN3lleGFqLW9kUG5ZeHRVcDFkVGF4RmRUcWlyREU2MWdkLWlDNjg3UkJwRUM0V19DZE9uWk5uVFVKVWhKX1hweWNLeFZibUxIa0RsanVNWU10WjQtc3ZyWEdwSUU4LV9MeS1nTDMwU28tWjVrR2ZvbUFzOE5Ka3JOd2lWNXg2cTFJbW41Wg?oc=5",
+      "sourceName": "БО Спорт",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MNDM2ZnBja0d0R0p4WHRyM3N3N3VkTlN4VXpqNXVsS2xNY2V6M1lVcWVJNlVqVWp1VEZvX3NXNFhKdkNPUy1BaHZteFZQWVZ3SWVST2VnMA?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-01T22:00:00Z",
-      "likes": 56
+      "publishedAt": "2026-12-02T05:43:36Z",
+      "likes": 38
     },
     {
-      "id": "p_sports_news_3116003416",
-      "title": "«Вашингтон» — «Ванкувер»: во сколько начало матча НХЛ - sport-express.net",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
+      "id": "p_sports_news_3486243868",
+      "title": "Овечкин не забил в 20-м матче подряд и продлил безголевую антисерию - БО Спорт",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: БО Спорт.",
       "emoji": "⚽",
-      "sourceName": "sport-express.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSVV0enFtTjBKNFVRckpjWVRXcjc5S05XZlE2a0FBUkEzUDdEMDhpUjhIMHhIWjVjcWUxNVVOV0VuZnBheFlubDllMGw2R1N1THc1NXBtN3NfcEg4MnliZUktaTVTbDZpRUFqZnpiMjJJVVBQUHBRR2hyR3lUclRUWnN3TGRkU2pNU0RkQ2VVQ19ZUkVwVVhWNnZtaF9UdFdfbnpsMVZialJ5dmJzd2k4cVRLekVBUk1xLWs4TzVlbVlXT3I1S1RfS3EzcTFZZmw0c0MwY190aw?oc=5",
+      "sourceName": "БО Спорт",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOTUZqR2Frb0xiTFdqTloyZHA1RGE1dWdvd3FwdzBtSHUtUUVFRUJNazd1Z0VZTkhOcWtzQlhEY21Nb20zVEdadWsxX0VLb3lMRzdkY2tGMA?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-01T22:00:00Z",
-      "likes": 44
+      "publishedAt": "2026-12-02T05:37:30Z",
+      "likes": 87
     },
     {
-      "id": "p_sports_news_2460075812",
-      "title": "Российский хоккеист подрался с форвардом НХЛ. Видео - Sports.kz",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sports.kz.",
+      "id": "p_sports_news_3746197599",
+      "title": "НХЛ. Активность Егора Шаранговича привела \"Калгари\" к победе над \"Детройтом\" (ВИДЕО) - Прессбол",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Прессбол.",
       "emoji": "⚽",
-      "sourceName": "Sports.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQzZ0Vk90d2RHclZxdUtwdElTcmZlZS1jbkpPOWlyUnB0YUFRalczbGJmelhfcnVzUlR3YlczX0hRZ3NMUFdDQjk1YzBTVW9hWEllN3g1cnNSemVrR0VxMHJsYll4NlBva1RsT0hSUjU3TTZ1dXkySThZbE5KcWQwM3h1ams?oc=5",
+      "sourceName": "Прессбол",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS2V4czg4MEo1T2xKQUhmM21ENGl4RGhGYW9xdFZudGdNcjNkR1preVUxV283STZrZjVTQmRKY3VPSS1xVFRHYkxUX0htSURSUmhvSk5HVUJvaElVaXVrOXBqSmU5SFZGaXZEU3RZQlpRQ3dRa0xKYzFWQW5zR2ctUWJocU92STBmT0VGWVFEemdYcTBCWjJmd3lNeDZoMGdhNDVGX2J0R2VUUU9hcTVXZzh3?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-01T21:49:04Z",
-      "likes": 41
+      "publishedAt": "2026-12-02T05:36:34Z",
+      "likes": 46
     },
     {
-      "id": "p_sports_news_2550413521",
-      "title": "Овечкин — о «Вашингтоне» в сезоне-2026/27: «Мы все еще пытаемся найти свою игру» - sport-express.net",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
+      "id": "p_sports_news_1105780157",
+      "title": "В победном матче с голом Алексея Протаса и молчанием Александра Овечкина у \"Вашингтона\" на скамейке…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport5.by.",
       "emoji": "⚽",
-      "sourceName": "sport-express.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdEFsd1N2VWEzRHlPLVNsOGZaVGtjS051WDd4RTZNS0VVQ2kwYnE1MUVSRm81Yk1KUFJ0QWltU1lkaHFsRFc2MzdVTUt1UjJ3S09DQi1uenBBTkhLUnQtdTAwbnFpVUo4N1hqd3Z4NTViNUxBODlEcDVDRGhiVkViY1lHaGJnMGtCTTZac0t6dzI3TzVVS29ZRU1qMTRhN1l0NGkzRC1PWFltdmY2U3QyRGptLXJhMHNpdDBKM3YzOGt6Y3RVVENTVTE3VTdKd0E?oc=5",
+      "sourceName": "Sport5.by",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSW9XY2FnR19qT1B2WnBCeno4RWtCVk5DdHlUTzctVDBXNzRHSjR5SUFWeXZYUFUtSldyUWdPQ3hlcDVpb2I2RlpGemZTVVIwUWt2dEw0YWNRMnVVeldKMzdZUWVlY3pySGZBOUdxQXNVaUJzNUcyeDZRLXNCNDl6N0ZZR1psMDlOdGgtT0JzSUF6Q3pDUWY4UnRSR3RNdzRJOTRJakRtRVF6OEFTRk40cGtINlg2RmxpWlJJb2laMUxMYzBacUxyQmRxbw?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-01T21:30:00Z",
-      "likes": 34
+      "publishedAt": "2026-12-02T05:35:27Z",
+      "likes": 90
     }
   ]
 }

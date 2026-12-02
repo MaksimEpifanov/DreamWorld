@@ -1,9 +1,20 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-01T22:41:54.232256Z",
+  "updatedAt": "2026-12-02T05:44:55.117456Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_fishing_news_249574475",
+      "title": "Рыбаки из Находки добились своего: лимиты на вылов красной рыбы в Приморье увеличат - ОТВПрим - ОТВ",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: ОТВ.",
+      "emoji": "🎣",
+      "sourceName": "ОТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYm5fZGJtTHd2dHZuNVh3dnFnZDBHdnVsdWRFWXY5cUdEODFaUHItaW5NWTg4clNKaDlQVXV3N0dRRDRfMG1mQzdoRmxFOFpxSHgyVlBYWGJlU3E3YTEwX1NPWHlPdDYzQ09CTlZfalNadEdoV3ZUNFR2R1FFdWhxSkhGUXdjWVpLQndCQi1XYUMzV1ZuN2tSeERseVhZWjhKa216Rkh5TWhVaDZjOVhyTFFXTGpDb0RDOEE?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-01T23:33:00Z",
+      "likes": 44
+    },
     {
       "id": "p_fishing_news_4030237497",
       "title": "Минсельхоз утвердил новые ограничения на вылов горбуши и креветки на Сахалине - КП-Сахалин",
@@ -25,28 +36,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-01T08:04:39Z",
       "likes": 7
-    },
-    {
-      "id": "p_fishing_news_3831052065",
-      "title": "Рыбаков Дальнего Востока ждут изменения правил - Fishnews",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Fishnews.",
-      "emoji": "🎣",
-      "sourceName": "Fishnews",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBGMmhGMlExY3ZYZ241cXlmbTZScmVlRVliakhMN3JpYWtwb0NlRHQ5TDBCeWtzSWhHUFNtOHlsSVdSRHBy?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-01T00:24:01Z",
-      "likes": 18
-    },
-    {
-      "id": "p_fishing_news_1754987638",
-      "title": "Лунный календарь рыбака на декабрь 2026: когда рыба будет клевать лучше всего",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: РИА URA.RU.",
-      "emoji": "🎣",
-      "sourceName": "РИА URA.RU",
-      "sourceUrl": "https://ura.news/articles/1053146621",
-      "tag": "Природа",
-      "publishedAt": "2026-11-23T08:55:00Z",
-      "likes": 72
     }
   ]
 }

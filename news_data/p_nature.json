@@ -1,18 +1,51 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-01T22:41:54.232256Z",
+  "updatedAt": "2026-12-02T05:44:55.117456Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_nature_news_3273704788",
-      "title": "В Кандалакшском заповеднике появятся звери из бетона и дерева - severpost",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: severpost.",
+      "id": "p_nature_news_2067716329",
+      "title": "В Кыргызстане за шесть лет выросла численность горных козлов, снежных барсов и маралов, - Минприрод…",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: АКИpress.",
       "emoji": "🌲",
-      "sourceName": "severpost",
+      "sourceName": "АКИpress",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rVWhUV0RaRmtkcV84bFZQLXBscWdybExfaFF1dWYyOTNtWmZvUEFIaG11Wk94QjJJYVB5a0VwZmxNc1RyQmRmMS1KdnRMbEZxZ3g2X1VqbkZlNWNvSWl1MmRfazBLNHk2dWJpRmc3cU8?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T05:06:54Z",
+      "likes": 81
+    },
+    {
+      "id": "p_nature_news_3306431016",
+      "title": "В Кыргызстане увеличивается численность диких животных - K-News",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: K-News.",
+      "emoji": "🌲",
+      "sourceName": "K-News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTU9SWk1zMDRRYWxWV0J5Ymw5U2hIQkNnQ2NzSVZzMUtTTXZTV1hHa3RhRmZOd3hreUtjN1doYXJVT3NNT0I0Y0RMaWpZbGU0VXBhaDVCWUM2Y2d6ZlN4SzlaVWR5V0oxdVFwbEowN29BbEk3MlRPaV9pMmRMTkR1dmZMNzgxWUFUdXVBWXVrTQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T05:02:00Z",
+      "likes": 80
+    },
+    {
+      "id": "p_nature_news_2206830459",
+      "title": "В заповеднике «Брянский лес» зубров перевели на зимнее питание - Интернет-газета «Брянские новости",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Интернет-газета «Брянские новости.",
+      "emoji": "🌲",
+      "sourceName": "Интернет-газета «Брянские новости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV3V3YnBkdTBYUjNtYVR6REpha3BVSjJlNEFZOW9pN08ybEhPdGh3aDE3X1VsV0lWcjVzYUFFMzNBdzVMeW9hVFFZQlpZeWFIcUhDMGhsbzBIcm9rUV9zVlRfY1FpMDRfMmoyaTZVUmUxQ1ljd2x3ZEF2Vnd6d2NTemdUb0R5d3lweE1RZGwzb1FBRjEwUWQ3aFZvVVc1b0lGMDhHM2lR?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T04:15:00Z",
+      "likes": 81
+    },
+    {
+      "id": "p_nature_news_3273704788",
+      "title": "В Кандалакшском заповеднике появятся звери из бетона и дерева - СеверПост.ru",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: СеверПост.ru.",
+      "emoji": "🌲",
+      "sourceName": "СеверПост.ru",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBudmdnRWlOM3Jhdk9DZlhqMWFKclllV25Fbkd5a1FCRHNzSmI2U3dNdXI3VW9XbWZMdEFjTk5fSVd3emJLYk9fNA?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-01T18:37:08Z",
+      "publishedAt": "2026-12-02T00:24:10Z",
       "likes": 67
     },
     {
@@ -25,39 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-01T11:04:28Z",
       "likes": 91
-    },
-    {
-      "id": "p_nature_news_2708648192",
-      "title": "Олени, гигантские птицы и грызуны. 10 животных, которых хотели возрождать в Башкирии - Пруфы",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Пруфы.",
-      "emoji": "🌲",
-      "sourceName": "Пруфы",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOME85dmp6a2h6TzhieHJMLS1JLTUyWVlRbFVURW1DNEYwNDlOSW94UzlYNHZ4SDJ6QkFjVUtlc1UtVVhhZmRBay1kaXl5eU5pVnFtTUFScnpNZDhCUHhVZFR6cEQ0aFRHTVlmc25UOERPNFZTb1dWRnB1aDFIbmlYZG1JQXctYU50M3JGU0FweUEwYVB4azg2dEt0NUYtNGNXckNQMVliVGg1V3l4RzA2TnNXWkdNSDE4aFJtbW5nWUZoZjhQakpCUmpkY9IBywFBVV95cUxOME85dmp6a2h6TzhieHJMLS1JLTUyWVlRbFVURW1DNEYwNDlOSW94UzlYNHZ4SDJ6QkFjVUtlc1UtVVhhZmRBay1kaXl5eU5pVnFtTUFScnpNZDhCUHhVZFR6cEQ0aFRHTVlmc25UOERPNFZTb1dWRnB1aDFIbmlYZG1JQXctYU50M3JGU0FweUEwYVB4azg2dEt0NUYtNGNXckNQMVliVGg1V3l4RzA2TnNXWkdNSDE4aFJtbW5nWUZoZjhQakpCUmpkYw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-01T10:34:01Z",
-      "likes": 65
-    },
-    {
-      "id": "p_nature_news_1685266698",
-      "title": "Зимняя подкормка зубров началась в заповеднике «Брянский лес» - Ведомости",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Ведомости.",
-      "emoji": "🌲",
-      "sourceName": "Ведомости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaGpScG9NQ0NlT2psTjRXZzRYYkxYNHpvWTJVbndkNG1GcDItNVVPbjE1aG16Rll3YkRpQlZGdVdLVTlUbDBiTEsxV2FEMHBPc0JGTXoyNlRJRzJoYlhLcC1odS12UDF5UzQtYW4xSjE1Zzd2cXFQSEhuWW4tVHYyMm5aNzdYamJhMHRtdjZEQUxRM1RUZm5XYV9XalNNTW1V?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-01T09:49:53Z",
-      "likes": 65
-    },
-    {
-      "id": "p_nature_news_141707309",
-      "title": "Почему нельзя кормить диких животных: правила для туристов в Канаде, Японии и США - TravelPress.kz",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: TravelPress.kz.",
-      "emoji": "🌲",
-      "sourceName": "TravelPress.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORm1OTVcyYWZMUnozN0M0amRYTnJpdWRYTW4wbGhmcXJvOTNtbG5zdUk4cVpyQnUzTEt3YzFWdFE5Uk5HQW5GcUxFZ0U2TVcyU1FXYnNmcUo2aDlrOUx1YWg4ektQZFhRMXAxQ0VtNDJLRWdVdHhjcG5XRjBuNU1UMDJ3UW1pMHB3Mzg5NG1LcWVJQXUxcFhqVDJfLW1ZeFowX2tGcNIBqgFBVV95cUxPT3psckpRSXZpbGN2b1FtZHpDcDNlS19mQmtlM0NEeUV2MzByUHRSR1FyWkV0NjhBdTJyWkYzVTlXeVJQcXl1VjRINkdnZi1BaG9WSzNYcFlBdWhHWWFrMWhZWlczN1dWNFJ6cjU1OHY5TXRzZ3h1RUozb3dmX2Q0YzlfaWtlTFBOTF9LblFUeWVvNVNtaTRJRWMwSTBnU2lqNkczdlh2Q2d1dw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-01T03:00:00Z",
-      "likes": 20
     }
   ]
 }

@@ -1,9 +1,20 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-01T22:41:54.232256Z",
+  "updatedAt": "2026-12-02T05:44:55.117456Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_11002405",
+      "title": "В Украину идут страшные морозы: как правильно защитить сад и огород - Novyny.LIVE",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Novyny.LIVE.",
+      "emoji": "🌱",
+      "sourceName": "Novyny.LIVE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQazQwamNmVVg1eTdRY1pVWUR2Y1FzM2tRWG5aeGpHZnlRRnBYeU44X3lscGhmWG1LaGhudlVsRm5XVFJrRUsxTEp1Njl6VmpIeU96R0kwVXdjRUlZVnJJeFBkc2ZWQmNmdHF1dFBfLV91dmxPYlNfNXc0bDVQY0RVNW9ybm83NW5WT1czRU9YU0d3ZkRZbGRKMGtCbUVkUi1ELVNKWUJFazRuVk80X0pCSjUwa9IBuAFBVV95cUxNWDNpSGFJT3hkZUNQOVVtRklKaVdydWd4WFQzZGNhRENFTjJCS1dFQk5KME00S0F1Q2QwLTl3andJYnZXSHE5QjFubmhQLVhvaVZMMTJTNEppT0NLVlA4U2x4bTZJR2ZGOEwxWENOLU5yOTk2X1pBOF9HeWNqM1o4SmxhRDNpM3FFeE5vQnVoSFFVY0JaT1pQTGFHNnJuM2hYUlllQ1gwTjM1UjdnMEN0Y0JOU3RKOFFm?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T04:50:32Z",
+      "likes": 18
+    },
     {
       "id": "p_gardening_news_1398606291",
       "title": "Капуста вырастет плотной и крупной: одна простая хитрость при посадке обеспечит рекордный урожай бе…",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-01T11:07:00Z",
       "likes": 50
-    },
-    {
-      "id": "p_gardening_news_3996250283",
-      "title": "Навоз осенью нельзя вносить под морковь и свеклу: что класть на грядки сейчас, а что отложить до ве…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Politeka.",
-      "emoji": "🌱",
-      "sourceName": "Politeka",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSjJOOVhubjhCZUZVTGRDOTl0UFF6cTBYQk9tSW9meXRGZ2hva0p0SlprSzh4dDBYT24yNmJ1STlnQjlHTm54bFdpT3IyMWJyMGJEX2hKZUtFZFNzOTZiWEpLUzdNMUFtMFYya1V5UjhrZFhwZDV1YmFVLXhhVG01Y0FNcjJ3TGwwSlZzOFk4MGRTTjFxV0IxQUxtNzZPOG9LZjJoc2VSREZKVW9HdEZPdjdLZnlKM3F1Q1NTRUJDdDh6MHBjbHZLX3NiR2FlWEpVNzc4ZXlCbFl6WnF40gHcAUFVX3lxTFBKMk45WG5uOEJlRlVMZEM5OXRQUXpxMFhCT21Jb2Z5dEZnaG9rSnRKWmtLOHh0MFhPbjI2YnVJOWdCOUdObnhsV2lPcjIxYnIwYkRfaEplS0VkU3M5NmJYSktTN00xQW0wVjJrVXlSOGtkWHBkNXViYVUteGFUbTVjQU1yMndMbDBKVnM4WTgwZFNOMXFXQjFBTG03Nk84b0tmMmhzZVJERkpVb0d0Rk92N0tmeUozcXVDU1NFQkN0OHowcGNsdktfc2JHYWVYSlU3NzhleUJsWXpacXg?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-01T10:30:00Z",
-      "likes": 84
     }
   ]
 }

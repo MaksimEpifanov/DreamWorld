@@ -1,9 +1,53 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-01T22:41:54.232256Z",
+  "updatedAt": "2026-12-02T05:44:55.117456Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_3445987294",
+      "title": "\"Я это во Владивостоке попробовал\": как \"Приморские муссоны\" делают кухню края узнаваемой - PrimaMe…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: PrimaMedia.ru.",
+      "emoji": "🍜",
+      "sourceName": "PrimaMedia.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JbERROTE5TGFKQjNZYnRpNFdvaGZHZ0F4WGRZRDBMTUJXc2hsTTI5Q3JyRHlsVmQydlU3VUZ4XzFXTEZoSWF2Vm9KSQ?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-02T04:57:00Z",
+      "likes": 67
+    },
+    {
+      "id": "p_food_news_1379138898",
+      "title": "Мартин Ян: Ценность вьетнамской кухни заключается в семейных кухнях. - Vietnam.vn",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Vietnam.vn.",
+      "emoji": "🍜",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZHpUWHp2dWRCcmNYME95MlpRSHBDYWFneHNUT3d6Ny0tRnhxUHlzb2o3Z2F4RHRzZTlyLWhkTmI4R3pEM3FHVTRqWmdmMVNnMkdnYUZjZXVBcUxQVExWVkJDb3U3dEJreUZ0RlFYdXRaeTRSbUNjbmVlVXpWR29Peng3SkFZdk5vbnlpbVBBQ2w?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-02T04:37:40Z",
+      "likes": 50
+    },
+    {
+      "id": "p_food_news_466608726",
+      "title": "В России Роскачество напомнило о сроке хранения готовых блюд вне холодильника - Newsroom24",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Newsroom24.",
+      "emoji": "🍜",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53WjdDckppdkR0U0pmRlFhLUstV1d0YU5DZ0RNSFEwaFZjX1hVbHczSzZUUm0wZ0xycE1NZlg3TkxfS1oyV0ItRXVOc0RDUFJjRnJNOE5jRXZLX2lqZ2ZWY0R0bXdpQ1U?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-02T04:35:47Z",
+      "likes": 43
+    },
+    {
+      "id": "p_food_news_2319820916",
+      "title": "В Провидения готовятся к новому гастрономическому празднику \"Нунивак Фест\" - ИА «Чукотка",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: ИА «Чукотка.",
+      "emoji": "🍜",
+      "sourceName": "ИА «Чукотка",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWDZCNmVGQUdtcjFCUjhQSzRhU2tzSF9JaDhyYnVxZVFUaTNoRGtOWlJadVlUTW5xYmt1VGdpb2pudlJXR2RHbzVqZ3VmOHBIaE5qSTFaSWpLMlpsUjlGRjBVNms0bzAwbWZ5Q3ZBeXZVSENvS3JzWnpXYWFlRkxDSlpGQ1JkUHZ2NFI3X0g5ZmNpcGp5S19HVjNwMHRJQVlZMkc1d3VTdVZHak1sd2w0c1hBUQ?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-02T01:00:53Z",
+      "likes": 57
+    },
     {
       "id": "p_food_news_2969585939",
       "title": "Названы три главных блюда новогоднего стола 2027: а что будет на вашем? (Опрос) - PNZ.RU",
@@ -14,50 +58,6 @@
       "tag": "Кулинария",
       "publishedAt": "2026-12-01T15:00:00Z",
       "likes": 59
-    },
-    {
-      "id": "p_food_news_3125009925",
-      "title": "Разнообразим стол: пять полезных и вкусных блюд для Рождественского поста - novostivolgograda.ru",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: novostivolgograda.ru.",
-      "emoji": "🍜",
-      "sourceName": "novostivolgograda.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeDZGZ3FyWGFhdFlKaWRkemtlMEhibjZGMmt3ZGxQVndOT0pPN2ZnNXlyMDQ1eVAyRjRwMEd1NUZRYmVvSUJ2UVlVRnBGczVKYlpvRmtYazVKdEljNnRqMjhFcmp0UmRGdmNvVXc2YWhLMDRST0Z5MTZ2Z1l2dnZUbHV4Zi1PejRhN25VTmE0ekcwYzRoMFVyMllvcmdCTm5ZY2JfV1FnZmstWFZySGdpRXdpSHBtYmloMERSUVBIOWR2QlhwQ2Zz?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-01T14:46:24Z",
-      "likes": 29
-    },
-    {
-      "id": "p_food_news_890975603",
-      "title": "Вирусные макароны с сыром: блогерша поделилась рецептом, который стал хитом в сети - ФОКУС",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: ФОКУС.",
-      "emoji": "🍜",
-      "sourceName": "ФОКУС",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcVdsUlFqUUVMc0V0ZExuclRXbUVibzJVeXVzMS1sRnIwMlVJTUFVZTBqZ2c5THVvcDluNUZwZXB4ekx5RVdYcjB1d2d4b2QwaXktUXBGX2JkZjg1QTRPN1RPTVVUejdqam05NzZPYnpDVllVNFd1RVY4OFlYUDBzbkJqLVpBVVHSAYwBQVVfeXFMTVRORUNEVHUtU1hXazc3ZjhtZmZRbm1NU3hFTG9WYjF1d3dNbEZFbmJZWi16MlVOYWotMEZwS3FvWWdVdlZzTGJmMjVrUG1nQzFfZWczZU1jZ3BwWkRfdFRRdjhyVEVoS19QVXJDTEhUSTQxaHpHeXpUZHFDeHhBVzNkY3JfSEtDTlAzaTM?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-01T14:17:50Z",
-      "likes": 69
-    },
-    {
-      "id": "p_food_news_994440867",
-      "title": "Лапша Куанг, наряду с тремя другими фирменными блюдами Дананга, вошла в список 100 лучших блюд Вьет…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Vietnam.vn.",
-      "emoji": "🍜",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZmdUaFUzZ1kyYk16NzZjYWhUdmljX2VtMFVQalNIQVcta251ZnFuc09JUzZWVDRhcy1xZTBWRnJRMk5CRDVxNmdTdHpaQVpTTmRSR2t1WHJyRFZpZXdpcEUwM2Q2aWJjeWNzc3FjcndBRlhnZzNoeGVxRGxiT1BCX3ZMTTZfUzJqUWJfTkFvc1NNcUlzcXNCTmVnNlU?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-01T14:16:27Z",
-      "likes": 77
-    },
-    {
-      "id": "p_food_news_2351108759",
-      "title": "В Гродно открылось новое паназиатское кафе. Что в меню и сколько стоят блюда - Hrodna.life - новост…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Hrodna.life - новости Гродно | Ваш источник городских историй.",
-      "emoji": "🍜",
-      "sourceName": "Hrodna.life - новости Гродно | Ваш источник городских истор…",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10anNleGlBaGtpM2dRQ29tZFhYRnZQbWJRbkF0dmhMaVRlckw3bzJtcTJ1akdoMHpxVS1RRVp1TEtFT1lvOHIzWUpSN09Wc29jYkFUOVk1bkpjUXdSelE?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-01T12:33:14Z",
-      "likes": 42
     }
   ]
 }

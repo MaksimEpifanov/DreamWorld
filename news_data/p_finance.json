@@ -1,9 +1,31 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-01T22:41:54.232256Z",
+  "updatedAt": "2026-12-02T05:44:55.117456Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_3410761630",
+      "title": "На форуме ВТБ обсудили рост экономики и инвестиции - Дальневосточное обозрение -",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Дальневосточное обозрение -.",
+      "emoji": "💰",
+      "sourceName": "Дальневосточное обозрение -",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdkpiS3ZkTG90YmJ0UWpCNHg4dkxCbmtqUDZzcmVzb3ZEQkRjcUx0TllVRjVIblRrbnRJamwwR0dEdVRkVTVDMUJ5a1BqU3R4b1dTci1TSEdPXzBiU2ZYQVdMLWZNb1ZUQVlQMEcwOC04eHJRTVJrcS1PZk4wTGNUQlZfeUJTUXFUOHRTbVQtc3psWFJUeUpKV1FTdFppZDNNT1Y4aEg3OGYyZjVwblVKWlM3MEJPUVVITHVPdVBrT0RoRWc?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-02T05:33:31Z",
+      "likes": 30
+    },
+    {
+      "id": "p_finance_news_3311536358",
+      "title": "Состояние экономики, инвестиции и цифровые активы: О чем говорил Путин на форуме «Россия зовет!» -…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: adi19.ru.",
+      "emoji": "💰",
+      "sourceName": "adi19.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZkU2TDd5TWJmdnV2WFFRNmxMdExvcmRzcm1zRlA2aTI3azlkTmZidXVkdThicVRmTmxreGNfWWJzNk9rNGIwWll1T0ZtWC1PRnFmVHo5YnJRMHJvZlJBdUd1RW1YT1BCU2xRSG1ydV95RTFZOHNXdEdXWEZkenhRX3p2NDFsZ3FTRXg1eHhHRzNMei1JRTgyMmFCa3kycW82RjF4MXloZVVPMVdIN3FZR3g2U1dUNGx1aEVjNw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-02T00:32:21Z",
+      "likes": 21
+    },
     {
       "id": "p_finance_news_893861828",
       "title": "Экономисты и чиновники оценили потенциал роста экономики России без наращивания инвестиций - ПЛН",
@@ -27,37 +49,15 @@
       "likes": 55
     },
     {
-      "id": "p_finance_news_922769279",
-      "title": "Экономисты и чиновники оценили резервы роста российской экономики без увеличения инвестиций - ОрелГ…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: ОрелГрад.",
+      "id": "p_finance_news_2181211617",
+      "title": "Экономисты и чиновники оценили резервы роста экономики без увеличения инвестиций - НИА «Нижний Новг…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: НИА «Нижний Новгород.",
       "emoji": "💰",
-      "sourceName": "ОрелГрад",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMEF3eHcxTnp1VjRkQXFEQzg2NnFhd28tb2NLRHhNbExRTHYtTjA2RzQ1eVlWRWtWM3RvS1BRZnI4amtpcUFxN29oMjhSM2c0LWdLQ0lGWDA1S0ZqVGNXYkNVU0szT3ZtVGVVNTZQSlNHa2JuOXpqcXVMcmxYUHJ3YWFPZjhxZFdydE52bDg3UFVKWThLdW91VUd6ejJNNC1ndW45ajJWdFlaejZJX29WVndhMnBzUUdYWkY5aWhVSjF6YWYycUNGbXpnbw?oc=5",
+      "sourceName": "НИА «Нижний Новгород",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAta1VweHRLdUxBY01aRTVIbHdqaENCS3FsS1ZmZlBrbHllQXJSbFcwZzZvWnZockt3UmREWWZabnFsUk51YWc?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-01T14:54:00Z",
-      "likes": 3
-    },
-    {
-      "id": "p_finance_news_2255369514",
-      "title": "Фондовый рынок, криптовалюты и новый инвестцикл: заявления Путина на форуме \"Россия зовёт!\" - dp.ru",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: dp.ru.",
-      "emoji": "💰",
-      "sourceName": "dp.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BRXF6c0w5MDBGbVd2dzduWWNUMkdVQm42S1ZrNEp1d2YyYnBELUlZVFgwaElUeUNNazRZUVZEeExOVVFRNWV1MzB0QlNNZHlIcUE0OGtjOHBmRGtZYkVIeFNhZ3RrcnY2c3VsStIBd0FVX3lxTE53aldCN1VCT3JCOUpzOXZqRG1kbXVUcFl0elI1VDFWZzFackdxVjFDdm9GbUUyVjVRS3RlbmtLUVNQNXQwRkJycmZYSVRVb2lkc2ZJLTJNT3dxZ2ZPNk5YMHRjWTFzbUxQdWdRdW1LU2dWMnMyWENr?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-01T14:48:13Z",
-      "likes": 38
-    },
-    {
-      "id": "p_finance_news_3387967768",
-      "title": "Силуанов: инвесторы недооценили федеральный бюджет, который снижает дефицит - Frank Media",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Frank Media.",
-      "emoji": "💰",
-      "sourceName": "Frank Media",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9VNXdvVDNYNjlVbjdSSWJoYlNrdFRGUEJXTUdPaDUtUGJDSUNXRlM0Ui1Xc25vSlRUWEFvSW1lRDh5Zw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-01T12:45:29Z",
-      "likes": 56
+      "publishedAt": "2026-12-01T14:56:00Z",
+      "likes": 89
     }
   ]
 }

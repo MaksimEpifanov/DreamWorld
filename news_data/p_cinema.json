@@ -1,9 +1,31 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-01T22:41:54.232256Z",
+  "updatedAt": "2026-12-02T05:44:55.117456Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cinema_news_1717128314",
+      "title": "Сериал «ФГУП ЛУЧ» выйдет в декабре - prospect.com.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: prospect.com.ru.",
+      "emoji": "🎬",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMVJaOGRWMWZKQnp5cWtmRnlULUYzMTVtaURBRUJnLWQxX3VVN21EODUyWEJGUGNqMW56NFR1ek5CRW1Wam1QV3FpenpxSHhPWXZPck5PVllkckRPQkROeVlQOEpzaGtBLUw4TnlCMVFUTThhcHBZOFRfcHAwZXEzNQ?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-02T01:56:03Z",
+      "likes": 23
+    },
+    {
+      "id": "p_cinema_news_1092610120",
+      "title": "HBO объявил расписание выхода сериала \"Гарри Поттер и философский камень\" - KinoNews.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: KinoNews.ru.",
+      "emoji": "🎬",
+      "sourceName": "KinoNews.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HX2hyZ1NvWTF3dUlOa3FwRU8yWTJSbXF6Z2xVS1NTOE9OYUUwTHFTSEJMS09VM0FqZ2xDaGdVd1hnRVhiUzR2ZnFFdFBOTGRCYnfSAVJBVV95cUxPR19ocmdTb1kxd3VJTmtxcEVPMlkyUm1xemdsVUtTUzhPTmFFMExxU0hCTEtPVTNBamdsQ2hnVXdYZ0VYYlM0dmZxRXRQTkxkQmJ3?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-01T21:16:45Z",
+      "likes": 72
+    },
     {
       "id": "p_cinema_news_1669555025",
       "title": "Гарри Поттер возвращается: когда ждать премьеры нового сериала - BES.media",
@@ -27,37 +49,15 @@
       "likes": 56
     },
     {
-      "id": "p_cinema_news_1743055440",
-      "title": "HBO раскрыла дату премьеры сериала о Гарри Поттере: стриминговое событие десятилетия - MY.UA",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: MY.UA.",
+      "id": "p_cinema_news_657057906",
+      "title": "Телеканал назвал график выхода серий сериала о Гарри Поттере - Newsroom24",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Newsroom24.",
       "emoji": "🎬",
-      "sourceName": "MY.UA",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOE5pbG1hTWh3MktRTVp3alFuWmRJX1RPRXJZd2dFSEJhaE4tMENSVWtSN0JaV3I3LUF5TUZlT0o3Z1JEc3kzYk53N1g2Qzl3WlpOQUhadkZvUGZ0U1N2d01ycG1lZ1FxcHBxZjZkVlY4UFd4S2Z5WUE5WkRvemlIYVVaSXl3X1IxTmpZbGgyeFVYeEY1WEZ3clo2a2Q0YkdLdWUzdWREMm5La0J6dVZQSWE3R29fZHMzU0wtTHd1c9IBxAFBVV95cUxPRlpRcTNBVEZ2ZmphOUY2dkc1Y1F3N0FnelR4Wk1wbzk0dEFURHdHWGhGZU1kaFREWG1ZbVJqMXpGd0ZRbWxjb2JhZWtVV3FsTWl5QVRiRUFLRmpaeV85VlFmdXFhcUdlWVhGbXRvYTR2c0FpR3diNU5oaTNaeEZyUUxRZndYdUljc3VpOS1BSXhfeTZCVGhlaklpUEo1bnZMa2M4eTJLbV9iZjJOZDFPd0F2QWMyT0FheE9iYWNBbVgzZWZN?oc=5",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CODN2bUJYdDdickVqbXRKU3lNMEVUSGtmSmxTYk16X05PSnkxYUpXMEVQdXg4aFFxLTdJRkxhNUFORlZzbU13NGI2a3pPamdFUjNIWlZuejhsZ1p2MTIxRHdB?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-01T18:37:54Z",
-      "likes": 90
-    },
-    {
-      "id": "p_cinema_news_2517899501",
-      "title": "HBO раскрыл график выхода сериала \"Гарри Поттер\": когда и где смотреть в Украине - РБК-Україна",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: РБК-Україна.",
-      "emoji": "🎬",
-      "sourceName": "РБК-Україна",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa2s5dFcxRzJWMzFtSzEtaTgtVGhzWTFyYm9mRnFyaDRfSmd6LTRad256eHFkR1Bqdnc2ZDBkNDl0QU1xUXQ5c1BLZ1ljNFlUZU9tMzNqNFlhNkZQdy1GY2dGSHM5UWp6ZWl1S3FEcXNpbUFFbUViU00ybUNvcDdOSG1pYVZFc0YtS3FnTjJWbzFFWDlBTzhybU130gGfAUFVX3lxTE0xa1d2LU9GUHk3STN1cm00YlpfVHg5SFkyU0NWVS11ZHZLS3o5RzZRN2pWaWZFVHBJUWRBV2sxUjR0S0F4dkVOREtIY253UDlBSl9lOE43Ynp2eDk5dktsSzZ5cFA1aEtnTTgxWmZYTlJ1Ui1vRnp0OUFRc1ZuRlRLYXllcXhMYnF5LUx3QldTNWpxQ1BqOHdIWUh6czVDaw?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-01T18:22:40Z",
-      "likes": 64
-    },
-    {
-      "id": "p_cinema_news_2310335096",
-      "title": "Второй сезон сериала \"Киностудия\" получил дату премьеры - KinoNews.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: KinoNews.ru.",
-      "emoji": "🎬",
-      "sourceName": "KinoNews.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXdHlVU3ljT0VVYzdyRWFUYmN5VlJ1Uk92cmJuOW1oVUNFQXIyRG5iUDZUdFUxekNFSjAtWUd3SWxCbGtTSnVzZUVSLWFTcDhNV1HSAVJBVV95cUxQV3R5VVN5Y09FVWM3ckVhVGJjeVZSdVJPdnJibjltaFVDRUFyMkRuYlA2VHRVMXpDRUowLVlHd0lsQmxrU0p1c2VFUi1hU3A4TVdR?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-01T16:56:43Z",
-      "likes": 28
+      "publishedAt": "2026-12-01T19:22:26Z",
+      "likes": 19
     }
   ]
 }

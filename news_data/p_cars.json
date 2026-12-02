@@ -1,20 +1,9 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-01T22:41:54.232256Z",
+  "updatedAt": "2026-12-02T05:44:55.117456Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
-    {
-      "id": "p_cars_news_3551880969",
-      "title": "Hyundai анонсировала новый ралли-кар i20 N Rally2 Evo - Autosport.com.ru",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Autosport.com.ru.",
-      "emoji": "🚗",
-      "sourceName": "Autosport.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTHFFMXhVc2JxZTNpQW1jNFVxRlZaUVZUY0FyQzJXWll3VHdoNlFueFNmbXAtOUpNalZ6V1dXVUg2TVdQRGc1NjZ5OFZzVHVlbVVhbjU3RHdJSjl0dC1lWXBxMTFEamJSVEhUVmUxUXdJXzNVQWticUhCQnBCdUpUQmNUc3I2QVE3blBlLWhRVENubjItcXc?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-01T13:17:18Z",
-      "likes": 28
-    },
     {
       "id": "p_cars_news_50585377",
       "title": "Handelsblatt: поставки Mercedes-Benz VLE задерживаются из-за проблем с качеством - Тарантас Ньюс",
@@ -49,15 +38,26 @@
       "likes": 32
     },
     {
-      "id": "p_cars_news_2267787596",
+      "id": "p_cars_news_2914781611",
       "title": "Как Rockstar переосмыслили автомобильную культуру в GTA 6 и превзошли любую игру про гонки - PlayGr…",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: PlayGround.ru.",
       "emoji": "🚗",
       "sourceName": "PlayGround.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYUZPanRzYjhTY0wtQXlpWGlMWmh6X3lzNVhlUjlGa2xEY3dETjd4SG1jOFh6akViUmF1b2ZDZHVKQWlVREhkVEstUkpnWUpHS21KamFuaWhDQzZEWm9HeHhWbXZlZE5DTm9MWllBalVtS0wxUnBrSDc5bXdIYkVMZlVLMDhJNFZ5dGVYN0kyTnFZYkJkdVFscjlZSWF3UWtHUlljNVZIcWVHaGV2REs1YUZnMWFQWTFIRWtkTlZiUGFRUXQ5RUdGOW9hTERTYzFMT3RsMXM4Zw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYnRNWU1sbEdyNkhFbnBPRjJTY0UzSi10TjkyN0Y0NjRqVGs4LXJ3NFFWT3NVcy1NNGRLZUJwS3F1azNOa2FmNE5xOWVVeWJIWXVMYlVPQjl6UXZXQ0E3S2ViaEdCa2VNSlRqMmlPdWU2bl9TTGx1YzlFZUFYNk8tM1ZGVi14V1RVdVh5cmZtanJud25SRmZOTXFtWEsyR2lBVkpQaVRHYm9JWGZWMFhYT1F5aGlhc1NhLXliUFBuVFFveG4yNnFwVi1DVVNfb3BrQXB6aTd5M1ZyWkVq?oc=5",
       "tag": "Технологии",
       "publishedAt": "2026-12-01T09:30:02Z",
-      "likes": 47
+      "likes": 30
+    },
+    {
+      "id": "p_cars_news_2141113749",
+      "title": "РСА назвал регионы с максимальной частотой страховых случаев по ОСАГО - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "emoji": "🚗",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWnk5OFNfeklrZXRpZkdqMERmYUhrSHdUSXdsLVh3RDJIM0s4R0RTb0NsdlRQQlI1SUlYN0QxY2RmaTY3UV9qODFFUVJVSURCRHZNajJLSTJtbENmMmktQ3lzWmFTRkR1NHcxTjFfZTZtendVVDVPazlNaFdjeFIyWW9XNG12bDJPMFlJLVNFSFBKbjBoS0JmMldiMnByVTNWWnNweEdWaXpJZ9IBrgFBVV95cUxQeXpvTTY3bWI2cWhVV3pkbEFoS3JLSmZBN0VhanljLUkyQURGdG5vMU5EMVZRUXR6OGUtZU5rYlgzZTQxWk9PdVQ0akRTeXRiRm1QSE01NTEwbjNYWXVFQnBldURHN010UUJTMl93aFNSV2Z5eXkzcm9nc3RUbW9IRWQyZ0w5SzRTUWZDWjF0a2N0cm12NXF5UWk4eHpoX0tuQm5JQmJMd3V6TG8xU1E?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-01T08:53:06Z",
+      "likes": 37
     }
   ]
 }

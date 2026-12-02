@@ -1,9 +1,31 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-01T22:41:54.232256Z",
+  "updatedAt": "2026-12-02T05:44:55.117456Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_reading_news_703730427",
+      "title": "Абай на португальском: казахская литература покоряет новые горизонты - DKNews.kz",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: DKNews.kz.",
+      "emoji": "📖",
+      "sourceName": "DKNews.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPczc3T1o0Vy1zbHhzNDByVkptaUo2SHFaeHViUTlQNTZSeGw4b1RfblllQkY3SC01d1RKYldoR3d1bzFxcXZRcFhqYkJOalR5R2dDN3FRX3VteUVyRy02Nk05LXdsMGk1aUV1TlF6VEtYLUJraGVBS2VpRkRCUEJGNzJZU3J6U0hUNkdKTFpJV2dWZw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-02T02:14:00Z",
+      "likes": 44
+    },
+    {
+      "id": "p_reading_news_1280780220",
+      "title": "Взял книгу в Москве — читаю в Благовещенске: амурчане получат бесплатный доступ к уникальным фондам…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Амурская правда.",
+      "emoji": "📖",
+      "sourceName": "Амурская правда",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPbl9kQjUwRlZsWkJubjRSdFpuMzcyMWxyc3lobjdnSUxoTjFIZmVRNTMyY0Y2bUcxU1BlZVBvZUx2TUJsb2FaeFIwaEs3X2sydVZuTWl0TERpdjU3X2JiYWVxcXhjY2dlQ0VieG1ndWZBWnVzbHBNUTRYZGFCckRMSjlDRlZaQjRDLXBsWDF6RHhmSUlmVUxJVUpoWU5Fdlluald6Y05HSkRvUTRPbTRUekkxZXNjaWFBaE4xYVRGVk4taFNBMWU3SUx3WE5CS3E4ZFN0cnBnRFd1WlJOcVNFb2Y0SDhrYm85UzhTRW1Pb2ptWUQwYS1ya1VReU03WTgzQVE?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-01T23:05:00Z",
+      "likes": 86
+    },
     {
       "id": "p_reading_news_2421972592",
       "title": "Минкульт объяснил, почему в Казахстане продают книги с российской цензурой - Newtimes.kz",
@@ -36,28 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-01T16:03:27Z",
       "likes": 87
-    },
-    {
-      "id": "p_reading_news_1004825772",
-      "title": "В Польше издают книги по истории Литвы, Беларуси и Украины - polskieradio.pl",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: polskieradio.pl.",
-      "emoji": "📖",
-      "sourceName": "polskieradio.pl",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxPZE96TUJGNWRZM0FXblR1LU1mZF9oRTV5WlpZdk1YaTYzOVE0emhjWndLY2s3UFhlaWFnNVd4Y09acXN3Z2ktRW92QTlXYjJac0ItT0dDUmNoQ2phOFViUjkwUmo5QmQ0RzZjeE9mSDdmYllNeXg0elJwd21rM0lxUWY5d0tCQVR2ZC1SOW56WmJjeWZYSU5vUk9hRVRCeHNoSWRYay05YlY0VVJySWVzRVBGdmVoLUtHRHdScXRnYm9BUmdRdlFoV0U0UzY5OVh0ZVhacEdHbjlIei1Fbl9yY0hjcWVXSnptZERHSFhyVkhHZzV6ZVFnUkYxRFZkZVphNHpBRFh2Y0xGWlNNdHI4SzBBanNYWGhxZUdzNGlBUHNTeWgzb1BFOWdsLU5RdVIybHNJRnpxUWVqWTcyZm1PUGJkV0dZUmhIa003V09rR2w5bnBrSUpRTThpbU1ZTkZKUkpMNjdpWkRFUEtzNGppRWNJVGVNRXhmV0ZvY1FOVlhVV0dxRk9sTldGVUVNcFF3dXFLcklrV2F1VExoVXRhNEtQUHNrQUVmS0EzY1BmYUJJLVRJak1LXzJLNXhQclpPLUgzaTRkeDBzWFJfLWg4UE9vU1JzZVUwdDQyMFA1dXlOSWpwbDdqdHJodXBkdlE?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-01T15:53:00Z",
-      "likes": 36
-    },
-    {
-      "id": "p_reading_news_1176773497",
-      "title": "Книги с видом на Кремль. Как в Доме Пашкова прошла первая книжная ярмарка - Год Литературы",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Год Литературы.",
-      "emoji": "📖",
-      "sourceName": "Год Литературы",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb3BXMjk4UXd5MHA4UkVWVE9FV3B6ZVhnNnBTU2sxdU1fVjlta0xCN00zOGhyQm12M0JtOE0wVU14RFJZMWpTZ25vRVZvMDZXd1VDMWV4V3FidnBtXzU5Z0hCZ1hSRUZ0UHdlMUttV0ZaMEpHaXMzTHlRZF9NbjNPeFBiRXZ4WnF4Q3A1ck1tMC10ZnQyVU43NzgyRXBmQW53Ry1UbVZpTnZYSGhramhxR09TYkdsV1h3U1NsZEdnQQ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-01T13:52:10Z",
-      "likes": 26
     }
   ]
 }

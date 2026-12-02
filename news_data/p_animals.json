@@ -1,63 +1,63 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-01T22:41:54.232256Z",
+  "updatedAt": "2026-12-02T05:44:55.117456Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_animals_news_1346088440",
-      "title": "Более 2,5 тыс. животных из городских приютов Москвы обрели дом с начала года - Агентство городских…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Агентство городских новостей «Москва».",
+      "id": "p_animals_news_313492144",
+      "title": "20 кошек и собак улетели из Хабаровска за границу в ноябре - Новости Хабаровска",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Новости Хабаровска.",
       "emoji": "🐾",
-      "sourceName": "Агентство городских новостей «Москва»",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KbHI2WTVNdjFldFZJcVkzMkh4UDFtMnd4aEd5QmVadHlIUm5mQTAxRm5xcVFnNDZLTlMxR3FNRk9QbEJ3LTZiMXdQY0FxUnRIUTlFdw?oc=5",
+      "sourceName": "Новости Хабаровска",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ydEsxYzZCRlI0a1RvQnJOTGFGeGlVRm9mYzd3a1NNV3NaaDFIbUM3NkQzV0dfTkNzS0c5MHFMV21sN1U3NFN4WXhjN2FXZVcyamVtMXBjMHBueHdy?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-01T21:45:31Z",
-      "likes": 44
+      "publishedAt": "2026-12-02T04:56:02Z",
+      "likes": 21
     },
     {
-      "id": "p_animals_news_398270240",
-      "title": "Без ночных ветклиник и мест в приютах: как Кривой Рог заботится о животных - Первый Криворожский",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Первый Криворожский.",
+      "id": "p_animals_news_3109228148",
+      "title": "«Росводоканал Барнаул» запускает предновогоднюю акцию в поддержку приютов для животных - Алтапресс…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Алтапресс — новости Барнаула и Алтайского края.",
       "emoji": "🐾",
-      "sourceName": "Первый Криворожский",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84WnR3WXJnRlNiNEUtM3pmNFZ0UmU3aGxxckM1Mk5ZdDNPZXR6Ry10Yk9FQm1zRW5FaFZpS1F0YWxNU0RhaEZ3QlBDTndFXzJkNExYY1prTFTSAVhBVV95cUxPOFp0d1lyZ0ZTYjRFLTN6ZjRWdFJlN2hscXJDNTJOWXQzT2V0ekctdGJPRUJtc0VuRWhWaUtRdGFsTVNEYWhGd0JQQ053RV8yZDRMWGNaa0xU?oc=5",
+      "sourceName": "Алтапресс — новости Барнаула и Алтайского края",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSlB2cnY2N2lFS0o5MmZoMlF0enhWRUFaZlY2Ukc3ZWVORzZCY2pfdktmQ3NpVE5LNHFKVUxQUUhhZHdITGVuOEFpQ2ZncTFoeW1Hd2hBSmNBclJuczFvZ3p3ZXlPdElJVkFDMGZldzU5N25XVWJkaWd3eTR2aTJOc1c0VUZ2SGZrQTcxQUgxeGNzdGRDajk4V2JkOEN4N1E2X2pWWUhnajhIRnBXS19ILTB6UG5WUjJZSUphSnY4VGpNLW44?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-01T20:02:00Z",
-      "likes": 11
+      "publishedAt": "2026-12-02T03:12:00Z",
+      "likes": 25
     },
     {
-      "id": "p_animals_news_1186291837",
-      "title": "Брянские спасатели спасли добермана Лорда из семиметрового колодца - Брянская Губерния",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Брянская Губерния.",
+      "id": "p_animals_news_311107698",
+      "title": "Отлов безнадзорных собак усиливают в Ширинском районе - adi19.ru",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: adi19.ru.",
       "emoji": "🐾",
-      "sourceName": "Брянская Губерния",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE43eTZpUDhDb1lZX2RpTzlKbExfbFMyU1poalU1czJZLTFDeUtHcGNkLTc0QjVtV1MxSndSemRYZUJRVmhOWDM3ckI4blljSlE?oc=5",
+      "sourceName": "adi19.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX2s3eHZkVkRiR3Q5dkxTWjd4UFNfRlh2aS1hLXNTaHhUSVEwdEFTaFN1eUhiTnhyMTdseDZlSEtTbHFyUjZjVDF1VTFrTTk0TEI5Mi1yY1NhSWRmWEN0eTZxeWw4ZVdlUllfT0FXY1gydWVrQWZ0RTNxbDlOYTlwUm8yYlRBOS16ZEE?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-01T19:00:20Z",
-      "likes": 8
+      "publishedAt": "2026-12-02T02:52:49Z",
+      "likes": 31
     },
     {
-      "id": "p_animals_news_454259323",
-      "title": "«Черная дыра с лапками»: Бранте жестко высказалась о проблемах приюта Ķepu-ķepā - Press.lv",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Press.lv.",
+      "id": "p_animals_news_2124260172",
+      "title": "Книжная \"гаражка\" в помощь животным пройдет в Томске 5 и 6 декабря - РИА Томск",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: РИА Томск.",
       "emoji": "🐾",
-      "sourceName": "Press.lv",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNczF0NmVZVGlYYUdoa0M2MkhNWmZVdmRkQ0hoTlRBWFVLNURjVFFZMkh1VGxFcW5ZZW5wakJuWFRqTVVaSXBTdGd0LV9lR3JwZXF0QWpkblFRVER6TWZBSGlJcHlocmhtUS02LXhqZC04UGN1VzlkclgxMFFiUGt3NjlfRHl4Nm9TOFJtMjUzOTBFWEpGX1FvRW5IQWRfUEhkd2VF?oc=5",
+      "sourceName": "РИА Томск",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObVJRbHhjX09wYjdneEZTX0hyRUQydVZ5N1dsYS00U01Jb1ZMYk1kLTVDNkJrREthX0hwLWFBbkJOYmxlaGk5NjlnMlpqd0xmOVMtTldSaGxFR29ERjdYQWVIZ2ZOeG5WN282U0hUS0l0by03a290QU9WWjFpRWhWVnVDQ2pmREd4WkxDcHlEOGZwWGhQTVZ4eXltZ19uTHVqREJXYVFxUXdQUTVIOUxtUQ?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-01T18:13:05Z",
-      "likes": 73
+      "publishedAt": "2026-12-02T02:43:00Z",
+      "likes": 24
     },
     {
-      "id": "p_animals_news_1372987362",
-      "title": "В сгоревшем доме в Шахтах погибли 15 собак и три кошки вместе с хозяйкой - Privet-Rostov.ru",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Privet-Rostov.ru.",
+      "id": "p_animals_news_2788873482",
+      "title": "\"Росводоканал Барнаул\" приглашает помочь приютам для животных - Amic.ru",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Amic.ru.",
       "emoji": "🐾",
-      "sourceName": "Privet-Rostov.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaTRDQ3oydFFLTWlHTVhxLUdIbEJhb2VMOUc3bllBU3YyODNVWUdjM1BMeWo4emFKcUZaWFRxRHAwcTY3X1JqTzF5WVhRZ0JjNUdlbDM1bFZ6YXVldHp1cHdyZzB3MmRzcHh1MlFxOU1SQzBWSUF5ZnotTmFoRDFuaEc1M2Rnd3JDR3pOOUhONUNIMklLejRzMVdFb0ZaQTA0bjhVVDI3Nm85UFJpbDZKX1QxX2JSem55MEwxUG1xbw?oc=5",
+      "sourceName": "Amic.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbmtiQjlaYXRBS1JhaHE4a2p1QzBraERuQmd3N1h5bXl6T1pFeWdhR1hBM1VGUHJpV1VfSTRabFAxdU9hZTBNSUlyQ0NIcTVOZUdDeUhjRmtjUlNVOFJ1NVo4ei15UEhzOWNIRDFqQzh0TG9XSDVNb1ozaThsOVdOX3NpS0wzVXpBNEhEYmVJMUVuU3g0V1lDTzZjS0ljTUtrX3g4aHhBeFNWTzdaeFQyTXpjNNIBS0FVX3lxTE1DeWZ5MXdFcDR1dkdwUXRTSmZiTjVlaFc4Tk1wMzJ5RUdxRWhHNmtmeTlkYWpuMk5tN3hVWFhUZ1o3WHpsbTBvUDFhbw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-01T16:10:25Z",
-      "likes": 44
+      "publishedAt": "2026-12-02T01:45:00Z",
+      "likes": 10
     }
   ]
 }
