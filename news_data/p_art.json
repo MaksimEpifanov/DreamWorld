@@ -1,63 +1,63 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-02T13:57:38.577917Z",
+  "updatedAt": "2026-12-02T16:05:41.564770Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_art_news_886027890",
+      "id": "p_art_news_2914334387",
+      "title": "Главные выставки этой зимы в Петербурге: Кандинский, Рембрандт, Модильяни и совриск в скелете кита…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Собака.ru — Журнал о людях в Петербурге.",
+      "emoji": "🎨",
+      "sourceName": "Собака.ru — Журнал о людях в Петербурге",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qNDJEdThnQVBpSHpLQkJybmJjbE4xYUY2dGR5Q3pTOE5SUGFDQUNRVS0wSVlZSjRzdjlKalVaMFduSVJXU3hCWVlxUVpDbENHZWEyUHQ4aw?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-02T15:24:39Z",
+      "likes": 52
+    },
+    {
+      "id": "p_art_news_773951303",
+      "title": "В Музее декоративного искусства 10 декабря откроется выставка «Платье как событие» - Москвич Mag",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Москвич Mag.",
+      "emoji": "🎨",
+      "sourceName": "Москвич Mag",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdkRpamp4Y2QwTlUzRzZxcDd0WGRhOVhYaWdrN0FVeGFkeEZaWWYzNHllSXo3SWJoVEdYbGJleklLa21fY2FyQnFFRFE5RmlJZlNUT3JMZW51OEJHMVJXblJBc25IQ2JNQlFWRWs1c3JuX1l1WEpfVjZPRGtEWGlYRVFUREpwQXlsc1dRTmRqTGQ3SnM5OGlGNjMxMU5iQUNJRkR2TTVjbGFEYktXMG9yTA?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-02T15:14:22Z",
+      "likes": 16
+    },
+    {
+      "id": "p_art_news_3214544023",
+      "title": "Не поцелуй и не спектакль: пять картин с неочевидным сюжетом на выставке ВДНХ «Искусство сцены. Ака…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Официальный сайт ВДНХ.",
+      "emoji": "🎨",
+      "sourceName": "Официальный сайт ВДНХ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE83TE96dkx4TlB5dGw1bTZkN25XczZTTl9OOWhqeEx3ZEY4SjNxVlVueU9NZjcyUnBQMmdEakVYYw?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-02T14:48:33Z",
+      "likes": 71
+    },
+    {
+      "id": "p_art_news_3640319972",
+      "title": "Заключительный этап Всероссийского проекта «Музейные маршруты России» пройдёт в Мурманской области…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Арктик-ТВ.",
+      "emoji": "🎨",
+      "sourceName": "Арктик-ТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPczVBWWs2X2RLMWJMVmU5dTlzaVBaVzdhUnBOeFQzb2NIdjEyRzVnbld6ZU1wT1lsZ2hERmFfVDRrWTduVVBiWmotZmpNcE1EN0VNVkpURmk2NkU3ZGo1TEdDeUt2RG56YmV3eEtHSE9WSGVCVWk0aGpYWXVMTmNkR0wwX05pcElqVHkwR18zeW1Jd0FFUTVMaWtIMlRzanl6Z1lTckZ0empidWFXOUxtT29jYVo0czZmcEFQXy1Xa1Utb2FveXQ0S21uNUQ5WnlMNXVXR3pRWFZGUXpzOVdkTWtObUd1VVV3SXd1TlZGMnJWc1luQUY3ZTlZWmM?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-02T14:01:14Z",
+      "likes": 84
+    },
+    {
+      "id": "p_art_news_1052452183",
       "title": "Новая эстетика соавторства: художник и ИИ - Сноб",
       "summary": "Краски, свет, вдохновение и новые работы. Источник: Сноб.",
       "emoji": "🎨",
       "sourceName": "Сноб",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oVzdqRjVGQ2RDcFlzX0tHYVdTUU40TG9MM2V0WEVIaEFjNmQ2NlVUU00wMmUxVnZ2VXIxNGRyaDdjX2VnZWpWSmNnekkyU01wZ1ZPS0tKRdIBSkFVX3lxTE5SeTBMaWE1VFc1dTBoMmFmRWF5Qmt4Tk5jY3FJeXhsUVZtNmFrdHhXUVc5U0JaMUxsRlIxQTRfZTd0Zi04RHFZU1Rn?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5SeTBMaWE1VFc1dTBoMmFmRWF5Qmt4Tk5jY3FJeXhsUVZtNmFrdHhXUVc5U0JaMUxsRlIxQTRfZTd0Zi04RHFZU1Rn0gFKQVVfeXFMTlJ5MExpYTVUVzV1MGgyYWZFYXlCa3hOTmNjcUl5eGxRVm02YWt0eFdRVzlTQloxTGxGUjFBNF9lN3RmLThEcVlTVGc?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-02T13:15:46Z",
-      "likes": 64
-    },
-    {
-      "id": "p_art_news_1395972638",
-      "title": "Выставка «Замри и радуйся!» - Улпресса - все новости Ульяновска",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Улпресса - все новости Ульяновска.",
-      "emoji": "🎨",
-      "sourceName": "Улпресса - все новости Ульяновска",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yZXE5SXIyVzQxd3JfQ19LeGxEVjZUN2cxdzZ6Y1Y2MGFUSTZ0cEN2Uk41RDBfemdHN0R4bjV5OXFaYVVvZFVpWWc3TGwzY1ZjQUZKYWV4cnRhTllkTFFMUm1sMWhYdlkyMTNKcjdTOHk?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-02T13:10:32Z",
-      "likes": 91
-    },
-    {
-      "id": "p_art_news_65252007",
-      "title": "Петербургский художник написал Норильск землёй Норильска - Заполярная правда",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Заполярная правда.",
-      "emoji": "🎨",
-      "sourceName": "Заполярная правда",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZDE0d0pXaUF6d2FIdDJ5U0dqZjNkc1NWLU03d1pobnBNMG00OG0yN2xZT0FnWnF6ZkR6QmNUWVY3UHBRRXVNeXlZZFMzXzhKU2V1RVJJYkZWOU5MZUgxd2dTNEJkWWtrakV5bUZmRnBzRFhCV1h2Y1dKT3lEdHB3cEo2UWlfMjZIejllMncyUHZEX1V1a2c?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-02T13:02:00Z",
-      "likes": 68
-    },
-    {
-      "id": "p_art_news_403805340",
-      "title": "В Музее-квартире Александра Блока открылась выставка работ художников начала XX века - Санкт-Петерб…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Санкт-Петербургские ведомости.",
-      "emoji": "🎨",
-      "sourceName": "Санкт-Петербургские ведомости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOanlRTUtvQ3NxeHhPOGVlaDlEZzlKV01DdFk0bmR6blNFNmJ5MzFrZ1V3SGZhbkVwUTFWbks4aUZmQWx5RTBXb3hBZmFkbUxFYmotcFdmb0hjdlV6eGpaaHltcjdQWV9SNmhaNGhDdUEyQUJidV9rTTgwTjc0Q2tETTJjZlExejg5RkMzcWF2ZmVjdFUwOVdDQVVBVzlQVFhndE9aVHlwVEpxNm12dGRXTnV6YlRydEh4MVhTTV8zMWlfdw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-02T12:26:54Z",
-      "likes": 29
-    },
-    {
-      "id": "p_art_news_751254056",
-      "title": "«Райский сад» в Альметьевске: выставка, объединившая историю и современное искусство - Реальное вре…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Реальное время.",
-      "emoji": "🎨",
-      "sourceName": "Реальное время",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTXkyOUFqeS1vVjJuelB1QURsRk1uQkJxWlV6dndCaEpuYXJjWmtsNWc2LWxYeXdGa0RQUFUxZ215VFFzX2NfMXUyNVljbnk4YU9HZDNIYV9WejZOMXhWWTA4dGhJRzAzeGFMUFdTOVllMkttaGhNMjBXTnU2MDlLeUFZVmVGbE1MLVBmQ2c3VUxoV21POHV4Mlh2Qm9kcC1mWHBNLXRQNlRkLXY0?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-02T12:20:00Z",
-      "likes": 6
+      "publishedAt": "2026-12-02T13:15:47Z",
+      "likes": 44
     }
   ]
 }

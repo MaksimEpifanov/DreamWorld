@@ -1,9 +1,20 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-02T13:57:38.577917Z",
+  "updatedAt": "2026-12-02T16:05:41.564770Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_reading_news_3203819120",
+      "title": "Книги «Библиотеки Десятилетия науки и технологий» представили на VI Конгрессе молодых ученых - Ведо…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Ведомости.",
+      "emoji": "📖",
+      "sourceName": "Ведомости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbENXbW5pdFZrZEsxNVFsMVo0bl9RQ0FIbVd1TjlRbmNzdWl6eEJ2eHo2T01tMjdBd0dVNnExckhFZU84UFI1MHU4LVFOMWtsSE5WNXhmTWtwRkJWOXY4b0J1UHVrYW1mVnBSY004N19STUNDV2VTODZFMTNUS21zRklEZjQ5ZEl1MnE1TkozdXFrY2stakJ0Z1JhZHA5eVpNeFlfRkFSZFZrWU9zWmdDMC12MlA4NnBYajMtSlZFUS1SVVRiT3AyYkFQSXZIZFZ0WjA0Mzg5OW85ZXpH?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-02T15:24:03Z",
+      "likes": 17
+    },
     {
       "id": "p_reading_news_3539458080",
       "title": "Казахстанские писатели открывают школьникам Алматы мир литературного творчества - Ratel.kz",
@@ -14,17 +25,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-02T13:41:15Z",
       "likes": 17
-    },
-    {
-      "id": "p_reading_news_2880105811",
-      "title": "Книги «Библиотеки Десятилетия науки и технологий» представили на VI Конгрессе молодых ученых - Наук…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Наука РФ.",
-      "emoji": "📖",
-      "sourceName": "Наука РФ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN0doell0WmEydlNMOXhSc2dPSGFWQ003b3RSVzFaTk9xUUlqeFM2WDNkMGw4amVSUUxrOGZRaWhpVWI1SVBBU3Q2d3Q2T2ZEQXV0ZEkxa3oyUGxUZDY4aDBNQ1NqQTlRSTNOd09feFpCbUpURUZuZjFLSU15eEx0eDVkLTNudXI1VzlQZTlqOHFpeFpUVkwxVzZQRVRHN25ndlNmajQ4SUJjYW5DTTVuS2xORHNJb29XX0hfbG9abHE4NW82VjdmTzFrQWJXZw?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-02T12:29:39Z",
-      "likes": 57
     },
     {
       "id": "p_reading_news_4088038657",
@@ -38,6 +38,17 @@
       "likes": 34
     },
     {
+      "id": "p_reading_news_1730931927",
+      "title": "«Нишевый», «ожидание» и «неопределенность»: эксперты и читатели назвали слова 2026 года - Газета «К…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Газета «Культура.",
+      "emoji": "📖",
+      "sourceName": "Газета «Культура",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdmpreG0yaTZ1VjJHb1V5NUpER2ZNUkFCZUJXUkhiWkpHNE5heEJuWWhKb3ZPaEtTV0kxTXFqNU5Nc2l0ZmdndFU0X1d4cUhCd0JMQU56VnJoTy1IQ1loVmJKakFuRFNaakx2QVdJOV9RR0JFUS02bnRpZ0hFaEZkOHdjUjFUNm8wS3dINXdBZ3czYlFXbVhrT3pfU0huRzZ4ZjNOV3NLa01YRVQzOWtjM3QwTmYwRmpldFBiWUdrZ0lUdk5BTGY2Ug?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-02T12:07:36Z",
+      "likes": 36
+    },
+    {
       "id": "p_reading_news_2779615160",
       "title": "В Узбекистане планируют учредить президентскую премию «Книга года» - Repost.uz",
       "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Repost.uz.",
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-02T11:56:00Z",
       "likes": 84
-    },
-    {
-      "id": "p_reading_news_819710472",
-      "title": "Проект «Читающая нация»: глава региона встретился с книголюбами - GOV.KZ",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: GOV.KZ.",
-      "emoji": "📖",
-      "sourceName": "GOV.KZ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTDZGbEpqRndDeEZxR0tYM3QzREp5Tl93eXRFOC1GVkVhY0xUTVVmbVo0dlpCMERDcVpBSHhEM0xaSjVRSkY5NlMteGpva3NfMUlVVmx5dWJETXpQZFBuX2x0SFNQaF9ZV2RIMG9aaDQxOHRtNTR6QjljWndwZks3eGpsSQ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-02T10:53:08Z",
-      "likes": 73
     }
   ]
 }

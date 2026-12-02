@@ -1,9 +1,31 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-02T13:57:38.577917Z",
+  "updatedAt": "2026-12-02T16:05:41.564770Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cinema_news_3654842503",
+      "title": "\"Жена и пес\": вышел полный трейлер нового фильма Гая Ричи с Бенедиктом Камбербэтчем (видео) - УНИАН",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: УНИАН.",
+      "emoji": "🎬",
+      "sourceName": "УНИАН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXpod0ltQmRiNmFCUGFYRzhVN3Q3RVRRc205VGdXVEJhNGpZZWJzTUJ0RFB3bXpDWm4wR3d6S213bklzZEhLVXJMYW9Pb0hiVUVsZnZqbVp6MTh2NFdNTHMxR1hBa2xKVGs1YkZQT2JOWU44TEs3dFVQS1dsblN6U0hqRWhvU043bDNTRzRsZHk5bmtEcXdqb09hcnBOUFdnSXZkclUwX2M4cWY5c01rStIBtgFBVV95cUxPTXRVczI4RHAzSkhBWTlWeXpSTGlicDVudWdnZ29JdzR0X2lvT0l6dEh2cjVwN3FQcF91aG52V29NTE9yUkt0Sk9SeDN2czZ1d1VtU1Vqd2w2cWJQVnZGdkp4Z3R0VV9rWnVSMzgxeFpHSE9GU2Rwd3FKRk1IVlU2V18tQ29TSGh0aUEwMjVqRGhUY3RrV0NXOVVTWUcxTXp1aUFEQVkzMXdFME9tZFdxeXV5aGg5dw?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-02T15:37:00Z",
+      "likes": 40
+    },
+    {
+      "id": "p_cinema_news_1827482614",
+      "title": "Вышел полный трейлер финального сезона \"Эмили в Париже\": он выйдет уже в декабре (видео) - УНИАН",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: УНИАН.",
+      "emoji": "🎬",
+      "sourceName": "УНИАН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcjlhMWJTMlRkb1YxTVVKUkxKaWUtYmszeU02Z0F0UFN0bEhfRll5bkVLZElUZVpEbm5WMlp4R1RhbU9VTlc5TDdMdXZCb0JwTVgtWnpaTjJPRmVOYmZJZlEzb3ZjODU1VDJhNUF1QXFHMl9pTzVTTEZXemdobkU3YTNFcmVGczh4WEd2ZXdUdk9wSlc1UnUxVVhvaUxLNWs2T1BxaTA0bVczTWpGUlBnRXA2SWxDMjFta2l5bWhJZHRmZkM3WWktTnZQdm5STXdxNGFLekNB0gHbAUFVX3lxTE1PQ3hmdVUzNEV3VDRKVm0zdXFQRWdySFgxQWwycmRNcDZpb1JzdkV1ZklBWWpnXzhPclpMSmxkaEJWSkw2dHFfNlBUNm9LbGlqVk9aMzFEWUcxSjR1ZXZzd2VjblFBeFNId21uZUZWYUthYVVtRllFTlBLeTFOSjdnbktwdFdNN190YThIUGY5RlhQWVNlS29ld3VyRndZd1JabkVLZHNLeWl2ZUpqSGdpOGhLVkhBcHNVVmppLTRXWGdLdGFoZlZoT0wyaUplVXVDejFoWFpCdFNKcw?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-02T14:46:00Z",
+      "likes": 91
+    },
     {
       "id": "p_cinema_news_1144052672",
       "title": "Какие сериалы смотреть в декабре 2026-го: новые «Каменская», «Гарри Поттер» и «Гордость и предубежд…",
@@ -27,37 +49,15 @@
       "likes": 49
     },
     {
-      "id": "p_cinema_news_219372760",
-      "title": "Смотреть онлайн: новая «Каменская», возвращение «Гарри Поттера» и «ФГУП \"Луч\"» - Кино-Театр.Ру",
+      "id": "p_cinema_news_2986070973",
+      "title": "«Трудно быть богом». ТВ-ролик - Кино-Театр.Ру",
       "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
       "emoji": "🎬",
       "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IV1FJOTFURF82NVpSS2ZLbkR2b0tVaUxTckZGNmNOUDJobkc4UWUySUplc2VSRHN5SHJFT0VoeDRKRjE5SWxpM1hfZ21xV1ppSzE1ekpZUG5taG8?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTSkhlRUJqbWlPX2NGMko0c01KdGRWcm5WV1BuZHNfZWpiYmpIbmh4NXplZC1xNTQzZXQxalRtQWZxSVc4NGVlSTFoVFhCbUU?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-02T11:01:35Z",
-      "likes": 42
-    },
-    {
-      "id": "p_cinema_news_428036191",
-      "title": "В Петербурге прошла закрытая вечеринка по случаю премьеры сериала «Тайный город» - spbdnevnik.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: spbdnevnik.ru.",
-      "emoji": "🎬",
-      "sourceName": "spbdnevnik.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcGpmLU1zMmM5cGxtRmI4T1Y2bjF0Z3JyRmlLSTJLWWZ0MmgyTTBKeXJySTBmSVlBUlhFRXFYTFlSc2V6Q05zM29jbG9ETTc2SW5BNGhoejdTTVpFd1VDdTNmMVZ2NDQ5eHBVckVuckZpNkZrTkszLVB2X0NaNnJhS0M5Zkl6aXRkVDlqWGxsSktxYkNQYnp3bU02NUFLZ0dkblBWUEgwdXh5c1BhUHNoaWY1SHhrbmtD?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-02T11:00:46Z",
-      "likes": 39
-    },
-    {
-      "id": "p_cinema_news_3613880188",
-      "title": "«Я сказал ей, что вижу монстров». Тизер - Кино-Театр.Ру",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
-      "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zdGQtMW9Tb0UxaDItb0s2bnZyWmFnS3ZncDlwR3VTMkJNS2tZbUNralA2YlZNc3VOcFdJXzVHWC0zLVo2Z0Y5S2hzUmNPZGNOU1FsTlFtWQ?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-02T10:57:04Z",
-      "likes": 33
+      "publishedAt": "2026-12-02T13:15:11Z",
+      "likes": 88
     }
   ]
 }

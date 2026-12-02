@@ -1,9 +1,20 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-02T13:57:38.577917Z",
+  "updatedAt": "2026-12-02T16:05:41.564770Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_2673432973",
+      "title": "У жителей Чувашии может появиться новая возможность прямых инвестиций в регион - Чебоксары.ру",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Чебоксары.ру.",
+      "emoji": "💰",
+      "sourceName": "Чебоксары.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdEZDd2VwZlJEQjROajB3VEl0NzVDUTRTbUZhbzN6ZllqNWw4S0ZwNi0yalJ1UDlSR09jcGtnbjdXMGd2SkdzMm5NVnVRb25zSGxjUE1YRnpTTzJid3BUZUxxMWN3TFRxc0FfWHV6ZlRyV055Zk1kWDhDNzNHNnZwN3JpT2dhZUFzN1VsNnNYOGdMOEV4WUdiaEZ2MlM0NzVnUks0d3hHSXNxcVVPcjJBQXZFNzhhRm9EU0FnaXJYX1ljLXlMc0Zv?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-02T14:47:13Z",
+      "likes": 92
+    },
     {
       "id": "p_finance_news_1463373631",
       "title": "Экономисты и чиновники оценили резервы роста российской экономики без увеличения инвестиций - Извес…",
@@ -23,7 +34,7 @@
       "sourceName": "InvestFuture",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMkRPa1RyY04zeFEwNjBadTZoY0VmZFN0SVY3eXNuQXlvemhVMXVFUXZhM0RLOFRGbE5mbWswYVhtQUNleW44OTFvRDhQUnpWMjI0bmhTbDRpU3NnTDBNMDhzZGRfUUJsYkZMRGxKM3lKV19aeEF5T0NiS1N0TFZlTGViNE0wUHpNcXk2aS0zcHBfMkprRnFUZjhFc1JRT05Xd0s0QjJWNlFyRkUyS0FxVU9pZnpIenUzQjNoaE5adkJ0UnM?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-02T09:46:56Z",
+      "publishedAt": "2026-12-02T09:47:42Z",
       "likes": 56
     },
     {
@@ -47,17 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-02T09:28:07Z",
       "likes": 21
-    },
-    {
-      "id": "p_finance_news_2146923699",
-      "title": "Состоятельные россияне увеличивают долю инвестиций - РИА «ТОП68",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: РИА «ТОП68.",
-      "emoji": "💰",
-      "sourceName": "РИА «ТОП68",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZEpheFpsbS0yX0tZS1pnUEZkUmhaRGhQLVVPa2NLQkVmN3FIUHVKdTU4bVpQM00tM3pQb3VNV3VFS2Jxek5vTnJ3YnU4U3NKVmVWaU5laHVrX01XVEFiakNSbU1NSzdTc3AyWU00cm5taXhLY1h4MEF0R01BamdzM2VZTHhoZC1Gb1hZb0lXb2dfUWJBSy1PellkM09UOXZPcC1UYTFR?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-02T09:21:00Z",
-      "likes": 9
     }
   ]
 }

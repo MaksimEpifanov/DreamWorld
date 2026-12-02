@@ -1,9 +1,53 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-02T13:57:38.577917Z",
+  "updatedAt": "2026-12-02T16:05:41.564770Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cars_news_1563615859",
+      "title": "BMW Alpina назвала имена первых моделей: седан B7 и кроссовер XB7, премьера в 2027 году - КОЛЕСА.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: КОЛЕСА.ру.",
+      "emoji": "🚗",
+      "sourceName": "КОЛЕСА.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNEIwcjRIOGIyOFVRaHJfY2pWb0M2T3JXRDN1SzJrb0hndXBuSEtDdTE4emtidXlmU1NoU2lhSmtnY1NyQWN6a2cwQXdYSHdTeGZOWjhvb3JrN3ctc21YQkNNZGtXaGlNUU1pUDhOT3BoYk5oV3R6Rlo0NmgzTnhRckJUU0hacXFxZGR5bi1IZXA1eUpZeXV4QUdLSzRLNXJOVWxXRjJxSEJubVNRVDgtRw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-02T13:53:33Z",
+      "likes": 51
+    },
+    {
+      "id": "p_cars_news_446652935",
+      "title": "Смотрите, какая машина: Hyundai Creta I 2018 года за 1 710 000 рублей на Авто.ру! - Авто.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "emoji": "🚗",
+      "sourceName": "Авто.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBINTBSYlgtOVpRaGc5SjJUNVhDRXpOeXVtRl9ONV9BYVR4LUQ1S2ZSemY3T2FScDlTcWlERzU0LU9iSVlnejdWME5kdF8yZ3RHWWdhSFowYllPTkc2dE1QSjE5S2lvU2l4YUNsU1Fta29LQTQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-02T13:24:11Z",
+      "likes": 38
+    },
+    {
+      "id": "p_cars_news_1214380386",
+      "title": "Lada (ВАЗ) Kalina I, 2010 - Авто.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "emoji": "🚗",
+      "sourceName": "Авто.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tUWVVR0N5MXJJZksxOXVfTW1TblVFU3kzN1o0aWx3SzViQXV5NkFZSk00R0lsZHdkeWRJRjg3Q1o1a2RHTnVORVRvbGg5NmwzYldyS0hBMHNmbG9feHpXR0Jibm1la2pFXzdLWlE4OA?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-02T13:18:09Z",
+      "likes": 88
+    },
+    {
+      "id": "p_cars_news_220600396",
+      "title": "Hyundai Solaris I, 2013 - Авто.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "emoji": "🚗",
+      "sourceName": "Авто.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0ySFhNeDFyRTREdG1hLUpZLVF4aGg4bHJINFBSQWxQMW1RajRJQ2xxQU5FekwtLUFCWjBhTTJaUzg5aHN3V05TV2RaR0xFb3Z0dHN3b3hCaW1GSE9zb2dkY3ZtTzFHTUZSdDFkQkNvbkZUNFVZNHc?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-02T13:15:48Z",
+      "likes": 6
+    },
     {
       "id": "p_cars_news_2408597057",
       "title": "Нейросети назвали лучшие автомобили в России: кто обошел Geely и Chery - Автоновости дня",
@@ -14,50 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-02T12:43:42Z",
       "likes": 23
-    },
-    {
-      "id": "p_cars_news_3296827323",
-      "title": "АвтоВАЗ начал продажи обновленной версии самой экстремальной «Нивы». Сколько стоит новая «Нива Брон…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
-      "emoji": "🚗",
-      "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNa0s1RFhTN3BUakNZZ00tcm9wTEthNHgtakhNWHltb2NPR2dNR1ctVGNwV0JHLW81aVhLS2NpRUhIaG54c0I2V2o3Szdya1hreTRndmhfbFRkNzd2bUUyaWVWbEFPRGtVbTlqQ2Ewa094Y1FHNUHSAXZBVV95cUxQTWtLNURYUzdwVGpDWWdNLXJvcExLYTR4LWpITVh5bW9jT0dnTUdXLVRjcFdCRy1vNWlYS0tjaUVISGhueHNCNldqN0s3cmtYa3k0Z3ZoX2xUZDc3dm1FMmllVmxBT0RrVW05akNhMGtPeGNRRzVB?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-02T11:26:23Z",
-      "likes": 50
-    },
-    {
-      "id": "p_cars_news_1658214208",
-      "title": "«Чудес нет»: сколько автомобилей «Лада» планирует продать и выпустить АвтоВАЗ в 2027 году - Автонов…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
-      "emoji": "🚗",
-      "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zSjlkSHBXbmJrcTNadmIxNDJhb3YwbEpGbDV2WUNmNWh4WGM4aFo1WHpSVTFuSzRyNzdJT2RxTzI4Q1VlWmdYcVZwOFB0UGQxM2FESm90RlpINE44dmc4etIBZkFVX3lxTE5ubUJiazVYNUkzQURvLU5KMVN6Z1k5a1dDRGRRWDVvbU1pMC04ekxLanppY0lkQnhNZU94RmdEaTdYOUNJeVB6cFpFOHJIeVdzX29yYkR5WGVYa0tQaGNwSDBWd1Q3dw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-02T10:06:34Z",
-      "likes": 63
-    },
-    {
-      "id": "p_cars_news_1513449705",
-      "title": "Можно ли купить «Ладу Азимут» по госпрограмме льготного автокредитования: ответ Минпромторга - Авто…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
-      "emoji": "🚗",
-      "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSQUNIRG5jckx0TFhKNllOMTFuNk9Qd0JPRXRUTTZoZXhWckNNWEJ6UjdGS09Od1R2Y3g2bm16QjdpTzNIb3dqcUdnLVRSNHE3UmlVQjJUR3ZCdFpIeWhrdWowT1ByYzBqR09tT2xkQdIBb0FVX3lxTFBSQUNIRG5jckx0TFhKNllOMTFuNk9Qd0JPRXRUTTZoZXhWckNNWEJ6UjdGS09Od1R2Y3g2bm16QjdpTzNIb3dqcUdnLVRSNHE3UmlVQjJUR3ZCdFpIeWhrdWowT1ByYzBqR09tT2xkQQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-02T10:03:34Z",
-      "likes": 55
-    },
-    {
-      "id": "p_cars_news_3264761680",
-      "title": "Новости цен на автомобили: Многие модели Kia предлагают компенсацию регистрационного сбора до 100%,…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Vietnam.vn.",
-      "emoji": "🚗",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSmM4UlVtTEcyWlpka1RGdF8xT3hLSEl6RGhWSFU4ZVMyNWFqUmY3Y1J0WmZjUTZyc21lUVZTWnVCX2hPT1JoX2FkcHAyVVNjMWhlenlsMDZidFdEbE1TSTg3U2FLaHQ2WWlhMWVadnZoam5yYW9zcEZqZDRYSW93SU15bERjdTFpQ2VlM0l0d1RGLU5hNVc4aVlmRTlBSmM2dmF0VWNzektoZw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-02T10:02:33Z",
-      "likes": 17
     }
   ]
 }

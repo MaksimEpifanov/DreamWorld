@@ -1,63 +1,63 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-12-02T13:57:38.577917Z",
+  "updatedAt": "2026-12-02T16:05:41.564770Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gaming_news_2837415434",
-      "title": "itch.io анонсировала свой фестиваль новых игр сразу после отмены февральского Steam Next Fest - Sha…",
+      "id": "p_gaming_news_2003323295",
+      "title": "«Спартак» победил в Омске, перевернув игру за 99 секунд: Новости - KHL",
+      "summary": "Кооп, рейды и вечерние катки. Источник: KHL.",
+      "emoji": "🎮",
+      "sourceName": "KHL",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10WE1NcTFyWmh3T0FYVWRFZllqZUxPTjY3U0hxVTRieEh6WWQ3bHkxVDJZbjBsUDJVZWE1VUZXZFZrQUtJYjZ1Qk1qNk53WlNBSFFQWEpMT25vdw?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-02T16:00:32Z",
+      "likes": 16
+    },
+    {
+      "id": "p_gaming_news_3142674866",
+      "title": "«Брентфорд» — «Арсенал»: ставка Романа Павлюченко на игру АПЛ - https://www.championat.ru/",
+      "summary": "Кооп, рейды и вечерние катки. Источник: https://www.championat.ru/.",
+      "emoji": "🎮",
+      "sourceName": "https://www.championat.ru/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVmxyeDBhMnRpZDZib0FVTFBza1c0OVVQVjV0X0wxSGdvTi1mT2VvXzZMQS1Sb1hGYW9pSXVBUlp1dE9QOFRUaktLRU1MT25Oc21xT0E2aEtjdWk4X01UR0NsVmNpTmFNVHF3LTlPQ1k2akNPZENPV19ucHB6NlpKekNoRWh6Y0lpZ3I4bDhteDFtLUUtMjF4NWkwRGJxUEdEUVBEQlVjdF8?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-02T16:00:04Z",
+      "likes": 8
+    },
+    {
+      "id": "p_gaming_news_469811237",
+      "title": "Батраков об уровне игры Педри: Это космос - Рейтинг Букмекеров",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Рейтинг Букмекеров.",
+      "emoji": "🎮",
+      "sourceName": "Рейтинг Букмекеров",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbXc4Z3dwMVBKMEV0YkRzMkdkMk1vMnRBTm9pT25nMERHbm1MSHh0aGMyWE92VF96QkR0ZmRTYjhGMGFaSVRVT0hKdlF3WlR0SVAzcVQ5T2RYVnREbl9kSHR5alpWYmFqY2JCbmIzNUVjMXR2d2dZQTJ6dEdpYW93WQ?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-02T15:57:07Z",
+      "likes": 10
+    },
+    {
+      "id": "p_gaming_news_573744538",
+      "title": "Зомби-выживач State of Decay 3 получил дату релиза в раннем доступе - iXBT.games",
+      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
+      "emoji": "🎮",
+      "sourceName": "iXBT.games",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZXY1LVVaVk9DYUtXVzhkdlU0QjhhSjVWVW03X3lsekpxUHJnbEkwOXgtSU9ibHdTTE1yd0QxS0ZSQllTNGRTXzRRR29RWVFGZ2g4dS1wODlxTzAwOVB0QjFsVXEwWGFfaXQxREJOUThLeldFOEFhTV9IenR6WHhFTXNIb0xiMEY3Q25QckxnRXVjM29sYlpBcllVSUswaGtfQ3NtSHBNV1lmQVHSAbABQVVfeXFMTTFRQ0l4ajlNNC0wWWx0bW9BM2xXbUotSktvUUlKQzBuVFBOWHlGUkhDbzBvWW10elBGSjJwRENNRVRhckdoUEtGQ2xYOXlZd1VJS0J5bEhJSUQyU3ZOak03RlRTTXBsQXV0WUhHMU1paVdzcGpqaHRwV1FmbFVCMjFsTjNkMVh2Z193RGlGU2gzU3VGZlYxR0JkNlhGOUxPeGZkWlNlcjFPTGdOeGhDMDA?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-02T15:47:00Z",
+      "likes": 85
+    },
+    {
+      "id": "p_gaming_news_3115757541",
+      "title": "Sony запатентовала систему, которая заметит желание бросить игру и поможет одолеть сложного босса -…",
       "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
       "emoji": "🎮",
       "sourceName": "Shazoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ2RIS3o2X05WMVZIdTdJMTZDNG9qbzdSYVd0LUpOMV9mVHl1NVQ5Q2pFcUNLcFptYmlWT0JUOHNnaklER3hQRjVFSGtNcWVQLWRETFdxdEpPcU54NjZqUmxfbm1UZUlURklraGZwTWxPQ1Q3bEhZdlV0Wjhod1c1dzdWbG90SVJqNk5naVFNYnpXOWlsYUJWUVlsLTBua1V2NmRRZ3o0eW4zeVdObzBwMW1YVkQ0RC1VakVwbFFMNU9BNjdq?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaERfMnZIeWJqOFVzb0V2N1UySS1qZHJJa1RwaG9WZDR2N3lGUEJkZXJfb1VvZXJqV0ZuS0I5MEJwWkdVYWFXVEFtdnhkYmVZTWlXTkgyWFhHcEVPdzRoa09mWURXMW9yb2hkTjFjaXRGVmxHNWd5YkxqOVRPSHJLcWV5VlEtOFdfcl90WUxuenJDQ2ViYU5iZmNtdGVfeUpodWRnWmpjVS03WVZ1UFRGQ0dWZi1OTEk3TkQ0YUlWdWRaWW1iMFItX3BIdw?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-02T13:30:00Z",
-      "likes": 20
-    },
-    {
-      "id": "p_gaming_news_2339138399",
-      "title": "Разработчик неофициального ПК-порта GTA 6 растратил корпоративный лимит токенов Claude и лишился до…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
-      "emoji": "🎮",
-      "sourceName": "Shazoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPb2N5RDI2QzRsSGJMcnQ1WUx4STAyRW5xMXA4R1lJaXVkUUlkUmxxV0xSWUFHM25jSnJkd1BLZU9UOGlWOFp6N0FNbkFlX25oYzluWXQyV0YzM2tzYWdxUGhjajdTNnZMMG5TTFZyZ0lMdzZjc3RWbHRGcU5kOGhpenVUVlVGNlR0VENTdlNnejg3LWpMOGhNd2NTWjRrTFBCR1dDMHZKMzlqd01XNkZXV3lVdVlwQ2dPcURVc3dsVlhwZDdOeVJicVo5YWlyenpJd0FFa3BZMjZZc0xGY1E?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-02T13:20:00Z",
-      "likes": 9
-    },
-    {
-      "id": "p_gaming_news_994593262",
-      "title": "GTA 6 назвали лучшей игрой 2026 года — составители рейтинга восхитились графикой и открытым миром -…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: rb.ru.",
-      "emoji": "🎮",
-      "sourceName": "rb.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLUlxQzE4M1RTdUZaS29XWjRYQ3pWelBaNFk4ckk1V1h4aldtUjliclJMR2RCelZRdW1qQV9YYXFHOTJWR0hIZFVMWmNydjJXclAzMmliWmtQMnJneXJ5NTZmNnZ2ZXpqdzdMOEpwWlgwbDByaUtpSlYxU0JiM3FxVm04UUxkMkwyRnBWakdJOThXdjU3eG1DQlJ4bDdLQy1LdklFTUJiS3dzSjE1aUlWeHlRUHBnRUE?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-02T13:15:00Z",
-      "likes": 23
-    },
-    {
-      "id": "p_gaming_news_802100675",
-      "title": "В России выйдет настольная игра «Властелин колец: Враги Средиземья» - Мир фантастики и фэнтези",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Мир фантастики и фэнтези.",
-      "emoji": "🎮",
-      "sourceName": "Мир фантастики и фэнтези",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdUlhQmlCUHRKc3hJWnVKNTJfNnhpSGQ2NlR2Y2RVU2szYmhTR2tkY19fN0xSTkNNQVA1SjZ3UDQtVGpBakVVWFFTQjZHOXZlT1BFdk15VDNJZW1hVVN2eHpVWGp6Sk9wVnJnWi1LbE51Qmg1VW9wdVVQbHpMN1ExTHlORHpnZkh1QU5JMHpXLXZRY3c?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-02T13:01:16Z",
-      "likes": 7
-    },
-    {
-      "id": "p_gaming_news_4191557636",
-      "title": "В Москве актеры хоррор-квестов смогут касаться игроков с их согласия - Newsroom24",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Newsroom24.",
-      "emoji": "🎮",
-      "sourceName": "Newsroom24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tdU00T1MwWTlVeWpZTkU0OWNNQ2gtYmIwRVlsUDVnT3M3S0MzaWdMalJkYUstdzhTTjRGeXVWWFJhcTIxWllnZlZCeHJhLXhJQjhka0hBQXZwRnJOZF9FWjdlNlZjTUxEVEtR?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-02T12:56:44Z",
-      "likes": 64
+      "publishedAt": "2026-12-02T15:40:00Z",
+      "likes": 52
     }
   ]
 }

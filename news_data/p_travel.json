@@ -1,6 +1,6 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-02T13:57:38.577917Z",
+  "updatedAt": "2026-12-02T16:05:41.564770Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -27,15 +27,15 @@
       "likes": 41
     },
     {
-      "id": "p_travel_news_1886594164",
-      "title": "Абхазия в декабре: топ-5 мест для путешествия без летних толп и суеты - Телеканал ЛенТВ24",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Телеканал ЛенТВ24.",
+      "id": "p_travel_news_4011200757",
+      "title": "Пока Петербург мерзнет, в Абхазии зреют мандарины: 5 мест для декабрьского путешествия - 47Channel.",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: 47Channel..",
       "emoji": "✈️",
-      "sourceName": "Телеканал ЛенТВ24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQclpxZENQam5PSzNVR0tfY0FjM3RUaVFmam9xcnlRaDF0VnA5YTc5V09ndXdhRnc4YzR1T2hBVlB3UTk0X1lOblFSM25KUmpDMXlKTGhDWWJ2bWVSNUFndlRMR0xVYl8yV0ZYZmxhUHhuQUU5S0NuMDR0QnNoclUxZk9XQUVnb0FxOGZKSk9hV010QW9YbW9Fanl3?oc=5",
+      "sourceName": "47Channel.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaURMVEgxM0M4THZrWXNVX2hIWkxMbzlnTllkS2wtSGc5dWw0OVNwVHZ5UnlLc3FfcFRNdGZiSEVQakcyeGdOYno0R0swMnlVcVlDMmFncEZWRmhlYTV2X0JQdzA4Q19YbkJTMkJyT041Mkx6OGd4QXJaUXk1MFNMZnF6YkhoaVdEc1JFRkZKRkRpQldKOUhpUHk4MHAwTjVvaE94SThUQ1VEMF9yM1luUndORQ?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-02T11:59:57Z",
-      "likes": 77
+      "publishedAt": "2026-12-02T11:58:12Z",
+      "likes": 20
     },
     {
       "id": "p_travel_news_2430432155",
@@ -49,15 +49,15 @@
       "likes": 30
     },
     {
-      "id": "p_travel_news_1523266209",
-      "title": "Южноуральцы чаще летают осенью: топ-10 стран для путешествий - mir74.ru",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: mir74.ru.",
+      "id": "p_travel_news_974193770",
+      "title": "В Мончегорске появятся новые экскурсии - Kn51",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Kn51.",
       "emoji": "✈️",
-      "sourceName": "mir74.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWEV6QkVka2lZeU5iWkhqUTBpVEFoalNieEVka2c5QzJ4Z2UzWE81OE55MHdyRDZ4NmRmeFR3eXZqWWp0MDhERzd3RnBSS183eWZkU0FMWUQwZjY0Sm5kZUZNdzlIVGNMRndTQUs5T204bmhXbFp3UXU5c09JTTJiUmRBZzg1OFdvcUFxYTYzZ0hHc2N3UGdjSklfTQ?oc=5",
+      "sourceName": "Kn51",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wc1ZxcVhVV25RX3poQWxLa0J2Qnk4UUJvak1PSm40Q1I1Q2dLdzBzaFdwVFlUcmozSGs0QU56SWt4T09WMmw2R1kzU2lidUxPTm9fT3JDdUQxOXJJTUNrSG9WM2xMX0lMYkRxcE1mWTBzcm1zcFl5enVn?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-02T10:40:57Z",
-      "likes": 21
+      "publishedAt": "2026-12-02T10:08:14Z",
+      "likes": 85
     }
   ]
 }

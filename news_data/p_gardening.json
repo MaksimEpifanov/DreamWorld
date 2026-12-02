@@ -1,6 +1,6 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-02T13:57:38.577917Z",
+  "updatedAt": "2026-12-02T16:05:41.564770Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -16,28 +16,6 @@
       "likes": 38
     },
     {
-      "id": "p_gardening_news_2489274922",
-      "title": "Пока лопата ещё входит в землю: что внести в грядки в начале декабря для будущего урожая - Правда.Ру",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Правда.Ру.",
-      "emoji": "🌱",
-      "sourceName": "Правда.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qYTZPeXhlOGp3UVM4MXpHZ3dJSXdxcXBkaDJXU0lDbjVZaUh0VUU3c2NpZm1HNDhpRllnU2FUeUEydHdjYXlIX1VIYmdZQVhvYXBMdGp3a0ZpQjJWM0lOOVYtSFpqSW01alhaVk9FcVNjam9weFllOE5zT0c?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T11:52:00Z",
-      "likes": 17
-    },
-    {
-      "id": "p_gardening_news_233556296",
-      "title": "Лучше три грядки, чем шесть соток каторги: какие овощи стоит выбрать для первого огородного сезона…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: NewsInfo.Ru.",
-      "emoji": "🌱",
-      "sourceName": "NewsInfo.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TSlpXU1pONE9xdE0zVHNTTHN1bEIyVWdZMDNmRWxocDRDYWd5bkYxZWlNd1I5eFBPTE5veUd5TmJZWE9iVmwyVHQxYW5DRTFfaGUyb1hQMUJNdERxNlRnU1ZfbHNHRkd00gFuQVVfeXFMTVRTcUNDSFNlVjdONVZIYWpidE5tUGpRdXBWZnVGZGRKT3BNajdRWGpVY29UdGlPT1VMd0VjOVpJVkhfUmEycmVlbm9zMGZSWTBKTXJDcElUQklmR1dDSHBMbUNOWlJDRUprMVpiQlE?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T10:37:01Z",
-      "likes": 90
-    },
-    {
       "id": "p_gardening_news_3365687837",
       "title": "На Львовщине хозяин выращивает возле дома экзотические растения, для черенкования использует старые…",
       "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: www.seeds.org.ua.",
@@ -49,6 +27,17 @@
       "likes": 47
     },
     {
+      "id": "p_gardening_news_3353355509",
+      "title": "Хотели напоить землю, а получили болото: снег в теплице способен нарушить планы на ранний урожай -…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: NewsInfo.Ru.",
+      "emoji": "🌱",
+      "sourceName": "NewsInfo.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zNkFZVWZRNFFkNFo4NHk5VFlYV1JiRFNLYWFMc1hCWVNzekJzd0RqU2w4enFueFc1NW11MnhpaXhRS0xGMDBxRUNMR0V4dGlSWGR6XzQzRmpxQkFraFFMZ1BkajFOY205UHJKS3plN1HSAXZBVV95cUxPMGVTQjBhZVBJNUR4YzRqSFlka3ZmMlc3bzdwbjVNX1NQNmFGNUJFYWc0UTlHaGJFV1V3amY4LTR3WDdIVkFSTDhzOXl2QlRQb3VYQ2h1VkFoZF9Ib3p3NjdKZ0JCLWxHcHJtNnRPX281TlpyR2Z3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T08:37:30Z",
+      "likes": 68
+    },
+    {
       "id": "p_gardening_news_1755013331",
       "title": "Крупнее кулака: 10 сортов кабачков, которые наливаются на глазах при одном условии - обязательно к посадке в 2027 - Про…",
       "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Про Город Ярославль.",
@@ -58,6 +47,17 @@
       "tag": "Природа",
       "publishedAt": "2026-12-02T07:49:28Z",
       "likes": 79
+    },
+    {
+      "id": "p_gardening_news_2264713972",
+      "title": "На 50% больше огурцов: «Родничок», «Кураж» и «Герман» уступили место сибирской новинке — кусты усып…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Про Город Ухта.",
+      "emoji": "🌱",
+      "sourceName": "Про Город Ухта",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9OWkxYaS0tWjNPNkdpVjhFRkZNMDJVN2pJdkIzR2txVF84VzdNd1dNVnNzNUtodWhfem1HZlJ6MENSZ2JKZ0xrVENn?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T05:13:15Z",
+      "likes": 71
     }
   ]
 }

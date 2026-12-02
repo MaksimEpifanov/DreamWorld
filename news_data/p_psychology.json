@@ -1,9 +1,31 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-02T13:57:38.577917Z",
+  "updatedAt": "2026-12-02T16:05:41.564770Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_psychology_news_3232931441",
+      "title": "Новый труд профессора Тайфуна Догана — путеводитель по психологическому благополучию - Üsküdar Üniv…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Üsküdar Üniversitesi.",
+      "emoji": "🧠",
+      "sourceName": "Üsküdar Üniversitesi",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUnRNZHZtMzQyUENQeVpUeUxBOEJXTGNLQnBYM3NrWDRidzAxQndSX0Y4SUxOUWZENWRZcUtEaDl2VThSQkJNc1VwSHh6WkVXbTNFWU5qUmdzbnpDSHNfdUhVRUhPQTdOUVViaFBUMU90dXp5cGxCRFBvdU9FQmRnNl9NdkVTMDBfd1NKeFpVRGVaOTFmM2libnpfdHVkVVZBN1RkNUNpaEhDaVhNcnlzbEhHVmRacktDQzZSaA?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-02T14:28:37Z",
+      "likes": 41
+    },
+    {
+      "id": "p_psychology_news_3117045695",
+      "title": "Психолог Миллер рассказала о скрытой опасности синдрома \"папиной дочки\" - Новости Саратова сегодня…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Новости Саратова сегодня | Саратов 24.",
+      "emoji": "🧠",
+      "sourceName": "Новости Саратова сегодня | Саратов 24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa2hGWHJTRTAwZ0E1Sml1U25LSGNtOE5hbjExZk5aTFhZaWZra3VhVHZoQTM1c2l5SnNZREpya3czV2ZVeEV3SGRkTXcxYk5Nc29BWmptMWNYcG10d285blowdVA4YnozU21pMDhjZklxanRWX1ZhN3VGaGZkYmJRMmZBVTJXZ2hRZ0xaTV9yUGRFWGN0d0UxWXJfbmNGbmvSAaQBQVVfeXFMT0NFQW9sMWVQY01YTDV4b2x6VVNFT3Nlak5oWVRJUGR4OW1Vc21iUzV3enF6elJISzZmMy1QNER2b0toX2J2N25NOU1teW1oQ1g0SHlqWXpicnd0MEVOX1N5QlVrNHFIZmt1NDI3dHUwckdwczYwUmU4eWM0RlB4bGtFcWtVc3k5djZNd1Q1ODhNMS1qdzkxTlJ5eER2elNGZWhQTjg?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-02T12:40:00Z",
+      "likes": 17
+    },
     {
       "id": "p_psychology_news_3726054023",
       "title": "Исследование японских психологов выявило связь цвета лица и дружелюбия - Брянская Губерния",
@@ -27,17 +49,6 @@
       "likes": 58
     },
     {
-      "id": "p_psychology_news_1929438604",
-      "title": "Психолог рассказала, почему голодный человек злится | ОТВ - Новости - obltv.ru",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: obltv.ru.",
-      "emoji": "🧠",
-      "sourceName": "obltv.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS1RDYnkxeEs4ODZlRmFycThRYTQ0RU83RlFqRTl1d3BzcWRIMkZMM21VTnktVlhxekw3OW40azA2QURhTUR6TU9xVUgtR1N2aVlIeUtkWHJRN0pfQUhlWEVRYlJXalVKN01DR2RWSU8zWERLTTJhV1FKejhtamdKM1RSQVJoMGZP?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-02T06:07:00Z",
-      "likes": 69
-    },
-    {
       "id": "p_psychology_news_1050471209",
       "title": "Брянцам заявили о признаках зависимости от покупок на маркетплейсах - Брянская Губерния",
       "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Брянская Губерния.",
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-02T05:45:10Z",
       "likes": 63
-    },
-    {
-      "id": "p_psychology_news_644047937",
-      "title": "Психолог рассказала, как создать новогоднее настроение в офисе - Мойка78.ру",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Мойка78.ру.",
-      "emoji": "🧠",
-      "sourceName": "Мойка78.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT185TXBKWHB2eHJ0YXBwbUpFcnNSYnVsa3pxeXU0cFd5WTIzdFZxSmxLb1lEdGh0SEJWT19nU1hIaFl0cGpVMTNWeWV1TFAzV19Jd0VqWE5qT2dGQ25FeUk2LTZLNDhjZ3NuaW1yRmdfMHVLem11RUtJZ0JKZmVqc0tLTFF2YXVsbmI1TzR5YWJCOXhnTzBxcWQtYXBiX3lXbGRETXFaMA?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-01T22:04:27Z",
-      "likes": 70
     }
   ]
 }

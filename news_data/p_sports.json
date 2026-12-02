@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-02T13:57:38.577917Z",
+  "updatedAt": "2026-12-02T16:05:41.564770Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_717966561",
-      "title": "Александр Кожевников назвал двух лучших россиян в НХЛ - www.championat.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: www.championat.ru.",
+      "id": "p_sports_news_3304104290",
+      "title": "«Спартак» обыграл «Авангард» в матче КХЛ благодаря дублю Джоуи Кина - Рейтинг Букмекеров",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
       "emoji": "⚽",
-      "sourceName": "www.championat.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWHFBMndwZW9FTzFsZUZJT05taDVPMG9PWmgxZEE0WnZEbkE1UWdzSERpczJnR3ZRZ0NPMHFIeHBuMEdPazJpd241dnR4b3plV1JEa2FxZWRWcWhRMEQ0UV80Wlc2TV9TR2ZnbnZhVEpHVUp2TXBhZnlJc3h6RHJrRHczSjh0bFRkU1l3Rl9NV0ZxOFNyS0J2cVNaVFRLYy1XTDhEcURHbVdsa3BV?oc=5",
+      "sourceName": "Рейтинг Букмекеров",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV21pTTl3MjV6X0VwQ21Fb2FJRWp5ekR1QVJvUURYWDF0ek45QVRYZTN1MFBxeHF0dU15MmRZSzdUaVBLWTlyLUQtTXZqV25OS3FCM2c3TkJIQTFiR3lJZlIzRklBaktUaDFTbFhGc3Fvams4MmZTbEROM19XdGphTFhSd1o0b1VRQUVtTXYyX1hEcjdTcGtnVDF0ZnVQdktEQ29MaA?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-02T13:48:05Z",
-      "likes": 40
+      "publishedAt": "2026-12-02T15:59:59Z",
+      "likes": 59
     },
     {
-      "id": "p_sports_news_1587079930",
-      "title": "Овечкин и Бобровский попали в пятерку разочарований сезона в НХЛ - Sports.kz",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sports.kz.",
-      "emoji": "⚽",
-      "sourceName": "Sports.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczNDTV82R2dka0NaUEQyTFZRYTZQQTlRTTc3emVSeDJPaG9kMFV0WUpBS2ZHeHpFRGJvNk9GczJBX2plUG13UlhQRnRCTk0tUlg2ci04alZuT2hGVmQzMm5NR3RKMFU5R2htZXZadkhYalZWQ1UtV00yV3ZkVk9ldVZzM2c2M1Z3bVRwVTFGVmRwYThER2NIVjdB?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-02T13:45:50Z",
-      "likes": 6
-    },
-    {
-      "id": "p_sports_news_2800797832",
-      "title": "ЦСКА — «Северсталь»: онлайн-трансляция матча КХЛ начнётся в 19:30 мск - https://www.championat.ru/",
+      "id": "p_sports_news_3999686300",
+      "title": "Александр Кожевников предположил, кто не попадёт в плей-офф в Восточной конференции КХЛ - https://w…",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
       "emoji": "⚽",
       "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM2ZPZWoyNEJld2xCSTd0cjhkb2QtSDlyS3hmY1dXM2VGR0pyb3FSZlJBZXJpMlZsQXJNSm1TOFk4MFExMUhPMWNDOFJZRE9OUTh4elRtTFdwejA5aDhPNTg2NGc0Q1M3RUVmdVFQVVhpclNPSW83QkZmS3M0bDlTVmRFTzA4TjdrRDl5eG1GaTJvZU5vY2piYmJISkJDSS1XbkJxMUZEY29JUW9VUWdZVEQ2SXVtelZSRmJCbTdIYnhqNTVZMEloYzZIcWNtaWYtWmc?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaUZ0dVZXWk9aSDVNa3hSSWx3ZVR2VS1lWmFhMUJfTGxLVExkdHZYYUVxcUl5NFhkdmZoUHFnWUpjUzJnN3NJcEFHUFVYRHBiY1M2aGJBUHlsRnlOdG1SV1BtVnd0UHZYOHFIZHNKeUhPWm1OMW1pUEtfM2ItbWJUbU90MXZSeVg5SDJEVWdQc0c4S3dBaWU2LWdZTTRiQ2ptdTIyN2NhX3NRckJYZzV5THBzeTFrT1FMbGdldGE1RldoX29wUENnUnBtUklmSlk5SjFEdTlad00?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-02T13:30:04Z",
-      "likes": 13
+      "publishedAt": "2026-12-02T15:31:05Z",
+      "likes": 45
     },
     {
-      "id": "p_sports_news_3858581818",
-      "title": "«Локомотив» — «Динамо» М: онлайн-трансляция матча КХЛ начнётся в 19:00 мск - https://www.championat…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
+      "id": "p_sports_news_1094429906",
+      "title": "Агент Плотникова высказался о возможном уходе хоккеиста из СКА - Рейтинг Букмекеров",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
       "emoji": "⚽",
-      "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQUtnUHU5XzlDQTkyb2lIOV9tb3lEWEFOX2ZDVDBlcExsbDA5T3BhRy1JOExIcXBGT1B5SmFacWVkVHFnUXVsSDlSd3BfMlhjdUtPVWtFOWZHbVEtdFlPTTdKWXlweEJ0TnNSdVVjc2NHbGJiUlJlU2dwX043LU1LV1VqSGMzdHhUWnpoR0N5bXRPTWxJaHNteE1EVDB2MS15bllUNHhmQm02UFU0b3RPWjBBQ2hJTUxLMGZmeEJzOHYwRm50cUdURmZVVVA1TFc1S1ZUdFVQVQ?oc=5",
+      "sourceName": "Рейтинг Букмекеров",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdHAxQ2RFWkE3Tmd1ak1KblZINzhpZ0p5M04xVXBQVV9tTk5MSkxxa01Vd2tDVDBjRW9JOXA5MFloRHg5dDVuUzFQalBiQ1o5amN0S3VfdWk1YmRSMjFZUWdCSFRKVkxfTXdrVE1LaVdqeTFza2MzdVUyM0pxdVJ5d0duQk1TSlRoSVc4OXhzZjhCYVZRNlJGWkw1TUdFakRu?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-02T13:00:06Z",
-      "likes": 12
+      "publishedAt": "2026-12-02T15:18:18Z",
+      "likes": 73
     },
     {
-      "id": "p_sports_news_3379384846",
-      "title": "Канцеров стал третьим россиянином в НХЛ с достижением Овечкина и Малкина - Sports.kz",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sports.kz.",
+      "id": "p_sports_news_3769741896",
+      "title": "Брэди Ткачак стал шестым действующим игроком НХЛ с двумя и более голами в 600-м матче - sport-expre…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
       "emoji": "⚽",
-      "sourceName": "Sports.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRXpyTlkxR3YxSVdscVdfWC1mT1VidWhuUVowc1JNcVhnenhPQ0YzM0w2U0JuNG1oajdCSXA3YlpjcDZadGJuTGtoa19raktHSW11SzhHRS02Mnh4QXc4dWdMX3N2TmVLM0lMcVdOUndRNm9saWQ4ZXlXc254bFFwNjJVVTRqZ0VlcVM1RGtJV3Ruam9KY0VEdmlnTEpnRlU?oc=5",
+      "sourceName": "sport-express.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOYmV1ajlRNjB2VUFxcTZnbEFPT09HbXJIM2tiaFlsYzlZV1J3U1ItUktaYUhXMWFoM2pnOXUya2xwUkNROXdLQlZPdVJ3c3pIZmRmQmt0NENpbXVlN3FHNHVUdGRCZi1rcG9TNFVOdFQtU0RLU183eWxLV0ZkSXNXMzJmcEdqMENybWpvajN4QjdIeUdhV3g2TzNoMmNPTFR0ZzZjSnd0TWR1U2xHR1JUODUxbzJ6WXVwNjBkeXR1WlBwVTZXMWJSUlJMSWo5eXV3RkdfcHFVUzA0Wm9wNnBrX0ljb3pyb2dSckR2Yk5Hd0ota29jNFh3Qi1JamhMV0Jj?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-02T12:56:02Z",
-      "likes": 46
+      "publishedAt": "2026-12-02T15:18:00Z",
+      "likes": 78
+    },
+    {
+      "id": "p_sports_news_245873149",
+      "title": "Андрей Баландин: Если в НХЛ есть задача, чтобы Овечкин побил рекорд, он это сделает - Рейтинг Букме…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
+      "emoji": "⚽",
+      "sourceName": "Рейтинг Букмекеров",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY0RXNVBMVF93cndheVY4b0YtZTE0Z2dmLV9Kc1R0NXQyMmY3emJ4YzlMNjlyLU9zQUlyMEtRaUJzSVdwdldOWVZpMXlsQnFmZzRnejFOQ1hzZ2UySkF0elBFUHY4TF84MVlpR1NGUE5MWU5ua182RFRXdl9kdjJtelBidFQwMjI2VkVKTWZXM19oRE92NUVyd2duRzVmUVlzZmZwaFJPclZGb09RVVBpdG1qbF9zVHFV?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-02T15:08:24Z",
+      "likes": 31
     }
   ]
 }

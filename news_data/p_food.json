@@ -1,9 +1,42 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-02T13:57:38.577917Z",
+  "updatedAt": "2026-12-02T16:05:41.564770Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_2066227056",
+      "title": "7 диетических блюд из форели, дорады и сибаса на Новый год - Здоровье Mail",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Здоровье Mail.",
+      "emoji": "🍜",
+      "sourceName": "Здоровье Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM3RFR0JVZ2pqRG1fMVBvYjYwb0JwQ0NPdk5QcGxrQ216amxfdV9Ib2cwUHVzYTUwb0FyVWVCdVJWRmNTQVNfVVBDLWd4LUg5Z3ZIZjhEbFdjLUE3QmJPLVNydnpCOG1KLVFaUnVjV28wNUlQTGpONmxtTGowWGY3Q3d6TkM1OFJTT2hjZ1h0OEhEcWNFNzRFOUxqcFhsS2Y0Wk5JX3hzWnVCNUI4TjU4NTBlYzBCOFZzRWdLSGVhalgxNHAzdnZnRkRkSm9WVGV1UEVfcA?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-02T14:00:33Z",
+      "likes": 75
+    },
+    {
+      "id": "p_food_news_213348038",
+      "title": "Семья из Умбы в Мурманской области покажет поморскую кухню на Первом канале - Newsroom24",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Newsroom24.",
+      "emoji": "🍜",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TNnlqaDFZVjFrTXh5WFlzVU9rUzJiNnhIejBaQS1JUnBPYW5yRzBFdGxsQlZfbE02ek9wUDZOSWExekhXeW5nMExjRE15UlN6U29rcVJfelNvYlBFX1hUb21ORmNaTFYzWjdr?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-02T13:44:17Z",
+      "likes": 84
+    },
+    {
+      "id": "p_food_news_2391049690",
+      "title": "Жюльен — блюдо или способ нарезки: диетолог прояснила путаницу - Gastronom.ru",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Gastronom.ru.",
+      "emoji": "🍜",
+      "sourceName": "Gastronom.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPanBZRm5HWGVsV09JLW55WEJON0dMbG81bVE0cE1URkhYa2tob0dnYWtZT1pybF9hVTBZUDlNdjEtTDVvbmpBR04xVkxiT1cyUTZYVlI1eXpRZ3BpTm43U0luRE5XMGZUVDZnTENNbkZiOUZ0U0oyUC1oMTFfOFhTbUJLejJUZGROSlJLcFRMTjhEdDRDV0hMS0JZVExJekNZVHfSAVNBVV95cUxNS05PRU94ajlmSmU1LUdOWWtHTVBJb2xGZ1NCaWJWX0dlU09vY3UzcnFXMG44ODdtb3UyYm1tRFpyUTQ2VlRKaXRJTjM4U3ZPQWR3bw?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-02T13:30:00Z",
+      "likes": 19
+    },
     {
       "id": "p_food_news_3870605645",
       "title": "Вся жизнь уложена в паровую корзину: почему китайская кухня стала наследием человечества, а не прос…",
@@ -14,39 +47,6 @@
       "tag": "Кулинария",
       "publishedAt": "2026-12-02T13:24:00Z",
       "likes": 40
-    },
-    {
-      "id": "p_food_news_142119154",
-      "title": "В Ханое молодежь стекается, чтобы попробовать блюда от \"короля японского барбекю\" в самом сердце Ст…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Vietnam.vn.",
-      "emoji": "🍜",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOFJTNGxqcUZfLUk2WEJRRllOY0NScVhJeFJ3YzlfZlpydUtKWVMxRm1iX045Sk83Qk9UTXd0YlZ0SHhaYlJ5ZjJxT2NUaUFvVHVWcWhGRjBiUHBWTjk5ZHdyMktHUDJobTNmZnBWTUNTcllkQTVuV1UzcXpFNW9LdlQzekY5M2xHQ051TzBZMkJfbEROZWlLN3JtMDRkb0hoX3ktNg?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-02T13:14:48Z",
-      "likes": 46
-    },
-    {
-      "id": "p_food_news_1204815870",
-      "title": "ГОСТ по русской кухне откроет экспортный потенциал для российских вин — Чекушов - Агроэксперт",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Агроэксперт.",
-      "emoji": "🍜",
-      "sourceName": "Агроэксперт",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYnJkM3FNOWxFTnhDVkRBU2tobEE5Z1pKbkFHQmxjMHVFYVBsZzI1UWhrZDVOQVFTTDZ6dUtNYXM3NzJ4aFFFS3luRkJUa3hOc0Y2dHgwaGVwc29oNGRxS01mYUMyT2VzUGNhMXRXSXdCOV9NQWpvQjBWUzliZVN1elBPd0ZZV1ZZZmlGYlE0bzdqRHdWMFVOcGE3RXRWSjNwVGhjMHBkd0lhcDBZNmdJUjhLOXp5Nms?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-02T12:15:32Z",
-      "likes": 17
-    },
-    {
-      "id": "p_food_news_4143149267",
-      "title": "Крым входит во вкус - Новости Севастополя",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Новости Севастополя.",
-      "emoji": "🍜",
-      "sourceName": "Новости Севастополя",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1md21wUmwzQ0ZHcENmMlpLLUIxZ2lLQWgwYnpwSGkySUF1OC05bzQ1NGlQd19UUDhtRGsxakMyWENxSDNaaDZNVWZKQkxKbTBZbXJldEJzVlE2LXc?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-02T10:35:27Z",
-      "likes": 66
     },
     {
       "id": "p_food_news_3982325184",

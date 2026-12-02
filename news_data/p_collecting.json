@@ -1,9 +1,31 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-02T13:57:38.577917Z",
+  "updatedAt": "2026-12-02T16:05:41.564770Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_collecting_news_4153937917",
+      "title": "Почти без пробега: трековый гиперкар Bugatti Bolide пустят с молотка за более 4 миллионов евро - 24…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: 24 Канал.",
+      "emoji": "🧩",
+      "sourceName": "24 Канал",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVG9RQjhRZERJQTJkYTJRRk9zS1VPR0VJb29aWWxOVWVtRWk5bFdBNmlFdnhlazlhZERmVnF4RUhONEw4Y0ttcV80aEF5bWtSR2xHV0VHV09tSlRXWVNwMVp2V1cxa2ZOTnF4TG5CaVRNbUkyeWhScEt1NWd0OTQ4Ri1HVmFfaUVvVm5NdHVBMEFJNnJwM2FhNFV4SVRVVXpZcm5LQ3NUVjFvMFZSbWlHZk9YNkZMdk5zdUhyVVRPbWFWZkE50gHKAUFVX3lxTE9EenV0VFBQUkNfdDFBaHcwOUVRWkZIcWRDMi0xYlctTEUta1N4ZmZEOVpXSDFMcFQ4bG9uVVNvT0tvMnRVZTdib3J5SDdYckpoVFppMWlYMTdPWS1ZRkRuak9DM0lMOXZ1YzBsUERaMnhCQms0RnZXMHcwOUtkell6YVM3ZzlOREJJVjlibTFHOHNnMDNPY1p3cVRJaDlWNG9LNmpHZmhITWhKdVJicGRQUWN3czR0U2xsbmp3R0J6SksxUzhhWHVEVXc?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-02T15:15:00Z",
+      "likes": 80
+    },
+    {
+      "id": "p_collecting_news_3007844963",
+      "title": "Глеб Никитин призвал инвесторов воспринимать ОКН как предметы коллекционирования - НИА «Нижний Новг…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: НИА «Нижний Новгород.",
+      "emoji": "🧩",
+      "sourceName": "НИА «Нижний Новгород",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5zUVVaMW1CVkhkZ3NNVkVmazZnS0pIU01wUWdkdGpEeFMzMExzdVNpN0U4RFpNZDRURWROcmVQbENqQzRmTmc?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-02T14:43:00Z",
+      "likes": 46
+    },
     {
       "id": "p_collecting_news_3470323382",
       "title": "Как устроена легендарная парижская ярмарка фотоискусства Paris Photo и почему это главное событие д…",
@@ -16,6 +38,17 @@
       "likes": 62
     },
     {
+      "id": "p_collecting_news_2231070301",
+      "title": "Советские вентиляторы снова популярны: какие модели интересны коллекционерам - News Telegraf",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: News Telegraf.",
+      "emoji": "🧩",
+      "sourceName": "News Telegraf",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMHFnRUdJVDNCYURqdWkzSVJhUVhCeGFLRWRoVUcyNXR3d2tiVVFpeGFvMUZYR0tQLUR0QlN0THpXMjNpdVdDck42V29YelZTZzgyOXFMV2xoTHZlelVnSTlDa05zV2V0Q0x5SkJXT1hwaF81UmdZQjBCUzdOY3NwT0tUTnZ4aWNlZmVRdUxnQzA4eHpGMlI1NTF2RUlUM0dCSjdIenAwZms2Y0V2c2ZoaHdoeUtCSXhWa0h3RDd2cGJweFdQ0gHEAUFVX3lxTE0wcWdFR0lUM0JhRGp1aTNJUmFRWEJ4YUtFZGhVRzI1dHd3a2JVUWl4YW8xRlhHS1AtRHRCU3RMelcyM2l1V0NyTjZXb1h6VlNnODI5cUxXbGhMdmV6VWdJOUNrTnNXZXRDTHlKQldPWHBoXzVSZ1lCMEJTN05jc3BPS1ROdnhpY2VmZVF1TGdDMDh4ekYyUjU1MXZFSVQzR0JKN0h6cDBmazZjRXZzZmhod2h5S0JJeFZrSHdEN3ZwYnB4V1A?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-02T13:30:14Z",
+      "likes": 73
+    },
+    {
       "id": "p_collecting_news_4081090932",
       "title": "JoyToy открыла предзаказ на новую фигурку чумного космодесантника «Гвардии Смерти» из Warhammer 40,…",
       "summary": "Редкости, обмен и полки сокровищ. Источник: iXBT.games.",
@@ -25,39 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-02T13:12:00Z",
       "likes": 65
-    },
-    {
-      "id": "p_collecting_news_3538229205",
-      "title": "«ЭТО ИСКУССТВО»: в ARTPLAY открылась выставка-ярмарка, где картина становится частью дома - Мой Гол…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Мой Головинский.",
-      "emoji": "🧩",
-      "sourceName": "Мой Головинский",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT1JLbWEtdW5jdG51cWl2QTNkdFFrV2NPc25nb3lNSFNQeGpZbS1Ec25sUVpGU1BSV1MxOVlNUzFTTWdobjdzTmJmUUZ3Zlo3SldDRE93cEFqYUhMdHRUU2hjczdLOURnekcxUFhDbE5NUWRPREFyOW5YSU1HTE85YkJIdGlndWlvMHBBdkJsRVlGcTY2enE5MnJXUHV2WU1ZYVQtRTVuM3FVSUFsVkI3Z1AzUjVsaVFCXzFB?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-02T12:49:55Z",
-      "likes": 73
-    },
-    {
-      "id": "p_collecting_news_1305478900",
-      "title": "Редчайшая серебряная монета ушла с молотка за семь миллионов рублей - INFOX.ru",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: INFOX.ru.",
-      "emoji": "🧩",
-      "sourceName": "INFOX.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYnMwNTZEbWFSazU0N20wd3JnM0lkMXNiUXJ3ZDhqZHE2WjNraVdyZnRVMjB5cmJxS3RJT1RWcTlzYmpTbkV3MzktUHFPcjFRRW1RWjM5NXA1WVJjdnVadzg1ZnZGdHpFTGMzMmVRYkRraUxkYk1SNEx6WU9MOGl4Umg0N2VjbXEzTkx5UGNlSlQ4Rm1LMzhPTFZ0YzNsOFdJY0Q0Qmg4czI0SEnSAasBQVVfeXFMTmJzMDU2RG1hUms1NDdtMHdyZzNJZDFzYlFyd2Q4amRxNloza2lXcmZ0VTIweXJicUt0SU9UVnE5c2JqU25FdzM5LVBxT3IxUUVtUVozOTVwNVlSY3Z1Wnc4NWZ2RnR6RUxjMzJlUWJEa2lMZGJNUjRMellPTDhpeFJoNDdlY21xM05MeVBjZUpUOEZtSzM4T0xWdGMzbDhXSWNENEJoOHMyNEhJ?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-02T12:44:43Z",
-      "likes": 79
-    },
-    {
-      "id": "p_collecting_news_695182950",
-      "title": "Шоу \"Коллекционер\": стоит ли смотреть новое реалити с Иваном Охлобыстиным - Газета Metro Москва",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Газета Metro Москва.",
-      "emoji": "🧩",
-      "sourceName": "Газета Metro Москва",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSGFrb2xuV3IyQTBsYkk4N2dLWFhxbWIzcFBHTy1XTEFZU0o3MjNNRTBCTmowV24wT0gweDFhZG5fNlJRRVRrc2FHeW9zRkRtTk13YUNIWDd5Wm1uYzh0eVNMT1dOeDY2M1JIV242WXVhbjRHYUpSTy1oSEZpODRTLTh3cThzVVF5eFItMDVLR0J3cUZBVHhydmdQMkZxZ1VkNThGaS1CTU9pckE4eF9maURrRThnanlTUzJLUlREYkQ3dw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-02T11:12:47Z",
-      "likes": 54
     }
   ]
 }

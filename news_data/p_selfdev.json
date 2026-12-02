@@ -1,63 +1,63 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-02T13:57:38.577917Z",
+  "updatedAt": "2026-12-02T16:05:41.564770Z",
   "source": "bing-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_selfdev_news_2922329795",
-      "title": "Мотивация должна быть всегда! Мотивацию надо ПОНЯТЬ!",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: vc.ru.",
+      "id": "p_selfdev_news_1876664063",
+      "title": "5 признаков того, что ваше саморазвитие стало побегом от реальности",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Psychologies.ru.",
       "emoji": "🚀",
-      "sourceName": "vc.ru",
-      "sourceUrl": "https://vc.ru/opinions/3291684-kak-ponyat-motivatsiyu-i-dostich-uspekha-v-zhizni",
+      "sourceName": "Psychologies.ru",
+      "sourceUrl": "https://www.psychologies.ru/articles/5-priznakov-togo-chto-vashe-samorazvitie-stalo-pobegom-ot-realnosti/",
       "tag": "Книги",
-      "publishedAt": "2026-12-01T07:43:00Z",
-      "likes": 17
+      "publishedAt": "2026-12-01T05:05:00Z",
+      "likes": 69
     },
     {
-      "id": "p_selfdev_news_675557265",
-      "title": "Хачанов — о цели вернуться в топ-10: у меня есть мотивация, я заряжен на это",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Championat.com.",
+      "id": "p_selfdev_news_2561145541",
+      "title": "Саморазвитие не работает",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: habr.",
       "emoji": "🚀",
-      "sourceName": "Championat.com",
-      "sourceUrl": "https://www.championat.com/tennis/news-6124736-hachanov-o-celi-vernutsya-v-top-10-u-menya-est-motivaciya-ya-zaryazhen-na-eto.html",
+      "sourceName": "habr",
+      "sourceUrl": "https://habr.com/ru/articles/868722/",
       "tag": "Книги",
-      "publishedAt": "2025-08-13T16:55:00Z",
-      "likes": 16
-    },
-    {
-      "id": "p_selfdev_news_2523892415",
-      "title": "Мотивация и дисциплина: как сохранять настрой и достигать цели в спорте",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Sports.",
-      "emoji": "🚀",
-      "sourceName": "Sports",
-      "sourceUrl": "https://www.sports.ru/heavyathletics/blogs/3281290.html",
-      "tag": "Книги",
-      "publishedAt": "2024-11-25T12:45:00Z",
-      "likes": 90
-    },
-    {
-      "id": "p_selfdev_news_2625825147",
-      "title": "Мотивация, цель, успех: как руководители столичных школьных спортивных клубов воспитывают ...",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: vm.",
-      "emoji": "🚀",
-      "sourceName": "vm",
-      "sourceUrl": "https://vm.ru/news/1156910-motivaciya-cel-uspeh-kak-rukovoditeli-stolichnyh-shkolnyh-sportivnyh-klubov-vospityvayut-pobeditelej",
-      "tag": "Книги",
-      "publishedAt": "2024-08-10T05:28:00Z",
-      "likes": 39
-    },
-    {
-      "id": "p_selfdev_news_1022168475",
-      "title": "Что важнее, дисциплина или мотивация — почему важно соблюдать дисциплину",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Championat.com.",
-      "emoji": "🚀",
-      "sourceName": "Championat.com",
-      "sourceUrl": "https://www.championat.com/lifestyle/article-4724443-chto-vazhnee-disciplina-ili-motivaciya-pochemu-vazhno-soblyudat-disciplinu.html",
-      "tag": "Книги",
-      "publishedAt": "2022-06-14T14:44:00Z",
+      "publishedAt": "2024-12-22T03:37:00Z",
       "likes": 46
+    },
+    {
+      "id": "p_selfdev_news_4197845330",
+      "title": "Саморазвитие: пять способов инвестировать в себя",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Учительская Газета.",
+      "emoji": "🚀",
+      "sourceName": "Учительская Газета",
+      "sourceUrl": "https://ug.ru/samorazvitie-pyat-sposobov-investirovat-v-sebya/",
+      "tag": "Книги",
+      "publishedAt": "2023-11-26T07:32:00Z",
+      "likes": 84
+    },
+    {
+      "id": "p_selfdev_news_2409537725",
+      "title": "Что такое саморазвитие личности",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: woman.rambler.",
+      "emoji": "🚀",
+      "sourceName": "woman.rambler",
+      "sourceUrl": "https://woman.rambler.ru/love/51683663-chto-takoe-samorazvitie-lichnosti/",
+      "tag": "Книги",
+      "publishedAt": "2023-10-30T07:53:00Z",
+      "likes": 61
+    },
+    {
+      "id": "p_selfdev_news_2164035750",
+      "title": "Развитие и саморазвитие: в чем разница? Что дает приставка «само-»",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: lindeal.",
+      "emoji": "🚀",
+      "sourceName": "lindeal",
+      "sourceUrl": "https://lindeal.com/trends/razvitie-i-samorazvitie-v-chem-raznica-opredelenie-i-sootnoshenie-processov",
+      "tag": "Книги",
+      "publishedAt": "2022-12-06T23:02:00Z",
+      "likes": 19
     }
   ]
 }

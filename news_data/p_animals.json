@@ -1,63 +1,63 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-02T13:57:38.577917Z",
+  "updatedAt": "2026-12-02T16:05:41.564770Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_animals_news_1464414724",
-      "title": "«Взять нового члена семьи я не могу. А вот чем могу – я помогу». В Бобруйске открылась фотовыставка в помощь приюту для…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Magilev.by.",
+      "id": "p_animals_news_1881094131",
+      "title": "Между Калининградом и Светлым сбили лося: выжившее животное пытаются реабилитировать - Новый Калини…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Новый Калининград.Ru Новости Калининграда.",
       "emoji": "🐾",
-      "sourceName": "Magilev.by",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ21nNmFXTjl3WU1ocmNiOUlnMm9STllqZjNmeS01NDFwZUVSYzItMTR5Z21aRkpOOE5RMF9Sa0VjY2ZGeTcyaFFNS2NSanlya1pzSWktSVdlaTRDSkRYbkxLZnNIWjVTZ3dBUU9MUWJvOGNkb3hLUmVYdWdYRzdsTGwzT0p0OEhxSG9SNWtYYlNRNG5paDZ6eWxNd1ViSEU?oc=5",
+      "sourceName": "Новый Калининград.Ru Новости Калининграда",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdHZzQVd6TnJlUEw3VVhudjlULXpVdWJuVG1ZNUxtaktnd3o3U0JpekJXWGhlZVZGSlZiMEJJckZsdXVyOXRiaTZDRHJsakdUTnd0blRFRzFNZHFrUUVrYnJDWWs2WGFaeGFocTFwckpZUElsa2dkRjlYRmEyWmdOczY3Sk1tSTA2TnZMdVVMbExkODBxV2g5cW1ncGg0aG5jeVdCSk5KWDJCTmJjTnotNEM1VlJmU2lBNGdNRGxNRjdkM2ZncG1CbVpTam9IMU1GV0lQaFF5Z0EzSkE5ZXdvdXpBTQ?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-02T13:10:00Z",
-      "likes": 33
-    },
-    {
-      "id": "p_animals_news_1497861896",
-      "title": "Депутаты Петросовета привезли помощь бездомным животным из приюта в Петрозаводске - Интернет-журнал",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Интернет-журнал.",
-      "emoji": "🐾",
-      "sourceName": "Интернет-журнал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2FWbzlITjVhcmpxc0V0a1YwaW5ZOUotRnY5Rl9yWEktbDRpSWRRbmw1OEQ2OEE4VENrcjJ0WGd2YTFJUnRrZDE4MGhXQ094ZXlUeDhQQ21NcmJsTXAzblFrd21kMTAxRVR4ZTFEM09INHB5bERmcGxHVXZ6SkxHN1l0N1Z4T0lmNWhZci1FclVqT1h4OEQyVk1xcGtEYlVyYW15OE5yTzlqc1lITE5PamhVLXU?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T12:48:16Z",
-      "likes": 83
-    },
-    {
-      "id": "p_animals_news_1275850897",
-      "title": "Т-Банк удвоит пожертвования клиентов на создание Центра заботы о животных - Банки Юга.ру",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Банки Юга.ру.",
-      "emoji": "🐾",
-      "sourceName": "Банки Юга.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UMWdpODNNUWZsMkJoN2VYVGhIMHJrSm5ZYTlrUWJENzJzQXFlcmhUcjNPM0JWYnJBX1lVSm96bHpRWFR0dlNucm5EYmdoZnFQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T12:23:38Z",
+      "publishedAt": "2026-12-02T15:49:30Z",
       "likes": 77
     },
     {
-      "id": "p_animals_news_2867921096",
-      "title": "В Москве создадут многофункциональный центр заботы о животных - Lenta News",
+      "id": "p_animals_news_692881911",
+      "title": "В Петербурге появился проект организованных поездок в удаленные приюты для бездомных собак - Агентс…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Агентство социальной информации.",
+      "emoji": "🐾",
+      "sourceName": "Агентство социальной информации",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdjR4ZE9wMHdwckhNbGhBcktRbGoxTU93a2RKczZ5WXhZSFhYa0MzMkJmcjE3aThkalFvNGp6VlFrbEEyd2dSZkhFcG5yTW8tU3BhcmxBZUdkajFfcDJ6RFdEQmhwTHgwaVBfRGgwektpS3ZWSzlVYy1yVlpZVnVsUC1IeTdIM3Fxd2lQd3R5VFZ2ck9QWm9Oa19fSXp5RHpoTWY3QlJEd3FhVU11czd4bGN6RQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T15:15:25Z",
+      "likes": 78
+    },
+    {
+      "id": "p_animals_news_1590682783",
+      "title": "Владельцев собак предупредили об опасности украшений на елке - Lenta News",
       "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Lenta News.",
       "emoji": "🐾",
       "sourceName": "Lenta News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR05SZmltMjNkWVNTRzl4TG9RenB4MGloNE53UTlBYmxHQ1FNbWxQSE85VEFIeTFjSWFSWHZnemF1Snc5WGV0d245WjB2Y1FpeTQ0czRmQVlCcGNiM21LaHl4ME1WNXpQLWxnSTBwTktwV2ZRZUdtOG9DNkpQSDljLUo0OHBuTGItYjVEejZCTTh2ZktSeVBielNQaVQ3SG91RUxaeUdR0gGmAUFVX3lxTE1HTlJmaW0yM2RZU1NHOXhMb1F6cHgwaWg0TndROUFibEdDUU1tbFBITzlUQUh5MWNJYVJYdmd6YXVKdzlYZXR3bjlaMHZjUWl5NDRzNGZBWUJwY2IzbUtoeXgwTVY1elAtbGdJMHBOS3BXZlFlR204b0M2SlBIOWMtSjQ4cG5MYi1iNUR6NkJNOHZmS1J5UGJ6U1BpVDdIb3VFTFp5R1E?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUi02SjdkdlMyRnVDSE1NaFM3Q2VKSjNLaUstc28xRWpZTVRKanBrdXFLbEJKa1NaMFRuR1R0WUNnTnNJckJuUG5oZE82SkhPVWROdHdmVFdid0xHSDBxQ1RyUGJwd2xIWGduRi1raHhhazd6Rm50OVRqeVhCNzZwalRZWjEtY2E5ankyVTZ4V3Nhc29wTElsUzJWTmdNZjUxY0dN0gGjAUFVX3lxTE9SLTZKN2R2UzJGdUNITU1oUzdDZUpKM0tpSy1zbzFFallNVEpqcGt1cUtsQkprU1owVG5HVHRZQ2dOc0lyQm5QbmhkTzZKSE9VZE50d2ZUV2J3TEdIMHFDVHJQYnB3bEhYZ25GLWtoeGFrN3pGbnQ5VGp5WEI3NnBqVFlaMS1jYTlqeTJVNnhXc2Fzb3BMSWxTMlZOZ01mNTFjR00?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-02T12:20:00Z",
-      "likes": 20
+      "publishedAt": "2026-12-02T14:01:25Z",
+      "likes": 3
     },
     {
-      "id": "p_animals_news_449907569",
-      "title": "Сбор дня. На строительство Центра заботы о животных фонда «Ника» в Зеленограде - Большой город",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Большой город.",
+      "id": "p_animals_news_3143223127",
+      "title": "В Петербурге отловили минимальное за десятилетия число безнадзорных собак - Newsroom24",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Newsroom24.",
       "emoji": "🐾",
-      "sourceName": "Большой город",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85cWVybmZYUkJWUHIxejZpd1cxWDhMUWNkUTlFVnZpZGE2UHRfUjN2eXVtYkpaU3VKNEFtdEQzWXpYaDBMb0g4X2lZSEhZZWZONE9zbS1icTVlbklTY3VkdnRtS0YzcEE?oc=5",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5ZW5oVl9Td0o4V1cyYkl0XzdVOTh3SnJHYVNlM0FpeGxJX2lhS2owQWdkYVVLQnJScDNadFVjWEo4cUlveXpOMUFqWG4xUmdhdks2UFpOalJ4ai1XMFBGS0pEWUs?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-02T11:02:30Z",
-      "likes": 21
+      "publishedAt": "2026-12-02T13:54:24Z",
+      "likes": 5
+    },
+    {
+      "id": "p_animals_news_2655652416",
+      "title": "В Петербурге обсудили создание отечественных спутниковых ошейников для животных - Вечерний Санкт-Пе…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Вечерний Санкт-Петербург.",
+      "emoji": "🐾",
+      "sourceName": "Вечерний Санкт-Петербург",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaFNOVGNURW5xZVYtWXhCZTByeUM5a1JoZ05yOWFHNVlxVEV3VjcwMlBBTVVzX1ZYTlEwcVlKQXhIcDQ2eWxVN0NKUDR6WDFIb1BVOFdLdzlTWUF0N0QySkpsUW84MjcxMzhaWWF5TW5HdVRVTEY5UDVvZVNrZjR0UmFEb21ZazU1bl82b0V0RUVfTlVJRWN6eHZGZFN2REFJMVI4YnVQNjhjNVMtVVRXTmVZeHpnbm01Mjh2Z2NB?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T13:46:26Z",
+      "likes": 51
     }
   ]
 }
