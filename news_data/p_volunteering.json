@@ -1,9 +1,31 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-03T03:52:33.969081Z",
+  "updatedAt": "2026-12-03T10:12:47.094839Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_volunteering_news_3724264373",
+      "title": "Тренд на добрые дела: областной форум волонтеров «Время выбрало нас!» объединил в Могилеве более 60…",
+      "summary": "Помощь людям, приютам и природе. Источник: СБ. Беларусь сегодня.",
+      "emoji": "🤝",
+      "sourceName": "СБ. Беларусь сегодня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ3JkNGhPLVdCQjR3b1lkUXFPWWc1UTlmbEQzWV84eVpINjJhOXE3YzJGeTFkbUpkM2pwcEQzRUdMNTBIMVF5QzNtd0daZml6c2REQ2JRUlc2QkRsRms1elBrNXdGVEd6Y0ppb21TNGFvU1JCN3BiSnVKZmVOa0xINl9DYld0bXU3MlJrRzB6Wk5KcVZjZ3Jnb20wNy1rMXFXYXZaQnB5ZWxnZkZ6QzdjTlN0NGFGWkpySkpGMUVfcFVoY052T3lhWW9OSjTSAdQBQVVfeXFMTjJXd0xkZmhyaWwzcG01dmpJRHAwcXBEZUFJb05fTVBlcnRWV3pCakRXWmNJMkxrUVlNSTlzclZzaV9kUUZJVE1VREZxbmpCZ0ZjQXlhYUhTN19vUGE0QWVCTXpNRlFxeE03a2tkc0xHM2JZLXl4X2NzcndWeUN3Z3hZY1lqTVVDWVhZdzRuVDFzV1BwcW5oVXBLR3I5d21RRm9GamlDcFlPTkpkWmNweVRYclRGOXFZVllJcThWRV9MellLRVh6ZDdwbnUzUmxhXzdjNXY?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T10:10:00Z",
+      "likes": 8
+    },
+    {
+      "id": "p_volunteering_news_4144737841",
+      "title": "900 часов добрых дел: более 3 тысяч волонтеров подвели итоги года в Черноземье - Новости Воронежа и…",
+      "summary": "Помощь людям, приютам и природе. Источник: Новости Воронежа интернет-газета.",
+      "emoji": "🤝",
+      "sourceName": "Новости Воронежа интернет-газета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QdVo2blRVOTBIaGRSeEtNTV9VbldrZkFhdmIxSTVXNzR4aUZFUHhaWWctUHVndHhmRnFpeXBGU1p3Y2RDbWk5eUdSZjRURHZJLXVJRGV4TTg?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T07:27:50Z",
+      "likes": 62
+    },
     {
       "id": "p_volunteering_news_3444667352",
       "title": "Жители Татарстана могут рассказать о добрых поступках в соцсетях - Челны-ТВ",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-02T12:50:14Z",
       "likes": 34
-    },
-    {
-      "id": "p_volunteering_news_2366066116",
-      "title": "Добрые дела на всю страну: четыре проекта из Подмосковья вышли в финал премии #МЫВМЕСТЕ - Официальн…",
-      "summary": "Помощь людям, приютам и природе. Источник: Официальный сайт Правительства и Губернатора Московской области.",
-      "emoji": "🤝",
-      "sourceName": "Официальный сайт Правительства и Губернатора Московской обл…",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZGF5dmQ4QUEtQndhOVUzdEc3WEFZbnRrLVFNcXMzV2c0TWdENllkR2RkYzRWZEV4UXpiOHVqVFhxa2NDY1pEV3lqXzh1aDBmVndUTmU4ZVRqS1kydzJicVVROGYtVnFWb0gxbWRLMFlGeWFzTVdHTTZTcWJUdjNuN3hOLXYwSHRvazV0NF9vNnpsejlDMDliVUlOc1NvbThiWlREd0dwd2pFYkhtdmpHdkVVNTZTdXoybGhJWmxWcHo4X1R3NFd1SV9qMDlBVy03U3pnR3hoWlNydw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T09:16:00Z",
-      "likes": 9
-    },
-    {
-      "id": "p_volunteering_news_70007033",
-      "title": "«Полёт добрых дел»: аэропорт Сочи помогает собакам из приюта находить новый дом - Кубань Информ",
-      "summary": "Помощь людям, приютам и природе. Источник: Кубань Информ.",
-      "emoji": "🤝",
-      "sourceName": "Кубань Информ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd1NMRUlyaXYtYURudHY3V1ZzRGFycTN5T3lGRUZmRi1VaV9waFoyMDQ2NFNpR2NVZk11c3BCM3VEcXpSaEx0cmNkZ2pqdTFVODF5alBaZi1LUFY2QjRpY1NUeXpYYjdKMUNDTjJzY0NmdzJ0S1RWbFZ6NmR1b0lUSU5hbXZMVzJzWmVVbkRzQWNqR2NkMWJFZFhJeEswMGtqNGJuRmt1cFNPajdz?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T07:45:58Z",
-      "likes": 9
     }
   ]
 }

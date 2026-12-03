@@ -1,63 +1,63 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-03T03:52:33.969081Z",
+  "updatedAt": "2026-12-03T10:12:47.094839Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cinema_news_2644928800",
-      "title": "HBO опубликовал график выхода серий первого сезона сериала «Гарри Поттер» - Вечерний Санкт-Петербург",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Вечерний Санкт-Петербург.",
+      "id": "p_cinema_news_644742799",
+      "title": "Сериал «Сталин»: о чем сюжет, кто играет, где смотреть, когда премьера на ТВ - NEWS.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: NEWS.ru.",
       "emoji": "🎬",
-      "sourceName": "Вечерний Санкт-Петербург",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMXB2VWt2LTBtXzczVEx0eV83Unp4QjNGRzRycjFhZ2pvUlFQMWl0VmlyWFRnbGRlbnZGbzN4S2RJSk1ZSmMxSlgwaktDX1JOYm5xSVYxdm5NV2pFZGl4S0YzTHl1QkR6cFdyTzZtMjFJUU5fUVlleFVUdm52aXBQMFhHRlNmSm8waFExaG9idERSMzR2dE5fR2dnaEI5Qy1ZNEVkeEx3bktQYkk?oc=5",
+      "sourceName": "NEWS.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcnp4bk55Q2hhYWgzdGVhVkZzLWhQZFo2eV9QTm5aMDRWU3pITGxucF84RTRzRXF5aTRrYTFyc3BqZXFuNG1EZ05jZG5RRzZmSlpuRUVlVlR0Slp6Z0FLbVlwZG9tTnFIYVl1a1V5X1o4dHlidFhuX2pqZDgwZ29mdUFLTVpQZzR2bU54NGFNOEszdE01VGk4dERfczhpVTdv0gGgAUFVX3lxTE1yenhuTnlDaGFhaDN0ZWFWRnMtaFBkWjZ5X1BOblowNFZTekhMbG5wXzhFNHNFcXlpNGthMXJzcGplcW40bURnTmNkblFHNmZKWm5FRWVWVHRKWnpnQUttWXBkb21OcUhhWXVrVXlfWjh0eWJ0WG5fampkODBnb2Z1QUtNWlBnNHZtTng0YU04SzN0TTVUaTh0RF9zOGlVN28?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-02T23:34:36Z",
-      "likes": 10
+      "publishedAt": "2026-12-03T10:05:30Z",
+      "likes": 74
     },
     {
-      "id": "p_cinema_news_1370931091",
-      "title": "Кандидат на роль Джеймса Бонда снялся в «Гордости и предубеждении» с Оливией Колман - Кино Mail",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино Mail.",
+      "id": "p_cinema_news_3684966873",
+      "title": "Третий сезон «Хозяина» с Денисом Никифоровым стартует 7 декабря - Кино-Театр.Ру",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
       "emoji": "🎬",
-      "sourceName": "Кино Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUXNNUF9yNmtTN1VQQThkUTdIeWQ5QkxfODZzUm5Qc181dlh3ODh2bGp3OWduZzNNdmdyOGZaTTNQQlBBMFk1MTNZQ2dHOEFiN1RSZXgwOUxQSWFTeDRvZ3ZvaDNBd2VRTTJIMHhaRWhaZklrUDM4ckdxLWZPbTZqNGZmM193NkpIZ1BQamxFbEIyVG5jNEYwZFVNT0FxQkxCNTJ5aTJ2akkyWHZoM3RJNWRndHlWdjh4NkE?oc=5",
+      "sourceName": "Кино-Театр.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93b2ppZl9Qc1I5SW0xX0RaYVRTcGJJMTFvTHRGQzVhaHBETDMxR0theFlucEZndGI0NzNfQksxaDZpc0ZjSEpiNDBVWlFlNGxaRUl2X3p2VUlnc2p3X1hjV01ucw?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-02T21:37:27Z",
-      "likes": 53
+      "publishedAt": "2026-12-03T08:45:12Z",
+      "likes": 5
     },
     {
-      "id": "p_cinema_news_3796224725",
-      "title": "HBO объявила время премьеры сериала «Гарри Поттер и философский камень» - irbis.spb.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: irbis.spb.ru.",
+      "id": "p_cinema_news_1135530498",
+      "title": "«Хозяин-3». ТВ-ролик - Кино-Театр.Ру",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
       "emoji": "🎬",
-      "sourceName": "irbis.spb.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdDlEY2p0RTBsM0xTN3ZnYnB5Y2p3Q3RtRUNaQUM2RjNZT2lCTG5sMWczdEVXQlhzamlhZ1RFeExXR1dtcDNBcElfb21GX2lTZnNRaTVuc2VfMFdJX3o0Z01YYUh6bTdVZXJKSWtsZE5qV0FOQU4zdlU3bkZtdlo2ck5IYTVMcXRVZElUQ0tmRzR2VG9WakVwU0xrUVpPZm1iTm9mOUtBRV9lUkk?oc=5",
+      "sourceName": "Кино-Театр.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XMjlFeWd5SFMwN0lOMWJhdjFxVEVvTGVNWk03UU9jc2QyanVLVi1LUmtIRXUzUU9rMlFOOUpsdVg2OGJ0TmNtdTNRVXNScTg?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-02T21:32:14Z",
-      "likes": 85
+      "publishedAt": "2026-12-03T08:45:12Z",
+      "likes": 7
     },
     {
-      "id": "p_cinema_news_1680114246",
-      "title": "Вышел первый трейлер фильма «Вольтрон» - игрового продолжения анимационного сериала 1980-х - prospe…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: prospect.com.ru.",
+      "id": "p_cinema_news_4271409960",
+      "title": "«Осколки» (The Shards) 2 сезон: будет ли продолжение сериала - kinoryad.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: kinoryad.ru.",
       "emoji": "🎬",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbm9YNUQtMDJrdVVBU21xR1MzYkh5ZjhRRVI1dXZWVTE2c3Q3dEhEbWtGS3o5bF9fR09wUFZPcjUzZVlEZER2R3haYjFpV24zRElMVTVvdWM4LW9GRVdyRjNheG5jTzZoRXpjM1U2ai1LNnJUdV93MEtoXzZrdHR4TDNIT1hkZzVBcDQyckczYW9XYlBvamlmaFBjbWNkY0JoSmpza0VrRTdFQUdOVl9FcWVnRDRnNGFvdERObzdrSHZub2diOFhj?oc=5",
+      "sourceName": "kinoryad.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTXhkakdKa1JqZEkyeXNQQTZpc0NRVGNDdEdERXdKMVplWmc3M09uTHM4VHhVTjBCRTdpYWVucEFiNzdrZXZtaDM0MVVwcFc2OTBJVWI3ZVVIYTFVMmVqMElqNDR5Si0yd05DcGRiTldCckVHRXRqdHU3eG91NzVlZDU3RlB1ZkRESFNzZVJDdmk?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-02T19:21:18Z",
-      "likes": 59
+      "publishedAt": "2026-12-03T08:00:52Z",
+      "likes": 45
     },
     {
-      "id": "p_cinema_news_3748237265",
-      "title": "Вышел трейлер комедии «Ё» о писатели и его клонах с Яном Гахармановым и Ильей Любимовым - prospect.…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: prospect.com.ru.",
+      "id": "p_cinema_news_3270987773",
+      "title": "«Гордость и предубеждение» от Netflix: почему новую экранизацию обсуждают до премьеры - URA.RU",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: URA.RU.",
       "emoji": "🎬",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb1ZvMm1OWGR6ekZUNUFzVUlhcWw3QWdKd1V0S0wxZnF0eThiTG9hc2FIcHI4ay1BUjFVVjBmeW5SUFFCQ2RmQjFVbDBlcDhUU0p6RFJicEtsT2xEcGt4SkVJeEY3WHVJX0ZEU0Q3dm0yYUlPNGJpRXRBa0YzM09TU1BBVHhhMGhQa0xhTWlFQUJ5M1JuZUpPT1pvdDZiQlI1RGVwSF9aM0RVOG5Hc1NUWUNScnVnSUFTUXpHbUpqN3JsM2F3M2d4OA?oc=5",
+      "sourceName": "URA.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBLVkdxbHdYdGdYYWg2eDFQNkNrWktZc2xnN1VpNzgyalpVeWpEZzRQdEZKMV91c3JHWFZIMnlFZUd2czQ0czZndVVCZGk?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-02T19:21:18Z",
-      "likes": 43
+      "publishedAt": "2026-12-03T07:52:00Z",
+      "likes": 11
     }
   ]
 }

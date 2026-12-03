@@ -1,63 +1,63 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-03T03:52:33.969081Z",
+  "updatedAt": "2026-12-03T10:12:47.094839Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_food_news_972285145",
-      "title": "Бренд-шеф Режевцов предложил приготовить жюльен в кокотницах на Новый год - prospect.com.ru",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: prospect.com.ru.",
+      "id": "p_food_news_3366527791",
+      "title": "Надежда Бабкина рассказала, какие новогодние блюда готовит для родных - Newsroom24",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Newsroom24.",
       "emoji": "🍜",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMU1qN0tUWjRPYjA1NUt6MVU3TEE3QVAzVWYtVzlhZzZVMDNPX1dWb0xCdy1hNHFjWGpnVTBCT25YTmtHdjk2YlY2TzdtUVo2VGpEenNuQzJyOXhuTXNyc2djZVNkTVNfcXJsLTk1cmw5UjlXMUlOMlFhcVVOd0F3blluR2dmb3NGMFBoRXlnVkVVcGFPMW9PX1hiRGlMcjZjYjJ4VDBDc2hGWFBuX1FwT21tcGgyUnM?oc=5",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CUDA4cjhEVVJZZElFZE9yV1N4Szh0Z2ZLY1Y0WVZjcWNhTFZlZnN0SWlYUEJlcmVoM2tjYXpNR1gtcWlHVGRXUEpoQWZkRWROU29WLVFVR0VNRE5TLVBlUHJYXzNEOWt5MjMzS1FzanZ6a1E?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-02T22:57:56Z",
-      "likes": 14
+      "publishedAt": "2026-12-03T09:26:13Z",
+      "likes": 59
     },
     {
-      "id": "p_food_news_2718841425",
-      "title": "Мясо по Французски из Свинины МОЙ СЕКРЕТ ПРИГОТОВЛЕНИЯ - YouTube",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: YouTube.",
+      "id": "p_food_news_3655627981",
+      "title": "Надежда Бабкина назвала блюда, которые готовит на новогодний стол - Newsroom24",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Newsroom24.",
       "emoji": "🍜",
-      "sourceName": "YouTube",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JWGNMcUE2aE5PNkp2NUVrUVBOdE8wTGFfdGlGUHR6Z3FQUGtxVS1wa1FfM0xaQ3EyMFl0dHdlcmZ0TF9QN0N5UTNDMDM5cDQ1c1hYWTRFZ0tZaEE2?oc=5",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XQ1d2ZVctWUdKeTRhbWJwaGlQNW1uUDJVOGpoZDlFQzRWdUFBVVkzSV93cjMtMExDM1RQSzhldVVLMS1DLTY0Z1QwY1FTaXhlaFlNeU44ZC10dDhtRndlSkNrZEkzSTZTanVRS3ZR?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-02T17:00:22Z",
-      "likes": 90
+      "publishedAt": "2026-12-03T09:23:06Z",
+      "likes": 70
     },
     {
-      "id": "p_food_news_3376095418",
-      "title": "«Первый, но долгожданный»: лидер кулинаров Черноземья оценил новый ГОСТ русской кухни - Горком36",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Горком36.",
+      "id": "p_food_news_3601004777",
+      "title": "Аналитики выяснили, какие новогодние блюда россияне сочли самыми трудоемкими - 46 ТВ",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: 46 ТВ.",
       "emoji": "🍜",
-      "sourceName": "Горком36",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNmc5WDVReEltNUczcVFVbHhXc3M3YjZTY3luUmVCYkxsUzF5QWpXd1hMcDBqVzlTX3Y5Qk9ual9zM0VpU21aOUpPdzRPaGg0ckJJRXZBWDNSamhFY081YnBNUTloeTlGQzFhWkRxVld6SUhrWk1zVG1veHYtenRISzBxaVBYMkxRQ1NldzBuZk5mLWR6NXYwNm05c1VkZjl4SXhIUEhmRTdGcnh2ZXZWNWVXWlM?oc=5",
+      "sourceName": "46 ТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONFdOVVdKc19oODd4ajd5N3JfVnY0UzQxSVdNcVpEOVJvMnc2eWdUMkg3aExXVUtITkwyeFg0MnZjMjhXM05XaFFUc29VNkZJZERRU2E2N3JSNTQ1b0syTDQ5WjY2UnF1OXFKVEhDRDNJVDRGOUpLMEJRN2ZBQU8xWEVCMHdZLUR6R3NzQ2pNbDdiNEhvRWxkTHpOeVRkSWw1alFpUk96TGV0bWhTb2x6WERHOU9xbFVyY3dFMU43NlVXT1NtenVQdjln?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-02T16:47:40Z",
-      "likes": 88
+      "publishedAt": "2026-12-03T09:05:10Z",
+      "likes": 79
     },
     {
-      "id": "p_food_news_2066227056",
-      "title": "7 диетических блюд из форели, дорады и сибаса на Новый год - Здоровье Mail",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Здоровье Mail.",
+      "id": "p_food_news_552288778",
+      "title": "Новогодний стол 2027: как подготовиться и что приготовить - http://progorodchelny.ru/",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: http://progorodchelny.ru/.",
       "emoji": "🍜",
-      "sourceName": "Здоровье Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM3RFR0JVZ2pqRG1fMVBvYjYwb0JwQ0NPdk5QcGxrQ216amxfdV9Ib2cwUHVzYTUwb0FyVWVCdVJWRmNTQVNfVVBDLWd4LUg5Z3ZIZjhEbFdjLUE3QmJPLVNydnpCOG1KLVFaUnVjV28wNUlQTGpONmxtTGowWGY3Q3d6TkM1OFJTT2hjZ1h0OEhEcWNFNzRFOUxqcFhsS2Y0Wk5JX3hzWnVCNUI4TjU4NTBlYzBCOFZzRWdLSGVhalgxNHAzdnZnRkRkSm9WVGV1UEVfcA?oc=5",
+      "sourceName": "http://progorodchelny.ru/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMUl5ZlVvSktuTW51TDlVWXUxU2h6YURDb19EVWpBUzQ2dm83Si11TDBmdGF1WF8tR3cya3hDOE00ZmJHTW1oOFEwdXNweU43dVI1bEFOM19YV25aVEhjRU9LT1F1T20xa0NQRDFXd29lUTNKVlRockZVeHFIc2lnYlR1VlJZYXotdFYxSEp5akpMYlNaN1dhSm02NA?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-02T14:00:33Z",
-      "likes": 75
+      "publishedAt": "2026-12-03T08:58:00Z",
+      "likes": 38
     },
     {
-      "id": "p_food_news_3870605645",
-      "title": "Вся жизнь уложена в паровую корзину: почему китайская кухня стала наследием человечества, а не прос…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Правда.Ру.",
+      "id": "p_food_news_2494695386",
+      "title": "Фестиваль «Гастрономический букет» в Могилеве. Узнали, как в ресто-баре «Colette» «классику» подают…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Magilev.by.",
       "emoji": "🍜",
-      "sourceName": "Правда.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8tYW80bUtkM3dtbzZKZGFzMWdVNmx5RVdxZ0NyTzNkYmMzRW9udzlTRzVvUkVVNmlRSE9DeTkxUEY0bXkxOExGLXBpWGVXb3NaY3ZFVmlaR0IwR0NWeUhNR21BTm5XSno2MGZuSjJQVGZjaWJ3RG92QQ?oc=5",
+      "sourceName": "Magilev.by",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaDJwY2lkNTVtLTFWVFBoVVdkMVRlSmJSa0VSWnFXNHV5ZDUzWUk3WTRoNmRYZmZrZ1JBZzJ1Mk1RWFFNSjY1OGhhQmJaejFtSldVZEtwYVIzdFcxZGswcVZxMTkxSGhxSGJmeUxJTTVraFRabDV6UG1zN1pOZ2lhSGhUS3lmVzZwLU1MMnVPNDhrWE1YZ29VM1NhWXVhaXVTZFFsczg5STh0dUo1ZXVMVjFFaGxJeTYyMXozbHUxRDlvaVBibVJCTFhfOFBoLUFtR3JEc0wtMnkxQTlT?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-02T13:24:00Z",
-      "likes": 40
+      "publishedAt": "2026-12-03T07:40:00Z",
+      "likes": 45
     }
   ]
 }

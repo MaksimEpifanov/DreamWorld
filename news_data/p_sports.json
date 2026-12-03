@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-03T03:52:33.969081Z",
+  "updatedAt": "2026-12-03T10:12:47.094839Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_3542887929",
-      "title": "«Монреаль» проиграл 6 матчей подряд, 5 из них — после обмена Ларкина - legalbet.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: legalbet.ru.",
-      "emoji": "⚽",
-      "sourceName": "legalbet.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWDVYNldrcUNRR1FXWHdqUUQ3U184VjdrdG5WTktsZGJSWVNGdk1fUXZETFRVaVItSHZaVkxGYjRmMFlGY0NKaHNRVjhtcTkxTmtUQUJCSlA0SWNqdzl2V2d4b20waVJZWllhSEcxczJSd21lREFqWjVjZlA2eWdwMGFJc1M3RkVIUVdlaFR2WjZnRjJYemc?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-03T03:50:35Z",
-      "likes": 92
-    },
-    {
-      "id": "p_sports_news_688920068",
-      "title": "«Тампа» без Кучерова победила «Монреаль» в матче НХЛ, Василевский признан первой звездой - Матч ТВ",
+      "id": "p_sports_news_922916781",
+      "title": "Хоккеист «Эдмонтона» Подколзин: «Кейну я сказал: если приедешь в Россию играть в хоккей, будешь зве…",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
       "emoji": "⚽",
       "sourceName": "Матч ТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeG11bG5pU2Q3Mk1ibWliVXd1aXFBeWppUHV4UTU3ajlTX1ViOTZ4LW1sMzU5Q2hXNlpJNlphMGpaeVRmdGt1X0ItX3N3NTFuaVN1NnlzMFlOYVNER1JSV2NCNFF3UmVMVUNnclhLMUpXdm5pZTJ4ajNaQXdDN196OVExSUVBaTJLdXRtQjIxTTlFcUFDOWZ5X3R2V3ZRampIa3dHNXhqaEJBMUNZUmZrZkJHT1NicnhVaDhvQm50TU5sNl9RY3R3djZiOFRfdw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWHVXMGhKR1FvRVlnbzc3VGpyQnlyWlk3a2xKOFo3RWt3MF9naGJEZGs2VU5haUpsWjBLYjlueVdscDF5YkJHRm1aV1dpemlMVWxaSmI1T2E5ODVQNlA2cTV2X0RYRF9pY3IyemlOZXFQWVdQeFZ1QnF0SFAzMkMxeHFwTDNuRWxROFV0b245di1HUWs4a241M2dlNS04R0Y5eS02S04yQTNJMHpCdkdNb3ZHQlIzQXkzTGV5UTdITU43eHFvNUpQMnIwX1pHQmVrNFJBeXZ4UVRvS0JSVHF2QjVEMA?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-03T03:40:45Z",
-      "likes": 81
+      "publishedAt": "2026-12-03T09:51:30Z",
+      "likes": 53
     },
     {
-      "id": "p_sports_news_2011701336",
-      "title": "«Тампа-Бэй» одолела «Монреаль» без травмированного Кучерова — Новости Хоккея - legalbet.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: legalbet.ru.",
+      "id": "p_sports_news_4103522386",
+      "title": "Сергей Светлов высказался о принципиальности матча между «Металлургом» и СКА - www.championat.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: www.championat.ru.",
       "emoji": "⚽",
-      "sourceName": "legalbet.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTHFrNExCS1hHTHlYd3A5Ui1LQmJiU3k3Ty1kQzBYSlYyUU9iS2pDMFJlMjdBX192N2RRQXhpQVc5SVoxckVWZTFmV1N2RmcyenVCd3E1UUZ6Tmx3c2x3ZVowRW9RY3Z5QXFlbUZpVE4tMVZ4T0VCNDBPX3U3ai05RUJkSk5BcTQzVjYzOFotQUxDZ3ZzYU9V?oc=5",
+      "sourceName": "www.championat.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdWF6bXJpc2g4QkI0clg1UUt3OEd2UlIxbHJRM09JcTJidzNySU0tT1Y0QVhIeFVZVDNPeEduYjVVNFp3Y3FHUEROY3h1dTF1SndvbFEyQWhDUmZpak9la1B3NUlrdEdfUzlrM1VOWEVqYWIzanJhd0Z3TGQ2M19UUGRCREFKRmctSERzX1M5bEw0T2ctdFBPZFp1MUNKb2Q2blpTMFJZMktYVmdIMjdRV3JYUEtjeUJTalBPbmEybFZFdTZHOWc?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-03T03:33:21Z",
-      "likes": 11
+      "publishedAt": "2026-12-03T09:45:04Z",
+      "likes": 37
     },
     {
-      "id": "p_sports_news_1948093148",
-      "title": "Малкин забросил 10-ю шайбу в сезоне НХЛ - sport-express.net",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
+      "id": "p_sports_news_744133121",
+      "title": "КХЛ представила команду звезд по итогам ноября - Sportbox",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sportbox.",
       "emoji": "⚽",
-      "sourceName": "sport-express.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSE0zSnY4UW5iNUthMjREdDFLQ3A3a3hhNXhrUG5UeUNnNGc1eHlWSlFOUzNBUTZ1OHYxblZrVzNkRU9mNFVDcE1ScXJUQlItQ2ZvV3hBMF84LVFYMDBYYk5jRHlxc2FxbWxCV3BaMkhyODByQndkdFVJVHFZeEhkZW1OQXZlWUQ4SjFkbnhWQkU4aXpIZmZybGdqZ1NQYURZMlJwUDFmZVU3WGstR191WVpTX0Izc096ZVFJNC1sVnZ5UQ?oc=5",
+      "sourceName": "Sportbox",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUnJDd3VxbXR4Uy1rZnhnREtxQVVvSmNxVzAza0RvOExzaWlOSVpFZEp4cHVVdXRsTDhOQ0U5NlJhTjRrMXBHQXpYeXRoc0VYaGJUOWJrLU0zdEdsYUJyYThXbkl5ODN1bWRHb3kxNlJiTGNld3ZnYWVXcVBXWGlVSzFXMUFFM3J2aktxTDBZcDAzVm0wU2NWWWdTM2ZFc0pvdC1MbzRPVExXMTZqSEhvb3ZDaVk?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-03T02:09:00Z",
+      "publishedAt": "2026-12-03T09:07:03Z",
+      "likes": 70
+    },
+    {
+      "id": "p_sports_news_2367647351",
+      "title": "Расписание матчей НХЛ в ночь на 4 декабря 2026 года - www.championat.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: www.championat.ru.",
+      "emoji": "⚽",
+      "sourceName": "www.championat.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNODBSUmhSTHNyX2l1WGZGaUxsUFBMUHE0d2huYnA2TjIwMk9kSGRBMFBsNnZEWFV0QmlPQWpLbFIxQkgyOUJ6UVhEcUd2aWJ0MmtYaktITlhlM1ZtdGk2aFQ5Z2M5R2ROenRUUG9yNXBlTldhcjJ5TTNaOUtiZ0FWWmxPLUNzLUQ4YkRZMVkyRG9GSUVfWHVnc045cENkR1hzOXotMUJaYw?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-03T09:00:04Z",
       "likes": 85
     },
     {
-      "id": "p_sports_news_3161200325",
-      "title": "«Теперь понятно, почему ты столько забил». Аллен — о затемнённом визоре Овечкина - https://www.cham…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
+      "id": "p_sports_news_3039748096",
+      "title": "Отметили Малкина второй звездой в НХЛ - StavkiPrognozy.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
       "emoji": "⚽",
-      "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdHBkOWl6bDdxVnhTakZwZU9ySjBmZ19IbjBIZ01hMDBLOXZ2b2RBdHZiYmpmNlYtRi0wWHVwWkg0ejIwR21XelB1cVNvX2stS21QUjZ5dDRJTVFwTjFSLVpZdHhYX2c1ZXI3Z19GNTVsTlVBTUNYMnhDT3BzLWZlNkZsODhnVmFPbmJwQnhpZ09pNS10SXJnUUFaVDhTUkVKU2YxR05RTUpQdHVOVjBzWVd6YnFKRDB6LUVyYkdRZ3RhUDdZdFE?oc=5",
+      "sourceName": "StavkiPrognozy.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdWNZUkV4MW9Iam9RQk90b3ctZkJtY3pCa0JDc3FobTVaOVpaUTEwUC1hRlNwNnVqS3VPMndyNGFQOVliM1ppN19DRWtlQWpJQXZPcnRCQzRZdTVpNDFOaloyM3FhQWJPMUt1Wm5xUnJMNGhzZnNjQTI5RmpXLVlIQk5WR2pGZw?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-03T01:00:45Z",
-      "likes": 22
+      "publishedAt": "2026-12-03T08:56:00Z",
+      "likes": 41
     }
   ]
 }

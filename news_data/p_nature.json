@@ -1,9 +1,20 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-03T03:52:33.969081Z",
+  "updatedAt": "2026-12-03T10:12:47.094839Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_nature_news_4053484228",
+      "title": "Дикие олени Камчатки ушли в горы: заповедник просит не беспокоить стадо - KamchatkaMedia",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: KamchatkaMedia.",
+      "emoji": "🌲",
+      "sourceName": "KamchatkaMedia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzTV9tcVhBVkEtRy1GTDZuTTlWLVJwV1hXelY1cGpCa2tBSi1ubU5la2x6VmNvNnpDV2pHY1B0cVlacHBpb3djVkpZLU9jajB4?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T04:10:00Z",
+      "likes": 64
+    },
     {
       "id": "p_nature_news_2688197715",
       "title": "В США состоялось открытие крупнейшего в мире надземного перехода для диких животных. - Vietnam.vn",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-02T16:35:12Z",
       "likes": 85
-    },
-    {
-      "id": "p_nature_news_2681183065",
-      "title": "Хищник вёл себя как домашний кот: почему видео из лесов Приморья поразило мировое сообщество - Прав…",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Правда.Ру.",
-      "emoji": "🌲",
-      "sourceName": "Правда.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42Zk5DWVpnS0F1N2NyM2ktUklzV3dIaFpSaVhKcVZ1WTRNM2lObTg3UU9LcHNsY1BXR2NzN0NHSVkzSmNtdE5sazNKeEZrcHVvYUtjbm9KM01HOFBoMXFuUlQ3ei1aM0p2Q0hCUkNIVkhnRGhOZWc?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T13:44:00Z",
-      "likes": 48
     }
   ]
 }

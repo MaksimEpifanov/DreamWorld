@@ -1,63 +1,63 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-03T03:52:33.969081Z",
+  "updatedAt": "2026-12-03T10:12:47.094839Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_2469364858",
-      "title": "«Десять из десяти»: книги, которые стоит увезти из Дома творчества Переделкино - Maximonline",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Maximonline.",
+      "id": "p_reading_news_1063795203",
+      "title": "Вышел в русском переводе свежий роман Кейт Аткинсон «За нас, благородных душой» — Литература - Куль…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Культура ВРН.",
       "emoji": "📖",
-      "sourceName": "Maximonline",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ3R5ZU9aeXJ1Y1VDTkhGYVZ4cERIUEVwUnR2MkItQXc5UklaZ1RON3VGZzU0US1FbEUzdXotOE9MOEgtSjhaaDZsSDVoNXV4YUNXZGNWRnlVc1JiRkRnTXdfZlRpcTE4TGlQaWQ5NUNrUHVpZEh6ejJKakN4TUh1OExGdkRoc1NjVUhiUjJDQWxZWU9sSTNKVnhtbWo4YkF6eXloc2tPdkhWSjNhdWZUUnIybV9MY0ladlBiNHI3M3J6cU9GdGJuRg?oc=5",
+      "sourceName": "Культура ВРН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIbnVnd24yY1JTNnVpaklvRjAzRUsybXo1Vmo2WE9ZTmdfdjJIcDM4WUlfNEw2SkxtS1JrSnlpV3NjVlhmNW1mSWIwanJ1UEU?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-02T19:40:32Z",
-      "likes": 5
+      "publishedAt": "2026-12-03T09:22:00Z",
+      "likes": 89
     },
     {
-      "id": "p_reading_news_3127820238",
-      "title": "Анна Джейн и феномен популярности подростковых романов - SteppeNews.kz",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: SteppeNews.kz.",
+      "id": "p_reading_news_2451499157",
+      "title": "В 2027 году издательство «Наука» выпустит восьмитомную «Историю русской литературы» - spbdnevnik.ru",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: spbdnevnik.ru.",
       "emoji": "📖",
-      "sourceName": "SteppeNews.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeTZTdFQ0bnBYUktBU21iUGhJdE5vNDZDWF81SHpaVnMtVjZzZmtkTzdqUWo2RnMxSTVzejJjRDNvS2xYNl80RzA1Nzd3aGFwQzBPYjgzQTQ2WlJvTXF4T1J2LVQzTXBzdHYtOEJFRVlXUV9ub3A2OGYtRmd0Y2lDaldVa2NPa2lROHBYbg?oc=5",
+      "sourceName": "spbdnevnik.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPakZyRkU4Q2lUcnNsSkV2czVjOGJ0NnNlUDRrdERlQlNZQWhZeDNNVER2Qk5uQ01oSkUzWEtkUlZXVFVLdTJuZGJnWkY3OGJ6VXRxS0JFa0gyREN2T1FVZEpoZ0ktZV9LZmlkWV96M21WLXY0YjJISl9NYWxYSkwydVdncTkzVndTSzU0bWw4aXgzSE50SElrbG9oQjZzallYUzJobm83V1BHaUp3MVJyU1FtcGJpaWxW?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-02T18:17:27Z",
-      "likes": 27
+      "publishedAt": "2026-12-03T09:12:26Z",
+      "likes": 9
     },
     {
-      "id": "p_reading_news_1358043306",
-      "title": "Профсоюзы Брестчины пополнили книжный фонд областной библиотеки - 1prof",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: 1prof.",
+      "id": "p_reading_news_54994763",
+      "title": "Интересно взрослым и детям: в каких библиотеках Москвы можно читать, играть и мастерить с ребенком…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: mos.ru.",
       "emoji": "📖",
-      "sourceName": "1prof",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUWh6dmFsTndWNW5fd3VudS10UEszOS1uM0JBMkNCMndJaV82YTRpYnlLME1rTS1ELV8yNGRMZGtQVWRielp2N3R0RlROWk1tdW1UZ0pLVG1vVmZzX0txTHI2NHZLWVJhLVZRWFpPQkFsM1VDMTN6NFBNbWJoc1VnSE9ZREgyUnJyZmYxUnNQeThES1V2aVZKaGkyQVdXNlFYTmhxbEtLeHdmb1FwWUpfX2o2UDR0QVJj?oc=5",
+      "sourceName": "mos.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UYlJiRHlRemR6V2c5ZjZtQjNyM3N3RnpHeDlvWGpOREhDM2ZteXhjaGNCOTRpNHNFUHZEYmR6VXAzdXhSTWlrM3FOczRDeDlD?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-02T17:18:37Z",
-      "likes": 56
+      "publishedAt": "2026-12-03T09:00:09Z",
+      "likes": 87
     },
     {
-      "id": "p_reading_news_2479885158",
-      "title": "/ВИДЕО/ «Книга нас объединяет»: Румыния передала библиотекам Молдовы почти 4500 новых изданий - TV8…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: TV8.md.",
+      "id": "p_reading_news_2001766273",
+      "title": "В елгавских городских библиотеках объявлен \"месяц забывчивых читателей\" - Novaja.lv",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Novaja.lv.",
       "emoji": "📖",
-      "sourceName": "TV8.md",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV2Z6M2F5b2dLNkh1NHpMTzczRWhQUUtYTW9GQnZIUlQzNm05OTlMQ1FqOUN4dkw2QWFWT3c2SF9Kbl9QWmhFcjhkUTdOdWNWSlg1SXp6NkRybkVRZjVmMVlBY2JCek9XbUdkYjlpRXBUeWgybTJTUGw4aURTaVUwN2NaQmEwVzQybkx4am9HMUw3eVNLMExtSl9UelQ2TjE5Y0JyRV8tWFFLM0ZYZmtjcHpjMlJHMi15WGRGNXAzRmNJWXdSN2c?oc=5",
+      "sourceName": "Novaja.lv",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdldnTGV3NTJLNTl4d1ZVaUJuODZIeUFmOXBLNXhpWUVSYnJIZjZKLXhQWmlPZzZMbFFrcGV0UEpYbU9fUF9idU5Id1JOcGZkSm1qSHNFUnJ4NHZQUkY2VzM5SmxaR0c5Z29sSUxnRi1IZEpyamlPLVl0b1ppZFFNNUhpYklaX3VYT1Vad0xZclVaWF92aGJoOFdNUmUzWllmMHd5d2ttNzNaQ2VwMXBENXZRYm1iQQ?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-02T14:50:25Z",
-      "likes": 46
+      "publishedAt": "2026-12-03T07:44:49Z",
+      "likes": 58
     },
     {
-      "id": "p_reading_news_3539458080",
-      "title": "Казахстанские писатели открывают школьникам Алматы мир литературного творчества - Ratel.kz",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Ratel.kz.",
+      "id": "p_reading_news_2255244458",
+      "title": "«История русской литературы» в восьми томах готовится к изданию в 2027 году - ФОНД РУССКИЙ МИР",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: ФОНД РУССКИЙ МИР.",
       "emoji": "📖",
-      "sourceName": "Ratel.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbUZqVHZ4dVVfRkYzcDhqMG53dHJUZmc4Qjk3Wk1udkYwME5pQjNlZllLbWh4NGQ3QkRTUVFBWDhHR0VVbHhpNGphbFZ5MUVteTRFaHVrX05TR2FNYWNSTDlGa0RMekNHd1lmSi1lU1VmYXZZVEpYR3R1a1ZabnN6NHEyUmFnd0ItX01XZElYbmFGT1VNcnQxU0phY1dPbnRJZVFxYXI3YllmQQ?oc=5",
+      "sourceName": "ФОНД РУССКИЙ МИР",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzZDRlY0Fia3NLRHlMM09wdm1Rek5YendIUUFwME1tUWxpaTNVMEdOa3hweVJ2cGRnbUJKU2pqb1RoQ3Vid3hxOHhhdVM2OW8?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-02T13:41:31Z",
-      "likes": 17
+      "publishedAt": "2026-12-03T06:30:42Z",
+      "likes": 26
     }
   ]
 }

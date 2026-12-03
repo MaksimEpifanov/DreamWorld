@@ -1,63 +1,63 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-12-03T03:52:33.969081Z",
+  "updatedAt": "2026-12-03T10:12:47.094839Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gaming_news_1199966869",
-      "title": "За последний месяц Palworld получила свыше 14 тысяч отзывов в Steam, 99% из которых положительные -…",
+      "id": "p_gaming_news_294475514",
+      "title": "Нет диска — нет проблем: спустя всего неделю GTA VI уже стала самой продаваемой игрой американской…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: 3DNews.",
+      "emoji": "🎮",
+      "sourceName": "3DNews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5zc1A2OHhVMVVQWl84emFMaGw1QWY2amFLTjNkY2N2eHJBRjJiTkhWRml3ZkxHY0oySlAxeEJR0gHiAUFVX3lxTE5iNWZndEpNUUhFWlRVT3hOOWlLYjBuOG0zTTk2am9FUmlCbFhQS2hIRUhBUFVsVDZsRVFIV2JHVk9pQnpPcXFXNHF0eG04OExJT3lIVTdrOVEyaUoyUnh5ZXp2M1BYWnlYY3V3dk1NT082R0tuNEp5eFA0OXdlNmVlZjlxTkF1cDBXVTBYRVQ4OWRyeDZsMXl5MFl4T1JybjJWcVNYTUZxdTliU1VTRUNySHVkUWhvMlhaajNMcXg0SmNYR0U4U0stWlU4b0NfRVdLQ3VvdlZ2cThLTGY1THBfdHc?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-03T09:31:00Z",
+      "likes": 50
+    },
+    {
+      "id": "p_gaming_news_2494346764",
+      "title": "Нападающий петербургского «Зенита» Педро пропустит игру с «Балтикой» - Newsroom24",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Newsroom24.",
+      "emoji": "🎮",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YZl80QWJQOHJZRmlNTGhPWnJRTXRjV1FyczFWblc3LVZ5aXJUa19WOHNvNnlacWJTRVhTd1ZUS3FMUV9veUZsbkdfSHp2aVZ3VHhial9XMW5sajRYSzROYTJPMWg?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-03T09:28:47Z",
+      "likes": 60
+    },
+    {
+      "id": "p_gaming_news_3864935371",
+      "title": "С места событий — «Война Миров: Сибирь» на «Comic Con Игромир» - GoHa.Ru",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
+      "emoji": "🎮",
+      "sourceName": "GoHa.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdVdWbzk3Y2NXeGd6TjJOaHIzU0hLSGZ3eHAxVDRCa0xXeEpESnN6VzYtcF9QZk84OHF1WkNVaDZmejFKRkZJSVNURzczUFNkbkRZLU9EZjE1WEdNMHdBMkJsTHBQeFktX21NZDVrblRKSXZ2YzlNdlE5WVZBZi16bF9IMFVRSjl3?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-03T09:25:58Z",
+      "likes": 63
+    },
+    {
+      "id": "p_gaming_news_165664983",
+      "title": "Samsung превратит смартфоны Galaxy в штаб геймеров: игры прорвались в контакты и календарь - iXBT.c…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.com.",
+      "emoji": "🎮",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOd1dqYk5iVTNHMU02b3Y4TEJDVHZpR0pwa0pYZURJWXpISlpCclpyNGdPQmYtajBBZVdBemRDam53Vl9PRmFMcTNNb3g0bkxUNnY4NlQzQU1FNnc2UFBuRVMyX2J2SkZPZm1ILWR0NVV2OUhqUVJnanhQYVJhV2JKZHNDZFNvRGtERThrdl96N2hsSTNsbnk0N3M5Szh1MnB5bXpHQk15NGNlNE5qSDJQOEdVUlFNVlFZSzJ1cEFwSk5PUzhqVmM5aWx30gHKAUFVX3lxTE53V2piTmJVM0cxTTZvdjhMQkNUdmlHSnBrSlhlRElZekhKWkJyWnI0Z09CZi1qMEFlV0F6ZENqbndWX09GYUxxM01veDRuTFQ2djg2VDNBTUU2dzZQUG5FUzJfYnZKRk9mbUgtZHQ1VXY5SGpRUmdqeFBhUmFXYkpkc0NkU29Ea0RFOGt2X3o3aGxJM2xueTQ3czlLOHUycHltekdCTXk0Y2U0TmpIMlA4R1VSUU1WUVlLMnVwQXBKTk9TOGpWYzlpbHc?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-03T09:19:05Z",
+      "likes": 6
+    },
+    {
+      "id": "p_gaming_news_1764013307",
+      "title": "Выручка Steam впервые упала в ноябре, и виновата в этом GTA 6 - Shazoo",
       "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
       "emoji": "🎮",
       "sourceName": "Shazoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNmZ1aG1rRlJ2aXhlZUJXQ1FpQ0hpUW5oWkZYb0hnSFl3dVpKZnR0MU92NkhZT196MUVRU2xYODNRdjN1OENyV19GMGZDNW1XaFhneV83Nl9Oc1c2cDhKTjY2WTNTaWh1d2tFU1NBZ0p2dnEzUGMxYzlKcEJiOVluUWx3a0tqY3hwd1lsS05UeWpzb19fb2JnTHBZbFpQQVFTdEtIS2pqNlFiQzJlOXNoa3dUM0VTZS1YY0hqWjJMcnRmOWdVQkJCTjIwTXU?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU3JsUklxOXBDU0Y4bEtBUzhsNGZGNWNJclZHbWtPQjhjMVN2aW5zWGxTaFhTZUxVc1lIb29sdDZUdnVteWpfeDhIX2dTUW1xVlJtTjdXV21sR2tpMTRzZXFvX0I5VDBIdzFhWFFfV0FhY0xfUERxdEVBNDhSSUdSdWxfbmZDZ1l3MHJZOC0tejFoUFJDNVZqak9YTjdodw?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-03T03:00:00Z",
-      "likes": 91
-    },
-    {
-      "id": "p_gaming_news_1282225496",
-      "title": "В Dota 2 вышла вторая часть “Тёмного Карнавала” с новым кооперативным режимом - Escorenews.com",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Escorenews.com.",
-      "emoji": "🎮",
-      "sourceName": "Escorenews.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd3h5NzRDN3UtLVpLUkt5MVVoSEZ2aUh2YnNsVWk2WEI4T1c2RTI3ZXdTMlR3OGtwaWdia1dBdXVjeWx5dlAxeFZjbWtyblB5UWs0MXliMlJKbWVld3hnSEtvWWI1TXpzV05jOVhwQS16alVkbnZ3Q3g2ejY3VGVQdDF6MmVGSXllZnJLei1BQjlxQjY0NFUzZDlOOEVnRWpWNVZ5eVY2UzJ3RENtLUtzUGFaeUt2d05OQlZpbG5R?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-03T01:26:00Z",
-      "likes": 45
-    },
-    {
-      "id": "p_gaming_news_2677241209",
-      "title": "«Это будет что‑то особенное». Бобровский — об игре против «Флориды» - Матч ТВ",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Матч ТВ.",
-      "emoji": "🎮",
-      "sourceName": "Матч ТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYkdzTy1HNk1VR1dJb1RfNjJHa2JFM3ZjbV92N3YyVXlmSE5POU04Yk1VOEhINVVJNDdZRmFtYXNSQVdEWGRkUGJwZXNfeWhPd1QxWW1GcVNYUzhrS0JIVW1rN2xzdVozdlVNdk9oRGdBbHlzNG5JVzk2UnVVRV9lRUc0M3BtSmFvWldxUGxpLWtaQW5zc0duY2p4cW1UNV9IUndzU0ZjQnVfOWs5VXdB?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-03T00:09:11Z",
-      "likes": 10
-    },
-    {
-      "id": "p_gaming_news_2414592047",
-      "title": "8 декабря в Marathon появится PvE-режим \"Экспедиция\" – он сделает игру ещё больше похожей на Destin…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
-      "emoji": "🎮",
-      "sourceName": "Shazoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdndqdEFTR01RaUtIM2JfVUpnVEE5STZ2b0NCdUpDVWY0aTREWmhwZHZONWcwLUV3S2xRVjk2aUl1MDhGRjUwTzhrbm9VSlJQRnBKN0NiRE5fYkZnM1RsNjhWLXoweWhuTUY5WU9hWUh2WmVqSTMzV19BUW1mTURtNmFGLVFfZ2NxN0hUdUJHeURXYld6dW1MSzBvdjBaYl9PMGVFNVh5TEdWREE1MjdwMElsbFlzZkJFN1E5ZGRROFhpeXBiS24tNTc1RVc2RmJlREowQTRB?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-03T00:00:00Z",
-      "likes": 37
-    },
-    {
-      "id": "p_gaming_news_3484831472",
-      "title": "«К концу игры мы выдохлись». Флик прокомментировал победу «Барселоны» над «Атлетико» - https://www.…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: https://www.championat.ru/.",
-      "emoji": "🎮",
-      "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQzZKQ19NSy05SFpYaE9XaEV6MHAwUnNrdl82dkR3ZmljZnRBSTNoYzl2bzVIOW8xVTJ4VXEyZFI4aDVaUVZ2LTRaLUlabXhTLWFhcVJpS2l2NElnaHNjRmtERWVIckN2OHBIc1ZnY3B4NERrYjM2MUdWWUFJLW5PZEsyNUg0TVY1eWlxSnlENHF4U3lLdjgwU25BZlM5SGd2dXlJT0h2Y1daRkdRZGxhaWlhSHBzQ3o4OG5VRmo3aUt2UHB6WFpVdg?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-02T23:54:22Z",
-      "likes": 33
+      "publishedAt": "2026-12-03T08:40:00Z",
+      "likes": 14
     }
   ]
 }

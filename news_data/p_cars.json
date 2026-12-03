@@ -1,9 +1,20 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-03T03:52:33.969081Z",
+  "updatedAt": "2026-12-03T10:12:47.094839Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cars_news_2397511874",
+      "title": "BYD запланировала выпуск 300 тыс. автомобилей в год на заводе в Венгрии - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "emoji": "🚗",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR3VBZ0o4Vm9IMzhZd2ZEOXVLczJrWkpoWjlEdXdhNzQwMHhGdGFPUW5WTmVfMkpLSmdGcllURkZoS2VuUFFaUWZneElZeXQzbVBBY3BXcnFoUVNKSGNCSk9QWFc5UmhPejc0NWU5WlFZeHBGc1lEVGRYQ05xSGhOanpBSXNFUnItcGJnUE9DY19qV3hYUHp4Vzd0eHFuREw5WHdEVlNDdlN4QdIBrgFBVV95cUxPcWtTUUFsUzVJeDRZQXVHalFYYWh4aVREYVpsWVhZYTBmY0NzR3lQcWFyTUE2ZFZYUUoyRXRteHBmdEs1Tm1sWjkwbXNsX21BY081RVFhUHlUN1dCcFhZMW5xY3RQQXFMZVVEM09KSHJxckd6eEd6R3gtanJyUmM5QTBiS3NKckJCZHVtSDBmRWJhaWE4OFBibDhMS3lzYTJOWnVFQWl0X0JpNW5mZ3c?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-03T05:47:17Z",
+      "likes": 46
+    },
     {
       "id": "p_cars_news_3921045938",
       "title": "В АВТОДОМе назвали препятствия для автомобильного туризма россиян в Китае - Тарантас Ньюс",
@@ -27,17 +38,6 @@
       "likes": 12
     },
     {
-      "id": "p_cars_news_2620263501",
-      "title": "В России предложили новые BMW X5 Long по цене менее 10 млн рублей - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
-      "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONmY2eDVOY2kxY1NnYWsyMlRGT1dsUG9LTDVmMGZOMTBGTnFlWkw1N3VKWXNtazBsSk83UjI5RnJhWlJ0NHdkSUJTNFhmdVh5d3NmalJtbnAya3pldVRkclhEMDFVUnhFWUxJajJZM3VkbF9pejVfZlhzZDBWSHlPd29iemhpV2lNOE1jLWdHWnUzbXhuWW9jbHl6SVlxMFVIQVJ2RUV30gGqAUFVX3lxTE5DUGY5UzY5UUExZHZoRFhnaVFvOEh4S25aTjc2bk0wdW83TUIwemY4VTZFdHFBUXp0bHBqSndKeHIwQkM4cGxHOVlDYXkwQ1hMNFItRDVqbHhxbHhhdVZ3aUJUNUNNTXY5NF9DOFNBam5uY2U0YnMtdVdLSlFkSnh1X0VQMkhmUTFIVlhrSnNGWXRQRTlZQUdrMU03aGl4UVk3VmI5YWF2Y3ln?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-02T14:41:30Z",
-      "likes": 54
-    },
-    {
       "id": "p_cars_news_1606721843",
       "title": "Владельцам LADA Largus CNG объяснили особенности обслуживания газового оборудования - Тарантас Ньюс",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
@@ -49,14 +49,14 @@
       "likes": 50
     },
     {
-      "id": "p_cars_news_559987160",
-      "title": "Ford отзывает 704 тыс. автомобилей из-за риска отравления угарным газом - Тарантас Ньюс",
+      "id": "p_cars_news_4247780248",
+      "title": "ОКБ: средний срок автокредита на машину с пробегом вырос за год на 11 месяцев - Тарантас Ньюс",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
       "emoji": "🚗",
       "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdHptdktFWXJfNzZjWkdNaWtBdVNfcUlHYnhZcTh3cHZtOTgzclNfOVNMOVVDTk5VX0NCb0xjbHk2TGNPb2o3cGN3cUxQRllIUzJEd2pvdG9oNmk5OWRIZE40anpfQnMyQ2c1WUVGRXV1SjFxQjZsd1QxZWpRVUwzbW44VkVnakRzcklLMUZnM3RtNXZzTVhBVWsxcG82X0N0dDVEN1hUTUVDMjTSAa8BQVVfeXFMUGpKcnk0VURaXy1ZaWVNNE9tLTBwNUhiWjlVQktDS0JtNDUyUkkyNTRIX2s0MjdRalNfU1N0VW04V0J1LWpaSFVWbEl6Mi1fQUNvb3lYSWVQTTlsRURhMGtxclo4NDFTRnEzbm8wSTRYNW5aTHhyQWdGR201bTBzUDVxUnkta2JKczdMTVJRZzkweGNCMHJvNUlVVVhOQy10U0h5b0NqZENmLTdXaF96aw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRTRRRkhPMjVwS0hPRGdJM3dJVGdIb2s3MjJkTGt5aXhXM2tmM0R2UENkNndMeUYwdm15NGtseENIcVcxT2duM2wweHhyM1hWcUtTeGt3OGFUZWJLYlp0TmZoazIzZGhRRlV5eEczZ0hiTzFTUWJiajltTlZvVmY1WXc4Z1k3b2dHMFpGOGtSOTRPc1h0VzJDUEdDbTJ0UUw2YUo0eGlxMERZdnpDTU96SG12Y0x4Z9IBugFBVV95cUxOcGpOS3FaUXhibG9sc0JSbWkySVI0SlQ2bDAyR3dyX1ZCVEZBdDctanVDZmtIaUlOdGprTDFpUXBLU1lXdWZFeHhITkFkT090VGV0clpMVVRISDM1MmM4c3JHU1lGS3ZxWmF3UFVmU2lkSUhVSGIxUWRobnpzTkQwSlZITkxWWEtycGw1U0hqUi1HWnptT2JBdDhWcUt0YmhhUFFwN095OHVOV21mRHZLRVhYemxEeG11a0E?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-02T11:41:02Z",
+      "publishedAt": "2026-12-02T12:25:35Z",
       "likes": 14
     }
   ]

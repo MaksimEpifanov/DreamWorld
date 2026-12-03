@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-03T03:52:33.969081Z",
+  "updatedAt": "2026-12-03T10:12:47.094839Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_3433595182",
-      "title": "Подробности о смартфоне iQOO 16s перед запуком - DGL.RU",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: DGL.RU.",
+      "id": "p_tech_news_1180047338",
+      "title": "Сбер запустил «Кейс-драйв» для цифровизации бизнеса с участием студентов - Мойка78.ру",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Мойка78.ру.",
       "emoji": "💻",
-      "sourceName": "DGL.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uT0FQcmhkcm9RXzlNbThrWW9CcDNnamF5YWp3V01SaWRwZ1F1ZnVRb05JOENZd3dELWVCNUM5b2pYYjUyQzN1aDV4VVZGb1A5RlF0ak95MzE1WUpMOUZSSThYRmx1ZFU4NEhxY3V3cG9scWpRU2FZ?oc=5",
+      "sourceName": "Мойка78.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUUxCN05zYUttOEV0YzJnZU92UW55eF9tS1ZQeUh5NW9HQTdlQk5QRVlfMmh5ZjFKdC02QmdLajNaV1dSV3JPZlIyZ1JiT3BCMjNSZ0JTMzN0R29uWnBnU1Y5a3l6RThsYUFnRF9LaGFXa3JPZFlFZ1hvVVVKNFlZV2p5MExzaEo3U3dja1EtU0F2M1JmNU1CZ19zV01kMHIyOHZjZE50OXNJS0hLWDVhejdkLUlNMVJjZHc?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T02:38:56Z",
-      "likes": 69
+      "publishedAt": "2026-12-03T08:19:02Z",
+      "likes": 67
     },
     {
-      "id": "p_tech_news_2071273766",
-      "title": "Университет RMIT разрабатывает интеллектуальные носимые устройства для людей с нарушениями зрения в…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
+      "id": "p_tech_news_303315383",
+      "title": "FAQ по искусственному интеллекту: от токенов до квантования и ИИ-агентов - Hardwareluxx Russia",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Hardwareluxx Russia.",
       "emoji": "💻",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaC1tWFNVSGxDR0x2UXFqczYwdE5tVG9JMnpkNlA1amFtOENMMzd4eHRPU0VaZjB4blZGcUJVa09GM1luWVViUEllSHBld255UXRFWHRTTFMzLVg5aVpJdWFDNlZOX09aTFpTd25OZ1BUeF9FaVJ4ZXhhaTh6LVN5cUk1X0RQTHpzOFEzOHVnTWQ4ZXgzbWg3WHBHaw?oc=5",
+      "sourceName": "Hardwareluxx Russia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWllpRlVaWktUd1pXSy1kSEFQS3ZSUXhhYlhab21veWZCUGtaQ2pWTHQxSEgyY1Q2NzVGOUpsLXNPVkw3ckpxQVZYdnZiR0h3ZjJud3l5ODd5NVZHcTRYS1I3Wll6NGdPV1JmTk9SU2FsR1g3VHp1anNFcE9wem9EN1FRSHJ2UWdob29WRml4RDZTbU5VUVM3ZU8yS1RIUnZrSmZNazZjQmRSMl8xQUZGbDF2TzFXZWpiN3dSZDVEc0FWeEo3czFzVzlXdkcyT3RxZkxrNQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T01:41:15Z",
-      "likes": 74
+      "publishedAt": "2026-12-03T07:38:00Z",
+      "likes": 34
     },
     {
-      "id": "p_tech_news_1921904245",
-      "title": "Действительно ли компания Nvidia поставила чипы для искусственного интеллекта на сумму более 800 ми…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
+      "id": "p_tech_news_3695074941",
+      "title": "Начались продажи Яндекс Пина — носимого ИИ-устройства с Алисой AI и агентом «Действуй! - Компьютерра",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Компьютерра.",
       "emoji": "💻",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV25pcHRDMkVEckpQRW9URGFiLXowTHpPTGtlTjZzY1gtbDdZUFB5dWRYMEVicER0YnVUMzZGMmxPY3BNaWFHRl9VajFFdU1ySzBqbnlxZXI4c3JvamhuV3ZLeEhmajdaaWg0azkwTkVGLWdWRUU0MW05WThRR3hMdVZZYjAtaEVJZ1JrMWFMVkNpR2NOV0tDRDNYenJxeU5P?oc=5",
+      "sourceName": "Компьютерра",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSnhJdGlvZGU0Yi1MSjBTQkdfZVdxbDlJYlVtUDhPaTBQT29UUnMyUzRpNDNmak1rb1Z5c3FpR2k4YUdrc1dKcWpJOFU1WldISXk1cjRMSHdKLUtxMkJhX2RKMGhNclRMY0pTcDBqYU95TGFWMi1XM25xV3RoZkRCR3d4SHVKaEN5OHNMUl9VLUxNMDB0M2VualFhM0lrbmNpRnpXaldCdC1nRlJobzhtOU80VER6ZDJFbWc?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T01:41:14Z",
-      "likes": 28
+      "publishedAt": "2026-12-03T07:07:01Z",
+      "likes": 42
     },
     {
-      "id": "p_tech_news_4093516071",
-      "title": "Экраны с частотой 240 Гц на смартфонах — прорыв или пустая трата денег? - Vietnam.vn",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
+      "id": "p_tech_news_859350348",
+      "title": "Яндекс Пин — носимое устройство с ИИ-агентом Действуй! для бизнеса и личной эффективности - Я бы ку…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Я бы купил.",
       "emoji": "💻",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPazlmTzdYMm41WEJRRUhvRktGQy15S0xjTnByS1FSTG9nTW5pOHA2azJrVEhXazhLNFZOdUcyN2N4dGVSdkpYemh4WkhOQi1uSFNqY05lWllDdVVzNldKR2J6aDQ3MGNpUExlRUNnbk12ZDhmakRkSjdpanZaZVJ5cDBVM2E?oc=5",
+      "sourceName": "Я бы купил",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQVk3ckNwWXA2LWR3QXpCUVczNDhaYzNlaHZDOGtRckVRcE5lTXhyNUsyUHh3LUpxbDNZYW1yWWVnV242LVlYQWYxZVJpWjNpUm5CQkVGSWVJMVJUakRremNCQkl2U3l1V18zS0NzQkcwcE5vSG0tS2tFTnM3QnMxRU55Nk56UQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T00:50:38Z",
-      "likes": 54
+      "publishedAt": "2026-12-03T07:04:46Z",
+      "likes": 26
     },
     {
-      "id": "p_tech_news_171747182",
-      "title": "Яндекс Пин за 20 000 рублей: новый гаджет будет запоминать встречи и выполнять голосовые поручения…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Южный автомобиль.",
+      "id": "p_tech_news_2795297990",
+      "title": "Китайская альтернатива Android преодолела рубеж в 103 млн смартфонов - Anti-Malware.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Anti-Malware.ru.",
       "emoji": "💻",
-      "sourceName": "Южный автомобиль",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPb1RJbEVmcFNiU3pGX0dsNmdfbkc3UmdOc0R6amZaVHhjcHZLZHQ0elhQV1h3eE4wN3FJcTNpNTdDV0RXLXZTRDhaakV5LXNCNGlVNzhpaHVfN0pSeXNkeUlSUGxwYlBzUm9HM0hkbEVOZVUtNS1lOEVXOTE5aGNzTFBiUXR2QXI2YzZZVE1WblE0dWZtRHFuTDk4WlF5QnNJUUJzM09tbGRhV3FqN0dsTWI5b3hwOUtDeFZCM1M0aVVocFVsQWNJ?oc=5",
+      "sourceName": "Anti-Malware.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UaTNEUktBN095NXlvcGtjWkNxci1GNmtDb094NFpfNkVSNWNFV1Y1Nkw4UGc2RERjZDhUNGw1emtGLXR2eElFN19tZGFjZTdKM3pPeU1abFZPaHYtZ0c4cElaeUNpWjTSAWxBVV95cUxPaUNibW1oRkRBNDJNNDZWeUdEVlY0OENlT19aOGl2Zm10SG43SFU1VUtKSEd5NE9MMjh1NlBNMEs3c2c4UnBRY1JtMVZvQVBtRlZZTTZnYTkzS3RoNzNJbnBCb0JTcWpkQ0RWSXM?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-02T19:32:27Z",
-      "likes": 49
+      "publishedAt": "2026-12-03T06:46:34Z",
+      "likes": 60
     }
   ]
 }

@@ -1,9 +1,31 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-03T03:52:33.969081Z",
+  "updatedAt": "2026-12-03T10:12:47.094839Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_selfdev_news_1588653157",
+      "title": "Применение искусственного интеллекта в рабочих процессах - тренинг в Зангилане ВИДЕО - AZƏRTAC – Az…",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: AZƏRTAC – Azərbaycan Dövlət İnformasiya Agentliyi.",
+      "emoji": "🚀",
+      "sourceName": "AZƏRTAC – Azərbaycan Dövlət İnformasiya Agentliyi",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcDFtQURvQkoyQjY2NHktbGdleUJMbldKYUlfUWhpbmU3RF9abmpJR3Bpd0xEOU9TS3hHZGNhcVUwQkNUbkpvMkRyU05oLXFKSm44dnNGelQ1SHFSZlVRd0dpalppNkhHZ3VUNGtGNFY3dHRDRjRqYlFPUFBiUjZwYnBpeVZqdkVlT2NoY1NWcmFfT2pYQ2xYTEJMYlRQVGFYMXVrNEtWNDdzT3hTdjZxTXBkLUZBZmZPMUNaMHJB?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-03T08:44:00Z",
+      "likes": 68
+    },
+    {
+      "id": "p_selfdev_news_2165631903",
+      "title": "В Светлогорске бесплатно выступит известный психолог Ирина Ковалёва: программа форума «Мой бизнес. Мотивация. Лидерство…",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Клопс - новости Калининград.",
+      "emoji": "🚀",
+      "sourceName": "Клопс - новости Калининград",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQdmJPeloweDJic1hZbmExWUZPSS1JWVlzOHllbDVxb01saEdOOVRveU53OGpQRjN5Qi1Yc1FJdWlvMmF0V25JMElBX29aUi05OVBkMF9lSjh5WHdvcGZ2U0xKS2JJR0haRDYzVlJReTkxMVNvUEowT2dmUVFwU1JaQmpJeHpNUGYyOGpObVdqSzZHR3hZX2dsaFpBSGc4cFlRY2JrdjFHUE5jZExOYzE5c0psbVJybXdPMEVQeE5tWFBVOXBWeE9SZE5MSGVVXy11dVBLa0RHZmpqZ085bC04Qm03aVkteVpoX0dETmFlS2hhQ0s4MG9ZRjlLV2cxN3Jl?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-03T07:00:18Z",
+      "likes": 25
+    },
     {
       "id": "p_selfdev_news_2711585647",
       "title": "Яковлев о матче «Спартака» с «Динамо»: «Мотивация будет максимальная» - irbis.spb.ru",
@@ -25,17 +47,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-02T17:55:00Z",
       "likes": 16
-    },
-    {
-      "id": "p_selfdev_news_976457366",
-      "title": "Саратовская молодежь перешла от саморазвития к улучшению жизни региона - Новости Саратова — Регион…",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Новости Саратова — Регион 64.",
-      "emoji": "🚀",
-      "sourceName": "Новости Саратова — Регион 64",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYmQ3WUZsY0JjYV9lRW4zejJHZHc4NXRaM3dsTWg4ZUR3T3RiSE9MOUZ4b0w3Qm1pRjJMaDE0LXktLU5LWmRFcE45X2dzV084NnVYUkd2emU3WUxfT0N3bmRadnB2SkNnQWZDNlJhM19EMTdtUElGWXEwSE15YTdqZ3NlMV9RYlppdE40RENWVFNCTm9hNkE1V09WbE1NelhiZk9oT1JVUGE?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-02T09:18:00Z",
-      "likes": 58
     },
     {
       "id": "p_selfdev_news_1876664063",

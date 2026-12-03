@@ -1,9 +1,42 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-03T03:52:33.969081Z",
+  "updatedAt": "2026-12-03T10:12:47.094839Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_fishing_news_237571987",
+      "title": "В Ростовской области с 1 декабря запретили вылов судака и берша - rostov.ru",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: rostov.ru.",
+      "emoji": "🎣",
+      "sourceName": "rostov.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdTVkTklUd2diTWMxa0xOc04tNFdfVkdNNXhUeU04TzQxY2RoRUxycnZOUHMyeUxNdExkdjBGOXY1RkJuU0pnRDRUNVBFZjVpX1JnX1djQmd1NEZObUpkOE5pNmVlS09aU0tON3dGRjBKNVV1Zk1rWXhTRnFVOEJRaUxlang0SGM2RnhQUGN0T3pfOVhQc19QQVJMSUx2a09zNTdCTGM4X1E?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T07:32:59Z",
+      "likes": 81
+    },
+    {
+      "id": "p_fishing_news_277686107",
+      "title": "Рыбакам на Амуре запретят плавные донные сети - komsagram",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: komsagram.",
+      "emoji": "🎣",
+      "sourceName": "komsagram",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNWxVaFpnWnhGdEZrQmgzQzV6anV5cUdlNXVhd1hjckNiMWgwUVlHR3p4dUFaTVgyQ1RRWEFTbGl5WXBsRVU3T1ZRTEpxVTl0NDczMTlGd0tlOW9kRnpZR1JCZjlJTnRCbF9DbWFxNlN6YUhadkFHdXZCZW1ZNWpxMG5Bb1Nia2lMbnpJcU55OEFQdw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T06:05:05Z",
+      "likes": 19
+    },
+    {
+      "id": "p_fishing_news_581616146",
+      "title": "Новые правила рыболовства в Хабаровском крае начнут действовать с 11 декабря - Хабаровский край сег…",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Хабаровский край сегодня.",
+      "emoji": "🎣",
+      "sourceName": "Хабаровский край сегодня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5FVnk5VU1iYzlhZDExUGx2dHkxb3ZyNVk2NmxqeEJ3d0NITnlhQXJjMWRZT05jOEV3YWtfeXFfR3NjUFpyMlR0eldrZ3JldXRs?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T01:32:21Z",
+      "likes": 74
+    },
     {
       "id": "p_fishing_news_2335956417",
       "title": "Правила зимней рыбалки на Сахалине: что и как ловить - Citysakh",
@@ -12,7 +45,7 @@
       "sourceName": "Citysakh",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9IR25CY3hVOFVyMU05WGFZbkRCQU9POHhKOTBoT3o1MmlUNGtYWGRHWm9oUjZDbmZvbkR2LTYzWEZIV2laa1E?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-03T01:30:35Z",
+      "publishedAt": "2026-12-03T01:31:33Z",
       "likes": 78
     },
     {
@@ -25,39 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-03T00:46:00Z",
       "likes": 29
-    },
-    {
-      "id": "p_fishing_news_4006147362",
-      "title": "Штрафы до 85 000 грн: новые правила для рыбаков с 1 декабря - Novyny.LIVE",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Novyny.LIVE.",
-      "emoji": "🎣",
-      "sourceName": "Novyny.LIVE",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUGdiSnVyQUhOeVJrNzB3NFliX0tCX2h1NkpTck4zU1dIMjVkczVQTmVvaVVka3RNemNCSjlveEJtVWFhTGVuMlZoOVJabGk0N1BERkk1NlZIb3dDZ0FKQm1ULVRra0xUUFFwLU1HX25QQXlqdWtPRG5IVGNUdHNMYU1LTjNhTFl2YTB0YzBpdlJiNU9hWnJMTzVyUm9rYmluaUNpZlB5QVNfbGxk0gGsAUFVX3lxTE9QZ2JKdXJBSE55Ums3MHc0WWJfS0JfaHU2SlNyTjNTV0gyNWRzNVBOZW9pVWRrdE16Y0JKOW94Qm1VYWFMZW4yVmg5UlpsaTQ3UERGSTU2Vkhvd0NnQUpCbVQtVGtrTFRQUXAtTUdfblBBeWp1a09EbkhUY1R0c0xhTUtOM2FMWXZhMHRjMGl2UmI1T2FackxPNXJSb2tiaW5pQ2lmUHlBU19sbGQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T12:10:00Z",
-      "likes": 53
-    },
-    {
-      "id": "p_fishing_news_561815822",
-      "title": "Запрет на вылов раков в Полтавской области 2026–2027 — сроки и штрафы - Кременчуг Онлайн",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Кременчуг Онлайн.",
-      "emoji": "🎣",
-      "sourceName": "Кременчуг Онлайн",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcTVxaTlsaEI1eUZfVlNyQXJKckVuOWdkdGduVDRTRVlKbzZlbnJISkp6WHd2Qm1BSVZtZ2hjRlAydG1BYkVjWVhQbFhmbFVOV1VRT19BZmVKLWI4bU5LaWNRM1JzOE9YREVBWWtUQzY1WUJqc2lkbEJ1NmxBdGlQT1ZYdUNFdkJSak1iSA?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T08:08:09Z",
-      "likes": 30
-    },
-    {
-      "id": "p_fishing_news_457813858",
-      "title": "Новые правила рыболовства на Сахалине: что ждет рыбаков? - АСТВ",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: АСТВ.",
-      "emoji": "🎣",
-      "sourceName": "АСТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiOkFVX3lxTFBVWS1jZGppODE5N3lUcWk3WlR3N2gxeVlZdUxRWWJVTHd5aXlFVExSY19jWWZhS3ZwYWc?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T05:52:00Z",
-      "likes": 76
     }
   ]
 }

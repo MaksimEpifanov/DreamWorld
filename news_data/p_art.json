@@ -1,63 +1,63 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-03T03:52:33.969081Z",
+  "updatedAt": "2026-12-03T10:12:47.094839Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_art_news_773951303",
-      "title": "В Музее декоративного искусства 10 декабря откроется выставка «Платье как событие» - Москвич Mag",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Москвич Mag.",
+      "id": "p_art_news_2447041275",
+      "title": "Память времени - ФОТОРЕПОРТАЖ с выставки классических автомобилей - AZƏRTAC – Azərbaycan Dövlət İnf…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: AZƏRTAC – Azərbaycan Dövlət İnformasiya Agentliyi.",
       "emoji": "🎨",
-      "sourceName": "Москвич Mag",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdkRpamp4Y2QwTlUzRzZxcDd0WGRhOVhYaWdrN0FVeGFkeEZaWWYzNHllSXo3SWJoVEdYbGJleklLa21fY2FyQnFFRFE5RmlJZlNUT3JMZW51OEJHMVJXblJBc25IQ2JNQlFWRWs1c3JuX1l1WEpfVjZPRGtEWGlYRVFUREpwQXlsc1dRTmRqTGQ3SnM5OGlGNjMxMU5iQUNJRkR2TTVjbGFEYktXMG9yTA?oc=5",
+      "sourceName": "AZƏRTAC – Azərbaycan Dövlət İnformasiya Agentliyi",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYXc0MW8wY2pFNVpKcFVycmRwUWZGMjFqbXBMYmVUVnl1aXl1Zms2MTdLZnM3OGVjSjFaZGtCMXYtSUU1eldwQzdDTE83cXF2WUlmOFlOX2FORFJyVFdBNF93UHZLWkZ4SEFDUVBUSVJIMTFla01zRi02U1Y5bkhrREFmS25lZ2lhLVBwcjduX2VFT3ZSbFBjYUVwSHRZbWFvSE5adEtR?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-03T03:22:30Z",
-      "likes": 16
+      "publishedAt": "2026-12-03T09:40:00Z",
+      "likes": 81
     },
     {
-      "id": "p_art_news_928228968",
-      "title": "Искусство и история нейтралитета объединятся на выставке в Ашхабаде - vestiabad.ru",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: vestiabad.ru.",
+      "id": "p_art_news_3822276837",
+      "title": "Как связаны боги и деньги? Рассказывает выставка старинных монет - The Art Newspaper Russia",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: The Art Newspaper Russia.",
       "emoji": "🎨",
-      "sourceName": "vestiabad.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOd1ljNWZMVU55WHQ4NEl5RHRYa21tdnJSbW43S0ppNlp4dExOdkpxVC1PTk5xcUUzXzJnUzg3VUhIekhYQkJpZmxUQWsyeEw1NzlhU3I1NHZQNGxtWm4wcnY4WWc0VUNyRERqV0ZnS0dDVTIxdXR4WTc4cEhkbXVaZm4xYlpiWHhpYUNqNXpzX084NEdNdFFiWUloYW85YjdPTnc?oc=5",
+      "sourceName": "The Art Newspaper Russia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DY2dIdlZlWVpUeWtrR2FPbEt6dU10a1BPTDRNVk5tTDViUkJieFZXVE1lNUc3bFhsZVpXTV90QWRwWTluektjYl85OEdmRm1MZUd5QjdTTW5BYW1kb0lLVQ?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-03T02:42:46Z",
-      "likes": 92
+      "publishedAt": "2026-12-03T09:30:00Z",
+      "likes": 44
     },
     {
-      "id": "p_art_news_292879563",
-      "title": "«Не могу похвастаться насмотренностью». Сафонов — о посещении выставки картин Моне - irbis.spb.ru",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: irbis.spb.ru.",
+      "id": "p_art_news_1959758211",
+      "title": "День рождения Кузбасского Деда Мороза отпразднуют в музее-заповеднике «Томская Писаница» 5 декабря…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: gazeta@a42.",
       "emoji": "🎨",
-      "sourceName": "irbis.spb.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdkloOUxVOW1ZaVE5NzE2bGdYX2xvLXktWklHTVhFVHNsZnM4LV9kRElEZ2RFazlpYjJDOVMzanJqbWNCRkk3VlpTOVNaVFM1YWRBc2h0ZUw1VG9KMWdqaTN6UzZvWWJweHVOZjFxemJtMnpqcXpwb3hERGJZQlh1YS1iakNnR2NYRkJxZFJUcE52eVZOZTZKUnVQYlFROWU3TXdkaHFBeHNwOHk2RTdqWElZdUVQVTZkZkE?oc=5",
+      "sourceName": "gazeta@a42",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd1F6dEhPbzlXMl9yTEl3dEZGUXVuX1BaVzNBS3kyLWJ6aGUzcDhNdm5HWHlyVWY2Y3pOVS1nWEprWjZqR2VXdlN3Vld1YnEzV2MtaWpVSHhsbUFfWGtVeHdSZVJ3UUFNTFdLS3JqdXptYUxtOEtzd0pCS3VQMEwtVFhNUGRtQjB4U0JISGFMdnV3RW5iR0pnMXY2T002WHFsbnpNNVRlY2c3NUIxSXZB0gG0AUFVX3lxTE9EaTJsOG9HRW4xTUM2M1pENDhSSUMtbmJIcUNqbUhuZWtuN2hlTGVHT085THk3eWhhVGZMZHl1cnVYRUc5cTVZSzR6bFBMMm1EVjRpM3ZnTlZTS3VBcmNhSHRueVM4TzBKZzJHT1pCX3M5LTNabFNyT3dTa0RTN0RhRVhfWGhUSVBJUExzeFItNWxLN1ZwNWV2RVRtbzlXakR6Qk9MZ1VJTzJubl8tajhkcW42Wg?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-02T23:58:35Z",
-      "likes": 31
+      "publishedAt": "2026-12-03T08:46:33Z",
+      "likes": 34
     },
     {
-      "id": "p_art_news_2174600128",
-      "title": "С 4 декабря в Красноярске пройдет выставка Алёны Романовой «Недолгое вечное» - ART Узел",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: ART Узел.",
+      "id": "p_art_news_3119864126",
+      "title": "Национальная экспозиция Беларуси представлена на выставке VIETNAM EXPO - Новости Беларуси | БелТА",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Новости Беларуси | БелТА.",
       "emoji": "🎨",
-      "sourceName": "ART Узел",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRnBJZzFNM2tocEQ5dzB0N2RIajh3TkJmX2dRZkE3YXBGUTZDSWFGOE01Ull0MDk2TFc2WDFPX3JWejJOSk8xeHQzN0RmeW40ZmFjazdPblctYjMyMG1JUjYtRTJJeVpNSGkweXdHOVQ5Z1kzZDBBMVdQdmlMYXBUSVVCc2RGaUdnNF9OYmx1cE5vV3NqTFZDaTdpLUJvckxsbDFRQzF5T3l6Zw?oc=5",
+      "sourceName": "Новости Беларуси | БелТА",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVUZKVWJweTFvMzVlY3VIZFA3aklwdkZtZFNaX3NORWVFMFNrQlhIV3A2Xy1uUzVDLVBkQWFDOFhVTnpKTjVmU0x6dVAxVm9SZ05DWmJwaUF5TWhRTjBjMERRVnNpSzNFLURoc3U1SEdTdndFdVNOVUVraVBSQm9qaVI4dl9qRnVrZnRBTDd2MDFGYlZ5aFA4OXJULTRVVzQ4R09zVFgwZDdweVpZcGIxMkZKX3MxWjhqdWc?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-02T23:53:01Z",
-      "likes": 8
+      "publishedAt": "2026-12-03T08:00:33Z",
+      "likes": 36
     },
     {
-      "id": "p_art_news_1019092405",
-      "title": "Весенние выставки: чем заняться в Париже и регионе Иль-де-Франс - Sortir à Paris",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Sortir à Paris.",
+      "id": "p_art_news_2720929339",
+      "title": "Дмитрий Артюхов поздравил сотрудников Музея Шемановского с юбилеем - Правительство янао официальный…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Правительство янао официальный сайт.",
       "emoji": "🎨",
-      "sourceName": "Sortir à Paris",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUWZ1S3NnLW9aanpGWFdJTHRvZkJJRDJiRGJNQlZMRndvZkNoVm1rME9jMjZKVXNteTRWdzhDbUtCR2VEeWtXUTE1ZUw3SjZUaVprdXpBYjh0YWp5MmVseEs1VzdZMkhZMGFmQjZ6NmxkdGJGR19aU0lXcXBaQ3VIdEVtMWxDLWVvLTljMHhPNnBqUVFRQnh6My1JZFdzS3hFNmVHN2ZKblBnaXBRcEU3aVZsbUtlQVFITkxUTUNwZGJqMHBrX01IX0N1ZnpZYmlwbEY0emZ0OEk?oc=5",
+      "sourceName": "Правительство янао официальный сайт",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV2xrWHc3Q012WFNTZ2RHU1F6amxHRXlxX0NGSV9WSHp0YmdUMDhQenVPY1Vzd1R1aFBNbS1MM0VsWXJmdDRuRUlodFdsTm44V2lRS2Nidl81QzFSQ29iTUJ4QWprMTA4eWFrWlFUS3JHT01IQ2FyWVVWdk1rby10MlVGOVdRblZDbXIzVHB1dWZZblpRdkZjREE1c1AxNlJtaHJ5X3BJR0JLQzI1Y0pn?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-02T22:59:30Z",
-      "likes": 25
+      "publishedAt": "2026-12-03T07:40:56Z",
+      "likes": 91
     }
   ]
 }
