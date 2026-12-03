@@ -1,9 +1,31 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-02T21:37:33.515217Z",
+  "updatedAt": "2026-12-03T03:52:33.969081Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cinema_news_2644928800",
+      "title": "HBO опубликовал график выхода серий первого сезона сериала «Гарри Поттер» - Вечерний Санкт-Петербург",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Вечерний Санкт-Петербург.",
+      "emoji": "🎬",
+      "sourceName": "Вечерний Санкт-Петербург",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMXB2VWt2LTBtXzczVEx0eV83Unp4QjNGRzRycjFhZ2pvUlFQMWl0VmlyWFRnbGRlbnZGbzN4S2RJSk1ZSmMxSlgwaktDX1JOYm5xSVYxdm5NV2pFZGl4S0YzTHl1QkR6cFdyTzZtMjFJUU5fUVlleFVUdm52aXBQMFhHRlNmSm8waFExaG9idERSMzR2dE5fR2dnaEI5Qy1ZNEVkeEx3bktQYkk?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-02T23:34:36Z",
+      "likes": 10
+    },
+    {
+      "id": "p_cinema_news_1370931091",
+      "title": "Кандидат на роль Джеймса Бонда снялся в «Гордости и предубеждении» с Оливией Колман - Кино Mail",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино Mail.",
+      "emoji": "🎬",
+      "sourceName": "Кино Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUXNNUF9yNmtTN1VQQThkUTdIeWQ5QkxfODZzUm5Qc181dlh3ODh2bGp3OWduZzNNdmdyOGZaTTNQQlBBMFk1MTNZQ2dHOEFiN1RSZXgwOUxQSWFTeDRvZ3ZvaDNBd2VRTTJIMHhaRWhaZklrUDM4ckdxLWZPbTZqNGZmM193NkpIZ1BQamxFbEIyVG5jNEYwZFVNT0FxQkxCNTJ5aTJ2akkyWHZoM3RJNWRndHlWdjh4NkE?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-02T21:37:27Z",
+      "likes": 53
+    },
     {
       "id": "p_cinema_news_3796224725",
       "title": "HBO объявила время премьеры сериала «Гарри Поттер и философский камень» - irbis.spb.ru",
@@ -12,41 +34,8 @@
       "sourceName": "irbis.spb.ru",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdDlEY2p0RTBsM0xTN3ZnYnB5Y2p3Q3RtRUNaQUM2RjNZT2lCTG5sMWczdEVXQlhzamlhZ1RFeExXR1dtcDNBcElfb21GX2lTZnNRaTVuc2VfMFdJX3o0Z01YYUh6bTdVZXJKSWtsZE5qV0FOQU4zdlU3bkZtdlo2ck5IYTVMcXRVZElUQ0tmRzR2VG9WakVwU0xrUVpPZm1iTm9mOUtBRV9lUkk?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-02T20:06:59Z",
+      "publishedAt": "2026-12-02T21:32:14Z",
       "likes": 85
-    },
-    {
-      "id": "p_cinema_news_1801654371",
-      "title": "От «Мавки» до сериалов на Netflix: на какие украинские фильмы, шоу и мультфильмы выделяло средства…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Судово-юридична газета.",
-      "emoji": "🎬",
-      "sourceName": "Судово-юридична газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRVk5blQ0YW55bEU3a2dOVlhDOXVnRnlaT1RmR0VyaFBQRWVFcHlMR2lKSGR0X3BMRXVOekJtOFRfOEt3X3RyYWVnck53a1pkQTZrVFZtMlZxc1BCZUtOYlMtbXVIT1p3TlBSZjRGSndvLUFMZDJTNEI4TFlqLXM1WWV5VEozcWwtQjhtdWtfOVVDekhkdzF6QjBJLU5UWW1CNXhHTktBY2xDQ0tsd1NWNjE2eGd4dTBYQ0NFcGVFRGR4Y0xxSHp3WTI4Nm4xUXFvNjdOVkp3?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-02T18:00:00Z",
-      "likes": 24
-    },
-    {
-      "id": "p_cinema_news_4078125464",
-      "title": "Rolling Stone назвал лучшие фильмы 2026 года - Сноб",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Сноб.",
-      "emoji": "🎬",
-      "sourceName": "Сноб",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1scnJWQk5ySXo0VlBQajdjbzZrMGN0eDR3d1d5V3FjWVFVaGtLTVJValljU0l1VFZWRkZpTGtJMmpiTzg5OHJMMG5EX3g1V2M0c3c5RW01amVPeUgwTElyc0MzOWlPdGs0REd5VndmdGdZbVZlM3fSAUJBVV95cUxNZG42emQ4Wm1mbmlTRkUyWFJkWV91amtvMDBlTGlZekt6Q0tyNTV0a2tqMDJncllscERSX0c1ZVlYQ1E?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-02T17:55:19Z",
-      "likes": 12
-    },
-    {
-      "id": "p_cinema_news_134830051",
-      "title": "Ночная страна: 6 сериалов, где за расследованиями скрывается нечто большее - Кино-Театр.Ру",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
-      "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JaUxteHMzMW05TUJHMmlMaUFoSlNRZy01QUMyNnBhVnZ2Qy1rU1pwb01qS3VlNlVYNmozNDVnUDVnTV9UTW1qNDQzZ1BzcXF4MmtkdkxCdmJyMEE?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-02T17:41:07Z",
-      "likes": 49
     },
     {
       "id": "p_cinema_news_1680114246",
@@ -56,8 +45,19 @@
       "sourceName": "prospect.com.ru",
       "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbm9YNUQtMDJrdVVBU21xR1MzYkh5ZjhRRVI1dXZWVTE2c3Q3dEhEbWtGS3o5bF9fR09wUFZPcjUzZVlEZER2R3haYjFpV24zRElMVTVvdWM4LW9GRVdyRjNheG5jTzZoRXpjM1U2ai1LNnJUdV93MEtoXzZrdHR4TDNIT1hkZzVBcDQyckczYW9XYlBvamlmaFBjbWNkY0JoSmpza0VrRTdFQUdOVl9FcWVnRDRnNGFvdERObzdrSHZub2diOFhj?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-02T17:01:04Z",
+      "publishedAt": "2026-12-02T19:21:18Z",
       "likes": 59
+    },
+    {
+      "id": "p_cinema_news_3748237265",
+      "title": "Вышел трейлер комедии «Ё» о писатели и его клонах с Яном Гахармановым и Ильей Любимовым - prospect.…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: prospect.com.ru.",
+      "emoji": "🎬",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb1ZvMm1OWGR6ekZUNUFzVUlhcWw3QWdKd1V0S0wxZnF0eThiTG9hc2FIcHI4ay1BUjFVVjBmeW5SUFFCQ2RmQjFVbDBlcDhUU0p6RFJicEtsT2xEcGt4SkVJeEY3WHVJX0ZEU0Q3dm0yYUlPNGJpRXRBa0YzM09TU1BBVHhhMGhQa0xhTWlFQUJ5M1JuZUpPT1pvdDZiQlI1RGVwSF9aM0RVOG5Hc1NUWUNScnVnSUFTUXpHbUpqN3JsM2F3M2d4OA?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-02T19:21:18Z",
+      "likes": 43
     }
   ]
 }

@@ -1,9 +1,20 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-02T21:37:33.515217Z",
+  "updatedAt": "2026-12-03T03:52:33.969081Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_2784604521",
+      "title": "Минцифры вернуло в бюджет 25,1 млн рублей - InvestFuture",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: InvestFuture.",
+      "emoji": "💰",
+      "sourceName": "InvestFuture",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmZWOVp2cmpGWDJRQTdZVVFpNkNwQjV0QkN0YUJSb3VkLUV3aWtYU0tnb0xfbU1rR01JNmZuVUtFanhKQ2o0MVpZbkZUVHBHWEl3WXpOLUN0Z3BoWWVONTkySEVtRHpiU0QzWEdGcWVyR3MxOFNXa19SdlFkSFhiRGctNjFWVzR0ZFNyOV8tN2lBM3FjN2h4Vw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-02T21:40:36Z",
+      "likes": 35
+    },
     {
       "id": "p_finance_news_2673432973",
       "title": "У жителей Чувашии может появиться новая возможность прямых инвестиций в регион - Чебоксары.ру",
@@ -27,17 +38,6 @@
       "likes": 26
     },
     {
-      "id": "p_finance_news_3703843131",
-      "title": "День финансовой грамотности в творческой резиденции «Молодежь Москвы. Родина» 5 декабря 2026 - Моиф…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Моифинансы.рф.",
-      "emoji": "💰",
-      "sourceName": "Моифинансы.рф",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVWxqeXg1RFBzdjVuZlhXbVRrWG5HT250WUhmSC13MVROS1lTdGpGQ3h0TnNoYnlhZzA2eTNYaW50ZGM4R083MVlpZFRWaWxpTUE2cWlmNndsNVN5cnM3ajU4V1NINlRPTll3bTd4V1puN2FIQnpPWlpBWHJqc0phMGZ2bFpBZXY4LW54ZmxZRDc4RnhlSU81S0ZpZ0JHSzBQR2pDb0NKXzZEdEJ0TUZET1dHU2Ric3JjTkk1bktuNzBjUkdzdEFzTHpMV2w?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-02T18:10:54Z",
-      "likes": 47
-    },
-    {
       "id": "p_finance_news_3743734657",
       "title": "«Монетарный поход» зашёл в тупик: прогноз ЦБ по денежной массе стал приговором для инвестиций - Сиб…",
       "summary": "Бюджет, накопления и инвестиции без воды. Источник: Сибкрай.",
@@ -49,15 +49,15 @@
       "likes": 46
     },
     {
-      "id": "p_finance_news_172334297",
-      "title": "Рынок розничного кредитования вырастет на 21% - РИА «ТОП68",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: РИА «ТОП68.",
+      "id": "p_finance_news_1294736174",
+      "title": "На форуме «Россия зовёт» оценили резервы роста экономики без увеличения инвестиций - sk-news.ru",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: sk-news.ru.",
       "emoji": "💰",
-      "sourceName": "РИА «ТОП68",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONUtMSjhNRTRhWnF3S1d2OTE5NlpVb1FaNlN4bUFuUzFjWVJ5TVFyeU43ZnRPazR2SEVncTdBaER2dWNCZU5jY1VDellUYTZCSkhwbXQ4ZTJjVFI5YVM0aXhQdml2S1Rhd1VWTVlnQ09EQ2tDMjEwT1Y0Yk53enVJSGVtT3E5QTF3TmxXNktEdElNUHNMUWNTZTdn?oc=5",
+      "sourceName": "sk-news.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WS04yd3ZyMkNxcFFIejJSbTMySGtzU29CS29nUzZHRmtCa1psZGtlcTFsemI0M21xdUZGSldwdV92ZjZYMUhFMUhscnVUdw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-02T16:18:00Z",
-      "likes": 84
+      "publishedAt": "2026-12-02T14:12:40Z",
+      "likes": 53
     }
   ]
 }

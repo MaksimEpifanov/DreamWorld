@@ -1,9 +1,42 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-02T21:37:33.515217Z",
+  "updatedAt": "2026-12-03T03:52:33.969081Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_335256605",
+      "title": "Осень отменяется, картошка будет летом: пять скороспелых сортов для самых нетерпеливых дачников - П…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Правда.Ру.",
+      "emoji": "🌱",
+      "sourceName": "Правда.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9odVNLQmtiQjhsYlhISFVFc0Y1Wk9ySFE1dEhrSWI4a19qSlR1V0FlU2NvUERKRWZyZ1Z0dVRiSWlmSHZVNnNnZ1ZiYmszblNBRWZJRi1hVVlEZjMwck8tdlBRbFliVFp6TThVVFNtTmI5MlZHV1ZyRHY2WUk?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T03:09:00Z",
+      "likes": 72
+    },
+    {
+      "id": "p_gardening_news_2488066008",
+      "title": "Огурцы растут пучками по 5–7 штук: не сорт, а урожайная машина — хрустят, как свежие яблоки - Vluki…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Vluki.ru.",
+      "emoji": "🌱",
+      "sourceName": "Vluki.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBvWjNBR2FaMXJTaG41M1NWUE0zOGZwZjZZTzFDeHI3bV81dk9MQl9tOWs0UjA5S2EwbkV6WnpkOFI5dw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T01:35:54Z",
+      "likes": 19
+    },
+    {
+      "id": "p_gardening_news_3751355271",
+      "title": "Эти овощи не стоит перекармливать: где удобрения могут только испортить урожай - Новости Краснодара…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Новости Краснодара и Краснодарского края.",
+      "emoji": "🌱",
+      "sourceName": "Новости Краснодара и Краснодарского края",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeXJXZ0VRRWxNZW9yR29ZX3FxM1FHdEk2VzdUM1hyeDdHWER5SUNiRmtVMXJ6OTRVeGtyQWZuZVhjLTBQOVE4bGU4eUMzbmRXN1l1enlOS2pXYUtIeElnTnpuazdqY2RUT3pKazFRc1JWVXNaYVg5X2dzOVd5MW00Q1JUdGRMcmJER1VkMERRTnBYLXdsWGZReUhfeDZ6WWZ4ZjJKT0d3TjAyengxVXFmNElXbTdoNWhvT2hV?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T22:50:00Z",
+      "likes": 51
+    },
     {
       "id": "p_gardening_news_957916400",
       "title": "Ягоды собрали, а работу бросили: одна ошибка в конце лета лишает землянику части будущего урожая -…",
@@ -12,7 +45,7 @@
       "sourceName": "NewsInfo.Ru",
       "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wdVZ1Rk5ldmVEangxR2gwQ3ZhZWJPdE5zMVdOejdfSU5VRHd2YjcteVZYNDk4V3liVXhSOEc5ZUNQOU94eEhjZkRwOHdXd2E1Zll2LURQTWJFMUI4dmZPY0s4WVdSS2hMS0thOdIBckFVX3lxTE1iQXZEMUFiczNCLWNrSFFrTFZucW1wNGJ3VkNSbm5nMEtuejZWejJDeTJKaVNBb3RxaUNEOTRIX0JXdVktd3Bmb2tETDM5U0ktMkZVSUMzMHJYUVpHWkNHeUtLR0xvUDR5clIyZi1ReTVzdw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-02T18:30:36Z",
+      "publishedAt": "2026-12-02T18:36:49Z",
       "likes": 34
     },
     {
@@ -25,39 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-02T11:52:00Z",
       "likes": 17
-    },
-    {
-      "id": "p_gardening_news_3365687837",
-      "title": "На Львовщине хозяин выращивает возле дома экзотические растения, для черенкования использует старые…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: www.seeds.org.ua.",
-      "emoji": "🌱",
-      "sourceName": "www.seeds.org.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWkVQZy1nYkh0VzJMXzlQRmJqSHVpY0Z6eDNqRVhQcTdWQW5fa215OV9JT0V1LU94eWE1UjdCbExZRnZPOVBVcXp3S3RwWGxoYVZzRFAyM01QMC01RWVDTURqeEtJaDNvdTNiUHhuVllSdDNmeVZoOGk0U051QTgzUjZKa1JnM01QakFuaGZ2TkFfRndMN1FPUjAzcE9kZGZoV0FnN21CUXNUWEtDX09WM3Q5U1NQeWMtYlVzTm9fTGtHUHVhVjZfaG85WUp3Unc0T00zOTV5WWFKektV?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T10:32:57Z",
-      "likes": 47
-    },
-    {
-      "id": "p_gardening_news_1755013331",
-      "title": "Крупнее кулака: 10 сортов кабачков, которые наливаются на глазах при одном условии - обязательно к посадке в 2027 - Про…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Про Город Ярославль.",
-      "emoji": "🌱",
-      "sourceName": "Про Город Ярославль",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1KZF9aTTlNS05yT2RYRlFGOVFQT3ZlU0otbThRZU5TX29XN2l0UzRQYUNJTHAzUHRrcEFFZG1zMk5TTHl3STJUMw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T08:00:24Z",
-      "likes": 79
-    },
-    {
-      "id": "p_gardening_news_2264713972",
-      "title": "На 50% больше огурцов: «Родничок», «Кураж» и «Герман» уступили место сибирской новинке — кусты усып…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Про Город Ухта.",
-      "emoji": "🌱",
-      "sourceName": "Про Город Ухта",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9OWkxYaS0tWjNPNkdpVjhFRkZNMDJVN2pJdkIzR2txVF84VzdNd1dNVnNzNUtodWhfem1HZlJ6MENSZ2JKZ0xrVENn?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T05:13:15Z",
-      "likes": 71
     }
   ]
 }

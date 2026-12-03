@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-02T21:37:33.515217Z",
+  "updatedAt": "2026-12-03T03:52:33.969081Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_2210415044",
-      "title": "Объем индустрии искусственного интеллекта в Китае превысил 180 млрд долларов - Anadolu Ajansı",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Anadolu Ajansı.",
+      "id": "p_tech_news_3433595182",
+      "title": "Подробности о смартфоне iQOO 16s перед запуком - DGL.RU",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: DGL.RU.",
       "emoji": "💻",
-      "sourceName": "Anadolu Ajansı",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxQLXlPOXFTOGxlQ1RycTYwTkoydEFzUDdpOF9SZVdod3JMemNVMnpVbVplODVJRDVmX2xFZjVleGMwRVpZUlJ3ZGlwVmZKZEF1QV9mYk83THNrUjdaT2ZtMUo2dEY0blpScEg0SEFEVGd3cmpKTEZKSDhiejZuUXZZYWJwZmhhN0ZWWGpaUzhaYlNycTdNVVdGZWRQeWFLY2FGbXpfQlBFckNvYkpFRU5fNS1jU3IxczhnbUYzeXZWZmViY3hNLVNBRTNlRWJGaHVkcFpudmQ4Ri1TNmhvSzAwcTBzdUI0dWxYcTVoTWVzd3Y3bnphWFc5RkxkdHR1Y3NBUmMzdy00SWN3ajFNUHlKbURNZ2xOcjl6M05DQVJja0dIaEgyTFByc2JCaHlSNGJuSFBOdUlkWk9QZ21DRTBZUWRPdlFCejM0S0ZuMkpmS2I5MXNCdXl0YUFJMWw4OHMtVERObkl4Q2Rxa1VOZmFCTlhoZjAxVVk0N1ZncTlIU3dubUI2Xzg5a1VxT0pXLVdIVjc4cVZEYXJ3dDRjbUttMUlRRV9ka2l5cWlkUDNBZE1HNUZGVmtKQkwyN0NmZGRWTFpDcHRhN01iVGpoOVB1OXpDM3A0dk5jdG5wYlZOd1hIeFZERjRJeWx3d2tuWXhncVhMUHpXcXBOY2VzXzZqSjB2YXByOEMzUVBwVVBMcjlFRU9ZZ2xvVGxKTHRma19vYzlyQkhIZHZESDl4a1FnUHZESmpkTUc3dzFlV0dnUlNBQXd5TXdCVHgwTER1bGNSdUVaelE4UEctNG1OMlJmeEhpeXIyMTBWTmZyaXA2Wk5ZQQ?oc=5",
+      "sourceName": "DGL.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uT0FQcmhkcm9RXzlNbThrWW9CcDNnamF5YWp3V01SaWRwZ1F1ZnVRb05JOENZd3dELWVCNUM5b2pYYjUyQzN1aDV4VVZGb1A5RlF0ak95MzE1WUpMOUZSSThYRmx1ZFU4NEhxY3V3cG9scWpRU2FZ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-02T19:11:36Z",
-      "likes": 46
+      "publishedAt": "2026-12-03T02:38:56Z",
+      "likes": 69
     },
     {
-      "id": "p_tech_news_1998840254",
-      "title": "Meta Muse Charm поступил в продажу за 299 долларов, его закажет ИИ - Pasquale Pillitteri",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Pasquale Pillitteri.",
+      "id": "p_tech_news_2071273766",
+      "title": "Университет RMIT разрабатывает интеллектуальные носимые устройства для людей с нарушениями зрения в…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
       "emoji": "💻",
-      "sourceName": "Pasquale Pillitteri",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRDFhMGRPa016V2djYVRyYVU5WmNTcy1SWGRiOW9RWFF6ZU4wTTdlZElzWG05N0llWk5aZ1VnV0toVmtFa0pMVXhPTFNFN214aEJScDNZM2dhMi14RkVYVkdOcXVuR3RoX3NHbGFZYWZNNW5vd0c3amJvZHBhRUxDUlJrUkZWa3JmT1U4WUxTMA?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaC1tWFNVSGxDR0x2UXFqczYwdE5tVG9JMnpkNlA1amFtOENMMzd4eHRPU0VaZjB4blZGcUJVa09GM1luWVViUEllSHBld255UXRFWHRTTFMzLVg5aVpJdWFDNlZOX09aTFpTd25OZ1BUeF9FaVJ4ZXhhaTh6LVN5cUk1X0RQTHpzOFEzOHVnTWQ4ZXgzbWg3WHBHaw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-02T18:13:30Z",
-      "likes": 26
+      "publishedAt": "2026-12-03T01:41:15Z",
+      "likes": 74
     },
     {
-      "id": "p_tech_news_3290317118",
-      "title": "Велоробот прошел испытания на горной трассе — видео - Телеканал «Наука",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Телеканал «Наука.",
+      "id": "p_tech_news_1921904245",
+      "title": "Действительно ли компания Nvidia поставила чипы для искусственного интеллекта на сумму более 800 ми…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
       "emoji": "💻",
-      "sourceName": "Телеканал «Наука",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT1dtazdwWUtiQjJzek1Lc2k3UXFqNmNqN3o3cHdfdlZCbE1wNEY2eFFvc2QyNTdYN0tlRHZtSGNXdkdNLUZZdjF3Y0xwU1NIZldDNDRNOXJ4bUhJVXBkZ2p1bVJxSFA5Y2NpaFA1ekFFanluTmdndHNMTXJrQXgyS3NMOFBSck0?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV25pcHRDMkVEckpQRW9URGFiLXowTHpPTGtlTjZzY1gtbDdZUFB5dWRYMEVicER0YnVUMzZGMmxPY3BNaWFHRl9VajFFdU1ySzBqbnlxZXI4c3JvamhuV3ZLeEhmajdaaWg0azkwTkVGLWdWRUU0MW05WThRR3hMdVZZYjAtaEVJZ1JrMWFMVkNpR2NOV0tDRDNYenJxeU5P?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-02T16:48:36Z",
-      "likes": 46
+      "publishedAt": "2026-12-03T01:41:14Z",
+      "likes": 28
     },
     {
-      "id": "p_tech_news_440137632",
-      "title": "Apple может начать продавать iPhone через ИИ-чат-боты - Kursiv Media Узбекистан",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Kursiv Media Узбекистан.",
+      "id": "p_tech_news_4093516071",
+      "title": "Экраны с частотой 240 Гц на смартфонах — прорыв или пустая трата денег? - Vietnam.vn",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
       "emoji": "💻",
-      "sourceName": "Kursiv Media Узбекистан",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY016NXdRb2haQkVOX3NJNm1QUVM3MlVkRF81UmRXSXhCd0NabGx2QjU3ZkNEdlRUNjBCRndLaVJXMUV3SndDWXZpU1BwaDNGUFN1YmxVQ2NEdGlhSTFrOVEwQjRfYTd6cENlaFdNclh6bDVhTVdZX3dpOHdkTmw4djlXRVF4em43S2RjZlluaU9hNzlXM0Zndk55aw?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPazlmTzdYMm41WEJRRUhvRktGQy15S0xjTnByS1FSTG9nTW5pOHA2azJrVEhXazhLNFZOdUcyN2N4dGVSdkpYemh4WkhOQi1uSFNqY05lWllDdVVzNldKR2J6aDQ3MGNpUExlRUNnbk12ZDhmakRkSjdpanZaZVJ5cDBVM2E?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-02T16:32:57Z",
-      "likes": 72
+      "publishedAt": "2026-12-03T00:50:38Z",
+      "likes": 54
     },
     {
-      "id": "p_tech_news_1432812141",
-      "title": "Число установок HarmonyOS превысило 100 млн: Huawei готовит выход смартфонов на этой ОС за рубеж -…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
+      "id": "p_tech_news_171747182",
+      "title": "Яндекс Пин за 20 000 рублей: новый гаджет будет запоминать встречи и выполнять голосовые поручения…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Южный автомобиль.",
       "emoji": "💻",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOEdaekl2bWxoTHJsUDJhT2Y4ZkRqUkdQM0tHNlJXXzYxYWZzWVFhRU9RdVlKNHVlSzJydVVPd1pqb25IV2h0NlNsMFNPaXQ5TXVlQTBCb3l6YmF3TVRsSXZ2NjJVelc4TUE1LTNvSlRQVXRoVUQwNGhuczR4RXNVTnpGb2lvcjBQRzBMQjMxVkg3Ykg2ZlZtSzNkNW5RZWJ5VklrVVVqZGZ0ejZacFluU3NhVlpWUG1YOGpNcnVsLWJPdDBhY1dJbUh2dGFRenR40gHWAUFVX3lxTE5ycWtaRHRKMkpqdW5hbHVURU41OWFTd09uOVIweU85a2xLSkVrRDExVXNVLWdtQUphN0t2bHVrOHIydVA1WmhXcGdwUHVYZ3g3QWdlYVF5bXFLMDBEVGJNdFVKZlFGRmIwYk51WmJMSVVTb1hxZEhzbnp6dmZGY2c5ekpPb2xkbkRPTTZ4VV9GVFNXZGxwVUhrd1BTVEsyZzNJTjhUYzM5YkJud2QtSC1TUjRVTVBydTFWWWdqRjNON2JHX1dBYllXNzU2elY1dlg5V01xdlE?oc=5",
+      "sourceName": "Южный автомобиль",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPb1RJbEVmcFNiU3pGX0dsNmdfbkc3UmdOc0R6amZaVHhjcHZLZHQ0elhQV1h3eE4wN3FJcTNpNTdDV0RXLXZTRDhaakV5LXNCNGlVNzhpaHVfN0pSeXNkeUlSUGxwYlBzUm9HM0hkbEVOZVUtNS1lOEVXOTE5aGNzTFBiUXR2QXI2YzZZVE1WblE0dWZtRHFuTDk4WlF5QnNJUUJzM09tbGRhV3FqN0dsTWI5b3hwOUtDeFZCM1M0aVVocFVsQWNJ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-02T15:21:31Z",
-      "likes": 91
+      "publishedAt": "2026-12-02T19:32:27Z",
+      "likes": 49
     }
   ]
 }

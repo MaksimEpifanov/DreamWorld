@@ -1,9 +1,42 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-02T21:37:33.515217Z",
+  "updatedAt": "2026-12-03T03:52:33.969081Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_3165675802",
+      "title": "Уникальный в России приют для волков под Мишеронским стал настоящим домом для животных с поломанной…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: ВКонтакте.",
+      "emoji": "🐾",
+      "sourceName": "ВКонтакте",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbVZBY05KTk56NnQ2aFhFMlFoaFhqM0xJMndRU3FiT0dXSVVtaVcxX2hrWERPU05DaFFMaDJEaTFSUVdhTmpzWHNVX2hJRWRIc3p0NVVmZlJqeXRoOUZQb3c5cy1FVVJERk5xWWxrVW1nU2p4WTZiazFrVnFaTnZlMTNCSjlpUThwR0UzRQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T23:45:25Z",
+      "likes": 39
+    },
+    {
+      "id": "p_animals_news_1810856457",
+      "title": "Студенты Серпухова помогли приюту животных · EIA - eia.media",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: eia.media.",
+      "emoji": "🐾",
+      "sourceName": "eia.media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMmVuY2tGdkZWMTBGTEhaNlJwMnQtd2x4SWRxMVVjSzB2OUVQbUIyeG9WV2Yxczg2OVJrdlFGcm1xS1FwRUJXa3V0VlNtRFh3WlloRVdoRDVFSWRMVmhtVUo3c1FlVUpnelBoNG5HdkZTckZFWXp6ZWNfY3NKWUFaQjNWcEF2OTQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T19:00:16Z",
+      "likes": 43
+    },
+    {
+      "id": "p_animals_news_2922209174",
+      "title": "От одного котенка до сотен спасенных животных: как боец 65-й бригады помогает четырехлапым на Запор…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Газета МИГ.",
+      "emoji": "🐾",
+      "sourceName": "Газета МИГ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQblFGM053WTRoMEE4OXg5ejZYYVdEME90OXpTN29HWnNkVDByeUdSNHB5UWV3ZFJNVzBOR1dfR2FWN3Q5TnJUbk9ESGZqVEpzU1RpTmhNZTJObmpack9XS2FSbkNYSjlwSE9zM1pRM3VLWVhrNUJwb3VkdV9ibHBjcVlDN20xMEFaNkYxOUVyeVUwYm1qSVRrTGJFZmlZVUNDMzRBXy1hSnNqYkVSbllMYjVqUWVfektTZmhKSkt5bVdjdko5Qkk5TXRyWQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-02T17:30:15Z",
+      "likes": 7
+    },
     {
       "id": "p_animals_news_692881911",
       "title": "В Петербурге появился проект организованных поездок в удаленные приюты для бездомных собак - Агентс…",
@@ -16,48 +49,15 @@
       "likes": 78
     },
     {
-      "id": "p_animals_news_2440628370",
-      "title": "Владельцев собак предупредили об опасности украшений на елке - Lenta News",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Lenta News.",
-      "emoji": "🐾",
-      "sourceName": "Lenta News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUUtwalo3V1M3TG1PTVVMS2Z2NmFlZ3R1eEJMUXlwanN0dnFMcjNhMlc4WmlxWnBONXZXd1BOT05TZDQ5YXRVNi1vVlJ3Q0hXbUtWVm1ONU40dXdRWVRQcUJsV29uaDVMbVgxWU5rVzF2blMyTldnWTJ2eEY4aWZ1LWZZNUNWWk5KNmN0X3c5ZTV1SXk2WjlfSHFRMGZNZ9IBowFBVV95cUxPUi02SjdkdlMyRnVDSE1NaFM3Q2VKSjNLaUstc28xRWpZTVRKanBrdXFLbEJKa1NaMFRuR1R0WUNnTnNJckJuUG5oZE82SkhPVWROdHdmVFdid0xHSDBxQ1RyUGJwd2xIWGduRi1raHhhazd6Rm50OVRqeVhCNzZwalRZWjEtY2E5ankyVTZ4V3Nhc29wTElsUzJWTmdNZjUxY0dN?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T14:01:00Z",
-      "likes": 20
-    },
-    {
-      "id": "p_animals_news_1464414724",
+      "id": "p_animals_news_1115648403",
       "title": "«Взять нового члена семьи я не могу. А вот чем могу – я помогу». В Бобруйске открылась фотовыставка в помощь приюту для…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Magilev.by.",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: komkur.info.",
       "emoji": "🐾",
-      "sourceName": "Magilev.by",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ21nNmFXTjl3WU1ocmNiOUlnMm9STllqZjNmeS01NDFwZUVSYzItMTR5Z21aRkpOOE5RMF9Sa0VjY2ZGeTcyaFFNS2NSanlya1pzSWktSVdlaTRDSkRYbkxLZnNIWjVTZ3dBUU9MUWJvOGNkb3hLUmVYdWdYRzdsTGwzT0p0OEhxSG9SNWtYYlNRNG5paDZ6eWxNd1ViSEU?oc=5",
+      "sourceName": "komkur.info",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcUdGQkFnOW90aUYtN3dsdzlXOFhiVmdYbjlpU0J4eUhqXzU2eUQ0UUZYUHlDeEQ2MFlRXzlPd2dPUDhGQkJmeF9CNXp2VXpQVTBick14NVlLblVSNW9CNHJtbW1wbTc4WkltLTdZdktqVkZaa0ZtUTY2TjVfenJWalR2SlpkUDB1RzVSWjlhNHRBRTF2dUZ0Z3BvaS15R0VEMzJMRm5LeHhBeUhpT3N0WW1JUmY4aHpYY0NRVWpSTFFieHZLUTFUZ0h6ZTZlbUxSeHg4cGVFVnJHWHZPMW81VlpWV1ItemdER0lYb3BrRVd0em5oU1E?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-02T13:20:00Z",
-      "likes": 33
-    },
-    {
-      "id": "p_animals_news_1497861896",
-      "title": "Депутаты Петросовета привезли помощь бездомным животным из приюта в Петрозаводске - Интернет-журнал",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Интернет-журнал.",
-      "emoji": "🐾",
-      "sourceName": "Интернет-журнал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2FWbzlITjVhcmpxc0V0a1YwaW5ZOUotRnY5Rl9yWEktbDRpSWRRbmw1OEQ2OEE4VENrcjJ0WGd2YTFJUnRrZDE4MGhXQ094ZXlUeDhQQ21NcmJsTXAzblFrd21kMTAxRVR4ZTFEM09INHB5bERmcGxHVXZ6SkxHN1l0N1Z4T0lmNWhZci1FclVqT1h4OEQyVk1xcGtEYlVyYW15OE5yTzlqc1lITE5PamhVLXU?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T12:48:16Z",
-      "likes": 83
-    },
-    {
-      "id": "p_animals_news_1275850897",
-      "title": "Т-Банк удвоит пожертвования клиентов на создание Центра заботы о животных - Банки Юга.ру",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Банки Юга.ру.",
-      "emoji": "🐾",
-      "sourceName": "Банки Юга.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UMWdpODNNUWZsMkJoN2VYVGhIMHJrSm5ZYTlrUWJENzJzQXFlcmhUcjNPM0JWYnJBX1lVSm96bHpRWFR0dlNucm5EYmdoZnFQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T12:23:38Z",
-      "likes": 77
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "likes": 38
     }
   ]
 }

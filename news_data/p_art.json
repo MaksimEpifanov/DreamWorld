@@ -1,41 +1,41 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-02T21:37:33.515217Z",
+  "updatedAt": "2026-12-03T03:52:33.969081Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_art_news_648861141",
-      "title": "В Таллинне открылась выставка к 120-летию со дня рождения художника Херманна Тальвика - ERR",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: ERR.",
+      "id": "p_art_news_773951303",
+      "title": "В Музее декоративного искусства 10 декабря откроется выставка «Платье как событие» - Москвич Mag",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Москвич Mag.",
       "emoji": "🎨",
-      "sourceName": "ERR",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWEZlemtRY3VCNmlLNGhnTDhfeTd1XzQtNHJlWVRlZnVOSF9GRkhpRmRpNHF2eEFtXzZMVEw1TFhYcTRuS255NTNBVkFubnF1Uk1xelV4Sk9icEltdWtFdVpHUGJXMmdZQkNZcl9OZVVGTGdiR0pCUlFid0U5cWFYd2wyOE84M2VqSFN2TEw3c3ZDamZ5aHBKQzlMdDhUa0V0LWJzbDdfb01NQ2tYMGtQaXZUOUdhSmZxWWc?oc=5",
+      "sourceName": "Москвич Mag",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdkRpamp4Y2QwTlUzRzZxcDd0WGRhOVhYaWdrN0FVeGFkeEZaWWYzNHllSXo3SWJoVEdYbGJleklLa21fY2FyQnFFRFE5RmlJZlNUT3JMZW51OEJHMVJXblJBc25IQ2JNQlFWRWs1c3JuX1l1WEpfVjZPRGtEWGlYRVFUREpwQXlsc1dRTmRqTGQ3SnM5OGlGNjMxMU5iQUNJRkR2TTVjbGFEYktXMG9yTA?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-02T19:31:00Z",
-      "likes": 89
+      "publishedAt": "2026-12-03T03:22:30Z",
+      "likes": 16
     },
     {
-      "id": "p_art_news_4217347820",
-      "title": "Искусство за щитами на выбитых окнах: одесский музей показал работы о военных травмах и мечте об ид…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Думская.",
+      "id": "p_art_news_928228968",
+      "title": "Искусство и история нейтралитета объединятся на выставке в Ашхабаде - vestiabad.ru",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: vestiabad.ru.",
       "emoji": "🎨",
-      "sourceName": "Думская",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOazFuSTc3V1Z6UzNqOVl4Ql9uT1R4REFBUWZCc0M3UmFqanIwTnlWa1QtUk9NX1BrVkdUQy1uSW54dk5YWUJUdVJXTUlfckxfbDN5cmVUSkYtZHVrVlpfTEFPUVlZMjRIV3h0VHZfVTFxd2p1ak5reUh1WUhhNUNlbnhWZ0NCVU5DQlRDQWFkNVBVeVlR?oc=5",
+      "sourceName": "vestiabad.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOd1ljNWZMVU55WHQ4NEl5RHRYa21tdnJSbW43S0ppNlp4dExOdkpxVC1PTk5xcUUzXzJnUzg3VUhIekhYQkJpZmxUQWsyeEw1NzlhU3I1NHZQNGxtWm4wcnY4WWc0VUNyRERqV0ZnS0dDVTIxdXR4WTc4cEhkbXVaZm4xYlpiWHhpYUNqNXpzX084NEdNdFFiWUloYW85YjdPTnc?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-02T19:27:00Z",
-      "likes": 37
+      "publishedAt": "2026-12-03T02:42:46Z",
+      "likes": 92
     },
     {
-      "id": "p_art_news_1395972638",
-      "title": "Выставка «Замри и радуйся!» - Улпресса - все новости Ульяновска",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Улпресса - все новости Ульяновска.",
+      "id": "p_art_news_292879563",
+      "title": "«Не могу похвастаться насмотренностью». Сафонов — о посещении выставки картин Моне - irbis.spb.ru",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: irbis.spb.ru.",
       "emoji": "🎨",
-      "sourceName": "Улпресса - все новости Ульяновска",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yZXE5SXIyVzQxd3JfQ19LeGxEVjZUN2cxdzZ6Y1Y2MGFUSTZ0cEN2Uk41RDBfemdHN0R4bjV5OXFaYVVvZFVpWWc3TGwzY1ZjQUZKYWV4cnRhTllkTFFMUm1sMWhYdlkyMTNKcjdTOHk?oc=5",
+      "sourceName": "irbis.spb.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdkloOUxVOW1ZaVE5NzE2bGdYX2xvLXktWklHTVhFVHNsZnM4LV9kRElEZ2RFazlpYjJDOVMzanJqbWNCRkk3VlpTOVNaVFM1YWRBc2h0ZUw1VG9KMWdqaTN6UzZvWWJweHVOZjFxemJtMnpqcXpwb3hERGJZQlh1YS1iakNnR2NYRkJxZFJUcE52eVZOZTZKUnVQYlFROWU3TXdkaHFBeHNwOHk2RTdqWElZdUVQVTZkZkE?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-02T19:10:32Z",
-      "likes": 91
+      "publishedAt": "2026-12-02T23:58:35Z",
+      "likes": 31
     },
     {
       "id": "p_art_news_2174600128",
@@ -45,19 +45,19 @@
       "sourceName": "ART Узел",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRnBJZzFNM2tocEQ5dzB0N2RIajh3TkJmX2dRZkE3YXBGUTZDSWFGOE01Ull0MDk2TFc2WDFPX3JWejJOSk8xeHQzN0RmeW40ZmFjazdPblctYjMyMG1JUjYtRTJJeVpNSGkweXdHOVQ5Z1kzZDBBMVdQdmlMYXBUSVVCc2RGaUdnNF9OYmx1cE5vV3NqTFZDaTdpLUJvckxsbDFRQzF5T3l6Zw?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-02T18:55:03Z",
+      "publishedAt": "2026-12-02T23:53:01Z",
       "likes": 8
     },
     {
-      "id": "p_art_news_1726582287",
-      "title": "Raf Urban представляет «Alter» — бесплатную персональную выставку в квартале Маре в Париже - Sortir…",
+      "id": "p_art_news_1019092405",
+      "title": "Весенние выставки: чем заняться в Париже и регионе Иль-де-Франс - Sortir à Paris",
       "summary": "Краски, свет, вдохновение и новые работы. Источник: Sortir à Paris.",
       "emoji": "🎨",
       "sourceName": "Sortir à Paris",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQeVlXQjIyM0x5MF9QLUYySV9SOHJ1dklSRkVIdDFyZG9HcWZDRFFfY3FVdVJhQ3ZVTFhGNVNKVnlOU1dvNEw5aW9haGFMWlI3emFiMnNyTTBTSVRla2VIeVdDZ19rei14TXU0MUhlWkVqMGk2ZHJiUDJKZzBXMm9sNTc4SmU1SG1RX1MwRFBEclQtQmR1TWkwMl9NSXcwOXc4aXlXZTVQZ2QwY2VsOTZnSEtvQVVkaUxGWWV4cm5hdHEyZlE3Z3VhX2xUOFdXM0dPMVdnQTA2RjRLa1dRZ0k4UnNldEszdkJDcmRKZFdQUm5QQkRrSkc3TTFiWUpMazlfeGs4Y3ZTd1MxYXJmUFR3dVByU29wSmtK?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUWZ1S3NnLW9aanpGWFdJTHRvZkJJRDJiRGJNQlZMRndvZkNoVm1rME9jMjZKVXNteTRWdzhDbUtCR2VEeWtXUTE1ZUw3SjZUaVprdXpBYjh0YWp5MmVseEs1VzdZMkhZMGFmQjZ6NmxkdGJGR19aU0lXcXBaQ3VIdEVtMWxDLWVvLTljMHhPNnBqUVFRQnh6My1JZFdzS3hFNmVHN2ZKblBnaXBRcEU3aVZsbUtlQVFITkxUTUNwZGJqMHBrX01IX0N1ZnpZYmlwbEY0emZ0OEk?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-02T18:15:32Z",
-      "likes": 86
+      "publishedAt": "2026-12-02T22:59:30Z",
+      "likes": 25
     }
   ]
 }

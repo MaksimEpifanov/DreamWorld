@@ -1,6 +1,6 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-02T21:37:33.515217Z",
+  "updatedAt": "2026-12-03T03:52:33.969081Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -27,17 +27,6 @@
       "likes": 88
     },
     {
-      "id": "p_psychology_news_3232931441",
-      "title": "Новый труд профессора Тайфуна Догана — путеводитель по психологическому благополучию - Üsküdar Üniv…",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Üsküdar Üniversitesi.",
-      "emoji": "🧠",
-      "sourceName": "Üsküdar Üniversitesi",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUnRNZHZtMzQyUENQeVpUeUxBOEJXTGNLQnBYM3NrWDRidzAxQndSX0Y4SUxOUWZENWRZcUtEaDl2VThSQkJNc1VwSHh6WkVXbTNFWU5qUmdzbnpDSHNfdUhVRUhPQTdOUVViaFBUMU90dXp5cGxCRFBvdU9FQmRnNl9NdkVTMDBfd1NKeFpVRGVaOTFmM2libnpfdHVkVVZBN1RkNUNpaEhDaVhNcnlzbEhHVmRacktDQzZSaA?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-02T14:28:37Z",
-      "likes": 41
-    },
-    {
       "id": "p_psychology_news_210495241",
       "title": "Психолог объяснил, что пищевые привычки говорят о человеке - Ukr.net",
       "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Ukr.net.",
@@ -58,6 +47,17 @@
       "tag": "Книги",
       "publishedAt": "2026-12-02T12:40:00Z",
       "likes": 17
+    },
+    {
+      "id": "p_psychology_news_3726054023",
+      "title": "Исследование японских психологов выявило связь цвета лица и дружелюбия - Брянская Губерния",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Брянская Губерния.",
+      "emoji": "🧠",
+      "sourceName": "Брянская Губерния",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwRkRYSzJYYWFMTTBDSjh1SjBDZVVYalVjMHp1SkRMUkt6NzNSQjBTajNJN1JTbS1nSUo3MllDdDEtTENiNlJYLVpEeFV2Yjg?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-02T11:06:46Z",
+      "likes": 13
     }
   ]
 }

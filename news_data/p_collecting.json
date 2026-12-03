@@ -1,19 +1,30 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-02T21:37:33.515217Z",
+  "updatedAt": "2026-12-03T03:52:33.969081Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_collecting_news_1619806277",
-      "title": "Очереди и хаос за $60: покупатели устроили массовые драки из-за новых карточек с покемонами (видео)…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: ФОКУС.",
+      "id": "p_collecting_news_3724698576",
+      "title": "История самой душевной новогодней коллекции значков: интервью с фалеристом Михаилом Сосиным - EXO-Y…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: EXO-YKT.",
       "emoji": "🧩",
-      "sourceName": "ФОКУС",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObzM3OWQwcmR4cWxsTFNpNXZOMDk5ZnRuNnhDblQwT2lhcW5mRDFseElXdndTNXpVNDhRMGhzMmdsWi1WcUFJN1gzQkI5ZFB4YkVZNEx5VmVlNmVjRmw3eWNhQ2p4OFREQlZwbkV0WTJhSW1xRGdHVHlQQ0FXQkhPckNsU3pWUXNval9zcFBkM3o1Tm5vMFA2U3pDT3BNNFViOUtHMW54TmVjaDd6Q01tc3NWZHR6VFlSUHpwLUk5Q3pPUdIBwgFBVV95cUxObzM3OWQwcmR4cWxsTFNpNXZOMDk5ZnRuNnhDblQwT2lhcW5mRDFseElXdndTNXpVNDhRMGhzMmdsWi1WcUFJN1gzQkI5ZFB4YkVZNEx5VmVlNmVjRmw3eWNhQ2p4OFREQlZwbkV0WTJhSW1xRGdHVHlQQ0FXQkhPckNsU3pWUXNval9zcFBkM3o1Tm5vMFA2U3pDT3BNNFViOUtHMW54TmVjaDd6Q01tc3NWZHR6VFlSUHpwLUk5Q3pPUQ?oc=5",
+      "sourceName": "EXO-YKT",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYlpUcVVHNmhJSzlXd2dQVGZ3RVRDZFNReEVtOC1TcFJyeHpnZVE0WnVkZzg3Mk54SHdTeWtDd2tidmJWOGthS1JzWVJHVHJPaW9JM2VIMnJ1a002N2hET0hZVGV2UG1ockRYNUR0bENvRkMwSFh3SjdLQXQtcUN2OC15MFFEM2xOVW1zdlRxRVc2Tjg?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-02T16:59:41Z",
-      "likes": 22
+      "publishedAt": "2026-12-03T02:15:30Z",
+      "likes": 77
+    },
+    {
+      "id": "p_collecting_news_4228150662",
+      "title": "Коллекционеры и инвесторы ищут пути экономической устойчивости объектов культурного наследия - Новы…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Новый проспект.",
+      "emoji": "🧩",
+      "sourceName": "Новый проспект",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY210ZjhZMW9TUlRYVWNZR1p4TGJXRUFfaUtnNGc1Yk8zMnhsYjg4Qzk0NWdrMTh3VDhuYnhuUTRZMEYxMXFjOXV3S1VDaVFHaDBVZFlKamNFbU9WOE5OMl9xLVVtbmp4V1h0UElhYzFkdDZ4dDRoZ3VJWUNYZXozelh2dXFTWi1ieHd5bldseFRkUy1KSUdNTXdUSEhHaE1sUTMtS1ZZUHdpNnRXcFhrcVZ6Z1UyLTZjTTN5WGRoYW56Mk1p?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-02T21:50:53Z",
+      "likes": 32
     },
     {
       "id": "p_collecting_news_3442862543",
@@ -38,26 +49,15 @@
       "likes": 5
     },
     {
-      "id": "p_collecting_news_738993402",
-      "title": "Анна Брынцалова: коллекционер и директор галереи Set Projects - Сноб",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Сноб.",
+      "id": "p_collecting_news_213083964",
+      "title": "Проверьте книжные полки бабушки: за некоторые старые учебники коллекционеры заплатят десятки тысяч…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: KamchatkaMedia.",
       "emoji": "🧩",
-      "sourceName": "Сноб",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9YWEg1RFJsaWxtWjB0bEh6VXN0R0hGbE5uZWFJMDYtRmNZMlByYnN4aEdFYURNRlZsbHdaR0VWZW5tVUU?oc=5",
+      "sourceName": "KamchatkaMedia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9GY2tmQkVERGVpMzJZVTVnaTU0enI4SWZqNTYzTk1zZUVRMjB0NVVubFdTSlNwbGVzeFIyMjFBNWVkTzc1dEhSdXp1cS1EMlBK?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-02T15:55:40Z",
-      "likes": 39
-    },
-    {
-      "id": "p_collecting_news_3007844963",
-      "title": "Глеб Никитин призвал инвесторов воспринимать ОКН как предметы коллекционирования - НИА «Нижний Новг…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: НИА «Нижний Новгород.",
-      "emoji": "🧩",
-      "sourceName": "НИА «Нижний Новгород",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5zUVVaMW1CVkhkZ3NNVkVmazZnS0pIU01wUWdkdGpEeFMzMExzdVNpN0U4RFpNZDRURWROcmVQbENqQzRmTmc?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-02T14:43:00Z",
-      "likes": 46
+      "publishedAt": "2026-12-02T16:30:00Z",
+      "likes": 21
     }
   ]
 }

@@ -1,9 +1,20 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-02T21:37:33.515217Z",
+  "updatedAt": "2026-12-03T03:52:33.969081Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_reading_news_2469364858",
+      "title": "«Десять из десяти»: книги, которые стоит увезти из Дома творчества Переделкино - Maximonline",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Maximonline.",
+      "emoji": "📖",
+      "sourceName": "Maximonline",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ3R5ZU9aeXJ1Y1VDTkhGYVZ4cERIUEVwUnR2MkItQXc5UklaZ1RON3VGZzU0US1FbEUzdXotOE9MOEgtSjhaaDZsSDVoNXV4YUNXZGNWRnlVc1JiRkRnTXdfZlRpcTE4TGlQaWQ5NUNrUHVpZEh6ejJKakN4TUh1OExGdkRoc1NjVUhiUjJDQWxZWU9sSTNKVnhtbWo4YkF6eXloc2tPdkhWSjNhdWZUUnIybV9MY0ladlBiNHI3M3J6cU9GdGJuRg?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-02T19:40:32Z",
+      "likes": 5
+    },
     {
       "id": "p_reading_news_3127820238",
       "title": "Анна Джейн и феномен популярности подростковых романов - SteppeNews.kz",
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-02T13:41:31Z",
       "likes": 17
-    },
-    {
-      "id": "p_reading_news_601541842",
-      "title": "Как привлечь читателей с инвалидностью в библиотеку - Справочник руководителя учреждения культуры",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Справочник руководителя учреждения культуры.",
-      "emoji": "📖",
-      "sourceName": "Справочник руководителя учреждения культуры",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcGZrV3E5ZnMwUlZvUXYxQ3F0LWFJeXNWSVpCLWNjQnVETEtibzhZNFJDRWhlZzRKZzlSeEN4b1NoN2lEa0hsNm9yOW95LUpKT1d0Mzh5eXUzQUpueWtjdlM2T0pKZTFPVE5scnJJRDBBTU5PekpaVkptTlpIZjc3U2RsUWVQOXlPZzF5V2hCaGlxZE5jSk50Wg?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-02T13:00:00Z",
-      "likes": 44
     }
   ]
 }

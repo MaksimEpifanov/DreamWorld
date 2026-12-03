@@ -1,9 +1,20 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-02T21:37:33.515217Z",
+  "updatedAt": "2026-12-03T03:52:33.969081Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_selfdev_news_2711585647",
+      "title": "Яковлев о матче «Спартака» с «Динамо»: «Мотивация будет максимальная» - irbis.spb.ru",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: irbis.spb.ru.",
+      "emoji": "🚀",
+      "sourceName": "irbis.spb.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTWN2ejZ3QjREakFYUHhiU2NVMndhOUtPWkk3T0llSkR5ZmtxTG02S2N2WTVMMEdWRUFJWlBuMUhPQUJZU3lqa0lLSWZOUWNzME4wVmlmN1l1QWIwakxJYlBSVlhCeHc2bk4yUkVWc0tlV3hlOVgzMUptQ21iUkl0TXRONGdvRExsTFJKSWFzSElFWE9qVGwwelAyaHhBa3UzVWx6OEN5U2U?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-02T21:25:34Z",
+      "likes": 7
+    },
     {
       "id": "p_selfdev_news_452751871",
       "title": "Почему мотивации мало: новые данные о устойчивости к тренировкам - Правда.Ру",
@@ -14,17 +25,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-02T17:55:00Z",
       "likes": 16
-    },
-    {
-      "id": "p_selfdev_news_2711585647",
-      "title": "Яковлев о матче «Спартака» с «Динамо»: «Мотивация будет максимальная» - irbis.spb.ru",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: irbis.spb.ru.",
-      "emoji": "🚀",
-      "sourceName": "irbis.spb.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTWN2ejZ3QjREakFYUHhiU2NVMndhOUtPWkk3T0llSkR5ZmtxTG02S2N2WTVMMEdWRUFJWlBuMUhPQUJZU3lqa0lLSWZOUWNzME4wVmlmN1l1QWIwakxJYlBSVlhCeHc2bk4yUkVWc0tlV3hlOVgzMUptQ21iUkl0TXRONGdvRExsTFJKSWFzSElFWE9qVGwwelAyaHhBa3UzVWx6OEN5U2U?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-02T16:44:19Z",
-      "likes": 7
     },
     {
       "id": "p_selfdev_news_976457366",

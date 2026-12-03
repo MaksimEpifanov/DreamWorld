@@ -1,6 +1,6 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-02T21:37:33.515217Z",
+  "updatedAt": "2026-12-03T03:52:33.969081Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -12,7 +12,7 @@
       "sourceName": "prospect.com.ru",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMU1qN0tUWjRPYjA1NUt6MVU3TEE3QVAzVWYtVzlhZzZVMDNPX1dWb0xCdy1hNHFjWGpnVTBCT25YTmtHdjk2YlY2TzdtUVo2VGpEenNuQzJyOXhuTXNyc2djZVNkTVNfcXJsLTk1cmw5UjlXMUlOMlFhcVVOd0F3blluR2dmb3NGMFBoRXlnVkVVcGFPMW9PX1hiRGlMcjZjYjJ4VDBDc2hGWFBuX1FwT21tcGgyUnM?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-02T21:22:05Z",
+      "publishedAt": "2026-12-02T22:57:56Z",
       "likes": 14
     },
     {
@@ -34,7 +34,7 @@
       "sourceName": "Горком36",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNmc5WDVReEltNUczcVFVbHhXc3M3YjZTY3luUmVCYkxsUzF5QWpXd1hMcDBqVzlTX3Y5Qk9ual9zM0VpU21aOUpPdzRPaGg0ckJJRXZBWDNSamhFY081YnBNUTloeTlGQzFhWkRxVld6SUhrWk1zVG1veHYtenRISzBxaVBYMkxRQ1NldzBuZk5mLWR6NXYwNm05c1VkZjl4SXhIUEhmRTdGcnh2ZXZWNWVXWlM?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-02T16:47:16Z",
+      "publishedAt": "2026-12-02T16:47:40Z",
       "likes": 88
     },
     {
@@ -49,15 +49,15 @@
       "likes": 75
     },
     {
-      "id": "p_food_news_2391049690",
-      "title": "Жюльен — блюдо или способ нарезки: диетолог прояснила путаницу - Gastronom.ru",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Gastronom.ru.",
+      "id": "p_food_news_3870605645",
+      "title": "Вся жизнь уложена в паровую корзину: почему китайская кухня стала наследием человечества, а не прос…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Правда.Ру.",
       "emoji": "🍜",
-      "sourceName": "Gastronom.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPanBZRm5HWGVsV09JLW55WEJON0dMbG81bVE0cE1URkhYa2tob0dnYWtZT1pybF9hVTBZUDlNdjEtTDVvbmpBR04xVkxiT1cyUTZYVlI1eXpRZ3BpTm43U0luRE5XMGZUVDZnTENNbkZiOUZ0U0oyUC1oMTFfOFhTbUJLejJUZGROSlJLcFRMTjhEdDRDV0hMS0JZVExJekNZVHfSAVNBVV95cUxNS05PRU94ajlmSmU1LUdOWWtHTVBJb2xGZ1NCaWJWX0dlU09vY3UzcnFXMG44ODdtb3UyYm1tRFpyUTQ2VlRKaXRJTjM4U3ZPQWR3bw?oc=5",
+      "sourceName": "Правда.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8tYW80bUtkM3dtbzZKZGFzMWdVNmx5RVdxZ0NyTzNkYmMzRW9udzlTRzVvUkVVNmlRSE9DeTkxUEY0bXkxOExGLXBpWGVXb3NaY3ZFVmlaR0IwR0NWeUhNR21BTm5XSno2MGZuSjJQVGZjaWJ3RG92QQ?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-02T13:30:00Z",
-      "likes": 19
+      "publishedAt": "2026-12-02T13:24:00Z",
+      "likes": 40
     }
   ]
 }

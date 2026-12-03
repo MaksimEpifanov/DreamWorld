@@ -1,9 +1,31 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-02T21:37:33.515217Z",
+  "updatedAt": "2026-12-03T03:52:33.969081Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_fishing_news_2335956417",
+      "title": "Правила зимней рыбалки на Сахалине: что и как ловить - Citysakh",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Citysakh.",
+      "emoji": "🎣",
+      "sourceName": "Citysakh",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9IR25CY3hVOFVyMU05WGFZbkRCQU9POHhKOTBoT3o1MmlUNGtYWGRHWm9oUjZDbmZvbkR2LTYzWEZIV2laa1E?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T01:30:35Z",
+      "likes": 78
+    },
+    {
+      "id": "p_fishing_news_4093029736",
+      "title": "Минсельхоз РФ обновил правила любительского рыболовства на Сахалине - SakhalinMedia",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: SakhalinMedia.",
+      "emoji": "🎣",
+      "sourceName": "SakhalinMedia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IM2JyOFQwUTQ2elNLcVVMZlQwZ0g3bXBFaWlfTWJrdU9OZmdyc01Oc0hzX0NqU3V5Sno3aFhoc3Eyd0hKZVhpNWV5NGlES0E?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T00:46:00Z",
+      "likes": 29
+    },
     {
       "id": "p_fishing_news_4006147362",
       "title": "Штрафы до 85 000 грн: новые правила для рыбаков с 1 декабря - Novyny.LIVE",
@@ -25,28 +47,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-02T08:08:09Z",
       "likes": 30
-    },
-    {
-      "id": "p_fishing_news_822580814",
-      "title": "В провинции Анзянг запрещено использование многих видов рыболовных снастей. - Vietnam.vn",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Vietnam.vn.",
-      "emoji": "🎣",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOWduNUhmempFZU9oUDJLeTVIWGZQbHFId19wWHhKbU9HM2daalFXRWZGUEdxUHdveHFnRm13MHN1d1JsQUNkRThDbnJqTXZhT3NoYnFrZmxJS2tvRFQ2LWhnTGUtQ0JrdXdYSkw3bmtQdUV5YnVsbVk1ZHVCUDlrenlGZUI?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T06:55:16Z",
-      "likes": 51
-    },
-    {
-      "id": "p_fishing_news_4158522294",
-      "title": "С 11 декабря рыбаков Хабаровского края ждут новые правила - PROKHAB.RU",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: PROKHAB.RU.",
-      "emoji": "🎣",
-      "sourceName": "PROKHAB.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWEZnSklQM2FfTC1rcEdPYUZiWWZFUlFiR1RzY3YyTUtRNUtfNklISWhKSlEwX3BmN1kyY2t1X2RNdWszWHhTUmVpV2VvaVJVd0U0aXR6VTFrYXRpNkk0X1hJUExEVEZGMmEyckxia3k0OXZxVFJXQWtGMExCRVlFOFJUamQxUQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T06:11:41Z",
-      "likes": 71
     },
     {
       "id": "p_fishing_news_457813858",
