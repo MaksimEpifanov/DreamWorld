@@ -1,41 +1,52 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-03T18:17:07.649975Z",
+  "updatedAt": "2026-12-03T20:33:08.611303Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_art_news_4085258862",
-      "title": "Бенжамен Лакомб представляет «Бумажные грёзы» в галерее Daniel Maghen - Sortir à Paris",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Sortir à Paris.",
+      "id": "p_art_news_1962540338",
+      "title": "В Одессе рассказали о картине, выставленной в Риме - Інтент",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Інтент.",
       "emoji": "🎨",
-      "sourceName": "Sortir à Paris",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQbzRtZmVrUkE2SzdROGFFT2UzY1VmbUg2WjFPSVVKanM5R3dPdW16RU1GLXBjMWRBNEcxczZuNFZrdEFXT2JtVmdRc1R3bDNvaGM5eHQtU1k1dkxRUFVKMERsQU1ndzRUc2s0bmtCWDlVS2pUY3p5TWJpV1JaYzJQZTBfTlpueFBibTU5TDZNeHZBREtmdUE1NlhRS29zUzgyWkZHbGZPN2hNbDhFTlZUbUFiR21WY0pRaklZck10akdvdGJxRVhpMkJfT25XNVcyYWFZM1RKWTctdlIybGxqOWRvZUw2R25ienJ6dEt3aXZwWVRNNHpnYklnbGg1NjFnWG9valFn?oc=5",
+      "sourceName": "Інтент",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaWNTZlhPclo0dzg4NVFGZ1oyai1GeElmT0x0MXJ2NDB4eDJQSThmTzRaUTkzSUJaN2xNRVptNDhWZlVFV3ZXUlo5VER3Z0U1bTdGaUhxS0U5M2Q0NlFPTkFMM1I2am5CMHBqRmI5RW5OMnRDRTBlbXdfR3pUOTJNT3NrRVQxWGFDRTlRd0FGOFlMeXlYX0paYnF4WGZHb29MN1lXVG1wUUhTZlVlSllqWjRVaGNaUQ?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-03T17:43:12Z",
-      "likes": 4
+      "publishedAt": "2026-12-03T20:03:53Z",
+      "likes": 71
     },
     {
-      "id": "p_art_news_2772978267",
-      "title": "Новая выставка в Музее Цветаевых - prospect.com.ru",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: prospect.com.ru.",
+      "id": "p_art_news_1194977087",
+      "title": "В Бремене такс позвали в музей и повесили картины на уровне их глаз - Ukr.net",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Ukr.net.",
       "emoji": "🎨",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYlJHREpsUFhRX1BPd1RBQUZyWE41bVhlOEgwRnJIcHoxNERHZlZUYTNxMFlHLUFUQlpJNk9KVkNzdHp2ZnMtX3NvSmFnZ3hjLVhBZjhCM2tiRzZWVnlfXzgya0dKVWFFdFdCUVczdURMOWVmV3lQVXV3dE5KRGM4M2Vn?oc=5",
+      "sourceName": "Ukr.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sckRxRmFTc1M3VVBwRGVRZmNxTVdLWlNGYnlyY2hWWDE5MElKX0lETHVMWE9MYXlCSmFOTV80emU1bzhOTjQ0OEgxaVBmRk5OMDhWU1lQMzNzVG9lTW9sODNrQkJMUQ?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-03T16:53:17Z",
-      "likes": 43
+      "publishedAt": "2026-12-03T19:29:59Z",
+      "likes": 78
     },
     {
-      "id": "p_art_news_2431121992",
-      "title": "Молодые художники Краснодара присоединились к проекту «Галерея «Локо» - Кубань 24",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Кубань 24.",
+      "id": "p_art_news_1272816968",
+      "title": "В Шанхае начали выдавать стартовые пакеты на марафон: рядом открылась выставка с 300 компаниями - i…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: irbis.spb.ru.",
       "emoji": "🎨",
-      "sourceName": "Кубань 24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMjFyX3loVHl3V1ZPVTNPQjlVanp5c3dTeVhPbno5MDFlUjVnSmp6TUtaTVVDbnpranRKWlVQRnBJbGtXWFBSSGRvRGVDNzM1eXJFMWxXdlZOVk5oYjFVSjA5czNWRWJfazI0TlNjdk4yM2d3LXNPVWhqcFAtYjFSS2k1WlB1T1VPV0Q3MnFCQ19taEVSaGc?oc=5",
+      "sourceName": "irbis.spb.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSkVCOTFJSzZLZW5xUTRnMGRzeTVEaW84N2FVUDZiSmtBSklobmJiZWxGc3JnaWxrdFRPeVpHcWNHb1JwRUxkM0Yza3pNcXR3OFcyUFFvcDJLcnBpaWFrclBMUGVrcXhxeTNlUTVOYjFwWTQ1dm9pcDh5ckU4bW0yN1BfdEhMNENjdjJoOUhqY0VKWFM3WmZZSTBFeU9zLUpGaHVkemxRcnhzYzlVbjgxajYtWWRMbGk0WExLeDFEVmotU3ZfU0JaQkpvclZ4ckVG?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-03T16:35:00Z",
-      "likes": 27
+      "publishedAt": "2026-12-03T19:14:25Z",
+      "likes": 56
+    },
+    {
+      "id": "p_art_news_1896752861",
+      "title": "В Астане открылась выставка «Тәуелсіздік келбеті», посвящённая 35-летию Независимости Казахстана -…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: GOV.KZ.",
+      "emoji": "🎨",
+      "sourceName": "GOV.KZ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fMGZSRjY0NDlwNUZKay1DMmNsRFhWMHR6TGhadEZ2M3ZLeHp0dHBPOTVrR1p2OG5fOVVZTE1LMHZ2YmY2N2xuS0JkZmZNaldTNW1aM1FTOGE3RXV5bDZjZ1QtNU1YZnMydGdYUzVR?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-03T18:31:21Z",
+      "likes": 69
     },
     {
       "id": "p_art_news_2339289074",
@@ -45,19 +56,8 @@
       "sourceName": "Москвич Mag",
       "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV3NPNkNVcjdZM2YycFN3dHRiT0s4bVYyZS1BQmlxTFZhaTgxZm1OMDhrREpuR1NSQ3F2eVVFbUFqQUtQT3ZDVVhZTDg2VVdJcGdQbjhFSVZNdkhWX3J1NmNUU0JfUDJVZWh1X25TSnF6ZE1GdGptS1lNcGVtX3R0NlNaSUh4Uzc4T3NOS2ZWQ0MwOHhlNDk3c0dJanhYbV8wNEZDRU5TcmtiQ1hOdnAyUUlNbVNDQjVNUWMtdnkzamJYY2dHYkE?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-03T15:54:33Z",
+      "publishedAt": "2026-12-03T18:22:06Z",
       "likes": 35
-    },
-    {
-      "id": "p_art_news_1054585386",
-      "title": "В Астане презентовали редкие картины казахстанских художников - Optimism.kz",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Optimism.kz.",
-      "emoji": "🎨",
-      "sourceName": "Optimism.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN2tsTXBwN2pOZXVwYnBPVHVUMDdaTTRKbGVMZWJUWUV2VmtmOW1SdkxJOUtQbTV5M3h1cUpLZXZRYlhaLXBQMEg4MEI1OWFZellWWllmWDFSbUZaUkpJTEx1bE9NdFQzaVJZZENsODFDUXpGQlRRRWZuTHdCNEJoZmVzeEQ0eGpzSU1Cb1dubThxa1FrYXhWbi1B?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-03T15:14:07Z",
-      "likes": 24
     }
   ]
 }

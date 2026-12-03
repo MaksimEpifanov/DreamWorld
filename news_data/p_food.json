@@ -1,9 +1,53 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-03T18:17:07.649975Z",
+  "updatedAt": "2026-12-03T20:33:08.611303Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_1821686586",
+      "title": "Более 1800 новгородцев проголосовали за блюда на фестивале русской кухни - Новгородские ведомости",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Новгородские ведомости.",
+      "emoji": "🍜",
+      "sourceName": "Новгородские ведомости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qSVFfOFFhekNhSE91QVVFTkJyakpwQmQzVzVTVkljOHFOam1nNkNoWlhGVDBCcVVGS3BSejhpUmxxcno0bUg1RkRNMW5rNW1yRmJwbG9kUQ?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-03T19:08:00Z",
+      "likes": 22
+    },
+    {
+      "id": "p_food_news_1998224677",
+      "title": "Как сделать оливье полезнее: врач подсказала, что заменить в главном новогоднем салате - PNZ.RU",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: PNZ.RU.",
+      "emoji": "🍜",
+      "sourceName": "PNZ.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc1BHMVBGYVZrUG54eTl6RFpZQkpLSTdLQVJQeV8xZDFSTnF1b29SVThwRHdVT3JMY0lSbDA4c2NlYnZNSjZ0OXRYeW1ERUpFcXlfbE5fLUpJWVhtQjFLaEdEMEpzZ2FlYWdXY2E4dm5HUTVYdjRmd01jU2tOSGhfNWlBOFlYajVKbEpBMWc5aHNjd2QwWi10Q0k3SGVXanZDbk43N2tZbkl0QQ?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-03T19:00:00Z",
+      "likes": 90
+    },
+    {
+      "id": "p_food_news_2339289074",
+      "title": "22 декабря в Пушкинском открывается выставка о гастрономических традициях «Искусство про еду» - Мос…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Москвич Mag.",
+      "emoji": "🍜",
+      "sourceName": "Москвич Mag",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV3NPNkNVcjdZM2YycFN3dHRiT0s4bVYyZS1BQmlxTFZhaTgxZm1OMDhrREpuR1NSQ3F2eVVFbUFqQUtQT3ZDVVhZTDg2VVdJcGdQbjhFSVZNdkhWX3J1NmNUU0JfUDJVZWh1X25TSnF6ZE1GdGptS1lNcGVtX3R0NlNaSUh4Uzc4T3NOS2ZWQ0MwOHhlNDk3c0dJanhYbV8wNEZDRU5TcmtiQ1hOdnAyUUlNbVNDQjVNUWMtdnkzamJYY2dHYkE?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-03T18:22:06Z",
+      "likes": 76
+    },
+    {
+      "id": "p_food_news_4166301916",
+      "title": "Оливье: в какие времена этот салат был самым вкусным - Эхо Москвы",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Эхо Москвы.",
+      "emoji": "🍜",
+      "sourceName": "Эхо Москвы",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOellUemZxWmx6VXVrMV9fb2xWMkFaNURnTXBlRUxDMzN4Vjd0ampXN2xvSHBLOWc4YS1hYzdtRTdNZHFfbG9QTWszMmIxbEpNeVRZWExWUXk5cUR5NFdSSWR3bXFfZVczZW0xZDJ0QWtWN3RnVW1IUkdrN1lxWi0zd1pIWWRJSGxHSnc?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-03T18:20:42Z",
+      "likes": 5
+    },
     {
       "id": "p_food_news_640684933",
       "title": "Оливье: в какие времена этот салат был самым вкусным - Русская семерка",
@@ -14,50 +58,6 @@
       "tag": "Кулинария",
       "publishedAt": "2026-12-03T17:49:55Z",
       "likes": 15
-    },
-    {
-      "id": "p_food_news_3416236422",
-      "title": "Вкусно, сытно и без переплат | Между нами, хозяюшками - Дзен",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Дзен.",
-      "emoji": "🍜",
-      "sourceName": "Дзен",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FY1M5WE9SakZZQTlBTm5PVXRraUxETVREM0pxTEtZU3M0TWREbFktMzVlMTBWeXVfUFZTR0Z2bmxVSHk5b19LNHJWeHE3Y2h4bHlsdHltemdibnV3Zk80MTJQdGtZZWVweEE?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-03T17:19:03Z",
-      "likes": 53
-    },
-    {
-      "id": "p_food_news_2339289074",
-      "title": "22 декабря в Пушкинском открывается выставка о гастрономических традициях «Искусство про еду» - Мос…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Москвич Mag.",
-      "emoji": "🍜",
-      "sourceName": "Москвич Mag",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV3NPNkNVcjdZM2YycFN3dHRiT0s4bVYyZS1BQmlxTFZhaTgxZm1OMDhrREpuR1NSQ3F2eVVFbUFqQUtQT3ZDVVhZTDg2VVdJcGdQbjhFSVZNdkhWX3J1NmNUU0JfUDJVZWh1X25TSnF6ZE1GdGptS1lNcGVtX3R0NlNaSUh4Uzc4T3NOS2ZWQ0MwOHhlNDk3c0dJanhYbV8wNEZDRU5TcmtiQ1hOdnAyUUlNbVNDQjVNUWMtdnkzamJYY2dHYkE?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-03T15:54:33Z",
-      "likes": 76
-    },
-    {
-      "id": "p_food_news_2411669160",
-      "title": "На школьном фестивале здорового питания в Таганроге были представлены блюда национальной кухни - га…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: газета Таганрогская правда.",
-      "emoji": "🍜",
-      "sourceName": "газета Таганрогская правда",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByZDZ1bXFka0sxeTV1eE5tczNoeTFCYVlRc0FIQlBvQU5DakRHc05SMXZNUHlqRkZlV2oySU9vSnR1ZDBvaGg2UFpSZjR0TE9PLUpZdWQ5S3hpZjlEU0FVblp2dVNzSDhIaWc?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-03T15:17:04Z",
-      "likes": 65
-    },
-    {
-      "id": "p_food_news_3547262906",
-      "title": "Териберский ресторан получил «Пальмовую ветвь» за знакомство гостей с арктической кухней - Вечерний…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Вечерний Мурманск.",
-      "emoji": "🍜",
-      "sourceName": "Вечерний Мурманск",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdV9sUGdYTDg2S1A5TnRaUUZJWDJucWp6cFBjV1JKOExEZWx2ZmtpYXV0OGx0UjUzTzh1eXdPYkpscldwYkJydkdMLXl2czN0YU45REF4WU1lbHZkaTl5Tjk5TEcwaC1SakNoLS1oX0pTcE1Da29RR1B5WWxoUjVyeVkyNnIwSm56SEdlRVFQVDI4QXhrUGxyTkhvOV9sUnVVdV91Tmx1SFVZWkgtMkh6UHhrRXdaS05neW00ZFZNb2xNdw?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-03T13:47:00Z",
-      "likes": 14
     }
   ]
 }

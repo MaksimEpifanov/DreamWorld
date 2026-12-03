@@ -1,9 +1,20 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-03T18:17:07.649975Z",
+  "updatedAt": "2026-12-03T20:33:08.611303Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_135834561",
+      "title": "Рассада — в прошлом: эти 5 растений отлично приживаются в грунте — забудьте про тесные подоконники…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: EAOMedia.",
+      "emoji": "🌱",
+      "sourceName": "EAOMedia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1kTkE0RFhYRFp4U2M4bmQxaDFFblFLVkFuUE1uVlVvQld0M1FiRTlWcldhT1p5Y19wb3J5NUJhZExhdFAzRm5JSw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T18:48:00Z",
+      "likes": 21
+    },
     {
       "id": "p_gardening_news_1753261633",
       "title": "«Де Барао» оставила в прошлом: посадила 3 томата – и урожай гребу корзинами до самых заморозков - Г…",
@@ -14,6 +25,17 @@
       "tag": "Природа",
       "publishedAt": "2026-12-03T16:17:00Z",
       "likes": 56
+    },
+    {
+      "id": "p_gardening_news_1668682955",
+      "title": "Топ-5 лучших сортов яблонь для Подмосковья: самые урожайные и неприхотливые варианты - Погода Mail",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Погода Mail.",
+      "emoji": "🌱",
+      "sourceName": "Погода Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KU25wQUpMdm81MVB5ODNXS1FGQktmRDNkTGdfSUNyVUh6bWlVLWhqamp4MTBxSzU3V2xTX0NpV2hDeFJNS0xXR2pnclA3QQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T15:15:19Z",
+      "likes": 11
     },
     {
       "id": "p_gardening_news_2429559021",
@@ -27,37 +49,15 @@
       "likes": 10
     },
     {
-      "id": "p_gardening_news_2782378824",
-      "title": "«Калифорнийское чудо» и «Подарок Молдовы» больше не скупаю для огорода: беру другой гибрид на сезон…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Usolie.Info.",
-      "emoji": "🌱",
-      "sourceName": "Usolie.Info",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBrSUIyNjFlU2VDWlF5dkw0d2pPQmpPSmgwT0JNci1YOGZKM0J2SFVEdU9ITTFaQUZnSkxmUXFZOEhlMEZOMUE?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T09:42:05Z",
-      "likes": 72
-    },
-    {
-      "id": "p_gardening_news_3836006234",
-      "title": "Огурцы до осени: сорт, который даст урожай, когда ранние уже отплодоносили — продлите сбор свежих з…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Хибины.ру.",
-      "emoji": "🌱",
-      "sourceName": "Хибины.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPY3UwZWtLMjVpVERhOEpFV3pWYUtqTWF1Z0xNVlJTV09EY3NmTm5BeHZoeUlRQ1haZDlmekgxMlBibU1nWEgxOU1WMGg1LVhBRG10MFpFTjhDT0tFSHpOblZLMFNTeGgxelpwUFdNaHRMWmtxeWdOaERjb1lJUFEzMk11ZlkzbEZwWWM1UldFUUY5VGVubXJuZ1ZUVEEzZlBtdFhCZGlpdkx2VE1hajlZVDJIOGVYWmtvZExuR21aU2czSVI0ZzI2Mk9DLXBhaHFoNUphTy1hVkJwdHZyTGJvdWRNckZfcElXSVlud2czWVo?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T07:00:00Z",
-      "likes": 13
-    },
-    {
-      "id": "p_gardening_news_3993120888",
-      "title": "Лунный календарь садовода и огородника на 3 декабря 2026 года - Погода Mail",
+      "id": "p_gardening_news_838114493",
+      "title": "Топ-5 лучших ремонтантных сортов ежевики: двойной урожай на вашем участке - Погода Mail",
       "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Погода Mail.",
       "emoji": "🌱",
       "sourceName": "Погода Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vMlJDNno1TFdCRVh1X042SDFkQjRGWlVoamRvTGw4dGdvc21qVHhpdUp6SDVXQ2tsdnVyR2RqOHB2eVJwOUI2Y1BLUUt5UQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxTVB5MWRwT0IzbDdiMGhQRFhUbGN2ZkNkWHhHSzY0cWlPRW1CU2ZCdERyQkVfYnVIZjRieXR2M3BYSEdxWk5hMWtqckpkdw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-03T03:00:05Z",
-      "likes": 50
+      "publishedAt": "2026-12-03T08:10:45Z",
+      "likes": 23
     }
   ]
 }

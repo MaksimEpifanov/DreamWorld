@@ -1,9 +1,42 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-03T18:17:07.649975Z",
+  "updatedAt": "2026-12-03T20:33:08.611303Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_reading_news_470643013",
+      "title": "В 9-ой библиотеке на улице Мира в Ставрополе ожили книжные иллюстрации к сказкам - Вечерний Ставроп…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Вечерний Ставрополь.",
+      "emoji": "📖",
+      "sourceName": "Вечерний Ставрополь",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSzRzOFRtZzFfSFFvbUhGTTRBYlNNc29HNm0wZU10VTdKQ0dRM1dUX0gzdlQ4OV9MbHItZVZvdU1rR2dyQ01mNENCWWZ5UlJpd0k2cC04RjUxdExBaHdNbnJOU1F0ak1SUmxsOE45STd2NVE3aWpuNHdLSUtQZ1EybjNtNl9QYXJsdkg3N1Z2NmUtak5ibmRUR0o0d1dBWTg3SlBQYlFDajRrWk5TeTU4dGZxSHBlOURHQVE?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-03T19:03:01Z",
+      "likes": 58
+    },
+    {
+      "id": "p_reading_news_3102786019",
+      "title": "Китайская литературная платформа объединила более 630 тысяч зарубежных авторов - DKNews.kz",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: DKNews.kz.",
+      "emoji": "📖",
+      "sourceName": "DKNews.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdTNudmtXc0MwTG0zRzhlTkl0b0FaTG1ITms3c2huUjVGeUpscFJOMjFYNkRSN1BMSFBkaGotOGNpWDZ1NVg3M3AxNGR0X2NTQkk5RmU1ek1OMU5qWER3UlFsVWpqdEZvcC1UUll5dUdUNjRzZnlVOXoxVWdwMm9KNzF3dkJVRHZWUEljZUJB?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-03T18:19:00Z",
+      "likes": 50
+    },
+    {
+      "id": "p_reading_news_1947891155",
+      "title": "В Балхаше установили четыре уличные библиотеки - Регистр ТВ Казахстан",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Регистр ТВ Казахстан.",
+      "emoji": "📖",
+      "sourceName": "Регистр ТВ Казахстан",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZHV3X3VQN0s1VUpkWFhycVVsNGdYUzQyU2NqYUI3UHVpQ3ZNWThfTEdTaGw1YXh5QnU0cUI4SHVkbDc4YXdwemJEY2FKQlBQemxzQ0pfZUNsR296bXFlcFo1R1RuZ1ExUFUwdVJoQzVtZHpuNTVoMk1zVGZZYndFakdrQWVUdXh4VGxvYWU4VQ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-03T18:14:16Z",
+      "likes": 50
+    },
     {
       "id": "p_reading_news_2483302600",
       "title": "Музей-усадьба Л. Н. Толстого и Samsung Electronics продолжили знакомство российских читателей с сов…",
@@ -16,28 +49,6 @@
       "likes": 66
     },
     {
-      "id": "p_reading_news_2398161300",
-      "title": "В Баку презентован роман \"Последний приказ\" о Герое Отечественной войны Орхане Акберове - Armiya.az",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Armiya.az.",
-      "emoji": "📖",
-      "sourceName": "Armiya.az",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBoLVlqOS16LXZ4blA1dktiR2J6c3NzRkhtTGpyZVNVcDZFd2o2aGZlaGd2eHpkSzlYUWw0UW92amdKZHRJcnc?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-03T15:02:00Z",
-      "likes": 25
-    },
-    {
-      "id": "p_reading_news_800946166",
-      "title": "Зарегистрировано 10 000 экземпляров книги \"Родина в моем сердце\", официальный релиз состоится 12 де…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
-      "emoji": "📖",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRWRHRWhheDAyOTFUa3dOc01uYlM0Rjc5WG9odHBxeXRZZXdMRWhOWFNXb0U1a2FERnUxWXBKTG9VQjFGbEN5TThNNm9ISktEaW1hOVJBSUs0OEdnQXlJTmtkS3pLNG9qYk01RkVrd19pSnNHcTJ2cGFENlFjWjhJX0ZES3B2SVkwb0gyMG1tMnJieWZUckYtS0lfQndRczFETUdQMHd3?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-03T14:58:44Z",
-      "likes": 43
-    },
-    {
       "id": "p_reading_news_224838905",
       "title": "Устали от магии и тренингов успеха: на какие книги подсели петербуржцы в декабре - rosbalt.ru",
       "summary": "Читательские марафоны, закладки и споры о финалах. Источник: rosbalt.ru.",
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-03T12:45:00Z",
       "likes": 48
-    },
-    {
-      "id": "p_reading_news_1486246972",
-      "title": "Писательница из России подарит сказочных героев юным читателям Татарстана - Новости Дрожжановского…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Новости Дрожжановского района.",
-      "emoji": "📖",
-      "sourceName": "Новости Дрожжановского района",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVnNKdEhVSzlWU011ME1iamd4VkFnRElNWjJadS0tN0xNTHB0bkVLWm9zNkV6UzhpN0F5ZElSdGhjRElDcnBKVTYxSjV4bXk5X0RyZFE3TkNvMzNBRzBJWElpSkQxUlhabWU2MHp1U21FNklwUFdNazZFMzVKMEdaTHJ2djByMXBfSnpCTC1BY3FPMklNaHRZRlplT0lnREFicGtHVEdUeGlCTHVWTDBwTzdEV19mWjhO?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-03T12:43:58Z",
-      "likes": 54
     }
   ]
 }

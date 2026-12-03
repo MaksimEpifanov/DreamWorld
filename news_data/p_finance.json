@@ -1,9 +1,31 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-03T18:17:07.649975Z",
+  "updatedAt": "2026-12-03T20:33:08.611303Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_1950799356",
+      "title": "В Дьенбьен привлечено более 19 722 миллиардов донгов инвестиций в развитие. - Vietnam.vn",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
+      "emoji": "💰",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT0VsQ192RnlLcXJ0OEIySHRBNnFjZDB6bmt6QTZMNmdKWDZkQjhfRUxEN1BNYmpiOVhaaVkzblZyUG9GalNiU1BIeWNKRDBkVnpsUE9KZk1FTTY0RW11RUNKSlJqbm0tSzVISzJiLXNTZzlCbll3ckcwX0ZOWHJpTC00VTRRZ3FXNnRpQw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-03T17:53:22Z",
+      "likes": 12
+    },
+    {
+      "id": "p_finance_news_3123426768",
+      "title": "\"Народную стройку\" будут финансировать за счет бюджета и частных инвестиций в РК - Inbusiness.kz",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Inbusiness.kz.",
+      "emoji": "💰",
+      "sourceName": "Inbusiness.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmtVM1pBaXBSeGVSVUEtSVZEQXBBT3JqaFB3ckgxYWtqaHpRTUE5SXk0NFNRMzVFVmk4SjFYRURPeFliNmJFMnJTRFBwU1Z6VURvaXJWbDg0MjZsYno5RXAyVjE1bHE1dDlMX2QyRTNVcGRiTzdXZG1BS0hkSE50YkZfc1hHc0s0Z0YtRmh5Rkd0eUg5X0RyWndCbTRaeTJjZ1M5Nm5ubXF6ZWZMSVFVYzR3?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-03T16:48:02Z",
+      "likes": 91
+    },
     {
       "id": "p_finance_news_2752579258",
       "title": "Мособлдума приняла бюджет Подмосковья на 2027 год и плановый период 2028–2029 годов - InvestFuture",
@@ -36,28 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-03T14:34:00Z",
       "likes": 41
-    },
-    {
-      "id": "p_finance_news_3999882056",
-      "title": "Как ежемесячно экономить бюджет? - Amic.ru",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Amic.ru.",
-      "emoji": "💰",
-      "sourceName": "Amic.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44Ti1LU3duY2EwVTcxVkwwMk5IVGN0aG9fWWh5VGtvQzRvV1hhbnZFRkY4ODdBb3VvYm1ibDN2c1gxelBQSThwLU5pZ9IBS0FVX3lxTE44Ti1LU3duY2EwVTcxVkwwMk5IVGN0aG9fWWh5VGtvQzRvV1hhbnZFRkY4ODdBb3VvYm1ibDN2c1gxelBQSThwLU5pZw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-03T11:20:00Z",
-      "likes": 90
-    },
-    {
-      "id": "p_finance_news_779853409",
-      "title": "Работает на четырех работах и одевается в секонде: научный сотрудник честно разложила свои доходы и…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Новости Волгограда и Волгоградской области.",
-      "emoji": "💰",
-      "sourceName": "Новости Волгограда и Волгоградской области",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ybHhWVThEMEJPQXpOOTlKS3FRZ0ZSTkJpNzQ5UEg3d2ktcVJLYkFNbXFSWm94RlpLbWE5Y2xDU29hVnBnMUU3MVVqakhJQTkwb2tZOEU4YzRUTzVhMmc?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-03T09:00:13Z",
-      "likes": 11
     }
   ]
 }

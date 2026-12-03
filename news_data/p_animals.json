@@ -1,9 +1,20 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-03T18:17:07.649975Z",
+  "updatedAt": "2026-12-03T20:33:08.611303Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_1658422121",
+      "title": "Разведение кошек и собак в Украине: предлагают ввести штрафы и конфискацию животных - socportal.info",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: socportal.info.",
+      "emoji": "🐾",
+      "sourceName": "socportal.info",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSEItRkl1ZDBPOE9DWWozMHhhNnl4OVpxS1dpTEF3T1p2NmFEcWhySXRhZGx3NkdRODZxYnFyTUhsVUFXUndtOFJKS1NUOWhWYnBONGRBQzl6ckFUcEFpeWlkRWV2S1BwMmZvVlYyZlljelZlSmtldHpzWkcya2lCNUl2Q1JQZmp2RFczN0dvQ3BaVmhrNi1RMVhSanN2aG5mMXdGUmN5elJoSEswQ1hN0gG0AUFVX3lxTFBlX0FmY2dTZUJqU2E0bk91Rmtqb3llYjdnTUphRDJmcmp6d1Y1Y2RkNlhYS0daRnF2SlhkODY3Mld2blZIZ0hwQXByWlVqT1JwYnh6Z1RkS0JWMEFGZlNXS20zYlU2MWZqY2JVaGJlcndYRXBrM2U1U2F4RTRoaG1xN2FnZXhZVDc3UTB4LWVFc1RSX3gzLTUtYjJhYjI1Q0lCTE9hcHMwMG9yZE90cmk2TUI1cw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T18:29:00Z",
+      "likes": 73
+    },
     {
       "id": "p_animals_news_3714868129",
       "title": "На Минщине собрали корма и вещи для бездомных животных - Минская правда",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-03T14:56:58Z",
       "likes": 80
-    },
-    {
-      "id": "p_animals_news_3106025219",
-      "title": "Студенты из Самары разработали приложение для помощи бездомным животным - Самарская газета",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Самарская газета.",
-      "emoji": "🐾",
-      "sourceName": "Самарская газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB2bTVJZE1FUTBFVWtaQTEtcldwZVhqdktjc1ZsV3VKaDlkRVAyem5VZ05KYmtpemYtb2cyV21DLVozVnZF?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T14:04:26Z",
-      "likes": 62
     }
   ]
 }

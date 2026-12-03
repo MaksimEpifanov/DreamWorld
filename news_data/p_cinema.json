@@ -1,9 +1,20 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-03T18:17:07.649975Z",
+  "updatedAt": "2026-12-03T20:33:08.611303Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cinema_news_959949127",
+      "title": "Сериал «Живая» (2026) - сюжет, актеры и роли, кадры из сериала, дата выхода - Stuki-druki.com",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Stuki-druki.com.",
+      "emoji": "🎬",
+      "sourceName": "Stuki-druki.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iTTM3bk1oNzJUdUFiMHhyTDF4eXNGNXpxdXV5Z2lTZEx3ZkZ4NzNTMm40eVpJVDBoTjFKal9pdDQ2SGZfTjFpVlNvNEJkemZxUERiVG5MWE10TU0?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-03T17:49:09Z",
+      "likes": 37
+    },
     {
       "id": "p_cinema_news_2726360347",
       "title": "«Каменская: Перезагрузка»: Правосудие с приставкой и золотым унитазом - Кино-Театр.Ру",
@@ -38,26 +49,15 @@
       "likes": 65
     },
     {
-      "id": "p_cinema_news_2458459798",
-      "title": "«Изгой» Андрей Фролов столкнется с таинственной организацией 6 декабря - Кино-Театр.Ру",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
+      "id": "p_cinema_news_1725850066",
+      "title": "Расходы на съемки сериала в Печенгском округе частично компенсируют - Телекомпания ТВ-21",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Телекомпания ТВ-21.",
       "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCWjhJY2lfbmFDUkEwTTcya3NfYVNlRnBtV29aTkh2TlRmQ1drWFNKVEZGa3dwN0tObFdWTVZUbVZITkRTbDJjQzNqckVrMFM4R3k3X282ZTBnRXR3ai1sVTBMYw?oc=5",
+      "sourceName": "Телекомпания ТВ-21",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ05UdWNwLU5iRG1XWVZzVmttWk0xZmNNYTdlMlFMaVNPVFZ1SkxiWXc2THVJU3ZtUUdsalFoSG5HaVVYZXlDR2tCR19ZblRNbFhLblY5OU5CRXpnRVdPejRINGcwYUdFVVNnNkR6M2VnWXQtdG5JdWUyR1JpcnFZTlFhR1ZfLWZpRUpSYkwyMTJKWHRxb1hvYm5tMUJpajVoY0ozMUQzeXc5dw?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-03T14:45:11Z",
-      "likes": 60
-    },
-    {
-      "id": "p_cinema_news_3517982686",
-      "title": "Аббревиатура против вампиров: первая серия комедийного сериала «ФГУП Луч» уже доступна онлайн - htt…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: http://tricolortvmag.ru.",
-      "emoji": "🎬",
-      "sourceName": "http://tricolortvmag.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUklsVUlGS1JDM2VlWnBBV2pTcms0Yzc4N0EyLV9LbkJ2RjF5X2pud1hKVDBUcUJYY1FsTVVFRXB6dFVKb0hoSWNnU2Q3MmREQjh2MzBrdkNEZWN3Y1FjcTBKVkRDcnZxUXRBXzczeG8ySmh6a1dxeGhpZEVwRlVHcEFlWWI5NHBQOURHNHhXZw?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-03T14:27:55Z",
-      "likes": 73
+      "publishedAt": "2026-12-03T15:50:00Z",
+      "likes": 37
     }
   ]
 }

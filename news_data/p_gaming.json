@@ -1,63 +1,63 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-12-03T18:17:07.649975Z",
+  "updatedAt": "2026-12-03T20:33:08.611303Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gaming_news_2868346443",
-      "title": "16-й сезон Diablo IV стартовал с проблемами — Blizzard лишила игроков быстрой прокачки, заблокирова…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
-      "emoji": "🎮",
-      "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNlFHR2pNYTBEZ1VpeV9EZVEzZDJRMC1SUGtmQmFVZjBSNUx0VzlaX21RbjRNUk9fLVU2WS1BbjVvNG5TNnQ0X3drQUZGWDI5YlBZVXJRNWlGVDNNQy1mMi1RdzBjSEtKdElWNnA4NXlXWEFjcE1xaTJXTllNeWxLb0JMby1pY0FYQ1hsb1E3ZHhSQ0tfRDlMU3dYajctc09kVVdpWFhFeDVHME1IWWo2Qm8ycFRNZnE0Uk9pNEN5dmoxNmxIUHJxVTA4aDFENl9VSjB0X0JQYVo3SG95N1EzcUdZU0pYX3BULVYtTldfUE9sUlhQRTJmY2VB0gH_AUFVX3lxTE5MU3lGZlRRNmpxV0kwXzJPb2ZqYU9ybUFJVWZvZzNjX3Zya3ROQ0RDNzZjSmgxZFBDbVVQQjM1NndpWGVSNU1VdFR5OXVxakdSXzdCWi10LWZZRE1NZFBNM2RZcnhIdHVqVzMycUNGTEx0VGZ5TVZsS1JvTGllVVVZTkU2REtmWnFxZFY3TW9BMnhKTUZ2Yy1SS2Rrc2JzSUExTFZ4Q2RRVXk5c0J0b0FySmh6Yzk2N1hMMTJtdlV2Y29Yb1RhNTExM3Q4WnJhal9UVTNMYTloVkJYNjhlLXFzVktXdjQ4RWFVV3NJVExIajFLRXhEQjdSSnhqQ041UQ?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-03T17:56:00Z",
-      "likes": 18
-    },
-    {
-      "id": "p_gaming_news_1166088084",
-      "title": "Главный тренер «Металлурга» Шафранов высказался о победной игре со СКА - https://www.championat.ru/",
+      "id": "p_gaming_news_1235375282",
+      "title": "«Такие игры нам нужно запоминать». Алекно – о победе над московским «Динамо» - https://www.champion…",
       "summary": "Кооп, рейды и вечерние катки. Источник: https://www.championat.ru/.",
       "emoji": "🎮",
       "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbFh1R3JKUFJMOVBGOVU3bGE2UEVLZWxzMnJxcjY0V2t3R3JxZWNON093am5nVEtNV3ROWWhzd3RTcl81UFhoWnZSNVZ0RndWVFNQcV93TVloaENwYkhqTm1CdXIxU0lWVnJLenc2bTFoRUpWZzNVY3JfcDIzbUN5SXdHZzZqZnkwRFpFSmx4LWxVV3ZwY2dHYlJ2WEZWbkJ6WUJRNzRaZk00Mkx4VVl1TndNM1R0clMtbVpJcnBn?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMElLTFpCUmQzQ2lkWkxLREI0MEtsN1hWM25aVGlHWHNHSHM4Q0l1VklzMl9iZk1HUVk0eHhYTlFKXzV6UW8ta1FXZ3RkTldfbVJpYlFGTjJqUTlmRUdSMnVjb1BDYlI1WWJ1VHNBMmJ0aHJ4Z1hKT052RnhTNmRXMnpQMlNETGVya1JSak1XbVI1REhTcjVhRzFDTzVxLU10Z0t0dVNJZnlSRVROdV9CYkRTOThORzk5WGY4cURoNUtVUQ?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-03T17:45:04Z",
-      "likes": 15
-    },
-    {
-      "id": "p_gaming_news_2866427318",
-      "title": "В Dota 2 произошёл масштабный сбой — пользователи жалуются на вылеты игры - RB.ru",
-      "summary": "Кооп, рейды и вечерние катки. Источник: RB.ru.",
-      "emoji": "🎮",
-      "sourceName": "RB.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQy05YjluZjZNTFhqZm0yZDJpdlNGSHVPaUh1VHZ3ajZ5OVJyS0xKVlNlTFcxc080N2xHZWhCZHBQRFYwUHlVSlJRbUw0cWppdU5OeDNDTi1RalZldDR0ZWJFbmFZUU8tYS13b2JSUWhuNlkxd3JOMUNwQ2x1Mjl5VVBWN3QxR2M3ZzhIZENhdU1zRWRxdVJUUXlscEQ?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-03T17:31:47Z",
-      "likes": 47
-    },
-    {
-      "id": "p_gaming_news_3820218353",
-      "title": "Документы о создании GTA VI пополнят коллекции Национальной библиотеки Франции - Euronews.com",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Euronews.com.",
-      "emoji": "🎮",
-      "sourceName": "Euronews.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYnFsTjRZbW85alhyZ3dveTV6YnlYTHk1WWxkdjFydUxaeGh2YnhxcFNkalF5X0JMbmFKQ0kzOXBBbzhPc3pKX1V3ZHhhRmo1clhzdXhPYWU4VFBIYjFuOHctVUl1eTRmbUxMSWtyRnZ0TzNEeWRTUDVhYzRLWGpqMzR2dTVHOVVCS1FEX2lKc1gtZTlmbmhiSXU4S2RmSjhCeWV5S2U1bm9qM2R6LWFIU2FtTFluc3RyNHc?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-03T17:16:04Z",
+      "publishedAt": "2026-12-03T19:38:27Z",
       "likes": 6
     },
     {
-      "id": "p_gaming_news_3911178732",
-      "title": "Valve выпустила для Dota 2 большое обновление с новым режимом игры - iXBT.games",
+      "id": "p_gaming_news_2799740985",
+      "title": "Мировая премьера: Дебютный трейлер, скриншоты и детали ААА-игры про Железного человека от Electroni…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GameMAG.",
+      "emoji": "🎮",
+      "sourceName": "GameMAG",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN0V3ZklET2tsUWlrR0w3NEN2UjVod0paMjMxSEdfVURyaXViUF9SbGVHazJtOVdwd1pNUExQdjFGckotVjBhcFoyZHkwNnFHRTZNeVlEMXBEVjI4S0Z0WWw1QnJySlMyQ2VyWlpBX0x0bmFLX3hPQVZwdUhEVTRSV2xaQXBidkQwY2xWOG5Wdkd4STd6LWplRGlIWUsxSXpkc0N2TFZRVkIzZk1kZ244MThNSUQxb0ZFSU04?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-03T19:29:21Z",
+      "likes": 76
+    },
+    {
+      "id": "p_gaming_news_157982640",
+      "title": "GTA VI вторую неделю подряд возглавляет японский чарт физических продаж - iXBT.games",
       "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
       "emoji": "🎮",
       "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPam1qYnBUVWplR1VvdXdRN2hVdGw3TjZzcnFVUTViZE9hbXR0ajl3N1lJLUtsRmlnbGdCUnRfR3pTczR5ZGU2dnd4WnpFMU5ERDVWR1Y0Nmd4RFFCYWt4Vm5pLUhLQ3FsTGNGZ3k5dkZnWEdROUNUTXd0dG1CbV8tR2hWMmttU3k3UHlUeUthTXJBYUpOM3hEVzdPQnVrVTR6QzlLR1M4Ym9Fdw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSmhyZ3h4VnNKT2JtSHYxMnZYcXFmeHBHTDBkTFNyQ1hqZEhnVjFURExNb05FdlY0WDAtX3ZjZDRJVnlGdHFKTFpZT29MUlNTY1N5ak1TejNSZEwtdmhGVUtpdGo0b2xVTV9BSXRwalNGRVItMWltWVpId0FRUTVsWnVQWU1iYThUWU1vSkNqNnRxd2x6SV9LeGg4NTNGcHJfQ1B1bS1JNnVKY215UUgzalJ4LTIwRGvSAbwBQVVfeXFMUExOS3Y4WXJ5SjRKaEpGdG80cnhWVFVVemZmX1g0a2FWOHlVOFhBNFpqWEZKbXRHNWc2UVJ5TWNpREsyT1N5dzV6b0RCZ2pXb2I2aGtRLUxsdXFoT1NmdDN4WWpSUlc3RGYtY3hHUHp1LTJDMGh3cjlORGt5Q1ZhOW5TMWNIejJkRUV1aFpqZ3NCX0lMLWJ5WG13UGFLN2c3bXZCZHYwWmtXcW1SSjJRTmc1RGdsR3phSGwyZUg?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-03T17:15:00Z",
-      "likes": 35
+      "publishedAt": "2026-12-03T19:03:00Z",
+      "likes": 7
+    },
+    {
+      "id": "p_gaming_news_589559534",
+      "title": "Автор ПК-порта GTA 6 задержан полицией, а проект закрыт из-за претензий на $600 000 — TechSpot - Кл…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Клуб DNS.",
+      "emoji": "🎮",
+      "sourceName": "Клуб DNS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLW14T2twZEdTa3FTWjdFNDNlRzhDcl9tWTQxZlFDa2tjMlRrb28xTy1rdENpQmo2R1JGREFZT1FNb01fSEVEeURaQ292V0RyU3BKUTZPLUV6bFpnYmUzemQzRVJPQnFBUHlfYnp6eEtlUXNTbVlTY2VyMmdjYUJkdTlCUUpQTjVrM2hwTVpYX0dvMU9INXFQY1IxU0dKNnVMaVRjUjF5UWFKLUFlVmfSAa4BQVVfeXFMTy1teE9rcGRHU2txU1o3RTQzZUc4Q3JfbVk0MWZRQ2trYzJUa29vMU8ta3RDaUJqNkdSRkRBWU9RTW9NX0hFRHlEWkNvdldEclNwSlE2Ty1FemxaZ2JlM3pkM0VST0JxQVB5X2J6enhLZVFzU21ZU2NlcjJnY2FCZHU5QlFKUE41azNocE1aWF9HbzFPSDVxUGNSMVNHSjZ1TGlUY1IxeVFhSi1BZVZn?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-03T19:01:05Z",
+      "likes": 34
+    },
+    {
+      "id": "p_gaming_news_1919222471",
+      "title": "Турецкий журналист обозначил слабую сторону в игре Алексея Батракова - https://www.championat.ru/",
+      "summary": "Кооп, рейды и вечерние катки. Источник: https://www.championat.ru/.",
+      "emoji": "🎮",
+      "sourceName": "https://www.championat.ru/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeUJzSmVHcE95Q2NCZzJEN2toRjdMeDBMYVRqSWNzTmxkT3VMbURwYVF2ZUg0QW5GZWhjLWZfb013Zk9tcWlpTEJtLUcwbWxJNWVfbjZyZ0VMTmRHSFBIWUY5MjNpQ0dCWjhTMHZFeHh4QXpxQjdFZFRhQ093QnhKSjNjdGNIQ0diVkhON2VVNDA3NkUydUUxbDNmVUFfa2FaVFVvaUgtYUdVNDY5V1oxNlRSY3NMMnZoVWllYmMyTzcyNW8?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-03T18:58:53Z",
+      "likes": 16
     }
   ]
 }

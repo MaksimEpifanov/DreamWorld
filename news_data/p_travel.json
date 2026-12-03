@@ -1,63 +1,63 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-03T18:17:07.649975Z",
+  "updatedAt": "2026-12-03T20:33:08.611303Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_travel_news_744702810",
-      "title": "Отель в больнице и спа в ратуше: 5 европейских мест, которые стоит посетить - 24 Канал",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: 24 Канал.",
+      "id": "p_travel_news_1063776361",
+      "title": "Куда сбежать от декабрьских холодов: 5 мест для отдыха в Абхазии | ОТВ - Новости - obltv.ru",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: obltv.ru.",
       "emoji": "✈️",
-      "sourceName": "24 Канал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaEk0OUlXNjA4MlFGMkhuMkN1ZnMtV2dXTWkxM1NpX0VpUGgxUFRkcDM4OGdWeVlDYUxoR1RJRVN2dlpzbS1HWUQ4cUVlVWtmc2VZZHNzVlpwUVg5dnZEZ0t0aGV6RTVDNml4UzI3b0t1YlBmMlE4UlBHOTNOU2daMFpSN0dtOE4xMXpoQ0VtUmRLMWExNmNYSDFTNEdpeGM4RjRDb1NtQzdmMVItcDlOT19GQUZYS0VLTjNGNUhTOC1aM0xnWWRZ0gHMAUFVX3lxTE0wakQzTkJrcmlpaS1KMDlNUjBoVnRrTUtfNlJtZEJ0cUV1SzBoMTdNd2ItZWZtamdzQWNtaEhCV2tmOVFqWU5qWHdvY2RBLW8yVUhyeXJLRXNsTlJjNU5WTDJyUnB5LW1paG9oV3dHQlZjUi1LMFhOMXVvU3hJc0F5b1BwVmNpNkppRDFWbkx5eHVPblNOMlVDLXVodTFfbTd5cExhc0ptVUlMZnJkQmtoSHpDYmpmN2NwQlJlUVJRaDN1YUhHYmFKMWNRMg?oc=5",
+      "sourceName": "obltv.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdXVDbEd2aHhLSTYxMnZXMF9mekhhT1dsZmVhQlplcFhVZU1RQ2pDYndienI1UTNaRFJjVVZ2UWlpdVMxclJmdjk5UkFVZmptZDduV2d0OGVPRGJYWFVEX1JxTXJsbmg1Z2RFaGJKXzk1VWhBdDFEY1BldWxkOXNyLVFfV09XbG5SdjNtYnhaNHAwNEpIcVE?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-03T16:45:00Z",
-      "likes": 77
+      "publishedAt": "2026-12-03T13:42:17Z",
+      "likes": 38
     },
     {
-      "id": "p_travel_news_359440856",
-      "title": "В центре Йошкар-Олы из-за раскопок на теплотрассе изменили маршруты троллейбусов - prospect.com.ru",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: prospect.com.ru.",
+      "id": "p_travel_news_2929291442",
+      "title": "«Туристы пытаются на всем сэкономить»: где россияне проведут Новый год? - БИЗНЕС Online — Новости К…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: БИЗНЕС Online — Новости Казани.",
       "emoji": "✈️",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUVR1ZnpTT3ZnZWxRcWRRNlVxVC1sNmhJWjRsdjgtWTJNV2YtMFlFb3k4enY0UUhLTVV3bFJ1ejhiRmxnQVJLVDhWbnlRN1hQaThyMUJ6M3FBZUhZd09sTDR2RDl5ZjZVdzA5NkdBQVhER1EtRnRhcjVuVFRoc09mbVl1SlNmSWt0WkplWjFXZ0lRSl91RG1mY2ZlcGxHNDE3MHAyU3JocFVKdUVzdHE0a041QXh0dy1tYjIwYXpZNlI?oc=5",
+      "sourceName": "БИЗНЕС Online — Новости Казани",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IQTdCS3d2VmtNLV84T1lfWXR0TThHeGY3aGNYME93ZDNIQkFxT1VxYnE5ejVYUVhtWVNFQ0xrc0lGaFB4R1F3elVPenYwUnFSN2RZ0gFTQVVfeXFMT0hBN0JLd3ZWa00tXzhPWV9ZdHRNOEd4ZjdoY1gwT3dkM0hCQXFPVXFicTl6NVhRWG1ZU0VDTGtzSUZoUHhHUXd6VU96djBScVI3ZFk?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-03T15:03:29Z",
-      "likes": 76
+      "publishedAt": "2026-12-03T13:26:38Z",
+      "likes": 25
     },
     {
-      "id": "p_travel_news_1709377696",
-      "title": "Минск и Ереван сохранили позиции среди лидеров экскурсионного туризма - Новости 1 Иваново",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Новости 1 Иваново.",
+      "id": "p_travel_news_1226020614",
+      "title": "Не ждать, когда сделают за нас: в Брянске прошёл семинар, где туристический бизнес сам предложил се…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Интернет-газета «Брянские новости.",
       "emoji": "✈️",
-      "sourceName": "Новости 1 Иваново",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaXdrbnJmZVVvRGQ5NGtyNGFPM1RMekNXelFtRU94NnJXNDVPa0c0RzFOTFBjU3lYZ1FvS3p3R3NGd1g3aERuWWdlRjFXMVkyUFVGQWVqN0RRQk56WU56SG1EUjBBQTdJR3NOM0FTd0QwenNlMlpCMndVejhBWW9kdGhDUmZqRTEyUGxpX0xhUnNSZTZsTGJJSW90NTAyZlZtNUVv0gGoAUFVX3lxTE1mYU1FQnRlNHBVLVhDdVdCSlZnRlRwbFBtZnN5YWlPdWF0blI1X0VNalc5bGJSOGVoTVJ1R1YzdnFFdVZ1cE0zQ0dZRndmR1Z2Q3BmU1hpc3ltaGRTNUFfR3lFbUdScVpYU0RkYjREYk44cHNjOFhTNlQxakptSlZVX3gwSEFqWWYweWwtRDZKZHlkUjFNMkVzVlhoRkVoa1l4OGdxQnNtNQ?oc=5",
+      "sourceName": "Интернет-газета «Брянские новости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNT0lLR0t4UFNHWGRnNURFMmxLRDRLTndTVjFxVXJuYnVYMy16SUFMcDM3dXZQZXc4SXB0YVAxNjFKQnk1bXk2ejRJRnlYZndneWQyWnl4S0ZGV2JTQVdBRnE3UU12ZjJSa3E5aXhBUzN4Q3BDeWx0Z2hKSklySUMydjh1dEFzckJxQlV6VGNGX1p0RWxVY1NuSU43eWlDNzRMQnFtNzJHaGUyaDE3akhhX0dvRmRXbzBTYzMzYThFQkZuUkZCZkdvVVZjUGk0YkxPb0k2dGMyMVFpY1BDNzVCRDRxSDRvRDdUM3QxWVdzNl8?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-03T14:59:42Z",
-      "likes": 14
+      "publishedAt": "2026-12-03T13:17:00Z",
+      "likes": 82
     },
     {
-      "id": "p_travel_news_3059993883",
-      "title": "Туристам в Дагестане напомнили, в каких случаях необходимо уведомлять МЧС о походе в горы - md-gaze…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: md-gazeta.ru.",
+      "id": "p_travel_news_3148851165",
+      "title": "Банный бизнес становится частью туристической экономики - Welcome Times",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Welcome Times.",
       "emoji": "✈️",
-      "sourceName": "md-gazeta.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa0dldldBM1FBLUpuT1RCcmhSbmFvUzZkajlyVENvWUhyWFZVRVBGM2NTT2N1QXd3M1VyYW9TNmpLaU9rUVhWUHBXWjhwUHlfRkVZd1hSR0VsRi1vN3RDbWxzTVpoQnlLTzVxWW5BMVdCYTRKSlhnYUZ1ODdKZ2dHamt4dmZIRWp0T1RGSW5EcklhYXExYmd1eW9fOFlIMWhhZWJlSGZRaGk4cUhCMHl6akV6XzhqbFlR?oc=5",
+      "sourceName": "Welcome Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUjF4Zzc2TTd5ckhadkpmNGtES2JOVDFhRWZEWmlZWmhpUW1BNE1sX2x5QUNLdDJPNXZNWGdRY0FkNm0ydkhjNjJiR1JpYTg0RHlXY3ZHdF9uQV9FMkF4dDZmVlV1dGU5RkhYNW0za2xzbjF3dTN1Y0RnWmh4OGRid01fN3Rhb2hyUXlxWTBmMUQ?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-03T14:19:00Z",
-      "likes": 47
+      "publishedAt": "2026-12-03T10:37:29Z",
+      "likes": 50
     },
     {
-      "id": "p_travel_news_3270246930",
-      "title": "Провинция Ламдонг планирует принять не менее 3,4 миллиона иностранных туристов к 2030 году. - Vietn…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
+      "id": "p_travel_news_3537699906",
+      "title": "Куда в России поехать на зимние каникулы: 11 городов для семейного отдыха - Счастливые родители",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Счастливые родители.",
       "emoji": "✈️",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYk9aZ3gzVXZMb3RuMVJhLWlUU3FON2lMSGV5Mmpsa3E3OThYeXlMTHJpY1hOUmVVZnVScWxpbHRWQVlWR1JvOHBfeTZtOWVIRGxkcWJNZG5xbC1lMWNJY051QjZnRlFibVRteDdYSjZNQ1NZTWY3emEyLUotSGY0cFA1Y1dHdXp5X2FBQjdpMmMxTURZZDZKS19GZGZpdzRXODlB?oc=5",
+      "sourceName": "Счастливые родители",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRDdVOUFKTnRaaTFBVC1IMWlaNnlYYVZTV3lTYVVDYzAyUnFfbHF3c0VTM2JxR2xGNXRxcmZ3SnR0blhvYTJsUUJEd0tJdUNWaWNvRER3MHFIQ2EzNkh5Ym82TG51Z0lmNEQyQmhpSHU5SHRmRDlWUF9PVUVCdVZiSXc4SDVXNUFYRHJfS1RVSEZOOWFBN1oyWFZBU0g5ZFNLTGNMaVAtTUczVGNvUWdXTW9YT1phZnY0OVdhWA?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-03T14:04:32Z",
-      "likes": 62
+      "publishedAt": "2026-12-03T10:00:42Z",
+      "likes": 33
     }
   ]
 }

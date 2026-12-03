@@ -1,9 +1,20 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-03T18:17:07.649975Z",
+  "updatedAt": "2026-12-03T20:33:08.611303Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_psychology_news_1834302171",
+      "title": "Классический сюжет, современные эмоции: почему академическая живопись не теряет актуальности - Офиц…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Официальный сайт ВДНХ.",
+      "emoji": "🧠",
+      "sourceName": "Официальный сайт ВДНХ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9Kb2NXT0dvS2xpUFpnVkhvdFFXaEhNOE9NVkJrNWRZY1ZoaUZHZFNsN25sQnF2al8zdlR3SXNvdw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-03T16:49:53Z",
+      "likes": 5
+    },
     {
       "id": "p_psychology_news_3603900278",
       "title": "Как правильно снять стресс у собак - советы экспертов - Cursorinfo",
@@ -25,17 +36,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-03T13:10:04Z",
       "likes": 4
-    },
-    {
-      "id": "p_psychology_news_1741609028",
-      "title": "Классический сюжет, современные эмоции: почему академическая живопись не теряет актуальности - Офиц…",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Официальный сайт ВДНХ.",
-      "emoji": "🧠",
-      "sourceName": "Официальный сайт ВДНХ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE02MzQzRWZ1ajZjdU9tZTVCOTJNXzR2YVpJQUhiUTY2Y3lGN3pMS3FzOXQ2VU9UbTBWT3R3VTlB?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-03T10:49:51Z",
-      "likes": 85
     },
     {
       "id": "p_psychology_news_1971848669",
