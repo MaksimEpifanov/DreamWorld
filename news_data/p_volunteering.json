@@ -1,9 +1,20 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-03T15:01:14.228891Z",
+  "updatedAt": "2026-12-03T18:17:07.649975Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_volunteering_news_2913032022",
+      "title": "«Доброволец России» звучит гордо: на форуме #МЫВМЕСТЕ 120 волонтеров получили награду за выдающиеся…",
+      "summary": "Помощь людям, приютам и природе. Источник: Национальный центр «Россия».",
+      "emoji": "🤝",
+      "sourceName": "Национальный центр «Россия»",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNN0JxcTk5aGM4Rko5bGo5dGR0VnY1T0VNejdUM0FnY0YxdzRXNWJLNzBXNi16bW1WSTl2UW1XQk12QmxOcGNoc3o5UmpUWmJLWGZpdjFXcFE1Zmp0TGlwM3hwZHltREtFMUZGUHhrTXQ3TkpTLVRUdG5FZElPRG55X184NFFzUzR5amhYNmw3NnNYczZDXzd6SnprYkI1X0Vjei1teHg4S21weW5ZVHlrdXo5S0NVWDRIZDZSajhyMkdOWWd4Q29RRjJXMA?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T16:34:21Z",
+      "likes": 43
+    },
     {
       "id": "p_volunteering_news_2702339913",
       "title": "Миллион часов добрых дел: На форуме #МЫВМЕСТЕ наградили 120 волонтёров со всей России - Life.ru",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-03T10:10:00Z",
       "likes": 80
-    },
-    {
-      "id": "p_volunteering_news_105553888",
-      "title": "В Гродно подвели итоги областного этапа республиканского конкурса «Волонтер года» - СБ. Беларусь се…",
-      "summary": "Помощь людям, приютам и природе. Источник: СБ. Беларусь сегодня.",
-      "emoji": "🤝",
-      "sourceName": "СБ. Беларусь сегодня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZFhCMnJFU05WREl1aDlQek5fM0Mwc25VQWpZcFQtWldFNnhFWHFORFI1c2RBdkhyTXFyMkZlalBESnh0MmZKeXFvWnRqM0xoanhNNXZnNmVQMXJBaTFpaThjTjROdVFkdkZjdVk2ejhRY1IxdVU0eHFJNV90MktSczNDLWVtRnVMU1Etbm1UVy05TU40cm5OY241MUxxLUxFbktvUTNyYjFFSERNMkpXOWV1cHJNVEplM1HSAboBQVVfeXFMT2RYQjJyRVNOVkRJdWg5UHpOXzNDMHNuVUFqWXBULVpXRTZ4RVhxTkRSNXNkQXZIck1xcjJGZWpQREp4dDJmSnlxb1p0ajNMaGp4TTV2ZzZlUDFyQWkxaWk4Y040TnVRZHZGY3VZNno4UWNSMXVVNHhxSTVfdDJLUnMzQy1lbUZ1TFNRLW5tVFctOU1ONHJuTmNuNTFMcS1MRW5Lb1EzcmIxRUhETTJKVzlldXByTVRKZTNR?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T10:10:00Z",
-      "likes": 55
     }
   ]
 }

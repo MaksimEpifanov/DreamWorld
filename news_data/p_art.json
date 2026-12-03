@@ -1,63 +1,63 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-03T15:01:14.228891Z",
+  "updatedAt": "2026-12-03T18:17:07.649975Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_art_news_2781183699",
-      "title": "Во 2-й Гавриловской школе работает выставка рисунков выпускницы - Сельские новости 68",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Сельские новости 68.",
+      "id": "p_art_news_4085258862",
+      "title": "Бенжамен Лакомб представляет «Бумажные грёзы» в галерее Daniel Maghen - Sortir à Paris",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Sortir à Paris.",
       "emoji": "🎨",
-      "sourceName": "Сельские новости 68",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUjlhdk1WZ0Jza2dtd0RlR3dQekR1ckdWSW5KcW1BcnFDQzAzUlY1TmM0T29EYkt6dHFfY1NZRmVuNXdvUVlJYzdLZV9KcU03Zy1YamhlYjNZYmlhb2ZkRTRpdWRZRjJUU2R1d0J0eDhiYmo1eFc4V2s2RzdxNUhUUVJxVGJndzZ5STZ3UGh5M0F2dHBZd0Rfb09mcGZyLXJsQm5McU1YRXlxMWVZeHJuTGsycTNmbWQ2SEljOVdFNktkZ0FhOFZwcHBFU0Y?oc=5",
+      "sourceName": "Sortir à Paris",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQbzRtZmVrUkE2SzdROGFFT2UzY1VmbUg2WjFPSVVKanM5R3dPdW16RU1GLXBjMWRBNEcxczZuNFZrdEFXT2JtVmdRc1R3bDNvaGM5eHQtU1k1dkxRUFVKMERsQU1ndzRUc2s0bmtCWDlVS2pUY3p5TWJpV1JaYzJQZTBfTlpueFBibTU5TDZNeHZBREtmdUE1NlhRS29zUzgyWkZHbGZPN2hNbDhFTlZUbUFiR21WY0pRaklZck10akdvdGJxRVhpMkJfT25XNVcyYWFZM1RKWTctdlIybGxqOWRvZUw2R25ienJ6dEt3aXZwWVRNNHpnYklnbGg1NjFnWG9valFn?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-03T14:59:00Z",
-      "likes": 87
+      "publishedAt": "2026-12-03T17:43:12Z",
+      "likes": 4
     },
     {
-      "id": "p_art_news_2011643273",
-      "title": "«Выставки «Леопардесса: хищные звери в искусстве и моде», «Я на рынок!» и «Музей района Измайлово»,…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: mos.ru.",
+      "id": "p_art_news_2772978267",
+      "title": "Новая выставка в Музее Цветаевых - prospect.com.ru",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: prospect.com.ru.",
       "emoji": "🎨",
-      "sourceName": "mos.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5OWWNZMFlNbHZYVjI1RE1lcGoxWGZGTk82aVlZUDBKZml2V0w5VjRPRUVPTWdYdHdBcHZrNDhzZ1J4cno1SHlSejdpS2RwUQ?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYlJHREpsUFhRX1BPd1RBQUZyWE41bVhlOEgwRnJIcHoxNERHZlZUYTNxMFlHLUFUQlpJNk9KVkNzdHp2ZnMtX3NvSmFnZ3hjLVhBZjhCM2tiRzZWVnlfXzgya0dKVWFFdFdCUVczdURMOWVmV3lQVXV3dE5KRGM4M2Vn?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-03T14:51:28Z",
-      "likes": 57
+      "publishedAt": "2026-12-03T16:53:17Z",
+      "likes": 43
     },
     {
-      "id": "p_art_news_1272816968",
-      "title": "В Шанхае начали выдавать стартовые пакеты на марафон: рядом открылась выставка с 300 компаниями - i…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: irbis.spb.ru.",
+      "id": "p_art_news_2431121992",
+      "title": "Молодые художники Краснодара присоединились к проекту «Галерея «Локо» - Кубань 24",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Кубань 24.",
       "emoji": "🎨",
-      "sourceName": "irbis.spb.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSkVCOTFJSzZLZW5xUTRnMGRzeTVEaW84N2FVUDZiSmtBSklobmJiZWxGc3JnaWxrdFRPeVpHcWNHb1JwRUxkM0Yza3pNcXR3OFcyUFFvcDJLcnBpaWFrclBMUGVrcXhxeTNlUTVOYjFwWTQ1dm9pcDh5ckU4bW0yN1BfdEhMNENjdjJoOUhqY0VKWFM3WmZZSTBFeU9zLUpGaHVkemxRcnhzYzlVbjgxajYtWWRMbGk0WExLeDFEVmotU3ZfU0JaQkpvclZ4ckVG?oc=5",
+      "sourceName": "Кубань 24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMjFyX3loVHl3V1ZPVTNPQjlVanp5c3dTeVhPbno5MDFlUjVnSmp6TUtaTVVDbnpranRKWlVQRnBJbGtXWFBSSGRvRGVDNzM1eXJFMWxXdlZOVk5oYjFVSjA5czNWRWJfazI0TlNjdk4yM2d3LXNPVWhqcFAtYjFSS2k1WlB1T1VPV0Q3MnFCQ19taEVSaGc?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-03T14:23:19Z",
-      "likes": 56
+      "publishedAt": "2026-12-03T16:35:00Z",
+      "likes": 27
     },
     {
-      "id": "p_art_news_3789688291",
-      "title": "ГМИК им. К.Э. Циолковского приглашает на выставку «Образ Вселенной» - Музей космонавтики в Калуге",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Музей космонавтики в Калуге.",
+      "id": "p_art_news_2339289074",
+      "title": "22 декабря в Пушкинском открывается выставка о гастрономических традициях «Искусство про еду» - Мос…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Москвич Mag.",
       "emoji": "🎨",
-      "sourceName": "Музей космонавтики в Калуге",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSThGRWFzSGdia0JBZnd6R3hVTjJfM3RJUmVRMW1WdlRQbkJmQTNFT0tLVnlzU3JTaFNWYWhSQWZWNWFCMWhrV2dicVRuOE16dmZxUUsyd2IyVkc2UmtCZ1BmbDAwRnltZXVEcHlsU2lfLVRDaDY4YVdNNkJTd0xOWlBmaFVIaXdaMHdoOGVCVkd1SVJ3ZGJEWnJ3?oc=5",
+      "sourceName": "Москвич Mag",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV3NPNkNVcjdZM2YycFN3dHRiT0s4bVYyZS1BQmlxTFZhaTgxZm1OMDhrREpuR1NSQ3F2eVVFbUFqQUtQT3ZDVVhZTDg2VVdJcGdQbjhFSVZNdkhWX3J1NmNUU0JfUDJVZWh1X25TSnF6ZE1GdGptS1lNcGVtX3R0NlNaSUh4Uzc4T3NOS2ZWQ0MwOHhlNDk3c0dJanhYbV8wNEZDRU5TcmtiQ1hOdnAyUUlNbVNDQjVNUWMtdnkzamJYY2dHYkE?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-03T14:14:18Z",
-      "likes": 87
+      "publishedAt": "2026-12-03T15:54:33Z",
+      "likes": 35
     },
     {
-      "id": "p_art_news_4201000690",
-      "title": "В Альметьевске открылась выставка «Райский сад»: слово становится образом - Новости России на сегод…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Новости России на сегодняшний день | Хорошие новости актуальные события на Wellnews.ru.",
+      "id": "p_art_news_1054585386",
+      "title": "В Астане презентовали редкие картины казахстанских художников - Optimism.kz",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Optimism.kz.",
       "emoji": "🎨",
-      "sourceName": "Новости России на сегодняшний день | Хорошие новости актуал…",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcW85MHVMNkMtRUhfLXF4bV85VWY0SFR2TFBsTEh4b05UU0Z2NjZRcmhfUE41YzZlV05tSjdzMjFjV3lmOHdzbDdFMlBwbUFKZkdla2I3ZURCZnl2QUQ1clREWXk2QzBUX0FCSVJWNDVVclBVaWtKOE5scnZIOTVReWdVQkNlRWFUUGlIWkFadnMybXlqR2dyak4yclo5b2N5M2xrSnlHdG5xeFXSAasBQVVfeXFMTXFvOTB1TDZDLUVIXy1xeG1fOVVmNEhUdkxQbExIeG9OVFNGdjY2UXJoX1BONWM2ZVdObUo3czIxY1d5Zjh3c2w3RTJQcG1BSmZHZWtiN2VEQmZ5dkFENXJURFl5NkMwVF9BQklSVjQ1VXJQVWlrSjhObHJ2SDk1UXlnVUJDZUVhVFBpSFpBWnZzMm15akdncmpOMnJaOW9jeTNsa0p5R3RucXhV?oc=5",
+      "sourceName": "Optimism.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN2tsTXBwN2pOZXVwYnBPVHVUMDdaTTRKbGVMZWJUWUV2VmtmOW1SdkxJOUtQbTV5M3h1cUpLZXZRYlhaLXBQMEg4MEI1OWFZellWWllmWDFSbUZaUkpJTEx1bE9NdFQzaVJZZENsODFDUXpGQlRRRWZuTHdCNEJoZmVzeEQ0eGpzSU1Cb1dubThxa1FrYXhWbi1B?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-03T13:46:58Z",
-      "likes": 85
+      "publishedAt": "2026-12-03T15:14:07Z",
+      "likes": 24
     }
   ]
 }

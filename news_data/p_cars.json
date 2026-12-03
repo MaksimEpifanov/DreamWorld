@@ -1,63 +1,63 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-03T15:01:14.228891Z",
+  "updatedAt": "2026-12-03T18:17:07.649975Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cars_news_2213334979",
-      "title": "Hyundai Solaris I Рестайлинг, 2015 - Авто.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "id": "p_cars_news_2944797184",
+      "title": "АВТОВАЗ объявил декабрьские спецпредложения: LADA Granta доступна от 640 тыс. рублей - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
       "emoji": "🚗",
-      "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJUGRMQkk4d0RDSWdCd2duRXBWdFZlT180bzlxTVJ2Yl96aTNvby1xZU9nMUltRXQzYXEyV1JwQkRlVDQ1TWtSZUV2TDd1VUNFTlBlWHc3RDc0TkZJUG04Mms1ZjVtR0dyRkFVRlZKWXRzaldMMXc?oc=5",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLVBDUkJrUlFDUXlXTF91azFxd3duWUkwamw5VWRaMVUtcWozcTNWdFc0RlhadlBxMDNZT1hMSW9uUl9kX0M0eUZ4MjBBUlNCNWhRMWVKVW5EM0hwQjlaZkFrM1lxTmphQVR5dTY4VkgwU3VBb0N3eEx6WWJLRFRkbnd4azJZQkNBZ2J6UmREUXZLeldwa0tGaXd5YmxMZEVKT2FnZU1ucU5aR3FHM3ZvNzdsaXhSdUtLMmlIX9IBwAFBVV95cUxOQzJSSmJmX0VKZzRTQTYwV29rUmJQVlh3dXVSY0JmdmVPVGN4TUVzQTZfMlM1SHljR2Y3MDRndVFlSjVRaDJDeDd2LUQzdExBM24zLWdncmFaUnFMRVpqOEFEbi1YNXlMSUc5dFNKOXkwNjNET19RZUU4TUYxRjlPREd3TVdVUDJJSERSc0RGM3ZqcE5nTTZRYWZTTGwtYnZrLXlCa3RIUElBU2s5ajJJUzBpbHF3aUcxbEQ2dmFlR0E?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T14:08:42Z",
-      "likes": 23
+      "publishedAt": "2026-12-03T12:09:25Z",
+      "likes": 48
     },
     {
-      "id": "p_cars_news_2208143486",
-      "title": "Платформа Polo, атмосферник и надежный «автомат»: в России появился новый дешевый седан Volkswagen…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
+      "id": "p_cars_news_2768428787",
+      "title": "Автоэксперт Новиков объяснил правила обгона снегоуборочной техники зимой - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
       "emoji": "🚗",
-      "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HbTJfUmF2YmFKWW8wZl9BNzdvVWRfdW5LZWt5X1JsMTVuaU82TmRUOHRZbk9JMVJ3ZHdibUpWay1qblZwN19tbWEydEtUUVRFZVhxWFJUTUZFRlZFSzNHamhmNTdLYmxCLUdmT9IBckFVX3lxTE1mM19mTVRmT0JJQi1DYWRKQnd3TUpDTkNPVzg5cmpHY0RlQ3hBZzJ3YzVzX1lsQmFua3ZuSFFTT3VWSTVvUWFxX1JXQkNqMllqei1LT3d0THY3eTh6Ty1tR25paERYbHBHLW1XcXV4TDhjUQ?oc=5",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmIzcmc0ZUhCTU9rVGZJdTlxRTBXbUxQeGVxelAxMXd0aW81WHNTd2pnRkJxNnA0V18xZzNhMkh5eGY3dnMwSEd2ZjJHNEYwY2VfZW5uWWpHc0NkNlU2QW9CaVRWaHFkb0JxWlhaSFRuNkx0YmFHTHN5ZXZiaXMwa1dFOFB4OV95VnJmWi1wMW1QTGcxV0VkQnBhWUs3T3owcEE1aHdXZTQyWjRTWmfSAbIBQVVfeXFMTmlxblo1NGZBdGM4bW9EUm1FRmlqWDZocWZvMUc3Q19IcF9LcktnZUIya293ck5yRlhMZ05JekNQa0hyYUd2YWJZcEh0YTZUZXN6X2xfVHA3TWp4aW1uWVV5MWI4Z3BFTUhEaXgzLXBpRkxVZUNKbmJjbE1ITkw4V0E1ZkptUGNUMngyRzBzT2VXZnFibjNlbGF4a0tGX21PZjBNZ3FORGd1bUZ2dU1TREdJUQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T14:02:54Z",
-      "likes": 10
+      "publishedAt": "2026-12-03T11:37:37Z",
+      "likes": 64
     },
     {
-      "id": "p_cars_news_3421925365",
-      "title": "Первые дни продаж LADA Azimut: какие версии в дефиците и что предлагают дилеры - Лада.Онлайн",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Лада.Онлайн.",
+      "id": "p_cars_news_2061216083",
+      "title": "В Иране подготовили замену пикапу Zamyad на базе Nissan Junior 1970 года - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
       "emoji": "🚗",
-      "sourceName": "Лада.Онлайн",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ29QZHJINExpTzVUR2prRGZGZTV2SENUakMzWVBkdndaRFEwakZMdFVDRlp1TVFxM1cwdUtsbElEVXdDaFdDdFUwOVY2VnVNSjJfMHVRaVk2MVJPeFprSXJUOWl2QVgzdDh2c1VHcGRheGpIZC0yaWxHWHhkZExjeUxjSFdpdlcwckE1dFdQZC1BcTRJY2hUVERtWmYyLW56a3h0U0FYeEFMSnE4ZjJxcnhWMUhsTnRobXI5akpFdkZYTC1fczZKQi1WTGdKX3JJUkNIb3l0Q1oxUQ?oc=5",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDk2Ym5WRWFQWkVpZ3VjVE0wRS1wdkE0LTBmUVlDQThIdEF2TUxhVDRkVXR6djhVMDl4TjFUS0U5cXd3a0hNaklGUDNMNG90QjgtRE1rSWFseExmX2dtTGxBY2pTU0R2R1VfdWZNaDBzTnhLZ2trT2hlR1c0ODlOaVg0VUpVcU5NRjdIbXJYWmxiYlhjc2EweFJJWUI3MG1nU1dNaDRlX0M2ckFi0gGwAUFVX3lxTE9VTjFDVVVzRGluS0FMQ3N1djR1RWVINi1Rb05wS0pNYmZsTE91d25EOXoxUEo4SXhvRndoZ2ZWcjRrNWFCS19PSjBFczdUVnJQMUE2cG0wYVlfUGRnZGVPVVBPWFNuOEV1cHFBcHFrclJGMW1pVEZySUhWVFA4cmdFSldFVHBVVldTZUxmbW00WkhGamp6RDhtdkRNR0dRNUF3ZUp2YTZoaU5HNmNyX1RR?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T13:08:30Z",
-      "likes": 4
+      "publishedAt": "2026-12-03T11:08:53Z",
+      "likes": 62
     },
     {
-      "id": "p_cars_news_2784875364",
-      "title": "Kia Rio III Рестайлинг, 2017 - Авто.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "id": "p_cars_news_1037796724",
+      "title": "Автобус НЕФАЗ вошёл в сотню лучших товаров России в 2026 году - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
       "emoji": "🚗",
-      "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Za2x1S2drOW9hT0RqVl91RWtUbWFJM1pTOWlJbWxFbVdzN0N2NkxDRDg2d2pacWtWYndSclgzUVczakJZR1lsZm44X2lTVmNPLTRYQkwyNDFnVldTcjRERUsyNlNlaVVrcG1n?oc=5",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmYwSENFM0YyOFhhLVZtNHFHVjFkSmN4VlFFLUdrTURpdzNZQUR6WkJDZlg0cE9ydGV5VndqTTNsb3NFNWREMU9EektwTlJmSnM0RUhjdkNGNG5QRUJFRkRPSWFNQVlOdTRNUFMwTXN4ZUh5QTNiZXdrUzRRQmg2SlIyQ2xUazVlSUpVS0NBLWRWaW9KczlfSGNYYnEzS3dZY3lv0gGnAUFVX3lxTE82eFZPaTROcWh3bDIxLVdDN2xfYWFWWXZQSTFmbktTLW1HeW9ld2ZhRFVOOEFUNUxoMzF3MGtUMVhwSmxESUpGN1BOSHNLQ3V4dVQybGYzY2laMEE0NkhGRVNwS0xJcTRwenZFcVBUMV9sUVdiUGZuSENBajNBdkNMa0h5TExpZHE0cTY5eHZwZjcxb1RRM3h3cFlHWWFIY0xGbDB3Yy04?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T13:08:02Z",
-      "likes": 13
+      "publishedAt": "2026-12-03T10:44:37Z",
+      "likes": 46
     },
     {
-      "id": "p_cars_news_4345167",
-      "title": "Автомобиль с пятилетней выдержкой: опыт владения Toyota Altezza Gita - КОЛЕСА.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: КОЛЕСА.ру.",
+      "id": "p_cars_news_390593766",
+      "title": "Автомеханик Степанцов объяснил, как открыть замёрзший лючок бензобака - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
       "emoji": "🚗",
-      "sourceName": "КОЛЕСА.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeXNTLVlmSDZNN012b1ZXTE5QMmdaUEl4Q1hHdjVVT1pXRlU0Nm90YnJfMVkxT1FXSGh5VU9VZF8yeDR0MFFXMzFoVkVFc0NqSjJaQWJDY1dZN0JKZ29rdEhHV1JFbDBsOWNhWXhpa2s3UDRaMlM2WWZUX1F3YXZQdThOcmhpVjlraUlfeV9naU90LVExNWk0NWQ4LWVMR0V4WlZj?oc=5",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeTRETWZoQW1aZDJhdFVXV1VpNEpORVVfT2ZwR0lRWkk4Z2dILXBqUnBnOG1mYU5jdVVOdmswSE5uMzlwLUxONzVFeGZIQTl1ZGFxYXZyUUlkbnRzTlpGZjlLWkl4QUlObEhkbW1EMVpyR3NBbmh1WVVZa2cyby0zdkdDaHJLYlBXZV9ScldyR1hQbEVhbHdhbmlYeXdlS1pLaEIyRTZ6T3h6UkXSAa8BQVVfeXFMUFk1bFkzSEMyRkVCbkx3WE1rdEJjNi1GV0pweTlfZXVjQ25na3phOW5TdGRfdVJhMmZveDAycTF5ZWRndHVqa0gwTEtTT3RDNlg5U0pwNlJyMGxla1hUYm1LZDBleWdITGVPa0lpdHUxM3UxMndMT2tXbjl6dDdnM2E3MS14aFB6c1h2aFdHZzhDZFRJT3owMm1tZXlVUVRmMTQ5al93OGYwdXhzYWUzOA?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T13:00:00Z",
-      "likes": 75
+      "publishedAt": "2026-12-03T09:48:27Z",
+      "likes": 42
     }
   ]
 }

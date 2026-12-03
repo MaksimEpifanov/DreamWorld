@@ -1,19 +1,19 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-03T15:01:14.228891Z",
+  "updatedAt": "2026-12-03T18:17:07.649975Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_collecting_news_3724698576",
-      "title": "История самой душевной новогодней коллекции значков: интервью с фалеристом Михаилом Сосиным - EXO-Y…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: EXO-YKT.",
+      "id": "p_collecting_news_2952328681",
+      "title": "Вышел новый трейлер Pickmos - Выживания в открытом мире с коллекционированием монстров - PlayGround…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: PlayGround.ru.",
       "emoji": "🧩",
-      "sourceName": "EXO-YKT",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYlpUcVVHNmhJSzlXd2dQVGZ3RVRDZFNReEVtOC1TcFJyeHpnZVE0WnVkZzg3Mk54SHdTeWtDd2tidmJWOGthS1JzWVJHVHJPaW9JM2VIMnJ1a002N2hET0hZVGV2UG1ockRYNUR0bENvRkMwSFh3SjdLQXQtcUN2OC15MFFEM2xOVW1zdlRxRVc2Tjg?oc=5",
+      "sourceName": "PlayGround.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOENUbWVpNmM5b3VSb2pMYl90Wm9LQWk1RmtiNXJ0bDZqY09hUnpmSzMweW8yTDVGTGxJY1pFZ3UzZy1MVFZKOEluM2dGSVJLM3VVTG9PN3lta0RWOUZTMFZGUEFSY0s3aHplLU5uYUtiMGI1c0RRRnZJMENqeDhjVHJSaTkyOGk5SUFpOVJvampTS1VIWUNWWVNkSDZrVzhqR2V0UXZrWFZkVWxycktrSnlVaUw3UTF5MmxpNkJMMFpoQ19mM1hFRlJvM29pek41MENIcUtB?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-03T13:47:14Z",
-      "likes": 77
+      "publishedAt": "2026-12-03T15:17:37Z",
+      "likes": 13
     },
     {
       "id": "p_collecting_news_1557295612",
@@ -27,17 +27,6 @@
       "likes": 42
     },
     {
-      "id": "p_collecting_news_1160337894",
-      "title": "Gorod ON AIR | Машина времени в Даугавпилсской крепости: в гостях у коллекционера советских игрушек…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Gorod.lv: Новости Даугавпилса.",
-      "emoji": "🧩",
-      "sourceName": "Gorod.lv: Новости Даугавпилса",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWjA1R0dMRUk0SWVFaGxseFhpbjVPNnV6T2dqV2tvbHhqa2NhaTBwaEZveWlqbmdQcUVZS0E0aHpvMi1vQjJWUVU5cUhndGZRWEhVTHhIT3ZGUWMtbk85QWlCem51X0xJOHYza3hyRHo2S3RpNmg3RlVSLU5scWpNM0hhSW5CSDBaTGtvNkZTNWZxR2otdWJwUHhfY25wc1RrbkFPOHhickIzOVRRcmF1Rm5rYnpNTUVXN252MVFVRUMzM3pZMXhIS1RQWTRpWTNuWnFaekpKOHJ6bkdzSk9JVEpkV3k?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-03T13:00:00Z",
-      "likes": 6
-    },
-    {
       "id": "p_collecting_news_24877259",
       "title": "Игроки GTA VI раскритиковали систему гаражей и ограничения на коллекционирование автомобилей - Play…",
       "summary": "Редкости, обмен и полки сокровищ. Источник: PlayGround.ru.",
@@ -49,15 +38,26 @@
       "likes": 68
     },
     {
-      "id": "p_collecting_news_631350995",
-      "title": "Достала с антресолей коробку со советскими игрушками: одну оставила, а за остальными уже охотятся к…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Арктический обозреватель.",
+      "id": "p_collecting_news_3114280479",
+      "title": "Нижегородский губернатор призвал «коллекционировать» исторические здания - GiperNN",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: GiperNN.",
       "emoji": "🧩",
-      "sourceName": "Арктический обозреватель",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFA4bmtjUXRiYTZ0c0s1N0FlLWN4azFqWi1xY1F2OWhNQnRJZ1N4RDBYVlM1Q1RjRTUtbHV2X0F3?oc=5",
+      "sourceName": "GiperNN",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSzlWTGstY0lRSmFnYlUteFd1ZmlfanhSczRPRjVhWDFjRE5nRG90UUY5RHMybnFMWm9KUy05NUpoa0VwTVlBRi01WUxOeU1TT1VWUWZpQjlDTzBGR2pfN3k0SV9ReTRjR0hLV1ZIWGoyMzhKLWZhaFBkT1ZJUGVBajNvZFpxZXBWM3RFS3RQZDJFRm4tOG91WUlORjVCOHExUmVxb00wR0xTT2Q2X0dfYmZrMkJfcHA2dkNIZE9rZUE1UXFBdjZLLVAxNA?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-03T08:48:00Z",
-      "likes": 81
+      "publishedAt": "2026-12-03T11:43:21Z",
+      "likes": 31
+    },
+    {
+      "id": "p_collecting_news_3724698576",
+      "title": "История самой душевной новогодней коллекции значков: интервью с фалеристом Михаилом Сосиным - EXO-Y…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: EXO-YKT.",
+      "emoji": "🧩",
+      "sourceName": "EXO-YKT",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYlpUcVVHNmhJSzlXd2dQVGZ3RVRDZFNReEVtOC1TcFJyeHpnZVE0WnVkZzg3Mk54SHdTeWtDd2tidmJWOGthS1JzWVJHVHJPaW9JM2VIMnJ1a002N2hET0hZVGV2UG1ockRYNUR0bENvRkMwSFh3SjdLQXQtcUN2OC15MFFEM2xOVW1zdlRxRVc2Tjg?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-03T02:15:30Z",
+      "likes": 77
     }
   ]
 }

@@ -1,9 +1,42 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-03T15:01:14.228891Z",
+  "updatedAt": "2026-12-03T18:17:07.649975Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cinema_news_2726360347",
+      "title": "«Каменская: Перезагрузка»: Правосудие с приставкой и золотым унитазом - Кино-Театр.Ру",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
+      "emoji": "🎬",
+      "sourceName": "Кино-Театр.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vS1V2Z0l2dENlZlBuQjRsNndQV2RMVkVwMW5MLUdVckRFZ3ZuS3RsZ3dHdGdlODRodGZFVW5ra2Ixd1EzMFZBRlU0czVnWW9JWmpIdGVoRVNLaFk?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-03T17:16:22Z",
+      "likes": 51
+    },
+    {
+      "id": "p_cinema_news_926475223",
+      "title": "Сериал «Гарри Поттер» HBO: график серий и актёры - Esports.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Esports.ru.",
+      "emoji": "🎬",
+      "sourceName": "Esports.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Hb211QnFabXhVRVBEZGROXy1SQmY5elVNdnVzU2NnTE1BWDV3Z3J4bVQ5RVM3dldvN2pDQkNzMFJQZV9PN0FkYlplVGhuTFFKcWk2OWdlMThjbGY3UGZ2UWtiekNHZmxoVTJMcGxLdFNvMjZzRUFj?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-03T17:02:53Z",
+      "likes": 41
+    },
+    {
+      "id": "p_cinema_news_1161570646",
+      "title": "Каменская без Каменской - Кино-Театр.Ру",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
+      "emoji": "🎬",
+      "sourceName": "Кино-Театр.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ONFlwTnZXVGoxS19HMW5DZklLREc4WDdIb1FqUEtrV1dVb0U3T1otS2dTVzNSSkZWN21LeWMtRlZSLU1aeVVoanUzNmVsaXBabFlSUFpEWQ?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-03T16:25:29Z",
+      "likes": 65
+    },
     {
       "id": "p_cinema_news_2458459798",
       "title": "«Изгой» Андрей Фролов столкнется с таинственной организацией 6 декабря - Кино-Театр.Ру",
@@ -25,39 +58,6 @@
       "tag": "Кино",
       "publishedAt": "2026-12-03T14:27:55Z",
       "likes": 73
-    },
-    {
-      "id": "p_cinema_news_2431721856",
-      "title": "«Дива»: Тяжела и неказиста смерть народного артиста - Кино-Театр.Ру",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
-      "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fSnAtTVlWdVFRd2VkenF1ZnVpMVNwVmhnR19mLXNjZm5MSUhWYVhQNFRHZkd3SS1wZEZ6SkdxRkZld3JfWVhxZGFHN2J0enZXTWwzREZn?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-03T13:54:41Z",
-      "likes": 88
-    },
-    {
-      "id": "p_cinema_news_945774184",
-      "title": "Юлия Александрова, Михаил Трухин и Алла Михеева вернулись в «Трёшку» - Кино-Театр.Ру",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
-      "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oenhVMUNOb09PdjVfNExJZ0tQbjFlRkU1Ym1uSXVTcG1mTjk5bl9DYVlxYWhodFF4TXBMNjkzVGU1cmVwV2ZSUHBaT1JfbnAwaVQ0V2lrTGlNcHIzZ1E0MGswcw?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-03T13:15:12Z",
-      "likes": 48
-    },
-    {
-      "id": "p_cinema_news_3997400278",
-      "title": "Самая народная комедия 2027 года «День рождения семьи» выйдет 22 апреля - Кино-Театр.Ру",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
-      "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkQ2poZmRMakYzcGJrZGtpNGZNSXktR0F3ZkY1X2lnR3JIVEIwaHZzSXF3WHlpZkpVMVlUZVFkZG5hSDRoeEZMREdnRXFjcVh6RXF4RG8tSzJ5OFR2Z1phMUNsRQ?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-03T11:47:44Z",
-      "likes": 72
     }
   ]
 }

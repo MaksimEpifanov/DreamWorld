@@ -1,9 +1,53 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-03T15:01:14.228891Z",
+  "updatedAt": "2026-12-03T18:17:07.649975Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_640684933",
+      "title": "Оливье: в какие времена этот салат был самым вкусным - Русская семерка",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Русская семерка.",
+      "emoji": "🍜",
+      "sourceName": "Русская семерка",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2bEM4aFVPUDh5ZmFZS2tVNFV6UjJlNEtfUGQ4RzlQZXExUDN1N2JLUTFzR1Y3R0RtcHpHUEl5SG5fWmlCcF81RjY3dGhfb0dkYjVLdXZoVjZYaFlKUm1IQVctRWVud0NXSUhMNTVONVBJTTg?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-03T17:49:55Z",
+      "likes": 15
+    },
+    {
+      "id": "p_food_news_3416236422",
+      "title": "Вкусно, сытно и без переплат | Между нами, хозяюшками - Дзен",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Дзен.",
+      "emoji": "🍜",
+      "sourceName": "Дзен",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FY1M5WE9SakZZQTlBTm5PVXRraUxETVREM0pxTEtZU3M0TWREbFktMzVlMTBWeXVfUFZTR0Z2bmxVSHk5b19LNHJWeHE3Y2h4bHlsdHltemdibnV3Zk80MTJQdGtZZWVweEE?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-03T17:19:03Z",
+      "likes": 53
+    },
+    {
+      "id": "p_food_news_2339289074",
+      "title": "22 декабря в Пушкинском открывается выставка о гастрономических традициях «Искусство про еду» - Мос…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Москвич Mag.",
+      "emoji": "🍜",
+      "sourceName": "Москвич Mag",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV3NPNkNVcjdZM2YycFN3dHRiT0s4bVYyZS1BQmlxTFZhaTgxZm1OMDhrREpuR1NSQ3F2eVVFbUFqQUtQT3ZDVVhZTDg2VVdJcGdQbjhFSVZNdkhWX3J1NmNUU0JfUDJVZWh1X25TSnF6ZE1GdGptS1lNcGVtX3R0NlNaSUh4Uzc4T3NOS2ZWQ0MwOHhlNDk3c0dJanhYbV8wNEZDRU5TcmtiQ1hOdnAyUUlNbVNDQjVNUWMtdnkzamJYY2dHYkE?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-03T15:54:33Z",
+      "likes": 76
+    },
+    {
+      "id": "p_food_news_2411669160",
+      "title": "На школьном фестивале здорового питания в Таганроге были представлены блюда национальной кухни - га…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: газета Таганрогская правда.",
+      "emoji": "🍜",
+      "sourceName": "газета Таганрогская правда",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByZDZ1bXFka0sxeTV1eE5tczNoeTFCYVlRc0FIQlBvQU5DakRHc05SMXZNUHlqRkZlV2oySU9vSnR1ZDBvaGg2UFpSZjR0TE9PLUpZdWQ5S3hpZjlEU0FVblp2dVNzSDhIaWc?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-03T15:17:04Z",
+      "likes": 65
+    },
     {
       "id": "p_food_news_3547262906",
       "title": "Териберский ресторан получил «Пальмовую ветвь» за знакомство гостей с арктической кухней - Вечерний…",
@@ -14,50 +58,6 @@
       "tag": "Кулинария",
       "publishedAt": "2026-12-03T13:47:00Z",
       "likes": 14
-    },
-    {
-      "id": "p_food_news_228260524",
-      "title": "В брянской библиотеке №17 открылась выставка-калейдоскоп «Национальная кухня народов России - Знамя…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Знамя труда.",
-      "emoji": "🍜",
-      "sourceName": "Знамя труда",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNEhUemtPLTJndDg1T3Q0M0ZoSXlTRjVzU2pmMzFOMVYzc3l1WU8wYWM3QUh1SEJ6ZVhqbzg0RVU0N2hhN2ltY0NUTWx2TXd1U1BkcWFPODhmdmdybUN5dnNzVXhlZU5uNWNSb25iT1J6SFNhTVhUUnB3NWlyUFNlMUE0azJEYzl4eDNnQmRQOEhTdDgwTHpSNUFldHFsbldOaVNCVHhUU1pkLVhHcC10ekpFX3c0V1NGWXhXR3lfd1NTOFJiWWo3SUlHQW8xTnI3ZjB1Rw?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-03T12:47:13Z",
-      "likes": 85
-    },
-    {
-      "id": "p_food_news_2339289074",
-      "title": "22 декабря в Пушкинском открывается выставка о гастрономических традициях «Искусство про еду» - Мос…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Москвич Mag.",
-      "emoji": "🍜",
-      "sourceName": "Москвич Mag",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV3NPNkNVcjdZM2YycFN3dHRiT0s4bVYyZS1BQmlxTFZhaTgxZm1OMDhrREpuR1NSQ3F2eVVFbUFqQUtQT3ZDVVhZTDg2VVdJcGdQbjhFSVZNdkhWX3J1NmNUU0JfUDJVZWh1X25TSnF6ZE1GdGptS1lNcGVtX3R0NlNaSUh4Uzc4T3NOS2ZWQ0MwOHhlNDk3c0dJanhYbV8wNEZDRU5TcmtiQ1hOdnAyUUlNbVNDQjVNUWMtdnkzamJYY2dHYkE?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-03T12:45:00Z",
-      "likes": 76
-    },
-    {
-      "id": "p_food_news_634653182",
-      "title": "Брянцам предложили познакомиться с кухнями народов России через книги - Брянская Губерния",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Брянская Губерния.",
-      "emoji": "🍜",
-      "sourceName": "Брянская Губерния",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWd21XbzJUNWxZWUc4cnBuLUd1a2M1VmJXVlRHcGJtcHBjTXRuVHRXcnVFMWlTNURZcVY0RDVORWtqQldRT2RTNzh4TQ?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-03T12:29:37Z",
-      "likes": 43
-    },
-    {
-      "id": "p_food_news_836900282",
-      "title": "В Брянске открылась выставка-калейдоскоп «Национальная кухня народов России» - \"Верный путь\"",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: \"Верный путь\".",
-      "emoji": "🍜",
-      "sourceName": "\"Верный путь\"",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSGFQdHBJaGhnUDg3eDJJQVg1UnJJdC01azlQWnNSWjNMVnNOMDgwdTU0QXdGREpsREUxZFVwS1ZtaHhzYXZtUF83ZFVERExPTDFrVWNJZlZKS0tLdTVPUDlnRFlKZ1JRQTJNY25ZX19Bakg5emtOVmpCTHZCZGd4VlFaTXk4VC1pMUQwUFZodDVUUHhTMjFqU0VPamNlUEFFTms4bVlib19TX1l1ekZZZG1Tb181TXFiaVJKaQ?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-03T10:58:16Z",
-      "likes": 36
     }
   ]
 }

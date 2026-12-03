@@ -1,63 +1,63 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-03T15:01:14.228891Z",
-  "source": "bing-rss",
+  "updatedAt": "2026-12-03T18:17:07.649975Z",
+  "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_fishing_news_1754987638",
-      "title": "Лунный календарь рыбака на декабрь 2026: когда рыба будет клевать лучше всего",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: РИА URA.RU.",
+      "id": "p_fishing_news_3103302492",
+      "title": "Новые запреты и ограничения на рыбалку вводят на Сахалине - Крестьянские ведомости",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Крестьянские ведомости.",
       "emoji": "🎣",
-      "sourceName": "РИА URA.RU",
-      "sourceUrl": "https://ura.news/articles/1053146621",
+      "sourceName": "Крестьянские ведомости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9IdHRTdWp6MW1iajNfZi1mc2NKY1ZuUTE3eHdDNENvelZjSlg0UURXWUtEU0cySlllTUFKN0g2VU5nZ0x2MDJj?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-23T08:55:00Z",
-      "likes": 72
+      "publishedAt": "2026-12-03T17:04:15Z",
+      "likes": 33
     },
     {
-      "id": "p_fishing_news_491504428",
-      "title": "Рыбалка в Подмосковье в 2026 году: лучшие места для ловли, запреты и штрафы",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: mosregtoday.",
+      "id": "p_fishing_news_1056280892",
+      "title": "С декабря в Ростовской области действуют запреты ограничения на рыбалку - Privet-Rostov.ru",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Privet-Rostov.ru.",
       "emoji": "🎣",
-      "sourceName": "mosregtoday",
-      "sourceUrl": "https://mosregtoday.ru/news/interesnoe/rybalka-v-podmoskove-v-2026-godu-luchshie-mesta-dlja-lovli-zaprety-i-shtrafy/",
+      "sourceName": "Privet-Rostov.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRHpqYXZvd3E4d2E0Qk9Rd3JFaVRCcUEyZnFpbnNTNE5HYVBGeU9PRnpDa2tjRlg4RUdWUW5pYVZqdHRBV2c3MElndC1PaU9rd2tnbDAxUWFPS3NrQklhdVN3eFRnZFZKaWZwMVAybHV3VXdZWWp1RWFaLUc4TFNPZElqZHpLVXJ3TXpGN2M0alNTamVQTUtBd3ZHQ1FEZmdFd3BocmNQUFVQYjRnNmhTTXpMSTA5XzBDVnc?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-06-02T06:56:00Z",
-      "likes": 13
+      "publishedAt": "2026-12-03T14:41:06Z",
+      "likes": 39
     },
     {
-      "id": "p_fishing_news_3514734132",
-      "title": "Щука, лещ, налим и 4G-интернет МегаФона теперь ловится в карельском Валдае",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Daily.",
+      "id": "p_fishing_news_3561173355",
+      "title": "До весны не бросать удочку: где в Украине запретили лов рыбы - Novyny.LIVE",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Novyny.LIVE.",
       "emoji": "🎣",
-      "sourceName": "Daily",
-      "sourceUrl": "https://gubdaily.ru/article/spotlight/shhuka-leshh-nalim-i-4g-internet-megafona-teper-lovitsya-v-karelskom-valdae/",
+      "sourceName": "Novyny.LIVE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdDE5eXg2Tl8wamNOQi1DdXB1ekhFelhfc1pJdlJFVE5RTzBjbDVrSUtISHFFUHpjb1M4S0YzUUZjUnRCaFVGU05ycldhbWV5R0ZLaFBhSWljbjgtRm1hZ3BkdjNfMmJ4SEhHT3Z3UzVBU1lnS2p5dF9vOFJ0WVpsSFFJVUVMUE5ZSzVNQk9yRkFyRHhBaXJZODNDN2ZMeWx1MUNMUWVERzlEZ9IBqgFBVV95cUxPdDE5eXg2Tl8wamNOQi1DdXB1ekhFelhfc1pJdlJFVE5RTzBjbDVrSUtISHFFUHpjb1M4S0YzUUZjUnRCaFVGU05ycldhbWV5R0ZLaFBhSWljbjgtRm1hZ3BkdjNfMmJ4SEhHT3Z3UzVBU1lnS2p5dF9vOFJ0WVpsSFFJVUVMUE5ZSzVNQk9yRkFyRHhBaXJZODNDN2ZMeWx1MUNMUWVERzlEZw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-04-15T07:14:00Z",
-      "likes": 31
+      "publishedAt": "2026-12-03T11:06:00Z",
+      "likes": 52
     },
     {
-      "id": "p_fishing_news_444326655",
-      "title": "Топ-9 самых рыбных рек и озер Свердловской области: где ловить щуку, леща, хариуса и тугуна после .…",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: ku66.",
+      "id": "p_fishing_news_237571987",
+      "title": "В Ростовской области с 1 декабря запретили вылов судака и берша - rostov.ru",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: rostov.ru.",
       "emoji": "🎣",
-      "sourceName": "ku66",
-      "sourceUrl": "https://ku66.ru/news/top_9_samykh_rybnykh_rek_i_ozer_sverdlovskoy_oblasti_gde_lovit_shchuku_leshcha_khariusa_i_tuguna_pos",
+      "sourceName": "rostov.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdTVkTklUd2diTWMxa0xOc04tNFdfVkdNNXhUeU04TzQxY2RoRUxycnZOUHMyeUxNdExkdjBGOXY1RkJuU0pnRDRUNVBFZjVpX1JnX1djQmd1NEZObUpkOE5pNmVlS09aU0tON3dGRjBKNVV1Zk1rWXhTRnFVOEJRaUxlang0SGM2RnhQUGN0T3pfOVhQc19QQVJMSUx2a09zNTdCTGM4X1E?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-03-21T06:15:00Z",
-      "likes": 75
+      "publishedAt": "2026-12-03T07:32:59Z",
+      "likes": 81
     },
     {
-      "id": "p_fishing_news_356675265",
-      "title": "Ловим без эхолота: топ лучших мест для зимней рыбалки в Тюмени",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: nashgorod.ru.",
+      "id": "p_fishing_news_581616146",
+      "title": "Новые правила рыболовства в Хабаровском крае начнут действовать с 11 декабря - Хабаровский край сег…",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Хабаровский край сегодня.",
       "emoji": "🎣",
-      "sourceName": "nashgorod.ru",
-      "sourceUrl": "https://nashgorod.ru/news/2025-01-21/lovim-bez-eholota-top-luchshih-mest-dlya-zimney-rybalki-v-tyumeni-5303152",
+      "sourceName": "Хабаровский край сегодня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5FVnk5VU1iYzlhZDExUGx2dHkxb3ZyNVk2NmxqeEJ3d0NITnlhQXJjMWRZT05jOEV3YWtfeXFfR3NjUFpyMlR0eldrZ3JldXRs?oc=5",
       "tag": "Природа",
-      "publishedAt": "2025-01-21T01:04:00Z",
-      "likes": 43
+      "publishedAt": "2026-12-03T01:32:21Z",
+      "likes": 74
     }
   ]
 }

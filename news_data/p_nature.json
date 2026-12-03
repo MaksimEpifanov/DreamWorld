@@ -1,9 +1,20 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-03T15:01:14.228891Z",
+  "updatedAt": "2026-12-03T18:17:07.649975Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_nature_news_4053484228",
+      "title": "Дикие олени Камчатки ушли в горы: заповедник просит не беспокоить стадо - KamchatkaMedia",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: KamchatkaMedia.",
+      "emoji": "🌲",
+      "sourceName": "KamchatkaMedia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzTV9tcVhBVkEtRy1GTDZuTTlWLVJwV1hXelY1cGpCa2tBSi1ubU5la2x6VmNvNnpDV2pHY1B0cVlacHBpb3djVkpZLU9jajB4?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T16:10:40Z",
+      "likes": 64
+    },
     {
       "id": "p_nature_news_2253386093",
       "title": "Кто ищет кавказских камышового и лесного котов - Агентство социальной информации",
@@ -39,25 +50,14 @@
     },
     {
       "id": "p_nature_news_3217088955",
-      "title": "Нацпарк «Ирдынское болото»: почему Черкассы против? - cn.com.ua",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: cn.com.ua.",
+      "title": "Нацпарк «Ирдынское болото»: почему Черкассы против? - Центральные новости",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Центральные новости.",
       "emoji": "🌲",
-      "sourceName": "cn.com.ua",
+      "sourceName": "Центральные новости",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xc1RmdlVqV25oNk9QWVVtWDYwaTFuYTBiTjlIaE10bks4dWdSM1Zla0JIRE1mdG1UbDVJdUFndWw1QXM0ZUNzUHdyMXY4MTduOVJsQ0tWenZZLXRjUExjYXZfRFVKWkJubE1uY2l0T1luanByalFKTlF3?oc=5",
       "tag": "Природа",
       "publishedAt": "2026-12-03T11:04:20Z",
       "likes": 74
-    },
-    {
-      "id": "p_nature_news_4053484228",
-      "title": "Дикие олени Камчатки ушли в горы: заповедник просит не беспокоить стадо - KamchatkaMedia",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: KamchatkaMedia.",
-      "emoji": "🌲",
-      "sourceName": "KamchatkaMedia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzTV9tcVhBVkEtRy1GTDZuTTlWLVJwV1hXelY1cGpCa2tBSi1ubU5la2x6VmNvNnpDV2pHY1B0cVlacHBpb3djVkpZLU9jajB4?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T04:10:00Z",
-      "likes": 64
     }
   ]
 }

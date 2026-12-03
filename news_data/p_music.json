@@ -1,9 +1,42 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-03T15:01:14.228891Z",
+  "updatedAt": "2026-12-03T18:17:07.649975Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_music_news_707157551",
+      "title": "Возвращение к истокам: Алла Рид выпускает альбом еврейской музыки «Зеркала моего сердца» - Пресс-ре…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Пресс-релиз.ру.",
+      "emoji": "🎵",
+      "sourceName": "Пресс-релиз.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE83QW5WbzdsSXBNam1WYWM3TEh0QXJJM1RhRi1WNGRFREtuUHo0TmpSUHZHSmJhRUhGSXY2ME9NQXhIbF9sMWJDYXNfdGw4SDZKVUVVU3B1eWQweXJ2MTNLdW11dExobmpseE5PRjhrQll2UQ?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-03T17:22:13Z",
+      "likes": 54
+    },
+    {
+      "id": "p_music_news_684604604",
+      "title": "Брюс Дикинсон анонсировал новый сольный альбом Psychogod - Hi-Fi.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Hi-Fi.ru.",
+      "emoji": "🎵",
+      "sourceName": "Hi-Fi.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DbzN1aThKaklibmlMdnBEd05wQXlNaVB5Q01RN1lnUW40NVhEbmVzYWFEMEVGUFA2RXZBbFB0RDhXWFltaFlQQ1dLQUVjZ2UybWFpUGxoSXBrdUhnMUtqV1Bzb2J4VlZvMlV3dU5UaUpNaW8?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-03T16:02:11Z",
+      "likes": 26
+    },
+    {
+      "id": "p_music_news_901816797",
+      "title": "«Костя Кулясов | АнимациЯ» сняли клип «Островки безопасности» — НАШЕ Радио - НАШЕ Радио",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: НАШЕ Радио.",
+      "emoji": "🎵",
+      "sourceName": "НАШЕ Радио",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORTg3QVhKdjNJUWNpRzkwWm9Ya21PVFhEbkdjMG0ydHhubEY0Nm5Qd1dLejNwQjJlbzRwaGRZOGhMak80dG1FRUs2allZekpjM3JrU2VDcWlUbEIzMEtDb0NnQUVldjZYZDFpSnZia3dkSGpBWmZxVXBwOHhIWVZSTWRPOEdZSElTbWM0S3ZKY25CV0xC0gGUAUFVX3lxTE5FODdBWEp2M0lRY2lHOTBab1hrbU9UWERuR2MwbTJ0eG5sRjQ2blB3V0t6M3BCMmVvNHBoZFk4aExqTzR0bUVFSzZqWVl6SmMzcmtTZUNxaVRsQjMwS0NvQ2dBRWV2NlhkMWlKdmJrd2RIakFaZnFVcHA4eEhZVlJNZE84R1lISVNtYzRLdkpjbkJXTEI?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-03T14:35:25Z",
+      "likes": 46
+    },
     {
       "id": "p_music_news_203326064",
       "title": "«Группа Ё» забралась «Выше верхнего» в новом альбоме — НАШЕ Радио - НАШЕ Радио",
@@ -25,39 +58,6 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-03T10:00:00Z",
       "likes": 80
-    },
-    {
-      "id": "p_music_news_2793323732",
-      "title": "Группа «Лестничный марш» выпустила дебютный альбом - vatnikstan",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: vatnikstan.",
-      "emoji": "🎵",
-      "sourceName": "vatnikstan",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tSVIxYXRvYk1VZ3ppUklIMHhfYXJmRjJKcmhFSkZrTDdKbTl2UEtUQ24tSlliazhJNEdTYmFGTHQ5UlYzZEpOUE9wWVBNdXNYTzIzM0xjRno2V25SYU9kM1BR?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-03T09:45:02Z",
-      "likes": 40
-    },
-    {
-      "id": "p_music_news_550930236",
-      "title": "Нгуен Тху Ханг возвращается на музыкальную сцену в 2026 году, выпустив клип на песню «Vietnamese Ch…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Vietnam.vn.",
-      "emoji": "🎵",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU1hDUTY1a0o0alQ1dW5HeUsyb3pSRl9UZk5NNkh2dmVHQkRrNjdOeTB5X01hY3NyaFk0THNOT2NkR0J2M1RaOFJQNjRsTzNLV0NqQlVvbnNsbXh2XzJDYzc1MFF3ekR4SWJiTDJJNVhoTzRSSkVRTGJ5T2pKcmJyaFdGSUcwZjBFbnlKdUQtVGJDeGFCWW0taVVQOW81eEYxVk5N?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-03T07:54:23Z",
-      "likes": 72
-    },
-    {
-      "id": "p_music_news_1154535712",
-      "title": "Крупнейший музыкальный проект в истории игр: лицензии на песни для GTA 6 могли стоить Rockstar до 1…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: VGTimes.",
-      "emoji": "🎵",
-      "sourceName": "VGTimes",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVEh5Y3FUY2V4UVl2amVkTzdGRFRXX19pNWEwT2N1RzRFdFBmX1FvNV9OSk03enpmOHdiU2tCSFpYV2NNQzZPU2I1eGNSa2ExSUVFWVVVSUo1LUtrbGNuV3Q4RVFhelVxNUZQQ3h2TU53ZVI2bWtkZzNNTjRXWEhPaDgxMnJHandGN1RNcVdycWJyXzlyWUliS0pOeWdIcnFmY0o1UG1ZZlhqMVBsVUtrYVhPTFF6elJFSUN3ZEszNkc4Ui1NSlJoTGhacmdHUmVFUElfb2RNeklYaGc?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-03T07:02:43Z",
-      "likes": 27
     }
   ]
 }

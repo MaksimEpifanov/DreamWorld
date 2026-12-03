@@ -1,15 +1,37 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-03T15:01:14.228891Z",
-  "source": "google-rss+bing-rss",
+  "updatedAt": "2026-12-03T18:17:07.649975Z",
+  "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_selfdev_news_1588653157",
-      "title": "Применение искусственного интеллекта в рабочих процессах - тренинг в Зангилане ВИДЕО - Azərtac",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Azərtac.",
+      "id": "p_selfdev_news_554187079",
+      "title": "Кто виноват, что коллеги не видятся? Станислав Кондрашов о графиках и привычках - Пресс-релиз.ру",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Пресс-релиз.ру.",
       "emoji": "🚀",
-      "sourceName": "Azərtac",
+      "sourceName": "Пресс-релиз.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EWDJ0MUdDXzBLZDV1QVl1UmJrMnlkSW9NalIxSWx2blFHbDZJejM0N3BWMzhDSGF0ckVZR25yb1BZOWZEUm16c3hoWkEtemxUZHlrNmlLS2pzeVVZbHFhb2VhSGVnZ3gybUN1V1pqN0Z1eWM?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-03T17:02:02Z",
+      "likes": 18
+    },
+    {
+      "id": "p_selfdev_news_419237650",
+      "title": "Курс на порядок и продуктивность - Жлобинская газета \"Новы дзень\"",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Жлобинская газета \"Новы дзень\".",
+      "emoji": "🚀",
+      "sourceName": "Жлобинская газета \"Новы дзень\"",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3SFV4UHp0alNlR3JnTUE1QWtwam1jYUdtR1Q1Y0txR0g2b3NMR2pkU2hWYTNCcXpzVjlUaVU3cjA0WHhnci1qSzRfSUVrUXlncXNPazhzbG1sOXZ2VldtSFpCa1lXbzI5VnJkUEtn0gF8QVVfeXFMTUR4TWkxUWRDTXNfdVhmWDNGN281YzZGZUdVdzVqbkx6a0tHbzdIenJnU0VaOUVNZ3ZreTNYcmJqYkZrY3VNUVdXak1Ob2lueDI5bFJreXVwWFVONEt1dF9sRVpJT3NWcTlMQWJUeGlUeFdxNkRJdC0zNlBGZQ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-03T13:42:21Z",
+      "likes": 10
+    },
+    {
+      "id": "p_selfdev_news_1588653157",
+      "title": "Применение искусственного интеллекта в рабочих процессах - тренинг в Зангилане ВИДЕО - AZƏRTAC – Az…",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: AZƏRTAC – Azərbaycan Dövlət İnformasiya Agentliyi.",
+      "emoji": "🚀",
+      "sourceName": "AZƏRTAC – Azərbaycan Dövlət İnformasiya Agentliyi",
       "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcDFtQURvQkoyQjY2NHktbGdleUJMbldKYUlfUWhpbmU3RF9abmpJR3Bpd0xEOU9TS3hHZGNhcVUwQkNUbkpvMkRyU05oLXFKSm44dnNGelQ1SHFSZlVRd0dpalppNkhHZ3VUNGtGNFY3dHRDRjRqYlFPUFBiUjZwYnBpeVZqdkVlT2NoY1NWcmFfT2pYQ2xYTEJMYlRQVGFYMXVrNEtWNDdzT3hTdjZxTXBkLUZBZmZPMUNaMHJB?oc=5",
       "tag": "Книги",
       "publishedAt": "2026-12-03T08:44:00Z",
@@ -36,28 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-02T21:25:34Z",
       "likes": 7
-    },
-    {
-      "id": "p_selfdev_news_452751871",
-      "title": "Почему мотивации мало: новые данные о устойчивости к тренировкам - Правда.Ру",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Правда.Ру.",
-      "emoji": "🚀",
-      "sourceName": "Правда.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRWFYTTRDcnpfRDFNS2h0RDdiclNUelAtajA4WkF1RG9fVm0yQVRUQkJGamRncGtSd29PaHByM3plRjB5LXdSUURHb1ZJb2FoWlR2VEp0OEhoZHNDWEt4RFRraHRsWEJid2RpNjFnMUpSZEVDVHF4eEoyRjJvM2E5NmYtUi02czJF?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-02T17:55:00Z",
-      "likes": 16
-    },
-    {
-      "id": "p_selfdev_news_1876664063",
-      "title": "5 признаков того, что ваше саморазвитие стало побегом от реальности",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Psychologies.ru.",
-      "emoji": "🚀",
-      "sourceName": "Psychologies.ru",
-      "sourceUrl": "https://www.psychologies.ru/articles/5-priznakov-togo-chto-vashe-samorazvitie-stalo-pobegom-ot-realnosti/",
-      "tag": "Книги",
-      "publishedAt": "2026-12-01T05:05:00Z",
-      "likes": 69
     }
   ]
 }

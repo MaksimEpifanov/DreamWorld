@@ -1,63 +1,63 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-03T15:01:14.228891Z",
+  "updatedAt": "2026-12-03T18:17:07.649975Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_615534505",
-      "title": "За 10 дней после выхода книги \"Родина в моем сердце\" было заказано десять тысяч экземпляров. - Viet…",
+      "id": "p_reading_news_2483302600",
+      "title": "Музей-усадьба Л. Н. Толстого и Samsung Electronics продолжили знакомство российских читателей с сов…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: samsung.com.",
+      "emoji": "📖",
+      "sourceName": "samsung.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOVdDbnQydUZYWi1OZ0o0bUdkOHJ4UVYtQUY4bDRneEJlN3pkYWRsNVdETEtEb3ExSmg2WFdQQXQ0NjNnSUxMOEhvcWM2QXhwQld0TUNrenpxb0VQNDAwVjM5QjNNUU5hREtaY3VSRGdOOFFvMXQ2N0RnX0RkMW03M3JUMGQta1RW?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-03T15:22:06Z",
+      "likes": 66
+    },
+    {
+      "id": "p_reading_news_2398161300",
+      "title": "В Баку презентован роман \"Последний приказ\" о Герое Отечественной войны Орхане Акберове - Armiya.az",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Armiya.az.",
+      "emoji": "📖",
+      "sourceName": "Armiya.az",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBoLVlqOS16LXZ4blA1dktiR2J6c3NzRkhtTGpyZVNVcDZFd2o2aGZlaGd2eHpkSzlYUWw0UW92amdKZHRJcnc?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-03T15:02:00Z",
+      "likes": 25
+    },
+    {
+      "id": "p_reading_news_800946166",
+      "title": "Зарегистрировано 10 000 экземпляров книги \"Родина в моем сердце\", официальный релиз состоится 12 де…",
       "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
       "emoji": "📖",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYlJTMWdOM2NJa2tfTEEzTXpfMGRmVURLTnJRY1Zxako3aHJyWFJEQXE5NWtYQTFCME12SGVhRXJFNXdJMk5ndGpqWjFBdE9VNjFwN2tDd2NXWExFZXNKY2dQSW5wOE83VDlfd1otNUZPbjNHVnFfUkFycXNQMENkdjVwTUVWeG03UlpwSjQ2bVpyT182WVlETkdBc1BQR0E?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRWRHRWhheDAyOTFUa3dOc01uYlM0Rjc5WG9odHBxeXRZZXdMRWhOWFNXb0U1a2FERnUxWXBKTG9VQjFGbEN5TThNNm9ISktEaW1hOVJBSUs0OEdnQXlJTmtkS3pLNG9qYk01RkVrd19pSnNHcTJ2cGFENlFjWjhJX0ZES3B2SVkwb0gyMG1tMnJieWZUckYtS0lfQndRczFETUdQMHd3?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-03T11:44:14Z",
-      "likes": 59
+      "publishedAt": "2026-12-03T14:58:44Z",
+      "likes": 43
     },
     {
-      "id": "p_reading_news_1961999063",
-      "title": "Изменения в правилах пользования «Литрес» с 1 января 2027 года - Санкт-Петербургская Государственна…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Санкт-Петербургская Государственная библиотека для слепых и слабовидящих.",
+      "id": "p_reading_news_224838905",
+      "title": "Устали от магии и тренингов успеха: на какие книги подсели петербуржцы в декабре - rosbalt.ru",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: rosbalt.ru.",
       "emoji": "📖",
-      "sourceName": "Санкт-Петербургская Государственная библиотека для слепых и…",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkSkhMMEVmQ3pCTjNvbG56eGZHQ1NQOFU4amJUc2VsckVFVVZ2SFAtUG5Ockc1RllSNkRqOWhLR1lxMnVrSEFhWW9lQ2ZacktMckRQR3hPZ3RtNWNoZk80?oc=5",
+      "sourceName": "rosbalt.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQckZ5NUY0NXBJRzdEOEVoZGsxVkxDa1JENFJ2QjBSVnZpQ2IyeWRaV0daT0I2Tlp4OWQxTXI1OGQxTEcxRl9IRm5IRmxoMzZyOWpJOVNBdEg2NlFPV200aS1yY0M3MjRJME5TVkdUSHpXZ2owT3R0VWh4b0FyeTZFc29DcUxQaXZJMW16M1VYcm1ocHJaN2hVSEZJX21BMEMtUHk1ZmZXSlNxWU1YY2RnUC1RZUFiRkIwN3hOSTNqSVA5RTlUMU84?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-03T10:18:23Z",
-      "likes": 18
+      "publishedAt": "2026-12-03T12:45:00Z",
+      "likes": 48
     },
     {
-      "id": "p_reading_news_3785405708",
-      "title": "В Балхаше установили четыре уличные библиотеки - GURK.KZ",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: GURK.KZ.",
+      "id": "p_reading_news_1486246972",
+      "title": "Писательница из России подарит сказочных героев юным читателям Татарстана - Новости Дрожжановского…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Новости Дрожжановского района.",
       "emoji": "📖",
-      "sourceName": "GURK.KZ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TcnNGc0F2V1dxMnRSNkNtYUFIei1NUjk4SWh4SWQxU3FmOG15RjVrM0o4UjNXdmFUbGIzeXl2TU9RemFiazA5V2s5a1RRXzdiNWUwaXBrRzROQlhsSzd4UWZGYkV1SjNycTNOTENUM3pHRFV1WkRNYVZ1UWg?oc=5",
+      "sourceName": "Новости Дрожжановского района",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVnNKdEhVSzlWU011ME1iamd4VkFnRElNWjJadS0tN0xNTHB0bkVLWm9zNkV6UzhpN0F5ZElSdGhjRElDcnBKVTYxSjV4bXk5X0RyZFE3TkNvMzNBRzBJWElpSkQxUlhabWU2MHp1U21FNklwUFdNazZFMzVKMEdaTHJ2djByMXBfSnpCTC1BY3FPMklNaHRZRlplT0lnREFicGtHVEdUeGlCTHVWTDBwTzdEV19mWjhO?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-03T09:57:35Z",
-      "likes": 59
-    },
-    {
-      "id": "p_reading_news_1901053161",
-      "title": "В России появился свой День детской книги: зачем он нужен, объяснила доктор педагогических наук - У…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Учительская газета.",
-      "emoji": "📖",
-      "sourceName": "Учительская газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdGFvTHBOQ1RBS2Zza0oyY2h2d3A4ekpKTU50Tm0xV2pPX1phTVBCck5OWEU4SWhTNFpQTkNvbU9jVGZLcWdmRXo4LVdOV0k4YWFzQTc3M3ozX2NjUUpnY0NMaXJ4Z0ZHWHdUVUZuWDNCenQzRDktRHE1VDhDamlDaEFwTFlWX0gtM2dtMlBqMFk4ejR5RVVZOWtSa0VSOUpVVGQ3SnJVMmhvZmxNa1RrSG53?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-03T09:26:40Z",
-      "likes": 16
-    },
-    {
-      "id": "p_reading_news_1063795203",
-      "title": "Вышел в русском переводе свежий роман Кейт Аткинсон «За нас, благородных душой» — Литература - Куль…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Культура ВРН.",
-      "emoji": "📖",
-      "sourceName": "Культура ВРН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIbnVnd24yY1JTNnVpaklvRjAzRUsybXo1Vmo2WE9ZTmdfdjJIcDM4WUlfNEw2SkxtS1JrSnlpV3NjVlhmNW1mSWIwanJ1UEU?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-03T09:22:00Z",
-      "likes": 89
+      "publishedAt": "2026-12-03T12:43:58Z",
+      "likes": 54
     }
   ]
 }

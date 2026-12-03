@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-03T15:01:14.228891Z",
+  "updatedAt": "2026-12-03T18:17:07.649975Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_2024296715",
-      "title": "статьи: Меркури забивает свой первый гол в НХЛ, «Тампа-Бэй Лайтнинг» обыгрывает «Монреаль Канадиенс…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: NHL.RU.",
+      "id": "p_sports_news_1815771468",
+      "title": "«Эдмонтон» подарил памятный презент Александру Овечкину перед матчем НХЛ - StavkiPrognozy.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
       "emoji": "⚽",
-      "sourceName": "NHL.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1UEQ1UVlzMXhPcnMySVdRb2ZDTjM5aGdOb3A0bXhxaGFTb3pHdkhsM0tFdklPSkhHU3oxaTlsbWdjZHhUNzJaMW0tdWd6VDIt?oc=5",
+      "sourceName": "StavkiPrognozy.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQVdzVHB6d0RhaFlSVVJXM253amlFczhjSENQUDVya09OcFpYMUlDa2M0SmJpTHByMGUybmhrRC1QYkhWUlVrajV5ZGNhSzJKeFdlZmJISTRWajFXR0h3VEtEMGVvd0JJa2RwbkdyUWU2R2JGWWs5eW9qWk55Qll6dzE1LTFhQ1R1Nlc5TU8tZzVPaTJyTkEyQjM4cGcxOU0yalg4UUtxYU1aSk1sT2VMTkxwTHV1QQ?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-03T14:50:49Z",
-      "likes": 83
+      "publishedAt": "2026-12-03T18:16:47Z",
+      "likes": 26
     },
     {
-      "id": "p_sports_news_364910520",
-      "title": "Подколзин: Кейну сказал: если приедешь в Россию играть в хоккей, будешь звездой - www.championat.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: www.championat.ru.",
+      "id": "p_sports_news_2709395796",
+      "title": "21-го «сухаря» не будет. Почему чёрная серия Овечкина закончится в логове Гретцки - Советский спорт",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Советский спорт.",
       "emoji": "⚽",
-      "sourceName": "www.championat.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNWVhbEdMeDQ0cWZSV1NkSW9xM3JBbW50M01Bd0VJV2lfcDRhMnJsbWFXX3FJR3JNTG5zVVNwcHVqdTdfQ2hWUVR2bVFFYzBPS2JxczlrZV93VU9tVFplb1hzVHNKdnIxamtCSlRxSEs5bzRBanp1NHNGREtXb0w5eHB4MURZYUFRMUhBNHY3OGlwV1JzcFpSWFhranNQR1J4YjBrWHNILTRveWNPdTNzdXM1OHNVQVduMk16bTJTUkNEYnQxWkE?oc=5",
+      "sourceName": "Советский спорт",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaWFZMHhCWnFpTTEwanRoa0JjM0R3WDEzMFVadmFSMkFPbHBrbFN5UmYxSGtnd3AxWkpSZDBVeVZBYmtjbFVGMjVheDdvY01tb3hwUTF0aWlvcWhNQVF4dlN2OFZER2haNHFBZTkzY2ZNWWZocDQ2dENzS1hfa1c4YzU0SFNuVWRtMUc3Mk42YWxWTlAwR29SWGlLbktvX2c2V05VVG1mSmY1TS00UnhlaUdLWllKSTJ3TmdDR05PNld5dG5HQ1pV?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-03T14:49:04Z",
-      "likes": 59
+      "publishedAt": "2026-12-03T18:00:55Z",
+      "likes": 7
     },
     {
-      "id": "p_sports_news_1776671136",
-      "title": "новости: Подъем и выбытие игроков из основных составов НХЛ за 2 декабря 2026 - NHL.RU",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: NHL.RU.",
+      "id": "p_sports_news_2816612318",
+      "title": "«Эдмонтон» — «Вашингтон»: во сколько начало матча НХЛ, где смотреть трансляцию - https://www.champi…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
       "emoji": "⚽",
-      "sourceName": "NHL.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9STHVjT1E2OExkYTlycHhNVG1FUWhMdUFqMXdRN241T2d3T2laX2hHUXFWZm0yNXB5Z2lWMTVkVGZOaVVHZGU2RFhfSmM?oc=5",
+      "sourceName": "https://www.championat.ru/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNTnRodUNrOU9PTm9YYmxFMHNCMTZFUHpVNW1TcEpYazF4bFUtVGR2QnBLSFA3VTRCMnBvSHBDWlRYdDlzdjNPcWtXUlJqeUE1ejYzZndwWWt1eUJnTk1rZ2FzcGZlZXRoTXFocThDWnZvSFpEOXhuODdmTFc5Zk9wVjAyTzl2dTdTMzFWaTZWb3dCRnFQRVdnaWpmZU9qbzlXY2FnUTBZTkpKZEpBY3lIZGFZTVJ4NEJnU2lqUXRtcHpGQkVJSVZJS2t5SWhtUWhfa3RHQVJSSXdiM3VkQXloNlQzSjZIVmUwRmFVM2lJbHp4NjdqSmdaUG5ZQ1ZHQUhucnU1dURWM3k?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-03T14:48:45Z",
-      "likes": 79
+      "publishedAt": "2026-12-03T18:00:04Z",
+      "likes": 80
     },
     {
-      "id": "p_sports_news_1560965330",
-      "title": "Овечкин высказался о сокращении своего игрового времени в \"Вашингтоне\" - Sport.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport.ru.",
+      "id": "p_sports_news_2608862705",
+      "title": "НХЛ. Виталий Пинчук против Артёма Левшунова и другие встречи, где могут сыграть белорусские хоккеис…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Новости Хоккея Беларуси.",
       "emoji": "⚽",
-      "sourceName": "Sport.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ2JYd3RGa0Y0MU9kNjhaa01QU3dmalpaNm02REZCTFNnc2JIU3NmdmxhQkJodmEzbERaN2lGalZwZ2xjMW5ZYkpwck5pZDVjbjZXdHY2RlpDZjZWQ3ItTFU5NXZGV0drNlRUNklNY3RIb2hsRXBaRkJnMjJLd1VMU3hCamJzNlRLMHVTXzd6YTFicWVFN2EzZ0ljLUNBU19RcGJNdENqU1NmcWYxblNjM0FpQS1vYlE?oc=5",
+      "sourceName": "Новости Хоккея Беларуси",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNaVpES2J1VF81cTJiaTRFRVR2VVlGZWg0R2RoYlJBYWR1YlZHaWdBNVY1ZHZIXzV2dTVWZGt0dkVCX3R6OEEtVHN0QTNXMnBudTRjUkk0dFlVVHVaUzdsdXdiODJOOFlTNkpFYUx1aDJFRTRzTk1sZDZLSEUzeWdXdjAyYTlSUXJuaGVKREdGOTdmb2g3V05QN1pXWWFxNk9WM0FfWkQzZW9MYVVRTGRsZkJqMVE0Yi1iNWFabndlUThTV3QwclJOeFAzd1M3MUN5TXZ2cVRUWU9GZzNTYWpKMC01N2p2bXV1cTRlN3NzWjEzR21wZlZ4RDJBdlRqQWN2NnloYVVmQ2Q?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-03T13:56:07Z",
-      "likes": 47
+      "publishedAt": "2026-12-03T17:56:37Z",
+      "likes": 63
     },
     {
-      "id": "p_sports_news_4111868495",
-      "title": "Александр Овечкин прокомментировал сокращение игрового времени в \"Вашингтоне\" - Sportarena.kz",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sportarena.kz.",
+      "id": "p_sports_news_2183674814",
+      "title": "Владислав Колячонок рискует пропустить матч против «Оттавы» - Новости Хоккея Беларуси",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Новости Хоккея Беларуси.",
       "emoji": "⚽",
-      "sourceName": "Sportarena.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd3Fla1Bvdjh5OWVnb3E3WlBvekV5QVVLRF9kSjdKbWZMZ3QzUTdvbVV6SUdfNVQzOUxmT3lfbVNCQ2xvOEd6dUNrVjRqR0JCdlVMSHVZaEk5c1c4MXRicUp0YXpydjB5NTRtYldJVEF1WVhEeWVmeVN5QUY2bnRxNjJsRTNUYTQxUHpWWkN5Vmw4Um9KYUZLcGc5UU5CRlM0X3lvbk84NzBualEtazZPWG4xRVFjNnlPYUI3N0xyZ9IBxAFBVV95cUxONkx6WFJOQy1ZMDY3M1Jfc0xEZ3AwZUpidlNvTEYzT1FWN0pDaTlMWVFlRzZSQ09ubUxfR01FYllqRjlzTzlKbXc0OE12c3NTX3hxZnk2MURmUlkyN0pNMWctOGRxWFdNeWxjSW5FSVlSWm93emU2cW94ZFZBbTVUY0JwcFVNTDhZbGVzZWZucUxqT0JyRWNIU1NaOXVydEpfUjVrSXdlUjFiRTFlbUMtamhhQlJMMUxwd1JpZ0RuWGpjNGsx?oc=5",
+      "sourceName": "Новости Хоккея Беларуси",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSlBsc0JKOUJqR25BcUthQkN4LXlDM2RORUJiLVVFTlZHNm1MczIwQjNaTTQwemw3RlhHdTEwOXRTQ1ZyT3ZfMDB1Q19JckpnM1hVektXeWt1YmRVWlQtLVUxUWsyc3c3QTNjOElUbU1iakZVSU9oRDc2U1JoeDU2aDNwRTdFTEVvTWJCSE14b2Z0Z20tb2Q1ZE9XSXBKMnVLOGg4cTZYMS03NkV6TFBr?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-03T13:37:08Z",
-      "likes": 52
+      "publishedAt": "2026-12-03T17:46:50Z",
+      "likes": 10
     }
   ]
 }

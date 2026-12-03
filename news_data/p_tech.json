@@ -1,19 +1,19 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-03T15:01:14.228891Z",
+  "updatedAt": "2026-12-03T18:17:07.649975Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_1364906191",
-      "title": "Tecno представила три новые технологии для мобильной съемки - CNews.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: CNews.ru.",
+      "id": "p_tech_news_3753319942",
+      "title": "Kardome представила Loom — инструмент для создания голосового ИИ на устройствах для производителей…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Unite.AI.",
       "emoji": "💻",
-      "sourceName": "CNews.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40X08zWFRfUGNod3BabDBiU3ZXMTFnSVFpX3QxcnVVMHBpdk5fWFBGaUR6dE9ZdEVzdlZUTGhuXzhhaGcwNzU5dU5oRGdod0pzb21LeXEtaGhkbzZkZ21XVG8xazYwazA3OEtKSlZDYVVGTkVYaWV1Vw?oc=5",
+      "sourceName": "Unite.AI",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rc3pmM1FPRW9WLUtQZ05Fc1dSWUpUcU10UzU1TDNFZUIyNGhuS3l3SUZ0XzhpQ2o5ZmcwMzhDbS01UW50dmtEZG1sQjZzcXh3aDRBQjV6RHBxMnh1N3Jqd0szZVVpdnc?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T14:45:59Z",
-      "likes": 8
+      "publishedAt": "2026-12-03T16:54:36Z",
+      "likes": 84
     },
     {
       "id": "p_tech_news_4001316191",
@@ -27,6 +27,17 @@
       "likes": 86
     },
     {
+      "id": "p_tech_news_4156356435",
+      "title": "Сбер представил ИИ-технологию для оценки рисков заболеваний по дыханию - РИА «ТОП68",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: РИА «ТОП68.",
+      "emoji": "💻",
+      "sourceName": "РИА «ТОП68",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPenB6SWNfcnpMTm9iQXRvM2xzdXl3MWhWUU5aN3pHMjlxdVE0ampSS1BDbjRqaThQeHdjTnhDdFFuM2plNnIxXy1DWGZmczRxSjgtNWdRVmwtQkdjaDFzOXluSDN4dEVYN3Y1UUxYSEtCekJaeTNXcktnaXlialFNQ1NNQ19nRFFnS25HNlJVa1hiZ1UybWR6UTFoYUN4a3JMZmNISTVlUmlHUXQxM0FYOE9oMFpVNnNCTVpNakhn?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-03T13:40:00Z",
+      "likes": 4
+    },
+    {
       "id": "p_tech_news_1662688611",
       "title": "Сначала Galaxy S27, затем Galaxy S24, S25 и S26: Samsung готовит новые функции, которые доберутся и…",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
@@ -38,26 +49,15 @@
       "likes": 53
     },
     {
-      "id": "p_tech_news_2684800981",
-      "title": "Смартфоны станут роскошью: IDC прогнозирует рост цен до 30% и обвал продаж в 2027 году - iXBT.com",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
-      "emoji": "💻",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOX1ZRVXpXSzFaZWtzeW5KeWtJSGRYUGtoMHpJWExpMkFNLTV2ZWFjZldXS3hFOWNSLTBOQmZINXdxQTZFNEVLbHBiMkZLTElsSHl1blNQdDcwZzJUcmlUTWR1WXBiR2Z6Zm5iNnJGTVhEa2hCMnRMMWtyM2ZZd3NaeGo0dFdWOFRaZmlhZFQ0YWJFSlR6Q1BfbF9oX0tIUUViUENQMi1aM0ZqQjZtQlFuVEJSWklXaG5DdmxTOU55bFVRR3Fhellz0gHHAUFVX3lxTE5fVlFVeldLMVpla3N5bkp5a0lIZFhQa2gweklYTGkyQU0tNXZlYWNmV1dLeEU5Y1ItME5CZkg1d3FBNkU0RUtscGIyRktMSWxIeXVuU1B0NzBnMlRyaVRNZHVZcGJHZnpmbmI2ckZNWERraEIydEwxa3IzZll3c1p4ajR0V1Y4VFpmaWFkVDRhYkVKVHpDUF9sX2hfS0hRRWJQQ1AyLVozRmpCNm1CUW5UQlJaSVdobkN2bFM5TnlsVVFHcWF6WXM?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-03T12:43:21Z",
-      "likes": 62
-    },
-    {
-      "id": "p_tech_news_2588017754",
+      "id": "p_tech_news_1348553654",
       "title": "Nubia S3: представлен недорогой 5G-смартфон с защитой по военному стандарту и ИИ-функциями - iXBT.c…",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
       "emoji": "💻",
       "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS2RXRFBScnlQWEFXVk51by1TWm1iZ1owc3plRzFjT241R0JOSllfSC01cTRMTjRKNjRTcDhSSGpMaUlHU3ctMDZsUVhNNnpzcGVYc3hFelFtazhiNF8xeHl5UEt6VnpOVnl3NlV4bG5zMjg4b3FIUmtEZWxOMlF1ZF9XTllhLVg0UHpuNk03MDVJNWwyNmVqVEd4VHg0VzhCWmdncU9PUmdZWi1yRmJrZFVGNXJ3angzdlZTTjh6T3RiODR5SEVmV0x30gHPAUFVX3lxTE9TMk5wX0pCSDFNUElYdE1JV05Ec05JZU54R2N1eWFwRnJodlBrOWtrUjlJTUxtd19LN0hzbmowR0dhMFJiMW5FWmxTVU1OWjF2YXVZMWdHWmQ2djVncmtpelR2RFI3aW5aR0h0ZU1PeGJuUnd2akctRklNS1hsMm1sOGhuOGtyVXh6aVNPMUJxSWlwY29JVmtYamxWeERua3NNeF9GMnpldjhlOEU3WFpHQVNRQkFwR01pSnpXVTg0ZktxRzdYMnllLXozd09DUQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUzJOcF9KQkgxTVBJWHRNSVdORHNOSWVOeEdjdXlhcEZyaHZQazlra1I5SU1MbXdfSzdIc25qMEdHYTBSYjFuRVpsU1VNTloxdmF1WTFnR1pkNnY1Z3JraXpUdkRSN2luWkdIdGVNT3hiblJ3dmpHLUZJTUtYbDJtbDhobjhrclV4emlTTzFCcUlpcGNvSVZrWGpsVnhEbmtzTXhfRjJ6ZXY4ZThFN1haR0FTUUJBcEdNaUp6V1U4NGZLcUc3WDJ5ZS16M3dPQ1HSAc8BQVVfeXFMT1MyTnBfSkJIMU1QSVh0TUlXTkRzTkllTnhHY3V5YXBGcmh2UGs5a2tSOUlNTG13X0s3SHNuajBHR2EwUmIxbkVabFNVTU5aMXZhdVkxZ0daZDZ2NWdya2l6VHZEUjdpblpHSHRlTU94Ym5Sd3ZqRy1GSU1LWGwybWw4aG44a3JVeHppU08xQnFJaXBjb0lWa1hqbFZ4RG5rc014X0YyemV2OGU4RTdYWkdBU1FCQXBHTWlKeldVODRmS3FHN1gyeWUtejN3T0NR?oc=5",
       "tag": "Технологии",
       "publishedAt": "2026-12-03T12:34:14Z",
-      "likes": 46
+      "likes": 7
     }
   ]
 }

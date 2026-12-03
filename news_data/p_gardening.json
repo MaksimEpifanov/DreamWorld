@@ -1,9 +1,31 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-03T15:01:14.228891Z",
+  "updatedAt": "2026-12-03T18:17:07.649975Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_1753261633",
+      "title": "«Де Барао» оставила в прошлом: посадила 3 томата – и урожай гребу корзинами до самых заморозков - Г…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Городовой.",
+      "emoji": "🌱",
+      "sourceName": "Городовой",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeFJkcFFCeU5ManBuUmJKaWlLV1I3OGNTWFJvanJyVGJlUFMxQXpyR0V5N016UVVoWTJiT1VLS0JIZ2NhVnR1a0lRNF8tbzNBY05UVENwZjF3bkpVbWREN01ZTmJ0TWNIc3k2QVp2eWhlT1dHaW9lU0tkelBibnVTWHVmNzJ6SlY0VkdNSno1czZRbXBRbEQ4ZkZHZGtfVHlrN1c3ek1HVGhJcDNlM1JNSjQtb1pBdEd1VE16YjF1UXN3YWVHa3llcXVzdXdtY2lfT3NiZUI3SXFBQVVmUFE?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T16:17:00Z",
+      "likes": 56
+    },
+    {
+      "id": "p_gardening_news_2429559021",
+      "title": "Зелень из окна до самой весны: 10 сортов для подоконника - дачники уже внесли в свой «золотой списо…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: pgn21.",
+      "emoji": "🌱",
+      "sourceName": "pgn21",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBpZTZscHhpSFhLWnV2ZldBNlpXSVJ3ZHZyaHQ0RzNGREVoc2tZUklyWnNIMmk5UDRYYUgwbmd6eWtkZw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T12:30:00Z",
+      "likes": 10
+    },
     {
       "id": "p_gardening_news_2782378824",
       "title": "«Калифорнийское чудо» и «Подарок Молдовы» больше не скупаю для огорода: беру другой гибрид на сезон…",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-03T03:00:05Z",
       "likes": 50
-    },
-    {
-      "id": "p_gardening_news_2089752007",
-      "title": "Больше не покупаю семена в пачках: выращиваю перец из обычного плода и получаю урожай на треть боль…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Про Город Ярославль.",
-      "emoji": "🌱",
-      "sourceName": "Про Город Ярославль",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA0V1pGTmUwaldDNTVxRUlkQloxZVlpVXNObUh1dTR1bDhzVG9fbkxRUmxtWWx1Zlo5Tmk2ZFBHdTVyNVNtRi1XTA?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T02:14:59Z",
-      "likes": 19
-    },
-    {
-      "id": "p_gardening_news_2488066008",
-      "title": "Огурцы растут пучками по 5–7 штук: не сорт, а урожайная машина — хрустят, как свежие яблоки - Vluki…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Vluki.ru.",
-      "emoji": "🌱",
-      "sourceName": "Vluki.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBvWjNBR2FaMXJTaG41M1NWUE0zOGZwZjZZTzFDeHI3bV81dk9MQl9tOWs0UjA5S2EwbkV6WnpkOFI5dw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T01:45:13Z",
-      "likes": 19
     }
   ]
 }

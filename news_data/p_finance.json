@@ -1,12 +1,23 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-03T15:01:14.228891Z",
+  "updatedAt": "2026-12-03T18:17:07.649975Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
+      "id": "p_finance_news_2752579258",
+      "title": "Мособлдума приняла бюджет Подмосковья на 2027 год и плановый период 2028–2029 годов - InvestFuture",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: InvestFuture.",
+      "emoji": "💰",
+      "sourceName": "InvestFuture",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbmgtbGU1ckNJaHZuc2NwZGlCQmlHVGh2UTB4VDlqdnk1OTlRX0xvOFRrZjd3THp1V1NqSTVUUFp3RXRDOWF3ZHNLX0hXdjgtS2R1ekx6RFZfWW1yUDczQ05IX3ZCRDVwX2twT2lqaDFuMmJucWlqSVBDNXZLZUhBT2diWjM5VkhNSW8zWU9Ydkp6eEZHc1ZuS0R1Si1nUEZwRkV5R3hFRF9VbmJNQUhyWDdFeHFBSEx6YllaTTQ0T09PUkxFMF9XeEdLckxkWGRDT0E?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-03T15:40:28Z",
+      "likes": 79
+    },
+    {
       "id": "p_finance_news_4275041336",
-      "title": "Дефицит бюджета Югры в 2027 году сократится почти втрое - InvestFuture",
+      "title": "Дефицит бюджета Югры в 2027 году составит 20,1 млрд рублей — почти втрое меньше, чем в 2026 году -…",
       "summary": "Бюджет, накопления и инвестиции без воды. Источник: InvestFuture.",
       "emoji": "💰",
       "sourceName": "InvestFuture",
@@ -27,15 +38,15 @@
       "likes": 41
     },
     {
-      "id": "p_finance_news_3123426768",
-      "title": "\"Народную стройку\" будут финансировать за счет бюджета и частных инвестиций в РК - Inbusiness.kz",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Inbusiness.kz.",
+      "id": "p_finance_news_3999882056",
+      "title": "Как ежемесячно экономить бюджет? - Amic.ru",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Amic.ru.",
       "emoji": "💰",
-      "sourceName": "Inbusiness.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmtVM1pBaXBSeGVSVUEtSVZEQXBBT3JqaFB3ckgxYWtqaHpRTUE5SXk0NFNRMzVFVmk4SjFYRURPeFliNmJFMnJTRFBwU1Z6VURvaXJWbDg0MjZsYno5RXAyVjE1bHE1dDlMX2QyRTNVcGRiTzdXZG1BS0hkSE50YkZfc1hHc0s0Z0YtRmh5Rkd0eUg5X0RyWndCbTRaeTJjZ1M5Nm5ubXF6ZWZMSVFVYzR3?oc=5",
+      "sourceName": "Amic.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44Ti1LU3duY2EwVTcxVkwwMk5IVGN0aG9fWWh5VGtvQzRvV1hhbnZFRkY4ODdBb3VvYm1ibDN2c1gxelBQSThwLU5pZ9IBS0FVX3lxTE44Ti1LU3duY2EwVTcxVkwwMk5IVGN0aG9fWWh5VGtvQzRvV1hhbnZFRkY4ODdBb3VvYm1ibDN2c1gxelBQSThwLU5pZw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T10:42:00Z",
-      "likes": 91
+      "publishedAt": "2026-12-03T11:20:00Z",
+      "likes": 90
     },
     {
       "id": "p_finance_news_779853409",
@@ -47,17 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-03T09:00:13Z",
       "likes": 11
-    },
-    {
-      "id": "p_finance_news_3233134005",
-      "title": "Бесплатный общественный транспорт: сколько будет стоить бюджету отмена платы за проезд - Мінфін",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Мінфін.",
-      "emoji": "💰",
-      "sourceName": "Мінфін",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IR3d3M3hWamF0dzVhMHN3U3ZOcWxHRVRTOWlfZi0zS2QyYmpJa2NZU2w0T3AtdzRYOWVHVTdLWW1iaUNMM1dPRlBtelpORlZ3UmNmbHNB0gFbQVVfeXFMTnNUejVXamtfSXhHd3o2YTFOS3VvQk9CM1BqNjZ1alBRZXhFYUs0ekJuMkt1YldKN0E1XzJhMXVSRkh5ZFlGX0F4eVlCTzJNdjRmM1VrUTl4UnlmWQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-03T06:26:00Z",
-      "likes": 16
     }
   ]
 }

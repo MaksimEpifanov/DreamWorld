@@ -1,9 +1,20 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-03T15:01:14.228891Z",
+  "updatedAt": "2026-12-03T18:17:07.649975Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_psychology_news_3603900278",
+      "title": "Как правильно снять стресс у собак - советы экспертов - Cursorinfo",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Cursorinfo.",
+      "emoji": "🧠",
+      "sourceName": "Cursorinfo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVUJDNThFRWpSSThIZUs1MWNQMHROYXBUZ2VjanNqUGk4Nk5BQlNRM08tU19xaXludTI5THpLUXVCYUgwdHpyXy1kYmF4cVlINGRicUpWTHhpVmp0NWZPcjV0a1lfamw5OEpzaEdiNXN6TFZSVlJ0dUlZTXEwaTRsRFp6Rjd4dy12bzFCYTE1Q1JCMVHSAZMBQVVfeXFMUFVCQzU4RUVqUkk4SGVLNTFjUDB0TmFwVGdlY2pzalBpODZOQUJTUTNPLVNfcWl5bnUyOUx6S1F1QmFIMHR6cl8tZGJheHFZSDRkYnFKVkx4aVZqdDVmT3I1dGtZX2psOThKc2hHYjVzekxWUlZSdHVJWU1xMGk0bERaekY3eHctdm8xQmExNUNSQjFR?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-03T14:30:29Z",
+      "likes": 30
+    },
     {
       "id": "p_psychology_news_2473106129",
       "title": "О чем психологический триллер «Одержимость» Юны Лан - www.kleo.ru",
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-02T22:15:34Z",
       "likes": 58
-    },
-    {
-      "id": "p_psychology_news_2615396763",
-      "title": "Фразы, которые могут разрушить дружбу, назвал психолог - новости Израиля и мира - Cursorinfo",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Cursorinfo.",
-      "emoji": "🧠",
-      "sourceName": "Cursorinfo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM1Y4N0lBR2V2dHJCOGdkQThnbUpFTFVDc0dEV2ZqcWNyd2tJUkRIbHVmTEdzMGVCY0tWLXNpTGFyTVRTUGV6RkU3RXdMVlJNSUM0SmpmV2VhNExPdDVlbEhQOFlnbDFNUXExTFdmV0RhTkozZHN5WnkwekZIZmdzWlpBWjE1ei1SX3pJci1wRzU0ZzFxd0w00gGXAUFVX3lxTFAzVjg3SUFHZXZ0ckI4Z2RBOGdtSkVMVUNzR0RXZmpxY3J3a0lSREhsdWZMR3MwZUJjS1Ytc2lMYXJNVFNQZXpGRTdFd0xWUk1JQzRKamZXZWE0TE90NWVsSFA4WWdsMU1RcTFMV2ZXRGFOSjNkc3laeTB6RkhmZ3NaWkFaMTV6LVJfeklyLXBHNTRnMXF3TDQ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-02T17:00:26Z",
-      "likes": 59
     }
   ]
 }

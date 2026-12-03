@@ -1,9 +1,53 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-03T15:01:14.228891Z",
+  "updatedAt": "2026-12-03T18:17:07.649975Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_3714868129",
+      "title": "На Минщине собрали корма и вещи для бездомных животных - Минская правда",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Минская правда.",
+      "emoji": "🐾",
+      "sourceName": "Минская правда",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNSG5wZjVudzd6NUJXbW52STlIWWJwSkpSZzdSVnBLdXY3c1dFUlRzYWZEME1FZ3I0bmp3cGRfaXlQeUd3MV9GQVFYWTlpUFFYZG9BQVpjWEcwVzdpUzFPeEJ2aUwycG1UTFpYREpKTnhyVldHSzJCS3EtZ0RMZTdTeUVyWUhRX3U4MHVkOUJJWERGemVGM3pJTXlxOE55dkt1aTR3LV9abmdmVXNVSGJUYkFDalFwX0hHUTRSUldyLTZxZF9CRGUxNHBvSTJVMTh3SElOdGJZT0Z2eTFlY0Uway1FZENIeU1Uc0d6QjROQmJ3MFJpbHhkVnhOT2ZYSG1MOFdHZ2drUjRsLUZyZGM0cmhOR2VKT1NudlZabElWbGVXSTB5Mmln?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T17:43:43Z",
+      "likes": 23
+    },
+    {
+      "id": "p_animals_news_150842789",
+      "title": "«Сбитые израненные животные могут неделями лежать на обочине». Как зоозащитница спасает собак и кош…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Е1.ру.",
+      "emoji": "🐾",
+      "sourceName": "Е1.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MR0huLXNPTTZPTVc3RHBLYkUya1VvTTZxWi1jWHA5SlRTTDVUNmxfZkw3VkZuU2hsOGVEUng5cFFEZ0dwRHMyZ2JGM1VkSC1OYmJCR0NoTUwwNDBodXNwVQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T16:00:58Z",
+      "likes": 83
+    },
+    {
+      "id": "p_animals_news_4171190575",
+      "title": "Чёрные котята – к счастью! Тверские Тинтиль-Винтиль собирают новогодний волшебный чемодан - Вся Тве…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Вся Тверь.",
+      "emoji": "🐾",
+      "sourceName": "Вся Тверь",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdWlYNHBTbzd1MDdvOTRnenhNTVFYNFBzVkxHS1FabmNkZlhDZ1Bpbml3SEg0YWF2SkpwNGJaa2lHSGhpdlVQS0lCeXd4UzdRUElxMUJpY29mTTl3Z0pKZldqNzZvUVc4TV9EMUl5SmthZTRqZko5MFAxcW9kdWVUbzIyaFMzSGhjdEZmVEU1a2h2azMycWNneHVvSUZwQlJnbTZsT3B3VjFmdGs0TWRmV3J2QUJycmItS3V3RDdpdjJ3b1dPbXA0SFJqWmRMVVlJWkdlZ2FvZjhFU21KWDMtMWFINHRNMnZW?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T15:00:06Z",
+      "likes": 43
+    },
+    {
+      "id": "p_animals_news_4272071506",
+      "title": "Проект «Добролап»: как помочь животным в приютах - Добро.Медиа",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Добро.Медиа.",
+      "emoji": "🐾",
+      "sourceName": "Добро.Медиа",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSEE2b19YQ1l0bl90TW5Cd2pDbk5RdzBweDlUYzlTMml4UGJrc2M4X3RkcHd5b1BrZ24wWEk2UjZTdWNDcEN5dnh6d2N4Zk9yeW9vckxLbjRLbUxHT0Q4TUs1eVFydEFuVzJ6U3NtRTlLNHBwODRfNDY1RUd5ei1PR1ln?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T14:56:58Z",
+      "likes": 80
+    },
     {
       "id": "p_animals_news_3106025219",
       "title": "Студенты из Самары разработали приложение для помощи бездомным животным - Самарская газета",
@@ -14,50 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-03T14:04:26Z",
       "likes": 62
-    },
-    {
-      "id": "p_animals_news_943603878",
-      "title": "«Сбитые израненные животные могут неделями лежать на обочине». Как зоозащитница спасает собак и кош…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: нгс.новости.",
-      "emoji": "🐾",
-      "sourceName": "нгс.новости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KUV9YOGtxUmRRc0hJQ0psQ0hmNC1UMmFfUk52VEstdk44M090LWJ4MGJ5QmFkcFBQbWl0ZDVwUDMyb0c0QnkxNkJDYnhpNUN1NGI4RHlfeTJOMXMw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T14:00:58Z",
-      "likes": 45
-    },
-    {
-      "id": "p_animals_news_1381667272",
-      "title": "В Самаре разработали приложение для помощи бездомным животным - СитиТрафик",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: СитиТрафик.",
-      "emoji": "🐾",
-      "sourceName": "СитиТрафик",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV1lTT0ZLN0h2LWRaMHdqY0g0VVJ1MDFSME1CU0NsX0JzNm1LZ0xkdGoxM296RGcwZVBNdjdsQTRvdi12eWg1SF9RcFRKbTlXOXJsUFNvTWdlQi00SGwtMm4wZUJRV3RNNDYzay1mS3VZcFMwTmtJWXdOcGpqQnRfZ2lncjA?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T13:41:02Z",
-      "likes": 64
-    },
-    {
-      "id": "p_animals_news_148216381",
-      "title": "В Самарском политехе разработали приложение для помощи бездомным животным - НИА Самара",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: НИА Самара.",
-      "emoji": "🐾",
-      "sourceName": "НИА Самара",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdGFwcTRqb3A3YjZaa0diUEU1RjFVZXU1UFhrTHJRU21XR09YMzY5Y3lJeDYwV2lOcVl6dkxmX01tMnYyZ2RHcDNEM1lzR1NhNEp4cng4YmMwSThvWmJpTTN3NUNlNzdYSEttTFBGM3k2Tm1ucjZxNHVIQ205RnlpOUdYbGI0WGlxTmZQUUZxaElvNUZMYm5BZC1oNURtRHdvb0JqUzZmelhHRm5ITHNQQjZONXJsZDRVc1AyRFRhV3pMdw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T13:17:00Z",
-      "likes": 35
-    },
-    {
-      "id": "p_animals_news_925260301",
-      "title": "Ивановский центр «Легенда» спасает медведя Гошу, который 20 лет провел в клетке - Известно.ру",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Известно.ру.",
-      "emoji": "🐾",
-      "sourceName": "Известно.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaVlEMU43X0g4QTFXUnczUjFGdm4xZy1iVUxCYU9Mblg2OWlOeXhmN1NjSlpBSlJDNUJJWmZVb1g0UVliS1JQd1o5cWhNcmgzZ1d2WnJBYlo2VTBQbEw1YzJLNnllN3VsX0tOX1FscEppRHVYTW9xM1VWLWZNMkZtcmVDdmhLQW9Qa3VWV2pGWmxSekszMTRvSUVlMUdnSS10cWdfNk9QclR4U3BaXy1RVk5XRzA?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T12:53:05Z",
-      "likes": 74
     }
   ]
 }
