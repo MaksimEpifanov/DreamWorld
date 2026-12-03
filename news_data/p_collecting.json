@@ -1,9 +1,53 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-03T10:12:47.094839Z",
+  "updatedAt": "2026-12-03T15:01:14.228891Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_collecting_news_3724698576",
+      "title": "История самой душевной новогодней коллекции значков: интервью с фалеристом Михаилом Сосиным - EXO-Y…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: EXO-YKT.",
+      "emoji": "🧩",
+      "sourceName": "EXO-YKT",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYlpUcVVHNmhJSzlXd2dQVGZ3RVRDZFNReEVtOC1TcFJyeHpnZVE0WnVkZzg3Mk54SHdTeWtDd2tidmJWOGthS1JzWVJHVHJPaW9JM2VIMnJ1a002N2hET0hZVGV2UG1ockRYNUR0bENvRkMwSFh3SjdLQXQtcUN2OC15MFFEM2xOVW1zdlRxRVc2Tjg?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-03T13:47:14Z",
+      "likes": 77
+    },
+    {
+      "id": "p_collecting_news_1557295612",
+      "title": "И Сиён, витрина с фигурками в детской? «Жена понимает… нужно постепенно наводить порядок» [Свояк —…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: 스타뉴스.",
+      "emoji": "🧩",
+      "sourceName": "스타뉴스",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xRU9ZVkQ5R1ZxWGVtVzVjWm13NDY4Q3hxRXVmcTVUOXBWTFJIV0JRalZlSG9QRFhFTmVQaUkyenlxN0RSNlB6RlR6clZUNjljRFJxeVlTNDVPV1Blc2d1OGJLVElwNUMtVU01MWVHSzlOQTB3RjQ0?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-03T13:19:29Z",
+      "likes": 42
+    },
+    {
+      "id": "p_collecting_news_1160337894",
+      "title": "Gorod ON AIR | Машина времени в Даугавпилсской крепости: в гостях у коллекционера советских игрушек…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Gorod.lv: Новости Даугавпилса.",
+      "emoji": "🧩",
+      "sourceName": "Gorod.lv: Новости Даугавпилса",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWjA1R0dMRUk0SWVFaGxseFhpbjVPNnV6T2dqV2tvbHhqa2NhaTBwaEZveWlqbmdQcUVZS0E0aHpvMi1vQjJWUVU5cUhndGZRWEhVTHhIT3ZGUWMtbk85QWlCem51X0xJOHYza3hyRHo2S3RpNmg3RlVSLU5scWpNM0hhSW5CSDBaTGtvNkZTNWZxR2otdWJwUHhfY25wc1RrbkFPOHhickIzOVRRcmF1Rm5rYnpNTUVXN252MVFVRUMzM3pZMXhIS1RQWTRpWTNuWnFaekpKOHJ6bkdzSk9JVEpkV3k?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-03T13:00:00Z",
+      "likes": 6
+    },
+    {
+      "id": "p_collecting_news_24877259",
+      "title": "Игроки GTA VI раскритиковали систему гаражей и ограничения на коллекционирование автомобилей - Play…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: PlayGround.ru.",
+      "emoji": "🧩",
+      "sourceName": "PlayGround.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdnpaeG9WTGdtWDFYVnl5ZlBYN0xicGJSaGRGWkFkM1Vvb1VfZUYxWlpxa0JhNS1Bb1I2clRFMjI5UF9QTlltUmtuS1hqZWFZVWxidDNfdV83OW9iQUs3S3NkTTZoOUVydXlUUlVjVFo1dExPX0VhNl9pdzBtYlhfQ1pVLXZJMVluZFVQVW9hVVZzazBlaWZRUzhQcmhQUXE1VzJuSUh2MFNRRnhGTU1OT2U3aHB6MkNUUEtDSWp2aEx1WDYzQVU3ajNDZkpkNDh1b2tGT2szMEYyS3BXeGc?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-03T11:50:35Z",
+      "likes": 68
+    },
     {
       "id": "p_collecting_news_631350995",
       "title": "Достала с антресолей коробку со советскими игрушками: одну оставила, а за остальными уже охотятся к…",
@@ -14,50 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-03T08:48:00Z",
       "likes": 81
-    },
-    {
-      "id": "p_collecting_news_3081962770",
-      "title": "За эти 10 копеек готовы заплатить 50 тысяч гривен: какая деталь должна быть на монете - ТСН",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: ТСН.",
-      "emoji": "🧩",
-      "sourceName": "ТСН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR1BoVUhZLXMyeVVWZlRTblNMaTdXN3ZFWTNmWk0wNm5XNmhKbmgwNTNwbzEyYlBJUm5WQVRnTjJWSXpGNWlLUjBoS20yczRDQ2JMQW1pRTNqaEZ4TkxJSVZUYk1zUGtVLWVIbVJVYzlpLXNfc0xRQzhZcmtwVFBtWEFpc2Z3Y1VCdFYxUEhUS05mZ0VkNFF3cXVJbzQ5b1dGSVVFWjNvQVk1X1VmLWxSVjFfVDZKQlIzV08tbzB1eFLSAcYBQVVfeXFMUDYwb3NCU0YtWEprU2JhemRIejIzM2drN0owYy02TXBabm8wVklxRTNJak50YjFhZDdsM1RlY3lHM3B5UjNxaDNqNEhwMkN1ZjIzSjdoV1BwZVM4MHFBUkpyaTF5b1NRZTIxQWhCZ0V1bVRuWXdFWE1aTTJRMjB4QUl2SGlvZDZ2UFl0dFJ5YTlzNGM2end1WkpzRmZuOUZmamhYWnBYN3dJeGYzSWt2ajhiVWQwU1lUd1hhSDI1eXYtSlNjLW9R?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-03T08:33:10Z",
-      "likes": 59
-    },
-    {
-      "id": "p_collecting_news_115936242",
-      "title": "Самая высокая цена за серебряный предмет в мире. В Лондоне редкую супницу продали на аукционе за ре…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: NV.",
-      "emoji": "🧩",
-      "sourceName": "NV",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQd1hCRXdyYVJyNTdoejZ1dDJMSDRNVnMzbzdobzFnV3FVNzhGVlhqNUZSMDg2bDhZWVVfbkJvRWhNUDYwcUpnRU5CSEJ3TThDOGVkQjdHZ09aR1hVTUt6NmJ4amlaSXhUNUZoWnhySWlJSjVvcWpnVHUzYkhqS1BJR2tCQVJ5X3hpZVh6Uk5NQjhPcnZORkxrTTNJeE11M1ZLWTRjRGRXdGRRUzNhb0tzWmdDakhmdFpySUtPbFkwMzFCSENqT2JiclB3MjRSV3FaMzhv0gHLAUFVX3lxTFAwdnNKd1hLNExBQUF0endIMk9zQ01Hb0hRVkVUa0dBQWpIUTY4Ri1vZHhFbzg1Sk0tX205S09SVEtLeGJ2SkQ2NU5vckloS0VhNlBjUWVPZHVPT1JjOVV3ZjRiRTlYbHhyZHlFRWRJUXlmY2N5R0hYaGEtajFTT1pJVUpiYmZFc0FhVTlpS2J3Y2hKbDAwTHlaT3EzclZqQmZySmtWaVpzaUtuT1M5Y0QzUEdYaUhsUVhhX2VUci1sc1N1N3ZYU1RNZDhj?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-03T08:28:00Z",
-      "likes": 34
-    },
-    {
-      "id": "p_collecting_news_3589886562",
-      "title": "Коллекционеры и инвесторы ищут пути экономической устойчивости объектов культурного наследия - Стро…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Строительство.RU.",
-      "emoji": "🧩",
-      "sourceName": "Строительство.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUkZHVzAzR3JwTU1QOGxGNXU2UWlnb05Uc2RRWkpRaTFiM3J5OVJ4bFQyU05lSnRCTWdnbk9vaWVzU1hJeFpVVi1TUE9CT3F5VF9rWVdjSDlmZHNPUVVqZ1g4NTdxandpeVdNcGxXN1B2cDF6aFBZRFZDZGNmTllERTNhUTNvN1ZJdjNoSkNmXzF3em05ek1NWlhoVmlLNXAtV3hjV3hSWjBpbmRuVEVISks2ejg5SlRPOW45UVdoQl8yaVhkaG9RMXhuWVB2akIxNnc?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-03T07:50:27Z",
-      "likes": 10
-    },
-    {
-      "id": "p_collecting_news_931849625",
-      "title": "JoyToy показала распаковку фигурки боевого лидера Волчьей гвардии из Warhammer 40,000 - iXBT.games",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: iXBT.games.",
-      "emoji": "🧩",
-      "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYVhla0ZyMzFhNlZSMjBmYXZOX25nT194WWR5RGJzWnFkOENkVkpqdktDV1ZWNVRicWgyUlZKTGFzNWRCQV9yNEZtYVQzaXpWcWVyMWpkV2g0V09uQWVNMzQxNUliSlE3TE56QzVfZjZxWW1NRHNBN0dYNmNzVDM3eFJrYkRRNlEwSERXaWVfeGhCQ1NCeHc5RWJ5UE1UU0g4WTdJNjFoN3pLZHZZLXNfVzR6TE5lRE1nZzdrZXZPa0bSAcYBQVVfeXFMTVZxWGo0TTY0ZlRWTGdfNURYSXM5Z3hMdUVPVnc5VjI0RGRGT2dmQmk5ZG1sT2E1ZHJOR0tZMkxkZEt3MjRxZ1pidjJDYmNQY3BHVEZkZUE3SE1RYUdEVWUzczhLVksyQzdxOTFENG5EZThpdEV6S2dBTUNTN04zYWUxYllNNjZJUGJwNEdCRjBESXJNckMwTlpPaTE1ZndNUUxhVGMzci1rYk4zeEp6U1lzZUhhQ0lBU1Y1dGt1QS0zVk80cVdn?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-03T07:15:00Z",
-      "likes": 80
     }
   ]
 }

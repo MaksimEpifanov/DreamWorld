@@ -1,9 +1,53 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-03T10:12:47.094839Z",
+  "updatedAt": "2026-12-03T15:01:14.228891Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_nature_news_2253386093",
+      "title": "Кто ищет кавказских камышового и лесного котов - Агентство социальной информации",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Агентство социальной информации.",
+      "emoji": "🌲",
+      "sourceName": "Агентство социальной информации",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSHlVaEdJT3hRakY1YTRSRUhOSVk3NlA1OVR3REQ1dmNnOFhXRERXWmcwelRLREZzZDJHazZudWs4Vmk2ZktlZUlkZzl1UF9LVU1pZWJwWFh2QU5TRmdkMWJub1JzanZHalo5OU1qcUZMX2I5eExER1ZSS3oyLU81c25rNGREODVfMzBlR3JXTVlRbWFEU0JINXJ6TnVoclBqM0d1YWtsRGZEMjlyNGhJNzB4Rm92QjJHM1VVYw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T14:32:12Z",
+      "likes": 74
+    },
+    {
+      "id": "p_nature_news_611104057",
+      "title": "От обезвоживания в национальном парке Ботсваны погибли свыше 40 слонов - Радио Мир в Беларуси",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Радио Мир в Беларуси.",
+      "emoji": "🌲",
+      "sourceName": "Радио Мир в Беларуси",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdlctQm5XWXBLenVSRG84XzVPY1dvVUV5ejNDcW5wb0lhTnV3dHRLNm9aSVQtdmQ0UG5OYzVGZVdIUE9uUTRYY1VrV092ODdYYURuMjBVM3pUX2pNUDhIcEREalZCVEs3VFFoUWtLdGxtSW12c1dBTzlHdkotZVZ3ZmpiLWdpeWVoeF9EcEtSZ1Rwa041NmFCVzJaXzNMNTAtSWI3dzlXUURTd2xRN2VxY0p3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T12:12:49Z",
+      "likes": 63
+    },
+    {
+      "id": "p_nature_news_67007434",
+      "title": "В национальном парке Ботсваны от обезвоживания погибли свыше 40 слонов - СБ. Беларусь сегодня",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: СБ. Беларусь сегодня.",
+      "emoji": "🌲",
+      "sourceName": "СБ. Беларусь сегодня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZV9wU0NUMXpoWlZqOWdGYWlsX0RtN00wOEhrUlBUWjhrQ3BBblJ5bmt3bHJUZnoyWVN3U1hkNGx4ZEZaVnF3THByTGRUZ01RZjA5U0VVeF9iY215ZjJTN1RhZFpMMEVkNEk3OGFER1YxdnhZZGZRb0dNQVhRcU1ucG9TajktYmhwZmt6SlU2cV9UejJDSXIyOXpWb2lFVGJVclBRLTVTekNwTVUwaEFiUdIBsAFBVV95cUxPZV9wU0NUMXpoWlZqOWdGYWlsX0RtN00wOEhrUlBUWjhrQ3BBblJ5bmt3bHJUZnoyWVN3U1hkNGx4ZEZaVnF3THByTGRUZ01RZjA5U0VVeF9iY215ZjJTN1RhZFpMMEVkNEk3OGFER1YxdnhZZGZRb0dNQVhRcU1ucG9TajktYmhwZmt6SlU2cV9UejJDSXIyOXpWb2lFVGJVclBRLTVTekNwTVUwaEFiUQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T11:31:44Z",
+      "likes": 74
+    },
+    {
+      "id": "p_nature_news_3217088955",
+      "title": "Нацпарк «Ирдынское болото»: почему Черкассы против? - cn.com.ua",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: cn.com.ua.",
+      "emoji": "🌲",
+      "sourceName": "cn.com.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xc1RmdlVqV25oNk9QWVVtWDYwaTFuYTBiTjlIaE10bks4dWdSM1Zla0JIRE1mdG1UbDVJdUFndWw1QXM0ZUNzUHdyMXY4MTduOVJsQ0tWenZZLXRjUExjYXZfRFVKWkJubE1uY2l0T1luanByalFKTlF3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T11:04:20Z",
+      "likes": 74
+    },
     {
       "id": "p_nature_news_4053484228",
       "title": "Дикие олени Камчатки ушли в горы: заповедник просит не беспокоить стадо - KamchatkaMedia",
@@ -14,50 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-03T04:10:00Z",
       "likes": 64
-    },
-    {
-      "id": "p_nature_news_2688197715",
-      "title": "В США состоялось открытие крупнейшего в мире надземного перехода для диких животных. - Vietnam.vn",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Vietnam.vn.",
-      "emoji": "🌲",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORWR1ZVMxcmlaWlNCbmVuMW5NVWRqUTEwWFZJd3REelBvSzFNRi12VWIxRjY0MjJXVGNTR1BHYk1HMXQtV3E4LTM2TVU5N0NMTjhSX2xvN1RaMlZSRDU2ak94T3Ridmt2d1VCeS1Pd2tPak90T2FwOUhXcEtrUG1Fb0dZM2pid0pxVGZ4X3hWLUxaSm8?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T02:53:17Z",
-      "likes": 19
-    },
-    {
-      "id": "p_nature_news_3846693450",
-      "title": "Путь развития экологического туризма в Донгнай. - Vietnam.vn",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Vietnam.vn.",
-      "emoji": "🌲",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KbS1FSEZLQ3U1VzlMeXluYVFDY3ZNVUQ1U0tLUHRHLXUyTHE0Zmt0amdKRkZvZFJhNGZTczg2RnFzcHh6ZGczb2pYUThrbzBYdEowZ3FfNEQ5TTBFc2toMFAxZUNFd04zUFRCUTNoSVZ6WFU4NEtUMmZLQQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T00:51:07Z",
-      "likes": 25
-    },
-    {
-      "id": "p_nature_news_1275934536",
-      "title": "В заповеднике Ботсваны погибли не менее 41 слона из-за нехватки воды - Operativ Məlumat Mərkəzi",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Operativ Məlumat Mərkəzi.",
-      "emoji": "🌲",
-      "sourceName": "Operativ Məlumat Mərkəzi",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV1gzV1hPLWxWWWl6X2xzcHVtMHNJSHhhTlRYdjFLRnFNaUpvQmt2MVVQRWdNMExxYWdWdkM0VnQ2Nkt4eWlDQXhXWS1tUXlaZC15cGtXbE4wY21ITXhHbmtqX3RHekQ1Qk4tNXdyaFl0emtDbzJNYzFvSG8xNG9yckFrd1V0SHI3T0hiR0xEcGw3V3loLVY3N2tsMW5qc1h3dHJGdDNjN1c?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T20:57:25Z",
-      "likes": 72
-    },
-    {
-      "id": "p_nature_news_3913670280",
-      "title": "Президентский фонд природы выбрал 110 студентов для работы в заповедниках России - НИА «Экология",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: НИА «Экология.",
-      "emoji": "🌲",
-      "sourceName": "НИА «Экология",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9xb0FCMGpVaUdMbjRPMUhUdHhHNVdQWW5ITGJlTDBQbjVZS0RTbnF4Mm5Ia2dqUnNfeXhUUHdrdTYtbDdYVVdJUFRB?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T16:35:12Z",
-      "likes": 85
     }
   ]
 }

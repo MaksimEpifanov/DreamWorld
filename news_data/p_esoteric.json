@@ -1,9 +1,42 @@
 {
   "planetId": "p_esoteric",
-  "updatedAt": "2026-12-03T10:12:47.094839Z",
+  "updatedAt": "2026-12-03T15:01:14.228891Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_esoteric_news_3583910445",
+      "title": "Точный гороскоп на сезон Стрельца 2026 — последний сюрприз. Овнам — путешествия, Скорпионам — деньг…",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Meta.ua.",
+      "emoji": "🔮",
+      "sourceName": "Meta.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRWFCZUJJbG1mVGlGRjJWV1NWNG5MZ3JzM2duS2ZpOThVamoybFpjUXVxRFN0Z0c4S1BxVWRYdjRCcDA5TWVGWFJVbDN3Nkk5Z1dWbVE0T2VMbktaMVVsaTJobWNTdWVMZ0FwYkd3OTJ5amxHUkhHakZmQUxVVjB0RjZTWlJyYTZBZnJlZk9YT3Z6TXo2MUdJUlJER1hEM3l3NC1jWEdGWjlPbWhQQU1wRmJVcDBVeFBVUHJwQ0hVTTRFSUlpZ3cwMThyYWhHOTVzbjlB?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-03T13:29:00Z",
+      "likes": 8
+    },
+    {
+      "id": "p_esoteric_news_410237746",
+      "title": "Венера в квадрате с Плутоном дает лучшие гороскопы на 3 декабря. Близнецам — приключения - Meta.ua",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Meta.ua.",
+      "emoji": "🔮",
+      "sourceName": "Meta.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb1p1NndOOHQzaE4waGtoR1ZQV1IzdE1VWFg5MUllbmVBZzV3eWxiTjBjWDJuZ1JySlpwZUZGSHNZLTdobUs5Y2N0c0w2Vmczd2hTVzBYVFhhUTVWTGZTc2J2emloQVRNZDdjRUZpTy1HY1NCRUQ3T3BLY212LVJOX3UtTVIzcU1SV3luME14TWg0dHV3a0xmSkVtZ1FldU9DcEhyTnFMSl9UN0N6dU9ubi05Ylg0bFJJendLU1EzN2RZVFRrWUx6RVRzRQ?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-03T10:59:00Z",
+      "likes": 53
+    },
+    {
+      "id": "p_esoteric_news_2007111244",
+      "title": "Точный гороскоп на ретро Юпитер во Льве с 12.12. Водолею пересмотр отношений, Льву забота о себе -…",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Meta.ua.",
+      "emoji": "🔮",
+      "sourceName": "Meta.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMk1qODRUQ1VmTXRJakEwTnlqaVE5MXBvOWo2TVA0dUZYLVVCbF9jSGR2dVRweHQtdmFHTWk0cEd3TzNPRS1nVmdPQWIwZVptMUlBRE9HaU5YM3kwOTFKc2hWM3lFa2FSSEdQbmppSlpIYW56TUtnOVh6WnJPT2t1VjZfdWF0akRWYVRrdjVXSWp6REQ4LWFGcXFxa3Y0a0ROc0dRXzhLWlY0c0VJZldhX2dLSVdmM011cWRla1pNNjdPQ2tWWXc3cWRHSFlmOEtCUHZv?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-03T10:21:00Z",
+      "likes": 89
+    },
     {
       "id": "p_esoteric_news_3120349333",
       "title": "Китайский гороскоп на декабрь 2026 г. Собаке пора заводить новые знакомства, а Козе — беречь эмоции…",
@@ -25,39 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-03T07:42:00Z",
       "likes": 40
-    },
-    {
-      "id": "p_esoteric_news_2884818190",
-      "title": "Карты таро на 3 декабря: какие советы помогут удачно провести день - Астрология - StopCor - StopCor…",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: StopCor - информационный портал.",
-      "emoji": "🔮",
-      "sourceName": "StopCor - информационный портал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORDJuUG9iQUhha09kMzBVTTZyQ2pSZE1TbFBsaDJNVVc1SndzY3c3OTdNY0I4eGNIWEtpOGtZV3pCbWY2ZFJxWnRieVB2RGUtRFhXTDVYcGlMdXgwaDJXdnRUUjVOcTJUM2hZUVIwenROblZLYUVVYmdlNTVIX3BDMlJsWU1TNzRpQ01STGFrVWNGQzdPNzNQenVVam50Wmc5WGFCVGFVVVFTX0NjOThWU0wtNGxhVzFPTlFRRkRtQWZKXzJsNXF2OHVuVzBMb2fSAc8BQVVfeXFMTkQyblBvYkFIYWtPZDMwVU02ckNqUmRNU2xQbGgyTVVXNUp3c2N3Nzk3TWNCOHhjSFhLaThrWVd6Qm1mNmRScVp0YnlQdkRlLURYV0w1WHBpTHV4MGgyV3Z0VFI1TnEyVDNoWVFSMHp0Tm5WS2FFVWJnZTU1SF9wQzJSbFlNUzc0aUNNUkxha1VjRkM3TzczUHp1VWpudFpnOVhhQlRhVVVRU19DYzk4VlNMLTRsYVcxT05RUUZEbUFmSl8ybDVxdjh1blcwTG9n?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-03T07:21:17Z",
-      "likes": 90
-    },
-    {
-      "id": "p_esoteric_news_2904559975",
-      "title": "Гороскоп на 3 декабря по картам Таро: Козерогам - повод гордиться собой, Близнецам - трудности - УН…",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: УНИАН.",
-      "emoji": "🔮",
-      "sourceName": "УНИАН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNald0a0xjYTI1ZXcxeWw5NXc3NzZtNG1UYVBybWtaWHFiOUFHdkhhdERsUVBXRkJLODVQWHM3ajdoMEk3cVkzejZqaWNRemxTUmNVUFdJYjZNemZNLWdhOU84VTNDUXd4Q3BCLTB3cmtDd19CRWdMc0stclJJOW9idjlWUVItdm0xdUxxc1pfbDNkTXoyRkhKTmNDV3FtNzNPdWxwMnJFV3BVZ1ZRb0NKbTBSUm9jTV9nRzM2aNIBwgFBVV95cUxNXzU0T01EVkt0SGJibjdSS1R5MnJlYTVYQW5OeV9jQ0tRRXpnY3U5QUE4RFA4UTBzVTVvUG5GZmRLZW1xaXdXX2h0SzNUQzE2YTNLQ1NLWDl0eTQ1aUpzOExyTHl5NXdIMTVjMWozd01qSGxhVEh5M2NLM2IzeHpyME5lWmRtdW1BTkdWWXB5bk9sb2wxT1laTEs0MDdyU3N2LUF2OGI2QUlNTkIzLTcxQXpSb1Q1YUQ1MkY5U1NxWkdGUQ?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-03T05:20:00Z",
-      "likes": 32
-    },
-    {
-      "id": "p_esoteric_news_563865493",
-      "title": "Финансовый гороскоп на декабрь: что ждет все знаки зодиака - ukranews",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: ukranews.",
-      "emoji": "🔮",
-      "sourceName": "ukranews",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOUdCbkdsZEhQSUFYNjY4OEpyQmFsQWRIc3hPYzR1MTRsSnB6REwtOUtiYkJIUmQ1eGM1OHpwVTVlSzdLWURkUmFIa0RzZG1RNk1KWHZHR0J4M2ljYWJrZVB2c1EwSjQxeDd6YV9UWGFIZElMU1d5NkJMZkNob2RQdjVPRmpPOEstQllhYnR0dmFhRzhVZTBqM2tzejDSAZwBQVVfeXFMTTlHQm5HbGRIUElBWDY2ODhKckJhbEFkSHN4T2M0dTE0bEpwekRMLTlLYmJCSFJkNXhjNTh6cFU1ZUs3S1lEZFJhSGtEc2RtUTZNSlh2R0dCeDNpY2Fia2VQdnNRMEo0MXg3emFfVFhhSGRJTFNXeTZCTGZDaG9kUHY1T0ZqTzhLLUJZYWJ0dHZhYUc4VWUwajNrc3ow?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-02T19:00:13Z",
-      "likes": 5
     }
   ]
 }

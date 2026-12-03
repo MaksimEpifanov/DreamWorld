@@ -1,63 +1,63 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-03T10:12:47.094839Z",
+  "updatedAt": "2026-12-03T15:01:14.228891Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_food_news_3366527791",
-      "title": "Надежда Бабкина рассказала, какие новогодние блюда готовит для родных - Newsroom24",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Newsroom24.",
+      "id": "p_food_news_3547262906",
+      "title": "Териберский ресторан получил «Пальмовую ветвь» за знакомство гостей с арктической кухней - Вечерний…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Вечерний Мурманск.",
       "emoji": "🍜",
-      "sourceName": "Newsroom24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CUDA4cjhEVVJZZElFZE9yV1N4Szh0Z2ZLY1Y0WVZjcWNhTFZlZnN0SWlYUEJlcmVoM2tjYXpNR1gtcWlHVGRXUEpoQWZkRWROU29WLVFVR0VNRE5TLVBlUHJYXzNEOWt5MjMzS1FzanZ6a1E?oc=5",
+      "sourceName": "Вечерний Мурманск",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdV9sUGdYTDg2S1A5TnRaUUZJWDJucWp6cFBjV1JKOExEZWx2ZmtpYXV0OGx0UjUzTzh1eXdPYkpscldwYkJydkdMLXl2czN0YU45REF4WU1lbHZkaTl5Tjk5TEcwaC1SakNoLS1oX0pTcE1Da29RR1B5WWxoUjVyeVkyNnIwSm56SEdlRVFQVDI4QXhrUGxyTkhvOV9sUnVVdV91Tmx1SFVZWkgtMkh6UHhrRXdaS05neW00ZFZNb2xNdw?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-03T09:26:13Z",
-      "likes": 59
+      "publishedAt": "2026-12-03T13:47:00Z",
+      "likes": 14
     },
     {
-      "id": "p_food_news_3655627981",
-      "title": "Надежда Бабкина назвала блюда, которые готовит на новогодний стол - Newsroom24",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Newsroom24.",
+      "id": "p_food_news_228260524",
+      "title": "В брянской библиотеке №17 открылась выставка-калейдоскоп «Национальная кухня народов России - Знамя…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Знамя труда.",
       "emoji": "🍜",
-      "sourceName": "Newsroom24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XQ1d2ZVctWUdKeTRhbWJwaGlQNW1uUDJVOGpoZDlFQzRWdUFBVVkzSV93cjMtMExDM1RQSzhldVVLMS1DLTY0Z1QwY1FTaXhlaFlNeU44ZC10dDhtRndlSkNrZEkzSTZTanVRS3ZR?oc=5",
+      "sourceName": "Знамя труда",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNEhUemtPLTJndDg1T3Q0M0ZoSXlTRjVzU2pmMzFOMVYzc3l1WU8wYWM3QUh1SEJ6ZVhqbzg0RVU0N2hhN2ltY0NUTWx2TXd1U1BkcWFPODhmdmdybUN5dnNzVXhlZU5uNWNSb25iT1J6SFNhTVhUUnB3NWlyUFNlMUE0azJEYzl4eDNnQmRQOEhTdDgwTHpSNUFldHFsbldOaVNCVHhUU1pkLVhHcC10ekpFX3c0V1NGWXhXR3lfd1NTOFJiWWo3SUlHQW8xTnI3ZjB1Rw?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-03T09:23:06Z",
-      "likes": 70
+      "publishedAt": "2026-12-03T12:47:13Z",
+      "likes": 85
     },
     {
-      "id": "p_food_news_3601004777",
-      "title": "Аналитики выяснили, какие новогодние блюда россияне сочли самыми трудоемкими - 46 ТВ",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: 46 ТВ.",
+      "id": "p_food_news_2339289074",
+      "title": "22 декабря в Пушкинском открывается выставка о гастрономических традициях «Искусство про еду» - Мос…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Москвич Mag.",
       "emoji": "🍜",
-      "sourceName": "46 ТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONFdOVVdKc19oODd4ajd5N3JfVnY0UzQxSVdNcVpEOVJvMnc2eWdUMkg3aExXVUtITkwyeFg0MnZjMjhXM05XaFFUc29VNkZJZERRU2E2N3JSNTQ1b0syTDQ5WjY2UnF1OXFKVEhDRDNJVDRGOUpLMEJRN2ZBQU8xWEVCMHdZLUR6R3NzQ2pNbDdiNEhvRWxkTHpOeVRkSWw1alFpUk96TGV0bWhTb2x6WERHOU9xbFVyY3dFMU43NlVXT1NtenVQdjln?oc=5",
+      "sourceName": "Москвич Mag",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV3NPNkNVcjdZM2YycFN3dHRiT0s4bVYyZS1BQmlxTFZhaTgxZm1OMDhrREpuR1NSQ3F2eVVFbUFqQUtQT3ZDVVhZTDg2VVdJcGdQbjhFSVZNdkhWX3J1NmNUU0JfUDJVZWh1X25TSnF6ZE1GdGptS1lNcGVtX3R0NlNaSUh4Uzc4T3NOS2ZWQ0MwOHhlNDk3c0dJanhYbV8wNEZDRU5TcmtiQ1hOdnAyUUlNbVNDQjVNUWMtdnkzamJYY2dHYkE?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-03T09:05:10Z",
-      "likes": 79
+      "publishedAt": "2026-12-03T12:45:00Z",
+      "likes": 76
     },
     {
-      "id": "p_food_news_552288778",
-      "title": "Новогодний стол 2027: как подготовиться и что приготовить - http://progorodchelny.ru/",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: http://progorodchelny.ru/.",
+      "id": "p_food_news_634653182",
+      "title": "Брянцам предложили познакомиться с кухнями народов России через книги - Брянская Губерния",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Брянская Губерния.",
       "emoji": "🍜",
-      "sourceName": "http://progorodchelny.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMUl5ZlVvSktuTW51TDlVWXUxU2h6YURDb19EVWpBUzQ2dm83Si11TDBmdGF1WF8tR3cya3hDOE00ZmJHTW1oOFEwdXNweU43dVI1bEFOM19YV25aVEhjRU9LT1F1T20xa0NQRDFXd29lUTNKVlRockZVeHFIc2lnYlR1VlJZYXotdFYxSEp5akpMYlNaN1dhSm02NA?oc=5",
+      "sourceName": "Брянская Губерния",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWd21XbzJUNWxZWUc4cnBuLUd1a2M1VmJXVlRHcGJtcHBjTXRuVHRXcnVFMWlTNURZcVY0RDVORWtqQldRT2RTNzh4TQ?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-03T08:58:00Z",
-      "likes": 38
+      "publishedAt": "2026-12-03T12:29:37Z",
+      "likes": 43
     },
     {
-      "id": "p_food_news_2494695386",
-      "title": "Фестиваль «Гастрономический букет» в Могилеве. Узнали, как в ресто-баре «Colette» «классику» подают…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Magilev.by.",
+      "id": "p_food_news_836900282",
+      "title": "В Брянске открылась выставка-калейдоскоп «Национальная кухня народов России» - \"Верный путь\"",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: \"Верный путь\".",
       "emoji": "🍜",
-      "sourceName": "Magilev.by",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaDJwY2lkNTVtLTFWVFBoVVdkMVRlSmJSa0VSWnFXNHV5ZDUzWUk3WTRoNmRYZmZrZ1JBZzJ1Mk1RWFFNSjY1OGhhQmJaejFtSldVZEtwYVIzdFcxZGswcVZxMTkxSGhxSGJmeUxJTTVraFRabDV6UG1zN1pOZ2lhSGhUS3lmVzZwLU1MMnVPNDhrWE1YZ29VM1NhWXVhaXVTZFFsczg5STh0dUo1ZXVMVjFFaGxJeTYyMXozbHUxRDlvaVBibVJCTFhfOFBoLUFtR3JEc0wtMnkxQTlT?oc=5",
+      "sourceName": "\"Верный путь\"",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSGFQdHBJaGhnUDg3eDJJQVg1UnJJdC01azlQWnNSWjNMVnNOMDgwdTU0QXdGREpsREUxZFVwS1ZtaHhzYXZtUF83ZFVERExPTDFrVWNJZlZKS0tLdTVPUDlnRFlKZ1JRQTJNY25ZX19Bakg5emtOVmpCTHZCZGd4VlFaTXk4VC1pMUQwUFZodDVUUHhTMjFqU0VPamNlUEFFTms4bVlib19TX1l1ekZZZG1Tb181TXFiaVJKaQ?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-03T07:40:00Z",
-      "likes": 45
+      "publishedAt": "2026-12-03T10:58:16Z",
+      "likes": 36
     }
   ]
 }

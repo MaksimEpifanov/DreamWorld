@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-03T10:12:47.094839Z",
+  "updatedAt": "2026-12-03T15:01:14.228891Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_922916781",
-      "title": "Хоккеист «Эдмонтона» Подколзин: «Кейну я сказал: если приедешь в Россию играть в хоккей, будешь зве…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
+      "id": "p_sports_news_2024296715",
+      "title": "статьи: Меркури забивает свой первый гол в НХЛ, «Тампа-Бэй Лайтнинг» обыгрывает «Монреаль Канадиенс…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: NHL.RU.",
       "emoji": "⚽",
-      "sourceName": "Матч ТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWHVXMGhKR1FvRVlnbzc3VGpyQnlyWlk3a2xKOFo3RWt3MF9naGJEZGs2VU5haUpsWjBLYjlueVdscDF5YkJHRm1aV1dpemlMVWxaSmI1T2E5ODVQNlA2cTV2X0RYRF9pY3IyemlOZXFQWVdQeFZ1QnF0SFAzMkMxeHFwTDNuRWxROFV0b245di1HUWs4a241M2dlNS04R0Y5eS02S04yQTNJMHpCdkdNb3ZHQlIzQXkzTGV5UTdITU43eHFvNUpQMnIwX1pHQmVrNFJBeXZ4UVRvS0JSVHF2QjVEMA?oc=5",
+      "sourceName": "NHL.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1UEQ1UVlzMXhPcnMySVdRb2ZDTjM5aGdOb3A0bXhxaGFTb3pHdkhsM0tFdklPSkhHU3oxaTlsbWdjZHhUNzJaMW0tdWd6VDIt?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-03T09:51:30Z",
-      "likes": 53
+      "publishedAt": "2026-12-03T14:50:49Z",
+      "likes": 83
     },
     {
-      "id": "p_sports_news_4103522386",
-      "title": "Сергей Светлов высказался о принципиальности матча между «Металлургом» и СКА - www.championat.ru",
+      "id": "p_sports_news_364910520",
+      "title": "Подколзин: Кейну сказал: если приедешь в Россию играть в хоккей, будешь звездой - www.championat.ru",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: www.championat.ru.",
       "emoji": "⚽",
       "sourceName": "www.championat.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdWF6bXJpc2g4QkI0clg1UUt3OEd2UlIxbHJRM09JcTJidzNySU0tT1Y0QVhIeFVZVDNPeEduYjVVNFp3Y3FHUEROY3h1dTF1SndvbFEyQWhDUmZpak9la1B3NUlrdEdfUzlrM1VOWEVqYWIzanJhd0Z3TGQ2M19UUGRCREFKRmctSERzX1M5bEw0T2ctdFBPZFp1MUNKb2Q2blpTMFJZMktYVmdIMjdRV3JYUEtjeUJTalBPbmEybFZFdTZHOWc?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNWVhbEdMeDQ0cWZSV1NkSW9xM3JBbW50M01Bd0VJV2lfcDRhMnJsbWFXX3FJR3JNTG5zVVNwcHVqdTdfQ2hWUVR2bVFFYzBPS2JxczlrZV93VU9tVFplb1hzVHNKdnIxamtCSlRxSEs5bzRBanp1NHNGREtXb0w5eHB4MURZYUFRMUhBNHY3OGlwV1JzcFpSWFhranNQR1J4YjBrWHNILTRveWNPdTNzdXM1OHNVQVduMk16bTJTUkNEYnQxWkE?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-03T09:45:04Z",
-      "likes": 37
+      "publishedAt": "2026-12-03T14:49:04Z",
+      "likes": 59
     },
     {
-      "id": "p_sports_news_744133121",
-      "title": "КХЛ представила команду звезд по итогам ноября - Sportbox",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sportbox.",
+      "id": "p_sports_news_1776671136",
+      "title": "новости: Подъем и выбытие игроков из основных составов НХЛ за 2 декабря 2026 - NHL.RU",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: NHL.RU.",
       "emoji": "⚽",
-      "sourceName": "Sportbox",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUnJDd3VxbXR4Uy1rZnhnREtxQVVvSmNxVzAza0RvOExzaWlOSVpFZEp4cHVVdXRsTDhOQ0U5NlJhTjRrMXBHQXpYeXRoc0VYaGJUOWJrLU0zdEdsYUJyYThXbkl5ODN1bWRHb3kxNlJiTGNld3ZnYWVXcVBXWGlVSzFXMUFFM3J2aktxTDBZcDAzVm0wU2NWWWdTM2ZFc0pvdC1MbzRPVExXMTZqSEhvb3ZDaVk?oc=5",
+      "sourceName": "NHL.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9STHVjT1E2OExkYTlycHhNVG1FUWhMdUFqMXdRN241T2d3T2laX2hHUXFWZm0yNXB5Z2lWMTVkVGZOaVVHZGU2RFhfSmM?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-03T09:07:03Z",
-      "likes": 70
+      "publishedAt": "2026-12-03T14:48:45Z",
+      "likes": 79
     },
     {
-      "id": "p_sports_news_2367647351",
-      "title": "Расписание матчей НХЛ в ночь на 4 декабря 2026 года - www.championat.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: www.championat.ru.",
+      "id": "p_sports_news_1560965330",
+      "title": "Овечкин высказался о сокращении своего игрового времени в \"Вашингтоне\" - Sport.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport.ru.",
       "emoji": "⚽",
-      "sourceName": "www.championat.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNODBSUmhSTHNyX2l1WGZGaUxsUFBMUHE0d2huYnA2TjIwMk9kSGRBMFBsNnZEWFV0QmlPQWpLbFIxQkgyOUJ6UVhEcUd2aWJ0MmtYaktITlhlM1ZtdGk2aFQ5Z2M5R2ROenRUUG9yNXBlTldhcjJ5TTNaOUtiZ0FWWmxPLUNzLUQ4YkRZMVkyRG9GSUVfWHVnc045cENkR1hzOXotMUJaYw?oc=5",
+      "sourceName": "Sport.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ2JYd3RGa0Y0MU9kNjhaa01QU3dmalpaNm02REZCTFNnc2JIU3NmdmxhQkJodmEzbERaN2lGalZwZ2xjMW5ZYkpwck5pZDVjbjZXdHY2RlpDZjZWQ3ItTFU5NXZGV0drNlRUNklNY3RIb2hsRXBaRkJnMjJLd1VMU3hCamJzNlRLMHVTXzd6YTFicWVFN2EzZ0ljLUNBU19RcGJNdENqU1NmcWYxblNjM0FpQS1vYlE?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-03T09:00:04Z",
-      "likes": 85
+      "publishedAt": "2026-12-03T13:56:07Z",
+      "likes": 47
     },
     {
-      "id": "p_sports_news_3039748096",
-      "title": "Отметили Малкина второй звездой в НХЛ - StavkiPrognozy.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
+      "id": "p_sports_news_4111868495",
+      "title": "Александр Овечкин прокомментировал сокращение игрового времени в \"Вашингтоне\" - Sportarena.kz",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sportarena.kz.",
       "emoji": "⚽",
-      "sourceName": "StavkiPrognozy.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdWNZUkV4MW9Iam9RQk90b3ctZkJtY3pCa0JDc3FobTVaOVpaUTEwUC1hRlNwNnVqS3VPMndyNGFQOVliM1ppN19DRWtlQWpJQXZPcnRCQzRZdTVpNDFOaloyM3FhQWJPMUt1Wm5xUnJMNGhzZnNjQTI5RmpXLVlIQk5WR2pGZw?oc=5",
+      "sourceName": "Sportarena.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd3Fla1Bvdjh5OWVnb3E3WlBvekV5QVVLRF9kSjdKbWZMZ3QzUTdvbVV6SUdfNVQzOUxmT3lfbVNCQ2xvOEd6dUNrVjRqR0JCdlVMSHVZaEk5c1c4MXRicUp0YXpydjB5NTRtYldJVEF1WVhEeWVmeVN5QUY2bnRxNjJsRTNUYTQxUHpWWkN5Vmw4Um9KYUZLcGc5UU5CRlM0X3lvbk84NzBualEtazZPWG4xRVFjNnlPYUI3N0xyZ9IBxAFBVV95cUxONkx6WFJOQy1ZMDY3M1Jfc0xEZ3AwZUpidlNvTEYzT1FWN0pDaTlMWVFlRzZSQ09ubUxfR01FYllqRjlzTzlKbXc0OE12c3NTX3hxZnk2MURmUlkyN0pNMWctOGRxWFdNeWxjSW5FSVlSWm93emU2cW94ZFZBbTVUY0JwcFVNTDhZbGVzZWZucUxqT0JyRWNIU1NaOXVydEpfUjVrSXdlUjFiRTFlbUMtamhhQlJMMUxwd1JpZ0RuWGpjNGsx?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-03T08:56:00Z",
-      "likes": 41
+      "publishedAt": "2026-12-03T13:37:08Z",
+      "likes": 52
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-03T10:12:47.094839Z",
+  "updatedAt": "2026-12-03T15:01:14.228891Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_art_news_2447041275",
-      "title": "Память времени - ФОТОРЕПОРТАЖ с выставки классических автомобилей - AZƏRTAC – Azərbaycan Dövlət İnf…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: AZƏRTAC – Azərbaycan Dövlət İnformasiya Agentliyi.",
+      "id": "p_art_news_2781183699",
+      "title": "Во 2-й Гавриловской школе работает выставка рисунков выпускницы - Сельские новости 68",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Сельские новости 68.",
       "emoji": "🎨",
-      "sourceName": "AZƏRTAC – Azərbaycan Dövlət İnformasiya Agentliyi",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYXc0MW8wY2pFNVpKcFVycmRwUWZGMjFqbXBMYmVUVnl1aXl1Zms2MTdLZnM3OGVjSjFaZGtCMXYtSUU1eldwQzdDTE83cXF2WUlmOFlOX2FORFJyVFdBNF93UHZLWkZ4SEFDUVBUSVJIMTFla01zRi02U1Y5bkhrREFmS25lZ2lhLVBwcjduX2VFT3ZSbFBjYUVwSHRZbWFvSE5adEtR?oc=5",
+      "sourceName": "Сельские новости 68",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUjlhdk1WZ0Jza2dtd0RlR3dQekR1ckdWSW5KcW1BcnFDQzAzUlY1TmM0T29EYkt6dHFfY1NZRmVuNXdvUVlJYzdLZV9KcU03Zy1YamhlYjNZYmlhb2ZkRTRpdWRZRjJUU2R1d0J0eDhiYmo1eFc4V2s2RzdxNUhUUVJxVGJndzZ5STZ3UGh5M0F2dHBZd0Rfb09mcGZyLXJsQm5McU1YRXlxMWVZeHJuTGsycTNmbWQ2SEljOVdFNktkZ0FhOFZwcHBFU0Y?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-03T09:40:00Z",
-      "likes": 81
+      "publishedAt": "2026-12-03T14:59:00Z",
+      "likes": 87
     },
     {
-      "id": "p_art_news_3822276837",
-      "title": "Как связаны боги и деньги? Рассказывает выставка старинных монет - The Art Newspaper Russia",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: The Art Newspaper Russia.",
+      "id": "p_art_news_2011643273",
+      "title": "«Выставки «Леопардесса: хищные звери в искусстве и моде», «Я на рынок!» и «Музей района Измайлово»,…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: mos.ru.",
       "emoji": "🎨",
-      "sourceName": "The Art Newspaper Russia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DY2dIdlZlWVpUeWtrR2FPbEt6dU10a1BPTDRNVk5tTDViUkJieFZXVE1lNUc3bFhsZVpXTV90QWRwWTluektjYl85OEdmRm1MZUd5QjdTTW5BYW1kb0lLVQ?oc=5",
+      "sourceName": "mos.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5OWWNZMFlNbHZYVjI1RE1lcGoxWGZGTk82aVlZUDBKZml2V0w5VjRPRUVPTWdYdHdBcHZrNDhzZ1J4cno1SHlSejdpS2RwUQ?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-03T09:30:00Z",
-      "likes": 44
+      "publishedAt": "2026-12-03T14:51:28Z",
+      "likes": 57
     },
     {
-      "id": "p_art_news_1959758211",
-      "title": "День рождения Кузбасского Деда Мороза отпразднуют в музее-заповеднике «Томская Писаница» 5 декабря…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: gazeta@a42.",
+      "id": "p_art_news_1272816968",
+      "title": "В Шанхае начали выдавать стартовые пакеты на марафон: рядом открылась выставка с 300 компаниями - i…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: irbis.spb.ru.",
       "emoji": "🎨",
-      "sourceName": "gazeta@a42",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd1F6dEhPbzlXMl9yTEl3dEZGUXVuX1BaVzNBS3kyLWJ6aGUzcDhNdm5HWHlyVWY2Y3pOVS1nWEprWjZqR2VXdlN3Vld1YnEzV2MtaWpVSHhsbUFfWGtVeHdSZVJ3UUFNTFdLS3JqdXptYUxtOEtzd0pCS3VQMEwtVFhNUGRtQjB4U0JISGFMdnV3RW5iR0pnMXY2T002WHFsbnpNNVRlY2c3NUIxSXZB0gG0AUFVX3lxTE9EaTJsOG9HRW4xTUM2M1pENDhSSUMtbmJIcUNqbUhuZWtuN2hlTGVHT085THk3eWhhVGZMZHl1cnVYRUc5cTVZSzR6bFBMMm1EVjRpM3ZnTlZTS3VBcmNhSHRueVM4TzBKZzJHT1pCX3M5LTNabFNyT3dTa0RTN0RhRVhfWGhUSVBJUExzeFItNWxLN1ZwNWV2RVRtbzlXakR6Qk9MZ1VJTzJubl8tajhkcW42Wg?oc=5",
+      "sourceName": "irbis.spb.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSkVCOTFJSzZLZW5xUTRnMGRzeTVEaW84N2FVUDZiSmtBSklobmJiZWxGc3JnaWxrdFRPeVpHcWNHb1JwRUxkM0Yza3pNcXR3OFcyUFFvcDJLcnBpaWFrclBMUGVrcXhxeTNlUTVOYjFwWTQ1dm9pcDh5ckU4bW0yN1BfdEhMNENjdjJoOUhqY0VKWFM3WmZZSTBFeU9zLUpGaHVkemxRcnhzYzlVbjgxajYtWWRMbGk0WExLeDFEVmotU3ZfU0JaQkpvclZ4ckVG?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-03T08:46:33Z",
-      "likes": 34
+      "publishedAt": "2026-12-03T14:23:19Z",
+      "likes": 56
     },
     {
-      "id": "p_art_news_3119864126",
-      "title": "Национальная экспозиция Беларуси представлена на выставке VIETNAM EXPO - Новости Беларуси | БелТА",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Новости Беларуси | БелТА.",
+      "id": "p_art_news_3789688291",
+      "title": "ГМИК им. К.Э. Циолковского приглашает на выставку «Образ Вселенной» - Музей космонавтики в Калуге",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Музей космонавтики в Калуге.",
       "emoji": "🎨",
-      "sourceName": "Новости Беларуси | БелТА",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVUZKVWJweTFvMzVlY3VIZFA3aklwdkZtZFNaX3NORWVFMFNrQlhIV3A2Xy1uUzVDLVBkQWFDOFhVTnpKTjVmU0x6dVAxVm9SZ05DWmJwaUF5TWhRTjBjMERRVnNpSzNFLURoc3U1SEdTdndFdVNOVUVraVBSQm9qaVI4dl9qRnVrZnRBTDd2MDFGYlZ5aFA4OXJULTRVVzQ4R09zVFgwZDdweVpZcGIxMkZKX3MxWjhqdWc?oc=5",
+      "sourceName": "Музей космонавтики в Калуге",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSThGRWFzSGdia0JBZnd6R3hVTjJfM3RJUmVRMW1WdlRQbkJmQTNFT0tLVnlzU3JTaFNWYWhSQWZWNWFCMWhrV2dicVRuOE16dmZxUUsyd2IyVkc2UmtCZ1BmbDAwRnltZXVEcHlsU2lfLVRDaDY4YVdNNkJTd0xOWlBmaFVIaXdaMHdoOGVCVkd1SVJ3ZGJEWnJ3?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-03T08:00:33Z",
-      "likes": 36
+      "publishedAt": "2026-12-03T14:14:18Z",
+      "likes": 87
     },
     {
-      "id": "p_art_news_2720929339",
-      "title": "Дмитрий Артюхов поздравил сотрудников Музея Шемановского с юбилеем - Правительство янао официальный…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Правительство янао официальный сайт.",
+      "id": "p_art_news_4201000690",
+      "title": "В Альметьевске открылась выставка «Райский сад»: слово становится образом - Новости России на сегод…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Новости России на сегодняшний день | Хорошие новости актуальные события на Wellnews.ru.",
       "emoji": "🎨",
-      "sourceName": "Правительство янао официальный сайт",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV2xrWHc3Q012WFNTZ2RHU1F6amxHRXlxX0NGSV9WSHp0YmdUMDhQenVPY1Vzd1R1aFBNbS1MM0VsWXJmdDRuRUlodFdsTm44V2lRS2Nidl81QzFSQ29iTUJ4QWprMTA4eWFrWlFUS3JHT01IQ2FyWVVWdk1rby10MlVGOVdRblZDbXIzVHB1dWZZblpRdkZjREE1c1AxNlJtaHJ5X3BJR0JLQzI1Y0pn?oc=5",
+      "sourceName": "Новости России на сегодняшний день | Хорошие новости актуал…",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcW85MHVMNkMtRUhfLXF4bV85VWY0SFR2TFBsTEh4b05UU0Z2NjZRcmhfUE41YzZlV05tSjdzMjFjV3lmOHdzbDdFMlBwbUFKZkdla2I3ZURCZnl2QUQ1clREWXk2QzBUX0FCSVJWNDVVclBVaWtKOE5scnZIOTVReWdVQkNlRWFUUGlIWkFadnMybXlqR2dyak4yclo5b2N5M2xrSnlHdG5xeFXSAasBQVVfeXFMTXFvOTB1TDZDLUVIXy1xeG1fOVVmNEhUdkxQbExIeG9OVFNGdjY2UXJoX1BONWM2ZVdObUo3czIxY1d5Zjh3c2w3RTJQcG1BSmZHZWtiN2VEQmZ5dkFENXJURFl5NkMwVF9BQklSVjQ1VXJQVWlrSjhObHJ2SDk1UXlnVUJDZUVhVFBpSFpBWnZzMm15akdncmpOMnJaOW9jeTNsa0p5R3RucXhV?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-03T07:40:56Z",
-      "likes": 91
+      "publishedAt": "2026-12-03T13:46:58Z",
+      "likes": 85
     }
   ]
 }

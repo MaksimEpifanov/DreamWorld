@@ -1,9 +1,42 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-03T10:12:47.094839Z",
+  "updatedAt": "2026-12-03T15:01:14.228891Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_music_news_203326064",
+      "title": "«Группа Ё» забралась «Выше верхнего» в новом альбоме — НАШЕ Радио - НАШЕ Радио",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: НАШЕ Радио.",
+      "emoji": "🎵",
+      "sourceName": "НАШЕ Радио",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcW9fdVhGU0p6RlhzOU0zZ1BXeTM3UzFCQmZ5dFFWcFJaTVo5ODRzZnRueU5OdW9ONmVqR1Rwa05hTGRkWnBYZzVmQnhfcTlCYk83U0hyRWFxcV9qTm4wSXZqc0RNa0tGZndYTEFBa1QtdGJqRWdGVzhTMEU2UlZYMElILWrSAYQBQVVfeXFMTnFvX3VYRlNKekZYczlNM2dQV3kzN1MxQkJmeXRRVnBSWk1aOTg0c2Z0bnlOTnVvTjZlakdUcGtOYUxkZFpwWGc1ZkJ4X3E5QmJPN1NIckVhcXFfak5uMEl2anNETWtLRmZ3WExBQWtULXRiakVnRlc4UzBFNlJWWDBJSC1q?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-03T11:43:44Z",
+      "likes": 35
+    },
+    {
+      "id": "p_music_news_1238513115",
+      "title": "Bad Bunny в пятый раз стал самым популярным артистом Spotify, его альбом — лучшим за год - ЕвроСМИ",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: ЕвроСМИ.",
+      "emoji": "🎵",
+      "sourceName": "ЕвроСМИ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR19FNWlqTGdKN0hDamNoWExhWWxpeTgyd2owQ1BURmh6ZVNKZlZ5c2g5azdDU0dqN0FJSjZ5Znp0TkZqOU5xU2x4NVYtcWRyVE9DM0o0blBWbElCRDVrUG1GN1N0OHFOVjJybWc2TTFiR0M4SHFlNVlfcUdkUUNhZmQ1T3NYTWpHaEZpV3l5anJYbXVIa1FybkNuT29tbGpyRWVwRkF3SHA4RGlSVXRHYWVKbXNiaGxJQWVabQ?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-03T10:00:00Z",
+      "likes": 80
+    },
+    {
+      "id": "p_music_news_2793323732",
+      "title": "Группа «Лестничный марш» выпустила дебютный альбом - vatnikstan",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: vatnikstan.",
+      "emoji": "🎵",
+      "sourceName": "vatnikstan",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tSVIxYXRvYk1VZ3ppUklIMHhfYXJmRjJKcmhFSkZrTDdKbTl2UEtUQ24tSlliazhJNEdTYmFGTHQ5UlYzZEpOUE9wWVBNdXNYTzIzM0xjRno2V25SYU9kM1BR?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-03T09:45:02Z",
+      "likes": 40
+    },
     {
       "id": "p_music_news_550930236",
       "title": "Нгуен Тху Ханг возвращается на музыкальную сцену в 2026 году, выпустив клип на песню «Vietnamese Ch…",
@@ -25,39 +58,6 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-03T07:02:43Z",
       "likes": 27
-    },
-    {
-      "id": "p_music_news_3989154994",
-      "title": "Rockstar могла потратить до $16 млн на лицензирование музыки для GTA 6 - PlayGround.ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: PlayGround.ru.",
-      "emoji": "🎵",
-      "sourceName": "PlayGround.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVjVuSkFfRjBhSzV1TnJDWGY1bVdVLWcwMGRUWV9tVm1hdklqaHVlT0J0SkVMNWpSMHZlTXNCS3N6SDNxdzhsNTZ6SmhScGhsX09XUlNiYkRTUEFqM1lpVVFRVEpLY1AxSDlLcjZ6YWVnTG5LMHBoYkRxcmJQbzBBSXpFQm5CdEZfSmV0NjJSUnVoLXBvT203R2JlZFMzMlpIaV81LUFtZzZpOFdhRkhmck02RGNwYVg2UFhz?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-02T21:48:41Z",
-      "likes": 50
-    },
-    {
-      "id": "p_music_news_679145045",
-      "title": "От Тейлор Свифт до новых сенсаций: артистки, покорившие музыкальный мир в 2026 году - 24 Канал",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: 24 Канал.",
-      "emoji": "🎵",
-      "sourceName": "24 Канал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeHJ6OGE3RXRxNXpFSUhSQTJjT19sZ3VacjNZU1lVbExDS2dwYVRGY04tLXdnZmhmcURQdENVb2x4NjhkSFlvd3daZWl0YUxiWkhlcmQxclZuN1pfTFRneHR2VmFxeEhEVmNXdzFlYWc0Z1lORjhPRlVYQnpwejFDcnNScXAyeWtSS0hsT0d5UmxBOU4zSzA4STNyYkV3THpPb2JtekM1N2VYc1pSYTZiVV9Dc2xoNllYUU1oRtIBwgFBVV95cUxOWHRRdG5YaWQyQk92UzBINHFMajVGVlMxQ2M3SDJHZ1RreUZRZ25aWW5BVzZtZGxRYVhZLV85WUk2alh2RG04SzZCNGxyQk1rQUVITHdKeFFreUpNTGR3ZUFrZGVESmNqMzNTSWY5TmtBcXlZTmlVOXFWSjNlTlEzRXZiWlQtOU9MUncwdUl0OXRYT3FUVTVKeUFHQmw5LUhiT2VvUGdyc2hXMHl5bnFoUFplSkw1b1cxajRtZVRrVmN6Zw?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-02T20:00:00Z",
-      "likes": 27
-    },
-    {
-      "id": "p_music_news_2827830814",
-      "title": "Группа «ДДТ» запустила краудфандинг на выпуск трёх альбомов - prospect.com.ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: prospect.com.ru.",
-      "emoji": "🎵",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQmlGdXBZU0l2dEJKSkhwMGc5XzE0X0ZaUm5HQ1VCamszaGhTa3JERExkSndwZzRieWVaVVVsZ041bkpoTElLY29VSGplZERMczRqcFBIcGtrMFRJbk9jSEo3RkQ2cVJMV01oVVYybjR1Q0tESGVWT05DZEhEVGFyaVNDYV8ybVJIRDRnUnhQR0J5Uk0yUE1fRlp1MzhTRkE?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-02T18:00:40Z",
-      "likes": 37
     }
   ]
 }

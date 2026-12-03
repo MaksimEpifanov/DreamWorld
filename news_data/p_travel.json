@@ -1,9 +1,53 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-03T10:12:47.094839Z",
+  "updatedAt": "2026-12-03T15:01:14.228891Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_travel_news_1063776361",
+      "title": "Куда сбежать от декабрьских холодов: 5 мест для отдыха в Абхазии | ОТВ - Новости - obltv.ru",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: obltv.ru.",
+      "emoji": "✈️",
+      "sourceName": "obltv.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdXVDbEd2aHhLSTYxMnZXMF9mekhhT1dsZmVhQlplcFhVZU1RQ2pDYndienI1UTNaRFJjVVZ2UWlpdVMxclJmdjk5UkFVZmptZDduV2d0OGVPRGJYWFVEX1JxTXJsbmg1Z2RFaGJKXzk1VWhBdDFEY1BldWxkOXNyLVFfV09XbG5SdjNtYnhaNHAwNEpIcVE?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-03T13:42:17Z",
+      "likes": 38
+    },
+    {
+      "id": "p_travel_news_2929291442",
+      "title": "«Туристы пытаются на всем сэкономить»: где россияне проведут Новый год? - БИЗНЕС Online — Новости К…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: БИЗНЕС Online — Новости Казани.",
+      "emoji": "✈️",
+      "sourceName": "БИЗНЕС Online — Новости Казани",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IQTdCS3d2VmtNLV84T1lfWXR0TThHeGY3aGNYME93ZDNIQkFxT1VxYnE5ejVYUVhtWVNFQ0xrc0lGaFB4R1F3elVPenYwUnFSN2RZ0gFTQVVfeXFMT0hBN0JLd3ZWa00tXzhPWV9ZdHRNOEd4ZjdoY1gwT3dkM0hCQXFPVXFicTl6NVhRWG1ZU0VDTGtzSUZoUHhHUXd6VU96djBScVI3ZFk?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-03T13:26:38Z",
+      "likes": 25
+    },
+    {
+      "id": "p_travel_news_1226020614",
+      "title": "Не ждать, когда сделают за нас: в Брянске прошёл семинар, где туристический бизнес сам предложил се…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Интернет-газета «Брянские новости.",
+      "emoji": "✈️",
+      "sourceName": "Интернет-газета «Брянские новости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNT0lLR0t4UFNHWGRnNURFMmxLRDRLTndTVjFxVXJuYnVYMy16SUFMcDM3dXZQZXc4SXB0YVAxNjFKQnk1bXk2ejRJRnlYZndneWQyWnl4S0ZGV2JTQVdBRnE3UU12ZjJSa3E5aXhBUzN4Q3BDeWx0Z2hKSklySUMydjh1dEFzckJxQlV6VGNGX1p0RWxVY1NuSU43eWlDNzRMQnFtNzJHaGUyaDE3akhhX0dvRmRXbzBTYzMzYThFQkZuUkZCZkdvVVZjUGk0YkxPb0k2dGMyMVFpY1BDNzVCRDRxSDRvRDdUM3QxWVdzNl8?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-03T13:17:00Z",
+      "likes": 82
+    },
+    {
+      "id": "p_travel_news_3148851165",
+      "title": "Банный бизнес становится частью туристической экономики - Welcome Times",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Welcome Times.",
+      "emoji": "✈️",
+      "sourceName": "Welcome Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUjF4Zzc2TTd5ckhadkpmNGtES2JOVDFhRWZEWmlZWmhpUW1BNE1sX2x5QUNLdDJPNXZNWGdRY0FkNm0ydkhjNjJiR1JpYTg0RHlXY3ZHdF9uQV9FMkF4dDZmVlV1dGU5RkhYNW0za2xzbjF3dTN1Y0RnWmh4OGRid01fN3Rhb2hyUXlxWTBmMUQ?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-03T10:37:29Z",
+      "likes": 50
+    },
     {
       "id": "p_travel_news_3537699906",
       "title": "Куда в России поехать на зимние каникулы: 11 городов для семейного отдыха - Счастливые родители",
@@ -14,50 +58,6 @@
       "tag": "Путешествия",
       "publishedAt": "2026-12-03T10:01:06Z",
       "likes": 33
-    },
-    {
-      "id": "p_travel_news_1039465771",
-      "title": "В 2027 году в рамках мастер-плана в Благовещенске начнется строительство газовых котельных - Порт А…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Порт Амур.",
-      "emoji": "✈️",
-      "sourceName": "Порт Амур",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVjZsNnJfbUNoWXNLZTY4ZFlNOEdJeDFiS1ZrZ0l0dUJPYmNlcU5meklmUG54R1U2OW5aaVFJSlhyWVVHOTROZEVSd0wyem5aVi1pT0tZTnhScWxMcU5yQXBtNENJeXhnSDA1SXVLMkYtYjBCNVNCdkREWVZxTV8tZm94bjZzMGNXOUw2VkhCeDZjLXVZS2JuMFM3aXVGUmlfMXFxQV8zVUdfY3V0WnRMd3ZiaDZtNG1MLWNfaENXYw?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-03T05:26:39Z",
-      "likes": 80
-    },
-    {
-      "id": "p_travel_news_1327146656",
-      "title": "\"Пока туристы их не захватили\": 5 мест Европы, которые стоит посетить до туристического бума - OBOZ…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: OBOZ.UA.",
-      "emoji": "✈️",
-      "sourceName": "OBOZ.UA",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZlhvWDBBcHFRbkp6c0NFdlV3LWZMZVBLT051MzlLN0JWU295eHlTanRxTldKZnJOYWdyWFhwS3k2NS1LS2lLSjgwQlJOaG83US1KVHlYRVRCbWRnNjJPMU5zRmRHVjB4cDdpeXFxZ0lrREJieVBoLWEtbDhJLW1xUHVaN2c0WE9SOU1CSHVpRXhObDgxN05ISXJyRkptdk9ubXM4ZmtqWlhOd1dSY1psZV9UdE5DMWpHWlU1R25XUWNuOUNFSjlNNTBKQ3VRRzFJNlExNWJ1ZzhTMmZSRkVZQmNEckFFS0NJZG1OLUR2X1JtUdIB9gFBVV95cUxPQy1pbEoyUlFEREMtSkU2eF9TWnJ1SENacUp1RHM5VWxJVXY0NlBHWGtNa2x6WG1UVUpDY1g2WFFza3NBYzVLMHZMeGpyYTVEcUZpc2l3SnZHTTlKSWVQalRwYUFBT3BSOWJwSjM2alFCcTE2UWE2M01jVTRkQUtLcUdJclVZQ0RsOG5JOUhEY3R4TUdHUVpyUFV2c0RhczJoSDVYRnVpVE9NRm1ZR1JuRWloaTl3SHo3M0dwZjl0Vmx1V1FRd1IwT3N6a1RITWRtM1VuYmJnUlNxU2JZaHdNV1J4Q0wwRGdtcFBhMmh0c3BQd01GZ1E?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-03T05:03:00Z",
-      "likes": 8
-    },
-    {
-      "id": "p_travel_news_2069844792",
-      "title": "Нужен ли детям загранпаспорт для поездки в Казахстан в 2026 году - Полис 812",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Полис 812.",
-      "emoji": "✈️",
-      "sourceName": "Полис 812",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcUxpYmRHX3BkVS1wOEk2R2Vqc0lrUDhQaUhPaHNxZk1xSUM1ZVpnOUhXUnZlUXVwWHVRMDNiQXdXYVROVmlGRDlKeWwxM05UcG0xaENMYnVYZThwa25fYXM2MjB5WXdUZFNxbHdqYTVTdVRkZFB1VjlaNXdHUnVwYTVwNTZNNDljWDc4cXQ2aTNodlg2VXhCcA?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-02T17:14:24Z",
-      "likes": 83
-    },
-    {
-      "id": "p_travel_news_1697945821",
-      "title": "Путин поручил создать национальный туристский маршрут \"Дальневосточная Победа\" - Интерфакс Россия",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Интерфакс Россия.",
-      "emoji": "✈️",
-      "sourceName": "Интерфакс Россия",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTEstSGs3ek9oVC1yY0otTFlDWDBJYUNFRGF2NDNWQUNXZ1Mxd1daa1NKbW1Ka05Kc0FOZF9VcUVndzd0T19JdFN0MjI0ZjE1cTUzTmYwSE5UQ2xlaWQ3eG92VnhSQTZ1TlYyTFg1MndMR0JRZHh2ZmJ2VzI3ODVFS2kwYnNZS2Zxb0ZxR0xreVlkVXJsbWxxem43QTVEQXpUMHlScEZTMHkzb25SbFlRa1dfZ3pSTVJSSlVpTF93?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-02T15:13:00Z",
-      "likes": 75
     }
   ]
 }

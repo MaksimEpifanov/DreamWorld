@@ -1,9 +1,53 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-03T10:12:47.094839Z",
+  "updatedAt": "2026-12-03T15:01:14.228891Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_reading_news_615534505",
+      "title": "За 10 дней после выхода книги \"Родина в моем сердце\" было заказано десять тысяч экземпляров. - Viet…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
+      "emoji": "📖",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYlJTMWdOM2NJa2tfTEEzTXpfMGRmVURLTnJRY1Zxako3aHJyWFJEQXE5NWtYQTFCME12SGVhRXJFNXdJMk5ndGpqWjFBdE9VNjFwN2tDd2NXWExFZXNKY2dQSW5wOE83VDlfd1otNUZPbjNHVnFfUkFycXNQMENkdjVwTUVWeG03UlpwSjQ2bVpyT182WVlETkdBc1BQR0E?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-03T11:44:14Z",
+      "likes": 59
+    },
+    {
+      "id": "p_reading_news_1961999063",
+      "title": "Изменения в правилах пользования «Литрес» с 1 января 2027 года - Санкт-Петербургская Государственна…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Санкт-Петербургская Государственная библиотека для слепых и слабовидящих.",
+      "emoji": "📖",
+      "sourceName": "Санкт-Петербургская Государственная библиотека для слепых и…",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkSkhMMEVmQ3pCTjNvbG56eGZHQ1NQOFU4amJUc2VsckVFVVZ2SFAtUG5Ockc1RllSNkRqOWhLR1lxMnVrSEFhWW9lQ2ZacktMckRQR3hPZ3RtNWNoZk80?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-03T10:18:23Z",
+      "likes": 18
+    },
+    {
+      "id": "p_reading_news_3785405708",
+      "title": "В Балхаше установили четыре уличные библиотеки - GURK.KZ",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: GURK.KZ.",
+      "emoji": "📖",
+      "sourceName": "GURK.KZ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TcnNGc0F2V1dxMnRSNkNtYUFIei1NUjk4SWh4SWQxU3FmOG15RjVrM0o4UjNXdmFUbGIzeXl2TU9RemFiazA5V2s5a1RRXzdiNWUwaXBrRzROQlhsSzd4UWZGYkV1SjNycTNOTENUM3pHRFV1WkRNYVZ1UWg?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-03T09:57:35Z",
+      "likes": 59
+    },
+    {
+      "id": "p_reading_news_1901053161",
+      "title": "В России появился свой День детской книги: зачем он нужен, объяснила доктор педагогических наук - У…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Учительская газета.",
+      "emoji": "📖",
+      "sourceName": "Учительская газета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdGFvTHBOQ1RBS2Zza0oyY2h2d3A4ekpKTU50Tm0xV2pPX1phTVBCck5OWEU4SWhTNFpQTkNvbU9jVGZLcWdmRXo4LVdOV0k4YWFzQTc3M3ozX2NjUUpnY0NMaXJ4Z0ZHWHdUVUZuWDNCenQzRDktRHE1VDhDamlDaEFwTFlWX0gtM2dtMlBqMFk4ejR5RVVZOWtSa0VSOUpVVGQ3SnJVMmhvZmxNa1RrSG53?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-03T09:26:40Z",
+      "likes": 16
+    },
     {
       "id": "p_reading_news_1063795203",
       "title": "Вышел в русском переводе свежий роман Кейт Аткинсон «За нас, благородных душой» — Литература - Куль…",
@@ -14,50 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-03T09:22:00Z",
       "likes": 89
-    },
-    {
-      "id": "p_reading_news_2451499157",
-      "title": "В 2027 году издательство «Наука» выпустит восьмитомную «Историю русской литературы» - spbdnevnik.ru",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: spbdnevnik.ru.",
-      "emoji": "📖",
-      "sourceName": "spbdnevnik.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPakZyRkU4Q2lUcnNsSkV2czVjOGJ0NnNlUDRrdERlQlNZQWhZeDNNVER2Qk5uQ01oSkUzWEtkUlZXVFVLdTJuZGJnWkY3OGJ6VXRxS0JFa0gyREN2T1FVZEpoZ0ktZV9LZmlkWV96M21WLXY0YjJISl9NYWxYSkwydVdncTkzVndTSzU0bWw4aXgzSE50SElrbG9oQjZzallYUzJobm83V1BHaUp3MVJyU1FtcGJpaWxW?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-03T09:12:26Z",
-      "likes": 9
-    },
-    {
-      "id": "p_reading_news_54994763",
-      "title": "Интересно взрослым и детям: в каких библиотеках Москвы можно читать, играть и мастерить с ребенком…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: mos.ru.",
-      "emoji": "📖",
-      "sourceName": "mos.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UYlJiRHlRemR6V2c5ZjZtQjNyM3N3RnpHeDlvWGpOREhDM2ZteXhjaGNCOTRpNHNFUHZEYmR6VXAzdXhSTWlrM3FOczRDeDlD?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-03T09:00:09Z",
-      "likes": 87
-    },
-    {
-      "id": "p_reading_news_2001766273",
-      "title": "В елгавских городских библиотеках объявлен \"месяц забывчивых читателей\" - Novaja.lv",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Novaja.lv.",
-      "emoji": "📖",
-      "sourceName": "Novaja.lv",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdldnTGV3NTJLNTl4d1ZVaUJuODZIeUFmOXBLNXhpWUVSYnJIZjZKLXhQWmlPZzZMbFFrcGV0UEpYbU9fUF9idU5Id1JOcGZkSm1qSHNFUnJ4NHZQUkY2VzM5SmxaR0c5Z29sSUxnRi1IZEpyamlPLVl0b1ppZFFNNUhpYklaX3VYT1Vad0xZclVaWF92aGJoOFdNUmUzWllmMHd5d2ttNzNaQ2VwMXBENXZRYm1iQQ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-03T07:44:49Z",
-      "likes": 58
-    },
-    {
-      "id": "p_reading_news_2255244458",
-      "title": "«История русской литературы» в восьми томах готовится к изданию в 2027 году - ФОНД РУССКИЙ МИР",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: ФОНД РУССКИЙ МИР.",
-      "emoji": "📖",
-      "sourceName": "ФОНД РУССКИЙ МИР",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzZDRlY0Fia3NLRHlMM09wdm1Rek5YendIUUFwME1tUWxpaTNVMEdOa3hweVJ2cGRnbUJKU2pqb1RoQ3Vid3hxOHhhdVM2OW8?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-03T06:30:42Z",
-      "likes": 26
     }
   ]
 }

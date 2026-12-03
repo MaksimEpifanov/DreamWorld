@@ -1,63 +1,63 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-12-03T10:12:47.094839Z",
+  "updatedAt": "2026-12-03T15:01:14.228891Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gaming_news_294475514",
-      "title": "Нет диска — нет проблем: спустя всего неделю GTA VI уже стала самой продаваемой игрой американской…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: 3DNews.",
+      "id": "p_gaming_news_3948565329",
+      "title": "State of Decay 3 получила нового издателя и дату выхода в Steam Early Access - GameGPU",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GameGPU.",
       "emoji": "🎮",
-      "sourceName": "3DNews",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5zc1A2OHhVMVVQWl84emFMaGw1QWY2amFLTjNkY2N2eHJBRjJiTkhWRml3ZkxHY0oySlAxeEJR0gHiAUFVX3lxTE5iNWZndEpNUUhFWlRVT3hOOWlLYjBuOG0zTTk2am9FUmlCbFhQS2hIRUhBUFVsVDZsRVFIV2JHVk9pQnpPcXFXNHF0eG04OExJT3lIVTdrOVEyaUoyUnh5ZXp2M1BYWnlYY3V3dk1NT082R0tuNEp5eFA0OXdlNmVlZjlxTkF1cDBXVTBYRVQ4OWRyeDZsMXl5MFl4T1JybjJWcVNYTUZxdTliU1VTRUNySHVkUWhvMlhaajNMcXg0SmNYR0U4U0stWlU4b0NfRVdLQ3VvdlZ2cThLTGY1THBfdHc?oc=5",
+      "sourceName": "GameGPU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX2ZUR0FBRlZqZDFhbUw4WVNRdm82TDk3dFE1d0Y0Q2MxNmhMVkVaQVd6MThIYXB3R0tkWDZWOGg3cWJoQkNpWkVJaXFRWGtKN29XNDBuU0xwSXlaRURzbHdwS25COE14YTRCUURHaTNrd3Rub2RIcHc3TXZXUXhCR3MzSWQ1RkVQVXZiVW9VRHBSZzZHcklzcExlM25oZ0Q0bHVjLWpLREo4dFlWbkE?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-03T09:31:00Z",
-      "likes": 50
+      "publishedAt": "2026-12-03T14:42:58Z",
+      "likes": 87
     },
     {
-      "id": "p_gaming_news_2494346764",
-      "title": "Нападающий петербургского «Зенита» Педро пропустит игру с «Балтикой» - Newsroom24",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Newsroom24.",
+      "id": "p_gaming_news_4291841762",
+      "title": "Ставрополье примет финальные игры лиги студенческого футбола России - Своё ТВ",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Своё ТВ.",
       "emoji": "🎮",
-      "sourceName": "Newsroom24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YZl80QWJQOHJZRmlNTGhPWnJRTXRjV1FyczFWblc3LVZ5aXJUa19WOHNvNnlacWJTRVhTd1ZUS3FMUV9veUZsbkdfSHp2aVZ3VHhial9XMW5sajRYSzROYTJPMWg?oc=5",
+      "sourceName": "Своё ТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM2RKTkt2Vk9hd0RDVmQyRHd3NzJETWlTZzRWV2Z1UUh2cFEyd3VOM0R4Qy1JQWFoQ1lkZUFnMEh4U2ZZMDlKa0xuUmJtd0U1SlZPd3JMT2VTdFotWlBCVDRvUDJPcmZXdWxUd0xpRjRrdWwxZWxUMjhnLTRRcFk1NW9jaHU4dWNKbG1nQ0dmanVBbmVOdlhR?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-03T09:28:47Z",
-      "likes": 60
-    },
-    {
-      "id": "p_gaming_news_3864935371",
-      "title": "С места событий — «Война Миров: Сибирь» на «Comic Con Игромир» - GoHa.Ru",
-      "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
-      "emoji": "🎮",
-      "sourceName": "GoHa.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdVdWbzk3Y2NXeGd6TjJOaHIzU0hLSGZ3eHAxVDRCa0xXeEpESnN6VzYtcF9QZk84OHF1WkNVaDZmejFKRkZJSVNURzczUFNkbkRZLU9EZjE1WEdNMHdBMkJsTHBQeFktX21NZDVrblRKSXZ2YzlNdlE5WVZBZi16bF9IMFVRSjl3?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-03T09:25:58Z",
-      "likes": 63
-    },
-    {
-      "id": "p_gaming_news_165664983",
-      "title": "Samsung превратит смартфоны Galaxy в штаб геймеров: игры прорвались в контакты и календарь - iXBT.c…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.com.",
-      "emoji": "🎮",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOd1dqYk5iVTNHMU02b3Y4TEJDVHZpR0pwa0pYZURJWXpISlpCclpyNGdPQmYtajBBZVdBemRDam53Vl9PRmFMcTNNb3g0bkxUNnY4NlQzQU1FNnc2UFBuRVMyX2J2SkZPZm1ILWR0NVV2OUhqUVJnanhQYVJhV2JKZHNDZFNvRGtERThrdl96N2hsSTNsbnk0N3M5Szh1MnB5bXpHQk15NGNlNE5qSDJQOEdVUlFNVlFZSzJ1cEFwSk5PUzhqVmM5aWx30gHKAUFVX3lxTE53V2piTmJVM0cxTTZvdjhMQkNUdmlHSnBrSlhlRElZekhKWkJyWnI0Z09CZi1qMEFlV0F6ZENqbndWX09GYUxxM01veDRuTFQ2djg2VDNBTUU2dzZQUG5FUzJfYnZKRk9mbUgtZHQ1VXY5SGpRUmdqeFBhUmFXYkpkc0NkU29Ea0RFOGt2X3o3aGxJM2xueTQ3czlLOHUycHltekdCTXk0Y2U0TmpIMlA4R1VSUU1WUVlLMnVwQXBKTk9TOGpWYzlpbHc?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-03T09:19:05Z",
+      "publishedAt": "2026-12-03T14:33:48Z",
       "likes": 6
     },
     {
-      "id": "p_gaming_news_1764013307",
-      "title": "Выручка Steam впервые упала в ноябре, и виновата в этом GTA 6 - Shazoo",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
+      "id": "p_gaming_news_3472682701",
+      "title": "Имя им — Легион: Take-Two добилась блокировки VIctory и около 7 900 репозиториев GTA 6 на GitHub -…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
       "emoji": "🎮",
-      "sourceName": "Shazoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU3JsUklxOXBDU0Y4bEtBUzhsNGZGNWNJclZHbWtPQjhjMVN2aW5zWGxTaFhTZUxVc1lIb29sdDZUdnVteWpfeDhIX2dTUW1xVlJtTjdXV21sR2tpMTRzZXFvX0I5VDBIdzFhWFFfV0FhY0xfUERxdEVBNDhSSUdSdWxfbmZDZ1l3MHJZOC0tejFoUFJDNVZqak9YTjdodw?oc=5",
+      "sourceName": "GoHa.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRnBHdmIxclJVc29iaTV4R0tjLUNpNTNQTGxIdlJ3SEszeW1zd2t0Z3M2bEwxVVdBZENhMWJaTHZCcU9XbFBpbmREM093OWdiN055Mkl6U1lqb0w2c0R0UG1nUGlPRmNjYlNyeTVQdk5sREtsWTZXOExTTUFqY3FhdWF1anppVlppWW1VXzAydmtnYjJnZkZJTUlqUF9ITzZfd1FOek12dFVKRFd3RG9PREFwT2pZanBqSGpZbg?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-03T08:40:00Z",
-      "likes": 14
+      "publishedAt": "2026-12-03T14:30:00Z",
+      "likes": 89
+    },
+    {
+      "id": "p_gaming_news_2866427318",
+      "title": "В Dota 2 произошёл масштабный сбой — пользователи жалуются на вылеты игры - RB.RU",
+      "summary": "Кооп, рейды и вечерние катки. Источник: RB.RU.",
+      "emoji": "🎮",
+      "sourceName": "RB.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQy05YjluZjZNTFhqZm0yZDJpdlNGSHVPaUh1VHZ3ajZ5OVJyS0xKVlNlTFcxc080N2xHZWhCZHBQRFYwUHlVSlJRbUw0cWppdU5OeDNDTi1RalZldDR0ZWJFbmFZUU8tYS13b2JSUWhuNlkxd3JOMUNwQ2x1Mjl5VVBWN3QxR2M3ZzhIZENhdU1zRWRxdVJUUXlscEQ?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-03T14:24:51Z",
+      "likes": 47
+    },
+    {
+      "id": "p_gaming_news_3398988579",
+      "title": "Tropico 7: новые подробности и демонстрация игрового процесса с Даниэлем Дюмоном - Hardwareluxx Rus…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Hardwareluxx Russia.",
+      "emoji": "🎮",
+      "sourceName": "Hardwareluxx Russia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOR3dxWmY3Q2UyM1VYdUFiRVNsUDU4OGJRZGFTNkVZaXZVeWhJQmhHaWFjempYVnZ5SnBXMFdrVEthd0Jaem9LSkcxTEh2bHFEY0pyRTdUTEktZG5oalpqZW0wdzdkQndxQXplQXBfS3VUQmV3dDBSOFBKZTROS3ZaemMzYk15RHpsdW1mbW1QVjdpaXhVa24xRFQ5NXllNF9TRWtKWnZub3ROTGhkSklVQjJCQjYyV291c0l6MkNraDF0R0c2bldpME5ldHB4czlmd0xjSGp1cDRzZmc?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-03T14:14:54Z",
+      "likes": 23
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-03T10:12:47.094839Z",
+  "updatedAt": "2026-12-03T15:01:14.228891Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_volunteering_news_3724264373",
+      "id": "p_volunteering_news_2702339913",
+      "title": "Миллион часов добрых дел: На форуме #МЫВМЕСТЕ наградили 120 волонтёров со всей России - Life.ru",
+      "summary": "Помощь людям, приютам и природе. Источник: Life.ru.",
+      "emoji": "🤝",
+      "sourceName": "Life.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT3Utd2g0akRHOFJCdVBwZEgxNlVzRFJuS1JtV29raVlxV3FlclE4Y09USzFsZG4zTDhVYjRlM3k5WmRRcUYzR3BYdjZFWmUtckI5bGJtNmFaYTRQQ1kxdHg5eGFRVm93TTlqcEZSWGtzeGFIcndqbl90cUVYakpzUkx5TzVHeTN4OEpqdy1FUDE5UlFrVzVlOUM3MA?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T14:29:23Z",
+      "likes": 31
+    },
+    {
+      "id": "p_volunteering_news_1426058951",
+      "title": "Награду \"Доброволец России\" получили 120 волонтеров - РАПСИ",
+      "summary": "Помощь людям, приютам и природе. Источник: РАПСИ.",
+      "emoji": "🤝",
+      "sourceName": "РАПСИ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qLTIyeFdGUW1peVBPOUlNeVBLQ1BiUENCX0V2QnFqeEdibXhsTC1fYXp6U0lSQWV3bXVFRnlfMDVrVXVGRTYyRUJoWjYwb2RFM21OUW5GajgwMWk2aVJQaGR0UzBERFJ5aWc?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T14:13:50Z",
+      "likes": 88
+    },
+    {
+      "id": "p_volunteering_news_2313710020",
+      "title": "500 волонтёров и десятки добрых инициатив: как сотрудники Сбера меняют жизнь Ростовской области - Ю…",
+      "summary": "Помощь людям, приютам и природе. Источник: Юг Times.",
+      "emoji": "🤝",
+      "sourceName": "Юг Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9yY013TDBHMU1weVlxVy1zVVc2emdBbHVPRDRJMDVjT0ZWWU5QTjJTcXl2MExtX1J0azFvR1hNS3hLWGVZa2k5cw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T10:37:00Z",
+      "likes": 72
+    },
+    {
+      "id": "p_volunteering_news_1423457556",
       "title": "Тренд на добрые дела: областной форум волонтеров «Время выбрало нас!» объединил в Могилеве более 60…",
       "summary": "Помощь людям, приютам и природе. Источник: СБ. Беларусь сегодня.",
       "emoji": "🤝",
       "sourceName": "СБ. Беларусь сегодня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ3JkNGhPLVdCQjR3b1lkUXFPWWc1UTlmbEQzWV84eVpINjJhOXE3YzJGeTFkbUpkM2pwcEQzRUdMNTBIMVF5QzNtd0daZml6c2REQ2JRUlc2QkRsRms1elBrNXdGVEd6Y0ppb21TNGFvU1JCN3BiSnVKZmVOa0xINl9DYld0bXU3MlJrRzB6Wk5KcVZjZ3Jnb20wNy1rMXFXYXZaQnB5ZWxnZkZ6QzdjTlN0NGFGWkpySkpGMUVfcFVoY052T3lhWW9OSjTSAdQBQVVfeXFMTjJXd0xkZmhyaWwzcG01dmpJRHAwcXBEZUFJb05fTVBlcnRWV3pCakRXWmNJMkxrUVlNSTlzclZzaV9kUUZJVE1VREZxbmpCZ0ZjQXlhYUhTN19vUGE0QWVCTXpNRlFxeE03a2tkc0xHM2JZLXl4X2NzcndWeUN3Z3hZY1lqTVVDWVhZdzRuVDFzV1BwcW5oVXBLR3I5d21RRm9GamlDcFlPTkpkWmNweVRYclRGOXFZVllJcThWRV9MellLRVh6ZDdwbnUzUmxhXzdjNXY?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMld3TGRmaHJpbDNwbTV2aklEcDBxcERlQUlvTl9NUGVydFZXekJqRFdaY0kyTGtRWU1JOXNyVnNpX2RRRklUTVVERnFuakJnRmNBeWFhSFM3X29QYTRBZUJNek1GUXF4TTdra2RzTEczYlkteXhfY3Nyd1Z5Q3dneFljWWpNVUNZWFl3NG5UMXNXUHBxbmhVcEtHcjl3bVFGb0ZqaUNwWU9OSmRaY3B5VFhyVEY5cVlWWUlxOFZFX0x6WUtFWHpkN3BudTNSbGFfN2M1dtIB1AFBVV95cUxOMld3TGRmaHJpbDNwbTV2aklEcDBxcERlQUlvTl9NUGVydFZXekJqRFdaY0kyTGtRWU1JOXNyVnNpX2RRRklUTVVERnFuakJnRmNBeWFhSFM3X29QYTRBZUJNek1GUXF4TTdra2RzTEczYlkteXhfY3Nyd1Z5Q3dneFljWWpNVUNZWFl3NG5UMXNXUHBxbmhVcEtHcjl3bVFGb0ZqaUNwWU9OSmRaY3B5VFhyVEY5cVlWWUlxOFZFX0x6WUtFWHpkN3BudTNSbGFfN2M1dg?oc=5",
       "tag": "Природа",
       "publishedAt": "2026-12-03T10:10:00Z",
-      "likes": 8
+      "likes": 80
     },
     {
-      "id": "p_volunteering_news_4144737841",
-      "title": "900 часов добрых дел: более 3 тысяч волонтеров подвели итоги года в Черноземье - Новости Воронежа и…",
-      "summary": "Помощь людям, приютам и природе. Источник: Новости Воронежа интернет-газета.",
+      "id": "p_volunteering_news_105553888",
+      "title": "В Гродно подвели итоги областного этапа республиканского конкурса «Волонтер года» - СБ. Беларусь се…",
+      "summary": "Помощь людям, приютам и природе. Источник: СБ. Беларусь сегодня.",
       "emoji": "🤝",
-      "sourceName": "Новости Воронежа интернет-газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QdVo2blRVOTBIaGRSeEtNTV9VbldrZkFhdmIxSTVXNzR4aUZFUHhaWWctUHVndHhmRnFpeXBGU1p3Y2RDbWk5eUdSZjRURHZJLXVJRGV4TTg?oc=5",
+      "sourceName": "СБ. Беларусь сегодня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZFhCMnJFU05WREl1aDlQek5fM0Mwc25VQWpZcFQtWldFNnhFWHFORFI1c2RBdkhyTXFyMkZlalBESnh0MmZKeXFvWnRqM0xoanhNNXZnNmVQMXJBaTFpaThjTjROdVFkdkZjdVk2ejhRY1IxdVU0eHFJNV90MktSczNDLWVtRnVMU1Etbm1UVy05TU40cm5OY241MUxxLUxFbktvUTNyYjFFSERNMkpXOWV1cHJNVEplM1HSAboBQVVfeXFMT2RYQjJyRVNOVkRJdWg5UHpOXzNDMHNuVUFqWXBULVpXRTZ4RVhxTkRSNXNkQXZIck1xcjJGZWpQREp4dDJmSnlxb1p0ajNMaGp4TTV2ZzZlUDFyQWkxaWk4Y040TnVRZHZGY3VZNno4UWNSMXVVNHhxSTVfdDJLUnMzQy1lbUZ1TFNRLW5tVFctOU1ONHJuTmNuNTFMcS1MRW5Lb1EzcmIxRUhETTJKVzlldXByTVRKZTNR?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-03T07:27:50Z",
-      "likes": 62
-    },
-    {
-      "id": "p_volunteering_news_3444667352",
-      "title": "Жители Татарстана могут рассказать о добрых поступках в соцсетях - Челны-ТВ",
-      "summary": "Помощь людям, приютам и природе. Источник: Челны-ТВ.",
-      "emoji": "🤝",
-      "sourceName": "Челны-ТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWGoyZ1pISlcyMmk1SnpLb1NRZ19jSm1VekJ2QXY1ME5oV0MtTHJzVGh4aHoxUEJQSm9fZGExQWZzZ0plOXdqSlhTQy1UM3N4aU50NWNaZGRmTnh1REFGNU5PTUlqaEhBN0lCZHkyS01CX3BPWlExWklQb016R0NHa1JDaFJDaU1PQS1oUjBoV1dxQks2ekZPLTVmTjBTUTNTcm5xNm5TMklXdw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T13:01:52Z",
-      "likes": 49
-    },
-    {
-      "id": "p_volunteering_news_2900150005",
-      "title": "Марафон добрых дел: в республике продолжается акция «Будь добрым! Татарстан» - Новости Кайбицкого р…",
-      "summary": "Помощь людям, приютам и природе. Источник: Новости Кайбицкого района.",
-      "emoji": "🤝",
-      "sourceName": "Новости Кайбицкого района",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeVBtVEItVkJneU9aMlhzc081cFYtcW1YeG52aGxkQ0xOMVVIams4REdsNDQ0Qll4TVpuaDNhTG55VEFJMHgtcUVKdkV6Ym5RbGNQcnNLMk50OHM3LUxqdUYySXRzY1NZaWY0N1pZTDhqT3dnbDlGeXRTLXZvMnlsNFU4b0w0cEV0cS1CRU1xSmtocG1xVGc5UXZvcHU1dE9mRnZadG9INUc?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T12:50:17Z",
-      "likes": 72
-    },
-    {
-      "id": "p_volunteering_news_2973617136",
-      "title": "Жителей Татарстана приглашают поделиться историями добрых поступков в соцсетях - Новая жизнь (Яна т…",
-      "summary": "Помощь людям, приютам и природе. Источник: Новая жизнь (Яна тормыш).",
-      "emoji": "🤝",
-      "sourceName": "Новая жизнь (Яна тормыш)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWko2S2JXQk8tTUFEN2FpZ3ZpdmNwdzhjNk5RZldoRERPUW1ncURVZ0w0SklUX0xqUXVDb0VMcEh0VTQ1ZVB6VC00Q3Ftc3JtcmVfVXVwZWpoZU5zektjVERMNkNhYTFrei12T1R0MFZnR2tUbW9YeFFtdDNPSEV3azNNWTJvTnByc01NaDNxU3czSi1WVXh5Y1ZOb0ZUZUMxTGpMQXo0UGp5MUlPeDFXbXlVVmd0UlE?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-02T12:50:14Z",
-      "likes": 34
+      "publishedAt": "2026-12-03T10:10:00Z",
+      "likes": 55
     }
   ]
 }

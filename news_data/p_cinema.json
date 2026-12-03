@@ -1,63 +1,63 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-03T10:12:47.094839Z",
+  "updatedAt": "2026-12-03T15:01:14.228891Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cinema_news_644742799",
-      "title": "Сериал «Сталин»: о чем сюжет, кто играет, где смотреть, когда премьера на ТВ - NEWS.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: NEWS.ru.",
-      "emoji": "🎬",
-      "sourceName": "NEWS.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcnp4bk55Q2hhYWgzdGVhVkZzLWhQZFo2eV9QTm5aMDRWU3pITGxucF84RTRzRXF5aTRrYTFyc3BqZXFuNG1EZ05jZG5RRzZmSlpuRUVlVlR0Slp6Z0FLbVlwZG9tTnFIYVl1a1V5X1o4dHlidFhuX2pqZDgwZ29mdUFLTVpQZzR2bU54NGFNOEszdE01VGk4dERfczhpVTdv0gGgAUFVX3lxTE1yenhuTnlDaGFhaDN0ZWFWRnMtaFBkWjZ5X1BOblowNFZTekhMbG5wXzhFNHNFcXlpNGthMXJzcGplcW40bURnTmNkblFHNmZKWm5FRWVWVHRKWnpnQUttWXBkb21OcUhhWXVrVXlfWjh0eWJ0WG5fampkODBnb2Z1QUtNWlBnNHZtTng0YU04SzN0TTVUaTh0RF9zOGlVN28?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-03T10:05:30Z",
-      "likes": 74
-    },
-    {
-      "id": "p_cinema_news_3684966873",
-      "title": "Третий сезон «Хозяина» с Денисом Никифоровым стартует 7 декабря - Кино-Театр.Ру",
+      "id": "p_cinema_news_2458459798",
+      "title": "«Изгой» Андрей Фролов столкнется с таинственной организацией 6 декабря - Кино-Театр.Ру",
       "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
       "emoji": "🎬",
       "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93b2ppZl9Qc1I5SW0xX0RaYVRTcGJJMTFvTHRGQzVhaHBETDMxR0theFlucEZndGI0NzNfQksxaDZpc0ZjSEpiNDBVWlFlNGxaRUl2X3p2VUlnc2p3X1hjV01ucw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCWjhJY2lfbmFDUkEwTTcya3NfYVNlRnBtV29aTkh2TlRmQ1drWFNKVEZGa3dwN0tObFdWTVZUbVZITkRTbDJjQzNqckVrMFM4R3k3X282ZTBnRXR3ai1sVTBMYw?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-03T08:45:12Z",
-      "likes": 5
+      "publishedAt": "2026-12-03T14:45:11Z",
+      "likes": 60
     },
     {
-      "id": "p_cinema_news_1135530498",
-      "title": "«Хозяин-3». ТВ-ролик - Кино-Театр.Ру",
+      "id": "p_cinema_news_3517982686",
+      "title": "Аббревиатура против вампиров: первая серия комедийного сериала «ФГУП Луч» уже доступна онлайн - htt…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: http://tricolortvmag.ru.",
+      "emoji": "🎬",
+      "sourceName": "http://tricolortvmag.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUklsVUlGS1JDM2VlWnBBV2pTcms0Yzc4N0EyLV9LbkJ2RjF5X2pud1hKVDBUcUJYY1FsTVVFRXB6dFVKb0hoSWNnU2Q3MmREQjh2MzBrdkNEZWN3Y1FjcTBKVkRDcnZxUXRBXzczeG8ySmh6a1dxeGhpZEVwRlVHcEFlWWI5NHBQOURHNHhXZw?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-03T14:27:55Z",
+      "likes": 73
+    },
+    {
+      "id": "p_cinema_news_2431721856",
+      "title": "«Дива»: Тяжела и неказиста смерть народного артиста - Кино-Театр.Ру",
       "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
       "emoji": "🎬",
       "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XMjlFeWd5SFMwN0lOMWJhdjFxVEVvTGVNWk03UU9jc2QyanVLVi1LUmtIRXUzUU9rMlFOOUpsdVg2OGJ0TmNtdTNRVXNScTg?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fSnAtTVlWdVFRd2VkenF1ZnVpMVNwVmhnR19mLXNjZm5MSUhWYVhQNFRHZkd3SS1wZEZ6SkdxRkZld3JfWVhxZGFHN2J0enZXTWwzREZn?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-03T08:45:12Z",
-      "likes": 7
+      "publishedAt": "2026-12-03T13:54:41Z",
+      "likes": 88
     },
     {
-      "id": "p_cinema_news_4271409960",
-      "title": "«Осколки» (The Shards) 2 сезон: будет ли продолжение сериала - kinoryad.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: kinoryad.ru.",
+      "id": "p_cinema_news_945774184",
+      "title": "Юлия Александрова, Михаил Трухин и Алла Михеева вернулись в «Трёшку» - Кино-Театр.Ру",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
       "emoji": "🎬",
-      "sourceName": "kinoryad.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTXhkakdKa1JqZEkyeXNQQTZpc0NRVGNDdEdERXdKMVplWmc3M09uTHM4VHhVTjBCRTdpYWVucEFiNzdrZXZtaDM0MVVwcFc2OTBJVWI3ZVVIYTFVMmVqMElqNDR5Si0yd05DcGRiTldCckVHRXRqdHU3eG91NzVlZDU3RlB1ZkRESFNzZVJDdmk?oc=5",
+      "sourceName": "Кино-Театр.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oenhVMUNOb09PdjVfNExJZ0tQbjFlRkU1Ym1uSXVTcG1mTjk5bl9DYVlxYWhodFF4TXBMNjkzVGU1cmVwV2ZSUHBaT1JfbnAwaVQ0V2lrTGlNcHIzZ1E0MGswcw?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-03T08:00:52Z",
-      "likes": 45
+      "publishedAt": "2026-12-03T13:15:12Z",
+      "likes": 48
     },
     {
-      "id": "p_cinema_news_3270987773",
-      "title": "«Гордость и предубеждение» от Netflix: почему новую экранизацию обсуждают до премьеры - URA.RU",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: URA.RU.",
+      "id": "p_cinema_news_3997400278",
+      "title": "Самая народная комедия 2027 года «День рождения семьи» выйдет 22 апреля - Кино-Театр.Ру",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
       "emoji": "🎬",
-      "sourceName": "URA.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBLVkdxbHdYdGdYYWg2eDFQNkNrWktZc2xnN1VpNzgyalpVeWpEZzRQdEZKMV91c3JHWFZIMnlFZUd2czQ0czZndVVCZGk?oc=5",
+      "sourceName": "Кино-Театр.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkQ2poZmRMakYzcGJrZGtpNGZNSXktR0F3ZkY1X2lnR3JIVEIwaHZzSXF3WHlpZkpVMVlUZVFkZG5hSDRoeEZMREdnRXFjcVh6RXF4RG8tSzJ5OFR2Z1phMUNsRQ?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-03T07:52:00Z",
-      "likes": 11
+      "publishedAt": "2026-12-03T11:47:44Z",
+      "likes": 72
     }
   ]
 }

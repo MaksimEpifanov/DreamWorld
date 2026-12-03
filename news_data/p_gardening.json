@@ -1,20 +1,9 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-03T10:12:47.094839Z",
+  "updatedAt": "2026-12-03T15:01:14.228891Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
-    {
-      "id": "p_gardening_news_1094547225",
-      "title": "До 10 кг с куста: умные садоводы закупают уже сейчас — 3 мегаурожайных томата, с которыми все лето…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Vluki.ru.",
-      "emoji": "🌱",
-      "sourceName": "Vluki.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBOZ0ptRjd6WFZPYl9WV2tGdlhWMjVkVHY1TWYwOUJ4Vk1MYnh6RHg4Ul95MkhTdzlOQk1Odnp6cVZQdw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T10:19:49Z",
-      "likes": 38
-    },
     {
       "id": "p_gardening_news_2782378824",
       "title": "«Калифорнийское чудо» и «Подарок Молдовы» больше не скупаю для огорода: беру другой гибрид на сезон…",
@@ -23,7 +12,7 @@
       "sourceName": "Usolie.Info",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBrSUIyNjFlU2VDWlF5dkw0d2pPQmpPSmgwT0JNci1YOGZKM0J2SFVEdU9ITTFaQUZnSkxmUXFZOEhlMEZOMUE?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-03T09:33:45Z",
+      "publishedAt": "2026-12-03T09:42:05Z",
       "likes": 72
     },
     {
@@ -45,19 +34,30 @@
       "sourceName": "Погода Mail",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vMlJDNno1TFdCRVh1X042SDFkQjRGWlVoamRvTGw4dGdvc21qVHhpdUp6SDVXQ2tsdnVyR2RqOHB2eVJwOUI2Y1BLUUt5UQ?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-03T06:03:24Z",
+      "publishedAt": "2026-12-03T03:00:05Z",
       "likes": 50
     },
     {
-      "id": "p_gardening_news_1097891970",
-      "title": "Не клубника и не земляника: сажаю ягодный гибрид на сезон 2027 — благородный вкус с мускатными нотк…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Usolie.Info.",
+      "id": "p_gardening_news_2089752007",
+      "title": "Больше не покупаю семена в пачках: выращиваю перец из обычного плода и получаю урожай на треть боль…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Про Город Ярославль.",
       "emoji": "🌱",
-      "sourceName": "Usolie.Info",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBDck04Vk1TZHotdDBSNF82aW9IajdvUmViMlRVc1pqUlU4SVZEaDY3amREOXpVVXItQVBiVHhMYV9KYTZBNGc?oc=5",
+      "sourceName": "Про Город Ярославль",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA0V1pGTmUwaldDNTVxRUlkQloxZVlpVXNObUh1dTR1bDhzVG9fbkxRUmxtWWx1Zlo5Tmk2ZFBHdTVyNVNtRi1XTA?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-03T03:59:05Z",
-      "likes": 26
+      "publishedAt": "2026-12-03T02:14:59Z",
+      "likes": 19
+    },
+    {
+      "id": "p_gardening_news_2488066008",
+      "title": "Огурцы растут пучками по 5–7 штук: не сорт, а урожайная машина — хрустят, как свежие яблоки - Vluki…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Vluki.ru.",
+      "emoji": "🌱",
+      "sourceName": "Vluki.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBvWjNBR2FaMXJTaG41M1NWUE0zOGZwZjZZTzFDeHI3bV81dk9MQl9tOWs0UjA5S2EwbkV6WnpkOFI5dw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T01:45:13Z",
+      "likes": 19
     }
   ]
 }

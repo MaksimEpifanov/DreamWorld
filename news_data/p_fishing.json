@@ -1,63 +1,63 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-03T10:12:47.094839Z",
-  "source": "google-rss",
+  "updatedAt": "2026-12-03T15:01:14.228891Z",
+  "source": "bing-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_fishing_news_237571987",
-      "title": "В Ростовской области с 1 декабря запретили вылов судака и берша - rostov.ru",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: rostov.ru.",
+      "id": "p_fishing_news_1754987638",
+      "title": "Лунный календарь рыбака на декабрь 2026: когда рыба будет клевать лучше всего",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: РИА URA.RU.",
       "emoji": "🎣",
-      "sourceName": "rostov.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdTVkTklUd2diTWMxa0xOc04tNFdfVkdNNXhUeU04TzQxY2RoRUxycnZOUHMyeUxNdExkdjBGOXY1RkJuU0pnRDRUNVBFZjVpX1JnX1djQmd1NEZObUpkOE5pNmVlS09aU0tON3dGRjBKNVV1Zk1rWXhTRnFVOEJRaUxlang0SGM2RnhQUGN0T3pfOVhQc19QQVJMSUx2a09zNTdCTGM4X1E?oc=5",
+      "sourceName": "РИА URA.RU",
+      "sourceUrl": "https://ura.news/articles/1053146621",
       "tag": "Природа",
-      "publishedAt": "2026-12-03T07:32:59Z",
-      "likes": 81
+      "publishedAt": "2026-11-23T08:55:00Z",
+      "likes": 72
     },
     {
-      "id": "p_fishing_news_277686107",
-      "title": "Рыбакам на Амуре запретят плавные донные сети - komsagram",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: komsagram.",
+      "id": "p_fishing_news_491504428",
+      "title": "Рыбалка в Подмосковье в 2026 году: лучшие места для ловли, запреты и штрафы",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: mosregtoday.",
       "emoji": "🎣",
-      "sourceName": "komsagram",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNWxVaFpnWnhGdEZrQmgzQzV6anV5cUdlNXVhd1hjckNiMWgwUVlHR3p4dUFaTVgyQ1RRWEFTbGl5WXBsRVU3T1ZRTEpxVTl0NDczMTlGd0tlOW9kRnpZR1JCZjlJTnRCbF9DbWFxNlN6YUhadkFHdXZCZW1ZNWpxMG5Bb1Nia2lMbnpJcU55OEFQdw?oc=5",
+      "sourceName": "mosregtoday",
+      "sourceUrl": "https://mosregtoday.ru/news/interesnoe/rybalka-v-podmoskove-v-2026-godu-luchshie-mesta-dlja-lovli-zaprety-i-shtrafy/",
       "tag": "Природа",
-      "publishedAt": "2026-12-03T06:05:05Z",
-      "likes": 19
+      "publishedAt": "2026-06-02T06:56:00Z",
+      "likes": 13
     },
     {
-      "id": "p_fishing_news_581616146",
-      "title": "Новые правила рыболовства в Хабаровском крае начнут действовать с 11 декабря - Хабаровский край сег…",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Хабаровский край сегодня.",
+      "id": "p_fishing_news_3514734132",
+      "title": "Щука, лещ, налим и 4G-интернет МегаФона теперь ловится в карельском Валдае",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Daily.",
       "emoji": "🎣",
-      "sourceName": "Хабаровский край сегодня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5FVnk5VU1iYzlhZDExUGx2dHkxb3ZyNVk2NmxqeEJ3d0NITnlhQXJjMWRZT05jOEV3YWtfeXFfR3NjUFpyMlR0eldrZ3JldXRs?oc=5",
+      "sourceName": "Daily",
+      "sourceUrl": "https://gubdaily.ru/article/spotlight/shhuka-leshh-nalim-i-4g-internet-megafona-teper-lovitsya-v-karelskom-valdae/",
       "tag": "Природа",
-      "publishedAt": "2026-12-03T01:32:21Z",
-      "likes": 74
+      "publishedAt": "2026-04-15T07:14:00Z",
+      "likes": 31
     },
     {
-      "id": "p_fishing_news_2335956417",
-      "title": "Правила зимней рыбалки на Сахалине: что и как ловить - Citysakh",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Citysakh.",
+      "id": "p_fishing_news_444326655",
+      "title": "Топ-9 самых рыбных рек и озер Свердловской области: где ловить щуку, леща, хариуса и тугуна после .…",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: ku66.",
       "emoji": "🎣",
-      "sourceName": "Citysakh",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9IR25CY3hVOFVyMU05WGFZbkRCQU9POHhKOTBoT3o1MmlUNGtYWGRHWm9oUjZDbmZvbkR2LTYzWEZIV2laa1E?oc=5",
+      "sourceName": "ku66",
+      "sourceUrl": "https://ku66.ru/news/top_9_samykh_rybnykh_rek_i_ozer_sverdlovskoy_oblasti_gde_lovit_shchuku_leshcha_khariusa_i_tuguna_pos",
       "tag": "Природа",
-      "publishedAt": "2026-12-03T01:31:33Z",
-      "likes": 78
+      "publishedAt": "2026-03-21T06:15:00Z",
+      "likes": 75
     },
     {
-      "id": "p_fishing_news_4093029736",
-      "title": "Минсельхоз РФ обновил правила любительского рыболовства на Сахалине - SakhalinMedia",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: SakhalinMedia.",
+      "id": "p_fishing_news_356675265",
+      "title": "Ловим без эхолота: топ лучших мест для зимней рыбалки в Тюмени",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: nashgorod.ru.",
       "emoji": "🎣",
-      "sourceName": "SakhalinMedia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IM2JyOFQwUTQ2elNLcVVMZlQwZ0g3bXBFaWlfTWJrdU9OZmdyc01Oc0hzX0NqU3V5Sno3aFhoc3Eyd0hKZVhpNWV5NGlES0E?oc=5",
+      "sourceName": "nashgorod.ru",
+      "sourceUrl": "https://nashgorod.ru/news/2025-01-21/lovim-bez-eholota-top-luchshih-mest-dlya-zimney-rybalki-v-tyumeni-5303152",
       "tag": "Природа",
-      "publishedAt": "2026-12-03T00:46:00Z",
-      "likes": 29
+      "publishedAt": "2025-01-21T01:04:00Z",
+      "likes": 43
     }
   ]
 }

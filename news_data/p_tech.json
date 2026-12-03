@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-03T10:12:47.094839Z",
+  "updatedAt": "2026-12-03T15:01:14.228891Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_1180047338",
-      "title": "Сбер запустил «Кейс-драйв» для цифровизации бизнеса с участием студентов - Мойка78.ру",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Мойка78.ру.",
+      "id": "p_tech_news_1364906191",
+      "title": "Tecno представила три новые технологии для мобильной съемки - CNews.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: CNews.ru.",
       "emoji": "💻",
-      "sourceName": "Мойка78.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUUxCN05zYUttOEV0YzJnZU92UW55eF9tS1ZQeUh5NW9HQTdlQk5QRVlfMmh5ZjFKdC02QmdLajNaV1dSV3JPZlIyZ1JiT3BCMjNSZ0JTMzN0R29uWnBnU1Y5a3l6RThsYUFnRF9LaGFXa3JPZFlFZ1hvVVVKNFlZV2p5MExzaEo3U3dja1EtU0F2M1JmNU1CZ19zV01kMHIyOHZjZE50OXNJS0hLWDVhejdkLUlNMVJjZHc?oc=5",
+      "sourceName": "CNews.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40X08zWFRfUGNod3BabDBiU3ZXMTFnSVFpX3QxcnVVMHBpdk5fWFBGaUR6dE9ZdEVzdlZUTGhuXzhhaGcwNzU5dU5oRGdod0pzb21LeXEtaGhkbzZkZ21XVG8xazYwazA3OEtKSlZDYVVGTkVYaWV1Vw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T08:19:02Z",
-      "likes": 67
+      "publishedAt": "2026-12-03T14:45:59Z",
+      "likes": 8
     },
     {
-      "id": "p_tech_news_303315383",
-      "title": "FAQ по искусственному интеллекту: от токенов до квантования и ИИ-агентов - Hardwareluxx Russia",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Hardwareluxx Russia.",
+      "id": "p_tech_news_4001316191",
+      "title": "«Сбер» анонсировал премьеру гаджета, похожего на умные часы - Overclockers.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Overclockers.ru.",
       "emoji": "💻",
-      "sourceName": "Hardwareluxx Russia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWllpRlVaWktUd1pXSy1kSEFQS3ZSUXhhYlhab21veWZCUGtaQ2pWTHQxSEgyY1Q2NzVGOUpsLXNPVkw3ckpxQVZYdnZiR0h3ZjJud3l5ODd5NVZHcTRYS1I3Wll6NGdPV1JmTk9SU2FsR1g3VHp1anNFcE9wem9EN1FRSHJ2UWdob29WRml4RDZTbU5VUVM3ZU8yS1RIUnZrSmZNazZjQmRSMl8xQUZGbDF2TzFXZWpiN3dSZDVEc0FWeEo3czFzVzlXdkcyT3RxZkxrNQ?oc=5",
+      "sourceName": "Overclockers.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQemxpWk1GSGZuQXFCdy0wOElnWGhwZWVZRy1HR1pjclFaVk9ja284cmxIUzdpZ3NobllWM3NKOF9LOHUxa2VJVEZ5cm9TX0dMZkF4anRfYUc4RE9UTFRiczQzRmVVVlQ4UDRkQ2EtcnJTbDQ3SXBtZmFjdXpPS2x3bXlyYWtfd0Y2WFJXWjVnc0l3MlNGYjVuajc5d1c1U2tacnVZR184VmJpNm9wN2UyN2l5VlBxbXROWHfSAbgBQVVfeXFMUHVoWjJKRHJEdC01NVUxOFBUelJkdVBTNC01RVhBQVJUUXN6ZjNiRGRDSGh3VF9EZ3huYXozVU5nZUZPeW9PVWNGU20taWtHMW9oVFdWSk1jXzZvOFNFV1lzTloyMmZ0MU83N01ZVjZHR2hQd0VibVprR3hiQWplSTFBMjA4d1BOV05fcUUxRmFHaUU4Wi1iMHFTREU0WUQ5TGZVSzF2ZXU4TVJGaGtoX3pUN2dhR3lMeg?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T07:38:00Z",
-      "likes": 34
+      "publishedAt": "2026-12-03T14:20:00Z",
+      "likes": 86
     },
     {
-      "id": "p_tech_news_3695074941",
-      "title": "Начались продажи Яндекс Пина — носимого ИИ-устройства с Алисой AI и агентом «Действуй! - Компьютерра",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Компьютерра.",
+      "id": "p_tech_news_1662688611",
+      "title": "Сначала Galaxy S27, затем Galaxy S24, S25 и S26: Samsung готовит новые функции, которые доберутся и…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
       "emoji": "💻",
-      "sourceName": "Компьютерра",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSnhJdGlvZGU0Yi1MSjBTQkdfZVdxbDlJYlVtUDhPaTBQT29UUnMyUzRpNDNmak1rb1Z5c3FpR2k4YUdrc1dKcWpJOFU1WldISXk1cjRMSHdKLUtxMkJhX2RKMGhNclRMY0pTcDBqYU95TGFWMi1XM25xV3RoZkRCR3d4SHVKaEN5OHNMUl9VLUxNMDB0M2VualFhM0lrbmNpRnpXaldCdC1nRlJobzhtOU80VER6ZDJFbWc?oc=5",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPS3cxdVpXRmNjcjdldl9CWlMxNnFFcmRGVjg5R2dpc3pkQ21COEFxZmw2cllvZDMycTdueVcwWnNsbHdSVVJyejFpSGsxTk5ZVWV4YjVmWFU5U0V6VlA3OWpkTllQNG96TExkZzNncTRKX2lNRzdCX21BTU5uY2hXaUo1RUtXVVdxNzhwUk5xUU1aODZWRTlKMlUtR0NLamZNak9PSXlDOTQzbDdOekZQa3FYOGk4LWZfNDRfeXFHbG92eGxEd25iRG1oX2pYSmVocEJ4Qkk3S0JJTHd3V1VZb0l5S0xlN1ZITWg4WHVpdkZHUDlESXNnbdIB-AFBVV95cUxPS3cxdVpXRmNjcjdldl9CWlMxNnFFcmRGVjg5R2dpc3pkQ21COEFxZmw2cllvZDMycTdueVcwWnNsbHdSVVJyejFpSGsxTk5ZVWV4YjVmWFU5U0V6VlA3OWpkTllQNG96TExkZzNncTRKX2lNRzdCX21BTU5uY2hXaUo1RUtXVVdxNzhwUk5xUU1aODZWRTlKMlUtR0NLamZNak9PSXlDOTQzbDdOekZQa3FYOGk4LWZfNDRfeXFHbG92eGxEd25iRG1oX2pYSmVocEJ4Qkk3S0JJTHd3V1VZb0l5S0xlN1ZITWg4WHVpdkZHUDlESXNnbQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T07:07:01Z",
-      "likes": 42
+      "publishedAt": "2026-12-03T12:43:33Z",
+      "likes": 53
     },
     {
-      "id": "p_tech_news_859350348",
-      "title": "Яндекс Пин — носимое устройство с ИИ-агентом Действуй! для бизнеса и личной эффективности - Я бы ку…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Я бы купил.",
+      "id": "p_tech_news_2684800981",
+      "title": "Смартфоны станут роскошью: IDC прогнозирует рост цен до 30% и обвал продаж в 2027 году - iXBT.com",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
       "emoji": "💻",
-      "sourceName": "Я бы купил",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQVk3ckNwWXA2LWR3QXpCUVczNDhaYzNlaHZDOGtRckVRcE5lTXhyNUsyUHh3LUpxbDNZYW1yWWVnV242LVlYQWYxZVJpWjNpUm5CQkVGSWVJMVJUakRremNCQkl2U3l1V18zS0NzQkcwcE5vSG0tS2tFTnM3QnMxRU55Nk56UQ?oc=5",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOX1ZRVXpXSzFaZWtzeW5KeWtJSGRYUGtoMHpJWExpMkFNLTV2ZWFjZldXS3hFOWNSLTBOQmZINXdxQTZFNEVLbHBiMkZLTElsSHl1blNQdDcwZzJUcmlUTWR1WXBiR2Z6Zm5iNnJGTVhEa2hCMnRMMWtyM2ZZd3NaeGo0dFdWOFRaZmlhZFQ0YWJFSlR6Q1BfbF9oX0tIUUViUENQMi1aM0ZqQjZtQlFuVEJSWklXaG5DdmxTOU55bFVRR3Fhellz0gHHAUFVX3lxTE5fVlFVeldLMVpla3N5bkp5a0lIZFhQa2gweklYTGkyQU0tNXZlYWNmV1dLeEU5Y1ItME5CZkg1d3FBNkU0RUtscGIyRktMSWxIeXVuU1B0NzBnMlRyaVRNZHVZcGJHZnpmbmI2ckZNWERraEIydEwxa3IzZll3c1p4ajR0V1Y4VFpmaWFkVDRhYkVKVHpDUF9sX2hfS0hRRWJQQ1AyLVozRmpCNm1CUW5UQlJaSVdobkN2bFM5TnlsVVFHcWF6WXM?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T07:04:46Z",
-      "likes": 26
+      "publishedAt": "2026-12-03T12:43:21Z",
+      "likes": 62
     },
     {
-      "id": "p_tech_news_2795297990",
-      "title": "Китайская альтернатива Android преодолела рубеж в 103 млн смартфонов - Anti-Malware.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Anti-Malware.ru.",
+      "id": "p_tech_news_2588017754",
+      "title": "Nubia S3: представлен недорогой 5G-смартфон с защитой по военному стандарту и ИИ-функциями - iXBT.c…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
       "emoji": "💻",
-      "sourceName": "Anti-Malware.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UaTNEUktBN095NXlvcGtjWkNxci1GNmtDb094NFpfNkVSNWNFV1Y1Nkw4UGc2RERjZDhUNGw1emtGLXR2eElFN19tZGFjZTdKM3pPeU1abFZPaHYtZ0c4cElaeUNpWjTSAWxBVV95cUxPaUNibW1oRkRBNDJNNDZWeUdEVlY0OENlT19aOGl2Zm10SG43SFU1VUtKSEd5NE9MMjh1NlBNMEs3c2c4UnBRY1JtMVZvQVBtRlZZTTZnYTkzS3RoNzNJbnBCb0JTcWpkQ0RWSXM?oc=5",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS2RXRFBScnlQWEFXVk51by1TWm1iZ1owc3plRzFjT241R0JOSllfSC01cTRMTjRKNjRTcDhSSGpMaUlHU3ctMDZsUVhNNnpzcGVYc3hFelFtazhiNF8xeHl5UEt6VnpOVnl3NlV4bG5zMjg4b3FIUmtEZWxOMlF1ZF9XTllhLVg0UHpuNk03MDVJNWwyNmVqVEd4VHg0VzhCWmdncU9PUmdZWi1yRmJrZFVGNXJ3angzdlZTTjh6T3RiODR5SEVmV0x30gHPAUFVX3lxTE9TMk5wX0pCSDFNUElYdE1JV05Ec05JZU54R2N1eWFwRnJodlBrOWtrUjlJTUxtd19LN0hzbmowR0dhMFJiMW5FWmxTVU1OWjF2YXVZMWdHWmQ2djVncmtpelR2RFI3aW5aR0h0ZU1PeGJuUnd2akctRklNS1hsMm1sOGhuOGtyVXh6aVNPMUJxSWlwY29JVmtYamxWeERua3NNeF9GMnpldjhlOEU3WFpHQVNRQkFwR01pSnpXVTg0ZktxRzdYMnllLXozd09DUQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T06:46:34Z",
-      "likes": 60
+      "publishedAt": "2026-12-03T12:34:14Z",
+      "likes": 46
     }
   ]
 }

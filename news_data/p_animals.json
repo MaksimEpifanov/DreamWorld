@@ -1,63 +1,63 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-03T10:12:47.094839Z",
+  "updatedAt": "2026-12-03T15:01:14.228891Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_animals_news_2238234393",
-      "title": "В Центре спасения диких животных рассказали о состоянии оленя Бориса - KP.UA",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: KP.UA.",
+      "id": "p_animals_news_3106025219",
+      "title": "Студенты из Самары разработали приложение для помощи бездомным животным - Самарская газета",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Самарская газета.",
       "emoji": "🐾",
-      "sourceName": "KP.UA",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUGRWdE80ZGFsYTdHTVUxOVJZMC1tT1IwMDRiUG5iMGFrSE5NVElMU0ozblhVd1F0cEZERXJRSEM5RlpRLUhJRzZFbzBoMHpUdl9BLXNobnpvc0tBa2h6UmFCSHNrcjM3UFpOTnc1M1ZKZk11UmF5OXFpbFBHUG9MVExUWXh0ZVhNUnFERHEyUzV2a0FBdnhQWllUTDB4THdTbU95SWZoUWp2Zkw0b2c?oc=5",
+      "sourceName": "Самарская газета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB2bTVJZE1FUTBFVWtaQTEtcldwZVhqdktjc1ZsV3VKaDlkRVAyem5VZ05KYmtpemYtb2cyV21DLVozVnZF?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-03T08:58:00Z",
-      "likes": 71
+      "publishedAt": "2026-12-03T14:04:26Z",
+      "likes": 62
     },
     {
-      "id": "p_animals_news_3922726043",
-      "title": "Из зуба и черепа: что известно о новых щенках лютоволка, рожденных от домашних собак - Доктор Питер",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Доктор Питер.",
+      "id": "p_animals_news_943603878",
+      "title": "«Сбитые израненные животные могут неделями лежать на обочине». Как зоозащитница спасает собак и кош…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: нгс.новости.",
       "emoji": "🐾",
-      "sourceName": "Доктор Питер",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPelc5RlNrWHlVZm5iR1cza21BaHYxUG9yMnBjenU4SGJBWERoQnNyRHN4dUs4ZHlWS0kyZEM5enVKQ1QyWkJ5cVZRUnlZdXBlTXNHejJ0SUZZRDAtd0MzR3YwUnM4WERRRHoydlNWOWp5aHA2RkdrclpkYUdKVmtPNmU1Y3RtcVZ3NngxUy1MbzZuUnkxUjNYTVZkTjJ6dE5vX0ExQndBdjlwTFBBbHdreGRiemxxS25rX1FOdFV2dE4xclQ5clpQd2p1Yk1iQ0pH?oc=5",
+      "sourceName": "нгс.новости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KUV9YOGtxUmRRc0hJQ0psQ0hmNC1UMmFfUk52VEstdk44M090LWJ4MGJ5QmFkcFBQbWl0ZDVwUDMyb0c0QnkxNkJDYnhpNUN1NGI4RHlfeTJOMXMw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-03T08:47:59Z",
-      "likes": 89
+      "publishedAt": "2026-12-03T14:00:58Z",
+      "likes": 45
     },
     {
-      "id": "p_animals_news_1320974879",
-      "title": "В Уфе вновь состоится акция в помощь бездомным животным » Новости Уфы и Республики Башкортостан - U…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: UfaTime.ru.",
+      "id": "p_animals_news_1381667272",
+      "title": "В Самаре разработали приложение для помощи бездомным животным - СитиТрафик",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: СитиТрафик.",
       "emoji": "🐾",
-      "sourceName": "UfaTime.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVk8xNWlpZnRmYnVWSHg3SXlfb0JZZVRsb3FMTk9Nc0FGSWhjOGxmS2RnS1JXZ2I0Zmc4VHB5RnBfeVFzTUxGRENSS3BrRnFkWVo5T0hqc1ZZVTFCOWVlS1BDejBuT3VVOUxpb1duVTJoMGcyVGJQNDlLQTBRNHJ4dWdBRjZLR3NVT1BFUjduU2NsZVdFUEFPVmswNA?oc=5",
+      "sourceName": "СитиТрафик",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV1lTT0ZLN0h2LWRaMHdqY0g0VVJ1MDFSME1CU0NsX0JzNm1LZ0xkdGoxM296RGcwZVBNdjdsQTRvdi12eWg1SF9RcFRKbTlXOXJsUFNvTWdlQi00SGwtMm4wZUJRV3RNNDYzay1mS3VZcFMwTmtJWXdOcGpqQnRfZ2lncjA?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-03T08:47:16Z",
-      "likes": 40
+      "publishedAt": "2026-12-03T13:41:02Z",
+      "likes": 64
     },
     {
-      "id": "p_animals_news_571802255",
-      "title": "Дикая кошка в беде: В Приморье спасают сбитого машиной краснокнижного хищника - Life.ru",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Life.ru.",
+      "id": "p_animals_news_148216381",
+      "title": "В Самарском политехе разработали приложение для помощи бездомным животным - НИА Самара",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: НИА Самара.",
       "emoji": "🐾",
-      "sourceName": "Life.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUnkyQzRZOGdEVnZ1c0ZnY2NuQU9BZWU5d2VjT1ZSS2JxelZkNUhmNWN1cjVjbndoNTd1cmZTZml6QjRPRXE5WWRLMXVieW1vOVk3blF6dmZTTkJHRnJ0bjUwN0JkUHkwM0lXakEyWEl3WnltYW12eGwxRHdTa3M5ZGNPTm8wZldDa0VVNXVGblZWRkJj?oc=5",
+      "sourceName": "НИА Самара",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdGFwcTRqb3A3YjZaa0diUEU1RjFVZXU1UFhrTHJRU21XR09YMzY5Y3lJeDYwV2lOcVl6dkxmX01tMnYyZ2RHcDNEM1lzR1NhNEp4cng4YmMwSThvWmJpTTN3NUNlNzdYSEttTFBGM3k2Tm1ucjZxNHVIQ205RnlpOUdYbGI0WGlxTmZQUUZxaElvNUZMYm5BZC1oNURtRHdvb0JqUzZmelhHRm5ITHNQQjZONXJsZDRVc1AyRFRhV3pMdw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-03T08:45:53Z",
-      "likes": 26
+      "publishedAt": "2026-12-03T13:17:00Z",
+      "likes": 35
     },
     {
-      "id": "p_animals_news_4180988526",
-      "title": "Новые правила содержания питомцев в Беларуси: что предлагает проект постановления Совмина - VITBICH…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: VITBICHI.BY.",
+      "id": "p_animals_news_925260301",
+      "title": "Ивановский центр «Легенда» спасает медведя Гошу, который 20 лет провел в клетке - Известно.ру",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Известно.ру.",
       "emoji": "🐾",
-      "sourceName": "VITBICHI.BY",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ1lTY19VZURuY3lFQzUxbzFqQ095bFIzV0tSYm5RMTEyOFJGb3UxSHRBUVNueUswVFV3RV91UnRkZFhVN2VIUGNUMUhQckd3OHoxZURCNndXOEVyYU1rUHRwaVNUWF8zbkdFVHBLejVaLTN2VVpieVdmZDdxQUwzc0tydTgtNWRaendRdldkUnRkRmxaWjg3akpsemNUVnE3U3ZXMnp3Y2Rlcjk1OHVJSWFNcXFpVURvZURncnpJSy14UjRqaFd6WU1TNUhnYW1w?oc=5",
+      "sourceName": "Известно.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaVlEMU43X0g4QTFXUnczUjFGdm4xZy1iVUxCYU9Mblg2OWlOeXhmN1NjSlpBSlJDNUJJWmZVb1g0UVliS1JQd1o5cWhNcmgzZ1d2WnJBYlo2VTBQbEw1YzJLNnllN3VsX0tOX1FscEppRHVYTW9xM1VWLWZNMkZtcmVDdmhLQW9Qa3VWV2pGWmxSekszMTRvSUVlMUdnSS10cWdfNk9QclR4U3BaXy1RVk5XRzA?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-03T07:45:08Z",
-      "likes": 88
+      "publishedAt": "2026-12-03T12:53:05Z",
+      "likes": 74
     }
   ]
 }
