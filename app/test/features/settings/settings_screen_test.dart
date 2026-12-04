@@ -23,7 +23,7 @@ void main() {
     PackageInfo.setMockInitialValues(
       appName: 'Dreem World',
       packageName: 'com.dreemworld.app.dreem_world',
-      version: '1.1.20',
+      version: '1.1.21',
       buildNumber: '22',
       buildSignature: '',
     );
@@ -32,11 +32,11 @@ void main() {
       ProviderScope(
         overrides: <Override>[
           currentAppVersionProvider.overrideWith(
-            (Ref ref) async => '1.1.20+22',
+            (Ref ref) async => '1.1.21+23',
           ),
           appUpdateInfoProvider.overrideWith(
             (Ref ref) async => const AppUpdateInfo(
-              currentVersion: '1.1.20+22',
+              currentVersion: '1.1.21+23',
               latestVersion: '1.1.18',
               releaseUrl: 'https://example.com/release',
               downloadUrl: 'https://example.com/app.apk',
@@ -68,7 +68,7 @@ void main() {
     PackageInfo.setMockInitialValues(
       appName: 'Dreem World',
       packageName: 'com.dreemworld.app.dreem_world',
-      version: '1.1.20',
+      version: '1.1.21',
       buildNumber: '22',
       buildSignature: '',
     );
@@ -77,7 +77,7 @@ void main() {
       ProviderScope(
         overrides: <Override>[
           currentAppVersionProvider.overrideWith(
-            (Ref ref) async => '1.1.20+22',
+            (Ref ref) async => '1.1.21+23',
           ),
           appUpdateInfoProvider.overrideWith((Ref ref) async => null),
         ],
