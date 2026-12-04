@@ -1,10 +1,14 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import '../../core/config/app_info.dart';
 import '../../core/theme/index.dart';
 import '../../core/widgets/index.dart';
+import '../../data/models/app_update_info.dart';
+import '../../data/providers/app_update_providers.dart';
 import '../../data/providers/auth_providers.dart';
 import 'widgets/theme_picker.dart';
 
@@ -102,9 +106,8 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                           title: 'Персональные рекомендации',
                           subtitle: 'Подбор с учётом ваших интересов',
                           value: _personalizedSuggestions,
-                          onChanged: (bool value) => setState(
-                            () => _personalizedSuggestions = value,
-                          ),
+                          onChanged: (bool value) =>
+                              setState(() => _personalizedSuggestions = value),
                         ),
                       ],
                     ),
@@ -161,6 +164,17 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                     ),
                   ),
                 ),
+                if (!kIsWeb &&
+                    defaultTargetPlatform ==
+                        TargetPlatform.android) ...<Widget>[
+                  const SizedBox(height: AppSpacing.xl),
+                  const _SectionTitle(
+                    icon: Icons.system_update_rounded,
+                    text: 'Обновление приложения',
+                  ),
+                  const SizedBox(height: AppSpacing.sm),
+                  const _UpdateCard(),
+                ],
                 const SizedBox(height: AppSpacing.xl),
                 const _SectionTitle(
                   icon: Icons.logout_rounded,
@@ -251,13 +265,17 @@ class _PrivacyToggle extends StatelessWidget {
       subtitle: Text(subtitle, style: AppTextStyles.caption()),
       value: value,
       onChanged: onChanged,
-      thumbColor: WidgetStateProperty.resolveWith<Color>((Set<WidgetState> states) {
+      thumbColor: WidgetStateProperty.resolveWith<Color>((
+        Set<WidgetState> states,
+      ) {
         if (states.contains(WidgetState.selected)) {
           return scheme.primary;
         }
         return scheme.outline;
       }),
-      trackColor: WidgetStateProperty.resolveWith<Color>((Set<WidgetState> states) {
+      trackColor: WidgetStateProperty.resolveWith<Color>((
+        Set<WidgetState> states,
+      ) {
         if (states.contains(WidgetState.selected)) {
           return scheme.primary.withValues(alpha: 0.4);
         }
@@ -267,6 +285,114 @@ class _PrivacyToggle extends StatelessWidget {
         (Set<WidgetState> states) => scheme.primary.withValues(
           alpha: states.contains(WidgetState.selected) ? 0.7 : 0.3,
         ),
+      ),
+    );
+  }
+}
+
+class _UpdateCard extends ConsumerWidget {
+  const _UpdateCard();
+
+  Future<void> _openDownload(BuildContext context, String url) async {
+    final Uri uri = Uri.parse(url);
+    final bool opened = await launchUrl(
+      uri,
+      mode: LaunchMode.externalApplication,
+    );
+    if (!opened && context.mounted) {
+      ScaffoldMessenger.of(context)
+        ..clearSnackBars()
+        ..showSnackBar(
+          const SnackBar(
+            content: Text('Не удалось открыть ссылку на обновление'),
+          ),
+        );
+    }
+  }
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final AsyncValue<AppUpdateInfo?> updateAsync = ref.watch(
+      appUpdateInfoProvider,
+    );
+    final AsyncValue<String> currentVersionAsync = ref.watch(
+      currentAppVersionProvider,
+    );
+    final String currentVersion =
+        currentVersionAsync.valueOrNull ?? AppInfo.version;
+
+    return NeonCard(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: <Widget>[
+          Row(
+            children: <Widget>[
+              Icon(
+                Icons.android_rounded,
+                color: Theme.of(context).colorScheme.primary,
+              ),
+              const SizedBox(width: AppSpacing.sm),
+              Expanded(
+                child: Text(
+                  'Версия приложения',
+                  style: AppTextStyles.bodyBold(),
+                ),
+              ),
+              Text(currentVersion, style: AppTextStyles.caption()),
+            ],
+          ),
+          const SizedBox(height: AppSpacing.sm),
+          updateAsync.when(
+            loading: () => Text(
+              'Проверяем наличие обновлений...',
+              style: AppTextStyles.caption(),
+            ),
+            error: (Object _, StackTrace _) => Text(
+              'Не удалось проверить обновления. Проверьте интернет.',
+              style: AppTextStyles.caption(color: AppColors.error),
+            ),
+            data: (AppUpdateInfo? info) {
+              if (info == null) {
+                return Text(
+                  'Не удалось получить информацию об обновлении.',
+                  style: AppTextStyles.caption(color: AppColors.textSecondary),
+                );
+              }
+              if (!info.hasUpdate) {
+                return Text(
+                  'У вас установлена последняя версия.',
+                  style: AppTextStyles.caption(color: AppColors.textSecondary),
+                );
+              }
+              return Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: <Widget>[
+                  Text(
+                    'Доступна новая версия: ${info.latestVersion}',
+                    style: AppTextStyles.caption(
+                      color: Theme.of(context).colorScheme.primary,
+                    ),
+                  ),
+                  const SizedBox(height: AppSpacing.md),
+                  NeonButton(
+                    label: 'Скачать обновление',
+                    icon: Icons.download_rounded,
+                    expanded: true,
+                    onPressed: () => _openDownload(context, info.downloadUrl),
+                  ),
+                ],
+              );
+            },
+          ),
+          const SizedBox(height: AppSpacing.sm),
+          Align(
+            alignment: Alignment.centerLeft,
+            child: TextButton(
+              onPressed: () => ref.invalidate(appUpdateInfoProvider),
+              child: const Text('Проверить снова'),
+            ),
+          ),
+        ],
       ),
     );
   }

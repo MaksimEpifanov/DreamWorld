@@ -8,7 +8,9 @@ import '../../../core/theme/index.dart';
 import '../../../core/widgets/index.dart';
 import '../../../data/models/planet.dart';
 import '../../../data/models/profile.dart';
+import '../../../data/models/app_update_info.dart';
 import '../../../data/providers/app_providers.dart';
+import '../../../data/providers/app_update_providers.dart';
 import '../../../data/providers/notification_providers.dart';
 import '../../../data/providers/planet_providers.dart';
 import 'widgets/galactic_home_system.dart';
@@ -39,6 +41,8 @@ class _PlanetHomeScreenState extends ConsumerState<PlanetHomeScreen> {
       child: Column(
         children: <Widget>[
           const _GalaxyHeader(),
+          if (!kIsWeb && defaultTargetPlatform == TargetPlatform.android)
+            const _UpdateBanner(),
           Expanded(
             child: LayoutBuilder(
               builder: (BuildContext context, BoxConstraints constraints) {
@@ -200,13 +204,89 @@ class _PlanetHomeScreenState extends ConsumerState<PlanetHomeScreen> {
   void _dismiss(String id) => setState(() => _dismissedCards.add(id));
 }
 
+class _UpdateBanner extends ConsumerWidget {
+  const _UpdateBanner();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final AsyncValue<AppUpdateInfo?> updateAsync = ref.watch(
+      appUpdateInfoProvider,
+    );
+    final AppUpdateInfo? info = updateAsync.valueOrNull;
+    if (info == null || !info.hasUpdate) return const SizedBox.shrink();
+
+    final String dismissed = ref.watch(dismissedUpdateVersionProvider) ?? '';
+    if (dismissed == info.latestVersion) return const SizedBox.shrink();
+
+    final ColorScheme scheme = Theme.of(context).colorScheme;
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(18, 0, 18, 8),
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+        decoration: BoxDecoration(
+          color: const Color(0xD90A1B33),
+          borderRadius: BorderRadius.circular(16),
+          border: Border.all(color: scheme.primary.withValues(alpha: 0.55)),
+          boxShadow: <BoxShadow>[
+            BoxShadow(
+              color: scheme.primary.withValues(alpha: 0.18),
+              blurRadius: 18,
+            ),
+          ],
+        ),
+        child: Row(
+          children: <Widget>[
+            Icon(Icons.system_update_rounded, color: scheme.primary),
+            const SizedBox(width: 10),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                mainAxisSize: MainAxisSize.min,
+                children: <Widget>[
+                  Text(
+                    'Доступна новая версия ${info.latestVersion}',
+                    style: AppTextStyles.label(color: AppColors.white),
+                  ),
+                  const SizedBox(height: 2),
+                  Text(
+                    'Откройте настройки, чтобы скачать обновление.',
+                    style: AppTextStyles.caption(
+                      color: AppColors.textSecondary,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(width: 8),
+            TextButton(
+              onPressed: () => context.go('/settings'),
+              child: const Text('Открыть'),
+            ),
+            IconButton(
+              tooltip: 'Скрыть',
+              onPressed: () {
+                ref.read(dismissedUpdateVersionProvider.notifier).state =
+                    info.latestVersion;
+              },
+              icon: const Icon(Icons.close_rounded, size: 18),
+              visualDensity: VisualDensity.compact,
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
 class _GalaxyHeader extends ConsumerWidget {
   const _GalaxyHeader();
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final Profile? profile = ref.watch(currentProfileProvider).valueOrNull;
-    final String? mainPhotoUri = ref.watch(mainProfilePhotoProvider).valueOrNull;
+    final String? mainPhotoUri = ref
+        .watch(mainProfilePhotoProvider)
+        .valueOrNull;
     final ColorScheme scheme = Theme.of(context).colorScheme;
     return Padding(
       padding: const EdgeInsets.fromLTRB(18, 8, 18, 8),
@@ -256,9 +336,7 @@ class _GalaxyHeader extends ConsumerWidget {
               if (!narrow)
                 Text(
                   'Галактика возможностей',
-                  style: AppTextStyles.caption(
-                    color: AppColors.textSecondary,
-                  ),
+                  style: AppTextStyles.caption(color: AppColors.textSecondary),
                 ),
             ],
           );
@@ -801,4 +879,4 @@ class _RoundIcon extends StatelessWidget {
       child: Icon(icon, color: Colors.white, size: size * 0.52),
     );
   }
-}
+}
