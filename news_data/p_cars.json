@@ -1,9 +1,20 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-04T01:04:12.139498Z",
+  "updatedAt": "2026-12-04T05:15:56.677190Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cars_news_267183125",
+      "title": "ВТБ возобновил приём заявок на льготные автокредиты - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "emoji": "🚗",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMkVaeFVLNEFtRThNalY5SFhSUi02TUhwWnNveHRVRE9hTXVsbGlWbGZkZUxQZkRBYU5QZzhsbWVRTFA5Qlk0V0tPREJTUHhqYnRSU29HSTdWSWZ3Z3BBTkF4NDhXVF9XeERON0t4bUprTjUyR18ydF9lSDFmWndvS3VwTHFDX2g5V0p0NldUMTXSAZQBQVVfeXFMT0VoWURpYXRpMEdZOVVobjRrMnozM0RMOEpsZ05EeUZ4MTZSZzVFYVhVQTQ5TGE1QVlCZkdWVDhHa2tuRVh6Nmxta1BVWUlVQUtZcTJIZFNnb1lKUVFBQ0tGZFc3UFFMRm9wNWItVi1qU2J2UnAyMk5UenNYWjdkeGpVNmNubDd6UDh6ZEVxSWJzSUphNg?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-03T13:07:32Z",
+      "likes": 44
+    },
     {
       "id": "p_cars_news_2944797184",
       "title": "АВТОВАЗ объявил декабрьские спецпредложения: LADA Granta доступна от 640 тыс. рублей - Тарантас Ньюс",
@@ -27,6 +38,17 @@
       "likes": 64
     },
     {
+      "id": "p_cars_news_368880825",
+      "title": "Reuters: Audi и Volkswagen обсудят строительство завода в США 7 и 10 декабря - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "emoji": "🚗",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaGRybHNvTE93b041X1R4WTEzZXBZYXVtRFo2eHlHYW1nTmtHbUpzZkxLU0xOdGszNE53NmdCUk4wS0lCczdpZEdKVDBQSnVmS09Delcyd0RITG5PX0g4YnZzUVI2WE9icTEyN0x1bHdER0hBRlpMVWx6Z2VReE1ZdjJUZ00wMnlzVW9FbGpkZWhxQWpRX0U5N0dxVzBYQzZBSGtRQU5Va0x6b0M0THdpWlZ6Z9IBtwFBVV95cUxQS3NtbFVfSUJCV3F1em5MSFZyalBvRHFYMUt3M01nM0ZyVzY1LXM1TXNKcmdqU3U2ZF9DSHNzU1BNLTNmOXVUU2FoN3Y2MWJ6MGl2eWlhblJHNmZPM2dJWjB3N1dqanM5MDV3VkhrYS0zd09nbldJQ2NLLU1YV1ZnQmlHZDhmZGZ0TlpHNEg4bG5Ia0t5WHRwc0JsZVF0NElqd2NrOWxsSVl2NzZWWHBpVzhwNDdwaGM?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-03T11:08:54Z",
+      "likes": 92
+    },
+    {
       "id": "p_cars_news_2061216083",
       "title": "В Иране подготовили замену пикапу Zamyad на базе Nissan Junior 1970 года - Тарантас Ньюс",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
@@ -36,28 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-03T11:08:53Z",
       "likes": 62
-    },
-    {
-      "id": "p_cars_news_1037796724",
-      "title": "Автобус НЕФАЗ вошёл в сотню лучших товаров России в 2026 году - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
-      "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmYwSENFM0YyOFhhLVZtNHFHVjFkSmN4VlFFLUdrTURpdzNZQUR6WkJDZlg0cE9ydGV5VndqTTNsb3NFNWREMU9EektwTlJmSnM0RUhjdkNGNG5QRUJFRkRPSWFNQVlOdTRNUFMwTXN4ZUh5QTNiZXdrUzRRQmg2SlIyQ2xUazVlSUpVS0NBLWRWaW9KczlfSGNYYnEzS3dZY3lv0gGnAUFVX3lxTE82eFZPaTROcWh3bDIxLVdDN2xfYWFWWXZQSTFmbktTLW1HeW9ld2ZhRFVOOEFUNUxoMzF3MGtUMVhwSmxESUpGN1BOSHNLQ3V4dVQybGYzY2laMEE0NkhGRVNwS0xJcTRwenZFcVBUMV9sUVdiUGZuSENBajNBdkNMa0h5TExpZHE0cTY5eHZwZjcxb1RRM3h3cFlHWWFIY0xGbDB3Yy04?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-03T10:44:37Z",
-      "likes": 46
-    },
-    {
-      "id": "p_cars_news_390593766",
-      "title": "Автомеханик Степанцов объяснил, как открыть замёрзший лючок бензобака - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
-      "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeTRETWZoQW1aZDJhdFVXV1VpNEpORVVfT2ZwR0lRWkk4Z2dILXBqUnBnOG1mYU5jdVVOdmswSE5uMzlwLUxONzVFeGZIQTl1ZGFxYXZyUUlkbnRzTlpGZjlLWkl4QUlObEhkbW1EMVpyR3NBbmh1WVVZa2cyby0zdkdDaHJLYlBXZV9ScldyR1hQbEVhbHdhbmlYeXdlS1pLaEIyRTZ6T3h6UkXSAa8BQVVfeXFMUFk1bFkzSEMyRkVCbkx3WE1rdEJjNi1GV0pweTlfZXVjQ25na3phOW5TdGRfdVJhMmZveDAycTF5ZWRndHVqa0gwTEtTT3RDNlg5U0pwNlJyMGxla1hUYm1LZDBleWdITGVPa0lpdHUxM3UxMndMT2tXbjl6dDdnM2E3MS14aFB6c1h2aFdHZzhDZFRJT3owMm1tZXlVUVRmMTQ5al93OGYwdXhzYWUzOA?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-03T09:48:27Z",
-      "likes": 42
     }
   ]
 }

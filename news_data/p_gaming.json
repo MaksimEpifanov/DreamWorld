@@ -1,63 +1,63 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-12-04T01:04:12.139498Z",
+  "updatedAt": "2026-12-04T05:15:56.677190Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gaming_news_2858863091",
-      "title": "Японские ученые выпустят VR-игру, которая улучшила зрение участникам эксперимента - Shazoo",
+      "id": "p_gaming_news_38478247",
+      "title": "Silver Palace представили на AGF 2026 за десять дней до релиза - GoHa.Ru",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
+      "emoji": "🎮",
+      "sourceName": "GoHa.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVWxPZ2pSYU4wNm91bFZZVTVlemQ0ODBvRW9DcWhNcnJiVy1USVdoYXJrX21MOC1OUnVITGVyZE9UdmNDeVEzOXFtZThvYWFpampta3Brc1ZTZHU3d3o2ME1TQklhMFk3VWw5bmdiZk96ZFR2WnJjTmFkcU4tby1wcXZndUtYcnlxWHV6QTd1Z1g0WjA?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-04T05:07:11Z",
+      "likes": 31
+    },
+    {
+      "id": "p_gaming_news_4079921253",
+      "title": "Petit Planet вышла: игра о заботе о своем мире - GoHa.Ru",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
+      "emoji": "🎮",
+      "sourceName": "GoHa.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zd0cyaUlMTWEzRGh2RUpkTHZlb3pvdF9NWkNKWFo5cWVyT29fTGx0Ni1QZEdyMEktMkgyVGNIQmxCQURBMUluS1R2M3pxQVJNRUNycGJhQkViU3FfX2oxUEhPd0l1MnlwVTh1dG5acXY5b1FlMFBuYUNtNWFHUQ?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-04T05:05:44Z",
+      "likes": 7
+    },
+    {
+      "id": "p_gaming_news_3186100582",
+      "title": "Афиша Петербурга на выходные: фестивали, игры и праздничная ярмарка - petrograd.ru",
+      "summary": "Кооп, рейды и вечерние катки. Источник: petrograd.ru.",
+      "emoji": "🎮",
+      "sourceName": "petrograd.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KMGxwWDRIdnRLYlBpRjVXLTZYWVpvSUktbFFzaXNVTG5jd2IzTU5SSkRYaVJ2Q0Z5TDFOZjByWExycXRrOHNVRkFWRWU5QjFTYXJrRQ?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-04T05:02:00Z",
+      "likes": 29
+    },
+    {
+      "id": "p_gaming_news_2144359791",
+      "title": "Take-Two через DMCA закрыла 11 репозиториев GitHub с неофициальными ПК-портами GTA 6 - Shazoo",
       "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
       "emoji": "🎮",
       "sourceName": "Shazoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR1VNbGdobktsSWQ4Uk1IcUw0dWF5N1hFcGRrVXIxNGZ3OGFISms5NHQ2T0oyV1ZHOEdkYjVlZGtBTHI0dWZPMkNjNGtnSFBIdlhIaDZwVlZ2WmNfbXRsMGIxNHNocEpKQ0tXQTQzOEloSFRkeXF3VDM4bXp0ZFZhOGt1V3dQWjhVVDZlRHJVSGpfSEFzYkZhYk44VnBRMGc3clNVd2VpeHg5aG9MQ2ZFUlAwX0pzVkpnLVhr?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQXJQaEc3U2l6WnFOdFpLU1E2TUdlT2dPYjN3cEtnNVRMekFXLV8wbFlEQkdiVTEwYTBESXpVM0ZVcVdsaGlWUjNmMzhsbkRpQXg0MWFKLU9Ta09zUjMtMXRpOEhXd05FYURxRHFtQ2JKNjZqNEhoaC1tRVN5YVVtV1pMTHBNTk53b2owUVpFbWJ5UHZaaHNwYUNOTWpBREFhTEhUQmhnSWF6aDM0ZnpzQUlIRmh2bUVla0J3?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "likes": 22
+      "publishedAt": "2026-12-04T05:00:00Z",
+      "likes": 64
     },
     {
-      "id": "p_gaming_news_2758317763",
-      "title": "PlayStation Link появится в новых игровых аксессуарах - games.gg",
-      "summary": "Кооп, рейды и вечерние катки. Источник: games.gg.",
+      "id": "p_gaming_news_1787000970",
+      "title": "Marvel's Iron Man: кто в трейлере и чем игра не Iron Man VR - Dead Brush",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Dead Brush.",
       "emoji": "🎮",
-      "sourceName": "games.gg",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPZ1Axa0g1amZFZTVwM2ljYWh3MTBzNFVwRjZkZ2lFQVlUUnNfS05CNFZlWC0weVV3RUdZXzFYM01Kd0RaNFo3SkVFdmdYS1BWclBsZFhEWGtTRHdUazVOQXp4RmlVSFBDckM4ZHlKUjBCa3Z3MzFDZWhHNzE1Z3FTeC1VRTktLTFnX0E4dlZqZU5rU1ZxUDdtMDFUX013Sl9hel83REZ6SkwxeUZobVAtc0cxd1dTaGthd011aXB6bUpkcWFVVW56NU83NGNOMnlSQi1jby1CYU9DaWZZVmZyRHJRZDAteFZhZHl6Q1Q3Ymt4R1pPOVg0LWtqWUEtNElGMU94SjZCMGVRZS1TV1k5bk1vQ25SaTRJVTlDcHVaWVdhejE5X3BEekQtTHpnOXo3WGpVWFR6WWtqT283WFVKb2w0b25sNlJWS0EzWXJxTmlDLWZ3a3VFeXc3UQ?oc=5",
+      "sourceName": "Dead Brush",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52SFI2R2tITnFNTVlKN1BhQ3ZTVldiQmdkSHJBSHpIRE54NlFLZkFCZUFrejFTNkY2ZVJiMzF1ZnhVMzhYVUlseGVaS2ZZYXIzTk52NzBZdTBVcW9EQ1lrTFJVcDQ5Y1pwaE9KTFlfQXBGX1k?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-03T23:29:09Z",
-      "likes": 63
-    },
-    {
-      "id": "p_gaming_news_2753570669",
-      "title": "Почти 50 % всех новых игр в Steam в 2026 году созданы с использованием ИИ — SteamDB - Клуб DNS",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Клуб DNS.",
-      "emoji": "🎮",
-      "sourceName": "Клуб DNS",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS2UzNEhYNEZpNFNCSjctMmNkbGlYM3g5WHJZZHZGVlRpZ2Vpc1o1Y1dKNERRT3hZcUVFbm1Eem5XZXF6MzJCZ3NMQWYwOVBwY2tqYlQ5QlBaR0wwRjhVT3JMRVdQMXp4QlVCUVNacXIyUWRjazF4VFBySFlSX0JPQ05yOFBLaWVYT1JleGZTVmZZeXZkOUJSa20wM3FIMlZBamk1RWhhdWRGZWZ30gGsAUFVX3lxTE5LZTM0SFg0Rmk0U0JKNy0yY2RsaVgzeDlYcllkdkZWVGlnZWlzWjVjV0o0RFFPeFlxRUVubUR6bldlcXozMkJnc0xBZjA5UHBja2piVDlCUFpHTDBGOFVPckxFV1AxenhCVUJRU1pxcjJRZGNrMXhUUHJIWVJfQk9DTnI4UEtpZVhPUmV4ZlNWZll5dmQ5QlJrbTAzcUgyVkFqaTVFaGF1ZEZlZnc?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-03T23:28:03Z",
-      "likes": 90
-    },
-    {
-      "id": "p_gaming_news_856683085",
-      "title": "В Канаде бьют тревогу из-за азартных игр среди подростков - Наш Ванкувер",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Наш Ванкувер.",
-      "emoji": "🎮",
-      "sourceName": "Наш Ванкувер",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV2NzVUFELVNSVjhaZkJnWU5pNk4xUmJ4NmRVc3dsQzRXLXJvNXBjdnA0Qm9uNzRxQlVhLU53eXM5LUJZdTY5bm00Rm5uVG1QNDkxYlpPYU1nOFM4aS1SUzA5cURfdnVMQlVtLWJSdjl4R3otWkpKV2dEWGZ5UTgwdTVJZDkwS3lMUEdIOA?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-03T23:15:24Z",
-      "likes": 9
-    },
-    {
-      "id": "p_gaming_news_1566191062",
-      "title": "Разработчики State of Decay 3 рассказали, как предыдущие игры повлияли на создание новой части - iX…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
-      "emoji": "🎮",
-      "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdk1WYjVYczZIaDBFcEtqYlZiN2tqQVRQcndESzhoTWZ6N2lWZ044OWVmaUpjT1hOVEdmR0kyaEtJZ3RVSzduV2I3QUhrc2xEeUVjeEt6QUttN2J2ZG0ya3VIWlVPVGxDd3N5UWVyNHV5N0hkOU5DUVJPMGFVUUV5MDB6b2NheC1vWXJ4YVBZOG9xRXVmUWdyZm54b2VkY2U0RTFPbGFEa1JfcjhfX3pFeXhTczhPT3VtQmFPMUlzdm5Ia1JRTzZycjE1OXhjY2UzZHfSAdcBQVVfeXFMTXpEWDZ0WEY1dnRsbW1pTm8yMXp1WVpsbzFMNlpzVHByb3hSS2xaazlKWXBLdTA4VDRlWXZsRVZZajI1U0NqMVVuX1N0V28zdEZOLWQwTzFWVG9OZzJXN1k4NWJyR2cxYk5JNFZxV1ZRRGstWkJhQW56MXZjTjVkWU1seHNLZDBFdkdtSFMtNGNzcmpZdGF5YmpOR1R4N1d0bmktZjhPSm5oMkdzcnM2aDJkSFJlUGNoU0VSRG5scC1MSHVVb3FKTTBxTXpmMGtObzQ4SHl0NUE?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-03T21:47:00Z",
-      "likes": 87
+      "publishedAt": "2026-12-04T04:59:32Z",
+      "likes": 54
     }
   ]
 }

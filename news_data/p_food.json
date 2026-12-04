@@ -1,9 +1,31 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-04T01:04:12.139498Z",
+  "updatedAt": "2026-12-04T05:15:56.677190Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_1971058540",
+      "title": "Калина на столе: раскрываем секреты удмуртских блюд. Рубрика «Рецепты для „ОГ“» - Областная газета…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Областная газета | Свердловская область.",
+      "emoji": "🍜",
+      "sourceName": "Областная газета | Свердловская область",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Nei1PMUo2MzBLSUpRQVFENlRCbWcwTENzMzIwQWZsdDVLTmhkajVzLUE4NkdYcUJhN3c4aV9qby1DSUVPQ0dHOFV3UlVVaVZXUWhn?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-04T04:30:53Z",
+      "likes": 38
+    },
+    {
+      "id": "p_food_news_4221867687",
+      "title": "На горнолыжных курортах Южного Урала внедрят новый стандарт русской кухни - 1obl.ru",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: 1obl.ru.",
+      "emoji": "🍜",
+      "sourceName": "1obl.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY1E1YnVEbTlZX1FReGlSUVFITC1yRnJwU2JTQ3NmcDBZMkpudmtYcHBBdV9EckRwZE1ReVUxQ2djdklJdFd2MDBPeXhBQnMweG9Jb2d5Y0dtc3pTYWtFbE1HUTZYSWpBYnhoVFpSLUdLQjZIaWU4NWJObGg4eXBuOFFxamVCcnRRVDFlQ2cySi0yUVU0dXM2TzRQbWdQNEJyNE5CRS1kTnY1aTBRR1dVMXJZWUpUWWRQ?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-04T03:54:00Z",
+      "likes": 73
+    },
     {
       "id": "p_food_news_2339289074",
       "title": "22 декабря в Пушкинском открывается выставка о гастрономических традициях «Искусство про еду» - Мос…",
@@ -12,52 +34,30 @@
       "sourceName": "Москвич Mag",
       "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV3NPNkNVcjdZM2YycFN3dHRiT0s4bVYyZS1BQmlxTFZhaTgxZm1OMDhrREpuR1NSQ3F2eVVFbUFqQUtQT3ZDVVhZTDg2VVdJcGdQbjhFSVZNdkhWX3J1NmNUU0JfUDJVZWh1X25TSnF6ZE1GdGptS1lNcGVtX3R0NlNaSUh4Uzc4T3NOS2ZWQ0MwOHhlNDk3c0dJanhYbV8wNEZDRU5TcmtiQ1hOdnAyUUlNbVNDQjVNUWMtdnkzamJYY2dHYkE?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-04T00:22:47Z",
+      "publishedAt": "2026-12-04T03:15:08Z",
       "likes": 76
     },
     {
-      "id": "p_food_news_1821686586",
-      "title": "Более 1800 новгородцев проголосовали за блюда на фестивале русской кухни - Новгородские ведомости",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Новгородские ведомости.",
+      "id": "p_food_news_2563295470",
+      "title": "К ссорам и неудачам: какие блюда нельзя готовить на Новый год 2027 - Главред",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Главред.",
       "emoji": "🍜",
-      "sourceName": "Новгородские ведомости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qSVFfOFFhekNhSE91QVVFTkJyakpwQmQzVzVTVkljOHFOam1nNkNoWlhGVDBCcVVGS3BSejhpUmxxcno0bUg1RkRNMW5rNW1yRmJwbG9kUQ?oc=5",
+      "sourceName": "Главред",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMXFYeUk3NXFWTWpuUVdSLVR6aGItR0o5bUljSnFLM0JjVlNMU25tNjlSbW0tMEItWnA5MTFGMjRXRjlySElZTVJQckxfR3BKdEdKYmdBVllHV0t6T0JoNWduZ3Z5SnBzaGUtM2Z1eUZwQlBhWHR4UFROWHJFWDNRTUJWY0JKaVoxR09YYmhwTEplWVlidXo0RnRqSWRnSU9GNDBBSlBvVmtYajFvTkUwbmxn0gG3AUFVX3lxTE1nWW5VeFpmMXMwOGR3Tk0yaGd6eDlfcGtqbjViWWYwRnV1TU9vX19IdmV0eXlObE9ycko4ZjR5QlBqZ3R0bDlYa2oyVExjSEprSzA5aUQwN0hFcTVtNUhKU0dEZ1d2MXI3OG5wTEZDQktjY1pLdlVVNHFBQ2wzM3R0Z0JuX3dUWlI0WFZaQlhpUkNaN01GZ2F4RVZjRjdZUm9tWWJyZjhIWVdsTGdqbmFzRTR6SlFfUQ?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-03T19:08:00Z",
-      "likes": 22
+      "publishedAt": "2026-12-04T01:03:00Z",
+      "likes": 60
     },
     {
-      "id": "p_food_news_1998224677",
-      "title": "Как сделать оливье полезнее: врач подсказала, что заменить в главном новогоднем салате - PNZ.RU",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: PNZ.RU.",
+      "id": "p_food_news_988364199",
+      "title": "Сколько будет стоить новогодний стол на Кубани: продукты, блюда и их стоимость - kubanpress.ru",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: kubanpress.ru.",
       "emoji": "🍜",
-      "sourceName": "PNZ.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc1BHMVBGYVZrUG54eTl6RFpZQkpLSTdLQVJQeV8xZDFSTnF1b29SVThwRHdVT3JMY0lSbDA4c2NlYnZNSjZ0OXRYeW1ERUpFcXlfbE5fLUpJWVhtQjFLaEdEMEpzZ2FlYWdXY2E4dm5HUTVYdjRmd01jU2tOSGhfNWlBOFlYajVKbEpBMWc5aHNjd2QwWi10Q0k3SGVXanZDbk43N2tZbkl0QQ?oc=5",
+      "sourceName": "kubanpress.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRHB1UTVNLXdzR0hsWFUyMG9OOGkwNmF5dFF4WGlkYTdzWVFPSllDZTlqY1ZFTmgyR0VWclhEQmNFQWdwUjRXemVKMnpXOVUwOEt4OFdBcW5TLVl1Mlp1WWsxUGJCZU9xVDFqQ2Z1QjZpa1FRa0hmZ1Y0d0VSREZXWnlUY1RIZHZlQU8zcVNud1R0SGMyTTcydnphSF9SSXZmT3VHd0ZUSURLazFtYWNnNDBRb2hFTF9oTE9Ebw?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-03T19:00:00Z",
-      "likes": 90
-    },
-    {
-      "id": "p_food_news_4166301916",
-      "title": "Оливье: в какие времена этот салат был самым вкусным - Эхо Москвы",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Эхо Москвы.",
-      "emoji": "🍜",
-      "sourceName": "Эхо Москвы",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOellUemZxWmx6VXVrMV9fb2xWMkFaNURnTXBlRUxDMzN4Vjd0ampXN2xvSHBLOWc4YS1hYzdtRTdNZHFfbG9QTWszMmIxbEpNeVRZWExWUXk5cUR5NFdSSWR3bXFfZVczZW0xZDJ0QWtWN3RnVW1IUkdrN1lxWi0zd1pIWWRJSGxHSnc?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-03T18:20:42Z",
-      "likes": 5
-    },
-    {
-      "id": "p_food_news_640684933",
-      "title": "Оливье: в какие времена этот салат был самым вкусным - Русская семерка",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Русская семерка.",
-      "emoji": "🍜",
-      "sourceName": "Русская семерка",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2bEM4aFVPUDh5ZmFZS2tVNFV6UjJlNEtfUGQ4RzlQZXExUDN1N2JLUTFzR1Y3R0RtcHpHUEl5SG5fWmlCcF81RjY3dGhfb0dkYjVLdXZoVjZYaFlKUm1IQVctRWVud0NXSUhMNTVONVBJTTg?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-03T17:49:55Z",
-      "likes": 15
+      "publishedAt": "2026-12-03T21:12:00Z",
+      "likes": 89
     }
   ]
 }

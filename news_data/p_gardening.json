@@ -1,19 +1,41 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-04T01:04:12.139498Z",
+  "updatedAt": "2026-12-04T05:15:56.677190Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gardening_news_446737253",
+      "id": "p_gardening_news_3093207442",
+      "title": "Урожай клубники станет вдвое больше: простые манипуляции после схода снега гарантируют крупные слад…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Про Город Ярославль.",
+      "emoji": "🌱",
+      "sourceName": "Про Город Ярославль",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9QQjcxcGs0QkRGaENndXZxMmNWbFN5N2c3UWZSVDV5ay1TM2h2V3ZidG1qay1MWGhXbHdGSzBUQ1RrWE9lT0JXYw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-04T03:45:36Z",
+      "likes": 46
+    },
+    {
+      "id": "p_gardening_news_3024137345",
+      "title": "Выращивают яблоки и виноград вопреки морозам. Иркутскому клубу садоводов-опытников имени Томсона ис…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Иркутскинформ.",
+      "emoji": "🌱",
+      "sourceName": "Иркутскинформ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYjJBM3J0UlhrZlZvWDJpWElrcjludEczNHpfQmJDZEZTZmh1bm5FYjV0VU02LVJLMTFMMWxvMlpJWHFqZHJJSkZPVHNra09Gb3BRdW9xMGVxXzNhaUExb1F0NWtQRDNYNlNYS2xaalc0T3ltbU5GaE5Remx3d1lsTnFyN1FNWFcyRzh1cTFRSVZNLVlRSkNub1NKQi10T3NaWHVCX0pSSFBNWERLdVkyQm10S1NCZG5nYVd5YmZfc1BRYmI3Ul9pSm5PenJ2YmhMeVZWTEowT1p4dEVFQkptODB2QklzQktzV3pMWU43b0k?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-04T02:08:16Z",
+      "likes": 36
+    },
+    {
+      "id": "p_gardening_news_151103904",
       "title": "Чем укрыть хвойные на зиму, чтобы они не пожелтели весной: совет садовода - Главред",
       "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Главред.",
       "emoji": "🌱",
       "sourceName": "Главред",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGRXb3U3Y1JpX3BsN2lLOXFvVE82MnpmSU1GVV9aMnI5Z3BTNFd4bFM4ZmJPLV9XMl91WXFsVzVwVEpVTVBPelRUc1l0UnA0Zm9OMVFBVEYxMVdoQ3l2d09IZ2w5b1VLcXpFYWhHVkVXdGdWV1VmUjJBeGtaVTlfVTN0VU5vVGJGbmVVYWczNEtoLUhvSjdVbWpnaTJrOXlOUHU1cmh0dmZDaHBQQU4zUm9XYnRxZHRtSGRr?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGRXb3U3Y1JpX3BsN2lLOXFvVE82MnpmSU1GVV9aMnI5Z3BTNFd4bFM4ZmJPLV9XMl91WXFsVzVwVEpVTVBPelRUc1l0UnA0Zm9OMVFBVEYxMVdoQ3l2d09IZ2w5b1VLcXpFYWhHVkVXdGdWV1VmUjJBeGtaVTlfVTN0VU5vVGJGbmVVYWczNEtoLUhvSjdVbWpnaTJrOXlOUHU1cmh0dmZDaHBQQU4zUm9XYnRxZHRtSGRr0gHAAUFVX3lxTFBMbTVVbzVsbHJKSGJnWU9PVVd1c3R6MWlqMXN0cjVSQVQ3ZjhDX2U5MWNvUzNHSlJUZms4X2hSblJNSjQ1YzI4dERZNENVRWJyM3Y2TWpYclFITVJoRGJQYzZjaVN6OHZ5X25QWjI3SEVsTzFGUVdwZWk4N3ZLZ0o3MWVJdkFsaEZwZ2lfX0p5cHZjMDZ1MTE5R1l4UExoMU5fWkdNaV90OEZxOFR6RWF5X2hXMjZwZV85Y2cwSzNnbw?oc=5",
       "tag": "Природа",
       "publishedAt": "2026-12-03T21:59:00Z",
-      "likes": 59
+      "likes": 28
     },
     {
       "id": "p_gardening_news_135834561",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-03T16:17:00Z",
       "likes": 56
-    },
-    {
-      "id": "p_gardening_news_1668682955",
-      "title": "Топ-5 лучших сортов яблонь для Подмосковья: самые урожайные и неприхотливые варианты - Погода Mail",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Погода Mail.",
-      "emoji": "🌱",
-      "sourceName": "Погода Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KU25wQUpMdm81MVB5ODNXS1FGQktmRDNkTGdfSUNyVUh6bWlVLWhqamp4MTBxSzU3V2xTX0NpV2hDeFJNS0xXR2pnclA3QQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T15:15:19Z",
-      "likes": 11
-    },
-    {
-      "id": "p_gardening_news_2429559021",
-      "title": "Зелень из окна до самой весны: 10 сортов для подоконника - дачники уже внесли в свой «золотой списо…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: pgn21.",
-      "emoji": "🌱",
-      "sourceName": "pgn21",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBpZTZscHhpSFhLWnV2ZldBNlpXSVJ3ZHZyaHQ0RzNGREVoc2tZUklyWnNIMmk5UDRYYUgwbmd6eWtkZw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T12:30:00Z",
-      "likes": 10
     }
   ]
 }

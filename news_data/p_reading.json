@@ -1,63 +1,63 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-04T01:04:12.139498Z",
+  "updatedAt": "2026-12-04T05:15:56.677190Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_470643013",
-      "title": "В 9-ой библиотеке на улице Мира в Ставрополе ожили книжные иллюстрации к сказкам - Вечерний Ставроп…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Вечерний Ставрополь.",
+      "id": "p_reading_news_1135898100",
+      "title": "Точка зрения Всеведущего читателя - КГ-Портал",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: КГ-Портал.",
       "emoji": "📖",
-      "sourceName": "Вечерний Ставрополь",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSzRzOFRtZzFfSFFvbUhGTTRBYlNNc29HNm0wZU10VTdKQ0dRM1dUX0gzdlQ4OV9MbHItZVZvdU1rR2dyQ01mNENCWWZ5UlJpd0k2cC04RjUxdExBaHdNbnJOU1F0ak1SUmxsOE45STd2NVE3aWpuNHdLSUtQZ1EybjNtNl9QYXJsdkg3N1Z2NmUtak5ibmRUR0o0d1dBWTg3SlBQYlFDajRrWk5TeTU4dGZxSHBlOURHQVE?oc=5",
+      "sourceName": "КГ-Портал",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52NzZGaEJmWkdKSkdFWTVaVzhYMzBIbVcwazk4aDhvekZ0R0MzWE85a2tZaWJ2cmhxTXZBSXhYNy1mU0taRDdKZmE5bTNpendkTnFaeDlDNWE2dXBhR1ZLREwtRENfdm9tUFJhV3Q1U2EwM2IzOUtn?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-03T19:03:01Z",
-      "likes": 58
+      "publishedAt": "2026-12-04T04:15:08Z",
+      "likes": 54
     },
     {
-      "id": "p_reading_news_3102786019",
-      "title": "Китайская литературная платформа объединила более 630 тысяч зарубежных авторов - DKNews.kz",
+      "id": "p_reading_news_1914775925",
+      "title": "В Аксу-Аюлы впервые за 55 лет построят отдельное здание библиотеки - DKNews.kz",
       "summary": "Читательские марафоны, закладки и споры о финалах. Источник: DKNews.kz.",
       "emoji": "📖",
       "sourceName": "DKNews.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdTNudmtXc0MwTG0zRzhlTkl0b0FaTG1ITms3c2huUjVGeUpscFJOMjFYNkRSN1BMSFBkaGotOGNpWDZ1NVg3M3AxNGR0X2NTQkk5RmU1ek1OMU5qWER3UlFsVWpqdEZvcC1UUll5dUdUNjRzZnlVOXoxVWdwMm9KNzF3dkJVRHZWUEljZUJB?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWXM1cDVNUWgxZVZZMktGaXVsOUV3RGtmUlRkX1VQOEN3MC1FczNDallTbEQxVkNJNTVmWEVLNGt4a0Y0UkRZR29JOEs1WTJicHRPZHdSYzVRZ2JfOTlkSEt2OHJRc3BzY3BBZF9HNlR5THNzOGVISzcwYzdndFZBOC00bzdCSzNiMjZyTUNn?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-03T18:19:00Z",
-      "likes": 50
+      "publishedAt": "2026-12-04T04:05:00Z",
+      "likes": 16
     },
     {
-      "id": "p_reading_news_1947891155",
-      "title": "В Балхаше установили четыре уличные библиотеки - Регистр ТВ Казахстан",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Регистр ТВ Казахстан.",
+      "id": "p_reading_news_3859198776",
+      "title": "Заменит ли книга терапию: разбираем с психологом новинку от Ольги Примаченко - Tochka.by",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Tochka.by.",
       "emoji": "📖",
-      "sourceName": "Регистр ТВ Казахстан",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZHV3X3VQN0s1VUpkWFhycVVsNGdYUzQyU2NqYUI3UHVpQ3ZNWThfTEdTaGw1YXh5QnU0cUI4SHVkbDc4YXdwemJEY2FKQlBQemxzQ0pfZUNsR296bXFlcFo1R1RuZ1ExUFUwdVJoQzVtZHpuNTVoMk1zVGZZYndFakdrQWVUdXh4VGxvYWU4VQ?oc=5",
+      "sourceName": "Tochka.by",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdHp5S3p6Yk9EaGR2UV9jQXNqVFEycjFKU2h3UWN4NGJpVjRiSTFVZ0xkUWpsQWgtMXFzTDJxLXZpU3BSUnRwUFZhZFlTZjlKSjNJN2pPWGM1OEM3YXdxaU5hWE5XUU9xd0w3bjdwXzRlZ0ptdlJ2ZWFhYWFGU2ZpOVFRZXFXOGtsT2tRTHQxSkNfT2pTMUVNelA0aGp4XzdOLWhhLW9Gb1pwcTNqWUFlNFZR?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-03T18:14:16Z",
-      "likes": 50
+      "publishedAt": "2026-12-04T04:00:00Z",
+      "likes": 13
     },
     {
-      "id": "p_reading_news_2483302600",
-      "title": "Музей-усадьба Л. Н. Толстого и Samsung Electronics продолжили знакомство российских читателей с сов…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: samsung.com.",
+      "id": "p_reading_news_711050393",
+      "title": "В Шетском районе строят здание под современную библиотеку - GURK.KZ",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: GURK.KZ.",
       "emoji": "📖",
-      "sourceName": "samsung.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOVdDbnQydUZYWi1OZ0o0bUdkOHJ4UVYtQUY4bDRneEJlN3pkYWRsNVdETEtEb3ExSmg2WFdQQXQ0NjNnSUxMOEhvcWM2QXhwQld0TUNrenpxb0VQNDAwVjM5QjNNUU5hREtaY3VSRGdOOFFvMXQ2N0RnX0RkMW03M3JUMGQta1RW?oc=5",
+      "sourceName": "GURK.KZ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQazNaNDJIYVBnOXY1T0FMS2lYRG0zUEZCQkl6VHg5T3RnV1ZjUzZWQ3phbU1wbDg5eXlLQ0hOWUtIWmhwaERMOGc0U00za0E5VDVueV84MTNFbmVtckdNTTBYVURMM2Vpbm0zb0JnX0l4YWpxWFM4XzY2M2loNTlGUUFwTEhxbGpv?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-03T15:22:06Z",
-      "likes": 66
+      "publishedAt": "2026-12-04T03:43:24Z",
+      "likes": 17
     },
     {
-      "id": "p_reading_news_1486246972",
-      "title": "Писательница из России подарит сказочных героев юным читателям Татарстана - Новости Дрожжановского…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Новости Дрожжановского района.",
+      "id": "p_reading_news_2140763181",
+      "title": "Переводчик Ле Ба Тхо: Пришло время экспортировать вьетнамскую литературу. - Vietnam.vn",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
       "emoji": "📖",
-      "sourceName": "Новости Дрожжановского района",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVnNKdEhVSzlWU011ME1iamd4VkFnRElNWjJadS0tN0xNTHB0bkVLWm9zNkV6UzhpN0F5ZElSdGhjRElDcnBKVTYxSjV4bXk5X0RyZFE3TkNvMzNBRzBJWElpSkQxUlhabWU2MHp1U21FNklwUFdNazZFMzVKMEdaTHJ2djByMXBfSnpCTC1BY3FPMklNaHRZRlplT0lnREFicGtHVEdUeGlCTHVWTDBwTzdEV19mWjhO?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLUwzSG9QcnhfN210RHdwQkpKRHgyT1BJNFJfLUpQcGx4a1RZbWFLY2k0WWdEMVlDa2lyQ3JmSmxJN0N4SC15MUZzaWp1SW5TdkEtcFdVX1EyUGpORVF1bVcxSGVMRFlwSVJpWVdYZFA1ZjBWSVNqU0tMc21Wa0s2TGdKRl83Z0Zlc0E?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-03T12:43:58Z",
-      "likes": 54
+      "publishedAt": "2026-12-04T02:45:26Z",
+      "likes": 17
     }
   ]
 }

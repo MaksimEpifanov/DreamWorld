@@ -1,9 +1,20 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-04T01:04:12.139498Z",
+  "updatedAt": "2026-12-04T05:15:56.677190Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_psychology_news_1281469764",
+      "title": "Новая методика работы с личным составом: более 60 военных психологов повысили квалификацию - GURK.KZ",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: GURK.KZ.",
+      "emoji": "🧠",
+      "sourceName": "GURK.KZ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc0xManAwbkZSMVNPNUdpczY4WlVvcFJGQklkd0RvY1lCUDEyOXBuTkpQSExfVjNZV3pZLUQwS3BBNEY4ZmlUV1hMYmVrWWlFS2xQUFpQLWQtbDY0SkYwV0FUWGdOdzRrQlZKeU9pMHF6b1k3ZlVBZ0dWeVhwWnFJNFBLcW9LSXFkMXpfd0hnZWZvcHJXd0JwTEZrZ19IQWw2dlREeWZ5QXlRdWtLQWVncktDRmdYcmU5?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-04T04:11:37Z",
+      "likes": 16
+    },
     {
       "id": "p_psychology_news_978447251",
       "title": "«Новый берег»: обзор конференции - Психологическая газета",
@@ -14,6 +25,17 @@
       "tag": "Книги",
       "publishedAt": "2026-12-03T21:02:45Z",
       "likes": 17
+    },
+    {
+      "id": "p_psychology_news_675510588",
+      "title": "Сильная тревога меняет связь между характером и качеством сна – ОСН - Общественная служба новостей",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Общественная служба новостей.",
+      "emoji": "🧠",
+      "sourceName": "Общественная служба новостей",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaHVXeEh1NDEtOUlhOE9nZWJLRW5famkwdzM5YkMtLXVBdFlVYTJjVUc4ZnNfeVRYdzdJMk5HWjNGYi1BWGV3eGRyUGJZcEpzbllsM1dyM0V0c0k1N1JmRklhTWZCLUpxQ0MtcDNYWkx3aEhqUTkwLVNCcVVUS3ZrOU9ydEEwZUVkV1RXU3B1NnRwa2UyQXJUVUgwXzlOUnZv?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-03T20:57:16Z",
+      "likes": 62
     },
     {
       "id": "p_psychology_news_235720795",
@@ -36,28 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-03T16:49:54Z",
       "likes": 5
-    },
-    {
-      "id": "p_psychology_news_2473106129",
-      "title": "О чем психологический триллер «Одержимость» Юны Лан - www.kleo.ru",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: www.kleo.ru.",
-      "emoji": "🧠",
-      "sourceName": "www.kleo.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb3BUc2dmekw2MThYUXhiVk54dlZ6ckVKWmhFdE5TdGtjMWlkTFZVaEpnRy1xYkpXSmI0aVgySUJpZldrVUVrR0w1bnFnby1hVmNCbEdYTzIyak5EWjFQNGN3UnhUU09ERGxjLXNoM25yenU3ZmZkYVladzNMQWlJY0FxTFpzdWhuWkNHaHFxLXBCaUtSU01TOHBlTFhfdUpiOG91cXJrVFBGX3dvS0tqUURjNlBUbmZGY3JYZTlORXE?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-03T13:10:04Z",
-      "likes": 4
-    },
-    {
-      "id": "p_psychology_news_3679002034",
-      "title": "Психолог высказалась о «золотом возрасте» сексуальности - Lenta News",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Lenta News.",
-      "emoji": "🧠",
-      "sourceName": "Lenta News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWVh4TEFJaWFFMnRNRXhwTmVGMFRxMjBqRVlvbkE3aDZLSUNrZWxhSE9xazQxYzE1Qm9hWXRNR3hJOWxvWGJuTEhSNzhfbUlad2V1WWEzTXhKYTZKeGxPNktTODQwYWp2Zm9qbGxUVU5CVktjYTVkZ0NPSzdZQnZVMVpRMncwTGo2a3p6YTA1cUlrNWtVUkHSAZYBQVVfeXFMUFlYeExBSWlhRTJ0TUV4cE5lRjBUcTIwakVZb25BN2g2S0lDa2VsYUhPcWs0MWMxNUJvYVl0TUd4STlsb1hibkxIUjc4X21JWndldVlhM014SmE2SnhsTzZLUzg0MGFqdmZvamxsVFVOQlZLY2E1ZGdDT0s3WUJ2VTFaUTJ3MExqNmt6emEwNXFJazVrVVJB?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-03T04:03:42Z",
-      "likes": 14
     }
   ]
 }

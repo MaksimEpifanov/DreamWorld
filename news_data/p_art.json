@@ -1,9 +1,31 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-04T01:04:12.139498Z",
+  "updatedAt": "2026-12-04T05:15:56.677190Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_art_news_2225949751",
+      "title": "Музей Норильска представит юбилейную выставку «Северная коллекция» - Новости «Северного Города»",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Новости «Северного Города».",
+      "emoji": "🎨",
+      "sourceName": "Новости «Северного Города»",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaEN5VTc4Zmg1VWRjMnh1U2hOMkVYOTlNZ1VFMlhlY05SV3NlU3dLSFBiZmxOb3hWc0ZZSno1bTlReGg3WHVPVzhneWVDMXpfNWNlUW9KSDVaT1hjTXVJQU5zb3cwc2NLV3BFRDJKU0phREVxd2EydGRFRkFPY3p0aERIRFBMbWxiOFVBTU10bG1jWkNVakh0czZzbEx4UjZOVzZSTEw1REFtdw?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-04T04:55:00Z",
+      "likes": 51
+    },
+    {
+      "id": "p_art_news_1580941653",
+      "title": "Умер скульптор и музыкант Рон Нейгл. Фото - Stuki-druki.com",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Stuki-druki.com.",
+      "emoji": "🎨",
+      "sourceName": "Stuki-druki.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1acVBaMXNYNHRGN3pnRDRNVGVucXBjZG5ia0o0aFBOQmZyNnMxZlpPQVNQVHhDWjdiQXRNemNkZnIwcEtRR1dfcEV5ck1ycE5NLWMxMzJZTWZNQU5jZXVXWUdMYUpOTDZ0RklSMElPZDJVYWF6U2c?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-04T04:48:41Z",
+      "likes": 13
+    },
     {
       "id": "p_art_news_2339289074",
       "title": "22 декабря в Пушкинском открывается выставка о гастрономических традициях «Искусство про еду» - Мос…",
@@ -12,52 +34,30 @@
       "sourceName": "Москвич Mag",
       "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV3NPNkNVcjdZM2YycFN3dHRiT0s4bVYyZS1BQmlxTFZhaTgxZm1OMDhrREpuR1NSQ3F2eVVFbUFqQUtQT3ZDVVhZTDg2VVdJcGdQbjhFSVZNdkhWX3J1NmNUU0JfUDJVZWh1X25TSnF6ZE1GdGptS1lNcGVtX3R0NlNaSUh4Uzc4T3NOS2ZWQ0MwOHhlNDk3c0dJanhYbV8wNEZDRU5TcmtiQ1hOdnAyUUlNbVNDQjVNUWMtdnkzamJYY2dHYkE?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-04T00:22:47Z",
+      "publishedAt": "2026-12-04T03:15:08Z",
       "likes": 35
     },
     {
-      "id": "p_art_news_1962540338",
-      "title": "В Одессе рассказали о картине, выставленной в Риме - Інтент",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Інтент.",
+      "id": "p_art_news_327766282",
+      "title": "Режиссёр кукольной анимации представит свою выставку в Михайловском - prospect.com.ru",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: prospect.com.ru.",
       "emoji": "🎨",
-      "sourceName": "Інтент",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaWNTZlhPclo0dzg4NVFGZ1oyai1GeElmT0x0MXJ2NDB4eDJQSThmTzRaUTkzSUJaN2xNRVptNDhWZlVFV3ZXUlo5VER3Z0U1bTdGaUhxS0U5M2Q0NlFPTkFMM1I2am5CMHBqRmI5RW5OMnRDRTBlbXdfR3pUOTJNT3NrRVQxWGFDRTlRd0FGOFlMeXlYX0paYnF4WGZHb29MN1lXVG1wUUhTZlVlSllqWjRVaGNaUQ?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYXg4RjFIbUNWTllSLUhGNGI2cmJERHplMWotd3JGS1VKczFrejJZWXBPRFpyc21sZ1lOSnZ4V0Y4LUVqTXNMSTRBMWh2d0cyNmlfcFYybmw5S0NoX1BEYjJVa0RzczZ1ZUtCM2Nzb3ExX3pfWHFqTWVqUnpDMnAtU0YyNFdsbHZ6YVlUdEtPTTR4YmpZMWp3X3dxMXhNc1htWkFYUjlqd2syV3NEUGtn?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-03T20:03:53Z",
-      "likes": 71
+      "publishedAt": "2026-12-04T02:01:41Z",
+      "likes": 88
     },
     {
-      "id": "p_art_news_1194977087",
-      "title": "В Бремене такс позвали в музей и повесили картины на уровне их глаз - Ukr.net",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Ukr.net.",
+      "id": "p_art_news_2322028457",
+      "title": "Чикачев, Корякин, Аргунова: в Якутске впервые выставили на продажу картины известных художников Яку…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Ykt.Ru.",
       "emoji": "🎨",
-      "sourceName": "Ukr.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sckRxRmFTc1M3VVBwRGVRZmNxTVdLWlNGYnlyY2hWWDE5MElKX0lETHVMWE9MYXlCSmFOTV80emU1bzhOTjQ0OEgxaVBmRk5OMDhWU1lQMzNzVG9lTW9sODNrQkJMUQ?oc=5",
+      "sourceName": "Ykt.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcFZaTXIxVC12T2FjRUxmV2dOZEY1NDAtYzBVRUJKZ0Jieks5eXlTdDJXaklQWk1wanRrbWxyY2VvZGZ0XzZMRnM0WkRaOTJCN3ZKOTk3MXZfMTJQZl9RTlNXSVIyRzV6aU9ndlpoWC1zWE84Sk9JVjhSRmRRakxpR0pEQTJmck1VV3EtUXFJeFZrVFpCZUZ4YVg4WGJtQTVVTjBKNVFyOG9ac01iT0FjSjVWTVpjX2c?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-03T19:29:59Z",
-      "likes": 78
-    },
-    {
-      "id": "p_art_news_1272816968",
-      "title": "В Шанхае начали выдавать стартовые пакеты на марафон: рядом открылась выставка с 300 компаниями - i…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: irbis.spb.ru.",
-      "emoji": "🎨",
-      "sourceName": "irbis.spb.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSkVCOTFJSzZLZW5xUTRnMGRzeTVEaW84N2FVUDZiSmtBSklobmJiZWxGc3JnaWxrdFRPeVpHcWNHb1JwRUxkM0Yza3pNcXR3OFcyUFFvcDJLcnBpaWFrclBMUGVrcXhxeTNlUTVOYjFwWTQ1dm9pcDh5ckU4bW0yN1BfdEhMNENjdjJoOUhqY0VKWFM3WmZZSTBFeU9zLUpGaHVkemxRcnhzYzlVbjgxajYtWWRMbGk0WExLeDFEVmotU3ZfU0JaQkpvclZ4ckVG?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-03T19:14:25Z",
-      "likes": 56
-    },
-    {
-      "id": "p_art_news_3200851902",
-      "title": "Салон Bombasphères возвращается в Париж в эти выходные: 75 художников и живопись в прямом эфире - S…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Sortir à Paris.",
-      "emoji": "🎨",
-      "sourceName": "Sortir à Paris",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPT2VaMHQ5RFVBWW1CM2d5RGdMcDBVNEx0bG5wQ183MGJOdF9fT0VKaU5RaDV0UlJYM0VFeDA5d1g0WTZxU1NlTkdBQ1hHaE5rUlE5UHBZUmE5NF9LNFV6WjlFNDFUR2pEcUk0NFU4ZWgzSllDU1g3QS16R1cwZHg3am92WFRfN1lLdXJDOS1nOUxLNlN4bzZpeTREVmdNZ0tvTTNOV2t2SzVSRVdITnNsSm8wemRKVVhsX193Y2REdERLS3NqWk1HNTJwdWV2WmxZangtcjdINkN4SjhVdlF2Zy1nUmRSSndTS3lacUFEUDQxUUlNSkdza29oVy15dmxJ?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-03T18:52:40Z",
-      "likes": 25
+      "publishedAt": "2026-12-04T01:11:01Z",
+      "likes": 46
     }
   ]
 }

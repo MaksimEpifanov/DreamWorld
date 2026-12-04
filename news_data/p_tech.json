@@ -1,52 +1,41 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-04T01:04:12.139498Z",
+  "updatedAt": "2026-12-04T05:15:56.677190Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_2339177939",
-      "title": "Google выпустила MedGemma 2 для работы с клиническими инструментами и периферийными устройствами - Unite.AI",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Unite.AI.",
-      "emoji": "💻",
-      "sourceName": "Unite.AI",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ19aSExFbjc4dlNJbmNXTzU0QlpYR1VpT242VUR6UTlEcDZ2VGctdkszN3Faa0xkNHlrbjRiZ2gza2hjRktjaEZsZlR2M0dHdm9QVXJseXZTUVBTZ09yV1MtWnpxZkd6dWJfTTNxUmVpdDZEQ1UwblVVR2FueWVwejVvTWpGczkzNWVUZU5sUEdRazZJ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-03T19:07:03Z",
-      "likes": 86
-    },
-    {
-      "id": "p_tech_news_1451803980",
-      "title": "\"Старые протоколы уже не надежны\". Гиганты IT-индустрии призвали обновить системы шифрования на фон…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: NUR.KZ.",
-      "emoji": "💻",
-      "sourceName": "NUR.KZ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZmdOeDQ0eVBOcjY1Y3NyMTZ4LUdxVnFIOUduS3k5MnE2R0hKUGZ2bV9odnRqcHhnUnJrNHBvU0tYQjdOeEpWQTg0WE9BUmlRVXFId0Vjd2ItcjhZV1lPb2NBWXptRXJPeUkzTW9zU1lzUm9HV2l1Q3ZhSDJCSEZZVUpJbWtsWC0zZFRuYzlSa3RDTXRieHB6dWQyQzFNQjNZVXg5bWhiWVVPbUZ5azExZFB3V0ktQUxpYkpqSmxtLTZyclBEdkZmZ3RfbFpQZ18zcy10M2J0WHNETTU2cVpYSm4tajJlWUF3TzVHeVRtTm5TVGFzM0E?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-03T19:04:08Z",
-      "likes": 66
-    },
-    {
-      "id": "p_tech_news_2525293423",
-      "title": "В провинции Тайнинь развивается комплексная экосистема беспилотных летательных аппаратов (БПЛА) и н…",
+      "id": "p_tech_news_43010897",
+      "title": "Защита детей от цифровых технологий. - Vietnam.vn",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
       "emoji": "💻",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRnJEOFN3b3cyNkJnejNTTkZCX1pKVF9ibnJJLXUzaWlDMG5fb0tsSWlwYWQ1WkJlTEhmWS13d3pIdlNPWnp6dTNvRmdSTFdYdnFxdFhnWkZIYUI1OGtOV0xYeXVGa1BCNGxCbjl1Nnd6RFJGSjBETUJnQnIzOGZsNng3bGJCUWdBRC1iODJpMW5STEIzckNFTDhmd3Y4azJYZ2tReA?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJRU80Z3JNclNhbTBpZmYxQXU3RV9EWmRrNUdrU3FuZmVpTXBFcHFOcVIxN3VwYVc2RmlMeEdwTnV0VFV0Z01QWlNaYWJfUW9QaVpaSDIxOW5CcVhqR2Zxa2JEWjBPNnF1RFE?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T17:21:15Z",
-      "likes": 59
+      "publishedAt": "2026-12-04T05:14:07Z",
+      "likes": 22
     },
     {
-      "id": "p_tech_news_2721954266",
-      "title": "Утечка информации об iPhone 18e раскрывает конец эры вырезов и переход к интерактивному острову. -…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: آي-فون إسلام.",
+      "id": "p_tech_news_4173324887",
+      "title": "«Умные» комбайны, автопилоты и агродроны: только треть сельхозформирований используют цифровые технологии - PROFIT.kz",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: PROFIT.kz.",
       "emoji": "💻",
-      "sourceName": "آي-فون إسلام",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYjl5OVVqTVBpNFpoSzhZYmtQYUthYkVaZUxyc1dXblFkeFRpSC1nVFNSNmkzcVhmMjJYbXpmbm9yYno1MWplNmxQU1RibWwyQ3g1RW1uTG9WemQyM2NiRzJIRDJJVC1Yb3Z6SmZoZHA2WEg5QWJNeUU3VURNWExkVWpJNnYxS25jbTdYSkR3?oc=5",
+      "sourceName": "PROFIT.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORFprUnNFZ2tlUnVZWTUwWkRwV2hCVVQydWd6WkVpSWFPWXk3Q3VEajdfeThWcXZVTXN5QllGb1AyMUphaVNQd1BBY3R0amJ1cFZBcHVZVjR2a1NmUTd2SlJGNklwek90Uld4U0ZMVW93cExWdEVod2VzWFNNSzYzSEVYTmhvTWdYU3NFV204OUk0WjRiMkdwMmtkOVhac2pTZ0hscXZEQlhjbFpTXzJpcXFNTER3cm1zblhjR2toel9kdWpHaElNdVBxMA?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T16:58:33Z",
-      "likes": 4
+      "publishedAt": "2026-12-04T04:00:00Z",
+      "likes": 58
+    },
+    {
+      "id": "p_tech_news_2903316742",
+      "title": "Tecno представила три новые технологии для мобильной съемки - prospect.com.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "emoji": "💻",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSVdFSE96eHdJVkIzT3NpSUtFSXg3aldEQ0htYXQ4VVBfaFAzN1VtNzRXcTUydl9ydXdjMnV6ZXJzdlRCMXFKdzlaUmI0SzcxcXBNVTRXYW8yZ0piamRjSG1sVE5NRWRibTBPdmo5RHFzUE9NNG1lQ2lWTzMzaVJvOXJEN29iekNTVl9INXVQbVhwWl8wOGVDdGJTNVZlTV9sWEE?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-03T17:33:21Z",
+      "likes": 61
     },
     {
       "id": "p_tech_news_3753319942",
@@ -58,6 +47,17 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-03T16:54:36Z",
       "likes": 84
+    },
+    {
+      "id": "p_tech_news_487076653",
+      "title": "ECRI получила контракт FDA на отслеживание медицинских устройств с ИИ в больницах - Unite.AI",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Unite.AI.",
+      "emoji": "💻",
+      "sourceName": "Unite.AI",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdmlBdGRPaW8wTHliNmV5SXNtOE5xWWxLQUZiR3Z6d09namliWndwMC1qUjc0YU1XRVlFQnJXSFk4ajJHd2pSZENtTlZqV0N4Q1drdnlKUG54aTdpVWFpSmJDSlB0SzJsek0zMVhNbmR6YndGaFJSR3U5WjVYazJGQmxuSTh3VjBxT0lPMWhKdHBFQQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-03T15:58:03Z",
+      "likes": 16
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-04T01:04:12.139498Z",
+  "updatedAt": "2026-12-04T05:15:56.677190Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cinema_news_3099092614",
-      "title": "Сериал \"Сталин\": кто в нем снимался и почему его критикуют - Amic.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Amic.ru.",
+      "id": "p_cinema_news_3881363182",
+      "title": "Американский институт кино назвал лучшие фильмы и сериалы 2026 года - NEWSru.co.il - NEWSru.co.il",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: NEWSru.co.il.",
       "emoji": "🎬",
-      "sourceName": "Amic.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb1VkQ2dCY09fRGx5eEhTQThEMlBEZ25qUHo5M01Ya0ZxYUFEYWJwUDJOX0ZuVnBjMWxVSzZwd0dMUXdqS2JxY3pKNjF5WUJwX0o2ZXYyQnEyNTlDQ0hYV21xdkZ3ejB0eVZYNnFqdVM3MF9WZnVhaHJiNXZnb3RZVTNTNk1IR1lOQTNXVWV4RnRZVTR3bDJPRGdHRTloWUNkTmF5aVNMcjd0X054ck1lTjNOONIBS0FVX3lxTE5COWlwZDQwZzV2SUZCaEFXOFhuTERxSUpUYkFRbHZjcFVfcVhHYk9PZlBVQkFodkYwZkZPTkVvTGxSMjFEOTYyb3h1MA?oc=5",
+      "sourceName": "NEWSru.co.il",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sQjJGc0tPRGhUYktHVzUzRGJZYUhNMlN2X01ydm4xZnlwZHhaa1JVNWdmeVpUTGNrNXR4ZFVfZmpXR1ZyY3J5V0ZBbXJlMDRRUy00bXdRa2h0MFNLMUtkcdIBZ0FVX3lxTE1RZHgzb01ZRG9qWlMxbGVDeThfdy1JcjRKRktjTGtsbmZ5WTJzQXE4UFBOZ01hRndGQWV0U3ZaQy1YR3ZwcER1M0tuWld3Vk4wYWgzbTVKRVdBZWZFbmtsLUl6MkFaWHc?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-03T23:15:00Z",
-      "likes": 84
+      "publishedAt": "2026-12-04T04:35:01Z",
+      "likes": 75
     },
     {
-      "id": "p_cinema_news_1016617781",
-      "title": "На телеканале CTC Love состоится премьера сериала «Плакса» - Content-Review.com",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Content-Review.com.",
+      "id": "p_cinema_news_2374650211",
+      "title": "Главные кинопремьеры декабря-2026 - vtomske.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: vtomske.ru.",
       "emoji": "🎬",
-      "sourceName": "Content-Review.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05UU1qb2VmNTBoZF9kdU40RDBjdjl4OF8zNlhQQmVYSG8wYm1ZYmI3Q0owY2pMcXR1QU54SmI5VU5HZGJUQkpOSkVrOWJkTGc1Xy1yckpUTWRzaHI0ckFZ0gFfQVVfeXFMTTlRTWpvZWY1MGhkX2R1TjREMGN2OXg4XzM2WFBCZVhIbzBibVliYjdDSjBjakxxdHVBTnhKYjlVTkdkYlRCSk5KRWs5YmRMZzVfLXJySlRNZHNocjRyQVk?oc=5",
+      "sourceName": "vtomske.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SY0NDeHIwRnhNRlRMWnZUZGhZZGlHZ0UzOHZQR3J5cDBXZFpUNGRzNl9tWS1vanM4YlltQ1pyN09wOWc2cDZOOEpLSzVhQzB1S1doSHAxaXVXNGY3ak9uaWVoQ1ZuOEQxVlBhb2oydFBIMy10OFHSAXBBVV95cUxPTmxJWnBobWYxSFdLSVJfZHZEWVA0aHd5WldsQW5BSUVXU3RueWE3RzQ2VnF3WTRyZXRmYU9mNmR3NXJKdF82VThmZmVmdVAyRTFiXzVudEJ1aHpySENLX0JjeXBpWGhOcDU4ZW14NUtN?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-03T22:46:02Z",
+      "publishedAt": "2026-12-04T04:00:00Z",
       "likes": 65
     },
     {
-      "id": "p_cinema_news_3610689250",
-      "title": "Чем закончился 1-й сезон сериала «Гордость»: сквозь тернии к настоящей любви - Кино Mail",
+      "id": "p_cinema_news_1559178954",
+      "title": "Итоги финальной серии 1-го сезона сериала «Бухта вдов» - Кино Mail",
       "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино Mail.",
       "emoji": "🎬",
       "sourceName": "Кино Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN0gzbk5fVEZEbFRtalotOHcxbnpsOTRsSmVKelJOaGhOVkFRVGpua09pNUR0UzN6SlV5U3F1Q3lRb1pwRGZZSW1jNVJkOXR0eENVaDNDM3hMajlZdVV2dDRtSzRraUVHRmRZYTBrSDQwemNZeWhZRnV2MGotVm1hYQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZnZYRjJEcnI0NnB1cnk5VGtHT25ZcXkxT0RZN0xKMmpPdTFXanFlQU90ZEhvMS1JVEstMGtuRm9EZ0Z5T1hPYWFha0VPbGloV0ljTGZFZUx2U29VOVlFTDk5YlRTZHR6TlhRdTZxeno5YnQzSXlFaFBYVjVJMmNzdWI0cFo?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-03T22:16:10Z",
-      "likes": 67
+      "publishedAt": "2026-12-04T03:52:07Z",
+      "likes": 85
     },
     {
-      "id": "p_cinema_news_58106977",
-      "title": "Статьи - Премьеры онлайн-кинотеатров в декабре 2026 года. Что смотреть дома - РЕВИЗОР.РУ",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: РЕВИЗОР.РУ.",
-      "emoji": "🎬",
-      "sourceName": "РЕВИЗОР.РУ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNVlBekxQb3k2NlNGRGlqRGc0ZkJoOERZTHVCVW1zRkdNNG9YTHJTSGtFODhxOUtJei1PWmctb2lSMVNlV2lJSzZfdER2TkVnNFlwSE9yOTg4RTlJUERqakpqMkxoT0hXZS00YV8wY0lCamZaQ1dzTk5JblpEWlM5Mmhn?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-03T20:57:34Z",
-      "likes": 83
-    },
-    {
-      "id": "p_cinema_news_2726360347",
-      "title": "«Каменская: Перезагрузка»: Правосудие с приставкой и золотым унитазом - Кино-Театр.Ру",
+      "id": "p_cinema_news_2583482833",
+      "title": "\"Ты не любишь ходить босиком по траве\" - Кино-Театр.Ру",
       "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
       "emoji": "🎬",
       "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vS1V2Z0l2dENlZlBuQjRsNndQV2RMVkVwMW5MLUdVckRFZ3ZuS3RsZ3dHdGdlODRodGZFVW5ra2Ixd1EzMFZBRlU0czVnWW9JWmpIdGVoRVNLaFk?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9uRlFLX0Z0d3pQSVhtUERWMUdPdlFsSHdmT1NJN29hc0pxdHo5dGN4TElCRVhvQlRFRHpOTXM4V0VyTVZwUXBncFVOWWZaX1FXNVE1WTdHaw?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-03T20:33:55Z",
-      "likes": 51
+      "publishedAt": "2026-12-04T03:16:12Z",
+      "likes": 44
+    },
+    {
+      "id": "p_cinema_news_973773708",
+      "title": "AFI назвал лучшие фильмы 2026 года: Нолан и Вильнев в списке - ПроГород Ульяновск",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: ПроГород Ульяновск.",
+      "emoji": "🎬",
+      "sourceName": "ПроГород Ульяновск",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaVBMMFoxUG9HNXoyVWs0Sjc0NEFmVVJPLURNU2ZaMWVhX1ZWbXhkWkZqRXg0MHdRMU16MjdMUjM3aFZxcklaa1R4UFBQVUNXWm4xVTAxbWpETmdHZFNsdHN5R21vdXY5TTQtU284X2V3UW92dzliZlBlc254WExvV0ljMG4yTGlWUjI1bU80OTZicVVza3NwdnRB?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-04T02:02:11Z",
+      "likes": 66
     }
   ]
 }

@@ -1,52 +1,30 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-04T01:04:12.139498Z",
+  "updatedAt": "2026-12-04T05:15:56.677190Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_finance_news_3423176834",
-      "title": "Финансовый эксперт рассказал, как сократить затраты и навести порядок в личных финансах - Карелия.Н…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Карелия.Ньюс.",
+      "id": "p_finance_news_2035847899",
+      "title": "День из жизни домохозяйки в Екатеринбурге с доходом 170 000 ₽ - Т—Ж",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Т—Ж.",
       "emoji": "💰",
-      "sourceName": "Карелия.Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeDVEZklpT0FvNmpERUpaMENBazVPWnVCcl84TWJFWk15b1BxRlpuOGtqVHpCeXpTSXp0UWlMOWR3ZmxCamNseWJZTGxCbXlVTExtenhuWUhsamh0azZ0TF9qd2wzb3VhWWZtRTJOWU1reVVHNjhseEhObWl1UUowY2NCTnhvMnhlMUpoWEdYMXExVjB3SEFvQlVNNmJZa1BXZ1BrWVI1SlFRb1UyTmptbFNxTGhpWU9McnNLY0ltMVNiY01V?oc=5",
+      "sourceName": "Т—Ж",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SWE52eXh0TzlNRThyNGdkTnBnaVplTFJpQlVYNDdpRHF0c1BjYUFTNHZCMGxpMHlMenpuNzFia2RibV9sQ2thUEJUTTUzdnpfSGpDN2ZrMlUzc0lRd00zRw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T18:33:45Z",
-      "likes": 52
+      "publishedAt": "2026-12-04T05:02:55Z",
+      "likes": 40
     },
     {
-      "id": "p_finance_news_3793859989",
-      "title": "Пенсионерам на заметку: когда проверка банковских вкладов поможет избежать потерь до декабря 2026 г…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Свободный взгляд.",
-      "emoji": "💰",
-      "sourceName": "Свободный взгляд",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUlZsaGM1dkQwd3g0VzhIM1JsX2NBOFNyY3hrcEdPZXRRb0FkcE5HOVkwdjF4SXN3X0gteEtoVFU3RjV5UW5jQ0JqSzJySktuWm5HcEpBd08wVGpFQkpLaVpTMWdVMm9taGZsQlZXdWNCOTdmMkJFZjJxRWltaEpZckxYMEw1ak5iQWtNSW5LRnlxbFU5a2hxcXhzOU1BbjZoQTNwVmgtWjFkV2pSaXJBSTVZa2NaVnAwdFgtLWc4M0ZXUmpMVjliOGt1bTNVU01CbTg2Mg?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-03T18:12:06Z",
-      "likes": 13
-    },
-    {
-      "id": "p_finance_news_1063932832",
-      "title": "Комитет по городскому планированию Народного совета города совместно с Министерством финансов рассм…",
+      "id": "p_finance_news_2516520885",
+      "title": "Нху Тхань направляет свои ресурсы на инвестиции в инфраструктуру и расширение промышленного простра…",
       "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
       "emoji": "💰",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNEtORE42azdGZ2Z2eUNqdUZoWXRsUWVQQW1LZHA5Y2VlNDVnTG5iVEpCbGpSOFVxbHR0S3YwdlVEY2R1Rl82dnM3UXJHY0lJRXU4OEpobTJ4Y01sZURJbEUya3dBOURzQTE3Mmh1N205cHFHd193RklFZFdsbTRqQ2J4amZuUGp4QTlWdU1QMXlyY1l0Z0NVTTBDOTFISHp6bDAwckFuVnlsTF8wM1Y1RTExdkVUOXQyYW56ejdsVnJKd0pmbEFPQw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd1lvVlhGSld6d0ZiOTBQUmxCTDJCZUNmSHRfcDkxWVZlVE1xS0dXVU5jOGhPVE9vMjN4WXkwN2lBYTAtLXFfMEYtQXYtV3FQczF4UWJKY01kTjMwZGxyTVBDSWVfalpxUmZqRDBWcnh4SXV0WWRMd056WDA1TVRPVW43TkdRRkluYzBNMThfYm1ieFU2b0hDbFl6WnRRS3M5bjdNRlF0ZkhQUmg5M0ljNkR3?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T17:58:43Z",
-      "likes": 8
-    },
-    {
-      "id": "p_finance_news_1449790087",
-      "title": "Финансы | Жизнь - Men Today",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Men Today.",
-      "emoji": "💰",
-      "sourceName": "Men Today",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSUVldFcwRWJaeEdrWmo1dUItbXY4YlBGdHFVYWhnZ2o2OXBnX19EVWRVdEpzNlVUUlg2Z0w2bjlfLVFNMDlZNVhtbFFyS2FZa3U1Rkg4RFJwMnEwYkR5V05XVWhvZnpzcHV5RXBGeVdGSHlzenU4eEhVZ21LcnF6ekRFQWVuNHROakxtVUtKU1VUUWduYVVyWi1VS0xwNGx1dkgwYQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-03T17:18:45Z",
-      "likes": 45
+      "publishedAt": "2026-12-04T03:31:41Z",
+      "likes": 78
     },
     {
       "id": "p_finance_news_2752579258",
@@ -58,6 +36,28 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-03T16:24:35Z",
       "likes": 79
+    },
+    {
+      "id": "p_finance_news_843782933",
+      "title": "Завершил работу Инвестиционный форум ВТБ «РОССИЯ ЗОВЕТ!»: ИИ-изация экономики, новый инвестцикл и д…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: 73online.ru.",
+      "emoji": "💰",
+      "sourceName": "73online.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQkJNQUdySFo2cnhyNzFUNzk1cmgyM0w3TDFTNXROSnFtd2VkcGJTNTlCZUhFdGExRm9pT1ZZNVM5UDdCdUZGckRQZ0tEVUZUbmhRZHhkeldhdXliaU1fVnc4eFhrSkR4cnlyX05iYnRRb2hNMHhZdmpWU0ZvajVLVjJQZmc2X1B6YVpzY29FOGM2a3NKUDYtUTJwcHlxc3VUMDF3ZFlEbHJYcHFnbWlfV0tGRUk5UFFKano1OUdHeUxrcFRsWnQ2cDU5cC1FOHFPd2ZxTnhVTUFOZkc2dDhDLU5oa9IB5gFBVV95cUxPRkdBTjRXNDJycFZQSXFlZktPbTBXQzlKZm9yYWVYSnZqYm1QSGRlOXBSMGlhdE5jRk45c082cnFNU19OWkt1cHpvek1QTUpiRUo3V1VSbjZqWnhhVENwaHFIXzJxU19jNmthYVF6anR4M0tuM3I2dGVITk93UUtLTkd5RWpnR0c1MFkxakYtZDk1NG9uTDRLcGVxejNZSXRjSm82TmJ6S1B3V2Z2dVc2cVVYVTdxWmVjQjFXWlNfdUU1R3VORURjcGZ2Vlp5RGdrdWloNkpRaDNTRF82T1dpYkdlbEhmQQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-03T14:34:00Z",
+      "likes": 41
+    },
+    {
+      "id": "p_finance_news_3999882056",
+      "title": "Как ежемесячно экономить бюджет? - Amic.ru",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Amic.ru.",
+      "emoji": "💰",
+      "sourceName": "Amic.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44Ti1LU3duY2EwVTcxVkwwMk5IVGN0aG9fWWh5VGtvQzRvV1hhbnZFRkY4ODdBb3VvYm1ibDN2c1gxelBQSThwLU5pZ9IBS0FVX3lxTE44Ti1LU3duY2EwVTcxVkwwMk5IVGN0aG9fWWh5VGtvQzRvV1hhbnZFRkY4ODdBb3VvYm1ibDN2c1gxelBQSThwLU5pZw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-03T11:20:00Z",
+      "likes": 90
     }
   ]
 }

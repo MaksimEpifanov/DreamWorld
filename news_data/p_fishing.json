@@ -1,9 +1,20 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-04T01:04:12.139498Z",
+  "updatedAt": "2026-12-04T05:15:56.677190Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_fishing_news_876715633",
+      "title": "В Астраханской области вводят запрет на любительский вылов щуки - Астрахань 24",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Астрахань 24.",
+      "emoji": "🎣",
+      "sourceName": "Астрахань 24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbDAteFBmMW5QYjJDSFBVWk80Ql9icVZiMGFER1dUbU1Vc05EcmNsZG54UE92c0RFbkhEM1BYXzA1U1dwUUlreVlKMDV2dmFXY3gxQmY5UERMaXdZQnhreDhLZ0pYR2REbVJGcnlSNm1CQzZDcVBYSFhCQTVCb1BsR3EtQ1RTWE1ZaHNqaFVqMHIyVjhiaENxTE96VmF0bmhzM05yZ3BPaWdTelRmTDNLNERuNm93dw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T22:55:51Z",
+      "likes": 27
+    },
     {
       "id": "p_fishing_news_1056280892",
       "title": "С декабря в Ростовской области действуют запреты ограничения на рыбалку - Privet-Rostov.ru",
@@ -14,28 +25,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-03T19:24:58Z",
       "likes": 39
-    },
-    {
-      "id": "p_fishing_news_3231305342",
-      "title": "Рыбакам в Ярославской области напомнили о запретах и штрафах на зимней рыбалке - Телеканал ЯПервый",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Телеканал ЯПервый.",
-      "emoji": "🎣",
-      "sourceName": "Телеканал ЯПервый",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNandRaV9DczVrcVgzN0JRRE5aRXQyX0JvaDlFV3p1dWszVDBjdU5SeW9PcGJPLTJlM2FpU1BBMV9nVWRvUXNSRzhvYmdXYTFtTExtaGNiXy1WVkRzRWY5Q09pVlhzSzRJa2g1VW9GM1MzXy1jTFcwMU1Ubm1kSUJLS05iTDdhT2VMN2pIXzhxUGZFOHh2YVZheFkyZmRTNEtrNE5FNUNNQ3p1QQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T16:16:54Z",
-      "likes": 31
-    },
-    {
-      "id": "p_fishing_news_876715633",
-      "title": "В Астраханской области вводят запрет на любительский вылов щуки - Астрахань 24",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Астрахань 24.",
-      "emoji": "🎣",
-      "sourceName": "Астрахань 24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbDAteFBmMW5QYjJDSFBVWk80Ql9icVZiMGFER1dUbU1Vc05EcmNsZG54UE92c0RFbkhEM1BYXzA1U1dwUUlreVlKMDV2dmFXY3gxQmY5UERMaXdZQnhreDhLZ0pYR2REbVJGcnlSNm1CQzZDcVBYSFhCQTVCb1BsR3EtQ1RTWE1ZaHNqaFVqMHIyVjhiaENxTE96VmF0bmhzM05yZ3BPaWdTelRmTDNLNERuNm93dw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T11:52:37Z",
-      "likes": 27
     },
     {
       "id": "p_fishing_news_3561173355",
@@ -58,6 +47,17 @@
       "tag": "Природа",
       "publishedAt": "2026-12-03T07:32:59Z",
       "likes": 81
+    },
+    {
+      "id": "p_fishing_news_277686107",
+      "title": "Рыбакам на Амуре запретят плавные донные сети - komsagram",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: komsagram.",
+      "emoji": "🎣",
+      "sourceName": "komsagram",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNWxVaFpnWnhGdEZrQmgzQzV6anV5cUdlNXVhd1hjckNiMWgwUVlHR3p4dUFaTVgyQ1RRWEFTbGl5WXBsRVU3T1ZRTEpxVTl0NDczMTlGd0tlOW9kRnpZR1JCZjlJTnRCbF9DbWFxNlN6YUhadkFHdXZCZW1ZNWpxMG5Bb1Nia2lMbnpJcU55OEFQdw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T06:05:05Z",
+      "likes": 19
     }
   ]
 }

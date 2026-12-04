@@ -1,9 +1,20 @@
 {
   "planetId": "p_esoteric",
-  "updatedAt": "2026-12-04T01:04:12.139498Z",
+  "updatedAt": "2026-12-04T05:15:56.677190Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_esoteric_news_2841574382",
+      "title": "Гороскоп на 4 декабря по картам Таро: Тельцам - проблемы с деньгами, Водолеям - память - УНИАН",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: УНИАН.",
+      "emoji": "🔮",
+      "sourceName": "УНИАН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdC1XWTRZVEdHeDAwQlloUlNIckhhZUY0ZEwwOWJ3RHotZjQzcmJhaDNoSDR6ZU9VeTk1cXRzRTlFSW1OVk05Q1ZzRVk0dDdONGNIYVhPU0pBUURvLUo4SUp2aFF0UGc3OEotV3FkT3NDd0gta2RnRy1XMkpUbzRZbEdRa1pIcUJkSVlwb3FVLVl0YVF0YURLTHNnQjd2dFRIRE9Vb3k1cHUtOTNIYlYwS1dyOGdWN0k2emtoazVhN2thMUdZd09oN2ZGa2Ezd3fSAdQBQVVfeXFMUDdJbmVzOWJEcFNDb3pLbVVsVXJvaXB4dVVZWVhHSDVMZ2RDak43SGhLcTFUdkNIY2tXWmNDNnEtdXVtdXB3LU4yOWdWS1U5cmtRLU16cmNoRk9XUHVHUlFPc0hhUVAwaHltcUc1N2hnOGJPWGNlSG0xZXl4R181OEVETm9TRm1FdUdRTlFYd0JiZ1lCLURyN3p3WGlxa2V4dE9lMWhiRjBaLTFnU1dibm1vWTdvQWNTWHlDWElUb2JwMFU2OXhxNU5WZU1aZU9wUkM2d0c?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-04T05:15:10Z",
+      "likes": 59
+    },
     {
       "id": "p_esoteric_news_781684266",
       "title": "Таро-гороскоп на 4 декабря: что обещают карты всем знакам зодиака - ТСН",
@@ -14,17 +25,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-03T21:34:52Z",
       "likes": 90
-    },
-    {
-      "id": "p_esoteric_news_2841574382",
-      "title": "Гороскоп на 4 декабря по картам Таро: Тельцам - проблемы с деньгами, Водолеям - память - УНИАН",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: УНИАН.",
-      "emoji": "🔮",
-      "sourceName": "УНИАН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdC1XWTRZVEdHeDAwQlloUlNIckhhZUY0ZEwwOWJ3RHotZjQzcmJhaDNoSDR6ZU9VeTk1cXRzRTlFSW1OVk05Q1ZzRVk0dDdONGNIYVhPU0pBUURvLUo4SUp2aFF0UGc3OEotV3FkT3NDd0gta2RnRy1XMkpUbzRZbEdRa1pIcUJkSVlwb3FVLVl0YVF0YURLTHNnQjd2dFRIRE9Vb3k1cHUtOTNIYlYwS1dyOGdWN0k2emtoazVhN2thMUdZd09oN2ZGa2Ezd3fSAdQBQVVfeXFMUDdJbmVzOWJEcFNDb3pLbVVsVXJvaXB4dVVZWVhHSDVMZ2RDak43SGhLcTFUdkNIY2tXWmNDNnEtdXVtdXB3LU4yOWdWS1U5cmtRLU16cmNoRk9XUHVHUlFPc0hhUVAwaHltcUc1N2hnOGJPWGNlSG0xZXl4R181OEVETm9TRm1FdUdRTlFYd0JiZ1lCLURyN3p3WGlxa2V4dE9lMWhiRjBaLTFnU1dibm1vWTdvQWNTWHlDWElUb2JwMFU2OXhxNU5WZU1aZU9wUkM2d0c?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-03T16:00:00Z",
-      "likes": 59
     },
     {
       "id": "p_esoteric_news_3583910445",
