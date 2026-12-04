@@ -1,9 +1,42 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-04T05:15:56.677190Z",
+  "updatedAt": "2026-12-04T16:57:09.893014Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_1472966737",
+      "title": "Не личное дело: можно ли стать лучшей «финансовой» версией себя - Правила жизни",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Правила жизни.",
+      "emoji": "💰",
+      "sourceName": "Правила жизни",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVnF0MDdTU3QzQXlPdFUyN3FQSll2S3ZBYWlCTmlVbXFsRkRrQXhySWEwSVZmX0ZfVFdnM3Jad01fLW85c1NSOS0zRWhFT3JIMjJTWVJoWlFhUG5ZbHJHTEZsYndPZnlESFI5bWJGaEpQZS11T285Y1p1bGFBa2ozT3g2VjE5WHN3eVN5UzRGaVRnanVMSllIT2d4RlhmeEcyV1loXw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-04T11:00:00Z",
+      "likes": 5
+    },
+    {
+      "id": "p_finance_news_1856482749",
+      "title": "В бюджет Украины поступило 3,4 трлн грн за 11 месяцев: сколько денег дали международные партнеры -…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Мінфін.",
+      "emoji": "💰",
+      "sourceName": "Мінфін",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xcHBCRUxRb0RNS0NoUXhDb0s3VTJadk1RTE9Uakhlbmt4Wnk2VGNod202S1VBckthN0k3OFo5X0ExRk9XQTg1ZXBqazdld1M3MzZnYXR30gFbQVVfeXFMUDFzN29tSHByMWFfMDBZeVY1b2t2SWVuWkZYdUx5amNSYWVBS2VTLUtsMURsUkRlWHZnY1NRQndfZzRDdGNqaU5Mb1pwSEUySTV6aldpRHVVSkt5VQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-04T07:15:00Z",
+      "likes": 84
+    },
+    {
+      "id": "p_finance_news_4143326693",
+      "title": "Объем государственных капитальных инвестиций за первые 11 месяцев достиг 77,4% от годового плана. -…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
+      "emoji": "💰",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qcXJQRnFJNnNXZTR5NEQxeER4MWJtS2pjNWItRlZ2MVdXdzJSR3FsZzJmZUpBY0ZHN0VZUWhydEdtOGpndHZqMXRmcVZIandxN0xrd0tqclZSbV9TaFJzeGVVS1hxQVdDTXdBc1RmbVB6bHNkZ3V3bHF0T0k?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-04T05:33:04Z",
+      "likes": 83
+    },
     {
       "id": "p_finance_news_2035847899",
       "title": "День из жизни домохозяйки в Екатеринбурге с доходом 170 000 ₽ - Т—Ж",
@@ -16,48 +49,15 @@
       "likes": 40
     },
     {
-      "id": "p_finance_news_2516520885",
-      "title": "Нху Тхань направляет свои ресурсы на инвестиции в инфраструктуру и расширение промышленного простра…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
+      "id": "p_finance_news_2702296315",
+      "title": "Неучтенка все испортила: эксперт «Моих финансов» провела аудит своих трат за 2026 год - Моифинансы.…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Моифинансы.рф.",
       "emoji": "💰",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd1lvVlhGSld6d0ZiOTBQUmxCTDJCZUNmSHRfcDkxWVZlVE1xS0dXVU5jOGhPVE9vMjN4WXkwN2lBYTAtLXFfMEYtQXYtV3FQczF4UWJKY01kTjMwZGxyTVBDSWVfalpxUmZqRDBWcnh4SXV0WWRMd056WDA1TVRPVW43TkdRRkluYzBNMThfYm1ieFU2b0hDbFl6WnRRS3M5bjdNRlF0ZkhQUmg5M0ljNkR3?oc=5",
+      "sourceName": "Моифинансы.рф",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQnBBUjhISTVJdXFUZDEzMkJ0aFpDTDZsd2ZyeDAwZnpySm0zc3BnclpEY05xaWItTzNuN2NjSUo1dDJsU2RJZGRuTXNoWVpXN1NPSjU2eE1GU3laSTZlbHZaTElVeWVwaUhPcy1CRW9KeUI4TC1uTndmOVBGNjk5Q0N0cVlDMjZsUW1ITkNSM3dzSnhfWE1XRlRzQ1F4cEFyd3NKQ0RxMWlJM1pERVFDTkFqY3Q3ZkQ2QW9LcTdtSkxGMVlxcDBj0gHMAUFVX3lxTE5pXzQ4dEZGLVZ5ZWhTcWYzcHlWU213N0U3VzNWU01LYUdEdUF6UmdFWXhSc0NrOGxWeDI2RnFIWTBMRnE0WlpYYjFSMGMyUGQ1RnB2TUtiWTRYR2Z4eHhRQWZWMy1IbzZWZ0lFc1duY0RYSjJ5enliUFZBMDVldGZVMlJHYkJLUVA0dzZMaFhiUkl5VGROZ0lNNG1wZmJ2SUFFQVNWY0xYS0E4NnhpUExmOGxKSlhvQkYyOHRZZUZKZi14NVl3Wkk5UGJvWA?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-04T03:31:41Z",
-      "likes": 78
-    },
-    {
-      "id": "p_finance_news_2752579258",
-      "title": "Мособлдума приняла бюджет Подмосковья на 2027 год и плановый период 2028–2029 годов - InvestFuture",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: InvestFuture.",
-      "emoji": "💰",
-      "sourceName": "InvestFuture",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbmgtbGU1ckNJaHZuc2NwZGlCQmlHVGh2UTB4VDlqdnk1OTlRX0xvOFRrZjd3THp1V1NqSTVUUFp3RXRDOWF3ZHNLX0hXdjgtS2R1ekx6RFZfWW1yUDczQ05IX3ZCRDVwX2twT2lqaDFuMmJucWlqSVBDNXZLZUhBT2diWjM5VkhNSW8zWU9Ydkp6eEZHc1ZuS0R1Si1nUEZwRkV5R3hFRF9VbmJNQUhyWDdFeHFBSEx6YllaTTQ0T09PUkxFMF9XeEdLckxkWGRDT0E?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-03T16:24:35Z",
-      "likes": 79
-    },
-    {
-      "id": "p_finance_news_843782933",
-      "title": "Завершил работу Инвестиционный форум ВТБ «РОССИЯ ЗОВЕТ!»: ИИ-изация экономики, новый инвестцикл и д…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: 73online.ru.",
-      "emoji": "💰",
-      "sourceName": "73online.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQkJNQUdySFo2cnhyNzFUNzk1cmgyM0w3TDFTNXROSnFtd2VkcGJTNTlCZUhFdGExRm9pT1ZZNVM5UDdCdUZGckRQZ0tEVUZUbmhRZHhkeldhdXliaU1fVnc4eFhrSkR4cnlyX05iYnRRb2hNMHhZdmpWU0ZvajVLVjJQZmc2X1B6YVpzY29FOGM2a3NKUDYtUTJwcHlxc3VUMDF3ZFlEbHJYcHFnbWlfV0tGRUk5UFFKano1OUdHeUxrcFRsWnQ2cDU5cC1FOHFPd2ZxTnhVTUFOZkc2dDhDLU5oa9IB5gFBVV95cUxPRkdBTjRXNDJycFZQSXFlZktPbTBXQzlKZm9yYWVYSnZqYm1QSGRlOXBSMGlhdE5jRk45c082cnFNU19OWkt1cHpvek1QTUpiRUo3V1VSbjZqWnhhVENwaHFIXzJxU19jNmthYVF6anR4M0tuM3I2dGVITk93UUtLTkd5RWpnR0c1MFkxakYtZDk1NG9uTDRLcGVxejNZSXRjSm82TmJ6S1B3V2Z2dVc2cVVYVTdxWmVjQjFXWlNfdUU1R3VORURjcGZ2Vlp5RGdrdWloNkpRaDNTRF82T1dpYkdlbEhmQQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-03T14:34:00Z",
-      "likes": 41
-    },
-    {
-      "id": "p_finance_news_3999882056",
-      "title": "Как ежемесячно экономить бюджет? - Amic.ru",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Amic.ru.",
-      "emoji": "💰",
-      "sourceName": "Amic.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44Ti1LU3duY2EwVTcxVkwwMk5IVGN0aG9fWWh5VGtvQzRvV1hhbnZFRkY4ODdBb3VvYm1ibDN2c1gxelBQSThwLU5pZ9IBS0FVX3lxTE44Ti1LU3duY2EwVTcxVkwwMk5IVGN0aG9fWWh5VGtvQzRvV1hhbnZFRkY4ODdBb3VvYm1ibDN2c1gxelBQSThwLU5pZw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-03T11:20:00Z",
-      "likes": 90
+      "publishedAt": "2026-12-04T04:00:00Z",
+      "likes": 20
     }
   ]
 }

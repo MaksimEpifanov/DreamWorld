@@ -1,63 +1,63 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-04T05:15:56.677190Z",
+  "updatedAt": "2026-12-04T16:57:09.893014Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_food_news_1971058540",
-      "title": "Калина на столе: раскрываем секреты удмуртских блюд. Рубрика «Рецепты для „ОГ“» - Областная газета…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Областная газета | Свердловская область.",
+      "id": "p_food_news_713694014",
+      "title": "Названы самые хлопотные блюда новогоднего стола Санкт-Петербург 2026 - kudago.com",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: kudago.com.",
       "emoji": "🍜",
-      "sourceName": "Областная газета | Свердловская область",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Nei1PMUo2MzBLSUpRQVFENlRCbWcwTENzMzIwQWZsdDVLTmhkajVzLUE4NkdYcUJhN3c4aV9qby1DSUVPQ0dHOFV3UlVVaVZXUWhn?oc=5",
+      "sourceName": "kudago.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcTIwY0NOQllvZHV0ZjlRRW4xM3RZS2QzOWhOWU9jTDUxTm9XMkpla1hPTDVOSGVPVjlfMW5lWEZsWGhjdGVicUpYaVBwRWp1QndPYUo3dDVlMFlpUnBadHRXeWt2VW9nYjhibnFCQlJGcmV0ZW1GVW1hU09ZaUVrcFlNMnR6RjZEajBKcA?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-04T04:30:53Z",
-      "likes": 38
+      "publishedAt": "2026-12-04T15:20:00Z",
+      "likes": 51
     },
     {
-      "id": "p_food_news_4221867687",
-      "title": "На горнолыжных курортах Южного Урала внедрят новый стандарт русской кухни - 1obl.ru",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: 1obl.ru.",
+      "id": "p_food_news_773285414",
+      "title": "Лучшие рестораны Владивостока: топ заведений, кухня, цены и адреса - RUSSPASS Журнал",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: RUSSPASS Журнал.",
       "emoji": "🍜",
-      "sourceName": "1obl.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY1E1YnVEbTlZX1FReGlSUVFITC1yRnJwU2JTQ3NmcDBZMkpudmtYcHBBdV9EckRwZE1ReVUxQ2djdklJdFd2MDBPeXhBQnMweG9Jb2d5Y0dtc3pTYWtFbE1HUTZYSWpBYnhoVFpSLUdLQjZIaWU4NWJObGg4eXBuOFFxamVCcnRRVDFlQ2cySi0yUVU0dXM2TzRQbWdQNEJyNE5CRS1kTnY1aTBRR1dVMXJZWUpUWWRQ?oc=5",
+      "sourceName": "RUSSPASS Журнал",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUFptcG13ZXlKaVAtVy1VX2h2WHRuOXNFQVk4RmFaVVJibkN1NllKQ3c5QXU2X3RLbXhKTzMxSFV4QWJSeExNM04tM3M3MHdhX3hpSjJyaDVELVFKRXJMems3aWR6YWtsazJIUFllY0otbUlvbk9HRDhlMy1YZl9ucA?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-04T03:54:00Z",
-      "likes": 73
+      "publishedAt": "2026-12-04T14:37:13Z",
+      "likes": 50
     },
     {
-      "id": "p_food_news_2339289074",
-      "title": "22 декабря в Пушкинском открывается выставка о гастрономических традициях «Искусство про еду» - Мос…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Москвич Mag.",
+      "id": "p_food_news_1500663221",
+      "title": "«Праздник без лишнего»: «ПП-переделка» превращает любимые блюда в полезные новогодние хиты - tvmag.…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: tvmag.ru.",
       "emoji": "🍜",
-      "sourceName": "Москвич Mag",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV3NPNkNVcjdZM2YycFN3dHRiT0s4bVYyZS1BQmlxTFZhaTgxZm1OMDhrREpuR1NSQ3F2eVVFbUFqQUtQT3ZDVVhZTDg2VVdJcGdQbjhFSVZNdkhWX3J1NmNUU0JfUDJVZWh1X25TSnF6ZE1GdGptS1lNcGVtX3R0NlNaSUh4Uzc4T3NOS2ZWQ0MwOHhlNDk3c0dJanhYbV8wNEZDRU5TcmtiQ1hOdnAyUUlNbVNDQjVNUWMtdnkzamJYY2dHYkE?oc=5",
+      "sourceName": "tvmag.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWGNNckhXWGJ3cDgyNWNIcF9QMGxHTVFXUFJTczQ1TkpQZEdEWE5vaDVBdm1iTkg0MjJvVVNqWTctY1FYRFVZZG16Wk9XckFZeHVrRzZJOTU2ajhmMkpYcnlkNHpDcDhXd2s5Rnd0Wmk0M1N5NGxtLW9mOUFCdnNFWWJSUTZuZHB0cFRFOEVWbGZfM0hCU25tT2hLcFpRQUJRZ2FldkZFZFNjNnU3ZU9TeE51Y1Q?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-04T03:15:08Z",
-      "likes": 76
+      "publishedAt": "2026-12-04T13:52:22Z",
+      "likes": 33
     },
     {
-      "id": "p_food_news_2563295470",
-      "title": "К ссорам и неудачам: какие блюда нельзя готовить на Новый год 2027 - Главред",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Главред.",
+      "id": "p_food_news_2626319419",
+      "title": "Что едят на праздники в регионах России: традиционные зимние блюда и старинные рецепты - radio1.ru",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: radio1.ru.",
       "emoji": "🍜",
-      "sourceName": "Главред",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMXFYeUk3NXFWTWpuUVdSLVR6aGItR0o5bUljSnFLM0JjVlNMU25tNjlSbW0tMEItWnA5MTFGMjRXRjlySElZTVJQckxfR3BKdEdKYmdBVllHV0t6T0JoNWduZ3Z5SnBzaGUtM2Z1eUZwQlBhWHR4UFROWHJFWDNRTUJWY0JKaVoxR09YYmhwTEplWVlidXo0RnRqSWRnSU9GNDBBSlBvVmtYajFvTkUwbmxn0gG3AUFVX3lxTE1nWW5VeFpmMXMwOGR3Tk0yaGd6eDlfcGtqbjViWWYwRnV1TU9vX19IdmV0eXlObE9ycko4ZjR5QlBqZ3R0bDlYa2oyVExjSEprSzA5aUQwN0hFcTVtNUhKU0dEZ1d2MXI3OG5wTEZDQktjY1pLdlVVNHFBQ2wzM3R0Z0JuX3dUWlI0WFZaQlhpUkNaN01GZ2F4RVZjRjdZUm9tWWJyZjhIWVdsTGdqbmFzRTR6SlFfUQ?oc=5",
+      "sourceName": "radio1.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgJBVV95cUxObWY2RHdHYThoWFpYNFFyU0pNUG1LUzl1c2pyOGN5Y0x4SXRab29XTmZfdHR2RnBaSmI0aFpObDQ5V3gzQU8tSVYtSUhrTTFPckJLUi1YZm0tSkloSkpQMHBiTmcySXFJdkVuOUtWeEFCc1ZxSnlUaDA0OHBfWWJpa3BBRHVLaktIN0sxaDE3d2dwenVzZTdtRHYwYzY5OWxzdHlIcmU0T3B1OHkzRjh5c2VZT3FPZ0V1Ym5Ka1JlM2VzZVF0VnJLdWpMMFBMRGh3bFNITTJMaVp6OW1hcnhSQnBoanJIMDB3Vkh3dHdyRi14YmxUNGt6cktUUVdGN2o3VXFrX2hn?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-04T01:03:00Z",
-      "likes": 60
+      "publishedAt": "2026-12-04T11:58:13Z",
+      "likes": 44
     },
     {
-      "id": "p_food_news_988364199",
-      "title": "Сколько будет стоить новогодний стол на Кубани: продукты, блюда и их стоимость - kubanpress.ru",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: kubanpress.ru.",
+      "id": "p_food_news_728990202",
+      "title": "Discover Russia объединил российскую кухню и путешествия - Российский союз туриндустрии (РСТ)",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Российский союз туриндустрии (РСТ).",
       "emoji": "🍜",
-      "sourceName": "kubanpress.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRHB1UTVNLXdzR0hsWFUyMG9OOGkwNmF5dFF4WGlkYTdzWVFPSllDZTlqY1ZFTmgyR0VWclhEQmNFQWdwUjRXemVKMnpXOVUwOEt4OFdBcW5TLVl1Mlp1WWsxUGJCZU9xVDFqQ2Z1QjZpa1FRa0hmZ1Y0d0VSREZXWnlUY1RIZHZlQU8zcVNud1R0SGMyTTcydnphSF9SSXZmT3VHd0ZUSURLazFtYWNnNDBRb2hFTF9oTE9Ebw?oc=5",
+      "sourceName": "Российский союз туриндустрии (РСТ)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeTR0WGVXWFBTY2NFOGNJQ2Nzal94dWtTTmRvUVFsMlgtRnUyRGR3b3daVkZBS2NPZ2VJRFpURlluN052cnJEbTBpaWJHWXBkc3V5cTZhOUhTd3pHWUpSeXR2S0tIdE5iRTBzSHhZZ0tmQ1czYXBPMFJtT2I5U2lzWTlKQ0tZRU5NVFAzdzY0MGl4WUtaNTlZVE1fVm1QYUNkQ3c?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-03T21:12:00Z",
-      "likes": 89
+      "publishedAt": "2026-12-04T11:15:00Z",
+      "likes": 90
     }
   ]
 }

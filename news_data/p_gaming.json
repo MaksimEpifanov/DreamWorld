@@ -1,63 +1,63 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-12-04T05:15:56.677190Z",
+  "updatedAt": "2026-12-04T16:57:09.893014Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gaming_news_38478247",
-      "title": "Silver Palace представили на AGF 2026 за десять дней до релиза - GoHa.Ru",
-      "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
+      "id": "p_gaming_news_2740482038",
+      "title": "Cassette Beasts 2002: релиз на консолях 4 марта 2027 года - games.gg",
+      "summary": "Кооп, рейды и вечерние катки. Источник: games.gg.",
       "emoji": "🎮",
-      "sourceName": "GoHa.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVWxPZ2pSYU4wNm91bFZZVTVlemQ0ODBvRW9DcWhNcnJiVy1USVdoYXJrX21MOC1OUnVITGVyZE9UdmNDeVEzOXFtZThvYWFpampta3Brc1ZTZHU3d3o2ME1TQklhMFk3VWw5bmdiZk96ZFR2WnJjTmFkcU4tby1wcXZndUtYcnlxWHV6QTd1Z1g0WjA?oc=5",
+      "sourceName": "games.gg",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPVEsyMGlBTzRLWUU2RWdYaTFwMGJXeXFnSlNsb3BUSE85QlVULU10bkJocVJXZFM3WTVKTWJ0TkhuZ0U2NTRBUHJJb1c0M1RmTWExWUhsT3BXeVkzdTFMc2RjeGZlMFhReUtWYmlwZ1J5SFJqYVJJR21PRElITWtUc3lQSnNfMEpfUjktMTZsTkptZFMxd2NQdTkwdmZ2a0g2dVQ1NEFlR1ZKS2g5cXExSk5uWFlXa1dLLWMzWEJhclVUSzFYZGFxQW9OaVpZcGJ6OTRMTUJkLXRSbVRwMGFqQXVobUlONFpTUlFIU0xHdTJCSDFoeWlFeXY4Q19EbkZteWY1U19JQThvR1N4cTNLQkVZcHR2cDJ1LTNaN0FpRU52TmptRDV3LXhQVG94RzJXWUJnTmdMUGlSc3NUd0ppVXFTM1BKMU04VlZqWE9CU09MRzQ?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-04T05:07:11Z",
-      "likes": 31
+      "publishedAt": "2026-12-04T16:16:06Z",
+      "likes": 42
     },
     {
-      "id": "p_gaming_news_4079921253",
-      "title": "Petit Planet вышла: игра о заботе о своем мире - GoHa.Ru",
+      "id": "p_gaming_news_2450148558",
+      "title": "Frozen Flame возвращается в разработку — авторы обещают завершить игру и отказаться от PvP-серверов…",
       "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
       "emoji": "🎮",
       "sourceName": "GoHa.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zd0cyaUlMTWEzRGh2RUpkTHZlb3pvdF9NWkNKWFo5cWVyT29fTGx0Ni1QZEdyMEktMkgyVGNIQmxCQURBMUluS1R2M3pxQVJNRUNycGJhQkViU3FfX2oxUEhPd0l1MnlwVTh1dG5acXY5b1FlMFBuYUNtNWFHUQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa0pqeEVkTEpnSzlZNmFlZjBHRFdwSEQ3NXExTEJSQ2pOcDV5ZjVoTXAtU29kb2kzdUV2MWc4ei0yNlhQS0s2ZlpLZzVHWS1JSTNkS1pfOWVVcWpiN3BUcUJTMklRazBDX1VnRWJXekJSY2k1XzB1UlYtTUdHdF9RdUgtVGZnRW9HVWI3azBIZlpZeEd2U1hwZi1kQXRPbThwLWR4dmYteEhJWXROYnN6VkI3QmVydm5UMHdNRE5pNjhRdEUxajRjTWx3?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-04T05:05:44Z",
+      "publishedAt": "2026-12-04T15:42:08Z",
       "likes": 7
     },
     {
-      "id": "p_gaming_news_3186100582",
-      "title": "Афиша Петербурга на выходные: фестивали, игры и праздничная ярмарка - petrograd.ru",
-      "summary": "Кооп, рейды и вечерние катки. Источник: petrograd.ru.",
-      "emoji": "🎮",
-      "sourceName": "petrograd.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KMGxwWDRIdnRLYlBpRjVXLTZYWVpvSUktbFFzaXNVTG5jd2IzTU5SSkRYaVJ2Q0Z5TDFOZjByWExycXRrOHNVRkFWRWU5QjFTYXJrRQ?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-04T05:02:00Z",
-      "likes": 29
-    },
-    {
-      "id": "p_gaming_news_2144359791",
-      "title": "Take-Two через DMCA закрыла 11 репозиториев GitHub с неофициальными ПК-портами GTA 6 - Shazoo",
+      "id": "p_gaming_news_2880098906",
+      "title": "Lords of the Fallen 2 не станет прятать сюжет в описаниях предметов, как игры FromSoftware - Shazoo",
       "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
       "emoji": "🎮",
       "sourceName": "Shazoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQXJQaEc3U2l6WnFOdFpLU1E2TUdlT2dPYjN3cEtnNVRMekFXLV8wbFlEQkdiVTEwYTBESXpVM0ZVcVdsaGlWUjNmMzhsbkRpQXg0MWFKLU9Ta09zUjMtMXRpOEhXd05FYURxRHFtQ2JKNjZqNEhoaC1tRVN5YVVtV1pMTHBNTk53b2owUVpFbWJ5UHZaaHNwYUNOTWpBREFhTEhUQmhnSWF6aDM0ZnpzQUlIRmh2bUVla0J3?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOXBfM2dNWmk4aFJiQWlnWDVuR0d4Z21KX3pCOXgzNTdvRUttbjRnT0RVT296Zk1ZWWluVkVWYk9GSWI4WHY0RTYtQUo2am5rV1BJZGgxU2dHM1gwSEczQl9ubmNsdEZIbExTbXN2cS1iMFhoYlA1N1dRUDF6WnYwXzlveWxFc3JuaTVQM3dnS2owdDNyY3ZtVHpOcEluaW5EWmQxTmhHc09jeGpuRWJaY1dVeEhoQVl6VW9QdzhlT0Y?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-04T05:00:00Z",
-      "likes": 64
+      "publishedAt": "2026-12-04T15:40:00Z",
+      "likes": 8
     },
     {
-      "id": "p_gaming_news_1787000970",
-      "title": "Marvel's Iron Man: кто в трейлере и чем игра не Iron Man VR - Dead Brush",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Dead Brush.",
+      "id": "p_gaming_news_3687224508",
+      "title": "Почти 70% ПК-геймеров покупают ключи на игры для Steam в сторонних магазинах, чтобы сэкономить — ис…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GameMAG.",
       "emoji": "🎮",
-      "sourceName": "Dead Brush",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52SFI2R2tITnFNTVlKN1BhQ3ZTVldiQmdkSHJBSHpIRE54NlFLZkFCZUFrejFTNkY2ZVJiMzF1ZnhVMzhYVUlseGVaS2ZZYXIzTk52NzBZdTBVcW9EQ1lrTFJVcDQ5Y1pwaE9KTFlfQXBGX1k?oc=5",
+      "sourceName": "GameMAG",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSWZUOWgxTUNDOElyLUdsSFR0NzRVVHd5UWhRUDA1aTlsQi1ocWRteWJUX2xmZGlmVl9BNDkzT0R3cjRXQk9FdjhGY2U0aWVwc3FhSnItNndQYkZXcWM5eTdGdzJuQ1VjTVR5M1JJaThXblVxclRSNUlkZVdpSm9NR0h5TzBxZ09SaVpOUHk1TzIyT2tVTC1yN25qSEFKVnVwTUdDcERrQkNCTHBIdjZxOG85Y25LWTNQY2ZjNlphTQ?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-04T04:59:32Z",
-      "likes": 54
+      "publishedAt": "2026-12-04T15:00:00Z",
+      "likes": 57
+    },
+    {
+      "id": "p_gaming_news_2605563144",
+      "title": "Шон Мюррей работает над Light No Fire почти каждый день на протяжении семи лет – показать ему пока нечего, но разработч…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
+      "emoji": "🎮",
+      "sourceName": "Shazoo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOMmF3d0VENzY0OU1tT0ZBU2k3NGdEX2JySmJLTk9rTTNVeTc4UUdOVzczVWJ2U1FBYzZPdEQzcTNzajh1MDNmWF9HaGFIM2J3SjBiSHAtRDJGY0FRUllRS0VRT1RSLWc1QUN5bF9WZHRGTmFzNVZYenNha2VzOFhqSkF0RzNDbldxbXVNaGVfdHhaQzFLOVV4UEFaMTlQV3B0OTY2V2xJektzVGxxeC1UV1JyTy1JQl9sc200OGJNdlYyR1BKMW5mWGU1QlBNZ19FcDlvMEFQSXpTVm1Qa2owa3U2c3RXczVOU3d0WFl1R1dxLXJ5OXIxUDliR3BXM1FHcmNwZ29LckhUNGV6MldXRzBKbWU1Rjlo?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-04T14:30:00Z",
+      "likes": 65
     }
   ]
 }

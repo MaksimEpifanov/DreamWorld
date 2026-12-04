@@ -1,9 +1,20 @@
 {
   "planetId": "p_other",
-  "updatedAt": "2026-12-04T05:15:56.677190Z",
-  "source": "bing-rss",
+  "updatedAt": "2026-12-04T16:57:09.893014Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_other_news_255184919",
+      "title": "Флик высказался насчёт увлечения футболистов игрой GTA - prospect.com.ru",
+      "summary": "Необычные увлечения и темы вне списка. Источник: prospect.com.ru.",
+      "emoji": "✨",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWEpYc3BjSE5tc1hjY25YRmNESUtfUmVZLVRKRHhObllwUk5mTnRjcTJNY1RBY0x2SjRBUkRhT3M0aGF0S1V5VFRGbEpRblVOWjFlOHp5SGFmc2tCVlk3SGk5Y0FzUUxQckVVTmkzYkRkYmNScFQ2cXFRUmM1NkNXT3dDanRZbk5sUUxjekRFZ05WYVpnZWF2NlhKXy1fOFhQUkE?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-04T13:33:32Z",
+      "likes": 14
+    },
     {
       "id": "p_other_news_1240198456",
       "title": "«Хобби — это социальный лифт»: почему бизнес выбирает падел и триатлон",
@@ -27,6 +38,17 @@
       "likes": 17
     },
     {
+      "id": "p_other_news_2063185312",
+      "title": "Лера Кудрявцева показала необычное увлечение 6-летней дочери",
+      "summary": "Необычные увлечения и темы вне списка. Источник: muz-tv.",
+      "emoji": "✨",
+      "sourceName": "muz-tv",
+      "sourceUrl": "https://muz-tv.ru/news/lera-kudryavceva-pokazala-neobychnoe-uvlechenie-6-letney-docheri/",
+      "tag": "Игры",
+      "publishedAt": "2025-07-18T23:49:00Z",
+      "likes": 11
+    },
+    {
       "id": "p_other_news_2598521672",
       "title": "Марафон «Комсомолки» о самых необычных хобби россиян стартует в «Одноклассниках»",
       "summary": "Необычные увлечения и темы вне списка. Источник: Komsomolskaya Pravda.",
@@ -36,28 +58,6 @@
       "tag": "Игры",
       "publishedAt": "2024-11-25T21:55:00Z",
       "likes": 49
-    },
-    {
-      "id": "p_other_news_1588390584",
-      "title": "«Хочу, чтобы хобби делали меня загадочной»: как зумеры выбирают себе увлечения",
-      "summary": "Необычные увлечения и темы вне списка. Источник: daily.afisha.ru.",
-      "emoji": "✨",
-      "sourceName": "daily.afisha.ru",
-      "sourceUrl": "https://daily.afisha.ru/infoporn/28098-hochu-chtoby-hobbi-delali-menya-zagadochnoy-kak-zumery-vybirayut-sebe-uvlecheniya/",
-      "tag": "Игры",
-      "publishedAt": "2024-10-11T09:30:00Z",
-      "likes": 57
-    },
-    {
-      "id": "p_other_news_2224831412",
-      "title": "Необычные увлечения: хоббихорсинг и квадробинг набирают популярность в Хабаровском крае",
-      "summary": "Необычные увлечения и темы вне списка. Источник: KP in Khabarovsk.",
-      "emoji": "✨",
-      "sourceName": "KP in Khabarovsk",
-      "sourceUrl": "https://www.hab.kp.ru/online/news/6011252/",
-      "tag": "Игры",
-      "publishedAt": "2024-09-25T17:01:00Z",
-      "likes": 39
     }
   ]
 }

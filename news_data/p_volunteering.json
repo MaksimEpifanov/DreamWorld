@@ -1,63 +1,63 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-04T05:15:56.677190Z",
+  "updatedAt": "2026-12-04T16:57:09.893014Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_volunteering_news_3545397558",
-      "title": "Волонтерство в действии: Добро.Форум-2026 собрал единомышленников - Алга",
-      "summary": "Помощь людям, приютам и природе. Источник: Алга.",
+      "id": "p_volunteering_news_2121638539",
+      "title": "Лучших добровольцев движения \"Доброе Сердце\" наградили в Минске - News.by",
+      "summary": "Помощь людям, приютам и природе. Источник: News.by.",
       "emoji": "🤝",
-      "sourceName": "Алга",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON19Nd0NLaDVsYTVXYkZXbTlDLUZuSWRYa1d3M3ZINjhucnFabzVSa2NLMkRyVVhTdy1CWGZmb2YwOU9BQW9zQk5oQ1VoaUJVbU1DYlJJTmFFQy1OQldzQW13dm4yRmJheXYyQnQxS1otZGZkbnRXaXJfRFdZNVhfVkgzaVlpN3l3dkN5a09JcGtyakwtY0o2NjNGX0pIQWYxejVCRzhYZXZUUVczcERrYnhxczB4WXN4UElUcUQ4dm1IUQ?oc=5",
+      "sourceName": "News.by",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY19feHEzcExmbl9YZ09TR1pza0cxOWdkRVhHaldWYlFCR3hBNTNadnNxOXp3TGdnYVJZamNweEI5VWJmUGFtZDR5RXBYdlFTVjNfVXN4TWZPVDd2OXAteVVFVFBtaXZYYjJBVnpWT1pqWE9yd2UtSWtCaTdqY0tGUmlta1MyMnpWeHR2eGQ1aUo0ejFpSURTbHRkcmxVSEF4S3c?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-04T03:46:23Z",
-      "likes": 72
+      "publishedAt": "2026-12-04T14:57:00Z",
+      "likes": 10
     },
     {
-      "id": "p_volunteering_news_55462302",
-      "title": "На Ставрополье пройдет краевой форум волонтеров культуры - prospect.com.ru",
-      "summary": "Помощь людям, приютам и природе. Источник: prospect.com.ru.",
+      "id": "p_volunteering_news_1079458126",
+      "title": "Добрые сердца Фаниполя: кто в городе помогает тем, кто нуждается в заботе - DZR.BY",
+      "summary": "Помощь людям, приютам и природе. Источник: DZR.BY.",
       "emoji": "🤝",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMFh5Zm55SUw3b043VGdmRWhUN0w1WElMR284dzlTS3otQzhUYnlYcXNpLWcwR0hIRWc2Q0wzeXBxWF9Jc1Nuc0pwTERSeFJya2NVTE5qSnNMUTlxTTJlaXJ3NmxwcFZpMklha0luOEJheWh4X0cwckpla0pVU3F4VU1WSFpIeHJ6NWlmcS1NTWZPRVBybzVyZHloSlg?oc=5",
+      "sourceName": "DZR.BY",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUXVLMU90TllIcWM1OC1xTnQzQ3pTRjRlN0gtQmgxdGV0ZlhpTEdMejFiVE9lZm5hbUU4WjhJZlUyN045VkN5c2J6S2VlWnE5OGhJeEJUXzVySktZb1hJc2VaY2ZXYzJkNGNLUHZJTkFwZUdkaGNnRkc0Nlp6NlQ4c1RRZVBGZVpWckN1WU1oSTNhaVlCclJtVXJ6Sk1xbDdOYmc?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-04T03:21:34Z",
-      "likes": 46
+      "publishedAt": "2026-12-04T13:32:43Z",
+      "likes": 83
     },
     {
-      "id": "p_volunteering_news_259933560",
-      "title": "Волонтёры Смоленской области участвуют во Всероссийском месяце добрых дел - Newsroom24",
-      "summary": "Помощь людям, приютам и природе. Источник: Newsroom24.",
+      "id": "p_volunteering_news_492749951",
+      "title": "Республиканский молодежный конкурс \"Волонтер года\" стартовал в Минском дельфинарии - Новости Белару…",
+      "summary": "Помощь людям, приютам и природе. Источник: Новости Беларуси | БелТА.",
       "emoji": "🤝",
-      "sourceName": "Newsroom24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6SjNzUUt2V0JxODl2ZVBldkp4M2ZyLTljNXpKSE1tc3VjRlh6VTRCVXpsUnlucVQ3ejFGMTJNcElRSXBWV0dTRE9vQUlyRDFONThUVlRERkUtdFNxemtEX3RtcGlQRGd4bDhV?oc=5",
+      "sourceName": "Новости Беларуси | БелТА",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNTNqRFRiU2ZlaGVvYy1JYWR5OVRaY2E4eS1uTkZuUFRxUUZLZlVNaDMzc19wOVRCVDRxZldUSUI1aUpEbHpidS1oVW5rc3lEc2lCbDZaT3Exb2RYbkVJTzhGU2ZaUHR1SXVwN3FSbE1kcF9WdXFhV3hRLUp5WFNnWHFlVThOV0hYaVVkQldnT0dGb29BVzZTQzhKSk92R1RydjhuZVRqYVZ2M3JTRHRJdXE3eTUzYkNnNnUwVEpVdVBxLTRsU0NDRTdHYw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-03T19:39:26Z",
-      "likes": 15
+      "publishedAt": "2026-12-04T11:50:06Z",
+      "likes": 18
     },
     {
-      "id": "p_volunteering_news_3063279460",
-      "title": "На сцене с президентом: смолянка Наталья Лареева – среди 29 лучших добровольцев России - Смоленская…",
-      "summary": "Помощь людям, приютам и природе. Источник: Смоленская газета.",
+      "id": "p_volunteering_news_3426042063",
+      "title": "Псковский педагог и волонтёр Наталья Фуфаева получила нагрудный знак «Доброволец России» - ПЛН",
+      "summary": "Помощь людям, приютам и природе. Источник: ПЛН.",
       "emoji": "🤝",
-      "sourceName": "Смоленская газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS0dtYzk5bm9CRWFKd2Fjb1ZXWC1OUkZLSTRjS05SaGxrSjhTMXlIRXBLZnV0MVFPd184OWpDMEYyb05qWkFMU2stVnVBYkNFOUM2MU1JU3NOMVdpa1kwMGVvZm1FZy1Yb1Byc1FMaXROOEFwMjFnV0pYa0ZNZkNWWnpLenVjOFNIWjRwZA?oc=5",
+      "sourceName": "ПЛН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtQmx0MDRfREdnVXd2ZEd1eWFSeDFTTk1oX256Zzd4THJFREVBVkxQRUNvRW1Bdmhud3JYa0RBaXJ6UjFURjRaVHZfMkx5SGticVE?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-03T17:09:41Z",
-      "likes": 28
+      "publishedAt": "2026-12-04T09:17:15Z",
+      "likes": 47
     },
     {
-      "id": "p_volunteering_news_2147484819",
-      "title": "«Нужна теплота»: волонтер рассказала, какую помощь ждут одинокие пожилые - newizv.ru",
-      "summary": "Помощь людям, приютам и природе. Источник: newizv.ru.",
+      "id": "p_volunteering_news_1768963362",
+      "title": "Сотрудники проекта \"Сахалин-1\" подвели итоги волонтерской деятельности в 2026 году - SakhalinMedia",
+      "summary": "Помощь людям, приютам и природе. Источник: SakhalinMedia.",
       "emoji": "🤝",
-      "sourceName": "newizv.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUTNSOENVWkF4cXA5cVdLUDQxVmNZbmFCUXBQSVBlQjQyWEJSRnJZR2NLVGdyOXA2emktbXRIZ3NocEJrWWxOejNGOVhQb2RoWDZYZkpDNjdYTjhlZlVNNHlOX2dCUExLMEs3TUFYd1BqbkFiM1VOV3pjc0pNT2xjbGN3aVZLTVU3ZG9ZSkZ5OFFvaloxQXpFcGpLMXpmU1NQQnBNZlpXTkMxN0tDS2JublVNM1g5aWt5dkhJ?oc=5",
+      "sourceName": "SakhalinMedia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ubWVKdmVKbVF3QlZST0xtbUc5SGtCMUhuMzI0UnN5dUdWTlJjNS1JQnNBUXVXcDN2VUYtUXVaTzJ2WkVsN0pDNElmTWlfZGM?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-03T16:40:00Z",
-      "likes": 9
+      "publishedAt": "2026-12-04T06:06:00Z",
+      "likes": 76
     }
   ]
 }

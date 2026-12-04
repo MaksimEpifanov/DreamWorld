@@ -1,63 +1,63 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-04T05:15:56.677190Z",
+  "updatedAt": "2026-12-04T16:57:09.893014Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_travel_news_354708141",
-      "title": "Новогоднее путешествие по России на двоих оценили в 100–120 тысяч рублей - Брянская Губерния",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Брянская Губерния.",
+      "id": "p_travel_news_2149823897",
+      "title": "Экскурсионный туристический маршрут из Ленобласти выиграл премию Russian Traveler Awards - 47Channe…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: 47Channel..",
       "emoji": "✈️",
-      "sourceName": "Брянская Губерния",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxQ2c1X0tPekYyYkJSNFJzTlgzSXhsUkxWQnR1MVpINWtrTFU3V2U0T1lIa1JEQk4zNGEycjcxR3RmdjVxRmt1aUUyekpfYmM?oc=5",
+      "sourceName": "47Channel.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ2NXMjg4WkF0Wnd3djI4SncxZ0xMT3NmTEY1Z1dCeDdIeHU5anlsVmdlVTIyS0xBUEU2Wk9UdUdJMi15REliVjB6anFaSlRoWHhJS1ZEci1FUXlBckdGeGZBSHNxWDhPUmhVdjAyYUE4dmVKZ3ppLXVjMS0tN1dzN0EzQlBTNGM1WFdlVzBuUml0MDNkcjc4RkdGNFgzZG5OSlJVeHB0cDZRQkVULXQ3ZGtSVFI0RU0?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-04T04:45:03Z",
-      "likes": 77
+      "publishedAt": "2026-12-04T15:29:32Z",
+      "likes": 48
     },
     {
-      "id": "p_travel_news_1704508838",
-      "title": "Новый литературный маршрут познакомит с местами, связанными с жизнью и творчеством Льва Толстого -…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: mos.ru.",
+      "id": "p_travel_news_3104749710",
+      "title": "Маршрут по трем городам Ленобласти получил национальную премию - Печь.Инфо",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Печь.Инфо.",
       "emoji": "✈️",
-      "sourceName": "mos.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1INUJ4VmdWUHRRNzhEU3ZScXE3djVBSHV1TDJWemltUjhGbjR6NnN1Y1B3X1o1dXF5MTFJLUhKNGx2UVBzcHJTSFVrd3JFTUY5?oc=5",
+      "sourceName": "Печь.Инфо",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdEliTE9IdjRVM3JMZ0h1T21WSVVudHpMXzFKeE0tMW9rTUZEVlNoRWlud1dycFdhS09HM3I2WDN1MXYwcXhpb1N4TEptUlFUQlRLMkhwQjVSZHZqcExwdGFITmx0c081WmpacmZzM0NzUzZEZWxvbW13WkdfWXQxMzRwTGRJR1Ewc0Y0UFQ1UmItcV9UUkg0Rg?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-04T04:03:02Z",
-      "likes": 53
+      "publishedAt": "2026-12-04T14:24:42Z",
+      "likes": 87
     },
     {
-      "id": "p_travel_news_3825965085",
-      "title": "Путешествия в конце года становятся более привлекательными. - Vietnam.vn",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
+      "id": "p_travel_news_3706762148",
+      "title": "Китайские туристы после отмены виз стали чаще выбирать в России квартиры - Интерфакс",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Интерфакс.",
       "emoji": "✈️",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUV0MweWpoUmp4djRpbGpTVy1JSjBDTk1XTU5Db1VUZ1VfU2FYYzNSWDdsVTZIaHpwV3ZhRkJNYUVKeWJKR29NYktfSldkSFJiSDhpTTNHYm52cG9HaWpuYnJ6UzlHUQ?oc=5",
+      "sourceName": "Интерфакс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZS19hMG1ZRVo0Wm9MNWd3aEFYSThMMVVvOUo0dU0tbkdGY2N1UHN0UDFpZFhab1JQdkE2YTh5VVZWWVp6VENwaGgwNjJGS3fSAUtBVV95cUxNNkk0REs4d3RxV20zeFhnd2RoMWNsNWZUcTduN0pjUmNCM3JUbGR2T2F6X0NBZFJPXzFHb0NjSHVBclVISnRQd0ZjWTQ?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-04T01:53:19Z",
-      "likes": 30
+      "publishedAt": "2026-12-04T14:17:00Z",
+      "likes": 47
     },
     {
-      "id": "p_travel_news_1063776361",
-      "title": "Куда сбежать от декабрьских холодов: 5 мест для отдыха в Абхазии | ОТВ - Новости - obltv.ru",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: obltv.ru.",
+      "id": "p_travel_news_2169416394",
+      "title": "Главные курорты и города Европы объявили налоговую охоту на туристов перед сезоном-2027 - Tourprom",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Tourprom.",
       "emoji": "✈️",
-      "sourceName": "obltv.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdXVDbEd2aHhLSTYxMnZXMF9mekhhT1dsZmVhQlplcFhVZU1RQ2pDYndienI1UTNaRFJjVVZ2UWlpdVMxclJmdjk5UkFVZmptZDduV2d0OGVPRGJYWFVEX1JxTXJsbmg1Z2RFaGJKXzk1VWhBdDFEY1BldWxkOXNyLVFfV09XbG5SdjNtYnhaNHAwNEpIcVE?oc=5",
+      "sourceName": "Tourprom",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1sOTBhdzNkLXZTZVJQcEFaczNVWUVMbDVhZGdYdHoyREluakphOVlXdlM0bExxdmZDeHpNY0dXRjRXVjBSWTRlaE1B?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-03T13:42:17Z",
-      "likes": 38
+      "publishedAt": "2026-12-04T14:13:10Z",
+      "likes": 81
     },
     {
-      "id": "p_travel_news_2929291442",
-      "title": "«Туристы пытаются на всем сэкономить»: где россияне проведут Новый год? - БИЗНЕС Online — Новости К…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: БИЗНЕС Online — Новости Казани.",
+      "id": "p_travel_news_4122616738",
+      "title": "Экономика одного путешествия: как историческое наследие может приносить доход регионам Казахстана -…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Check-point.kz.",
       "emoji": "✈️",
-      "sourceName": "БИЗНЕС Online — Новости Казани",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IQTdCS3d2VmtNLV84T1lfWXR0TThHeGY3aGNYME93ZDNIQkFxT1VxYnE5ejVYUVhtWVNFQ0xrc0lGaFB4R1F3elVPenYwUnFSN2RZ0gFTQVVfeXFMT0hBN0JLd3ZWa00tXzhPWV9ZdHRNOEd4ZjdoY1gwT3dkM0hCQXFPVXFicTl6NVhRWG1ZU0VDTGtzSUZoUHhHUXd6VU96djBScVI3ZFk?oc=5",
+      "sourceName": "Check-point.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zM3lhNlZycnRzbHNvMVUxR3ZCcUZHR25sdWcwU0pHNTgwUldpSXF2cmtFQzhoMUJOSDA5OHg3c1VrVG5NeVJrWlRwX29JNFJ2aWh6SVJn?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-03T13:26:38Z",
-      "likes": 25
+      "publishedAt": "2026-12-04T14:06:58Z",
+      "likes": 79
     }
   ]
 }

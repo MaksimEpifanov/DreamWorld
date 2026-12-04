@@ -1,19 +1,41 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-04T05:15:56.677190Z",
-  "source": "google-rss",
+  "updatedAt": "2026-12-04T16:57:09.893014Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_nature_news_4006483150",
-      "title": "Украинский беспилотник убил человека в заповеднике, ещё двое ранены - Донбасс Сегодня",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Донбасс Сегодня.",
+      "id": "p_nature_news_3535875379",
+      "title": "Зоопарк показал новорожденного аддакса, чей вид на грани исчезновения - Моя Планета",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Моя Планета.",
       "emoji": "🌲",
-      "sourceName": "Донбасс Сегодня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRUVKNzBEejhYOUxGekEteFQtOUlTNmEtcXZhWE14aTZ1U2NXb2ZndU9TN2k4YnpFcGdXSVVBWE4zNEN2QzQ3TVZ3UlRWUkdobEdtY1RhbmtjZU4tVU5HRHkxelJVODh0akh4M3dmMlI4MW9XNnF6WTc2VFFRbHV5U0V5R0RkY3BVbXNacnk5VXlwNE9DaDlsWjRn?oc=5",
+      "sourceName": "Моя Планета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTVd5N0pidWFQbjZMRXJpNjRkSTB0REZwQ2R1YkYxbGdjUFN4aFZOWnRNUVFBZUtUeVVPY1BMVGtmZy1mUkNyUGFIaDJ0SVQxeWczUEJuelB2eGhTV2JUd1ZVUmlOUXZ2VWc2SUM1cTZHSFdtdXA5ZnlIcjZaeS11WDF4SERHS3VwLXZtM3hWOWZQRGQzQzBQdDNQOFh2WlZjU3cyaFBtV3ZuZw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-03T18:07:46Z",
-      "likes": 45
+      "publishedAt": "2026-12-04T11:07:00Z",
+      "likes": 21
+    },
+    {
+      "id": "p_nature_news_3569375404",
+      "title": "Два гуру маскировки попали в объектив фотоловушки Алтайского заповедника. Фото - Толк – новости Бар…",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Толк – новости Барнаула, Алтая и Алтайского края.",
+      "emoji": "🌲",
+      "sourceName": "Толк – новости Барнаула, Алтая и Алтайского края",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQamdqREZPb2JRTHlmQkdUdS13bTEtVGFjTmpSZEw2QTRTUjNGVTNxejgwSmdrX0Z2akFSZHplbGZiYXByZ0Y5ZVdYZE5fR3lqdWJHdDdYempTS3lDS0lLSlFMSlprWldYekVKVE9qaWd5ZHBGWW00RzZGY01VSk9oaTZVczAzdVozV3puQWY4YVhMYkJoMVhmXy1aRURSWC1IVmF1SjFYT1JGWFdfTXpUbmRjNjJERDF5SmJpV1NlWFB6QdIBzAFBVV95cUxOT1g5Nmh5QWZwNUdEVFotM3J0VkxMNVlPREpVeWNtSG9kLTJUeDcyek1tYlZyYlV1VEVObEFZR01EMEV4ZGtRSG9VSWJvTkl5VzQ5S3JiX1RZdVdKb1pTdW5QbE9PWmt1SWRNT0JqZm14U3lBc1Y4MlktX2haTFpXendfNmlfWElpRXBRUW8xTVFBVzZxbmFYUkZPR2UzNTktZV9aaVFEbTEtT2t3bklmMWN6VFdsazBON1FuTXVwUlBCa2NIbnlCWDdqcHg?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-04T10:46:06Z",
+      "likes": 89
+    },
+    {
+      "id": "p_nature_news_3519214573",
+      "title": "Фотоловушки заповедника «Хосровский лес» вновь запечатлели бурого медведя - NEWS.am",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: NEWS.am.",
+      "emoji": "🌲",
+      "sourceName": "NEWS.am",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4zSEUwYzFoa00zc1VEVnJRd216QWx3aVVUaUNoOXVhbS0tWjc5YWFEVnB4ZEQ3R2FEeF9ZanNBMzBSb3VKMlE?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-04T10:23:09Z",
+      "likes": 68
     },
     {
       "id": "p_nature_news_1397118860",
@@ -27,37 +49,15 @@
       "likes": 50
     },
     {
-      "id": "p_nature_news_2253386093",
-      "title": "Кто ищет кавказских камышового и лесного котов - Агентство социальной информации",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Агентство социальной информации.",
+      "id": "p_nature_news_1341822434",
+      "title": "Красота дикой природы: северные олени из Красной книги ушли в горы на зиму",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: 5-tv.",
       "emoji": "🌲",
-      "sourceName": "Агентство социальной информации",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSHlVaEdJT3hRakY1YTRSRUhOSVk3NlA1OVR3REQ1dmNnOFhXRERXWmcwelRLREZzZDJHazZudWs4Vmk2ZktlZUlkZzl1UF9LVU1pZWJwWFh2QU5TRmdkMWJub1JzanZHalo5OU1qcUZMX2I5eExER1ZSS3oyLU81c25rNGREODVfMzBlR3JXTVlRbWFEU0JINXJ6TnVoclBqM0d1YWtsRGZEMjlyNGhJNzB4Rm92QjJHM1VVYw?oc=5",
+      "sourceName": "5-tv",
+      "sourceUrl": "https://m.5-tv.ru/news/5097901/krasota-dikoj-prirody-severnye-oleni-izkrasnoj-knigi-usli-vgory-nazimu/",
       "tag": "Природа",
-      "publishedAt": "2026-12-03T14:32:20Z",
-      "likes": 74
-    },
-    {
-      "id": "p_nature_news_611104057",
-      "title": "От обезвоживания в национальном парке Ботсваны погибли свыше 40 слонов - Радио Мир в Беларуси",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Радио Мир в Беларуси.",
-      "emoji": "🌲",
-      "sourceName": "Радио Мир в Беларуси",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdlctQm5XWXBLenVSRG84XzVPY1dvVUV5ejNDcW5wb0lhTnV3dHRLNm9aSVQtdmQ0UG5OYzVGZVdIUE9uUTRYY1VrV092ODdYYURuMjBVM3pUX2pNUDhIcEREalZCVEs3VFFoUWtLdGxtSW12c1dBTzlHdkotZVZ3ZmpiLWdpeWVoeF9EcEtSZ1Rwa041NmFCVzJaXzNMNTAtSWI3dzlXUURTd2xRN2VxY0p3?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T12:12:49Z",
-      "likes": 63
-    },
-    {
-      "id": "p_nature_news_1825509711",
-      "title": "В национальном парке Ботсваны от обезвоживания погибли более 40 слонов - Новости Беларуси | БелТА",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Новости Беларуси | БелТА.",
-      "emoji": "🌲",
-      "sourceName": "Новости Беларуси | БелТА",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd3hBU3hHOFpSTzZzRnRBcTZIeDkwU0F5N1l0MllvMkxkN09sTlRvNi1BcVp6ZVZMTk9kX3FCLVBhbmx4VkdYQ0JEemNHRzhBQmJ6c0VwWDFHVko2X3pKenRXamp6RVBvMGpLcncwWlViTGtGQzktMFJPdVRCSVlIYkRrLTdPbGJ3S0pVNFdfTWoxTWsxaExiVWVVbWRRcjQ5RGlIODFPT2wwZV9GNU1pT0VtNVppSDRpOG9LUGJ3?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T11:40:13Z",
-      "likes": 11
+      "publishedAt": "2026-12-03T02:06:00Z",
+      "likes": 68
     }
   ]
 }

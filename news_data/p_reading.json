@@ -1,63 +1,63 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-04T05:15:56.677190Z",
+  "updatedAt": "2026-12-04T16:57:09.893014Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_1135898100",
-      "title": "Точка зрения Всеведущего читателя - КГ-Портал",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: КГ-Портал.",
+      "id": "p_reading_news_819352397",
+      "title": "IV Международный форум детской и юношеской книги стран СНГ и Грузии прошел в РГДБ - Российская госу…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Российская государственная детская библиотека.",
       "emoji": "📖",
-      "sourceName": "КГ-Портал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52NzZGaEJmWkdKSkdFWTVaVzhYMzBIbVcwazk4aDhvekZ0R0MzWE85a2tZaWJ2cmhxTXZBSXhYNy1mU0taRDdKZmE5bTNpendkTnFaeDlDNWE2dXBhR1ZLREwtRENfdm9tUFJhV3Q1U2EwM2IzOUtn?oc=5",
+      "sourceName": "Российская государственная детская библиотека",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVkpQdnNUQXNneW5PcU5vMV9tRGZSWjhjem1VOUl6SHNnbEo2QVRsYlU2VnpwMEwtQnY0TFZkaUhWZnlhTlBPblVJMG4zVk83S0tRQ0pwdTZvVWVpUlhRZnJQZE9mTG9wVlVJeG51b3dlcmZ2SFRoQTBJc3dzcE40X1QxcmNGYjJzaF9hNkFuY2N1ZHZETG9TdTBTZ09qR0puS2FZNEJnZWkzaFlHeG0yV2c4S3J1S0JQQ3pHcEYwUQ?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-04T04:15:08Z",
-      "likes": 54
+      "publishedAt": "2026-12-04T15:21:35Z",
+      "likes": 74
     },
     {
-      "id": "p_reading_news_1914775925",
-      "title": "В Аксу-Аюлы впервые за 55 лет построят отдельное здание библиотеки - DKNews.kz",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: DKNews.kz.",
+      "id": "p_reading_news_70402777",
+      "title": "Участники «Читающей нации» станут волонтёрами книги - Toppress.kz",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Toppress.kz.",
       "emoji": "📖",
-      "sourceName": "DKNews.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWXM1cDVNUWgxZVZZMktGaXVsOUV3RGtmUlRkX1VQOEN3MC1FczNDallTbEQxVkNJNTVmWEVLNGt4a0Y0UkRZR29JOEs1WTJicHRPZHdSYzVRZ2JfOTlkSEt2OHJRc3BzY3BBZF9HNlR5THNzOGVISzcwYzdndFZBOC00bzdCSzNiMjZyTUNn?oc=5",
+      "sourceName": "Toppress.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYk50Q05NdjBCRl9EVDhQVGZnWGFObkpfS3BmOGxXaGhoZmlyOHYwa0E0X2ZHMVRDMTYwT3lNTXZXRnkxMHFlV0hUMmFfdzd3b1JIRjVVRV9KQUNBX2xOR0NEc0RPdklFc1F2RHVOT3hQVE1MMXZ0ZlNKc1lRQUxySk9WSDc5aEIzcmtDTQ?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-04T04:05:00Z",
-      "likes": 16
+      "publishedAt": "2026-12-04T13:58:17Z",
+      "likes": 76
     },
     {
-      "id": "p_reading_news_3859198776",
-      "title": "Заменит ли книга терапию: разбираем с психологом новинку от Ольги Примаченко - Tochka.by",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Tochka.by.",
-      "emoji": "📖",
-      "sourceName": "Tochka.by",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdHp5S3p6Yk9EaGR2UV9jQXNqVFEycjFKU2h3UWN4NGJpVjRiSTFVZ0xkUWpsQWgtMXFzTDJxLXZpU3BSUnRwUFZhZFlTZjlKSjNJN2pPWGM1OEM3YXdxaU5hWE5XUU9xd0w3bjdwXzRlZ0ptdlJ2ZWFhYWFGU2ZpOVFRZXFXOGtsT2tRTHQxSkNfT2pTMUVNelA0aGp4XzdOLWhhLW9Gb1pwcTNqWUFlNFZR?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-04T04:00:00Z",
-      "likes": 13
-    },
-    {
-      "id": "p_reading_news_711050393",
-      "title": "В Шетском районе строят здание под современную библиотеку - GURK.KZ",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: GURK.KZ.",
-      "emoji": "📖",
-      "sourceName": "GURK.KZ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQazNaNDJIYVBnOXY1T0FMS2lYRG0zUEZCQkl6VHg5T3RnV1ZjUzZWQ3phbU1wbDg5eXlLQ0hOWUtIWmhwaERMOGc0U00za0E5VDVueV84MTNFbmVtckdNTTBYVURMM2Vpbm0zb0JnX0l4YWpxWFM4XzY2M2loNTlGUUFwTEhxbGpv?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-04T03:43:24Z",
-      "likes": 17
-    },
-    {
-      "id": "p_reading_news_2140763181",
-      "title": "Переводчик Ле Ба Тхо: Пришло время экспортировать вьетнамскую литературу. - Vietnam.vn",
+      "id": "p_reading_news_3620688978",
+      "title": "Популярные книги уступают место искусственному интеллекту, корейские издательства переориентируются…",
       "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
       "emoji": "📖",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLUwzSG9QcnhfN210RHdwQkpKRHgyT1BJNFJfLUpQcGx4a1RZbWFLY2k0WWdEMVlDa2lyQ3JmSmxJN0N4SC15MUZzaWp1SW5TdkEtcFdVX1EyUGpORVF1bVcxSGVMRFlwSVJpWVdYZFA1ZjBWSVNqU0tMc21Wa0s2TGdKRl83Z0Zlc0E?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVkw1ZlQ2Y2VqczFXQ3QyZ2FRNUxnNUlnTXpqQl9OMmFvNjItYmt5ZXZGbExJRGxmWUhoMFZxX0ppV1g1X0lwVTBSX0ttcFRPOUwzTUJROEtKSXFNcXZ5d3U0Ul9CV2x4czhBRDAyVll2b0Z2SnB2VFVPVllVR0ZHY0JxS1dCVlNuNFFCMUFMVG1nSml0d2xVV09B?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-04T02:45:26Z",
-      "likes": 17
+      "publishedAt": "2026-12-04T13:46:07Z",
+      "likes": 29
+    },
+    {
+      "id": "p_reading_news_74927944",
+      "title": "Заметки на полях новой книги Геннадия Русакова - Год Литературы",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Год Литературы.",
+      "emoji": "📖",
+      "sourceName": "Год Литературы",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNazBSU2tCUlA1bWUyeXY0WWNWMGk0NUFKc3ZqZkVKWG52LW9ZZlg1Y1RpbUpKV3VtMlc3N2k2Vm9fZl8zdWFTcFM4VVNXdzNOdFRoM05oVkpJMzlsQjJXUk9Mc1FaU1FNTWU1ZlRxWVlsWDM0T2dna0tJbVg4azFTc2NwX1ZsUjRTUm1tZHZ4aFFBVmRGTWhRZw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-04T12:44:24Z",
+      "likes": 36
+    },
+    {
+      "id": "p_reading_news_2087700646",
+      "title": "В Новосибирске открылся книжный фестиваль «Новая книга. Зима» - Год Литературы",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Год Литературы.",
+      "emoji": "📖",
+      "sourceName": "Год Литературы",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWVI2QzBnQTV0ZUl3Q25RRmNxMEIwY0VBZThyR0U0cGJxRVFkaG5YVnpaMm1pekw0Z1FTWWtheE5wZjYtWGs2TVRwM25NRTA4cFdhV1ZfS1FCQ05mdGVlc1dzc05WTVRDeV9vS05pMzZQdTlYRm55WmNYWllEaTFmTmt2Y2hMSzdCWDFiYV9fRmlWRFk5ZWdtTEtIUXY1UlJMQ0tFbGxScjQ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-04T10:42:06Z",
+      "likes": 41
     }
   ]
 }

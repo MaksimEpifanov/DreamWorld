@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-04T05:15:56.677190Z",
+  "updatedAt": "2026-12-04T16:57:09.893014Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_43010897",
-      "title": "Защита детей от цифровых технологий. - Vietnam.vn",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
+      "id": "p_tech_news_3569928884",
+      "title": "От настороженности к привычке: как технологии меняют наше представление о приватности - Лайфхакер",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Лайфхакер.",
       "emoji": "💻",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJRU80Z3JNclNhbTBpZmYxQXU3RV9EWmRrNUdrU3FuZmVpTXBFcHFOcVIxN3VwYVc2RmlMeEdwTnV0VFV0Z01QWlNaYWJfUW9QaVpaSDIxOW5CcVhqR2Zxa2JEWjBPNnF1RFE?oc=5",
+      "sourceName": "Лайфхакер",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BXzBzeFVwM2d1OE44ZGFLdTd4d2VpS2g2UWNhUlBxcVVIUDYxbHROWV9HU2NqdnlTLUU4MGliczlXVGhHbDhGSVpsa0s5czdXTlHSAVdBVV95cUxOQTMzSERJWTQ1b2Y4VGNlTHRYQzBTYklzZ2taNzF5NUxKOEZLWTZ2LXhURXNfUnA1MDVZQ1N2ZjRHVGpMTG1ybWhQVV93c25zMndvSW5tYlk?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-04T05:14:07Z",
-      "likes": 22
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "likes": 37
     },
     {
-      "id": "p_tech_news_4173324887",
-      "title": "«Умные» комбайны, автопилоты и агродроны: только треть сельхозформирований используют цифровые технологии - PROFIT.kz",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: PROFIT.kz.",
+      "id": "p_tech_news_2785375303",
+      "title": "Умные очки и наушники с искусственным интеллектом набирают популярность в России - TKS.RU",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: TKS.RU.",
       "emoji": "💻",
-      "sourceName": "PROFIT.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORFprUnNFZ2tlUnVZWTUwWkRwV2hCVVQydWd6WkVpSWFPWXk3Q3VEajdfeThWcXZVTXN5QllGb1AyMUphaVNQd1BBY3R0amJ1cFZBcHVZVjR2a1NmUTd2SlJGNklwek90Uld4U0ZMVW93cExWdEVod2VzWFNNSzYzSEVYTmhvTWdYU3NFV204OUk0WjRiMkdwMmtkOVhac2pTZ0hscXZEQlhjbFpTXzJpcXFNTER3cm1zblhjR2toel9kdWpHaElNdVBxMA?oc=5",
+      "sourceName": "TKS.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdVZQTkFZWThudkQtZE5RZUR1Z1JOWjh4ZWh2NG10SUhRa2hodDlXdlE5RkQ3dy1YWFF3RFZTMWJKMTZrVmtzOUlSNnJ1ZmlqNVlycjJCdW10anY0SC04OVA0RFZCcm5oMFdwSC1EdXZwUU5vejBuNTBOejA0WUV1Y2xYQmZJczNoWWdPNTNmMFdnRnZpaHplZmFkV1dheWs4WE4ta2tJQ2UtZ05vYk85OURVdXFGRmJLd2RSZlJRZnN0Z2JXblRJLWctUWc?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-04T04:00:00Z",
-      "likes": 58
+      "publishedAt": "2026-12-04T14:48:00Z",
+      "likes": 20
     },
     {
-      "id": "p_tech_news_2903316742",
-      "title": "Tecno представила три новые технологии для мобильной съемки - prospect.com.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "id": "p_tech_news_2776825263",
+      "title": "Сбер запустил ИИ-переводчик русского жестового языка — банк откроет бизнесу доступ к технологии - R…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: RB.RU.",
       "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSVdFSE96eHdJVkIzT3NpSUtFSXg3aldEQ0htYXQ4VVBfaFAzN1VtNzRXcTUydl9ydXdjMnV6ZXJzdlRCMXFKdzlaUmI0SzcxcXBNVTRXYW8yZ0piamRjSG1sVE5NRWRibTBPdmo5RHFzUE9NNG1lQ2lWTzMzaVJvOXJEN29iekNTVl9INXVQbVhwWl8wOGVDdGJTNVZlTV9sWEE?oc=5",
+      "sourceName": "RB.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ0JPcWdFbUxGb2lORTBQSXNyTWtYNnpjbko2eVpHdVo1RFZpdlVNb1BZaGI5VzNtUVNQSjZ5TFhVbzlYYWRwUmUydTZCUFRDczRGY29XRHIyUmJJalZncjJaT2NiODI0S0VIUnBNTktJTEJKQTZzM19uanJkZ1pvTWdDTDZaM1U5QUlMYy1zWlRaZlZ5dzZ2Nm9kaC1ZRnJOMTcwcWJIeHJMWTlVTGZISkoweTZLTEE?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T17:33:21Z",
-      "likes": 61
+      "publishedAt": "2026-12-04T14:40:00Z",
+      "likes": 78
     },
     {
-      "id": "p_tech_news_3753319942",
-      "title": "Kardome представила Loom — инструмент для создания голосового ИИ на устройствах для производителей…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Unite.AI.",
+      "id": "p_tech_news_1963395390",
+      "title": "Китайские ИИ-модели выявили десятки дыр в экспериментальных системах шифрования - 3DNews",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: 3DNews.",
       "emoji": "💻",
-      "sourceName": "Unite.AI",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rc3pmM1FPRW9WLUtQZ05Fc1dSWUpUcU10UzU1TDNFZUIyNGhuS3l3SUZ0XzhpQ2o5ZmcwMzhDbS01UW50dmtEZG1sQjZzcXh3aDRBQjV6RHBxMnh1N3Jqd0szZVVpdnc?oc=5",
+      "sourceName": "3DNews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE95N2VnSV90LVMxOXYtRHBJdERPa1FJc0xFRHdCR0puT1YxSnVKbFlwRUJyYnJFQjVzQm1qX0V30gGwAUFVX3lxTE9XUFItUXZ2V0hxM3hkWnZwUVRsRnhVRktWRXM2eFFOdjdhck5ZeXA2cVFRNkpuTkR5U0tpaWdsMlcwZml0T2JnRHlHYXlSa0gyc3d3REpsdDRqa0FoZkJyMmpSMy1YWjJ5aXFIZ0s4bldwalF2bTMzUG5OSVkzYnI3WUtlT3YtUjJockU0dTlQRW1tZFpJOTFMVXk0WEE1bWFQSVBMNlVvNkFtYVJsNmk5?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T16:54:36Z",
-      "likes": 84
+      "publishedAt": "2026-12-04T14:23:00Z",
+      "likes": 68
     },
     {
-      "id": "p_tech_news_487076653",
-      "title": "ECRI получила контракт FDA на отслеживание медицинских устройств с ИИ в больницах - Unite.AI",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Unite.AI.",
+      "id": "p_tech_news_3825757183",
+      "title": "Samsung покажет новые телевизоры и гаджеты на шоу в Лас-Вегасе - Optimism.kz",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Optimism.kz.",
       "emoji": "💻",
-      "sourceName": "Unite.AI",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdmlBdGRPaW8wTHliNmV5SXNtOE5xWWxLQUZiR3Z6d09namliWndwMC1qUjc0YU1XRVlFQnJXSFk4ajJHd2pSZENtTlZqV0N4Q1drdnlKUG54aTdpVWFpSmJDSlB0SzJsek0zMVhNbmR6YndGaFJSR3U5WjVYazJGQmxuSTh3VjBxT0lPMWhKdHBFQQ?oc=5",
+      "sourceName": "Optimism.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQllaVXFOQk5vV2dwQm4yTFVuSDVuSWRrTVgwTjQxRGNqVjhTT093VlY3X0g2LVZaRnlaT2ZLR3YwRzJJTzdkSndNMDJsTi03dWx3YzNWRVpPdHBERmFwM2wzTkF3NmVTZU1YT3BobVhQNzFaNWs2VFY0LWhMa09vd0pjTFFPbnVCUml2NXRqRm5NWFhXWFJfeWVXRUpWZw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T15:58:03Z",
-      "likes": 16
+      "publishedAt": "2026-12-04T13:37:46Z",
+      "likes": 24
     }
   ]
 }

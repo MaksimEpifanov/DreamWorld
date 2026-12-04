@@ -1,63 +1,63 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-04T05:15:56.677190Z",
+  "updatedAt": "2026-12-04T16:57:09.893014Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_music_news_707157551",
-      "title": "Возвращение к истокам: Алла Рид выпускает альбом еврейской музыки «Зеркала моего сердца» - Пресс-ре…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Пресс-релиз.ру.",
+      "id": "p_music_news_3732328365",
+      "title": "К праздничному плейлисту: Лана Дель Рэй представила первую авторскую рождественскую песню - РБК-Укр…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: РБК-Україна.",
       "emoji": "🎵",
-      "sourceName": "Пресс-релиз.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE83QW5WbzdsSXBNam1WYWM3TEh0QXJJM1RhRi1WNGRFREtuUHo0TmpSUHZHSmJhRUhGSXY2ME9NQXhIbF9sMWJDYXNfdGw4SDZKVUVVU3B1eWQweXJ2MTNLdW11dExobmpseE5PRjhrQll2UQ?oc=5",
+      "sourceName": "РБК-Україна",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaGJ3UjhvYWFkdHNwM0x2c1V5ZDlMZTJGVmlBNjRiV3dnN09fb1dNODJxdHJrcWhWTE1CTjVpNVpCWXA3REZGbHgzSVRLWXotQ3lRMmFhaTM1SDlNdWp6TGcyWmVZbW1LYlA4bUZFMkdUTTBUVmdQbkxzT3VGMzZ6ZU5IdHBIa0ZHZ1owc0taYnEyYUlxbWdvQdIBngFBVV95cUxOVUQzemc3dENMVU1OX0RoSlFzMFFPYnVYTm1vLVFDRzNkZXdTaUh1YVZ1Sk95WHk3N2g5UW55anJuNi1HTktvQ2RPMEtWQXRTdEJRUzFpNmdoM2Z0RXl2NmlOay1MOGZJSE1oVEFSNDh1amZFb2VrWjhSM05xOEtYX3E4VXBOZ2hNZ0JVakxPaTVjSFFkOF9TV0Z5eWVFQQ?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-03T17:22:13Z",
-      "likes": 54
+      "publishedAt": "2026-12-04T15:30:59Z",
+      "likes": 31
     },
     {
-      "id": "p_music_news_684604604",
-      "title": "Брюс Дикинсон анонсировал новый сольный альбом Psychogod - Hi-Fi.ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Hi-Fi.ru.",
-      "emoji": "🎵",
-      "sourceName": "Hi-Fi.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DbzN1aThKaklibmlMdnBEd05wQXlNaVB5Q01RN1lnUW40NVhEbmVzYWFEMEVGUFA2RXZBbFB0RDhXWFltaFlQQ1dLQUVjZ2UybWFpUGxoSXBrdUhnMUtqV1Bzb2J4VlZvMlV3dU5UaUpNaW8?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-03T16:02:11Z",
-      "likes": 26
-    },
-    {
-      "id": "p_music_news_901816797",
-      "title": "«Костя Кулясов | АнимациЯ» сняли клип «Островки безопасности» — НАШЕ Радио - НАШЕ Радио",
+      "id": "p_music_news_1845268737",
+      "title": "«ПилОт» обновили песню «Два ангела» — НАШЕ Радио - НАШЕ Радио",
       "summary": "Плейлисты, концерты и разговоры о звуке. Источник: НАШЕ Радио.",
       "emoji": "🎵",
       "sourceName": "НАШЕ Радио",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORTg3QVhKdjNJUWNpRzkwWm9Ya21PVFhEbkdjMG0ydHhubEY0Nm5Qd1dLejNwQjJlbzRwaGRZOGhMak80dG1FRUs2allZekpjM3JrU2VDcWlUbEIzMEtDb0NnQUVldjZYZDFpSnZia3dkSGpBWmZxVXBwOHhIWVZSTWRPOEdZSElTbWM0S3ZKY25CV0xC0gGUAUFVX3lxTE5FODdBWEp2M0lRY2lHOTBab1hrbU9UWERuR2MwbTJ0eG5sRjQ2blB3V0t6M3BCMmVvNHBoZFk4aExqTzR0bUVFSzZqWVl6SmMzcmtTZUNxaVRsQjMwS0NvQ2dBRWV2NlhkMWlKdmJrd2RIakFaZnFVcHA4eEhZVlJNZE84R1lISVNtYzRLdkpjbkJXTEI?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8teWtqdGd2cGVta1d4WVl3aTZGdGdLSVVfdFJFYlZYMkphc3FqeHRPTDlaZVVnR002T1U0MHg5OGpEUTVhb1JkZVg5MW9JcGtvZjczVF8tTnllNzJMX1k0S0RSMWdlenk2dnhnU3N5MNIBb0FVX3lxTE8teWtqdGd2cGVta1d4WVl3aTZGdGdLSVVfdFJFYlZYMkphc3FqeHRPTDlaZVVnR002T1U0MHg5OGpEUTVhb1JkZVg5MW9JcGtvZjczVF8tTnllNzJMX1k0S0RSMWdlenk2dnhnU3N5MA?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-03T14:35:25Z",
-      "likes": 46
+      "publishedAt": "2026-12-04T13:58:59Z",
+      "likes": 67
     },
     {
-      "id": "p_music_news_2889657091",
-      "title": "Fcukers расширят альбом «Ö» делюкс-изданием с Beck и Baauer - DJ.RU",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: DJ.RU.",
-      "emoji": "🎵",
-      "sourceName": "DJ.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMXQzNU1DRWV1VkZYR3lYOHB0aDM0cmpXYUpVdmxNbno4eWxqc2Q0V3NDN1RGUlJGQi1GNFk4YWZySlRUNE9USURjNUd4d0h4YnBvaXlDMTF5a09DUHZDNkdNRVZSM2RGYzdreFR2WDV2R2xvanpsRFFxYVJZbFVGcGR2RmRCeVQ4UmVnY2VB?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-03T14:31:02Z",
-      "likes": 72
-    },
-    {
-      "id": "p_music_news_203326064",
-      "title": "«Группа Ё» забралась «Выше верхнего» в новом альбоме — НАШЕ Радио - НАШЕ Радио",
+      "id": "p_music_news_3126552639",
+      "title": "Группа «Гран-КуражЪ» собрала новые песни и раритеты в альбоме «Эпоха героев и легенд» — НАШЕ Радио…",
       "summary": "Плейлисты, концерты и разговоры о звуке. Источник: НАШЕ Радио.",
       "emoji": "🎵",
       "sourceName": "НАШЕ Радио",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcW9fdVhGU0p6RlhzOU0zZ1BXeTM3UzFCQmZ5dFFWcFJaTVo5ODRzZnRueU5OdW9ONmVqR1Rwa05hTGRkWnBYZzVmQnhfcTlCYk83U0hyRWFxcV9qTm4wSXZqc0RNa0tGZndYTEFBa1QtdGJqRWdGVzhTMEU2UlZYMElILWrSAYQBQVVfeXFMTnFvX3VYRlNKekZYczlNM2dQV3kzN1MxQkJmeXRRVnBSWk1aOTg0c2Z0bnlOTnVvTjZlakdUcGtOYUxkZFpwWGc1ZkJ4X3E5QmJPN1NIckVhcXFfak5uMEl2anNETWtLRmZ3WExBQWtULXRiakVnRlc4UzBFNlJWWDBJSC1q?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdzZJaDVBYWJkOXA1cV9GT3hFQ1h1MUlOVFJ6dlV2aXdDV0NodUhMZVNOOU0xbzZfdjJ1dVBkNDNjeU96TzNIcEJzekl4cFRNb0s1UzRhRmJPQnhkRTkzMXFkeVJUdUlZbXp3dkxEaW5SbjRra2Y3Q0ljaGF2N2FIUmdPYlRkQy1meHRQMXVkdk5jbDhHRkQ5dXZ2WVhHS0ZyZldOUjY0YzNycl9BcUE0ZNIBsAFBVV95cUxOdzZJaDVBYWJkOXA1cV9GT3hFQ1h1MUlOVFJ6dlV2aXdDV0NodUhMZVNOOU0xbzZfdjJ1dVBkNDNjeU96TzNIcEJzekl4cFRNb0s1UzRhRmJPQnhkRTkzMXFkeVJUdUlZbXp3dkxEaW5SbjRra2Y3Q0ljaGF2N2FIUmdPYlRkQy1meHRQMXVkdk5jbDhHRkQ5dXZ2WVhHS0ZyZldOUjY0YzNycl9BcUE0ZA?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-03T11:43:44Z",
-      "likes": 35
+      "publishedAt": "2026-12-04T13:00:43Z",
+      "likes": 82
+    },
+    {
+      "id": "p_music_news_1419211242",
+      "title": "В Воронеже зажжет звезда 90-х Сергей Лемох и группа «Кар-мэн» - prospect.com.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: prospect.com.ru.",
+      "emoji": "🎵",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSHdhMjlnaGE1TTBuR3VPWTRqZWtxaTZXY1otVURNTUZxWkQ5TG1yX041N0w4S3l3T0d4ZnoxMDRMd0VPNTUySWpZcnhvTXI5Z19YRTlaQkIzbTluaW5uQUNxMmtjdzlabnZsd0ZGTFBvWUtFS3d3dEc2Y1ZTZzBKdnQ5RXcxUXBDWmxGWE5TcmRjWUMyM1I4eXN6TlhRYzU5?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-04T12:41:18Z",
+      "likes": 85
+    },
+    {
+      "id": "p_music_news_164660849",
+      "title": "«Малышарики» выпустили новый музыкальный альбом «Маленькие открытия» с участием Билли Новика и груп…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Вестник лицензионного рынка.",
+      "emoji": "🎵",
+      "sourceName": "Вестник лицензионного рынка",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSmpxSWlrX25TbmlKZElfV1R4a1dlb21aSWlTZXZPN1BDQXVVcWIyd1c4dWc2RlVQOGRETlIyeHJxQjRCdkdueXR2V0l3R2E5RnNwVWQzSnEzM3kybVVfUW9vY3FwTUpOVXNHTmFXWk9jRDVmNy1Za2FEejdFMUJzX0RJSXh6YjhxU2Fxckd1dDVPTGk1SXF4UlZzS1RlczI1MzN6c1Q2WUpPeXM3dHp5U3l5Njg2VmRMT0RsZU5hZEg0U0lFOEtrZ3JMNEs0TmNWdTVzQ0l3X2FWbEdjWkp2TzBTdw?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-04T12:29:21Z",
+      "likes": 22
     }
   ]
 }

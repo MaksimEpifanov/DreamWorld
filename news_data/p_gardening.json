@@ -1,9 +1,42 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-04T05:15:56.677190Z",
+  "updatedAt": "2026-12-04T16:57:09.893014Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_2369266444",
+      "title": "Желтая малина: 5 причин, почему ее нужно посадить вместо красной - Своё Фермерство",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Своё Фермерство.",
+      "emoji": "🌱",
+      "sourceName": "Своё Фермерство",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeW9DM0I2eFZCeUhGRm8zQUJDWkdTWnJndDBFcXh1Q0J3SEhobzg5ajhyWnFqUUhRcHpETU9UOTNzejU3ZE5MR2o4Y1ROdF9hMjNFQUhlT2FiaUw4XzhPQlgxcXduYXhpNUxJUEFVS0xNUUlFSFoydl91bnFVNE1KZnBvM2N3M1ptVnJWbDFVYllsNGVTaW1JUHhHYlNicy1CME0wWi1RN2gwWkpNZlhLV1o0bw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-04T16:50:27Z",
+      "likes": 28
+    },
+    {
+      "id": "p_gardening_news_3402297644",
+      "title": "Как укрыть чеснок на зиму: назвали ошибку, которая уничтожает урожай - Politeka",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Politeka.",
+      "emoji": "🌱",
+      "sourceName": "Politeka",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa2RrRGlOUHFCbW1HekNEZmZHVWRCU1pOTGN0eUZvdkdaQkxLV0EwRXFmRjRjZWRVUk9DSTFFcmJwbFRGNlUxNDMxWkVuQUNEajVQbzlvUmh2TlpEaGR3NDdMUVdWNDZyU0Zhd0ZjQjdOYXdyQ2w2R3lKZ0NzN3RyQkdFaW01VWdsQ0JIYnBPYS0zanFJZVBaSE1TZUFOVE5EWXY4SNIBqgFBVV95cUxOMjhIVTd3c3dKa2lDNTl3TXBHQ2xVMW85eXBNb3dnMkNIeVZQRGtOUEVlZEpKamlrb3dhX3BPNV9qWGowbnVnNWVEMUhZVUZ6OUEycWdWV2gyWUI3WVRsT1poX3QyYWpNZVBPRHpIeWY1eHN0NTFwOFhkSXd4VGZBWDNQNkxYd1VoTlpIU2VTSG02M2ZNNkpQSWdLWS1mYlVmdlNxeWhhY3ZUQQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-04T12:10:00Z",
+      "likes": 44
+    },
+    {
+      "id": "p_gardening_news_3871572408",
+      "title": "Удобрение огорода в декабре: готовим грядки к весне - УНИАН",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: УНИАН.",
+      "emoji": "🌱",
+      "sourceName": "УНИАН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWUZpaUYtaTRtd1AtNWZ2aU44N3JxYkttNWNTZWw5MTJqQXJzY29OYTc3b1NuRjZhQ0Z2Wjc2dFByZWlodzZaQVR5eDViVm5GRU0zNEszakdrYUFkeFliVUZKa2lBX0J5cUd3R1ExMHhneGdzVnc4NnJOVFhGUVpPcVhhXzlpTHdvSFJNbGFYSUhjSWlyeFlfZjBIVk54MzRNeXZEWXd3cnfSAagBQVVfeXFMTVlGaWlGLWk0bXdQLTVmdmlOODdycWJLbTVjU2VsOTEyakFyc2NvTmE3N29TbkY2YUNGdlo3NnRQcmVpaHc2WkFUeXg1YlZuRkVNMzRLM2pHa2FBZHhZYlVGSmtpQV9CeXFHd0dRMTB4Z3hnc1Z3ODZyTlRYRlFaT3FYYV85aUx3b0hSTWxhWElIY0lpcnhZX2YwSFZOeDM0TXl2RFl3d3J3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-04T11:28:00Z",
+      "likes": 37
+    },
     {
       "id": "p_gardening_news_3093207442",
       "title": "Урожай клубники станет вдвое больше: простые манипуляции после схода снега гарантируют крупные слад…",
@@ -25,39 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-04T02:08:16Z",
       "likes": 36
-    },
-    {
-      "id": "p_gardening_news_151103904",
-      "title": "Чем укрыть хвойные на зиму, чтобы они не пожелтели весной: совет садовода - Главред",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Главред.",
-      "emoji": "🌱",
-      "sourceName": "Главред",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGRXb3U3Y1JpX3BsN2lLOXFvVE82MnpmSU1GVV9aMnI5Z3BTNFd4bFM4ZmJPLV9XMl91WXFsVzVwVEpVTVBPelRUc1l0UnA0Zm9OMVFBVEYxMVdoQ3l2d09IZ2w5b1VLcXpFYWhHVkVXdGdWV1VmUjJBeGtaVTlfVTN0VU5vVGJGbmVVYWczNEtoLUhvSjdVbWpnaTJrOXlOUHU1cmh0dmZDaHBQQU4zUm9XYnRxZHRtSGRr0gHAAUFVX3lxTFBMbTVVbzVsbHJKSGJnWU9PVVd1c3R6MWlqMXN0cjVSQVQ3ZjhDX2U5MWNvUzNHSlJUZms4X2hSblJNSjQ1YzI4dERZNENVRWJyM3Y2TWpYclFITVJoRGJQYzZjaVN6OHZ5X25QWjI3SEVsTzFGUVdwZWk4N3ZLZ0o3MWVJdkFsaEZwZ2lfX0p5cHZjMDZ1MTE5R1l4UExoMU5fWkdNaV90OEZxOFR6RWF5X2hXMjZwZV85Y2cwSzNnbw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T21:59:00Z",
-      "likes": 28
-    },
-    {
-      "id": "p_gardening_news_135834561",
-      "title": "Рассада — в прошлом: эти 5 растений отлично приживаются в грунте — забудьте про тесные подоконники…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: EAOMedia.",
-      "emoji": "🌱",
-      "sourceName": "EAOMedia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1kTkE0RFhYRFp4U2M4bmQxaDFFblFLVkFuUE1uVlVvQld0M1FiRTlWcldhT1p5Y19wb3J5NUJhZExhdFAzRm5JSw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T18:48:00Z",
-      "likes": 21
-    },
-    {
-      "id": "p_gardening_news_1753261633",
-      "title": "«Де Барао» оставила в прошлом: посадила 3 томата – и урожай гребу корзинами до самых заморозков - Г…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Городовой.",
-      "emoji": "🌱",
-      "sourceName": "Городовой",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeFJkcFFCeU5ManBuUmJKaWlLV1I3OGNTWFJvanJyVGJlUFMxQXpyR0V5N016UVVoWTJiT1VLS0JIZ2NhVnR1a0lRNF8tbzNBY05UVENwZjF3bkpVbWREN01ZTmJ0TWNIc3k2QVp2eWhlT1dHaW9lU0tkelBibnVTWHVmNzJ6SlY0VkdNSno1czZRbXBRbEQ4ZkZHZGtfVHlrN1c3ek1HVGhJcDNlM1JNSjQtb1pBdEd1VE16YjF1UXN3YWVHa3llcXVzdXdtY2lfT3NiZUI3SXFBQVVmUFE?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T16:17:00Z",
-      "likes": 56
     }
   ]
 }

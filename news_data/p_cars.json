@@ -1,63 +1,63 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-04T05:15:56.677190Z",
+  "updatedAt": "2026-12-04T16:57:09.893014Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cars_news_267183125",
-      "title": "ВТБ возобновил приём заявок на льготные автокредиты - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "id": "p_cars_news_3551988993",
+      "title": "Кроссовер Tenet T4L: теперь с механикой - КОЛЕСА.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: КОЛЕСА.ру.",
       "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMkVaeFVLNEFtRThNalY5SFhSUi02TUhwWnNveHRVRE9hTXVsbGlWbGZkZUxQZkRBYU5QZzhsbWVRTFA5Qlk0V0tPREJTUHhqYnRSU29HSTdWSWZ3Z3BBTkF4NDhXVF9XeERON0t4bUprTjUyR18ydF9lSDFmWndvS3VwTHFDX2g5V0p0NldUMTXSAZQBQVVfeXFMT0VoWURpYXRpMEdZOVVobjRrMnozM0RMOEpsZ05EeUZ4MTZSZzVFYVhVQTQ5TGE1QVlCZkdWVDhHa2tuRVh6Nmxta1BVWUlVQUtZcTJIZFNnb1lKUVFBQ0tGZFc3UFFMRm9wNWItVi1qU2J2UnAyMk5UenNYWjdkeGpVNmNubDd6UDh6ZEVxSWJzSUphNg?oc=5",
+      "sourceName": "КОЛЕСА.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE96MkpNN0ZrTVZVSzFiQ2Vpb3pzWW5kTGhkSzZfMlI4dV9VRXlDbHR0LTJlcmI2ZkVfS0N4UFVuYmZUbDNyZUhUbTVqRl9tWm5CQWJTRHlmenpWeXJreU1nRll3UUU1dmJweUlaMzhBTUduUQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T13:07:32Z",
+      "publishedAt": "2026-12-04T16:26:46Z",
+      "likes": 73
+    },
+    {
+      "id": "p_cars_news_3672398708",
+      "title": "Jeland объявил цены на новый кроссовер C5 - КОЛЕСА.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: КОЛЕСА.ру.",
+      "emoji": "🚗",
+      "sourceName": "КОЛЕСА.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuTGpBVEtGRHkyUm96b3lmaGpXZS1CUF8zQV9CbVlDcWhDZ2VKb1NnU3lwVVg0ZWY1aVFXUmpSaFhwUjR6UUZ6MFpHUms4RmQ0TWJWYmRSNnBvRUJ3N0ZVb2kybkppbmNYNnY3VS1kakl6OF85bmd1QXZn?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-04T15:00:00Z",
       "likes": 44
     },
     {
-      "id": "p_cars_news_2944797184",
-      "title": "АВТОВАЗ объявил декабрьские спецпредложения: LADA Granta доступна от 640 тыс. рублей - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "id": "p_cars_news_1910245027",
+      "title": "Таких еще не было: представлен новый российский кроссовер с механической коробкой передач - Автонов…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
       "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLVBDUkJrUlFDUXlXTF91azFxd3duWUkwamw5VWRaMVUtcWozcTNWdFc0RlhadlBxMDNZT1hMSW9uUl9kX0M0eUZ4MjBBUlNCNWhRMWVKVW5EM0hwQjlaZkFrM1lxTmphQVR5dTY4VkgwU3VBb0N3eEx6WWJLRFRkbnd4azJZQkNBZ2J6UmREUXZLeldwa0tGaXd5YmxMZEVKT2FnZU1ucU5aR3FHM3ZvNzdsaXhSdUtLMmlIX9IBwAFBVV95cUxOQzJSSmJmX0VKZzRTQTYwV29rUmJQVlh3dXVSY0JmdmVPVGN4TUVzQTZfMlM1SHljR2Y3MDRndVFlSjVRaDJDeDd2LUQzdExBM24zLWdncmFaUnFMRVpqOEFEbi1YNXlMSUc5dFNKOXkwNjNET19RZUU4TUYxRjlPREd3TVdVUDJJSERSc0RGM3ZqcE5nTTZRYWZTTGwtYnZrLXlCa3RIUElBU2s5ajJJUzBpbHF3aUcxbEQ2dmFlR0E?oc=5",
+      "sourceName": "Автоновости дня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56Ukg1SW9MRHJSb0hDMW1oOHBfV3FXX0NzUnUxaVRka0hndXlmeEIwOTVGMTNKeHhuLXdyb0c2azFCdkh3SnVLcHdZenY5cnNka1NsZ1hRdTMwUGk30gFiQVVfeXFMTmtqR2JrdjF6R3JEUFJ3c2dEa3dSb1FFV1d4Y3FUeDJkdUhCTmg3Vlk4S2J0Nkk4UWdQOVpBeG1VZW1lUDdUMVRMTUJ0NnZhWVdwYnlpNW1kWF85QzlwQmFDZXc?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T12:09:25Z",
-      "likes": 48
+      "publishedAt": "2026-12-04T13:32:04Z",
+      "likes": 6
     },
     {
-      "id": "p_cars_news_2768428787",
-      "title": "Автоэксперт Новиков объяснил правила обгона снегоуборочной техники зимой - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "id": "p_cars_news_3672891785",
+      "title": "В России начали продавать новую семейную Toyota за 1,1 млн рублей. Что это за автомобиль - Автоново…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
       "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmIzcmc0ZUhCTU9rVGZJdTlxRTBXbUxQeGVxelAxMXd0aW81WHNTd2pnRkJxNnA0V18xZzNhMkh5eGY3dnMwSEd2ZjJHNEYwY2VfZW5uWWpHc0NkNlU2QW9CaVRWaHFkb0JxWlhaSFRuNkx0YmFHTHN5ZXZiaXMwa1dFOFB4OV95VnJmWi1wMW1QTGcxV0VkQnBhWUs3T3owcEE1aHdXZTQyWjRTWmfSAbIBQVVfeXFMTmlxblo1NGZBdGM4bW9EUm1FRmlqWDZocWZvMUc3Q19IcF9LcktnZUIya293ck5yRlhMZ05JekNQa0hyYUd2YWJZcEh0YTZUZXN6X2xfVHA3TWp4aW1uWVV5MWI4Z3BFTUhEaXgzLXBpRkxVZUNKbmJjbE1ITkw4V0E1ZkptUGNUMngyRzBzT2VXZnFibjNlbGF4a0tGX21PZjBNZ3FORGd1bUZ2dU1TREdJUQ?oc=5",
+      "sourceName": "Автоновости дня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCOFdER2ZaSmoxRjNlNnB2eFByd25hbE1VUzR5bm05Y2trcV9RX0s5QTVzZkFNVllFZUF5LU1tY1BuN3FBemhEQW9lbXl6cFQzR19PZXJuVDTSAV5BVV95cUxNaWNEMEVtZ001TXVrWTZwODJ1SnpvbUp5eXNUZjhjdFdmRnFtMTAtblhUMThFd09LbmR4TEsxa0x4Q3BtSjJMUXA1TW82STctM2stdEVBU3FOQ3dHNkFn?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T11:37:37Z",
-      "likes": 64
+      "publishedAt": "2026-12-04T12:39:08Z",
+      "likes": 27
     },
     {
-      "id": "p_cars_news_368880825",
-      "title": "Reuters: Audi и Volkswagen обсудят строительство завода в США 7 и 10 декабря - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "id": "p_cars_news_3951544589",
+      "title": "BMW X6 30d I (E71) Рестайлинг, 2012 - Авто.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
       "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaGRybHNvTE93b041X1R4WTEzZXBZYXVtRFo2eHlHYW1nTmtHbUpzZkxLU0xOdGszNE53NmdCUk4wS0lCczdpZEdKVDBQSnVmS09Delcyd0RITG5PX0g4YnZzUVI2WE9icTEyN0x1bHdER0hBRlpMVWx6Z2VReE1ZdjJUZ00wMnlzVW9FbGpkZWhxQWpRX0U5N0dxVzBYQzZBSGtRQU5Va0x6b0M0THdpWlZ6Z9IBtwFBVV95cUxQS3NtbFVfSUJCV3F1em5MSFZyalBvRHFYMUt3M01nM0ZyVzY1LXM1TXNKcmdqU3U2ZF9DSHNzU1BNLTNmOXVUU2FoN3Y2MWJ6MGl2eWlhblJHNmZPM2dJWjB3N1dqanM5MDV3VkhrYS0zd09nbldJQ2NLLU1YV1ZnQmlHZDhmZGZ0TlpHNEg4bG5Ia0t5WHRwc0JsZVF0NElqd2NrOWxsSVl2NzZWWHBpVzhwNDdwaGM?oc=5",
+      "sourceName": "Авто.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JbWVacmoxT0pValdmN3paT3FiRWhzdXRKdkFENlB1cTF0bDNjdktSZlNSR04tRmFsWWloSU9jd1hfcTFnd25STVpRbjFKczM5WXg0R3VjUXlVNVhUS3QyVHlTQmtNZ3lNZ2c?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T11:08:54Z",
-      "likes": 92
-    },
-    {
-      "id": "p_cars_news_2061216083",
-      "title": "В Иране подготовили замену пикапу Zamyad на базе Nissan Junior 1970 года - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
-      "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDk2Ym5WRWFQWkVpZ3VjVE0wRS1wdkE0LTBmUVlDQThIdEF2TUxhVDRkVXR6djhVMDl4TjFUS0U5cXd3a0hNaklGUDNMNG90QjgtRE1rSWFseExmX2dtTGxBY2pTU0R2R1VfdWZNaDBzTnhLZ2trT2hlR1c0ODlOaVg0VUpVcU5NRjdIbXJYWmxiYlhjc2EweFJJWUI3MG1nU1dNaDRlX0M2ckFi0gGwAUFVX3lxTE9VTjFDVVVzRGluS0FMQ3N1djR1RWVINi1Rb05wS0pNYmZsTE91d25EOXoxUEo4SXhvRndoZ2ZWcjRrNWFCS19PSjBFczdUVnJQMUE2cG0wYVlfUGRnZGVPVVBPWFNuOEV1cHFBcHFrclJGMW1pVEZySUhWVFA4cmdFSldFVHBVVldTZUxmbW00WkhGamp6RDhtdkRNR0dRNUF3ZUp2YTZoaU5HNmNyX1RR?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-03T11:08:53Z",
-      "likes": 62
+      "publishedAt": "2026-12-04T12:37:31Z",
+      "likes": 41
     }
   ]
 }
