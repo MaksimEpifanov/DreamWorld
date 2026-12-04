@@ -160,7 +160,7 @@ class PortalCatalog {
         planetGenreVisualsByScene[planet(id).scene];
     if (genres == null) return <String>[];
     return genres
-        .take(6)
+        .take(id == 'p_cars' ? 8 : 6)
         .map((PlanetGenreVisual item) => item.shortLabel)
         .toList();
   }

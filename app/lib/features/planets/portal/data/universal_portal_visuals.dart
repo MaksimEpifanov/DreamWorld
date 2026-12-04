@@ -126,8 +126,7 @@ class PortalVisuals {
   static String author(String planetId) =>
       featuredAuthors[planetId] ?? 'Автор сообщества';
 
-  static const Map<String, String> localDirectionFolders =
-      <String, String>{
+  static const Map<String, String> localDirectionFolders = <String, String>{
     'p_cinema': 'cinema',
     'p_art': 'p_art',
     'p_tech': 'p_tech',
@@ -162,7 +161,7 @@ class PortalVisuals {
     'p_nature': 7,
     'p_gaming': 7,
     'p_fishing': 6,
-    'p_cars': 7,
+    'p_cars': 8,
     'p_esoteric': 7,
     'p_volunteering': 7,
     'p_psychology': 7,
@@ -182,9 +181,9 @@ class PortalVisuals {
 
   static const Map<String, String> localDirectionAlternateFiles =
       <String, String>{
-    'p_gardening/2': 'assets/planets/genres/p_gardening/2.jpg',
-    'p_finance/6': 'assets/planets/genres/p_finance/6.png',
-  };
+        'p_gardening/2': 'assets/planets/genres/p_gardening/2.jpg',
+        'p_finance/6': 'assets/planets/genres/p_finance/6.png',
+      };
 
   static String? localDirectionImage(String planetId, int index) {
     final String? folder = localDirectionFolders[planetId];

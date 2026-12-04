@@ -525,12 +525,6 @@ planetGenreVisualsByScene = <PlanetScene, List<PlanetGenreVisual>>{
       emoji: '🏎️',
     ),
     PlanetGenreVisual(
-      fullItem: 'Дрифт и контролируемый занос (дрифт-серии, техника, тюнинг)',
-      shortLabel: 'Дрифт',
-      assetPath: 'assets/planets/genres/p_cars/8.webp',
-      emoji: '💨',
-    ),
-    PlanetGenreVisual(
       fullItem: 'Классические и ретро-автомобили (Youngtimer, олдтаймеры)',
       shortLabel: 'Классические и',
       assetPath: 'assets/planets/genres/p_cars/2.webp',
@@ -565,6 +559,12 @@ planetGenreVisualsByScene = <PlanetScene, List<PlanetGenreVisual>>{
       shortLabel: 'Автомобильные',
       assetPath: 'assets/planets/genres/p_cars/7.webp',
       emoji: '🚐',
+    ),
+    PlanetGenreVisual(
+      fullItem: 'Дрифт и контролируемый занос (дрифт-серии, техника, тюнинг)',
+      shortLabel: 'Дрифт',
+      assetPath: 'assets/planets/genres/p_cars/8.webp',
+      emoji: '💨',
     ),
   ],
   PlanetScene.animals: <PlanetGenreVisual>[

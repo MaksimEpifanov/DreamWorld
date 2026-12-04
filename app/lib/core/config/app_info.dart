@@ -6,7 +6,7 @@ class AppInfo {
   static const String name = 'Dreem World';
 
   /// Версия приложения (синхронизирована с pubspec.yaml).
-  static const String version = '1.1.21+23';
+  static const String version = '1.1.22+24';
 
   /// Слоган приложения.
   static const String tagline = 'Знакомства по совместимости';
