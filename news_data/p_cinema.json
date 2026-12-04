@@ -1,9 +1,53 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-04T20:44:52.614821Z",
+  "updatedAt": "2026-12-04T23:19:15.771502Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cinema_news_6199736",
+      "title": "Лучшие фильмы и сериалы года по версии AFI: кто попал в десятку - Главред",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Главред.",
+      "emoji": "🎬",
+      "sourceName": "Главред",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeFRNRWk0RlRmTUJKa0ItaG5RLUxYRnJVMS1GU3BxR0lnQTI3TnZzRTBITjNhRm1xaTlMUHpGcUNlcU5Ld2pYLUN3MFdEWFFEcnBFLWs2SUxpWGVraWRkSi13NWl6d1pGbC1ldUdVRTZ0aWJJaFNOUk5zY0k5YUhrcmpZV056blhXQ2JGS3J1S3JZeWl4OWx6TktnbGM4ZkkzOTFMczR1cENaVlNDeFNtT05VQ2JHNVQyenF1Y3B30gHDAUFVX3lxTE43NnZVSElzc2EyNHVEQWM1OHJnWFNWTFllVW1sT0tDd081ak0yVzc3NE9jTGZLS3Vsc1dCYTJLM19ENUhmbnFMdFJacUZSQmd4S1ltRXZ6eDZ0ejJaQWFGVU94ajN2SFBBS0dCd0dBZmRYaC0ycHY3c2twUjVmZkMzYTBhNnpPdVhFb0tQZGtPNjcwQzNtRUpMTFlVd2VIeExEZno5U3Noa2g0bmdNcmtvekdlY1JFX2REVXVsWWdKX0RfRQ?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-04T21:37:00Z",
+      "likes": 77
+    },
+    {
+      "id": "p_cinema_news_2157415546",
+      "title": "Стало известно расписание выхода сериала «Гарри Поттер и философский камень» - СБ. Беларусь сегодня",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: СБ. Беларусь сегодня.",
+      "emoji": "🎬",
+      "sourceName": "СБ. Беларусь сегодня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbE8wenZkRTFjOUFpZHJBUlBXTU1uekpiZlI1LWJmeVJuZ25aN001TEFsc1dNZ0pncTMzVDQ2V3NqbE9PSGQ0Nzk5bk8wRjFCampVTGJDbERkSHJrZ0lhX2pGZ04tYW5XWjZQbkFmRTlWcVhOOVFaUTJ5Q2VRaWdXcVl0REZuYWtZY0NrdnJVN3lSWkZmcWZFUFFKR2RCX2lqaGVLVzNGb2NjcHZ3bzFXUVlR0gGyAUFVX3lxTE1sTzB6dmRFMWM5QWlkckFSUFdNTW56SmJmUjUtYmZ5Um5nblo3TTVMQWxzV01nSmdxMzNUNDZXc2psT09IZDQ3OTluTzBGMUJqalVMYkNsRGRIcmtnSWFfakZnTi1hbldaNlBuQWZFOVZxWE45UVpRMnlDZVFpZ1dxWXRERm5ha1ljQ2t2clU3eVJaRmZxZkVQUUpHZEJfaWpoZUtXM0ZvY2NwdndvMVdRWVE?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-04T20:50:00Z",
+      "likes": 27
+    },
+    {
+      "id": "p_cinema_news_3665726270",
+      "title": "Новогодние каникулы 2026: какие фильмы посмотреть всей семьёй в кинотеатре? - Sortir à Paris",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Sortir à Paris.",
+      "emoji": "🎬",
+      "sourceName": "Sortir à Paris",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPd01oNDVWTDdoTDB0bEt3OW9jcDNJY3ZjYXZ2QkFNNW0wMkIwYW1oTk9oMHFTRHZmX0JqWmJnWmNpZFRUUW5hczRZUWlaczZYSWNLT2huZ3BESFZTSWI0RVFUcnM3d0o4NFlwaEpacHZBbV9BOXFoRExfaDF6WXhtTFA5a1hlX09jdXoyUVpMM1NxS3k1akJESlZ2YmUzYXRRVmxhbkd6UTdKUVVyT09nZkRpUnRORUxxY3pRWHJNYWF6Q2twZ1FCUXI3Z3NRWmQ5eEVRaDhPRFNzNU1oMkdZZTZwcWt0VVlVTHNTQUU3TjBQT05OSzhaMV9KNjEtbU1i?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-04T20:36:28Z",
+      "likes": 39
+    },
+    {
+      "id": "p_cinema_news_3032399215",
+      "title": "Трейлер криминальной драмы «Ограбление» в стиле GTA с Робертом Паттинсоном - VK Play",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: VK Play.",
+      "emoji": "🎬",
+      "sourceName": "VK Play",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMWtadU9DVEd4amdJZUhjM2xxVGprTGFYUUxxSWFfbDN6bVdndEFBQzZkckNIcWx0YWpMUHkyM1lBREJqZDZVOElLcEhWZ2FON3Q3UGVjMnhBcjNCVnNQS2lhY1ZYdWwzZ3NDU0tSdmhxV2NUWEMtZFY4dkxhMGZtU0tIWFhfVTduVGZwUGEycnEyc3NSYWYxWjBOb1NuR2RRTWtV?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-04T19:49:14Z",
+      "likes": 6
+    },
     {
       "id": "p_cinema_news_1744828910",
       "title": "Юная Марина Митрофанова и проблемы современных подростков - Кино-Театр.Ру",
@@ -14,50 +58,6 @@
       "tag": "Кино",
       "publishedAt": "2026-12-04T19:30:23Z",
       "likes": 79
-    },
-    {
-      "id": "p_cinema_news_2695368404",
-      "title": "Американский институт киноискусства выбрал лучшие фильмы и сериалы года - Сноб",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Сноб.",
-      "emoji": "🎬",
-      "sourceName": "Сноб",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSHpqME9zU3pSWlNSV3phdjZkMXdJOUEtS1YyZmtwWVd2a3pWeVczZnZrNFFQbV9XYkNzVmpDSkRLRGQ1ZXZ2SFd2RExUSnN3R3d6ai1DOFMyRnAwLUt0bG9McnA3Y2x1eHlyWXRubzZWRXhkcVJxamdNOGl6QUhRWXNHNFRtamRra3k0V19qSVQwZkpFdlFwaEFn0gFCQVVfeXFMUDZqNFJ6dVl5a01namNxNUVjZmdfUUhUQjBVR3VFWDRCZ1BFTS1BVDYxRUc0YmU1NGtQYTF2X3JrcS1B?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-04T17:59:28Z",
-      "likes": 12
-    },
-    {
-      "id": "p_cinema_news_2019104524",
-      "title": "Названы 10 лучших фильмов и сериалов 2026 года: AFI объявил главных фаворитов - Люкс ФМ",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Люкс ФМ.",
-      "emoji": "🎬",
-      "sourceName": "Люкс ФМ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUUx5V1VzSGxNZ1phdHVLN0VXaHZRUXNZVEhRclBzdldkVVFPN21pdmpkZi1PVVd6cU82N3luQVNPV1FvMmQzZUV4Z2VFeVVnQU11Q2owODNCYXhvQTBzSjhoc0p3cWJXN3lvQVE1dHlHcjlkemxrZ1g3NkRoU1RERFpqYVlib3d5bTRxNnp4ZXAxamN2YlFFclVHUElENi1GTVV4ZjlQbms0V2tt0gGyAUFVX3lxTE5ITFZNMXY4WWRJWDQyY01OOHFQVnB4M2tEQThlWHREM0pGMFdkUmIxOEZicnVCNEVnT3phMGp3aDRjdi1RaXkwMXp6akVIOXZubjI4Z2RtR1RTZE5QOGk5TlROdGxHamd5Y2QyTS1xX0hjNGxRM0RBOVVpY1Nta1VEWlpWSVI5aW9ZQUY5U2FTel9nRUg2Qk5QbWo1UzlZWHhUU3hPQTlTVHpuZWNvRTk1SWc?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-04T17:03:00Z",
-      "likes": 20
-    },
-    {
-      "id": "p_cinema_news_1445257970",
-      "title": "Статьи - Третья «Дюна» вошла в список фильмов года AFI за 15 дней до проката в США - РЕВИЗОР.РУ",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: РЕВИЗОР.РУ.",
-      "emoji": "🎬",
-      "sourceName": "РЕВИЗОР.РУ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fcTNoZURwaEhVS3RQM040NHNwQmY1anp6a0JwZjhFM21XU2NKUnpmSlN3VFJCLVd3anVmblJWbGgtX2JOdHBtd3l0WlZqbGxaazdKQTd0OGhBQnJkUHExbG9qRWgwbWJYUW5B?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-04T15:57:50Z",
-      "likes": 11
-    },
-    {
-      "id": "p_cinema_news_305626450",
-      "title": "От «Дюны» до «Одиссеи» — Американский институт киноискусства назвал лучшие фильмы и сериалы 2026 го…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Українські Національні Новини (УНН).",
-      "emoji": "🎬",
-      "sourceName": "Українські Національні Новини (УНН)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRHJEaWNCajdxcUVKLU1FZ0pPeFVMUlNQOVlVS3hEY2d5dWk4Q29yT2tnZ2FZVVhuNERnUFJIS05fVWRyUkQ4MzcwaEcyaWJMeXluMldOLWRfQ21nSXp0aEhTYXhjN1RXQU5UYUE0Rkx0TlRYZFRYTWtmZTRSRXAycTN0eFF6V1BObFduNjlYVkJrWTYxdmdfNFMtLURPS2NDczM0eHdxZGMtN1JkQk9mb1pNQzkxalhBcmQtTdIBuwFBVV95cUxOd1NaUTVob09MTmlaYXNyQ2x2Q05POVlQOGRqa29WaWxTZEdhVGlEbURTSDNERU13UDZoWG9XWDVYemgxUXQzYkxjNUEwRjJSeHl3SXlFdGRtV0xIOWdWVEFPdlF0RkVUTWhEQjFCZkt0NmE0LVlEcF94bnVaYmpLUUU2WnZTUWlxOXNQTHRZQkQxc1BOSkFnSDg2VFN0LXotaTlKVXYzWHZzcFUxNUktZkU2WTlkLTZyQzVz?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-04T15:46:27Z",
-      "likes": 71
     }
   ]
 }

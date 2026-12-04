@@ -1,9 +1,53 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-04T20:44:52.614821Z",
+  "updatedAt": "2026-12-04T23:19:15.771502Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_reading_news_801018049",
+      "title": "Артисты столичного театра прочитают на сцене знаменитую повесть о войне - Казахстанская правда",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Казахстанская правда.",
+      "emoji": "📖",
+      "sourceName": "Казахстанская правда",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSlpyU0t3aUJHbGY5MHJyeXhKR3JPeWhtUlpCNVJZT01KRUFnakszM2Q5VUhyVkR5eGdHa3ZHazhCSUtGU2I4TlViTWpWN2tQV1FJYnJQbjg3bHNfQ2x4cEVjUFY0ZzdKLVlaRzNkekVjajR4U0lvYmJRVGxQd091b1F1Q3RIMkFRNUtiRWt3Mml6OWhDQ0VJSk1PalkzU3hJ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-04T21:11:15Z",
+      "likes": 25
+    },
+    {
+      "id": "p_reading_news_3449561456",
+      "title": "Третье «Слово» - Литературная газета",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Литературная газета.",
+      "emoji": "📖",
+      "sourceName": "Литературная газета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8wM0k1dmpBSG9hX1hCRVdfNTVRQVNMdUhWYU1yM2tJVEJXUGpSaVIzMUJ0TVBjRVlKRDRuNjF6amphVVNWVnBF?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-04T20:44:56Z",
+      "likes": 57
+    },
+    {
+      "id": "p_reading_news_1479136841",
+      "title": "В Казани презентуют книгу о знаменитой купеческой династии Агафуровых - ProKazan.ru",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: ProKazan.ru.",
+      "emoji": "📖",
+      "sourceName": "ProKazan.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZENnSlVoZXRxTmtjVF9jSVJLRjlmRjVIdE9vNEM2SEVJaTNUT3BUWWZQOWVXQ0xaQ0l6UjQwMVJNMEFOWW1ISEJad1lVS3dKOUE2SUJmV0I1bXdET3JZcGs5OFpScElYaDgyR3NUaDBFSnRia2dkV1U1Qm8zUGJ3OUNxYXlIdFNwMjFFU3Z2ZW4xWGxHSUJJUmRMcEdVd3RB?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-04T20:34:15Z",
+      "likes": 73
+    },
+    {
+      "id": "p_reading_news_1092620337",
+      "title": "В Москве объявили победителей литературной Премии им. Арсеньева - StolicaMedia",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: StolicaMedia.",
+      "emoji": "📖",
+      "sourceName": "StolicaMedia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4TG5NRjdjOVYyVTlwbks3c3FYazZVNEdqQlcxLXU1SU8zNXZvRTRTbHg0MWdiRVhTXzFGSzJRaXN2eE1VdV8wNlllaFBlZw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-04T20:26:00Z",
+      "likes": 75
+    },
     {
       "id": "p_reading_news_3803595120",
       "title": "The Art Newspaper Russia представила книгу «55 историй о реставрации. 2014–2026» первым читателям -…",
@@ -12,52 +56,8 @@
       "sourceName": "The Art Newspaper Russia",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15eE5lVFJKMk5DLTF1SjAxTXQ4X0FNZkZfWDc5NGt0b19ENUpuYjE2M2ttUEtIRld4Z3NmY1lRV1lzMXJWR09KYi10d3BKVElMN1pYUnNaVUtkaWFfYzMyYg?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-04T19:52:30Z",
+      "publishedAt": "2026-12-04T19:58:51Z",
       "likes": 3
-    },
-    {
-      "id": "p_reading_news_974962344",
-      "title": "От слов к книге, или Казахстан между строк - yujanka.kz",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: yujanka.kz.",
-      "emoji": "📖",
-      "sourceName": "yujanka.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hMnBXTVdUYjZhWWxrQkpqY29TeHV1VTdHcE9kU1JoQmdiVVc2dU1OVG5SUlRkTnNNY2lmWUZ3MlFzdm5EZXVYaUtjZjhxY0pzZTZuNGxPQ3BRejQzaUxsdzgxMWw3dXBDY3d2X280RQ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-04T17:52:06Z",
-      "likes": 75
-    },
-    {
-      "id": "p_reading_news_2920213811",
-      "title": "Goodreads назвал лучшие книги 2026 года по версии читателей - ANONS.uz",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: ANONS.uz.",
-      "emoji": "📖",
-      "sourceName": "ANONS.uz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZmFfRTl6VEtnZHhMcXg0Uml2cUNmMzdaZlp1T01DbGp2UU13eTlybkxmYmJKOFZ4YkdSdHZaNFY1UGF0SlU2dk5YYk91VmVIMF8xbE9Jai1ZRGpzS29fa0RfRUhUSVRYc1RBX29fTEFQckFPRnd3SkEtdUNmOHFnbWFpTHlfNGEyc2F3RkN5WHQ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-04T15:57:28Z",
-      "likes": 11
-    },
-    {
-      "id": "p_reading_news_819352397",
-      "title": "IV Международный форум детской и юношеской книги стран СНГ и Грузии прошел в РГДБ - Российская госу…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Российская государственная детская библиотека.",
-      "emoji": "📖",
-      "sourceName": "Российская государственная детская библиотека",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVkpQdnNUQXNneW5PcU5vMV9tRGZSWjhjem1VOUl6SHNnbEo2QVRsYlU2VnpwMEwtQnY0TFZkaUhWZnlhTlBPblVJMG4zVk83S0tRQ0pwdTZvVWVpUlhRZnJQZE9mTG9wVlVJeG51b3dlcmZ2SFRoQTBJc3dzcE40X1QxcmNGYjJzaF9hNkFuY2N1ZHZETG9TdTBTZ09qR0puS2FZNEJnZWkzaFlHeG0yV2c4S3J1S0JQQ3pHcEYwUQ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-04T15:21:35Z",
-      "likes": 74
-    },
-    {
-      "id": "p_reading_news_81221947",
-      "title": "Проект «Читающая нация»: глава региона встретился с книголюбами - GOV.KZ",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: GOV.KZ.",
-      "emoji": "📖",
-      "sourceName": "GOV.KZ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfNFF4ZHFOUkdfN2xEakY0bnlaUmR4d25GV1M0QlJlQmpJQWh5N1lVN0h6bFpJYkFZa2tRVlk2ZzZZSmp0NFluWVhiM2FubmNmMV9XVExJZkJrZkVnaUlhdzRERDlTcnVnLVFxV0o4WDBRTlMzUDE4aEFn?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-04T13:49:06Z",
-      "likes": 87
     }
   ]
 }

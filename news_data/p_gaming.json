@@ -1,63 +1,63 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-12-04T20:44:52.614821Z",
+  "updatedAt": "2026-12-04T23:19:15.771502Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gaming_news_471430605",
-      "title": "Тай Смит — о поражении от московского «Динамо» и предстоящей игре с «Сочи» - belarushockey.com",
-      "summary": "Кооп, рейды и вечерние катки. Источник: belarushockey.com.",
+      "id": "p_gaming_news_3185757887",
+      "title": "Roblox Plus бесплатно: как получить подписку во время акции - games.gg",
+      "summary": "Кооп, рейды и вечерние катки. Источник: games.gg.",
       "emoji": "🎮",
-      "sourceName": "belarushockey.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd0t5YmREUTJ3QmlwV0F5dDZlLTlFNUdvOEI0NGhBRXBKUDRmaEVwUmpYUldKVXJUOHVIWW5lTHRYSmJvUmNKTGc5VDBqS0lNeFg5c1UwQmltdFM4ZjJ4NUI4WTZ4dl9Yd2tQUVpWWnliREFDT3lwR2xqR1dzQVBXeUEwSHdHV2oybEcwaXBTTU1JRVhmMEpOb3J5cDFwU2tocC1oTnNFX1Fob1pNY2t3VUdzN2YtNE1FNjVrTw?oc=5",
+      "sourceName": "games.gg",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQOW1OajlSN3BXMlZOWUstQ2F0SVREMmR5emtCOENDRm84eXZEb0E1ZlV1LTBlZVpKRmc0alFwWHBjUUNBdERyY2h2RUVta1dGWG1VOExCTW9hTVVsTlN6ZU9RSHNWNHo2cjBCSXJtMUZqQWU5clYyVUxLcGFEeTVTbTRzaVU2aHNfamJHYkRpNFhyRlB6WHRJQ05scFZRQU9aUTk2MmZYbXhsTk5kR2NsdC10M0JQNXhtZHFTbXpLdkNwRmo0QldNTEhfRG5KcGFTOTdJVlp1bEl4SFRLYy03RENMMTNSRlY0WWhRa3NwVXR2MkRUOEV0M2k5QXEzb1NPZTMtNHI1TjdlcG53Nl8xRHQ5WDlhTkZYdlJfVVBraXJKeVZadFh4WHlDQlgxZl9XWGdVUDEtSlBUcnB5Z2Iw?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-04T20:13:09Z",
+      "publishedAt": "2026-12-04T23:07:15Z",
+      "likes": 56
+    },
+    {
+      "id": "p_gaming_news_2517254575",
+      "title": "Игроки сомневаются в слитой дате выхода GTA 6 для ПК - Plugged In Ru",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Plugged In Ru.",
+      "emoji": "🎮",
+      "sourceName": "Plugged In Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTnFFdkdUVExkeGRBT1Rjd1RlSjQyUkVPRUd4UU0tMV9Ld1BkS1VDNUR5RDdud2FtTjQtQ0pLNDVuVUtwQkhNSVM2WFNIYUM0dFJFNmNfUzlweW1RXzVmczBQbFF0a2tUTVZ3NXNVQlBCcHdPWDFjSXNMT3ZKdEY5VjQ3b2FidWRCY3p4aXBlRUM?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-04T22:15:02Z",
+      "likes": 87
+    },
+    {
+      "id": "p_gaming_news_1659523269",
+      "title": "EA пообещала не добавлять микротранзакции в Marvel’s Iron и выпустить игру на реальном диске - iXBT…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
+      "emoji": "🎮",
+      "sourceName": "iXBT.games",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZVNTcjkxSmY5TDBaZ1p3UVRQOVpUTUdRalNSU00yTExsSU1GQTg4Q29fWExtbklkWGNCM29DY1Nrc0ZCOV9UaER4XzVtLXVRenNDZ3p0SWFNVVREM2xQN1ZPN3JFMXR6a0NtOWlQc2NfUE1MN1pNV0g5NHdmMTRoU2QzVElxYUtDUWZ5bTFLWHhsQkdoaVVDVS1JVXJkaUNfQ0hqcm1tbkJOQ1VlSzJCdkVuem9VZnpQVkhmTHhtanl3U0JOWFdqZ3dFWdIB0AFBVV95cUxOS3BCUkt5UEVQemNMOHNGenBrVDNER1dKS1VQYndNU0xvOE1qVmxLQVhMdy1zM2VhMVJobG9IbzJvRXZPLUpmUU0yejQ3ZUxtTEZ6c3hLLWtPQXlZaVlMaFY1M1ZJVW1ZdUZCQUFOelZJelQxcHpYNk85ZkF1akdPOFdxMFdWYW9kSjYyYWdFbnItSmVYMVp6cEhDTFJ5dkMxVl9lRk5USHlZeEsyY0tKaGNHTXhMZk5POFAxaGxaOFdfWWplRGwzQW1fYzdWc0gw?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-04T21:38:00Z",
       "likes": 51
     },
     {
-      "id": "p_gaming_news_138549563",
-      "title": "Журналист Бюйюка объяснил, в чём польза от игры Батракова, после матча с «Ризеспором - https://www.…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: https://www.championat.ru/.",
+      "id": "p_gaming_news_3581541259",
+      "title": "Google запускает Pillowfort, 2D- и 3D-игры по наброску - Pasquale Pillitteri",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Pasquale Pillitteri.",
       "emoji": "🎮",
-      "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb3JLZ3pSVFV4RzlfSzFpMkQ3ODBhTjZ6WjNBRnFlbmdNUGVGMTZ4aUdtV1dVamhSZFFFZ0F3Z2tqcmI2Mjg5WFM3dU0ydzZOSjl1TWJsNnlWNFlFbndaZkppSG5jOVRzNzM4MzJGZk5oMWJwcGoxbnN3bENtWjhObTg3VnlreUFfTWFNeVd1TWxpN0tGdllmellEUWVOLUVSSkw2UTExS1FLZVRwdDhPY2Rha0tEVnZXS1l0X1ZFMXZvSFN1UDFpbm02c0UtR05tVlZ1YzVB?oc=5",
+      "sourceName": "Pasquale Pillitteri",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWFotb0xPcFg4bGxoeTgzRTdnX25QNTNNaFdrZkpySnpKaVNIVkFEa2ZxbWFhTUo5MjF3Y2d3em92dHBwalkzeU9aZDR3QUJia3JEX1l6cWNLNzJza1I4bTVYaHlucHp2eXZWclpFU0hPUE5EaUVsRzRlRnl1WUx6UQ?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-04T19:32:31Z",
-      "likes": 35
+      "publishedAt": "2026-12-04T21:13:38Z",
+      "likes": 42
     },
     {
-      "id": "p_gaming_news_2043307765",
-      "title": "Онлайн Dota 2 превысил 1 млн после выхода второго акта «Тёмного Карнавала» - Techora.ru",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Techora.ru.",
+      "id": "p_gaming_news_833161009",
+      "title": "Официально: Marvel’s Iron Man выйдет на дисках и будет полностью одиночной игрой без микротранзакци…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GameMAG.",
       "emoji": "🎮",
-      "sourceName": "Techora.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VVEpmNl9wWWRWM2FDb19MaE8tSTROU2RPYlVjc2VGdzZZVV9kWi1DRjN0aUlCdy1MMy12YWtTa1pmOExiTEp2LW1ld0V5RE1qWFZJX1BaMi1CSVA5RzN5cDFvNnZfSzRFNXEzdGlrNmg?oc=5",
+      "sourceName": "GameMAG",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMGU4U0EwWGZkZUdsTzREZmFnSG9WbTZKcE9kZ19RQUNHUldtSnZhYUtvXzA4R0hpLXByYlRoNFVJRzZNRTJBaFZXMFJ2RkZMXzYzWi1CbC04cG5COVljMkZCdnZTTHZES3ByQWhBSk1MdWw1UDkwaDRCX1VuZUVqeGc3bkFuc0I3RGpVVkFIYWRMMm15?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-04T19:31:23Z",
-      "likes": 78
-    },
-    {
-      "id": "p_gaming_news_714576125",
-      "title": "Sofascore поставил Батракову оценку 6,7 за игру с «Ризеспором», это седьмой балл в команде - https:…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: https://www.championat.ru/.",
-      "emoji": "🎮",
-      "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObjF5aE1FV3lPVE51M0JuMFRCNlhYN09JRVVRQUoyeUh2cXJRc2JLbkg2QmJIMWQxaXBHZUxTZkhFMjUybDVNSmx1ZFFPd2J4djd1MW5yYXlVb29iS1dmSE1jRkxvQ3N3ZEJPaXl6QWdsd09LNmRuTUI0MUVtTFc2MHQ4TndMMVNFUUx3MGIySUM3TG03cWVJTDMyVzZNU1ZDZHhGNWxGMnlfVWVYNzQwYzBmMWRFemw4YktUMWxlc01WQUh0WXN1MlB6UXRfcTNr?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-04T19:23:25Z",
-      "likes": 7
-    },
-    {
-      "id": "p_gaming_news_4050751422",
-      "title": "Игрок «Салавата Юлаева» рассказал о ключевых моментах матча с «Амуром» - Электрогазета",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Электрогазета.",
-      "emoji": "🎮",
-      "sourceName": "Электрогазета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQY1c2VXN0c0xaWkQ4eUxyV3hNWTZqcGw2OEYydDYzWHZOQmJzYlBmaC0wakQ0UDByQ3NDRDB4YV9rZ01Ta0w3MElyeDZYUlFBMWR2dUZCZ1dITEJ0WXlWdDlpRFVZT0dRaXAxMVNjTXZ6YXB2RGxhTG1YbVhkWm9pa3g4QUU3X0ZBRThNRVVlSlcweWN2cDJyT1lYZGdSZ0V4ajI3aTk4STZWdUU5a2F6NnNvSUx4aFFvTTczQ0x1WXVodDQ?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-04T18:58:13Z",
-      "likes": 19
+      "publishedAt": "2026-12-04T20:50:00Z",
+      "likes": 28
     }
   ]
 }

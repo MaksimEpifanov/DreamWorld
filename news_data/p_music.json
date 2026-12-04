@@ -1,9 +1,20 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-04T20:44:52.614821Z",
+  "updatedAt": "2026-12-04T23:19:15.771502Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_music_news_4063529815",
+      "title": "Rockstar Games и CircoLoco Records анонсировали музыкальный альбом Vice City Dreamin' по мотивам GT…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: GameGPU.",
+      "emoji": "🎵",
+      "sourceName": "GameGPU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS2tCS0NGT20wQm1xSWFGU21TcXFUZ3E5U3otMUUyZjY2WG4za213Q1p1NnhYU0lqR0hsbXJLRUhDWVM3SVlCM0lEeFBFS1d5STA2aWM1TEZya1kxY0NGQjdscTZaaHhENFJ0b0tPa0xyakpXTHpvTk10UUVXMDZyNlEyQ24tVVZnQ0NGa2dkNnNHZktFcjBUWHd3QThyektjdmo0S0RvR292dFNkLU9KN05ITjBfdmI3a2tROFpFMEo3QVh4bjBscg?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-04T21:48:00Z",
+      "likes": 72
+    },
     {
       "id": "p_music_news_2795277633",
       "title": "Мадонна рассказала, какой из ее альбомов может получить сиквел - Soyuz.Ru",
@@ -47,17 +58,6 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-04T13:58:59Z",
       "likes": 67
-    },
-    {
-      "id": "p_music_news_3126552639",
-      "title": "Группа «Гран-КуражЪ» собрала новые песни и раритеты в альбоме «Эпоха героев и легенд» — НАШЕ Радио…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: НАШЕ Радио.",
-      "emoji": "🎵",
-      "sourceName": "НАШЕ Радио",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdzZJaDVBYWJkOXA1cV9GT3hFQ1h1MUlOVFJ6dlV2aXdDV0NodUhMZVNOOU0xbzZfdjJ1dVBkNDNjeU96TzNIcEJzekl4cFRNb0s1UzRhRmJPQnhkRTkzMXFkeVJUdUlZbXp3dkxEaW5SbjRra2Y3Q0ljaGF2N2FIUmdPYlRkQy1meHRQMXVkdk5jbDhHRkQ5dXZ2WVhHS0ZyZldOUjY0YzNycl9BcUE0ZNIBsAFBVV95cUxOdzZJaDVBYWJkOXA1cV9GT3hFQ1h1MUlOVFJ6dlV2aXdDV0NodUhMZVNOOU0xbzZfdjJ1dVBkNDNjeU96TzNIcEJzekl4cFRNb0s1UzRhRmJPQnhkRTkzMXFkeVJUdUlZbXp3dkxEaW5SbjRra2Y3Q0ljaGF2N2FIUmdPYlRkQy1meHRQMXVkdk5jbDhHRkQ5dXZ2WVhHS0ZyZldOUjY0YzNycl9BcUE0ZA?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-04T13:00:43Z",
-      "likes": 82
     }
   ]
 }

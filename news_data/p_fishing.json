@@ -1,20 +1,9 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-04T20:44:52.614821Z",
+  "updatedAt": "2026-12-04T23:19:15.771502Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
-    {
-      "id": "p_fishing_news_3652642721",
-      "title": "Карта еСтавок: где запрещена рыбалка в Кременчуге и Полтавской области - Кременчуг Онлайн",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Кременчуг Онлайн.",
-      "emoji": "🎣",
-      "sourceName": "Кременчуг Онлайн",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOakswUFN6VzVydFNncEd3c3hGVXg4ck4teU04eFZvNThMaFZWMGc2dnNFazlWeGlTdzVIeU5EQjRCQ0t6d0lpYlNmLW5Sb2JnT2Y4NWFOVXRBRGwtS0IxUnNqY3pFbVNkczRNM1ozVG0zbGhPWUlnTDBmMzJzdDdueGNid3o4VUhXaV9PWUo5aTNLS1FUNVhlbjNyR0ItX1V4?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-04T17:26:55Z",
-      "likes": 86
-    },
     {
       "id": "p_fishing_news_1148306320",
       "title": "В Бурятии коренным народам урезали годовую норму омуля и хариуса до жалких крох меньше суточного лимита обычного рыбака…",
@@ -25,6 +14,17 @@
       "tag": "Природа",
       "publishedAt": "2026-12-04T15:55:10Z",
       "likes": 25
+    },
+    {
+      "id": "p_fishing_news_1484044391",
+      "title": "Суд оштрафовал военнослужащего за вылов 1113 корюшек сачками в Мурманской области - Би-порт",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Би-порт.",
+      "emoji": "🎣",
+      "sourceName": "Би-порт",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9VUDJQUW9PcklFZ2lfanNPWndiaXJvRlZzWlIwNkRRenZWTE5IUjRydnB4X0ZvLWpvbzNpWXY0RDlCZlNz?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-04T14:03:00Z",
+      "likes": 72
     },
     {
       "id": "p_fishing_news_1657390536",

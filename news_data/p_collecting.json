@@ -1,9 +1,20 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-04T20:44:52.614821Z",
+  "updatedAt": "2026-12-04T23:19:15.771502Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_collecting_news_863058658",
+      "title": "Саудовская Аравия выпустит первую в мире фиолетовую золотую монету - BAQ.KZ",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: BAQ.KZ.",
+      "emoji": "🧩",
+      "sourceName": "BAQ.KZ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU182UjdqRlY4d2lPbGhHeXFiRUxZQWVtWk1vSnNBYnN3NE5wMFhJQlpDbnNYOXI0bFNpdGRFUVN6WEhOei12dTQ1RVdDOVRZVmh0Z2hlSTg4Rm04Z2RvaTEzaWgzVm9YVllWWEFQQVFVYUF4LVYyb3ZyRnFFRU9IajZnVlFySmN1VzhoeWVCV1lWVW5FUWlZYmNTNENaNmxkTUYw0gGvAUFVX3lxTE5DTWJoQ2syQkIxSlVocmo2QWw0Zzh2M21IeXBhV1J6a2VWNHJsSW05RWJpQTA5VkNQb0ktUGVHcjM2a1hyTHBmeFlaVTQzeVd4dXFwc3k2VjhjRzVEUzBVdDVVYUNqR2FlS1VpamhRRXVIUDRWM0NYVjhlSnJFLWNoOGFOaE43ODVCNHh5aWZvTlpMWVpXejBBVzNmRzRxMVNLME44YWtpQldwU0lsZDg?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-04T22:38:00Z",
+      "likes": 41
+    },
     {
       "id": "p_collecting_news_1116060373",
       "title": "Саудовская Аравия выпустит первые в мире монеты из фиолетового золота - The Insider",
@@ -12,7 +23,7 @@
       "sourceName": "The Insider",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5ybGl2MWYzNXhQcXpISGRhRVl5ODNTcHk5TERSUXgyLWZQQ19tb2oyUEx6Q0hEY25KazMyaUN6N3pBTHc?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-04T19:54:14Z",
+      "publishedAt": "2026-12-04T19:54:45Z",
       "likes": 66
     },
     {
@@ -47,17 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-04T18:00:00Z",
       "likes": 69
-    },
-    {
-      "id": "p_collecting_news_2598364909",
-      "title": "Саудовская Аравия выпустит монету из фиолетового золота - iznanka.news",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: iznanka.news.",
-      "emoji": "🧩",
-      "sourceName": "iznanka.news",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVlN0NGxCY1JvMkZ3UWoyaHc5NmE4SkNfcmp3WkhGemNkdUJ2UlJFaVEwV3VVeW52UERuZVh5T08wT3VOb3NYdUlQVXFrdkMtdm9vb0dmdGxVc1huVkg5aVVBRHJYTlJYQ2pPRVVuZFJzVHRKQU1DZmQ0NjkyNnVjWjNRU0FpWHpWaER0TUVtb1FuYjVwWnk3bmpkMGxtQmtWTDdfVEpB?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-04T17:30:00Z",
-      "likes": 59
     }
   ]
 }

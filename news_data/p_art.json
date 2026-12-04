@@ -1,9 +1,53 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-04T20:44:52.614821Z",
+  "updatedAt": "2026-12-04T23:19:15.771502Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_art_news_2044350994",
+      "title": "Выставка «Памяти художника» - Welcome.mosreg",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Welcome.mosreg.",
+      "emoji": "🎨",
+      "sourceName": "Welcome.mosreg",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzWk5XNThLTnctekVOdVEwTnM0OE9FMURPWUdtSTZMdFpHaGFCM1U2TjQ5Szh2WXJEZkt6THdPRWRRTXl5VlFaYjRDdjZ0THZQTmV1WjNadUFRZmtJam5uM1lLZGliMmpJdThHVEZYV04?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-04T22:02:49Z",
+      "likes": 69
+    },
+    {
+      "id": "p_art_news_1908072210",
+      "title": "В Риме представили картину из одесского музея, авторство которой связывают с Караваджо - NikVesti",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: NikVesti.",
+      "emoji": "🎨",
+      "sourceName": "NikVesti",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTFdGeVVuaFQtTlR1cVZBV0hnS1ZzZlk0d29qVFRfN0RQckRST2xFeldpQkFUdnBLaDBESlNycU9oVk94cDBNR3YwbGk4MVlPcmZ3UTRSVTZRclVSQXVUeExXYWZuTEZEWU10YmozSHRBZnlTVmktYjRVQVkwdzh1anVxSUNnUlJGSFhyNFZhQU9ZS3JBT3Fpc2dIYklId3NBUS1IckRGaXpmMmhyV0840gGvAUFVX3lxTE9MV0Z5VW5oVC1OVHVxVkFXSGdLVnNmWTR3b2pUVF83RFByRFJPbEV6V2lCQVR2cEtoMERKU3JxT2hWT3hwME1HdjBsaTgxWU9yZndRNFJVNlFyVVJBdVR4TFdhZm5MRkRZTXRiajNIdEFmeVNWaS1iNFVBWTB3OHVqdXFJQ2dSUkZIWHI0VmFBT1lLckFPcWlzZ0hiSUh3c0FRLUhyREZpemYyaHJXTzg?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-04T21:19:00Z",
+      "likes": 3
+    },
+    {
+      "id": "p_art_news_1138829522",
+      "title": "Галерее искусств Леонида Щемелёва будет передан «Портрет Маргариты» | Новости культуры - ОНТ",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: ОНТ.",
+      "emoji": "🎨",
+      "sourceName": "ОНТ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRGU1ODFQREo4U3VkTnJJVUdXZl93eW5xTG5qYi1JTEh2S3dGNFRQLWJTaTJHU2o2ejZLV05uMjlMRllySjl2d2JPeUlwdGZ3bDFfUzB0RWQyYlZUa1JjYXNWTnJqWU1qaVN0Z05zMTBUeTI3WUk1WVEweDFnMzdXSDNhQUdXenpESkU2WGd2UVhmZ3UxU1Joc2RhMGhlYTZPdDJzYVItZTBtZ3kxTkhJYUMtUzc?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-04T21:01:40Z",
+      "likes": 61
+    },
+    {
+      "id": "p_art_news_2353896686",
+      "title": "В Махачкале откроется выставка художницы Гаянэ Хачатурян · EIA - eia.media",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: eia.media.",
+      "emoji": "🎨",
+      "sourceName": "eia.media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbW5xYl8xS3R4ZmlUNmNoYmQ2cGd4OHVudHM4aV9WREZfcnBHYmgxdW4yNjJoY3VUUTUwM2ZhZzkta0xJVEhaXzdSMl96LUFJY24xYlJPdm51YVJDcGFOSG5oQXJjZTY2RW5GUTU5a25FbmR0WW0tZjVMR041YUNpTlhvWl9MRnFtWHJGNUc0Zjg5TnUzVDQ1ZXdjR1NFMlZ0?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-04T19:58:56Z",
+      "likes": 7
+    },
     {
       "id": "p_art_news_637174640",
       "title": "«Рождество Коляды» и «Давай уже после Нового года?!»: в Художественной галерее «Ростов» откроются д…",
@@ -14,50 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-04T19:51:23Z",
       "likes": 19
-    },
-    {
-      "id": "p_art_news_1362628087",
-      "title": "В музее Израиля в Иерусалиме открылась выставка группы \"Левиафан\" - NEWSru.co.il - NEWSru.co.il",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: NEWSru.co.il.",
-      "emoji": "🎨",
-      "sourceName": "NEWSru.co.il",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiQlRSTTZMUG1kZU01QVYyUTlQYk1zOTlISlpENXR5N01JZXpFWFI1S3dMV2tfSkdCaWJHS2VYdHFpbWZkbmVTSXhEdDFOOGZOUWhndFJMSUdEMXBzekFB0gFmQVVfeXFMUFFZV05DN25YYmc4LXlTV1ZmaHZncDM0T0F1ZmNLQzBkQ0QwenNtSTl1UWZiamlrWWZmMVBWcUY0TzAyckd3eVNxNHhSNVBMMlJWaVdZOHNJWVB3dEQxbFFlYi1RZXZn?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-04T18:42:01Z",
-      "likes": 88
-    },
-    {
-      "id": "p_art_news_4222095795",
-      "title": "4 декабря 2026 года на 72 году жизни скончался Сергей Дмитриевич Луговой (26 апреля 1955 года — 4 декабря 2026 года). О…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Instagram.",
-      "emoji": "🎨",
-      "sourceName": "Instagram",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OUnUyaU9BdDNZX0dJSTFtazF6WmM2bDdFcF9yN1NBdTdsdDhiSHp6RGgxbTF0clA2UGxvekJ3LUZYVi00MUU1SThYV21yY0x4c2c?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-04T17:16:00Z",
-      "likes": 56
-    },
-    {
-      "id": "p_art_news_1500839407",
-      "title": "Русский музей открыл выставку Кандинского к 160-летию художника - Интернет-газета «ЖУК»",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Интернет-газета «ЖУК».",
-      "emoji": "🎨",
-      "sourceName": "Интернет-газета «ЖУК»",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBDM1JuRTRvQzRrZC1Lak5WbmZGeHdCemFxTC12dDRfQi0wUkdieHJ2TGFFMy1WcS14QUdXckRJakpDRlBHZm92c2FB?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-04T16:55:48Z",
-      "likes": 87
-    },
-    {
-      "id": "p_art_news_4210314159",
-      "title": "В Баку открылась особенная выставка - ФОТО - Day.Az",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Day.Az.",
-      "emoji": "🎨",
-      "sourceName": "Day.Az",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzSjZUN2hZT0RoamxSQ1UtLU9lbVVsNUpSeUQ0eHNfR1lFM0g0OC1BLXhTS1huaGJ2X3A0YU9iZnJId1ZYRmJWSzlRU0FQc1J5N2c?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-04T16:49:25Z",
-      "likes": 14
     }
   ]
 }

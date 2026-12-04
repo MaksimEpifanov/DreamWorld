@@ -1,9 +1,20 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-04T20:44:52.614821Z",
+  "updatedAt": "2026-12-04T23:19:15.771502Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_2840627311",
+      "title": "Дачники присматриваются к томату «Вспышка»: секрет сорта оказался не только в раннем урожае - Стерл…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Стерлеград.",
+      "emoji": "🌱",
+      "sourceName": "Стерлеград",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZDZTY2haRkhuUHhnb2cxa2k3TWI2S0ozdDN5VUhOZGN0aWlqV1B3MUxDY0drY2xzdENkMWVrMTZ5ZXpTeXIzR0FYUk04U2tVUXY1R2JLQVo4cnRCOVZWSlhWQjdKS093anFpZG9jQnF2eElkT0tHdFdua0tMaUZjNElBdkxRYXE4UHRmb3F5bVMzSHRqMElyQVl2UEtnX0hIekxpWElfM2k2T1lXS3hHckdud2t6WU50WkdFeTk4Z2FkQkdzRXo1YXdHWmNlZS1NZjQ5LWszSHF3QQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-04T21:07:47Z",
+      "likes": 39
+    },
     {
       "id": "p_gardening_news_258173730",
       "title": "Неугомонные дачники не заканчивают сезон круглый год: скупают теплички \"всё включено\" и растят на б…",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-04T12:10:00Z",
       "likes": 44
-    },
-    {
-      "id": "p_gardening_news_3871572408",
-      "title": "Удобрение огорода в декабре: готовим грядки к весне - УНИАН",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: УНИАН.",
-      "emoji": "🌱",
-      "sourceName": "УНИАН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWUZpaUYtaTRtd1AtNWZ2aU44N3JxYkttNWNTZWw5MTJqQXJzY29OYTc3b1NuRjZhQ0Z2Wjc2dFByZWlodzZaQVR5eDViVm5GRU0zNEszakdrYUFkeFliVUZKa2lBX0J5cUd3R1ExMHhneGdzVnc4NnJOVFhGUVpPcVhhXzlpTHdvSFJNbGFYSUhjSWlyeFlfZjBIVk54MzRNeXZEWXd3cnfSAagBQVVfeXFMTVlGaWlGLWk0bXdQLTVmdmlOODdycWJLbTVjU2VsOTEyakFyc2NvTmE3N29TbkY2YUNGdlo3NnRQcmVpaHc2WkFUeXg1YlZuRkVNMzRLM2pHa2FBZHhZYlVGSmtpQV9CeXFHd0dRMTB4Z3hnc1Z3ODZyTlRYRlFaT3FYYV85aUx3b0hSTWxhWElIY0lpcnhZX2YwSFZOeDM0TXl2RFl3d3J3?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-04T11:28:00Z",
-      "likes": 37
     }
   ]
 }

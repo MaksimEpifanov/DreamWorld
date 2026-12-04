@@ -1,20 +1,9 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-04T20:44:52.614821Z",
+  "updatedAt": "2026-12-04T23:19:15.771502Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
-    {
-      "id": "p_psychology_news_2500718838",
-      "title": "Психолог назвал идеальный возраст для переезда от родителей - ВФокусе Mail",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: ВФокусе Mail.",
-      "emoji": "🧠",
-      "sourceName": "ВФокусе Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR2VFbkVUZVdWSlI1VUFNYnkzMHVCd0tEZEF5Nl93b3hobGhPRUN1b2syZHJGRXBkTkNkT0E3bUlzVmJoaFRUMURuQ2hidXhCRXQ3VlpLeXZnSXlXZ0NiR0prT3h4TlFSc2o1NlhhTzg4c2RoOFJyX3VabmdlU3NMQXNXWGp2ekVtOHlDRGlvQW9CUmJjUHJST1VYRGw5bUg0?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-04T15:08:54Z",
-      "likes": 46
-    },
     {
       "id": "p_psychology_news_325842317",
       "title": "Почему Новый год больше не радует? Психолог объяснил, откуда берётся декабрьская тоска - ВК Пресс»…",
@@ -25,6 +14,17 @@
       "tag": "Книги",
       "publishedAt": "2026-12-04T12:00:27Z",
       "likes": 25
+    },
+    {
+      "id": "p_psychology_news_573913572",
+      "title": "Психологи описали четыре полезных механизма влияния спорта на психику - Наука: новости и видео - Те…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Телеканал «Наука.",
+      "emoji": "🧠",
+      "sourceName": "Телеканал «Наука",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTm9KN2NtbmlWbC12bjBjZGxqa2lSdUEtaFRpVFBQdGZLdGNJbzlELS1yaWhHdWRrMERPT3BURlpXR0FXSG1NM1VVT1dsMnRRckI4bkNKVTlmbGFtemVOeUdTS1ZXR1M1TXV3UlV6T0NKNDl5WFNDVUs2WDdpLVo5Q2R1WFRzS3pNLVd2TEhXODBGYVdXUVNkbzVEZFNpcEpYRVE?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-04T11:25:55Z",
+      "likes": 72
     },
     {
       "id": "p_psychology_news_1397294046",

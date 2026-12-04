@@ -1,9 +1,20 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-04T20:44:52.614821Z",
+  "updatedAt": "2026-12-04T23:19:15.771502Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_travel_news_3762739965",
+      "title": "Не только море: чем Зеленоградск привлекает туристов в любое время года - Самара Говорит",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Самара Говорит.",
+      "emoji": "✈️",
+      "sourceName": "Самара Говорит",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQanBfMHN6UzkxdEFfQmR2RE9QODZ3SmJZa3FGQVVHeE5JVC1WSVdnUW92eEhaOGViQ0dUMFBaSEVNb3RwMTFOREZFR2VuQ21jMV9lQzRUc1V4ZE4tYkhxelBkSnNWdWhZVWozWmc5WjZHY0ZlZUlQdTI3ZFNwdDJ2b3YzUks1a0hYOUFnTTJkY1FfMTJyd1NMTUpXYUlxZEFYb3RmNGpYcjJGbmlxeGpMWUx6bw?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-04T23:05:02Z",
+      "likes": 86
+    },
     {
       "id": "p_travel_news_724267462",
       "title": "Хошимин запускает Неделю туризма 2026, надеясь увеличить расходы туристов в пиковый сезон в конце г…",
@@ -16,15 +27,15 @@
       "likes": 83
     },
     {
-      "id": "p_travel_news_2149823897",
-      "title": "Экскурсионный туристический маршрут из Ленобласти выиграл премию Russian Traveler Awards - 47Channe…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: 47Channel..",
+      "id": "p_travel_news_1502592632",
+      "title": "Отдых на горнолыжных курортах становится трендом у россиян - Эпиграф.инфо",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Эпиграф.инфо.",
       "emoji": "✈️",
-      "sourceName": "47Channel.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ2NXMjg4WkF0Wnd3djI4SncxZ0xMT3NmTEY1Z1dCeDdIeHU5anlsVmdlVTIyS0xBUEU2Wk9UdUdJMi15REliVjB6anFaSlRoWHhJS1ZEci1FUXlBckdGeGZBSHNxWDhPUmhVdjAyYUE4dmVKZ3ppLXVjMS0tN1dzN0EzQlBTNGM1WFdlVzBuUml0MDNkcjc4RkdGNFgzZG5OSlJVeHB0cDZRQkVULXQ3ZGtSVFI0RU0?oc=5",
+      "sourceName": "Эпиграф.инфо",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWDVqSnE4eHlTOVN2X3d1UmI5enhSNm14R0JHTjhYVEdiVktEOGh0eGpUc2xPU0dEOFdrcWxkZ2Q5U3hYeW9wY1NpX2RZWVlwTThnRmdnZVplTGtsOWtlUWlkMWUyUm91S0VZYjZ2Z1huQnNmSF84THN3NmNVdmRRb0trdU12VEdXbUNfdzFiMjd2dmJ4MmVQcGRkMjUzREg0VExjb0g3UTMxeHZ3a1YzYmVuS0V2YWY5bkhDSXlVLVJCNFNxMmhpQmhfM2UzSzlaVC0yeWgteXhtdw?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-04T15:29:32Z",
-      "likes": 48
+      "publishedAt": "2026-12-04T17:00:50Z",
+      "likes": 14
     },
     {
       "id": "p_travel_news_3104749710",
@@ -47,17 +58,6 @@
       "tag": "Путешествия",
       "publishedAt": "2026-12-04T14:20:00Z",
       "likes": 17
-    },
-    {
-      "id": "p_travel_news_4122616738",
-      "title": "Экономика одного путешествия: как историческое наследие может приносить доход регионам Казахстана -…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Check-point.kz.",
-      "emoji": "✈️",
-      "sourceName": "Check-point.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zM3lhNlZycnRzbHNvMVUxR3ZCcUZHR25sdWcwU0pHNTgwUldpSXF2cmtFQzhoMUJOSDA5OHg3c1VrVG5NeVJrWlRwX29JNFJ2aWh6SVJn?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-04T14:11:52Z",
-      "likes": 79
     }
   ]
 }

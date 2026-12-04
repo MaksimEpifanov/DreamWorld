@@ -1,6 +1,6 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-04T20:44:52.614821Z",
+  "updatedAt": "2026-12-04T23:19:15.771502Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -16,6 +16,17 @@
       "likes": 53
     },
     {
+      "id": "p_animals_news_3254994392",
+      "title": "Американка случайно отправила кота по почте – посылка уехала за 1000 км - Tochka.by",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Tochka.by.",
+      "emoji": "🐾",
+      "sourceName": "Tochka.by",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYTRPNW9KS2ZQUk01MURab0N3dXN4WTM0SXoxR2FVa2JnVmEtRTJOcXFBUHQtcWJLYS1zbkFyTUtadnp5TlJBRGdCYmtyTTFUcEtXZ1p6UnFnSkZ4M1NEb2ZGaURucWp1a3JyMVoyTkpVeVc3ejJuc3FHTzUzRmZWSnJwNjdGMXhsNUxyb0NtcE43MVZvSmxiV0E2STRYMFIzNnJEM3JsdWRrQQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-04T19:58:55Z",
+      "likes": 28
+    },
+    {
       "id": "p_animals_news_3668852348",
       "title": "Воспитанники центра допризывной подготовки в Ногинске собрали помощь приюту - http://pro-noginsk.ru/",
       "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: http://pro-noginsk.ru/.",
@@ -27,6 +38,17 @@
       "likes": 12
     },
     {
+      "id": "p_animals_news_332998755",
+      "title": "Приют для животных \"Лакшми\" | Самара - ВКонтакте",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: ВКонтакте.",
+      "emoji": "🐾",
+      "sourceName": "ВКонтакте",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE40dXQ4akd4M1plYnU3eXlKdzhwR2R1LS1Ud1JBQmdRay13WUhrdkZ4N3Q4NUNpWTIyMFRFSEdB?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-04T17:30:03Z",
+      "likes": 31
+    },
+    {
       "id": "p_animals_news_3662305536",
       "title": "\"Мои силы уже на исходе\": приют из Днепра, в котором живут 90 котиков и собачек, просит о помощи -…",
       "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: informator.ua.",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-04T17:26:40Z",
       "likes": 33
-    },
-    {
-      "id": "p_animals_news_2252309185",
-      "title": "Всей семьей к четвероногим: волонтеры «Газпром нефть шельфа» навестили приют «Кот Курорт» - yamal1.…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: yamal1.ru.",
-      "emoji": "🐾",
-      "sourceName": "yamal1.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPODlNOTVtMDg2cjUybzdOV0I1N2FMMnRJd0hBUUsxeXlDbjNYNEU5RWFjUXd3V3JET0VpUU54cUZWN3F4Z3ZlaExNLUt4WVVmTVc4SmJDd05XY1lTX1g0ODVMNTJQNGcweERRQjN4Q3psdGVuenJReFZGbS1qeEV2cXdIU3pQNnF0eUZOQ2lfejdqRGZ3UFFBYll2OU96WUJWLVhZN3FyaXVlR0cwUzhfTnZFZXFqR2wtRWxiSHg5dw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-04T16:07:46Z",
-      "likes": 71
-    },
-    {
-      "id": "p_animals_news_450835714",
-      "title": "Американка случайно отправила кота посылкой почти за тысячу километров от дома - Главный Региональн…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Главный Региональный.",
-      "emoji": "🐾",
-      "sourceName": "Главный Региональный",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0dUN2hmRHhoWTFncEpzQlJOX01DakV0RTFvOHVZeVcwWFFGZFREVlR2ZFJ4OGNmSVN3QVpvR1puMGs5X1JKZ09Va2NpNnhKbXJ6SWFnRFdkM0hCZjhEUWZvcmJ1VGJhMmxUVWI0OUhiZk5hSS0zX2ZqXzlpeHV5Y1dnaFJNOUpwNlZsbGtTRUctSWpyWE1NZVhab3F6WWt5N1F4R1FsUHRob2VrdFMwUi03OA?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-04T15:22:26Z",
-      "likes": 13
     }
   ]
 }

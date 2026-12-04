@@ -1,9 +1,31 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-04T20:44:52.614821Z",
+  "updatedAt": "2026-12-04T23:19:15.771502Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_tech_news_1778799218",
+      "title": "6000 циклов зарядки и срок службы 15 лет: EcoFlow представила новые накопители энергии за $230 и $3…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "emoji": "💻",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbk5mdEpGYkk1QzhpNDdXWm04QVFZdHJnRFU5alQtUUY1dHJXRGUyMEtZUnoxUlpnMi1nR0xIZ0J3WnY2WnUzNnNMb0pFckhUOXBNVGFxYVJTbW9odjY3TTR3NEVrTGRYNVVOZnJ5eEVjN2FrdlpEaXdWQkduVXFhYVBhZzVUUWhuMDVyY1dHRXl4cWtkSUtqODNodHZSVWVOX01uRnl3akZLWlo5WVJGdksycUcwclhHZkNVVWtPMDd3V2h1M2tNVVFnN0hwRC1RRDdIck4waHNZUQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-04T22:04:16Z",
+      "likes": 86
+    },
+    {
+      "id": "p_tech_news_2117014750",
+      "title": "Qualcomm продемонстрирует отдельный ИИ-копроцессор для смартфонов и планшетов в марте - Свободный в…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Свободный взгляд.",
+      "emoji": "💻",
+      "sourceName": "Свободный взгляд",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeHBDcDZ3V0xCcTFrUDBLVzgyNzBKdmNoT05FSUwxdTU5amtTRG12VHlKX21rSWhXUXVHMXNlOElVUm5tampFUWY1UzROR01ibVRwRW5oeHhtWDJiRDZHTDBZZWFPSlZyYmE0ZlY1UV8yZVlaVUFaZ0FWU1lHWk9JN05Hb09GNkZWRnY5TVdWdWc5RThFT2NIN2dOWE5ZM002M3BKSk5yemQwelBHek9qanlfcVdCUUt1cTczMzVJNlNXczN4?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-04T21:12:44Z",
+      "likes": 42
+    },
     {
       "id": "p_tech_news_2819048316",
       "title": "Компания Qualcomm в марте следующего года представит специальный чип ориентированный на задачи ИИ д…",
@@ -36,28 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-04T18:21:31Z",
       "likes": 56
-    },
-    {
-      "id": "p_tech_news_609813990",
-      "title": "Meta планирует запуск смартфона вокруг ИИ-агента Muse - Подоляка",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Подоляка.",
-      "emoji": "💻",
-      "sourceName": "Подоляка",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUGZROTQ2MkRaZVhTOUhfWERyR1lhaFpNWEZVQWJWbnJ6eC1WQTlJT0VBRHp3Z1VsU3RvWWhpcmMwakdfLXV6Zl9pVlJKTzZ5ZnJpcm1RWElhclByOWhkelhKRUpELTI0RDVQNXVXSmlDZFVGT2wwQlFpSFkxOXFJcQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-04T17:55:13Z",
-      "likes": 71
-    },
-    {
-      "id": "p_tech_news_1929823485",
-      "title": "Использование беспилотных летательных аппаратов для задержания преступников, применение искусственн…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
-      "emoji": "💻",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQR2RNSENRRTViMHlDOXB6N2pKQ2ZIMVcwblBjZHYtX3hYaDdicTJ4c1RMNmFBWFhfajlLVHFoSi1xNGxDcURTbVVfMmxnaUpodHlRbUJEbjFKNEpSdzlRVnJtZERZVmlDRkt2ZXBfeC10Z254RHZwb1BxVTBKUWEtc1puYmktcDRYT3pTa2xnR3l6OF9mS3Nr?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-04T16:44:56Z",
-      "likes": 63
     }
   ]
 }

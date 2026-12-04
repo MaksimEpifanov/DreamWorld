@@ -1,6 +1,6 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-04T20:44:52.614821Z",
+  "updatedAt": "2026-12-04T23:19:15.771502Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -27,6 +27,17 @@
       "likes": 59
     },
     {
+      "id": "p_cars_news_3955771021",
+      "title": "Авито назвал самые популярные цвета автомобилей в России - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "emoji": "🚗",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVnB4M2R4OXVodXlfV2ZmczU3WHg3VkVFbUhqMjFQdzFkN2F0NWZ3SUhtMXZyZjVTdkh4Und2dE1sX0RFMGJya0lnb2lrWDB4QVNvazZpek95Rzc4LXpJWFBRYk5VQXhxX1FHWVUwOU1XeDg3aTA0cFB3NERNRkNOakItOXpSdmRRRzA4VkZJTFhuZHJXM3JQMjJB0gGeAUFVX3lxTE00clJER3d4ZUtIMndndGdWSlRteWVndEV4bUVCQmM1QlhlWDhDQ0c0UkpqQ1VPaDBXQjZFWXhpa3hXUW0tdVZraHVrYTc2N3JhanY4bXFGMnBjX3dtVV90REExazJPcHlmOTczd2t3aFZ3WnkxUWpoMUhQZGRyNFdVV01GZC1rcTBkRlpuTUtnMFFVQTZkWFZ6STN2UV9n?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-04T09:09:22Z",
+      "likes": 80
+    },
+    {
       "id": "p_cars_news_3157043486",
       "title": "АВТОСТАТ: в ноябре на российском авторынке появилось 14 новых моделей - Тарантас Ньюс",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
@@ -47,17 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-04T05:51:30Z",
       "likes": 66
-    },
-    {
-      "id": "p_cars_news_2899108616",
-      "title": "Дилерам LADA рекомендовали активнее продавать дополнительное оборудование после запуска Azimut - Та…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
-      "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUXJjdEw3dFNoYmk4emduN3BQY3B6NG9VWHl2N0JwZ18zdDduYWU0WHFUd0VYSFVKckhkb3E1LU5vamFrdUE0NEZfeVlZNlNFU0pDR0pyZGhTWXU1ZHpvNjFiUXBYN3pnSXd1ZkZFRHVtb181TDE0enZqLTlnZ0J6bWFYNWV5bkN6VkdvVUhUeHRTWWRrbVNTZy1wVVVwMDNZMnEzRHhWNHlSc2hYclpkUmF4UWhHQVZlUnV3ZUFwdGdrdTdTbVkw0gHLAUFVX3lxTE1EOUNvWkpSMWJON1B5NzNvREg4c0VVU3JCeTdhbVRnN2V0S0ZVRXRhOEozV1RxSFJ5UmJxcTVRTDhtZ1UzazltbFE3VUhaMHBGSnlMWE5pMGVRa0hKR2tTUTA3NXNhRDF0SmdmejZ6UVI3aXJZVXA0bm1wS0V5elBxSFNEbmpIYm9XYUE5VzlSSzZiZmFDc3Flcy1WanpDRzZsSzZxOWNUM3JwbUl6M3hUUUEwbnFpZ1lzYk9yU01QcTFlMjFEQTl0clM0?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-04T05:46:28Z",
-      "likes": 4
     }
   ]
 }
