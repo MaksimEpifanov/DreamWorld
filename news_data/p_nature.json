@@ -1,30 +1,30 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-03T20:33:08.611303Z",
+  "updatedAt": "2026-12-04T01:04:12.139498Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_nature_news_377562416",
+      "id": "p_nature_news_4006483150",
+      "title": "Украинский беспилотник убил человека в заповеднике, ещё двое ранены - Донбасс Сегодня",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Донбасс Сегодня.",
+      "emoji": "🌲",
+      "sourceName": "Донбасс Сегодня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRUVKNzBEejhYOUxGekEteFQtOUlTNmEtcXZhWE14aTZ1U2NXb2ZndU9TN2k4YnpFcGdXSVVBWE4zNEN2QzQ3TVZ3UlRWUkdobEdtY1RhbmtjZU4tVU5HRHkxelJVODh0akh4M3dmMlI4MW9XNnF6WTc2VFFRbHV5U0V5R0RkY3BVbXNacnk5VXlwNE9DaDlsWjRn?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T18:07:46Z",
+      "likes": 45
+    },
+    {
+      "id": "p_nature_news_1397118860",
       "title": "В заповеднике Ботсваны сломался водяной насос: погибли более 40 слонов - NEWSru.co.il - NEWSru.co.il",
       "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: NEWSru.co.il.",
       "emoji": "🌲",
       "sourceName": "NEWSru.co.il",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92NUpGTFBXT2hwVzAwRWdjNFJvbVRlM2ticXZLWkY3MFFQem5hY3Q0TEc4QTB1N2dKZEItSUNjUUxhYWJnNE9ON21IMjhfUUpHVzdsYWhpVlJWMjBYb3UyWU1XTWVzbFk?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92NUpGTFBXT2hwVzAwRWdjNFJvbVRlM2ticXZLWkY3MFFQem5hY3Q0TEc4QTB1N2dKZEItSUNjUUxhYWJnNE9ON21IMjhfUUpHVzdsYWhpVlJWMjBYb3UyWU1XTWVzbFnSAW5BVV95cUxQdnoyVXI2a2J2emhlTnBFS1FhNTJmMEtPQmVLeTd4R1ZyT0NfazJyZjZqa3VRc2hUMDRUSWpxWVYydW55SjJGWENiRUduZXJnUmhsTElNcVVMSjllLWRKclAyYzAwMUlud1M4WWxkZw?oc=5",
       "tag": "Природа",
       "publishedAt": "2026-12-03T17:43:53Z",
-      "likes": 35
-    },
-    {
-      "id": "p_nature_news_4053484228",
-      "title": "Дикие олени Камчатки ушли в горы: заповедник просит не беспокоить стадо - KamchatkaMedia",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: KamchatkaMedia.",
-      "emoji": "🌲",
-      "sourceName": "KamchatkaMedia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzTV9tcVhBVkEtRy1GTDZuTTlWLVJwV1hXelY1cGpCa2tBSi1ubU5la2x6VmNvNnpDV2pHY1B0cVlacHBpb3djVkpZLU9jajB4?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T16:10:40Z",
-      "likes": 64
+      "likes": 50
     },
     {
       "id": "p_nature_news_2253386093",
@@ -38,17 +38,6 @@
       "likes": 74
     },
     {
-      "id": "p_nature_news_611104057",
-      "title": "От обезвоживания в национальном парке Ботсваны погибли свыше 40 слонов - Радио Мир в Беларуси",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Радио Мир в Беларуси.",
-      "emoji": "🌲",
-      "sourceName": "Радио Мир в Беларуси",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdlctQm5XWXBLenVSRG84XzVPY1dvVUV5ejNDcW5wb0lhTnV3dHRLNm9aSVQtdmQ0UG5OYzVGZVdIUE9uUTRYY1VrV092ODdYYURuMjBVM3pUX2pNUDhIcEREalZCVEs3VFFoUWtLdGxtSW12c1dBTzlHdkotZVZ3ZmpiLWdpeWVoeF9EcEtSZ1Rwa041NmFCVzJaXzNMNTAtSWI3dzlXUURTd2xRN2VxY0p3?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T12:12:49Z",
-      "likes": 63
-    },
-    {
       "id": "p_nature_news_67007434",
       "title": "В национальном парке Ботсваны от обезвоживания погибли свыше 40 слонов - СБ. Беларусь сегодня",
       "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: СБ. Беларусь сегодня.",
@@ -57,6 +46,17 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZV9wU0NUMXpoWlZqOWdGYWlsX0RtN00wOEhrUlBUWjhrQ3BBblJ5bmt3bHJUZnoyWVN3U1hkNGx4ZEZaVnF3THByTGRUZ01RZjA5U0VVeF9iY215ZjJTN1RhZFpMMEVkNEk3OGFER1YxdnhZZGZRb0dNQVhRcU1ucG9TajktYmhwZmt6SlU2cV9UejJDSXIyOXpWb2lFVGJVclBRLTVTekNwTVUwaEFiUdIBsAFBVV95cUxPZV9wU0NUMXpoWlZqOWdGYWlsX0RtN00wOEhrUlBUWjhrQ3BBblJ5bmt3bHJUZnoyWVN3U1hkNGx4ZEZaVnF3THByTGRUZ01RZjA5U0VVeF9iY215ZjJTN1RhZFpMMEVkNEk3OGFER1YxdnhZZGZRb0dNQVhRcU1ucG9TajktYmhwZmt6SlU2cV9UejJDSXIyOXpWb2lFVGJVclBRLTVTekNwTVUwaEFiUQ?oc=5",
       "tag": "Природа",
       "publishedAt": "2026-12-03T11:31:44Z",
+      "likes": 74
+    },
+    {
+      "id": "p_nature_news_3217088955",
+      "title": "Нацпарк «Ирдынское болото»: почему Черкассы против? - Центральные новости",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Центральные новости.",
+      "emoji": "🌲",
+      "sourceName": "Центральные новости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xc1RmdlVqV25oNk9QWVVtWDYwaTFuYTBiTjlIaE10bks4dWdSM1Zla0JIRE1mdG1UbDVJdUFndWw1QXM0ZUNzUHdyMXY4MTduOVJsQ0tWenZZLXRjUExjYXZfRFVKWkJubE1uY2l0T1luanByalFKTlF3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T11:04:20Z",
       "likes": 74
     }
   ]

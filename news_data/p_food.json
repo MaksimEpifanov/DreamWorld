@@ -1,9 +1,20 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-03T20:33:08.611303Z",
+  "updatedAt": "2026-12-04T01:04:12.139498Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_2339289074",
+      "title": "22 декабря в Пушкинском открывается выставка о гастрономических традициях «Искусство про еду» - Мос…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Москвич Mag.",
+      "emoji": "🍜",
+      "sourceName": "Москвич Mag",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV3NPNkNVcjdZM2YycFN3dHRiT0s4bVYyZS1BQmlxTFZhaTgxZm1OMDhrREpuR1NSQ3F2eVVFbUFqQUtQT3ZDVVhZTDg2VVdJcGdQbjhFSVZNdkhWX3J1NmNUU0JfUDJVZWh1X25TSnF6ZE1GdGptS1lNcGVtX3R0NlNaSUh4Uzc4T3NOS2ZWQ0MwOHhlNDk3c0dJanhYbV8wNEZDRU5TcmtiQ1hOdnAyUUlNbVNDQjVNUWMtdnkzamJYY2dHYkE?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-04T00:22:47Z",
+      "likes": 76
+    },
     {
       "id": "p_food_news_1821686586",
       "title": "Более 1800 новгородцев проголосовали за блюда на фестивале русской кухни - Новгородские ведомости",
@@ -25,17 +36,6 @@
       "tag": "Кулинария",
       "publishedAt": "2026-12-03T19:00:00Z",
       "likes": 90
-    },
-    {
-      "id": "p_food_news_2339289074",
-      "title": "22 декабря в Пушкинском открывается выставка о гастрономических традициях «Искусство про еду» - Мос…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Москвич Mag.",
-      "emoji": "🍜",
-      "sourceName": "Москвич Mag",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV3NPNkNVcjdZM2YycFN3dHRiT0s4bVYyZS1BQmlxTFZhaTgxZm1OMDhrREpuR1NSQ3F2eVVFbUFqQUtQT3ZDVVhZTDg2VVdJcGdQbjhFSVZNdkhWX3J1NmNUU0JfUDJVZWh1X25TSnF6ZE1GdGptS1lNcGVtX3R0NlNaSUh4Uzc4T3NOS2ZWQ0MwOHhlNDk3c0dJanhYbV8wNEZDRU5TcmtiQ1hOdnAyUUlNbVNDQjVNUWMtdnkzamJYY2dHYkE?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-03T18:22:06Z",
-      "likes": 76
     },
     {
       "id": "p_food_news_4166301916",

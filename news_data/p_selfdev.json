@@ -1,7 +1,7 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-03T20:33:08.611303Z",
-  "source": "google-rss",
+  "updatedAt": "2026-12-04T01:04:12.139498Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
     {
@@ -12,7 +12,7 @@
       "sourceName": "Пресс-релиз.ру",
       "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EWDJ0MUdDXzBLZDV1QVl1UmJrMnlkSW9NalIxSWx2blFHbDZJejM0N3BWMzhDSGF0ckVZR25yb1BZOWZEUm16c3hoWkEtemxUZHlrNmlLS2pzeVVZbHFhb2VhSGVnZ3gybUN1V1pqN0Z1eWM?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-03T17:02:02Z",
+      "publishedAt": "2026-12-03T17:22:02Z",
       "likes": 18
     },
     {
@@ -49,15 +49,15 @@
       "likes": 25
     },
     {
-      "id": "p_selfdev_news_2711585647",
-      "title": "Яковлев о матче «Спартака» с «Динамо»: «Мотивация будет максимальная» - irbis.spb.ru",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: irbis.spb.ru.",
+      "id": "p_selfdev_news_1876664063",
+      "title": "5 признаков того, что ваше саморазвитие стало побегом от реальности",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Psychologies.ru.",
       "emoji": "🚀",
-      "sourceName": "irbis.spb.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTWN2ejZ3QjREakFYUHhiU2NVMndhOUtPWkk3T0llSkR5ZmtxTG02S2N2WTVMMEdWRUFJWlBuMUhPQUJZU3lqa0lLSWZOUWNzME4wVmlmN1l1QWIwakxJYlBSVlhCeHc2bk4yUkVWc0tlV3hlOVgzMUptQ21iUkl0TXRONGdvRExsTFJKSWFzSElFWE9qVGwwelAyaHhBa3UzVWx6OEN5U2U?oc=5",
+      "sourceName": "Psychologies.ru",
+      "sourceUrl": "https://www.psychologies.ru/articles/5-priznakov-togo-chto-vashe-samorazvitie-stalo-pobegom-ot-realnosti/",
       "tag": "Книги",
-      "publishedAt": "2026-12-02T21:25:34Z",
-      "likes": 7
+      "publishedAt": "2026-12-01T05:05:00Z",
+      "likes": 69
     }
   ]
 }

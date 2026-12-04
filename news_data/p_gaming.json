@@ -1,63 +1,63 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-12-03T20:33:08.611303Z",
+  "updatedAt": "2026-12-04T01:04:12.139498Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gaming_news_1235375282",
-      "title": "«Такие игры нам нужно запоминать». Алекно – о победе над московским «Динамо» - https://www.champion…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: https://www.championat.ru/.",
+      "id": "p_gaming_news_2858863091",
+      "title": "Японские ученые выпустят VR-игру, которая улучшила зрение участникам эксперимента - Shazoo",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
       "emoji": "🎮",
-      "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMElLTFpCUmQzQ2lkWkxLREI0MEtsN1hWM25aVGlHWHNHSHM4Q0l1VklzMl9iZk1HUVk0eHhYTlFKXzV6UW8ta1FXZ3RkTldfbVJpYlFGTjJqUTlmRUdSMnVjb1BDYlI1WWJ1VHNBMmJ0aHJ4Z1hKT052RnhTNmRXMnpQMlNETGVya1JSak1XbVI1REhTcjVhRzFDTzVxLU10Z0t0dVNJZnlSRVROdV9CYkRTOThORzk5WGY4cURoNUtVUQ?oc=5",
+      "sourceName": "Shazoo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR1VNbGdobktsSWQ4Uk1IcUw0dWF5N1hFcGRrVXIxNGZ3OGFISms5NHQ2T0oyV1ZHOEdkYjVlZGtBTHI0dWZPMkNjNGtnSFBIdlhIaDZwVlZ2WmNfbXRsMGIxNHNocEpKQ0tXQTQzOEloSFRkeXF3VDM4bXp0ZFZhOGt1V3dQWjhVVDZlRHJVSGpfSEFzYkZhYk44VnBRMGc3clNVd2VpeHg5aG9MQ2ZFUlAwX0pzVkpnLVhr?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-03T19:38:27Z",
-      "likes": 6
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "likes": 22
     },
     {
-      "id": "p_gaming_news_2799740985",
-      "title": "Мировая премьера: Дебютный трейлер, скриншоты и детали ААА-игры про Железного человека от Electroni…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: GameMAG.",
+      "id": "p_gaming_news_2758317763",
+      "title": "PlayStation Link появится в новых игровых аксессуарах - games.gg",
+      "summary": "Кооп, рейды и вечерние катки. Источник: games.gg.",
       "emoji": "🎮",
-      "sourceName": "GameMAG",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN0V3ZklET2tsUWlrR0w3NEN2UjVod0paMjMxSEdfVURyaXViUF9SbGVHazJtOVdwd1pNUExQdjFGckotVjBhcFoyZHkwNnFHRTZNeVlEMXBEVjI4S0Z0WWw1QnJySlMyQ2VyWlpBX0x0bmFLX3hPQVZwdUhEVTRSV2xaQXBidkQwY2xWOG5Wdkd4STd6LWplRGlIWUsxSXpkc0N2TFZRVkIzZk1kZ244MThNSUQxb0ZFSU04?oc=5",
+      "sourceName": "games.gg",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPZ1Axa0g1amZFZTVwM2ljYWh3MTBzNFVwRjZkZ2lFQVlUUnNfS05CNFZlWC0weVV3RUdZXzFYM01Kd0RaNFo3SkVFdmdYS1BWclBsZFhEWGtTRHdUazVOQXp4RmlVSFBDckM4ZHlKUjBCa3Z3MzFDZWhHNzE1Z3FTeC1VRTktLTFnX0E4dlZqZU5rU1ZxUDdtMDFUX013Sl9hel83REZ6SkwxeUZobVAtc0cxd1dTaGthd011aXB6bUpkcWFVVW56NU83NGNOMnlSQi1jby1CYU9DaWZZVmZyRHJRZDAteFZhZHl6Q1Q3Ymt4R1pPOVg0LWtqWUEtNElGMU94SjZCMGVRZS1TV1k5bk1vQ25SaTRJVTlDcHVaWVdhejE5X3BEekQtTHpnOXo3WGpVWFR6WWtqT283WFVKb2w0b25sNlJWS0EzWXJxTmlDLWZ3a3VFeXc3UQ?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-03T19:29:21Z",
-      "likes": 76
+      "publishedAt": "2026-12-03T23:29:09Z",
+      "likes": 63
     },
     {
-      "id": "p_gaming_news_157982640",
-      "title": "GTA VI вторую неделю подряд возглавляет японский чарт физических продаж - iXBT.games",
-      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
-      "emoji": "🎮",
-      "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSmhyZ3h4VnNKT2JtSHYxMnZYcXFmeHBHTDBkTFNyQ1hqZEhnVjFURExNb05FdlY0WDAtX3ZjZDRJVnlGdHFKTFpZT29MUlNTY1N5ak1TejNSZEwtdmhGVUtpdGo0b2xVTV9BSXRwalNGRVItMWltWVpId0FRUTVsWnVQWU1iYThUWU1vSkNqNnRxd2x6SV9LeGg4NTNGcHJfQ1B1bS1JNnVKY215UUgzalJ4LTIwRGvSAbwBQVVfeXFMUExOS3Y4WXJ5SjRKaEpGdG80cnhWVFVVemZmX1g0a2FWOHlVOFhBNFpqWEZKbXRHNWc2UVJ5TWNpREsyT1N5dzV6b0RCZ2pXb2I2aGtRLUxsdXFoT1NmdDN4WWpSUlc3RGYtY3hHUHp1LTJDMGh3cjlORGt5Q1ZhOW5TMWNIejJkRUV1aFpqZ3NCX0lMLWJ5WG13UGFLN2c3bXZCZHYwWmtXcW1SSjJRTmc1RGdsR3phSGwyZUg?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-03T19:03:00Z",
-      "likes": 7
-    },
-    {
-      "id": "p_gaming_news_589559534",
-      "title": "Автор ПК-порта GTA 6 задержан полицией, а проект закрыт из-за претензий на $600 000 — TechSpot - Кл…",
+      "id": "p_gaming_news_2753570669",
+      "title": "Почти 50 % всех новых игр в Steam в 2026 году созданы с использованием ИИ — SteamDB - Клуб DNS",
       "summary": "Кооп, рейды и вечерние катки. Источник: Клуб DNS.",
       "emoji": "🎮",
       "sourceName": "Клуб DNS",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLW14T2twZEdTa3FTWjdFNDNlRzhDcl9tWTQxZlFDa2tjMlRrb28xTy1rdENpQmo2R1JGREFZT1FNb01fSEVEeURaQ292V0RyU3BKUTZPLUV6bFpnYmUzemQzRVJPQnFBUHlfYnp6eEtlUXNTbVlTY2VyMmdjYUJkdTlCUUpQTjVrM2hwTVpYX0dvMU9INXFQY1IxU0dKNnVMaVRjUjF5UWFKLUFlVmfSAa4BQVVfeXFMTy1teE9rcGRHU2txU1o3RTQzZUc4Q3JfbVk0MWZRQ2trYzJUa29vMU8ta3RDaUJqNkdSRkRBWU9RTW9NX0hFRHlEWkNvdldEclNwSlE2Ty1FemxaZ2JlM3pkM0VST0JxQVB5X2J6enhLZVFzU21ZU2NlcjJnY2FCZHU5QlFKUE41azNocE1aWF9HbzFPSDVxUGNSMVNHSjZ1TGlUY1IxeVFhSi1BZVZn?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS2UzNEhYNEZpNFNCSjctMmNkbGlYM3g5WHJZZHZGVlRpZ2Vpc1o1Y1dKNERRT3hZcUVFbm1Eem5XZXF6MzJCZ3NMQWYwOVBwY2tqYlQ5QlBaR0wwRjhVT3JMRVdQMXp4QlVCUVNacXIyUWRjazF4VFBySFlSX0JPQ05yOFBLaWVYT1JleGZTVmZZeXZkOUJSa20wM3FIMlZBamk1RWhhdWRGZWZ30gGsAUFVX3lxTE5LZTM0SFg0Rmk0U0JKNy0yY2RsaVgzeDlYcllkdkZWVGlnZWlzWjVjV0o0RFFPeFlxRUVubUR6bldlcXozMkJnc0xBZjA5UHBja2piVDlCUFpHTDBGOFVPckxFV1AxenhCVUJRU1pxcjJRZGNrMXhUUHJIWVJfQk9DTnI4UEtpZVhPUmV4ZlNWZll5dmQ5QlJrbTAzcUgyVkFqaTVFaGF1ZEZlZnc?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-03T19:01:05Z",
-      "likes": 34
+      "publishedAt": "2026-12-03T23:28:03Z",
+      "likes": 90
     },
     {
-      "id": "p_gaming_news_1919222471",
-      "title": "Турецкий журналист обозначил слабую сторону в игре Алексея Батракова - https://www.championat.ru/",
-      "summary": "Кооп, рейды и вечерние катки. Источник: https://www.championat.ru/.",
+      "id": "p_gaming_news_856683085",
+      "title": "В Канаде бьют тревогу из-за азартных игр среди подростков - Наш Ванкувер",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Наш Ванкувер.",
       "emoji": "🎮",
-      "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeUJzSmVHcE95Q2NCZzJEN2toRjdMeDBMYVRqSWNzTmxkT3VMbURwYVF2ZUg0QW5GZWhjLWZfb013Zk9tcWlpTEJtLUcwbWxJNWVfbjZyZ0VMTmRHSFBIWUY5MjNpQ0dCWjhTMHZFeHh4QXpxQjdFZFRhQ093QnhKSjNjdGNIQ0diVkhON2VVNDA3NkUydUUxbDNmVUFfa2FaVFVvaUgtYUdVNDY5V1oxNlRSY3NMMnZoVWllYmMyTzcyNW8?oc=5",
+      "sourceName": "Наш Ванкувер",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV2NzVUFELVNSVjhaZkJnWU5pNk4xUmJ4NmRVc3dsQzRXLXJvNXBjdnA0Qm9uNzRxQlVhLU53eXM5LUJZdTY5bm00Rm5uVG1QNDkxYlpPYU1nOFM4aS1SUzA5cURfdnVMQlVtLWJSdjl4R3otWkpKV2dEWGZ5UTgwdTVJZDkwS3lMUEdIOA?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-03T18:58:53Z",
-      "likes": 16
+      "publishedAt": "2026-12-03T23:15:24Z",
+      "likes": 9
+    },
+    {
+      "id": "p_gaming_news_1566191062",
+      "title": "Разработчики State of Decay 3 рассказали, как предыдущие игры повлияли на создание новой части - iX…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
+      "emoji": "🎮",
+      "sourceName": "iXBT.games",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdk1WYjVYczZIaDBFcEtqYlZiN2tqQVRQcndESzhoTWZ6N2lWZ044OWVmaUpjT1hOVEdmR0kyaEtJZ3RVSzduV2I3QUhrc2xEeUVjeEt6QUttN2J2ZG0ya3VIWlVPVGxDd3N5UWVyNHV5N0hkOU5DUVJPMGFVUUV5MDB6b2NheC1vWXJ4YVBZOG9xRXVmUWdyZm54b2VkY2U0RTFPbGFEa1JfcjhfX3pFeXhTczhPT3VtQmFPMUlzdm5Ia1JRTzZycjE1OXhjY2UzZHfSAdcBQVVfeXFMTXpEWDZ0WEY1dnRsbW1pTm8yMXp1WVpsbzFMNlpzVHByb3hSS2xaazlKWXBLdTA4VDRlWXZsRVZZajI1U0NqMVVuX1N0V28zdEZOLWQwTzFWVG9OZzJXN1k4NWJyR2cxYk5JNFZxV1ZRRGstWkJhQW56MXZjTjVkWU1seHNLZDBFdkdtSFMtNGNzcmpZdGF5YmpOR1R4N1d0bmktZjhPSm5oMkdzcnM2aDJkSFJlUGNoU0VSRG5scC1MSHVVb3FKTTBxTXpmMGtObzQ4SHl0NUE?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-03T21:47:00Z",
+      "likes": 87
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-03T20:33:08.611303Z",
+  "updatedAt": "2026-12-04T01:04:12.139498Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -49,15 +49,15 @@
       "likes": 66
     },
     {
-      "id": "p_reading_news_224838905",
-      "title": "Устали от магии и тренингов успеха: на какие книги подсели петербуржцы в декабре - rosbalt.ru",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: rosbalt.ru.",
+      "id": "p_reading_news_1486246972",
+      "title": "Писательница из России подарит сказочных героев юным читателям Татарстана - Новости Дрожжановского…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Новости Дрожжановского района.",
       "emoji": "📖",
-      "sourceName": "rosbalt.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQckZ5NUY0NXBJRzdEOEVoZGsxVkxDa1JENFJ2QjBSVnZpQ2IyeWRaV0daT0I2Tlp4OWQxTXI1OGQxTEcxRl9IRm5IRmxoMzZyOWpJOVNBdEg2NlFPV200aS1yY0M3MjRJME5TVkdUSHpXZ2owT3R0VWh4b0FyeTZFc29DcUxQaXZJMW16M1VYcm1ocHJaN2hVSEZJX21BMEMtUHk1ZmZXSlNxWU1YY2RnUC1RZUFiRkIwN3hOSTNqSVA5RTlUMU84?oc=5",
+      "sourceName": "Новости Дрожжановского района",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVnNKdEhVSzlWU011ME1iamd4VkFnRElNWjJadS0tN0xNTHB0bkVLWm9zNkV6UzhpN0F5ZElSdGhjRElDcnBKVTYxSjV4bXk5X0RyZFE3TkNvMzNBRzBJWElpSkQxUlhabWU2MHp1U21FNklwUFdNazZFMzVKMEdaTHJ2djByMXBfSnpCTC1BY3FPMklNaHRZRlplT0lnREFicGtHVEdUeGlCTHVWTDBwTzdEV19mWjhO?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-03T12:45:00Z",
-      "likes": 48
+      "publishedAt": "2026-12-03T12:43:58Z",
+      "likes": 54
     }
   ]
 }

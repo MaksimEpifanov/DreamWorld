@@ -1,19 +1,52 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-03T20:33:08.611303Z",
+  "updatedAt": "2026-12-04T01:04:12.139498Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cinema_news_959949127",
-      "title": "Сериал «Живая» (2026) - сюжет, актеры и роли, кадры из сериала, дата выхода - Stuki-druki.com",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Stuki-druki.com.",
+      "id": "p_cinema_news_3099092614",
+      "title": "Сериал \"Сталин\": кто в нем снимался и почему его критикуют - Amic.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Amic.ru.",
       "emoji": "🎬",
-      "sourceName": "Stuki-druki.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iTTM3bk1oNzJUdUFiMHhyTDF4eXNGNXpxdXV5Z2lTZEx3ZkZ4NzNTMm40eVpJVDBoTjFKal9pdDQ2SGZfTjFpVlNvNEJkemZxUERiVG5MWE10TU0?oc=5",
+      "sourceName": "Amic.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb1VkQ2dCY09fRGx5eEhTQThEMlBEZ25qUHo5M01Ya0ZxYUFEYWJwUDJOX0ZuVnBjMWxVSzZwd0dMUXdqS2JxY3pKNjF5WUJwX0o2ZXYyQnEyNTlDQ0hYV21xdkZ3ejB0eVZYNnFqdVM3MF9WZnVhaHJiNXZnb3RZVTNTNk1IR1lOQTNXVWV4RnRZVTR3bDJPRGdHRTloWUNkTmF5aVNMcjd0X054ck1lTjNOONIBS0FVX3lxTE5COWlwZDQwZzV2SUZCaEFXOFhuTERxSUpUYkFRbHZjcFVfcVhHYk9PZlBVQkFodkYwZkZPTkVvTGxSMjFEOTYyb3h1MA?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-03T17:49:09Z",
-      "likes": 37
+      "publishedAt": "2026-12-03T23:15:00Z",
+      "likes": 84
+    },
+    {
+      "id": "p_cinema_news_1016617781",
+      "title": "На телеканале CTC Love состоится премьера сериала «Плакса» - Content-Review.com",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Content-Review.com.",
+      "emoji": "🎬",
+      "sourceName": "Content-Review.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05UU1qb2VmNTBoZF9kdU40RDBjdjl4OF8zNlhQQmVYSG8wYm1ZYmI3Q0owY2pMcXR1QU54SmI5VU5HZGJUQkpOSkVrOWJkTGc1Xy1yckpUTWRzaHI0ckFZ0gFfQVVfeXFMTTlRTWpvZWY1MGhkX2R1TjREMGN2OXg4XzM2WFBCZVhIbzBibVliYjdDSjBjakxxdHVBTnhKYjlVTkdkYlRCSk5KRWs5YmRMZzVfLXJySlRNZHNocjRyQVk?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-03T22:46:02Z",
+      "likes": 65
+    },
+    {
+      "id": "p_cinema_news_3610689250",
+      "title": "Чем закончился 1-й сезон сериала «Гордость»: сквозь тернии к настоящей любви - Кино Mail",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино Mail.",
+      "emoji": "🎬",
+      "sourceName": "Кино Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN0gzbk5fVEZEbFRtalotOHcxbnpsOTRsSmVKelJOaGhOVkFRVGpua09pNUR0UzN6SlV5U3F1Q3lRb1pwRGZZSW1jNVJkOXR0eENVaDNDM3hMajlZdVV2dDRtSzRraUVHRmRZYTBrSDQwemNZeWhZRnV2MGotVm1hYQ?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-03T22:16:10Z",
+      "likes": 67
+    },
+    {
+      "id": "p_cinema_news_58106977",
+      "title": "Статьи - Премьеры онлайн-кинотеатров в декабре 2026 года. Что смотреть дома - РЕВИЗОР.РУ",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: РЕВИЗОР.РУ.",
+      "emoji": "🎬",
+      "sourceName": "РЕВИЗОР.РУ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNVlBekxQb3k2NlNGRGlqRGc0ZkJoOERZTHVCVW1zRkdNNG9YTHJTSGtFODhxOUtJei1PWmctb2lSMVNlV2lJSzZfdER2TkVnNFlwSE9yOTg4RTlJUERqakpqMkxoT0hXZS00YV8wY0lCamZaQ1dzTk5JblpEWlM5Mmhn?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-03T20:57:34Z",
+      "likes": 83
     },
     {
       "id": "p_cinema_news_2726360347",
@@ -23,41 +56,8 @@
       "sourceName": "Кино-Театр.Ру",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vS1V2Z0l2dENlZlBuQjRsNndQV2RMVkVwMW5MLUdVckRFZ3ZuS3RsZ3dHdGdlODRodGZFVW5ra2Ixd1EzMFZBRlU0czVnWW9JWmpIdGVoRVNLaFk?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-03T17:16:22Z",
+      "publishedAt": "2026-12-03T20:33:55Z",
       "likes": 51
-    },
-    {
-      "id": "p_cinema_news_926475223",
-      "title": "Сериал «Гарри Поттер» HBO: график серий и актёры - Esports.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Esports.ru.",
-      "emoji": "🎬",
-      "sourceName": "Esports.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Hb211QnFabXhVRVBEZGROXy1SQmY5elVNdnVzU2NnTE1BWDV3Z3J4bVQ5RVM3dldvN2pDQkNzMFJQZV9PN0FkYlplVGhuTFFKcWk2OWdlMThjbGY3UGZ2UWtiekNHZmxoVTJMcGxLdFNvMjZzRUFj?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-03T17:02:53Z",
-      "likes": 41
-    },
-    {
-      "id": "p_cinema_news_1161570646",
-      "title": "Каменская без Каменской - Кино-Театр.Ру",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
-      "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ONFlwTnZXVGoxS19HMW5DZklLREc4WDdIb1FqUEtrV1dVb0U3T1otS2dTVzNSSkZWN21LeWMtRlZSLU1aeVVoanUzNmVsaXBabFlSUFpEWQ?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-03T16:25:29Z",
-      "likes": 65
-    },
-    {
-      "id": "p_cinema_news_1725850066",
-      "title": "Расходы на съемки сериала в Печенгском округе частично компенсируют - Телекомпания ТВ-21",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Телекомпания ТВ-21.",
-      "emoji": "🎬",
-      "sourceName": "Телекомпания ТВ-21",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ05UdWNwLU5iRG1XWVZzVmttWk0xZmNNYTdlMlFMaVNPVFZ1SkxiWXc2THVJU3ZtUUdsalFoSG5HaVVYZXlDR2tCR19ZblRNbFhLblY5OU5CRXpnRVdPejRINGcwYUdFVVNnNkR6M2VnWXQtdG5JdWUyR1JpcnFZTlFhR1ZfLWZpRUpSYkwyMTJKWHRxb1hvYm5tMUJpajVoY0ozMUQzeXc5dw?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-03T15:50:00Z",
-      "likes": 37
     }
   ]
 }

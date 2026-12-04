@@ -1,9 +1,53 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-03T20:33:08.611303Z",
+  "updatedAt": "2026-12-04T01:04:12.139498Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_tech_news_2339177939",
+      "title": "Google выпустила MedGemma 2 для работы с клиническими инструментами и периферийными устройствами - Unite.AI",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Unite.AI.",
+      "emoji": "💻",
+      "sourceName": "Unite.AI",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ19aSExFbjc4dlNJbmNXTzU0QlpYR1VpT242VUR6UTlEcDZ2VGctdkszN3Faa0xkNHlrbjRiZ2gza2hjRktjaEZsZlR2M0dHdm9QVXJseXZTUVBTZ09yV1MtWnpxZkd6dWJfTTNxUmVpdDZEQ1UwblVVR2FueWVwejVvTWpGczkzNWVUZU5sUEdRazZJ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-03T19:07:03Z",
+      "likes": 86
+    },
+    {
+      "id": "p_tech_news_1451803980",
+      "title": "\"Старые протоколы уже не надежны\". Гиганты IT-индустрии призвали обновить системы шифрования на фон…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: NUR.KZ.",
+      "emoji": "💻",
+      "sourceName": "NUR.KZ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZmdOeDQ0eVBOcjY1Y3NyMTZ4LUdxVnFIOUduS3k5MnE2R0hKUGZ2bV9odnRqcHhnUnJrNHBvU0tYQjdOeEpWQTg0WE9BUmlRVXFId0Vjd2ItcjhZV1lPb2NBWXptRXJPeUkzTW9zU1lzUm9HV2l1Q3ZhSDJCSEZZVUpJbWtsWC0zZFRuYzlSa3RDTXRieHB6dWQyQzFNQjNZVXg5bWhiWVVPbUZ5azExZFB3V0ktQUxpYkpqSmxtLTZyclBEdkZmZ3RfbFpQZ18zcy10M2J0WHNETTU2cVpYSm4tajJlWUF3TzVHeVRtTm5TVGFzM0E?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-03T19:04:08Z",
+      "likes": 66
+    },
+    {
+      "id": "p_tech_news_2525293423",
+      "title": "В провинции Тайнинь развивается комплексная экосистема беспилотных летательных аппаратов (БПЛА) и н…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
+      "emoji": "💻",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRnJEOFN3b3cyNkJnejNTTkZCX1pKVF9ibnJJLXUzaWlDMG5fb0tsSWlwYWQ1WkJlTEhmWS13d3pIdlNPWnp6dTNvRmdSTFdYdnFxdFhnWkZIYUI1OGtOV0xYeXVGa1BCNGxCbjl1Nnd6RFJGSjBETUJnQnIzOGZsNng3bGJCUWdBRC1iODJpMW5STEIzckNFTDhmd3Y4azJYZ2tReA?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-03T17:21:15Z",
+      "likes": 59
+    },
+    {
+      "id": "p_tech_news_2721954266",
+      "title": "Утечка информации об iPhone 18e раскрывает конец эры вырезов и переход к интерактивному острову. -…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: آي-فون إسلام.",
+      "emoji": "💻",
+      "sourceName": "آي-فون إسلام",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYjl5OVVqTVBpNFpoSzhZYmtQYUthYkVaZUxyc1dXblFkeFRpSC1nVFNSNmkzcVhmMjJYbXpmbm9yYno1MWplNmxQU1RibWwyQ3g1RW1uTG9WemQyM2NiRzJIRDJJVC1Yb3Z6SmZoZHA2WEg5QWJNeUU3VURNWExkVWpJNnYxS25jbTdYSkR3?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-03T16:58:33Z",
+      "likes": 4
+    },
     {
       "id": "p_tech_news_3753319942",
       "title": "Kardome представила Loom — инструмент для создания голосового ИИ на устройствах для производителей…",
@@ -14,50 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-03T16:54:36Z",
       "likes": 84
-    },
-    {
-      "id": "p_tech_news_4001316191",
-      "title": "«Сбер» анонсировал премьеру гаджета, похожего на умные часы - Overclockers.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Overclockers.ru.",
-      "emoji": "💻",
-      "sourceName": "Overclockers.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQemxpWk1GSGZuQXFCdy0wOElnWGhwZWVZRy1HR1pjclFaVk9ja284cmxIUzdpZ3NobllWM3NKOF9LOHUxa2VJVEZ5cm9TX0dMZkF4anRfYUc4RE9UTFRiczQzRmVVVlQ4UDRkQ2EtcnJTbDQ3SXBtZmFjdXpPS2x3bXlyYWtfd0Y2WFJXWjVnc0l3MlNGYjVuajc5d1c1U2tacnVZR184VmJpNm9wN2UyN2l5VlBxbXROWHfSAbgBQVVfeXFMUHVoWjJKRHJEdC01NVUxOFBUelJkdVBTNC01RVhBQVJUUXN6ZjNiRGRDSGh3VF9EZ3huYXozVU5nZUZPeW9PVWNGU20taWtHMW9oVFdWSk1jXzZvOFNFV1lzTloyMmZ0MU83N01ZVjZHR2hQd0VibVprR3hiQWplSTFBMjA4d1BOV05fcUUxRmFHaUU4Wi1iMHFTREU0WUQ5TGZVSzF2ZXU4TVJGaGtoX3pUN2dhR3lMeg?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-03T14:20:00Z",
-      "likes": 86
-    },
-    {
-      "id": "p_tech_news_4156356435",
-      "title": "Сбер представил ИИ-технологию для оценки рисков заболеваний по дыханию - РИА «ТОП68",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: РИА «ТОП68.",
-      "emoji": "💻",
-      "sourceName": "РИА «ТОП68",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPenB6SWNfcnpMTm9iQXRvM2xzdXl3MWhWUU5aN3pHMjlxdVE0ampSS1BDbjRqaThQeHdjTnhDdFFuM2plNnIxXy1DWGZmczRxSjgtNWdRVmwtQkdjaDFzOXluSDN4dEVYN3Y1UUxYSEtCekJaeTNXcktnaXlialFNQ1NNQ19nRFFnS25HNlJVa1hiZ1UybWR6UTFoYUN4a3JMZmNISTVlUmlHUXQxM0FYOE9oMFpVNnNCTVpNakhn?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-03T13:40:00Z",
-      "likes": 4
-    },
-    {
-      "id": "p_tech_news_1662688611",
-      "title": "Сначала Galaxy S27, затем Galaxy S24, S25 и S26: Samsung готовит новые функции, которые доберутся и…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
-      "emoji": "💻",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPS3cxdVpXRmNjcjdldl9CWlMxNnFFcmRGVjg5R2dpc3pkQ21COEFxZmw2cllvZDMycTdueVcwWnNsbHdSVVJyejFpSGsxTk5ZVWV4YjVmWFU5U0V6VlA3OWpkTllQNG96TExkZzNncTRKX2lNRzdCX21BTU5uY2hXaUo1RUtXVVdxNzhwUk5xUU1aODZWRTlKMlUtR0NLamZNak9PSXlDOTQzbDdOekZQa3FYOGk4LWZfNDRfeXFHbG92eGxEd25iRG1oX2pYSmVocEJ4Qkk3S0JJTHd3V1VZb0l5S0xlN1ZITWg4WHVpdkZHUDlESXNnbdIB-AFBVV95cUxPS3cxdVpXRmNjcjdldl9CWlMxNnFFcmRGVjg5R2dpc3pkQ21COEFxZmw2cllvZDMycTdueVcwWnNsbHdSVVJyejFpSGsxTk5ZVWV4YjVmWFU5U0V6VlA3OWpkTllQNG96TExkZzNncTRKX2lNRzdCX21BTU5uY2hXaUo1RUtXVVdxNzhwUk5xUU1aODZWRTlKMlUtR0NLamZNak9PSXlDOTQzbDdOekZQa3FYOGk4LWZfNDRfeXFHbG92eGxEd25iRG1oX2pYSmVocEJ4Qkk3S0JJTHd3V1VZb0l5S0xlN1ZITWg4WHVpdkZHUDlESXNnbQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-03T12:43:33Z",
-      "likes": 53
-    },
-    {
-      "id": "p_tech_news_1348553654",
-      "title": "Nubia S3: представлен недорогой 5G-смартфон с защитой по военному стандарту и ИИ-функциями - iXBT.c…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
-      "emoji": "💻",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUzJOcF9KQkgxTVBJWHRNSVdORHNOSWVOeEdjdXlhcEZyaHZQazlra1I5SU1MbXdfSzdIc25qMEdHYTBSYjFuRVpsU1VNTloxdmF1WTFnR1pkNnY1Z3JraXpUdkRSN2luWkdIdGVNT3hiblJ3dmpHLUZJTUtYbDJtbDhobjhrclV4emlTTzFCcUlpcGNvSVZrWGpsVnhEbmtzTXhfRjJ6ZXY4ZThFN1haR0FTUUJBcEdNaUp6V1U4NGZLcUc3WDJ5ZS16M3dPQ1HSAc8BQVVfeXFMT1MyTnBfSkJIMU1QSVh0TUlXTkRzTkllTnhHY3V5YXBGcmh2UGs5a2tSOUlNTG13X0s3SHNuajBHR2EwUmIxbkVabFNVTU5aMXZhdVkxZ0daZDZ2NWdya2l6VHZEUjdpblpHSHRlTU94Ym5Sd3ZqRy1GSU1LWGwybWw4aG44a3JVeHppU08xQnFJaXBjb0lWa1hqbFZ4RG5rc014X0YyemV2OGU4RTdYWkdBU1FCQXBHTWlKeldVODRmS3FHN1gyeWUtejN3T0NR?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-03T12:34:14Z",
-      "likes": 7
     }
   ]
 }

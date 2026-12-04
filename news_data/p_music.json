@@ -1,6 +1,6 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-03T20:33:08.611303Z",
+  "updatedAt": "2026-12-04T01:04:12.139498Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -38,6 +38,17 @@
       "likes": 46
     },
     {
+      "id": "p_music_news_2889657091",
+      "title": "Fcukers расширят альбом «Ö» делюкс-изданием с Beck и Baauer - DJ.RU",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: DJ.RU.",
+      "emoji": "🎵",
+      "sourceName": "DJ.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMXQzNU1DRWV1VkZYR3lYOHB0aDM0cmpXYUpVdmxNbno4eWxqc2Q0V3NDN1RGUlJGQi1GNFk4YWZySlRUNE9USURjNUd4d0h4YnBvaXlDMTF5a09DUHZDNkdNRVZSM2RGYzdreFR2WDV2R2xvanpsRFFxYVJZbFVGcGR2RmRCeVQ4UmVnY2VB?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-03T14:31:02Z",
+      "likes": 72
+    },
+    {
       "id": "p_music_news_203326064",
       "title": "«Группа Ё» забралась «Выше верхнего» в новом альбоме — НАШЕ Радио - НАШЕ Радио",
       "summary": "Плейлисты, концерты и разговоры о звуке. Источник: НАШЕ Радио.",
@@ -47,17 +58,6 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-03T11:43:44Z",
       "likes": 35
-    },
-    {
-      "id": "p_music_news_1238513115",
-      "title": "Bad Bunny в пятый раз стал самым популярным артистом Spotify, его альбом — лучшим за год - ЕвроСМИ",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: ЕвроСМИ.",
-      "emoji": "🎵",
-      "sourceName": "ЕвроСМИ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR19FNWlqTGdKN0hDamNoWExhWWxpeTgyd2owQ1BURmh6ZVNKZlZ5c2g5azdDU0dqN0FJSjZ5Znp0TkZqOU5xU2x4NVYtcWRyVE9DM0o0blBWbElCRDVrUG1GN1N0OHFOVjJybWc2TTFiR0M4SHFlNVlfcUdkUUNhZmQ1T3NYTWpHaEZpV3l5anJYbXVIa1FybkNuT29tbGpyRWVwRkF3SHA4RGlSVXRHYWVKbXNiaGxJQWVabQ?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-03T10:00:00Z",
-      "likes": 80
     }
   ]
 }

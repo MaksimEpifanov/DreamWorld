@@ -1,30 +1,52 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-03T20:33:08.611303Z",
+  "updatedAt": "2026-12-04T01:04:12.139498Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_finance_news_1950799356",
-      "title": "В Дьенбьен привлечено более 19 722 миллиардов донгов инвестиций в развитие. - Vietnam.vn",
+      "id": "p_finance_news_3423176834",
+      "title": "Финансовый эксперт рассказал, как сократить затраты и навести порядок в личных финансах - Карелия.Н…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Карелия.Ньюс.",
+      "emoji": "💰",
+      "sourceName": "Карелия.Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeDVEZklpT0FvNmpERUpaMENBazVPWnVCcl84TWJFWk15b1BxRlpuOGtqVHpCeXpTSXp0UWlMOWR3ZmxCamNseWJZTGxCbXlVTExtenhuWUhsamh0azZ0TF9qd2wzb3VhWWZtRTJOWU1reVVHNjhseEhObWl1UUowY2NCTnhvMnhlMUpoWEdYMXExVjB3SEFvQlVNNmJZa1BXZ1BrWVI1SlFRb1UyTmptbFNxTGhpWU9McnNLY0ltMVNiY01V?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-03T18:33:45Z",
+      "likes": 52
+    },
+    {
+      "id": "p_finance_news_3793859989",
+      "title": "Пенсионерам на заметку: когда проверка банковских вкладов поможет избежать потерь до декабря 2026 г…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Свободный взгляд.",
+      "emoji": "💰",
+      "sourceName": "Свободный взгляд",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUlZsaGM1dkQwd3g0VzhIM1JsX2NBOFNyY3hrcEdPZXRRb0FkcE5HOVkwdjF4SXN3X0gteEtoVFU3RjV5UW5jQ0JqSzJySktuWm5HcEpBd08wVGpFQkpLaVpTMWdVMm9taGZsQlZXdWNCOTdmMkJFZjJxRWltaEpZckxYMEw1ak5iQWtNSW5LRnlxbFU5a2hxcXhzOU1BbjZoQTNwVmgtWjFkV2pSaXJBSTVZa2NaVnAwdFgtLWc4M0ZXUmpMVjliOGt1bTNVU01CbTg2Mg?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-03T18:12:06Z",
+      "likes": 13
+    },
+    {
+      "id": "p_finance_news_1063932832",
+      "title": "Комитет по городскому планированию Народного совета города совместно с Министерством финансов рассм…",
       "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
       "emoji": "💰",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT0VsQ192RnlLcXJ0OEIySHRBNnFjZDB6bmt6QTZMNmdKWDZkQjhfRUxEN1BNYmpiOVhaaVkzblZyUG9GalNiU1BIeWNKRDBkVnpsUE9KZk1FTTY0RW11RUNKSlJqbm0tSzVISzJiLXNTZzlCbll3ckcwX0ZOWHJpTC00VTRRZ3FXNnRpQw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNEtORE42azdGZ2Z2eUNqdUZoWXRsUWVQQW1LZHA5Y2VlNDVnTG5iVEpCbGpSOFVxbHR0S3YwdlVEY2R1Rl82dnM3UXJHY0lJRXU4OEpobTJ4Y01sZURJbEUya3dBOURzQTE3Mmh1N205cHFHd193RklFZFdsbTRqQ2J4amZuUGp4QTlWdU1QMXlyY1l0Z0NVTTBDOTFISHp6bDAwckFuVnlsTF8wM1Y1RTExdkVUOXQyYW56ejdsVnJKd0pmbEFPQw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T17:53:22Z",
-      "likes": 12
+      "publishedAt": "2026-12-03T17:58:43Z",
+      "likes": 8
     },
     {
-      "id": "p_finance_news_3123426768",
-      "title": "\"Народную стройку\" будут финансировать за счет бюджета и частных инвестиций в РК - Inbusiness.kz",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Inbusiness.kz.",
+      "id": "p_finance_news_1449790087",
+      "title": "Финансы | Жизнь - Men Today",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Men Today.",
       "emoji": "💰",
-      "sourceName": "Inbusiness.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmtVM1pBaXBSeGVSVUEtSVZEQXBBT3JqaFB3ckgxYWtqaHpRTUE5SXk0NFNRMzVFVmk4SjFYRURPeFliNmJFMnJTRFBwU1Z6VURvaXJWbDg0MjZsYno5RXAyVjE1bHE1dDlMX2QyRTNVcGRiTzdXZG1BS0hkSE50YkZfc1hHc0s0Z0YtRmh5Rkd0eUg5X0RyWndCbTRaeTJjZ1M5Nm5ubXF6ZWZMSVFVYzR3?oc=5",
+      "sourceName": "Men Today",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSUVldFcwRWJaeEdrWmo1dUItbXY4YlBGdHFVYWhnZ2o2OXBnX19EVWRVdEpzNlVUUlg2Z0w2bjlfLVFNMDlZNVhtbFFyS2FZa3U1Rkg4RFJwMnEwYkR5V05XVWhvZnpzcHV5RXBGeVdGSHlzenU4eEhVZ21LcnF6ekRFQWVuNHROakxtVUtKU1VUUWduYVVyWi1VS0xwNGx1dkgwYQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T16:48:02Z",
-      "likes": 91
+      "publishedAt": "2026-12-03T17:18:45Z",
+      "likes": 45
     },
     {
       "id": "p_finance_news_2752579258",
@@ -34,30 +56,8 @@
       "sourceName": "InvestFuture",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbmgtbGU1ckNJaHZuc2NwZGlCQmlHVGh2UTB4VDlqdnk1OTlRX0xvOFRrZjd3THp1V1NqSTVUUFp3RXRDOWF3ZHNLX0hXdjgtS2R1ekx6RFZfWW1yUDczQ05IX3ZCRDVwX2twT2lqaDFuMmJucWlqSVBDNXZLZUhBT2diWjM5VkhNSW8zWU9Ydkp6eEZHc1ZuS0R1Si1nUEZwRkV5R3hFRF9VbmJNQUhyWDdFeHFBSEx6YllaTTQ0T09PUkxFMF9XeEdLckxkWGRDT0E?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-03T15:40:28Z",
+      "publishedAt": "2026-12-03T16:24:35Z",
       "likes": 79
-    },
-    {
-      "id": "p_finance_news_4275041336",
-      "title": "Дефицит бюджета Югры в 2027 году составит 20,1 млрд рублей — почти втрое меньше, чем в 2026 году -…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: InvestFuture.",
-      "emoji": "💰",
-      "sourceName": "InvestFuture",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWFZGRU5yRUFsdXBqUkF0YUlRTjU2RlBEQXQ5ZThiYUNmN1RRVDd2UkVhYzRhTGNXdzV1cTZuc0VGRGxIRnJrVUtxSVBTWlRUb1N3SEJXYV8wM1MwSVdkWEUyenZSbHVCVUpYaWlSUjZWV1dza1JpMDhNUXRHcmhKX1JBYW1FSWlYY3I0NlpUanFJYndzeVltblBPTEttWHRyTkRSWkFJV0lPbWFKemJZQ3N4ckNXbEVpSjdZeEZ0UGhMWjRiUVVpRE9XM0syQ1ljeVFNWGRTb1l1elJyN2Jrck5n?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-03T15:08:11Z",
-      "likes": 48
-    },
-    {
-      "id": "p_finance_news_843782933",
-      "title": "Завершил работу Инвестиционный форум ВТБ «РОССИЯ ЗОВЕТ!»: ИИ-изация экономики, новый инвестцикл и д…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: 73online.ru.",
-      "emoji": "💰",
-      "sourceName": "73online.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQkJNQUdySFo2cnhyNzFUNzk1cmgyM0w3TDFTNXROSnFtd2VkcGJTNTlCZUhFdGExRm9pT1ZZNVM5UDdCdUZGckRQZ0tEVUZUbmhRZHhkeldhdXliaU1fVnc4eFhrSkR4cnlyX05iYnRRb2hNMHhZdmpWU0ZvajVLVjJQZmc2X1B6YVpzY29FOGM2a3NKUDYtUTJwcHlxc3VUMDF3ZFlEbHJYcHFnbWlfV0tGRUk5UFFKano1OUdHeUxrcFRsWnQ2cDU5cC1FOHFPd2ZxTnhVTUFOZkc2dDhDLU5oa9IB5gFBVV95cUxPRkdBTjRXNDJycFZQSXFlZktPbTBXQzlKZm9yYWVYSnZqYm1QSGRlOXBSMGlhdE5jRk45c082cnFNU19OWkt1cHpvek1QTUpiRUo3V1VSbjZqWnhhVENwaHFIXzJxU19jNmthYVF6anR4M0tuM3I2dGVITk93UUtLTkd5RWpnR0c1MFkxakYtZDk1NG9uTDRLcGVxejNZSXRjSm82TmJ6S1B3V2Z2dVc2cVVYVTdxWmVjQjFXWlNfdUU1R3VORURjcGZ2Vlp5RGdrdWloNkpRaDNTRF82T1dpYkdlbEhmQQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-03T14:34:00Z",
-      "likes": 41
     }
   ]
 }

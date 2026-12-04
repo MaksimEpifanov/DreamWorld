@@ -1,9 +1,31 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-03T20:33:08.611303Z",
+  "updatedAt": "2026-12-04T01:04:12.139498Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_psychology_news_978447251",
+      "title": "«Новый берег»: обзор конференции - Психологическая газета",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Психологическая газета.",
+      "emoji": "🧠",
+      "sourceName": "Психологическая газета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5FTGlsbGlhT0RHSFJDYW1CQlE0X0Z4M2NmejFyMzh3bndPVjlZaDM0czVCd05XWlRoQTMtaVRmWQ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-03T21:02:45Z",
+      "likes": 17
+    },
+    {
+      "id": "p_psychology_news_235720795",
+      "title": "Психологи рассказали, какие эмоции обычно испытывают отцы при рождении ребенка - ВФокусе Mail",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: ВФокусе Mail.",
+      "emoji": "🧠",
+      "sourceName": "ВФокусе Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdDBKZkJfTWxsejFILWxQMUNwcDZHdmQ3VEowRGxUSk9jRzR5bl9DXzA1QU04aVAxTjlEaDliRzNMUWlKbHlhREpuNWlzLU9jNGJ2dzFTYldrcGpIT3gwb2gyRWNONnRjU1FDblpfODk2eWpDSWhrVGNYUkhYcmlGNXBKakl5SU9RX2FKNTU3TkQxaEVwZjJ4TlBDODlpNVB4YzFUT2FuNm8tY2dZUkhOaUNlRmRCY3JVSDNGVG1jZmZtNktTa2FSZA?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-03T20:26:36Z",
+      "likes": 17
+    },
     {
       "id": "p_psychology_news_1834302171",
       "title": "Классический сюжет, современные эмоции: почему академическая живопись не теряет актуальности - Офиц…",
@@ -12,19 +34,8 @@
       "sourceName": "Официальный сайт ВДНХ",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9Kb2NXT0dvS2xpUFpnVkhvdFFXaEhNOE9NVkJrNWRZY1ZoaUZHZFNsN25sQnF2al8zdlR3SXNvdw?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-03T16:49:53Z",
+      "publishedAt": "2026-12-03T16:49:54Z",
       "likes": 5
-    },
-    {
-      "id": "p_psychology_news_3603900278",
-      "title": "Как правильно снять стресс у собак - советы экспертов - Cursorinfo",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Cursorinfo.",
-      "emoji": "🧠",
-      "sourceName": "Cursorinfo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVUJDNThFRWpSSThIZUs1MWNQMHROYXBUZ2VjanNqUGk4Nk5BQlNRM08tU19xaXludTI5THpLUXVCYUgwdHpyXy1kYmF4cVlINGRicUpWTHhpVmp0NWZPcjV0a1lfamw5OEpzaEdiNXN6TFZSVlJ0dUlZTXEwaTRsRFp6Rjd4dy12bzFCYTE1Q1JCMVHSAZMBQVVfeXFMUFVCQzU4RUVqUkk4SGVLNTFjUDB0TmFwVGdlY2pzalBpODZOQUJTUTNPLVNfcWl5bnUyOUx6S1F1QmFIMHR6cl8tZGJheHFZSDRkYnFKVkx4aVZqdDVmT3I1dGtZX2psOThKc2hHYjVzekxWUlZSdHVJWU1xMGk0bERaekY3eHctdm8xQmExNUNSQjFR?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-03T14:30:29Z",
-      "likes": 30
     },
     {
       "id": "p_psychology_news_2473106129",
@@ -38,26 +49,15 @@
       "likes": 4
     },
     {
-      "id": "p_psychology_news_1971848669",
+      "id": "p_psychology_news_3679002034",
       "title": "Психолог высказалась о «золотом возрасте» сексуальности - Lenta News",
       "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Lenta News.",
       "emoji": "🧠",
       "sourceName": "Lenta News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYVpiRzlGeWMwNEpqSkFfVDQyTldqcUlmNzRQWXJGbTl0U0ZiMzkyVmV1R2NueVFTQXZEUHkzM1JQVkViX1BZdXVHS0JmYnp5aVU0WlJ0XzFvQWQ4UWRfUTNaM2V1R1M0NUlNeEVoZkxscDZYUUEwZDFDUVN0X05fWVZCWUctMkNOTlZPZ0dXWHnSAZYBQVVfeXFMUFlYeExBSWlhRTJ0TUV4cE5lRjBUcTIwakVZb25BN2g2S0lDa2VsYUhPcWs0MWMxNUJvYVl0TUd4STlsb1hibkxIUjc4X21JWndldVlhM014SmE2SnhsTzZLUzg0MGFqdmZvamxsVFVOQlZLY2E1ZGdDT0s3WUJ2VTFaUTJ3MExqNmt6emEwNXFJazVrVVJB?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWVh4TEFJaWFFMnRNRXhwTmVGMFRxMjBqRVlvbkE3aDZLSUNrZWxhSE9xazQxYzE1Qm9hWXRNR3hJOWxvWGJuTEhSNzhfbUlad2V1WWEzTXhKYTZKeGxPNktTODQwYWp2Zm9qbGxUVU5CVktjYTVkZ0NPSzdZQnZVMVpRMncwTGo2a3p6YTA1cUlrNWtVUkHSAZYBQVVfeXFMUFlYeExBSWlhRTJ0TUV4cE5lRjBUcTIwakVZb25BN2g2S0lDa2VsYUhPcWs0MWMxNUJvYVl0TUd4STlsb1hibkxIUjc4X21JWndldVlhM014SmE2SnhsTzZLUzg0MGFqdmZvamxsVFVOQlZLY2E1ZGdDT0s3WUJ2VTFaUTJ3MExqNmt6emEwNXFJazVrVVJB?oc=5",
       "tag": "Книги",
       "publishedAt": "2026-12-03T04:03:42Z",
-      "likes": 81
-    },
-    {
-      "id": "p_psychology_news_3270232317",
-      "title": "18 — 20 декабря. Казань, online - Психологическая газета",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Психологическая газета.",
-      "emoji": "🧠",
-      "sourceName": "Психологическая газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5QWnZaVHR3QUY2ZmpOa0NHa2MzLW5FYzZlVjAtVlRxbERSSHhJYk1PLW9kU0RQUXNHTExYOVQ3U3F5X21ES3Zv?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-02T22:15:34Z",
-      "likes": 58
+      "likes": 14
     }
   ]
 }

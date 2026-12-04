@@ -1,9 +1,20 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-03T20:33:08.611303Z",
+  "updatedAt": "2026-12-04T01:04:12.139498Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_446737253",
+      "title": "Чем укрыть хвойные на зиму, чтобы они не пожелтели весной: совет садовода - Главред",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Главред.",
+      "emoji": "🌱",
+      "sourceName": "Главред",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGRXb3U3Y1JpX3BsN2lLOXFvVE82MnpmSU1GVV9aMnI5Z3BTNFd4bFM4ZmJPLV9XMl91WXFsVzVwVEpVTVBPelRUc1l0UnA0Zm9OMVFBVEYxMVdoQ3l2d09IZ2w5b1VLcXpFYWhHVkVXdGdWV1VmUjJBeGtaVTlfVTN0VU5vVGJGbmVVYWczNEtoLUhvSjdVbWpnaTJrOXlOUHU1cmh0dmZDaHBQQU4zUm9XYnRxZHRtSGRr?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T21:59:00Z",
+      "likes": 59
+    },
     {
       "id": "p_gardening_news_135834561",
       "title": "Рассада — в прошлом: эти 5 растений отлично приживаются в грунте — забудьте про тесные подоконники…",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-03T12:30:00Z",
       "likes": 10
-    },
-    {
-      "id": "p_gardening_news_838114493",
-      "title": "Топ-5 лучших ремонтантных сортов ежевики: двойной урожай на вашем участке - Погода Mail",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Погода Mail.",
-      "emoji": "🌱",
-      "sourceName": "Погода Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxTVB5MWRwT0IzbDdiMGhQRFhUbGN2ZkNkWHhHSzY0cWlPRW1CU2ZCdERyQkVfYnVIZjRieXR2M3BYSEdxWk5hMWtqckpkdw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T08:10:45Z",
-      "likes": 23
     }
   ]
 }

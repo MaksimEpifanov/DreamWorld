@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-03T20:33:08.611303Z",
+  "updatedAt": "2026-12-04T01:04:12.139498Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_2376742427",
-      "title": "Макдэвид назвал элемент игры Овечкина, который ценит больше всего - Советский спорт",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Советский спорт.",
-      "emoji": "⚽",
-      "sourceName": "Советский спорт",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRy1SSktvQ1l1STg2cERHT09pVGpRaHV2STlURjB4djRhWXdXdEVnZ04yM2pvQTRDRmFFaTlMendVMjlvTHF5NWtUQk9DMU5VQ1lOZk1fREhmVzdvUW9MM2U3NGRqazBhQ283OUpaQlRtU3kteHlzWnJNM2dxdnRnMkNSVTFTcFBZclZ0Z2JlbTg1MjNudjMzZnBnWjFMWDFzMUdyYQ?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-03T20:17:58Z",
-      "likes": 82
-    },
-    {
-      "id": "p_sports_news_2406857349",
-      "title": "Александр Мальцев: хочу, чтобы Овечкин провёл последний сезон в «Динамо» - www.championat.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: www.championat.ru.",
-      "emoji": "⚽",
-      "sourceName": "www.championat.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWU54b0pWaF85YTVyRWhCWFR2dk90T0dKYzNLU1dMNGtTLUo1VXJ0eEFOYUZ4ejNTQnFqNEN4VTVtbGtUc1dwVVFpVmQ4bTM0ZTA5OWp0Y1VlaHlXa2FfT3ZHOGZiWXpCekprM3g1MkpaZ1VxZmpDWF9OcjMyTl9hcFk0emJMVUMwVVRzcVQza1lXY004WHJtX3ZpbEVFWFZoS2dDSmZmYlN1ZE9MTWpUUm45eFRPSWJZRTBPMHpXcw?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-03T20:17:07Z",
-      "likes": 5
-    },
-    {
-      "id": "p_sports_news_3539434388",
-      "title": "В Канаде восхитились поступком Овечкина - Sports.kz",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sports.kz.",
-      "emoji": "⚽",
-      "sourceName": "Sports.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sNVRTOGc2cDNZV0VtMEFhT0phbTN5MFBDbGtaejVjYkNuc3RCMWtHNnlfcy0xUFotN0xaS29qWkdoRjVHeVVQOUNJTGxfaTB3YU9lOTRxQVRPbFVhejB6d0tlVWhMVnFoU3NSdlUtVi11SnhK?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-03T20:06:31Z",
-      "likes": 51
-    },
-    {
-      "id": "p_sports_news_3591060715",
-      "title": "«Для ребят моего поколения он был кумиром». Подколзин — об Овечкине - https://www.championat.ru/",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
-      "emoji": "⚽",
-      "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS09JVDlWM2x3S2tQZVR5OFNHMUZ6ZTBBLUxMb2xrQXhhY0drdXJaNXRPZGVOd2N5S1RCQTFoT2xSLUlzYm5LeGlGZjRxS0taeWZKNDBaMDVFd1BYZ2NvUEgxaEpYSFN6RDRWOVRyZmEyVTFtSTE2YkM4SXBPOWd2Vzh5SF9SUVBpcm94aVVEejhRMmtrenJBQjVvY3UtSjZpYXFzM1BjR3RiZkNnSmljbnlBSFRIVFlO?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-03T20:00:05Z",
-      "likes": 15
-    },
-    {
-      "id": "p_sports_news_1015979127",
-      "title": "«Торонто» — «Флорида»: во сколько начало матча НХЛ, где смотреть трансляцию - sport-express.net",
+      "id": "p_sports_news_1124002353",
+      "title": "«Лос-Анджелес» — «Миннесота»: во сколько начало матча НХЛ, где смотреть трансляцию - sport-express.…",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
       "emoji": "⚽",
       "sourceName": "sport-express.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPejdFTXg3UmpQU3pIWklqSkswbXVzVWJqWkJRb1ljcm1iMDh3OG5xam5MTjRpMDRVb0ZBQmJVMzhwX2dTUTdWaUtFMXV5NFg3MVlvZ1R0S1ZuaWpJX2YwVHUzR1cwUmF5VXY5dmZ0STZDaFZiZ0RlVHBCaGkwOHV6bVNhZHdNYlZOT3BVV2RFQm53eU9YbjJyOGltSUhkMjkwNTduZXE1dXpXSHBIZ3FKQ3BSdHNycjJ4cy04QWJGRHBlQW5ZSVpaaVRlRzNiakstWWVCaS1Cbw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVUVydlRuN2lTNlAxWEFWVU9PN1BONEtQdEJrMG95ckVVelJFRTR1YU45bzVEYXVRTDcxbzFxc3RMazBSNlFSZkVkUlhZaTRQaDZySVRxODd1T3BEbk5WTEc1REh5anEwWnlUT2ZkU0tacGhUTXphMW5SdFpKWUF1RTNTNEEwUHo0b1gxQkRYcnUyTVZ1Wjh2NDk4alJhNXRVTlVEX2YycDMwblNkY2Uwd3RURnpLTUNiUldYY0ZhQlRXNzZfc3hRWFpMX3RySmxSRkVOVDJjMmlaMkhTMGFiWG5n?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-03T20:00:00Z",
-      "likes": 17
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "likes": 87
+    },
+    {
+      "id": "p_sports_news_90433920",
+      "title": "«Бобровскому, вероятно, установят памятник во Флориде» — Ткачук - Матч ТВ",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
+      "emoji": "⚽",
+      "sourceName": "Матч ТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWW9fSWktZGtnN2sxUjlNazNOekRXZEFQNk9ISHBxcmtNY0l1WUdOUWRESzVBcGU4OG9lT2xfa2kxMkRPeWg3S3gwRUlQRlBvTHR4QXFJUG1WZ2dYOTQxWTNoRGlISHNmdGFxR3h3amxWcE9Xc2Z6LW96Z3BXRnRmVzFETEtXYk1ZckI0eUdNRWRhQ3BBNDZ1cFZYT2JMaGdSVWtlRnpYWV9TUUUy?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-03T23:37:09Z",
+      "likes": 75
+    },
+    {
+      "id": "p_sports_news_2671358874",
+      "title": "Эдмонтон – Вашингтон: смотреть онлайн трансляцию матча НХЛ в прямом эфире 4 декабря 2026 - Metarati…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Metaratings.",
+      "emoji": "⚽",
+      "sourceName": "Metaratings",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeFA3T3hLRXhPLTU4U2lWNzIxelRVZEdEV2ppSFo0TkdoUGFsSEJVMV9Wc0FVcTd4RUxHWVEydWE3cGd2OHQtVVdHc0QwdUxuaFFMN1pON0t0dU1WMXBqNWNBWmtyZEVVcmh3TjlXOFA0RDdENC1CRDJQYUp2NndBdXJhakRsdjVKazlrdDJ3MWhQMDBhSnZ6RW0zWGc4NUFfVm1ERTNVQTY0dm5DSEhjS2pMWUZvQnRSRDlyQjN3?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-03T23:00:00Z",
+      "likes": 23
+    },
+    {
+      "id": "p_sports_news_1613217922",
+      "title": "Коул Кауфилд назвал Никиту Кучерова игроком мечты для своей тройки в НХЛ - StavkiPrognozy.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
+      "emoji": "⚽",
+      "sourceName": "StavkiPrognozy.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDZrWEJlb3FTYVllS3ZJUVVMajhMZk9lSjdLbUVweVZzeTRZYXZNaUlhOFZ3Y0R3OFVQR19jcmkySVNxeU9nSlJJMlBJeEFKeF9iU2NLYi1ZUUlHVUxldjFYRE05MlBadkhQNndLZ2FMRnpiaXVWYjdrT2JlZW00TXZEb1UteEtjYks1V0tNU2VqcTd0MTktbHIxUVhOZ1c4SzhGek93VTZPMmlZcC0yOC1sUlA1ZXot?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-03T22:33:52Z",
+      "likes": 14
+    },
+    {
+      "id": "p_sports_news_85226970",
+      "title": "Макдэвид: «Бросок Овечкина — это что‑то особенное. С этим ничего нельзя сделать» - Матч ТВ",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
+      "emoji": "⚽",
+      "sourceName": "Матч ТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLVgzU0Y3Zll5RzFwWEdkUGU2TGNzNmZ0U0RTQnVVNlhxVU1TMW5tRzdIRkJMM0FtV0tleDVCVDBmS09FMGZsdWpqWWZNNFJ0UUxsRng4SVd4UkJjekxIc0U2cEJ3R1RjbGRadzRaRWRyV1NoLU14eW5aMnp6X2pqbmhJY2NLZ0xjR2Jqc0gwX1BnMW5VanpLSlpkc3d5NU5TWFgtbTBWSkxseGMzTHpEeTR0ZkVYWWIwSGFDU2hLbjNFQQ?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-03T22:14:42Z",
+      "likes": 71
     }
   ]
 }

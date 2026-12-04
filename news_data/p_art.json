@@ -1,9 +1,20 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-03T20:33:08.611303Z",
+  "updatedAt": "2026-12-04T01:04:12.139498Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_art_news_2339289074",
+      "title": "22 декабря в Пушкинском открывается выставка о гастрономических традициях «Искусство про еду» - Мос…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Москвич Mag.",
+      "emoji": "🎨",
+      "sourceName": "Москвич Mag",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV3NPNkNVcjdZM2YycFN3dHRiT0s4bVYyZS1BQmlxTFZhaTgxZm1OMDhrREpuR1NSQ3F2eVVFbUFqQUtQT3ZDVVhZTDg2VVdJcGdQbjhFSVZNdkhWX3J1NmNUU0JfUDJVZWh1X25TSnF6ZE1GdGptS1lNcGVtX3R0NlNaSUh4Uzc4T3NOS2ZWQ0MwOHhlNDk3c0dJanhYbV8wNEZDRU5TcmtiQ1hOdnAyUUlNbVNDQjVNUWMtdnkzamJYY2dHYkE?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-04T00:22:47Z",
+      "likes": 35
+    },
     {
       "id": "p_art_news_1962540338",
       "title": "В Одессе рассказали о картине, выставленной в Риме - Інтент",
@@ -38,26 +49,15 @@
       "likes": 56
     },
     {
-      "id": "p_art_news_1896752861",
-      "title": "В Астане открылась выставка «Тәуелсіздік келбеті», посвящённая 35-летию Независимости Казахстана -…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: GOV.KZ.",
+      "id": "p_art_news_3200851902",
+      "title": "Салон Bombasphères возвращается в Париж в эти выходные: 75 художников и живопись в прямом эфире - S…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Sortir à Paris.",
       "emoji": "🎨",
-      "sourceName": "GOV.KZ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fMGZSRjY0NDlwNUZKay1DMmNsRFhWMHR6TGhadEZ2M3ZLeHp0dHBPOTVrR1p2OG5fOVVZTE1LMHZ2YmY2N2xuS0JkZmZNaldTNW1aM1FTOGE3RXV5bDZjZ1QtNU1YZnMydGdYUzVR?oc=5",
+      "sourceName": "Sortir à Paris",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPT2VaMHQ5RFVBWW1CM2d5RGdMcDBVNEx0bG5wQ183MGJOdF9fT0VKaU5RaDV0UlJYM0VFeDA5d1g0WTZxU1NlTkdBQ1hHaE5rUlE5UHBZUmE5NF9LNFV6WjlFNDFUR2pEcUk0NFU4ZWgzSllDU1g3QS16R1cwZHg3am92WFRfN1lLdXJDOS1nOUxLNlN4bzZpeTREVmdNZ0tvTTNOV2t2SzVSRVdITnNsSm8wemRKVVhsX193Y2REdERLS3NqWk1HNTJwdWV2WmxZangtcjdINkN4SjhVdlF2Zy1nUmRSSndTS3lacUFEUDQxUUlNSkdza29oVy15dmxJ?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-03T18:31:21Z",
-      "likes": 69
-    },
-    {
-      "id": "p_art_news_2339289074",
-      "title": "22 декабря в Пушкинском открывается выставка о гастрономических традициях «Искусство про еду» - Мос…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Москвич Mag.",
-      "emoji": "🎨",
-      "sourceName": "Москвич Mag",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV3NPNkNVcjdZM2YycFN3dHRiT0s4bVYyZS1BQmlxTFZhaTgxZm1OMDhrREpuR1NSQ3F2eVVFbUFqQUtQT3ZDVVhZTDg2VVdJcGdQbjhFSVZNdkhWX3J1NmNUU0JfUDJVZWh1X25TSnF6ZE1GdGptS1lNcGVtX3R0NlNaSUh4Uzc4T3NOS2ZWQ0MwOHhlNDk3c0dJanhYbV8wNEZDRU5TcmtiQ1hOdnAyUUlNbVNDQjVNUWMtdnkzamJYY2dHYkE?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-03T18:22:06Z",
-      "likes": 35
+      "publishedAt": "2026-12-03T18:52:40Z",
+      "likes": 25
     }
   ]
 }
