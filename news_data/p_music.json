@@ -1,9 +1,20 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-04T16:57:09.893014Z",
+  "updatedAt": "2026-12-04T20:44:52.614821Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_music_news_2795277633",
+      "title": "Мадонна рассказала, какой из ее альбомов может получить сиквел - Soyuz.Ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Soyuz.Ru.",
+      "emoji": "🎵",
+      "sourceName": "Soyuz.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdm5jRHVmcFJfX2RfZVBuV1B5emJKMWRxYTQ1bGJkdkNxZURHdTkwM0cyV0pnbnppMDJNaUxvYTRvRDYyVHU0bDNxTkJheUxKcjRjYjlpNGR2RXRxX1N4TFVyZXZGOExHdDg2czlvTjkwb3A0Y2wyel9sMzJ3TDRQY2FaU29IUUlYclNjUGZGd1E?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-04T18:21:54Z",
+      "likes": 3
+    },
     {
       "id": "p_music_news_3732328365",
       "title": "К праздничному плейлисту: Лана Дель Рэй представила первую авторскую рождественскую песню - РБК-Укр…",
@@ -14,6 +25,17 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-04T15:30:59Z",
       "likes": 31
+    },
+    {
+      "id": "p_music_news_1419211242",
+      "title": "В Воронеже зажжет звезда 90-х Сергей Лемох и группа «Кар-мэн» - prospect.com.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: prospect.com.ru.",
+      "emoji": "🎵",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSHdhMjlnaGE1TTBuR3VPWTRqZWtxaTZXY1otVURNTUZxWkQ5TG1yX041N0w4S3l3T0d4ZnoxMDRMd0VPNTUySWpZcnhvTXI5Z19YRTlaQkIzbTluaW5uQUNxMmtjdzlabnZsd0ZGTFBvWUtFS3d3dEc2Y1ZTZzBKdnQ5RXcxUXBDWmxGWE5TcmRjWUMyM1I4eXN6TlhRYzU5?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-04T15:09:45Z",
+      "likes": 85
     },
     {
       "id": "p_music_news_1845268737",
@@ -36,28 +58,6 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-04T13:00:43Z",
       "likes": 82
-    },
-    {
-      "id": "p_music_news_1419211242",
-      "title": "В Воронеже зажжет звезда 90-х Сергей Лемох и группа «Кар-мэн» - prospect.com.ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: prospect.com.ru.",
-      "emoji": "🎵",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSHdhMjlnaGE1TTBuR3VPWTRqZWtxaTZXY1otVURNTUZxWkQ5TG1yX041N0w4S3l3T0d4ZnoxMDRMd0VPNTUySWpZcnhvTXI5Z19YRTlaQkIzbTluaW5uQUNxMmtjdzlabnZsd0ZGTFBvWUtFS3d3dEc2Y1ZTZzBKdnQ5RXcxUXBDWmxGWE5TcmRjWUMyM1I4eXN6TlhRYzU5?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-04T12:41:18Z",
-      "likes": 85
-    },
-    {
-      "id": "p_music_news_164660849",
-      "title": "«Малышарики» выпустили новый музыкальный альбом «Маленькие открытия» с участием Билли Новика и груп…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Вестник лицензионного рынка.",
-      "emoji": "🎵",
-      "sourceName": "Вестник лицензионного рынка",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSmpxSWlrX25TbmlKZElfV1R4a1dlb21aSWlTZXZPN1BDQXVVcWIyd1c4dWc2RlVQOGRETlIyeHJxQjRCdkdueXR2V0l3R2E5RnNwVWQzSnEzM3kybVVfUW9vY3FwTUpOVXNHTmFXWk9jRDVmNy1Za2FEejdFMUJzX0RJSXh6YjhxU2Fxckd1dDVPTGk1SXF4UlZzS1RlczI1MzN6c1Q2WUpPeXM3dHp5U3l5Njg2VmRMT0RsZU5hZEg0U0lFOEtrZ3JMNEs0TmNWdTVzQ0l3X2FWbEdjWkp2TzBTdw?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-04T12:29:21Z",
-      "likes": 22
     }
   ]
 }

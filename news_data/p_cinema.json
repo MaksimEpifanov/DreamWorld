@@ -1,9 +1,42 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-04T16:57:09.893014Z",
+  "updatedAt": "2026-12-04T20:44:52.614821Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cinema_news_1744828910",
+      "title": "Юная Марина Митрофанова и проблемы современных подростков - Кино-Театр.Ру",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
+      "emoji": "🎬",
+      "sourceName": "Кино-Театр.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAzZEh3Z2tQYnRGNDFDRnJZUVhRRlZpcE5HXzhTTHFoOHNLdFpvUlRINXZIN1hLc1JXR3pzUFZBb210ZlVlSWtGb2c4THY3RV9FeFk2NFQ5MA?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-04T19:30:23Z",
+      "likes": 79
+    },
+    {
+      "id": "p_cinema_news_2695368404",
+      "title": "Американский институт киноискусства выбрал лучшие фильмы и сериалы года - Сноб",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Сноб.",
+      "emoji": "🎬",
+      "sourceName": "Сноб",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSHpqME9zU3pSWlNSV3phdjZkMXdJOUEtS1YyZmtwWVd2a3pWeVczZnZrNFFQbV9XYkNzVmpDSkRLRGQ1ZXZ2SFd2RExUSnN3R3d6ai1DOFMyRnAwLUt0bG9McnA3Y2x1eHlyWXRubzZWRXhkcVJxamdNOGl6QUhRWXNHNFRtamRra3k0V19qSVQwZkpFdlFwaEFn0gFCQVVfeXFMUDZqNFJ6dVl5a01namNxNUVjZmdfUUhUQjBVR3VFWDRCZ1BFTS1BVDYxRUc0YmU1NGtQYTF2X3JrcS1B?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-04T17:59:28Z",
+      "likes": 12
+    },
+    {
+      "id": "p_cinema_news_2019104524",
+      "title": "Названы 10 лучших фильмов и сериалов 2026 года: AFI объявил главных фаворитов - Люкс ФМ",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Люкс ФМ.",
+      "emoji": "🎬",
+      "sourceName": "Люкс ФМ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUUx5V1VzSGxNZ1phdHVLN0VXaHZRUXNZVEhRclBzdldkVVFPN21pdmpkZi1PVVd6cU82N3luQVNPV1FvMmQzZUV4Z2VFeVVnQU11Q2owODNCYXhvQTBzSjhoc0p3cWJXN3lvQVE1dHlHcjlkemxrZ1g3NkRoU1RERFpqYVlib3d5bTRxNnp4ZXAxamN2YlFFclVHUElENi1GTVV4ZjlQbms0V2tt0gGyAUFVX3lxTE5ITFZNMXY4WWRJWDQyY01OOHFQVnB4M2tEQThlWHREM0pGMFdkUmIxOEZicnVCNEVnT3phMGp3aDRjdi1RaXkwMXp6akVIOXZubjI4Z2RtR1RTZE5QOGk5TlROdGxHamd5Y2QyTS1xX0hjNGxRM0RBOVVpY1Nta1VEWlpWSVI5aW9ZQUY5U2FTel9nRUg2Qk5QbWo1UzlZWHhUU3hPQTlTVHpuZWNvRTk1SWc?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-04T17:03:00Z",
+      "likes": 20
+    },
     {
       "id": "p_cinema_news_1445257970",
       "title": "Статьи - Третья «Дюна» вошла в список фильмов года AFI за 15 дней до проката в США - РЕВИЗОР.РУ",
@@ -25,39 +58,6 @@
       "tag": "Кино",
       "publishedAt": "2026-12-04T15:46:27Z",
       "likes": 71
-    },
-    {
-      "id": "p_cinema_news_1772009566",
-      "title": "Американский институт киноискусства назвал 20 лучших фильмов и сериалов 2026 года: кто вошёл в спис…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Дзеркало тижня.",
-      "emoji": "🎬",
-      "sourceName": "Дзеркало тижня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYUFqLVQxTE8wZkp5MGdMNFFvc3Jvdnp5dE9ST2NIN0FMdV9YUUpPaHB6aGN5ZEVGXzZvb0VjVVhlZ21iWWs3WmxDOUlrcUZwcEx6S2p1VkRlMzA4TV9LVEl5UjJ2ZHE2NkpxbnZxX3hzT3BmZC1jYmgyNWJwblRnYkF5bGh5cWNMQ1Y5TVU2dG5KdHlZVk9fRnMwRXhvVUpMb0RzaXhhMV9wY1hkUmtudVh3V3ltS0RVdXhSUS0yU0VpU2RFcHNxOUVFUQ?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-04T14:17:34Z",
-      "likes": 7
-    },
-    {
-      "id": "p_cinema_news_4082798958",
-      "title": "Американский институт кино назвал топ-10 лучших фильмов года — в список попали «Одиссея» и «Дюна 3»…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: RB.RU.",
-      "emoji": "🎬",
-      "sourceName": "RB.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYkRhejF0R2NHN0NncG1YanZ5X2pxTWFKRjFWeXBERmZVV3RBVGZ4TGdtdDQtRkhFMk9WNGoxYU1sZmhCc3dHdE1SZVhubkc0V0pRS1ROaG9xd2ZWQTVnME5yLXEzcmIyS0U1bzlWZXlaU1lQeTZCTm50Sm5DNERTUzdhZWdnTWhMNm1rbWxfcFRWN204TmhGTFc2YldNUzA0ejI5WUxERFRQTHJXMGJjeU1xRHFQemM?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-04T14:10:00Z",
-      "likes": 81
-    },
-    {
-      "id": "p_cinema_news_819229849",
-      "title": "Дробинки памяти: «Приключения мозаик на земле и под» — документальный фильм Алексея Федорченко - Ки…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
-      "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lTU9Jd1BrR1Q5RXdneENZX0JsbWc1eWNMa0huR3VsQ2ZuVXBLMkFHSFBud2d1Z0Nrc21WekxUUVhQQWczMHFKWmhHQ1Nod0xjMFJfdXdJVERwZWRfbGc?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-04T12:40:57Z",
-      "likes": 38
     }
   ]
 }

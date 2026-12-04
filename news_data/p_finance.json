@@ -1,63 +1,63 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-04T16:57:09.893014Z",
+  "updatedAt": "2026-12-04T20:44:52.614821Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_finance_news_1472966737",
-      "title": "Не личное дело: можно ли стать лучшей «финансовой» версией себя - Правила жизни",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Правила жизни.",
-      "emoji": "💰",
-      "sourceName": "Правила жизни",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVnF0MDdTU3QzQXlPdFUyN3FQSll2S3ZBYWlCTmlVbXFsRkRrQXhySWEwSVZmX0ZfVFdnM3Jad01fLW85c1NSOS0zRWhFT3JIMjJTWVJoWlFhUG5ZbHJHTEZsYndPZnlESFI5bWJGaEpQZS11T285Y1p1bGFBa2ozT3g2VjE5WHN3eVN5UzRGaVRnanVMSllIT2d4RlhmeEcyV1loXw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-04T11:00:00Z",
-      "likes": 5
-    },
-    {
-      "id": "p_finance_news_1856482749",
-      "title": "В бюджет Украины поступило 3,4 трлн грн за 11 месяцев: сколько денег дали международные партнеры -…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Мінфін.",
-      "emoji": "💰",
-      "sourceName": "Мінфін",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xcHBCRUxRb0RNS0NoUXhDb0s3VTJadk1RTE9Uakhlbmt4Wnk2VGNod202S1VBckthN0k3OFo5X0ExRk9XQTg1ZXBqazdld1M3MzZnYXR30gFbQVVfeXFMUDFzN29tSHByMWFfMDBZeVY1b2t2SWVuWkZYdUx5amNSYWVBS2VTLUtsMURsUkRlWHZnY1NRQndfZzRDdGNqaU5Mb1pwSEUySTV6aldpRHVVSkt5VQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-04T07:15:00Z",
-      "likes": 84
-    },
-    {
-      "id": "p_finance_news_4143326693",
-      "title": "Объем государственных капитальных инвестиций за первые 11 месяцев достиг 77,4% от годового плана. -…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
-      "emoji": "💰",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qcXJQRnFJNnNXZTR5NEQxeER4MWJtS2pjNWItRlZ2MVdXdzJSR3FsZzJmZUpBY0ZHN0VZUWhydEdtOGpndHZqMXRmcVZIandxN0xrd0tqclZSbV9TaFJzeGVVS1hxQVdDTXdBc1RmbVB6bHNkZ3V3bHF0T0k?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-04T05:33:04Z",
-      "likes": 83
-    },
-    {
-      "id": "p_finance_news_2035847899",
-      "title": "День из жизни домохозяйки в Екатеринбурге с доходом 170 000 ₽ - Т—Ж",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Т—Ж.",
-      "emoji": "💰",
-      "sourceName": "Т—Ж",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SWE52eXh0TzlNRThyNGdkTnBnaVplTFJpQlVYNDdpRHF0c1BjYUFTNHZCMGxpMHlMenpuNzFia2RibV9sQ2thUEJUTTUzdnpfSGpDN2ZrMlUzc0lRd00zRw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-04T05:02:55Z",
-      "likes": 40
-    },
-    {
-      "id": "p_finance_news_2702296315",
-      "title": "Неучтенка все испортила: эксперт «Моих финансов» провела аудит своих трат за 2026 год - Моифинансы.…",
+      "id": "p_finance_news_3703843131",
+      "title": "День финансовой грамотности в творческой резиденции «Молодежь Москвы. Родина» 5 декабря 2026 - Моиф…",
       "summary": "Бюджет, накопления и инвестиции без воды. Источник: Моифинансы.рф.",
       "emoji": "💰",
       "sourceName": "Моифинансы.рф",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQnBBUjhISTVJdXFUZDEzMkJ0aFpDTDZsd2ZyeDAwZnpySm0zc3BnclpEY05xaWItTzNuN2NjSUo1dDJsU2RJZGRuTXNoWVpXN1NPSjU2eE1GU3laSTZlbHZaTElVeWVwaUhPcy1CRW9KeUI4TC1uTndmOVBGNjk5Q0N0cVlDMjZsUW1ITkNSM3dzSnhfWE1XRlRzQ1F4cEFyd3NKQ0RxMWlJM1pERVFDTkFqY3Q3ZkQ2QW9LcTdtSkxGMVlxcDBj0gHMAUFVX3lxTE5pXzQ4dEZGLVZ5ZWhTcWYzcHlWU213N0U3VzNWU01LYUdEdUF6UmdFWXhSc0NrOGxWeDI2RnFIWTBMRnE0WlpYYjFSMGMyUGQ1RnB2TUtiWTRYR2Z4eHhRQWZWMy1IbzZWZ0lFc1duY0RYSjJ5enliUFZBMDVldGZVMlJHYkJLUVA0dzZMaFhiUkl5VGROZ0lNNG1wZmJ2SUFFQVNWY0xYS0E4NnhpUExmOGxKSlhvQkYyOHRZZUZKZi14NVl3Wkk5UGJvWA?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVWxqeXg1RFBzdjVuZlhXbVRrWG5HT250WUhmSC13MVROS1lTdGpGQ3h0TnNoYnlhZzA2eTNYaW50ZGM4R083MVlpZFRWaWxpTUE2cWlmNndsNVN5cnM3ajU4V1NINlRPTll3bTd4V1puN2FIQnpPWlpBWHJqc0phMGZ2bFpBZXY4LW54ZmxZRDc4RnhlSU81S0ZpZ0JHSzBQR2pDb0NKXzZEdEJ0TUZET1dHU2Ric3JjTkk1bktuNzBjUkdzdEFzTHpMV2w?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-04T04:00:00Z",
-      "likes": 20
+      "publishedAt": "2026-12-04T18:13:15Z",
+      "likes": 47
+    },
+    {
+      "id": "p_finance_news_3972886704",
+      "title": "Познавательный час с комиксами «Синдром упущенной выгоды» в Тульской области 15 февраля 2027 - Моифинансы.рф",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Моифинансы.рф.",
+      "emoji": "💰",
+      "sourceName": "Моифинансы.рф",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM3ZVZDhtenhWQ3A3OEdUbDJTZFd6dTVOVERwTmhXbUYyQWRIZTRzaDRTWlN1eGxONHBLSjQ1cWd2cDcyZTlSZGdRRHpJLU1CNzgyRTNzbnpnMEY0b2RIYjc5d1BPM0h0OHExaVNndW9tX2NqSjVZZUdJTjFCTDZwcUdPcmhWRHZpam5ZYXk5emtaMHkzZnVEcmw5Y2IyclFrTTBGcTVIMG5ybWRQR2lEOVhsRXVPMnRfdUJfNlRuSVVUdEYzaVloRXA2R25idVdnbkdB?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-04T18:13:02Z",
+      "likes": 9
+    },
+    {
+      "id": "p_finance_news_2339739008",
+      "title": "Игра «Космический экспресс: миссия „Звездная закупка“» в Тульской области 19 февраля 2027 - Моифинансы.рф",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Моифинансы.рф.",
+      "emoji": "💰",
+      "sourceName": "Моифинансы.рф",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZUNhbWhfcVp4S0VuSDVoZmhvNmdnaFpFZm8wMmNiSld0MGxjUnkwWTRKQlpZVGl1ZW9IUDVkYk4yN3hQeVFVelhkMVlZZDFxeUN2YXplaW02T3R6YVFrNVpneXpkRGdVa1RrZm1ZbFdaVzdLdEppRXdkN1VXRklIVW40T0g5UlJnNld6eHoxSDJRMTJUX2U4QUhCS25WYzFDbGhnV2xDLXJTanNYOWRFb3pfbDlIV1hCcThBMWxNRzJFcXk3ZGkyZFdTWWR5QQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-04T18:12:59Z",
+      "likes": 77
+    },
+    {
+      "id": "p_finance_news_1484241866",
+      "title": "Урок финансовой грамотности: ребусы «Правила покупок в интернете» в Тульской области - Моифинансы.рф",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Моифинансы.рф.",
+      "emoji": "💰",
+      "sourceName": "Моифинансы.рф",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTVdYRk1LT2xKM1h4aUpuMncxTWN1T05UOG9IRF8wOFVtUUhGZDYzQmtVYzdEeDdGdEpSWkV5aHQ5WFp3Nl9ES01SUnE2b2pPeFdReUo3ZGxNSGRXODZDSlpORlN2c2lneFV0QlEyX2pIbGswd0JxeEpid2JjYURFTWN0eDJtTW9XSHp6TzltcjdWb283NHdLcURWTWNjMF83dkQ0aGN0X25keDJrazN3bGZHOHB1cTRsY0pKSHFoMlZTdVNuY2RneHY4YmhxVm1rT1I4SnNPN0M4VGF4cXc?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-04T18:12:58Z",
+      "likes": 18
+    },
+    {
+      "id": "p_finance_news_163656657",
+      "title": "Урок-игра «Психология онлайн-шопинга и скрытые расходы» в Тульской области 20 января 2027 - Моифина…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Моифинансы.рф.",
+      "emoji": "💰",
+      "sourceName": "Моифинансы.рф",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTVBsTXhoaHZwcE13alhHUEc2VUVtTEI0eXdTa3cyWUlXNUpvc0RubzJjMDZNamFuTzhsV05UOHNHQ1JiSUhTdlVsc01tNW5lNFNQSHlRWVM2UjNyS3k0S3p4dE85a1FwSGVRR1lwbF9MTVUzSHhXcm81bzExSjRWLUY1cVltWlAyYWJ0ckpCUThuUzA3RnBFemRyd0NaUk43dEg5SnlRZHlvb2YxUGE3Qm1uMVJhRFpPOVQ0OEM1QVk0bmhyelJvbG1FamZfbnI3SHZLbjA1dGtHanNWSWNpNm0ySDQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-04T18:12:53Z",
+      "likes": 71
     }
   ]
 }

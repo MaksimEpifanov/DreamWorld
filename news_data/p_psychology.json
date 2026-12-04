@@ -1,9 +1,20 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-04T16:57:09.893014Z",
+  "updatedAt": "2026-12-04T20:44:52.614821Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_psychology_news_2500718838",
+      "title": "Психолог назвал идеальный возраст для переезда от родителей - ВФокусе Mail",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: ВФокусе Mail.",
+      "emoji": "🧠",
+      "sourceName": "ВФокусе Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR2VFbkVUZVdWSlI1VUFNYnkzMHVCd0tEZEF5Nl93b3hobGhPRUN1b2syZHJGRXBkTkNkT0E3bUlzVmJoaFRUMURuQ2hidXhCRXQ3VlpLeXZnSXlXZ0NiR0prT3h4TlFSc2o1NlhhTzg4c2RoOFJyX3VabmdlU3NMQXNXWGp2ekVtOHlDRGlvQW9CUmJjUHJST1VYRGw5bUg0?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-04T15:08:54Z",
+      "likes": 46
+    },
     {
       "id": "p_psychology_news_325842317",
       "title": "Почему Новый год больше не радует? Психолог объяснил, откуда берётся декабрьская тоска - ВК Пресс»…",
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-04T07:46:21Z",
       "likes": 52
-    },
-    {
-      "id": "p_psychology_news_2746139251",
-      "title": "Искусственный интеллект как культурное орудие: эвристические возможности и ограничения метафоры - Психологическая газета",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Психологическая газета.",
-      "emoji": "🧠",
-      "sourceName": "Психологическая газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE01QmtkR1JtdlF0RUFDbWV0cWpRbVM1SThrUDA0eUM1SHUtR3dwV01rQ1k0bkFFYjNNRlZBRWJQRQ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-03T21:03:16Z",
-      "likes": 41
     }
   ]
 }

@@ -1,9 +1,20 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-04T16:57:09.893014Z",
+  "updatedAt": "2026-12-04T20:44:52.614821Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_volunteering_news_1175718642",
+      "title": "Милосердие, решительность и доброта. В Минске наградили лучших активистов волонтерского движения БР…",
+      "summary": "Помощь людям, приютам и природе. Источник: Новости Беларуси | БелТА.",
+      "emoji": "🤝",
+      "sourceName": "Новости Беларуси | БелТА",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNT05DZTBWQ1c1cVMzVkxJbWd5YU1wZ2t1QkNkdU5Hckx4b0hIbDViX1lKODVsNjVWcFFPTEhaRkdYZG03ZVNwN0ctQ3hKRUZ0dkFJNGt2aG9DVDh5Z0c1SnRNcE1nVDNNdWZFeFgyT2pDTEYxRElodlRKNzIwVGZfeU0wa3pUWlNseDE5eG5zc3F5a01fZ1M4VkdKTVAxMkRKM2dGeVVpVnJtMFlqZmk1TDJGWm9BNHhHdTdhQ3R1ZnJxT0tvcGl5LTVtWHhtdnAwTEk0MDhlbmlQaHdoTmc?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-04T18:30:52Z",
+      "likes": 35
+    },
     {
       "id": "p_volunteering_news_2121638539",
       "title": "Лучших добровольцев движения \"Доброе Сердце\" наградили в Минске - News.by",
@@ -16,48 +27,37 @@
       "likes": 10
     },
     {
-      "id": "p_volunteering_news_1079458126",
-      "title": "Добрые сердца Фаниполя: кто в городе помогает тем, кто нуждается в заботе - DZR.BY",
-      "summary": "Помощь людям, приютам и природе. Источник: DZR.BY.",
+      "id": "p_volunteering_news_2837538667",
+      "title": "Российские нефтяники включились в добрые дела по всей России - Газета",
+      "summary": "Помощь людям, приютам и природе. Источник: Газета.",
       "emoji": "🤝",
-      "sourceName": "DZR.BY",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUXVLMU90TllIcWM1OC1xTnQzQ3pTRjRlN0gtQmgxdGV0ZlhpTEdMejFiVE9lZm5hbUU4WjhJZlUyN045VkN5c2J6S2VlWnE5OGhJeEJUXzVySktZb1hJc2VaY2ZXYzJkNGNLUHZJTkFwZUdkaGNnRkc0Nlp6NlQ4c1RRZVBGZVpWckN1WU1oSTNhaVlCclJtVXJ6Sk1xbDdOYmc?oc=5",
+      "sourceName": "Газета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XOGY4cHdqek91VFRBNF9ic2YyYkM4U2o1SVlyeG1TSkZCeVNGdVVtR09pQWY5RlBRWjlxS1hVVEhJd25EbzlnMDlHajUtT0NkMHhObmFIM284c0dXQTJxRmphTERFdjlzVk9JY1FEWU9qNENz0gF0QVVfeXFMTVc4Zjhwd2p6T3VUVEE0X2JzZjJiQzhTajVJWXJ4bVNKRkJ5U0Z1VW1HT2lBZjlGUFFaOXFLWFVUSEl3bkRvOWcwOUdqNS1PQ2QweE5uYUgzbzhzR1dBMnFGamFMREV2OXNWT0ljUURZT2o0Q3M?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-04T13:32:43Z",
-      "likes": 83
+      "publishedAt": "2026-12-04T13:52:46Z",
+      "likes": 73
     },
     {
-      "id": "p_volunteering_news_492749951",
+      "id": "p_volunteering_news_2589282534",
       "title": "Республиканский молодежный конкурс \"Волонтер года\" стартовал в Минском дельфинарии - Новости Белару…",
       "summary": "Помощь людям, приютам и природе. Источник: Новости Беларуси | БелТА.",
       "emoji": "🤝",
       "sourceName": "Новости Беларуси | БелТА",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNTNqRFRiU2ZlaGVvYy1JYWR5OVRaY2E4eS1uTkZuUFRxUUZLZlVNaDMzc19wOVRCVDRxZldUSUI1aUpEbHpidS1oVW5rc3lEc2lCbDZaT3Exb2RYbkVJTzhGU2ZaUHR1SXVwN3FSbE1kcF9WdXFhV3hRLUp5WFNnWHFlVThOV0hYaVVkQldnT0dGb29BVzZTQzhKSk92R1RydjhuZVRqYVZ2M3JTRHRJdXE3eTUzYkNnNnUwVEpVdVBxLTRsU0NDRTdHYw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc0xTVGFRbERNbHQwTUdqWENpQWFvOEJMMDFlOUhrQVJPd2hMU19VemVTVXM3NGV4ZE1YQnAzTXFINjNncWhSWjdpQUluQU9xQ0NkaGhHODdndG1LN2trZTJiRE5nQ2dQQWlsTC1qVWxtMWwxSkFnMXRlMnotVkY2a09ZeW9QXzNFY3lNR1RYU0VCNGpOUkl6Q05SU21NYjlPTTVET1hxZlJvSVctZWRTX2otUGtYOEt2Tk84Y2R0WHc?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-04T11:50:06Z",
-      "likes": 18
+      "publishedAt": "2026-12-04T11:36:05Z",
+      "likes": 45
     },
     {
-      "id": "p_volunteering_news_3426042063",
-      "title": "Псковский педагог и волонтёр Наталья Фуфаева получила нагрудный знак «Доброволец России» - ПЛН",
-      "summary": "Помощь людям, приютам и природе. Источник: ПЛН.",
+      "id": "p_volunteering_news_2403636996",
+      "title": "Сотрудники проекта «Сахалин-1» подвели итоги волонтерской деятельности в 2026 году - Сахалин-Курилы",
+      "summary": "Помощь людям, приютам и природе. Источник: Сахалин-Курилы.",
       "emoji": "🤝",
-      "sourceName": "ПЛН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtQmx0MDRfREdnVXd2ZEd1eWFSeDFTTk1oX256Zzd4THJFREVBVkxQRUNvRW1Bdmhud3JYa0RBaXJ6UjFURjRaVHZfMkx5SGticVE?oc=5",
+      "sourceName": "Сахалин-Курилы",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbGhqOUlIdkhabk1ieDU3cFVYZG9qZS1UUG9yODNYZUlzbkl1RHJQMzQ3d3J0am1XSUdYZkdhc3BnOEhGTklPczg3bnBMbEtOWkIyUFBldGw4X2VhOThXc2xpb0NHVWtVUFZSOW1LVUNDQW95bGV5LXN1dV9CVWhFU1A5cF9ZV2FtOUU5NlJ0U0JkVG55a18wNGZNZndmaDRkZVU3RlpWbVZSTWRZelBBdUQ3TmlRRTYtTjF3b2NpRGVBQ1pE?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-04T09:17:15Z",
-      "likes": 47
-    },
-    {
-      "id": "p_volunteering_news_1768963362",
-      "title": "Сотрудники проекта \"Сахалин-1\" подвели итоги волонтерской деятельности в 2026 году - SakhalinMedia",
-      "summary": "Помощь людям, приютам и природе. Источник: SakhalinMedia.",
-      "emoji": "🤝",
-      "sourceName": "SakhalinMedia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ubWVKdmVKbVF3QlZST0xtbUc5SGtCMUhuMzI0UnN5dUdWTlJjNS1JQnNBUXVXcDN2VUYtUXVaTzJ2WkVsN0pDNElmTWlfZGM?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-04T06:06:00Z",
-      "likes": 76
+      "publishedAt": "2026-12-04T06:56:15Z",
+      "likes": 92
     }
   ]
 }

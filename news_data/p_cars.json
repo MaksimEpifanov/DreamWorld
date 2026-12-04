@@ -1,63 +1,63 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-04T16:57:09.893014Z",
+  "updatedAt": "2026-12-04T20:44:52.614821Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cars_news_3551988993",
-      "title": "Кроссовер Tenet T4L: теперь с механикой - КОЛЕСА.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: КОЛЕСА.ру.",
+      "id": "p_cars_news_3321197235",
+      "title": "В Краснодаре выставили на продажу LADA Priora с пробегом 500 км за 1,5 млн рублей - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
       "emoji": "🚗",
-      "sourceName": "КОЛЕСА.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE96MkpNN0ZrTVZVSzFiQ2Vpb3pzWW5kTGhkSzZfMlI4dV9VRXlDbHR0LTJlcmI2ZkVfS0N4UFVuYmZUbDNyZUhUbTVqRl9tWm5CQWJTRHlmenpWeXJreU1nRll3UUU1dmJweUlaMzhBTUduUQ?oc=5",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPLTlnbGFTaDNETW5pNFFXM1Yxd1RTVXdTWHJuQ2Y2dXRPTE1Hb1YzWkFvUGh1TnR0MTVCeHB2N3Z3bWFRaDZjeEk5aDd4VV9ldWEtanB4OGdwTUNGUzRaSUJFZ3dWMnpoYl8xc2FzOHoxZ25BSUJOVWNaZDJBc0VxU0JyS0FMUkFNV1R5R2FmX2xHVThJN3pLaW45UnBBM2NObDduVjZLUmN3LWVSTmFhWnlyam9HbjMtdmJfWDR30gG-AUFVX3lxTE8tOWdsYVNoM0RNbmk0UVczVjF3VFNVd1NYcm5DZjZ1dE9MTUdvVjNaQW9QaHVOdHQxNUJ4cHY3dndtYVFoNmN4STloN3hVX2V1YS1qcHg4Z3BNQ0ZTNFpJQkVnd1YyemhiXzFzYXM4ejFnbkFJQk5VY1pkMkFzRXFTQnJLQUxSQU1XVHlHYWZfbEdVOEk3ektpbjlScEEzY05sN25WNktSY3ctZVJOYWFaeXJqb0duMy12Yl9YNHc?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-04T16:26:46Z",
-      "likes": 73
+      "publishedAt": "2026-12-04T12:32:52Z",
+      "likes": 61
     },
     {
-      "id": "p_cars_news_3672398708",
-      "title": "Jeland объявил цены на новый кроссовер C5 - КОЛЕСА.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: КОЛЕСА.ру.",
+      "id": "p_cars_news_948002741",
+      "title": "JELAND объявил цены на новый кроссовер C5 в России: от 2 199 000 рублей - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
       "emoji": "🚗",
-      "sourceName": "КОЛЕСА.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuTGpBVEtGRHkyUm96b3lmaGpXZS1CUF8zQV9CbVlDcWhDZ2VKb1NnU3lwVVg0ZWY1aVFXUmpSaFhwUjR6UUZ6MFpHUms4RmQ0TWJWYmRSNnBvRUJ3N0ZVb2kybkppbmNYNnY3VS1kakl6OF85bmd1QXZn?oc=5",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdC1Ob3ZMZUM2R01nQzBPbjhPemhKZ1pfU080SjVYSU1WZFhCb2JOTUZ1eXN5QnJLSmZWN3o0UnF4N3R6ZXF6RlR2ajMyNXJITkZwdzJWQV9NVzJLTHBORlFWNV9CZVViVEZhUXMwdDlBcGFGNEc2V3lMVkZ4Mlo4LTA4SUNFRUFZamxqd1p0ZG5WMEQybEFoWUtoejRvT055eWQ2Wnp5eW1ERTDSAa8BQVVfeXFMUFRMTmlDVE5xNkY1MHFZc1pTb002YVVTemtidHpfSFl6NE1HSWpuTzJaaERiaU9WLV9SZ2tSc0EtS3VCTWR0aExUSTMySndQRjF5b1dRZ3VQUTdoZmRudWNGa2prTlZhME5uVE1vc09kR2FTNDhoUUkzVnhScmNaa282b0luUlg1cFByOV80blY2YlFObWtobmNyMEhhb2FRWmh6ZkdGMTBJWDF5eWY2bw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-04T15:00:00Z",
-      "likes": 44
+      "publishedAt": "2026-12-04T10:39:06Z",
+      "likes": 59
     },
     {
-      "id": "p_cars_news_1910245027",
-      "title": "Таких еще не было: представлен новый российский кроссовер с механической коробкой передач - Автонов…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
+      "id": "p_cars_news_3157043486",
+      "title": "АВТОСТАТ: в ноябре на российском авторынке появилось 14 новых моделей - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
       "emoji": "🚗",
-      "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56Ukg1SW9MRHJSb0hDMW1oOHBfV3FXX0NzUnUxaVRka0hndXlmeEIwOTVGMTNKeHhuLXdyb0c2azFCdkh3SnVLcHdZenY5cnNka1NsZ1hRdTMwUGk30gFiQVVfeXFMTmtqR2JrdjF6R3JEUFJ3c2dEa3dSb1FFV1d4Y3FUeDJkdUhCTmg3Vlk4S2J0Nkk4UWdQOVpBeG1VZW1lUDdUMVRMTUJ0NnZhWVdwYnlpNW1kWF85QzlwQmFDZXc?oc=5",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT1gwZ3IwREdTSFhGbkNkVFo4ejZQUFJzR2owU2haWHlfMHQweFpialdHbERNdFFISDVVTUpCRnFUanB4RUNveXJUcVl6MmRYVlU4ZXFNZGw4SWZpWDJTS0NaNmI2NnlVemEtNHQ3VlVZVkN2TmZsWHpFcUR6N3M3UFdBbTlMajRMNjM3OW5EVGprMVhpUmZwcXZ4QjhZVDBhVDVfTndTOUXSAawBQVVfeXFMUE04Rk03TzlrUTBRbXR0MjFJZnFnVGFqaUVIaHhXamp2SlFpaDJDb3pvZ2w1NWVUbTZtNkluUlJHWTVlcFgxQkNrTW9hU2xxMU5Vblo1eVpfYmwtSWRDdWpIUmpCX1lrUG9Uc2ZBcmdsN20wSGh1Z1pzRnZyM253Zjdfai1OdDRFTkdYekFoRld1el9mUmVObHNqYk9tT2dsd3BOOUhveE1TOFF2Xw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-04T13:32:04Z",
-      "likes": 6
+      "publishedAt": "2026-12-04T06:33:14Z",
+      "likes": 81
     },
     {
-      "id": "p_cars_news_3672891785",
-      "title": "В России начали продавать новую семейную Toyota за 1,1 млн рублей. Что это за автомобиль - Автоново…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
+      "id": "p_cars_news_3211220703",
+      "title": "Автоблогер Свиридов полностью разобрал LADA Azimut и оценил её конструкцию - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
       "emoji": "🚗",
-      "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCOFdER2ZaSmoxRjNlNnB2eFByd25hbE1VUzR5bm05Y2trcV9RX0s5QTVzZkFNVllFZUF5LU1tY1BuN3FBemhEQW9lbXl6cFQzR19PZXJuVDTSAV5BVV95cUxNaWNEMEVtZ001TXVrWTZwODJ1SnpvbUp5eXNUZjhjdFdmRnFtMTAtblhUMThFd09LbmR4TEsxa0x4Q3BtSjJMUXA1TW82STctM2stdEVBU3FOQ3dHNkFn?oc=5",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT0d2XzZ4WmN0M1dvVzNKSkdXM010UkVkSHlfU2FKclhmYVZDeUJoRXFHcElBaUNydXlPb2F1b0diUFBoTld0SFBzUFg0WXd5LXR2eWVEQUxRZUt3Q2RGdVMtSnZ4Rm01UVhoci1GdkZrbDMtTDhvcnBfdzA0dkdwbzM4S3FPbkVVcTB5d0ZmMkdKbHNOMmJVcE5Qd2VFa3p5eWhORExQZWtMbU1PX2ZudmRZUdIBtwFBVV95cUxOVW5jVlQ2eFRieHlWcWl1Z21OVldUYnJiMkp3TlBfR21naUJkN0hiQk5ScG5IOW1OWlhWdVNMLUU0d0ZKdlBvZFgzbUhkSU1RSWdIanZnRE1yams3Q2JydG5OQnk4VW5lMVA2bkw1aXpDcUl4ZmlwdUpvZlh6ZlNTQzFCZmV6MmdXbjdqUEd2Q0JseEktUUdCeTdnUEdKdHMzemFjTmFKS1N5RFN2Rlg2dXRJaXJhc2M?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-04T12:39:08Z",
-      "likes": 27
+      "publishedAt": "2026-12-04T05:51:30Z",
+      "likes": 66
     },
     {
-      "id": "p_cars_news_3951544589",
-      "title": "BMW X6 30d I (E71) Рестайлинг, 2012 - Авто.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "id": "p_cars_news_2899108616",
+      "title": "Дилерам LADA рекомендовали активнее продавать дополнительное оборудование после запуска Azimut - Та…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
       "emoji": "🚗",
-      "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JbWVacmoxT0pValdmN3paT3FiRWhzdXRKdkFENlB1cTF0bDNjdktSZlNSR04tRmFsWWloSU9jd1hfcTFnd25STVpRbjFKczM5WXg0R3VjUXlVNVhUS3QyVHlTQmtNZ3lNZ2c?oc=5",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUXJjdEw3dFNoYmk4emduN3BQY3B6NG9VWHl2N0JwZ18zdDduYWU0WHFUd0VYSFVKckhkb3E1LU5vamFrdUE0NEZfeVlZNlNFU0pDR0pyZGhTWXU1ZHpvNjFiUXBYN3pnSXd1ZkZFRHVtb181TDE0enZqLTlnZ0J6bWFYNWV5bkN6VkdvVUhUeHRTWWRrbVNTZy1wVVVwMDNZMnEzRHhWNHlSc2hYclpkUmF4UWhHQVZlUnV3ZUFwdGdrdTdTbVkw0gHLAUFVX3lxTE1EOUNvWkpSMWJON1B5NzNvREg4c0VVU3JCeTdhbVRnN2V0S0ZVRXRhOEozV1RxSFJ5UmJxcTVRTDhtZ1UzazltbFE3VUhaMHBGSnlMWE5pMGVRa0hKR2tTUTA3NXNhRDF0SmdmejZ6UVI3aXJZVXA0bm1wS0V5elBxSFNEbmpIYm9XYUE5VzlSSzZiZmFDc3Flcy1WanpDRzZsSzZxOWNUM3JwbUl6M3hUUUEwbnFpZ1lzYk9yU01QcTFlMjFEQTl0clM0?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-04T12:37:31Z",
-      "likes": 41
+      "publishedAt": "2026-12-04T05:46:28Z",
+      "likes": 4
     }
   ]
 }

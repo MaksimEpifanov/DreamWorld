@@ -1,9 +1,42 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-04T16:57:09.893014Z",
+  "updatedAt": "2026-12-04T20:44:52.614821Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_reading_news_3803595120",
+      "title": "The Art Newspaper Russia представила книгу «55 историй о реставрации. 2014–2026» первым читателям -…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: The Art Newspaper Russia.",
+      "emoji": "📖",
+      "sourceName": "The Art Newspaper Russia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15eE5lVFJKMk5DLTF1SjAxTXQ4X0FNZkZfWDc5NGt0b19ENUpuYjE2M2ttUEtIRld4Z3NmY1lRV1lzMXJWR09KYi10d3BKVElMN1pYUnNaVUtkaWFfYzMyYg?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-04T19:52:30Z",
+      "likes": 3
+    },
+    {
+      "id": "p_reading_news_974962344",
+      "title": "От слов к книге, или Казахстан между строк - yujanka.kz",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: yujanka.kz.",
+      "emoji": "📖",
+      "sourceName": "yujanka.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hMnBXTVdUYjZhWWxrQkpqY29TeHV1VTdHcE9kU1JoQmdiVVc2dU1OVG5SUlRkTnNNY2lmWUZ3MlFzdm5EZXVYaUtjZjhxY0pzZTZuNGxPQ3BRejQzaUxsdzgxMWw3dXBDY3d2X280RQ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-04T17:52:06Z",
+      "likes": 75
+    },
+    {
+      "id": "p_reading_news_2920213811",
+      "title": "Goodreads назвал лучшие книги 2026 года по версии читателей - ANONS.uz",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: ANONS.uz.",
+      "emoji": "📖",
+      "sourceName": "ANONS.uz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZmFfRTl6VEtnZHhMcXg0Uml2cUNmMzdaZlp1T01DbGp2UU13eTlybkxmYmJKOFZ4YkdSdHZaNFY1UGF0SlU2dk5YYk91VmVIMF8xbE9Jai1ZRGpzS29fa0RfRUhUSVRYc1RBX29fTEFQckFPRnd3SkEtdUNmOHFnbWFpTHlfNGEyc2F3RkN5WHQ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-04T15:57:28Z",
+      "likes": 11
+    },
     {
       "id": "p_reading_news_819352397",
       "title": "IV Международный форум детской и юношеской книги стран СНГ и Грузии прошел в РГДБ - Российская госу…",
@@ -16,48 +49,15 @@
       "likes": 74
     },
     {
-      "id": "p_reading_news_70402777",
-      "title": "Участники «Читающей нации» станут волонтёрами книги - Toppress.kz",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Toppress.kz.",
+      "id": "p_reading_news_81221947",
+      "title": "Проект «Читающая нация»: глава региона встретился с книголюбами - GOV.KZ",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: GOV.KZ.",
       "emoji": "📖",
-      "sourceName": "Toppress.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYk50Q05NdjBCRl9EVDhQVGZnWGFObkpfS3BmOGxXaGhoZmlyOHYwa0E0X2ZHMVRDMTYwT3lNTXZXRnkxMHFlV0hUMmFfdzd3b1JIRjVVRV9KQUNBX2xOR0NEc0RPdklFc1F2RHVOT3hQVE1MMXZ0ZlNKc1lRQUxySk9WSDc5aEIzcmtDTQ?oc=5",
+      "sourceName": "GOV.KZ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfNFF4ZHFOUkdfN2xEakY0bnlaUmR4d25GV1M0QlJlQmpJQWh5N1lVN0h6bFpJYkFZa2tRVlk2ZzZZSmp0NFluWVhiM2FubmNmMV9XVExJZkJrZkVnaUlhdzRERDlTcnVnLVFxV0o4WDBRTlMzUDE4aEFn?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-04T13:58:17Z",
-      "likes": 76
-    },
-    {
-      "id": "p_reading_news_3620688978",
-      "title": "Популярные книги уступают место искусственному интеллекту, корейские издательства переориентируются…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
-      "emoji": "📖",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVkw1ZlQ2Y2VqczFXQ3QyZ2FRNUxnNUlnTXpqQl9OMmFvNjItYmt5ZXZGbExJRGxmWUhoMFZxX0ppV1g1X0lwVTBSX0ttcFRPOUwzTUJROEtKSXFNcXZ5d3U0Ul9CV2x4czhBRDAyVll2b0Z2SnB2VFVPVllVR0ZHY0JxS1dCVlNuNFFCMUFMVG1nSml0d2xVV09B?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-04T13:46:07Z",
-      "likes": 29
-    },
-    {
-      "id": "p_reading_news_74927944",
-      "title": "Заметки на полях новой книги Геннадия Русакова - Год Литературы",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Год Литературы.",
-      "emoji": "📖",
-      "sourceName": "Год Литературы",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNazBSU2tCUlA1bWUyeXY0WWNWMGk0NUFKc3ZqZkVKWG52LW9ZZlg1Y1RpbUpKV3VtMlc3N2k2Vm9fZl8zdWFTcFM4VVNXdzNOdFRoM05oVkpJMzlsQjJXUk9Mc1FaU1FNTWU1ZlRxWVlsWDM0T2dna0tJbVg4azFTc2NwX1ZsUjRTUm1tZHZ4aFFBVmRGTWhRZw?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-04T12:44:24Z",
-      "likes": 36
-    },
-    {
-      "id": "p_reading_news_2087700646",
-      "title": "В Новосибирске открылся книжный фестиваль «Новая книга. Зима» - Год Литературы",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Год Литературы.",
-      "emoji": "📖",
-      "sourceName": "Год Литературы",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWVI2QzBnQTV0ZUl3Q25RRmNxMEIwY0VBZThyR0U0cGJxRVFkaG5YVnpaMm1pekw0Z1FTWWtheE5wZjYtWGs2TVRwM25NRTA4cFdhV1ZfS1FCQ05mdGVlc1dzc05WTVRDeV9vS05pMzZQdTlYRm55WmNYWllEaTFmTmt2Y2hMSzdCWDFiYV9fRmlWRFk5ZWdtTEtIUXY1UlJMQ0tFbGxScjQ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-04T10:42:06Z",
-      "likes": 41
+      "publishedAt": "2026-12-04T13:49:06Z",
+      "likes": 87
     }
   ]
 }

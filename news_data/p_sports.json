@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-04T16:57:09.893014Z",
+  "updatedAt": "2026-12-04T20:44:52.614821Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_2408240996",
-      "title": "«Салават Юлаев» победил «Амур» по буллитам в матче регулярного чемпионата КХЛ - Рейтинг Букмекеров",
+      "id": "p_sports_news_1855445246",
+      "title": "Роналду забил 988-й гол за карьеру в матче чемпионата Саудовской Аравии - Рейтинг Букмекеров",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
       "emoji": "⚽",
       "sourceName": "Рейтинг Букмекеров",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORnRXckREVnlXaVFYUi1CTXBTY1JoaXRaQUFSUTJON1FuY3JlOTdldjJaRW01LS1WVXpXdXZfWlZKTW1LZVdRU1dhYUNJOXdJMmpIbTJLLV80S3F2aWs0WWl4T2ZPNkNqVDBENkJNQVlmbURXRlZNakl0VjRrSEFHTzQ3TUtBY2hQNlRaNFIxd0JyUzlTcU5Jd1FvWk0tRkNoXzlheWV4MFlvZmZJT0tBYld3?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObm5xS0FMUFpEdUZiSHc2RHdUOUZGOUdzVWMzdXBnUFRKUDN0VWlqdllzck81bl9uT0MzdVcwdldQbUpGSnBKcWZWc0p6bTJzX3BGV0lFMmU1QUVlRmNXcGRiTDVSOGVFb0thMTkxbVRwaG1BdkJpQUpDanJ4Z05DcTdaMy1PbmhYNjJMU1RQODN0QUdSUGZMc3FSemRsUjBpVnA1d1BMT05USVE?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-04T16:39:57Z",
-      "likes": 41
+      "publishedAt": "2026-12-04T19:14:17Z",
+      "likes": 20
     },
     {
-      "id": "p_sports_news_1808872469",
-      "title": "Овечкин провел заключительный гостевой матч против Эдмонтона в НХЛ - StavkiPrognozy.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
+      "id": "p_sports_news_3994108345",
+      "title": "Лос-Анджелес Кингз — Миннесота Уайлд | Сезон НХЛ 2026/27 | 04.12.2026 - Rusbiathlon.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Rusbiathlon.ru.",
       "emoji": "⚽",
-      "sourceName": "StavkiPrognozy.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTdQVU00SGVyZ044aFhzVEVlNThuRDE3Y0JNQXcyR0ZzYWVFeklySzQ3T29JaFJLbHNINThlbTNVdDA1TVpxWEs3Q2paaFhxOG8xNmczbnczWUs4X1NVeUREbE9wVGRvdzRqZU9rRzBKRkh1WEpvaG4wQmNWZnNxcUNDZC11V2JOeVI3ajlNVTV2NURNUFItSml1UjVJRFF4N2VvajMzOUNyWTlXMEtoYQ?oc=5",
+      "sourceName": "Rusbiathlon.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WRGF0aGxhU1VodXJrbXBHTkZvUFpxTHF6cTVpRTVmZ1FpaVJLSmZCUlB6WFFyZndjX1lSdXVWQmgyU0haRm9hNXZITjI4M1dIcThkNkZIdmc?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-04T16:36:47Z",
-      "likes": 33
+      "publishedAt": "2026-12-04T19:10:32Z",
+      "likes": 36
     },
     {
-      "id": "p_sports_news_2337745543",
-      "title": "Сергеев о матче со «Спартаком»: Готовимся победить - Рейтинг Букмекеров",
+      "id": "p_sports_news_2338405966",
+      "title": "«Торпедо» обыграло «Адмирал» в матче КХЛ благодаря голам Сероуха и Скворцова - Рейтинг Букмекеров",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
       "emoji": "⚽",
       "sourceName": "Рейтинг Букмекеров",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRUdXUW5abENkOERJczRlMFd5VnpmSW1YUlNyQVhuRHRETEJ0WDJJUFZ6SS1HYVRxRTRsTG4welJFY0tzWFBrb054Q0ZQODdFeV84STNMbVYzdGxjQ3NEN3lvcll3bU5DQlZFWkVkbEhvTE8xcWxjcm14ZWVnMTJ6Q1AzMFlkandnYzhj?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMDJIMDMwUkhZczl2d3F1OTV4R3FSRDB0WGJ6QW5xNHF1cUZyZWh2ME5IV3JDLVZ2S2RiUEdxR0pONFVjWGEtY0tKVDJOLWRaOWlZTmd0TXBqbk9EYXo4QXpKX05fMVRhTTZMMU03STlKWV9DYkVEdUFFZk9tNTB4M0Z3MEtDY3dPSjc2UTVxb0piOW9XUjJreHBqWE5OLVZtMV9wNUVNc2RkeUFSd3c?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-04T16:33:00Z",
-      "likes": 55
+      "publishedAt": "2026-12-04T18:54:57Z",
+      "likes": 79
     },
     {
-      "id": "p_sports_news_2381043129",
-      "title": "Крис Патрик снял все вопросы по безголевой серии Александра Овечкина в НХЛ - StavkiPrognozy.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
+      "id": "p_sports_news_4109182667",
+      "title": "Гукеш и Синдаров сыграли вничью в девятой партии матча за шахматную корону - Рейтинг Букмекеров",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
       "emoji": "⚽",
-      "sourceName": "StavkiPrognozy.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTUtjMkQ2MnVnUmFoNWlhYVNPTWRGN1hXUFBSM0hzSC1MT2lkNlhIdDlpR2h2Q3E0TjdlbFB0MkU3dWRhSF9MQ0xyaVJJZFZTQ3d4VmxoOTRJNF95WmJTWExtbjh2VFJ0VC1zM2QtMXROamxPb2pLdk1WYklGcVNjcHZKYjdlenNWSEwxalI0NmZfc1R6Sm5FVVFNUTRXbHc4Rzg1SDJmVld0eThiTnY3blFVUXhZZDhUVUE?oc=5",
+      "sourceName": "Рейтинг Букмекеров",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSTBaV196TkhHdE9mamotRzZXTGhCWVlIMDNIVmZVNmwtbkpSNjlLVTl6ZGtiSDd2Rlg0dmFKaTJmZ09BSmRfVFlOcmxuZHEydXo5OGNCajhaMTg4eEgxZTZMX2UyVzBtNGY4aGxQWHNjdlZLcGs4QUFuSTNJZlJLQWo1R3F2TTdOOHd3UjZhZEVaSlZVMVNtSDhTaXRvTUozbnRLT1NFTTZJQWRyQWVNMkxmck5HQQ?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-04T16:10:43Z",
-      "likes": 73
+      "publishedAt": "2026-12-04T18:45:00Z",
+      "likes": 29
     },
     {
-      "id": "p_sports_news_2665408511",
-      "title": "Сергей Фёдоров снял завесу тайны с позиции игроков НХЛ по сборной России - StavkiPrognozy.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
+      "id": "p_sports_news_827869434",
+      "title": "новости: Валльстедт забил гол в победном матче против «Кингз». - NHL.RU",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: NHL.RU.",
       "emoji": "⚽",
-      "sourceName": "StavkiPrognozy.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUXE2TkdwVFVuWVRPemxfYmVmV0syekpnbEpnYTBKaXp0Mzd3NnpaVmxVbEQ3UTZ1VFFldVB6eVdBQTRWOVpKaEpXYklmejQwVXBfVGM2Vno0YXdraEtYUnY4LTBNZHJneHVCeTJ5NnFaZGJMdGhlaEp2S2o0MzR5WElVN3V3MjRsNE16U29GMnF2TGNzTlJQV2pCZHdka2dWTmFULUZvVjZkQThZaWlUUEJwSGlScGQy?oc=5",
+      "sourceName": "NHL.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Bek9PWms1Y04tNFhzYzdRUUZsa19QTHhTQlRhNGlsb094ZEdydURpVnpkMTRSbHNDUmVFbWEwWmlFZkZfWDRIM3Jpd3g?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-04T16:06:08Z",
-      "likes": 43
+      "publishedAt": "2026-12-04T18:43:24Z",
+      "likes": 27
     }
   ]
 }

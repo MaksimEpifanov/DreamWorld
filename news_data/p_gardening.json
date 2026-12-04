@@ -1,9 +1,31 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-04T16:57:09.893014Z",
+  "updatedAt": "2026-12-04T20:44:52.614821Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_258173730",
+      "title": "Неугомонные дачники не заканчивают сезон круглый год: скупают теплички \"всё включено\" и растят на б…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Progorod33.",
+      "emoji": "🌱",
+      "sourceName": "Progorod33",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE95anR3TjFFRzJFcHg1N01nX081eXl4emtOa3N0eTNPdkFpRWFSQ1ZzYkxYX0RzU3A5RUlzTTZyVS11UzE2LWY2Wg?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-04T19:04:00Z",
+      "likes": 48
+    },
+    {
+      "id": "p_gardening_news_3348741777",
+      "title": "Помидоры на подоконнике: шаги, которые помогут вырастить домашний урожай даже зимой - ТСН",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: ТСН.",
+      "emoji": "🌱",
+      "sourceName": "ТСН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTWxpWlZpU3QzcEpwTjNQNklpVnFxcTVfYzJ2Z1lUQ3JvajNWSVJkV2N6bl9CcGpBTnctcGN5ZEdRbmhXcGJqMk4tcFZ6SEtRS0lfM1FfTEhtNExTYmliTl9xbFpJaU1XMWt4WTFMNlNYLUhSXzFPaEE2ZFd0bFVHQmNERmdsZllVTHlDWHFBcHNFQWJ0TmQ3Y244dS1Gbld2czlCTXRqVUxaaEdFeng3LXV6YUdPS2VrYUU0WGRoWGUxbVRTWG1wSmJieVFuOWxk0gHWAUFVX3lxTE5qclNPN2U3NUtEOUVSd0pkNVZzSldsUXRhbHpRQ1NDNlhKUlN0eEQzQ1RvWjNDalR0MnF2OEtTd3ZZU0RkZWxUcXZxNEdCcXFPRHQ5SDZyS19CV2pxd3lHdHAwcnlfOE5Kb3IzTUpKSlBXT2VVek1CT2JQTFBrOWNIQ0Vac1hScHp4OHdEWG5OdWxvTk1ONVpHUTAwUTg1SHExWFdCYlBRSFZDazh2SHBvQThaMHlLZHNfRnJNNnpkRHBYVnZGa2Y3dWJkeTE5T0FsMTNGelE?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-04T18:34:01Z",
+      "likes": 43
+    },
     {
       "id": "p_gardening_news_2369266444",
       "title": "Желтая малина: 5 причин, почему ее нужно посадить вместо красной - Своё Фермерство",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-04T11:28:00Z",
       "likes": 37
-    },
-    {
-      "id": "p_gardening_news_3093207442",
-      "title": "Урожай клубники станет вдвое больше: простые манипуляции после схода снега гарантируют крупные слад…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Про Город Ярославль.",
-      "emoji": "🌱",
-      "sourceName": "Про Город Ярославль",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9QQjcxcGs0QkRGaENndXZxMmNWbFN5N2c3UWZSVDV5ay1TM2h2V3ZidG1qay1MWGhXbHdGSzBUQ1RrWE9lT0JXYw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-04T03:45:36Z",
-      "likes": 46
-    },
-    {
-      "id": "p_gardening_news_3024137345",
-      "title": "Выращивают яблоки и виноград вопреки морозам. Иркутскому клубу садоводов-опытников имени Томсона ис…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Иркутскинформ.",
-      "emoji": "🌱",
-      "sourceName": "Иркутскинформ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYjJBM3J0UlhrZlZvWDJpWElrcjludEczNHpfQmJDZEZTZmh1bm5FYjV0VU02LVJLMTFMMWxvMlpJWHFqZHJJSkZPVHNra09Gb3BRdW9xMGVxXzNhaUExb1F0NWtQRDNYNlNYS2xaalc0T3ltbU5GaE5Remx3d1lsTnFyN1FNWFcyRzh1cTFRSVZNLVlRSkNub1NKQi10T3NaWHVCX0pSSFBNWERLdVkyQm10S1NCZG5nYVd5YmZfc1BRYmI3Ul9pSm5PenJ2YmhMeVZWTEowT1p4dEVFQkptODB2QklzQktzV3pMWU43b0k?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-04T02:08:16Z",
-      "likes": 36
     }
   ]
 }

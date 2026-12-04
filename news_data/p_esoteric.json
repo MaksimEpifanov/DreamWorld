@@ -1,6 +1,6 @@
 {
   "planetId": "p_esoteric",
-  "updatedAt": "2026-12-04T16:57:09.893014Z",
+  "updatedAt": "2026-12-04T20:44:52.614821Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -38,6 +38,17 @@
       "likes": 51
     },
     {
+      "id": "p_esoteric_news_1409831154",
+      "title": "Расширение горизонтов, новые знакомства. Что будет у Стрельцов в декабре — гороскоп - 72.ру",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: 72.ру.",
+      "emoji": "🔮",
+      "sourceName": "72.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fVjFNZGNfeDU2T0Y0NTJiMUJhaHNRVjljbE9mLUVkVWdZbjJOUFl2SVN3SlJ3aHRzZWgzdF9yNmJaa0dpWHVudjZUdlg5eDJEb211MVJVX2FlTmNtYWpDZGJRMA?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-04T08:22:00Z",
+      "likes": 10
+    },
+    {
       "id": "p_esoteric_news_1583230133",
       "title": "Гороскоп Таро на 4 декабря 2026 года. Скорпионам откроется правда, а Водолеев ждут новые знакомства…",
       "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Meta.ua.",
@@ -47,17 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-04T07:23:00Z",
       "likes": 78
-    },
-    {
-      "id": "p_esoteric_news_2841574382",
-      "title": "Гороскоп на 4 декабря по картам Таро: Тельцам - проблемы с деньгами, Водолеям - память - УНИАН",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: УНИАН.",
-      "emoji": "🔮",
-      "sourceName": "УНИАН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdC1XWTRZVEdHeDAwQlloUlNIckhhZUY0ZEwwOWJ3RHotZjQzcmJhaDNoSDR6ZU9VeTk1cXRzRTlFSW1OVk05Q1ZzRVk0dDdONGNIYVhPU0pBUURvLUo4SUp2aFF0UGc3OEotV3FkT3NDd0gta2RnRy1XMkpUbzRZbEdRa1pIcUJkSVlwb3FVLVl0YVF0YURLTHNnQjd2dFRIRE9Vb3k1cHUtOTNIYlYwS1dyOGdWN0k2emtoazVhN2thMUdZd09oN2ZGa2Ezd3fSAdQBQVVfeXFMUDdJbmVzOWJEcFNDb3pLbVVsVXJvaXB4dVVZWVhHSDVMZ2RDak43SGhLcTFUdkNIY2tXWmNDNnEtdXVtdXB3LU4yOWdWS1U5cmtRLU16cmNoRk9XUHVHUlFPc0hhUVAwaHltcUc1N2hnOGJPWGNlSG0xZXl4R181OEVETm9TRm1FdUdRTlFYd0JiZ1lCLURyN3p3WGlxa2V4dE9lMWhiRjBaLTFnU1dibm1vWTdvQWNTWHlDWElUb2JwMFU2OXhxNU5WZU1aZU9wUkM2d0c?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-04T05:20:00Z",
-      "likes": 59
     }
   ]
 }

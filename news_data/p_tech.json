@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-04T16:57:09.893014Z",
+  "updatedAt": "2026-12-04T20:44:52.614821Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_3569928884",
-      "title": "От настороженности к привычке: как технологии меняют наше представление о приватности - Лайфхакер",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Лайфхакер.",
+      "id": "p_tech_news_2819048316",
+      "title": "Компания Qualcomm в марте следующего года представит специальный чип ориентированный на задачи ИИ д…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
       "emoji": "💻",
-      "sourceName": "Лайфхакер",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BXzBzeFVwM2d1OE44ZGFLdTd4d2VpS2g2UWNhUlBxcVVIUDYxbHROWV9HU2NqdnlTLUU4MGliczlXVGhHbDhGSVpsa0s5czdXTlHSAVdBVV95cUxOQTMzSERJWTQ1b2Y4VGNlTHRYQzBTYklzZ2taNzF5NUxKOEZLWTZ2LXhURXNfUnA1MDVZQ1N2ZjRHVGpMTG1ybWhQVV93c25zMndvSW5tYlk?oc=5",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQY3RucUp6VktqU3NUWVM5UVAzMXpadlY3TTlzUVF5MlBHWEFVMzM3NDBuNi04eEhCTkMtNE1PYzdSUmNRRFRtdVpoOTgySWdhTnQxYkliLXlFX1hYZGsycWZtNy1VVGprTUJkQl9Sd3N1MEs4clRPYl9DZ0VpVFFqYmo1UXVzQ1htVThZcHlCdXVZOWl1SXIzX25CSDZHLWEyUS0yZDdXRmZqamN6RnAyZkxWckZVT1lrTjdFS0pCd0JjMEtTVE9FZmoxb0lNcjhFekRFdmUzaHBTYV9wenl4TEZEak9XUUc4cG9IUkszMkhUUlpFaXMtY1RaeTZKRFVfeXfSAYICQVVfeXFMUGN0bnFKelZLalNzVFlTOVFQMzF6WnZWN005c1FReTJQR1hBVTMzNzQwbjYtOHhIQk5DLTRNT2M3UlJjUURUbXVaaDk4MklnYU50MWJJYi15RV9YWGRrMnFmbTctVVRqa01CZEJfUndzdTBLOHJUT2JfQ2dFaVRRamJqNVF1c0NYbVU4WXB5QnV1WTlpdUlyM19uQkg2Ry1hMlEtMmQ3V0ZmampjekZwMmZMVnJGVU9Za043RUtKQndCYzBLU1RPRWZqMW9JTXI4RXpERXZlM2hwU2FfcHp5eExGRGpPV1FHOHBvSFJLMzJIVFJaRWlzLWNUWnk2SkRVX3l3?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "likes": 37
+      "publishedAt": "2026-12-04T18:40:10Z",
+      "likes": 74
     },
     {
-      "id": "p_tech_news_2785375303",
-      "title": "Умные очки и наушники с искусственным интеллектом набирают популярность в России - TKS.RU",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: TKS.RU.",
+      "id": "p_tech_news_777953775",
+      "title": "ИИ-сопроцессор Qualcomm: память на кристалле - DGL.RU",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: DGL.RU.",
       "emoji": "💻",
-      "sourceName": "TKS.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdVZQTkFZWThudkQtZE5RZUR1Z1JOWjh4ZWh2NG10SUhRa2hodDlXdlE5RkQ3dy1YWFF3RFZTMWJKMTZrVmtzOUlSNnJ1ZmlqNVlycjJCdW10anY0SC04OVA0RFZCcm5oMFdwSC1EdXZwUU5vejBuNTBOejA0WUV1Y2xYQmZJczNoWWdPNTNmMFdnRnZpaHplZmFkV1dheWs4WE4ta2tJQ2UtZ05vYk85OURVdXFGRmJLd2RSZlJRZnN0Z2JXblRJLWctUWc?oc=5",
+      "sourceName": "DGL.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1aV2QtNExURmhYeE94Mzc1ZllzaTloV0pJUnB1MGJHMWtXaGZCMl9QbTJnWUlQT1RhRjY5OTByX3VDZ0tMa2lWVUVFdElrNVhvQkNFU2Y2YWJDT0p0NUhRTEc5X05BUUp3T2Z6V1pyV2I1WTJkZUs0ZFFR?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-04T14:48:00Z",
-      "likes": 20
+      "publishedAt": "2026-12-04T18:36:34Z",
+      "likes": 55
     },
     {
-      "id": "p_tech_news_2776825263",
-      "title": "Сбер запустил ИИ-переводчик русского жестового языка — банк откроет бизнесу доступ к технологии - R…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: RB.RU.",
+      "id": "p_tech_news_2816012529",
+      "title": "Meta обдумывает выпуск смартфона вокруг ИИ-помощника Muse - Свободный взгляд",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Свободный взгляд.",
       "emoji": "💻",
-      "sourceName": "RB.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ0JPcWdFbUxGb2lORTBQSXNyTWtYNnpjbko2eVpHdVo1RFZpdlVNb1BZaGI5VzNtUVNQSjZ5TFhVbzlYYWRwUmUydTZCUFRDczRGY29XRHIyUmJJalZncjJaT2NiODI0S0VIUnBNTktJTEJKQTZzM19uanJkZ1pvTWdDTDZaM1U5QUlMYy1zWlRaZlZ5dzZ2Nm9kaC1ZRnJOMTcwcWJIeHJMWTlVTGZISkoweTZLTEE?oc=5",
+      "sourceName": "Свободный взгляд",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdUxIYVY0X0NLMXpZQjQyUHByUDFYWjY2ZXV1dm0yWXNUT1BDTHJac3JLT2h0VXdoR2h1LTY4bFpUSk85WEVvaUEweWNxNzlVTm1TbDhlS3hYeVNYYUxtdlp5RjFRVGlIYkVpR2Z4aThWbG9MYlBfZWx5emZTeHFnOExEbzBmLVo5cVlWTXRSNjB5NC1RXzliOWJHX0lnd2M?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-04T14:40:00Z",
-      "likes": 78
+      "publishedAt": "2026-12-04T18:21:31Z",
+      "likes": 56
     },
     {
-      "id": "p_tech_news_1963395390",
-      "title": "Китайские ИИ-модели выявили десятки дыр в экспериментальных системах шифрования - 3DNews",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: 3DNews.",
+      "id": "p_tech_news_609813990",
+      "title": "Meta планирует запуск смартфона вокруг ИИ-агента Muse - Подоляка",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Подоляка.",
       "emoji": "💻",
-      "sourceName": "3DNews",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE95N2VnSV90LVMxOXYtRHBJdERPa1FJc0xFRHdCR0puT1YxSnVKbFlwRUJyYnJFQjVzQm1qX0V30gGwAUFVX3lxTE9XUFItUXZ2V0hxM3hkWnZwUVRsRnhVRktWRXM2eFFOdjdhck5ZeXA2cVFRNkpuTkR5U0tpaWdsMlcwZml0T2JnRHlHYXlSa0gyc3d3REpsdDRqa0FoZkJyMmpSMy1YWjJ5aXFIZ0s4bldwalF2bTMzUG5OSVkzYnI3WUtlT3YtUjJockU0dTlQRW1tZFpJOTFMVXk0WEE1bWFQSVBMNlVvNkFtYVJsNmk5?oc=5",
+      "sourceName": "Подоляка",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUGZROTQ2MkRaZVhTOUhfWERyR1lhaFpNWEZVQWJWbnJ6eC1WQTlJT0VBRHp3Z1VsU3RvWWhpcmMwakdfLXV6Zl9pVlJKTzZ5ZnJpcm1RWElhclByOWhkelhKRUpELTI0RDVQNXVXSmlDZFVGT2wwQlFpSFkxOXFJcQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-04T14:23:00Z",
-      "likes": 68
+      "publishedAt": "2026-12-04T17:55:13Z",
+      "likes": 71
     },
     {
-      "id": "p_tech_news_3825757183",
-      "title": "Samsung покажет новые телевизоры и гаджеты на шоу в Лас-Вегасе - Optimism.kz",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Optimism.kz.",
+      "id": "p_tech_news_1929823485",
+      "title": "Использование беспилотных летательных аппаратов для задержания преступников, применение искусственн…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
       "emoji": "💻",
-      "sourceName": "Optimism.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQllaVXFOQk5vV2dwQm4yTFVuSDVuSWRrTVgwTjQxRGNqVjhTT093VlY3X0g2LVZaRnlaT2ZLR3YwRzJJTzdkSndNMDJsTi03dWx3YzNWRVpPdHBERmFwM2wzTkF3NmVTZU1YT3BobVhQNzFaNWs2VFY0LWhMa09vd0pjTFFPbnVCUml2NXRqRm5NWFhXWFJfeWVXRUpWZw?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQR2RNSENRRTViMHlDOXB6N2pKQ2ZIMVcwblBjZHYtX3hYaDdicTJ4c1RMNmFBWFhfajlLVHFoSi1xNGxDcURTbVVfMmxnaUpodHlRbUJEbjFKNEpSdzlRVnJtZERZVmlDRkt2ZXBfeC10Z254RHZwb1BxVTBKUWEtc1puYmktcDRYT3pTa2xnR3l6OF9mS3Nr?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-04T13:37:46Z",
-      "likes": 24
+      "publishedAt": "2026-12-04T16:44:56Z",
+      "likes": 63
     }
   ]
 }

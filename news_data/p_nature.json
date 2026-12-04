@@ -1,6 +1,6 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-04T16:57:09.893014Z",
+  "updatedAt": "2026-12-04T20:44:52.614821Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
@@ -38,26 +38,26 @@
       "likes": 68
     },
     {
-      "id": "p_nature_news_1397118860",
-      "title": "В заповеднике Ботсваны сломался водяной насос: погибли более 40 слонов - NEWSru.co.il - NEWSru.co.il",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: NEWSru.co.il.",
+      "id": "p_nature_news_3696253088",
+      "title": "Экология глазами юных исследователей - Казахстанская правда",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Казахстанская правда.",
       "emoji": "🌲",
-      "sourceName": "NEWSru.co.il",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92NUpGTFBXT2hwVzAwRWdjNFJvbVRlM2ticXZLWkY3MFFQem5hY3Q0TEc4QTB1N2dKZEItSUNjUUxhYWJnNE9ON21IMjhfUUpHVzdsYWhpVlJWMjBYb3UyWU1XTWVzbFnSAW5BVV95cUxQdnoyVXI2a2J2emhlTnBFS1FhNTJmMEtPQmVLeTd4R1ZyT0NfazJyZjZqa3VRc2hUMDRUSWpxWVYydW55SjJGWENiRUduZXJnUmhsTElNcVVMSjllLWRKclAyYzAwMUlud1M4WWxkZw?oc=5",
+      "sourceName": "Казахстанская правда",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nQVpxeVR4MGJfNUNteFczbTdjcWtvQWdDc3FQWnJHU2ZhOHowX1NQRzZmS182T2g1eXBiYUJmQUVjSVFJQUd2TmR6eEtpeG9yZDhZb3dXRTRVdmlfWVdfbWd2dk9wd1djbkFMNEJTTQ?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-03T17:43:53Z",
-      "likes": 50
+      "publishedAt": "2026-12-04T01:47:42Z",
+      "likes": 28
     },
     {
-      "id": "p_nature_news_1341822434",
-      "title": "Красота дикой природы: северные олени из Красной книги ушли в горы на зиму",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: 5-tv.",
+      "id": "p_nature_news_1770780882",
+      "title": "Шэньчжэнь показывает странам АТР пример гармоничного сосуществования человека и природы",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: steppenews.",
       "emoji": "🌲",
-      "sourceName": "5-tv",
-      "sourceUrl": "https://m.5-tv.ru/news/5097901/krasota-dikoj-prirody-severnye-oleni-izkrasnoj-knigi-usli-vgory-nazimu/",
+      "sourceName": "steppenews",
+      "sourceUrl": "https://steppenews.kz/aktualnoe/shenchzhen-pokazyvaet-stranam-atr-primer-garmonichnogo-sosushhestvovaniya-cheloveka-i-prirody/",
       "tag": "Природа",
-      "publishedAt": "2026-12-03T02:06:00Z",
-      "likes": 68
+      "publishedAt": "2026-11-23T16:00:00Z",
+      "likes": 58
     }
   ]
 }

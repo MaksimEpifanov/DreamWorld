@@ -1,9 +1,20 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-04T16:57:09.893014Z",
+  "updatedAt": "2026-12-04T20:44:52.614821Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_travel_news_724267462",
+      "title": "Хошимин запускает Неделю туризма 2026, надеясь увеличить расходы туристов в пиковый сезон в конце г…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
+      "emoji": "✈️",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPczgxd3JnNTVuUk4xWDNJXzhhbVdQUTktVmhxSlNJV19wb2hUdURDS2xnWE1MVjVoaVBpR2hGakxsQWRpRGg0WHJsbE1hNVpYckVFeExJUWoxVjVQVjd5TTFRSEw5Vkk2VWR3NEJMeEU0MGJvN0UwNWpUcXl2cWxvRF9kdnN4QnBrSDk3RGJDbVAwMHVnUUI0NE5yMlAxeEI3eWZaUDd4Njc1ZzE0NTJmc0hBX2FRR2M?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-04T17:05:05Z",
+      "likes": 83
+    },
     {
       "id": "p_travel_news_2149823897",
       "title": "Экскурсионный туристический маршрут из Ленобласти выиграл премию Russian Traveler Awards - 47Channe…",
@@ -27,26 +38,15 @@
       "likes": 87
     },
     {
-      "id": "p_travel_news_3706762148",
-      "title": "Китайские туристы после отмены виз стали чаще выбирать в России квартиры - Интерфакс",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Интерфакс.",
+      "id": "p_travel_news_951246653",
+      "title": "Успеть записаться: Евпатория приглашает на две бесплатные экскурсии в декабре - Туристический порта…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Туристический портал Республики Крым.",
       "emoji": "✈️",
-      "sourceName": "Интерфакс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZS19hMG1ZRVo0Wm9MNWd3aEFYSThMMVVvOUo0dU0tbkdGY2N1UHN0UDFpZFhab1JQdkE2YTh5VVZWWVp6VENwaGgwNjJGS3fSAUtBVV95cUxNNkk0REs4d3RxV20zeFhnd2RoMWNsNWZUcTduN0pjUmNCM3JUbGR2T2F6X0NBZFJPXzFHb0NjSHVBclVISnRQd0ZjWTQ?oc=5",
+      "sourceName": "Туристический портал Республики Крым",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBEWndzd2VYYms2ZjVXQm4yLXluMDZ2TS1ZR29aOEQtY1NPNUpNYTdBOW80YWMzT0FzUTU2LUcwRGZPWWZUQWJFVUZVT0xZNzNmMmdFX1lLWnpGSkxXZkYzQ1pjcng?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-04T14:17:00Z",
-      "likes": 47
-    },
-    {
-      "id": "p_travel_news_2169416394",
-      "title": "Главные курорты и города Европы объявили налоговую охоту на туристов перед сезоном-2027 - Tourprom",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Tourprom.",
-      "emoji": "✈️",
-      "sourceName": "Tourprom",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1sOTBhdzNkLXZTZVJQcEFaczNVWUVMbDVhZGdYdHoyREluakphOVlXdlM0bExxdmZDeHpNY0dXRjRXVjBSWTRlaE1B?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-04T14:13:10Z",
-      "likes": 81
+      "publishedAt": "2026-12-04T14:20:00Z",
+      "likes": 17
     },
     {
       "id": "p_travel_news_4122616738",
@@ -56,7 +56,7 @@
       "sourceName": "Check-point.kz",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zM3lhNlZycnRzbHNvMVUxR3ZCcUZHR25sdWcwU0pHNTgwUldpSXF2cmtFQzhoMUJOSDA5OHg3c1VrVG5NeVJrWlRwX29JNFJ2aWh6SVJn?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-04T14:06:58Z",
+      "publishedAt": "2026-12-04T14:11:52Z",
       "likes": 79
     }
   ]
