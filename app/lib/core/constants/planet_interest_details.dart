@@ -2,18 +2,15 @@ import '../../data/models/planet.dart';
 
 /// Подкатегории интересов для детального выбора внутри планеты.
 class PlanetInterestGroup {
-  const PlanetInterestGroup({
-    required this.title,
-    required this.items,
-  });
+  const PlanetInterestGroup({required this.title, required this.items});
 
   final String title;
   final List<String> items;
 }
 
 /// Каталог детальных подкатегорий по сцене планеты.
-const Map<PlanetScene, List<PlanetInterestGroup>> planetInterestDetailsByScene =
-    <PlanetScene, List<PlanetInterestGroup>>{
+const Map<PlanetScene, List<PlanetInterestGroup>>
+planetInterestDetailsByScene = <PlanetScene, List<PlanetInterestGroup>>{
   PlanetScene.fishing: <PlanetInterestGroup>[
     PlanetInterestGroup(
       title: 'Виды ловли',
@@ -190,6 +187,7 @@ const Map<PlanetScene, List<PlanetInterestGroup>> planetInterestDetailsByScene =
       title: 'Автомобильные интересы',
       items: <String>[
         'Спорткары, тюнинг и автоспорт (Формула 1, дрифт, ралли)',
+        'Дрифт и контролируемый занос (дрифт-серии, техника, тюнинг)',
         'Классические и ретро-автомобили (Youngtimer, олдтаймеры)',
         'Мотоциклы и байкерская культура',
         'Внедорожники, джиппинг и оффроуд',
