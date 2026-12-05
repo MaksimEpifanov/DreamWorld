@@ -1,63 +1,63 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-04T23:19:15.771502Z",
+  "updatedAt": "2026-12-05T02:25:29.315510Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_travel_news_3762739965",
-      "title": "Не только море: чем Зеленоградск привлекает туристов в любое время года - Самара Говорит",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Самара Говорит.",
+      "id": "p_travel_news_1885075144",
+      "title": "5 000 рублей в день — и живу у моря, как на Бали: 7 мест, где отдых стоит почти копейки - PrimaMedi…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: PrimaMedia.ru.",
       "emoji": "✈️",
-      "sourceName": "Самара Говорит",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQanBfMHN6UzkxdEFfQmR2RE9QODZ3SmJZa3FGQVVHeE5JVC1WSVdnUW92eEhaOGViQ0dUMFBaSEVNb3RwMTFOREZFR2VuQ21jMV9lQzRUc1V4ZE4tYkhxelBkSnNWdWhZVWozWmc5WjZHY0ZlZUlQdTI3ZFNwdDJ2b3YzUks1a0hYOUFnTTJkY1FfMTJyd1NMTUpXYUlxZEFYb3RmNGpYcjJGbmlxeGpMWUx6bw?oc=5",
+      "sourceName": "PrimaMedia.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rNGhWbjBxNmVRbmEtNWZneGNSVmY2eXJrZUZnczFpUjV2R3pXZFRzXy1wc2cwQW1Jd0xpcXA2a1BZVENnRGpES1MxQQ?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-04T23:05:02Z",
-      "likes": 86
+      "publishedAt": "2026-12-05T02:20:00Z",
+      "likes": 69
     },
     {
-      "id": "p_travel_news_724267462",
-      "title": "Хошимин запускает Неделю туризма 2026, надеясь увеличить расходы туристов в пиковый сезон в конце г…",
+      "id": "p_travel_news_4147532772",
+      "title": "Конкурс на лучший экскурсионный маршрут «Абакан гостеприимный город» определяет победителей - Абака…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Абакан 24.",
+      "emoji": "✈️",
+      "sourceName": "Абакан 24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQMU5wWW9vdmVUNzNialR4RDNZandSSFZ2QnM3RWNhOW5USXAzZ2h0M2FnZ0JUOG5vaFFkS0RQczNZaDlxSGpqQXFCcTczRUs5UWZPcmswWkoyVXkyNkQ1QUktQTBsWkowZFdGdm4wQTdvT0N0enJCTThBODc2LWdaMFU2MlZwejdyaVBWOVg2Mldmd0ZWbmdWdUJKOXR0UlNhVnJmTGZfVTZ4T05iZG5mTDhST2xsTGg4RjNTYnM0THdpU3JRN2lpZnRXMER5ZVVIdmhqWkp1SFV0VHZ6eG5PbHBjUHB3OHhXNDZuU1RnN2NzYklXRHQ5eHMyNnMzX3pwU20wWHRKM0ViQ3l0THBNOXNHNi14VVFIbmR6M1lRSEdCaS00LWNjWVVENnNaSXdpdmRvR2VFLWw0NGlzVURtT3BB?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-05T02:07:00Z",
+      "likes": 80
+    },
+    {
+      "id": "p_travel_news_3359807921",
+      "title": "АТЭС 2027: Укрепление туристической инфраструктуры Центрального Вьетнама и Центрального нагорья, ис…",
       "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
       "emoji": "✈️",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPczgxd3JnNTVuUk4xWDNJXzhhbVdQUTktVmhxSlNJV19wb2hUdURDS2xnWE1MVjVoaVBpR2hGakxsQWRpRGg0WHJsbE1hNVpYckVFeExJUWoxVjVQVjd5TTFRSEw5Vkk2VWR3NEJMeEU0MGJvN0UwNWpUcXl2cWxvRF9kdnN4QnBrSDk3RGJDbVAwMHVnUUI0NE5yMlAxeEI3eWZaUDd4Njc1ZzE0NTJmc0hBX2FRR2M?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ3d1b0tLbXBSV0tDd3JWLUlybHRxMzYydkZZMkY0blRvVXBGTkJJbFExcElfdnZuT3liZTdPcjF0TVFVWWVQcl9uMUtqbXNDSXBNaWF6Snd6aFBLU1ktMTN4cHozaXgwZzl2UkhWcjVDQi14VU01Vm14LUFGd0o4azQ1MHdTVFRleDhUR1lURVlpeFU?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-04T17:05:05Z",
-      "likes": 83
+      "publishedAt": "2026-12-04T23:57:15Z",
+      "likes": 88
     },
     {
-      "id": "p_travel_news_1502592632",
-      "title": "Отдых на горнолыжных курортах становится трендом у россиян - Эпиграф.инфо",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Эпиграф.инфо.",
+      "id": "p_travel_news_729890758",
+      "title": "Не только море: чем Зеленоградск привлекает туристов в любое время года - Lipetsknews",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Lipetsknews.",
       "emoji": "✈️",
-      "sourceName": "Эпиграф.инфо",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWDVqSnE4eHlTOVN2X3d1UmI5enhSNm14R0JHTjhYVEdiVktEOGh0eGpUc2xPU0dEOFdrcWxkZ2Q5U3hYeW9wY1NpX2RZWVlwTThnRmdnZVplTGtsOWtlUWlkMWUyUm91S0VZYjZ2Z1huQnNmSF84THN3NmNVdmRRb0trdU12VEdXbUNfdzFiMjd2dmJ4MmVQcGRkMjUzREg0VExjb0g3UTMxeHZ3a1YzYmVuS0V2YWY5bkhDSXlVLVJCNFNxMmhpQmhfM2UzSzlaVC0yeWgteXhtdw?oc=5",
+      "sourceName": "Lipetsknews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1Yc1Q4Tk5BTDlsYmMzcFlHdjFQQnZhNHZLOW9xNmN2VEg1WmtWQkpLaU5IenlaUlZveWtiZzRVSTBqZlRWYVBJ?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-04T17:00:50Z",
-      "likes": 14
+      "publishedAt": "2026-12-04T23:36:33Z",
+      "likes": 61
     },
     {
-      "id": "p_travel_news_3104749710",
-      "title": "Маршрут по трем городам Ленобласти получил национальную премию - Печь.Инфо",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Печь.Инфо.",
+      "id": "p_travel_news_2743371290",
+      "title": "Маршруты, Wi-Fi и SOS: как смартборд Jerry помогает туристам в Алматы - GOV.KZ",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: GOV.KZ.",
       "emoji": "✈️",
-      "sourceName": "Печь.Инфо",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdEliTE9IdjRVM3JMZ0h1T21WSVVudHpMXzFKeE0tMW9rTUZEVlNoRWlud1dycFdhS09HM3I2WDN1MXYwcXhpb1N4TEptUlFUQlRLMkhwQjVSZHZqcExwdGFITmx0c081WmpacmZzM0NzUzZEZWxvbW13WkdfWXQxMzRwTGRJR1Ewc0Y0UFQ1UmItcV9UUkg0Rg?oc=5",
+      "sourceName": "GOV.KZ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90Q3k0dXI0aW1odEd0WVJtU1ZuQmhwV3Q0U2pxbTRhd1hvSFl1WVF5V21NampETTNZd0tsV21LaGZOcHJQRm9kRlBZZmNjYndxcnZCNUZCejJBdklxcS1XYlcxb3l2cjJFSmRjeVIwQWNseWM?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-04T14:24:42Z",
-      "likes": 87
-    },
-    {
-      "id": "p_travel_news_951246653",
-      "title": "Успеть записаться: Евпатория приглашает на две бесплатные экскурсии в декабре - Туристический порта…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Туристический портал Республики Крым.",
-      "emoji": "✈️",
-      "sourceName": "Туристический портал Республики Крым",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBEWndzd2VYYms2ZjVXQm4yLXluMDZ2TS1ZR29aOEQtY1NPNUpNYTdBOW80YWMzT0FzUTU2LUcwRGZPWWZUQWJFVUZVT0xZNzNmMmdFX1lLWnpGSkxXZkYzQ1pjcng?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-04T14:20:00Z",
-      "likes": 17
+      "publishedAt": "2026-12-04T21:56:06Z",
+      "likes": 23
     }
   ]
 }

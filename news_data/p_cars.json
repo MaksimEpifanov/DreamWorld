@@ -1,6 +1,6 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-04T23:19:15.771502Z",
+  "updatedAt": "2026-12-05T02:25:29.315510Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -14,6 +14,17 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-04T12:32:52Z",
       "likes": 61
+    },
+    {
+      "id": "p_cars_news_497788054",
+      "title": "«Автостат»: российский рынок новых электромобилей вырос на 68% за 11 месяцев 2026 года - Тарантас Н…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "emoji": "🚗",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU0g5T01yMWN0Zm1HanlvRXA2T25RSi1KZTg4WTRpYVVCVERsNGlZVW1xU1RMc3RKZzYxNGsyc1NmTWd5WEhZSGhLTkd5b2J0bzl6a25HeWQzYU1YRlN3d3ZWTDJyNV9HYU1NSDYybEVkaUt0U0lLVTQ1ZHN0dngwZEZ5Y0ZVR1BTUXJpemlkaHlzM1FzRHNaT3dsS0wxaWc4ck9lamZTZlhETXBfUmYwWFQ1Rm5JdHhwMDdRb9IBwAFBVV95cUxQeGJNRjlaLUtqQW00d2JHclFBMFhLM0xxeWtSWHhsZ3poSzFlVkRCeS1sblpPdGluSTZ1SzhzeDAxWTc2RnZzZ0lZVndMenBuVzQ2LXhFVFRRaTZTdFZ6OGlTallBMVNtcGpYUmVsMjF5Yjh3SVBlY2U1NFgzOVkyVDlZaU1XbTBvQWcwc1dMVW5xS3MwVFFndXNuTmhXNGh6Rm5uSGFEMkVidzVENFN5bng0Um93VkRTYmZrR3pTSFg?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-04T11:17:35Z",
+      "likes": 58
     },
     {
       "id": "p_cars_news_948002741",
@@ -47,17 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-04T06:33:14Z",
       "likes": 81
-    },
-    {
-      "id": "p_cars_news_3211220703",
-      "title": "Автоблогер Свиридов полностью разобрал LADA Azimut и оценил её конструкцию - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
-      "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT0d2XzZ4WmN0M1dvVzNKSkdXM010UkVkSHlfU2FKclhmYVZDeUJoRXFHcElBaUNydXlPb2F1b0diUFBoTld0SFBzUFg0WXd5LXR2eWVEQUxRZUt3Q2RGdVMtSnZ4Rm01UVhoci1GdkZrbDMtTDhvcnBfdzA0dkdwbzM4S3FPbkVVcTB5d0ZmMkdKbHNOMmJVcE5Qd2VFa3p5eWhORExQZWtMbU1PX2ZudmRZUdIBtwFBVV95cUxOVW5jVlQ2eFRieHlWcWl1Z21OVldUYnJiMkp3TlBfR21naUJkN0hiQk5ScG5IOW1OWlhWdVNMLUU0d0ZKdlBvZFgzbUhkSU1RSWdIanZnRE1yams3Q2JydG5OQnk4VW5lMVA2bkw1aXpDcUl4ZmlwdUpvZlh6ZlNTQzFCZmV6MmdXbjdqUEd2Q0JseEktUUdCeTdnUEdKdHMzemFjTmFKS1N5RFN2Rlg2dXRJaXJhc2M?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-04T05:51:30Z",
-      "likes": 66
     }
   ]
 }

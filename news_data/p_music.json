@@ -1,6 +1,6 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-04T23:19:15.771502Z",
+  "updatedAt": "2026-12-05T02:25:29.315510Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -14,6 +14,28 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-04T21:48:00Z",
       "likes": 72
+    },
+    {
+      "id": "p_music_news_3245924022",
+      "title": "Симфонический оркестр Рахманинова удивляет: первый цифровой альбом уже доступен для прослушивания -…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: ВТамбове.",
+      "emoji": "🎵",
+      "sourceName": "ВТамбове",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOXA2NXF3RmowNnl5UHlDTU9pX2g2bTEzOUE3bTRFMnQ2SW1qV1BwOF9lWXFrREZfOVRMSkNTUmp6MGtJWU5naVE2QUY2MXUwTUR0aGlPSzFINWRxMlppT1NBODhoSTNUcEx6dkFLRXdOR2lwTWtHdmpNczZfbU9iZlJneTZHVmVWZFVPYndYVlJRSV9WUU83Vlc0aXdnb29mYUFQOXFvY18zMkdfSkgtUTZwUURsS011ajJUbnVuWXZYbml3UWg4?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-04T21:07:44Z",
+      "likes": 58
+    },
+    {
+      "id": "p_music_news_3869337711",
+      "title": "Форрест Фрэнк выпускает альбом «The Jesus Generation» - hristiane.net",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: hristiane.net.",
+      "emoji": "🎵",
+      "sourceName": "hristiane.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2NSOFA5M19uWDVITjZmdG5lYnRrWWlBN1V5WjQ1Y0xDZFBKQ19oQ2FFQlR1ZU1NMi0zaEpyMHdBZ2dVYXJYY3BOVFdlTFFtT3V1dy1salhTUTNJbDY4eHQ0cS01aDhwdjM4UDlFN2VscE5uTWJOWFVpdV8tY2VMWUp5VQ?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-04T20:28:52Z",
+      "likes": 21
     },
     {
       "id": "p_music_news_2795277633",
@@ -36,28 +58,6 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-04T15:30:59Z",
       "likes": 31
-    },
-    {
-      "id": "p_music_news_1419211242",
-      "title": "В Воронеже зажжет звезда 90-х Сергей Лемох и группа «Кар-мэн» - prospect.com.ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: prospect.com.ru.",
-      "emoji": "🎵",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSHdhMjlnaGE1TTBuR3VPWTRqZWtxaTZXY1otVURNTUZxWkQ5TG1yX041N0w4S3l3T0d4ZnoxMDRMd0VPNTUySWpZcnhvTXI5Z19YRTlaQkIzbTluaW5uQUNxMmtjdzlabnZsd0ZGTFBvWUtFS3d3dEc2Y1ZTZzBKdnQ5RXcxUXBDWmxGWE5TcmRjWUMyM1I4eXN6TlhRYzU5?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-04T15:09:45Z",
-      "likes": 85
-    },
-    {
-      "id": "p_music_news_1845268737",
-      "title": "«ПилОт» обновили песню «Два ангела» — НАШЕ Радио - НАШЕ Радио",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: НАШЕ Радио.",
-      "emoji": "🎵",
-      "sourceName": "НАШЕ Радио",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8teWtqdGd2cGVta1d4WVl3aTZGdGdLSVVfdFJFYlZYMkphc3FqeHRPTDlaZVVnR002T1U0MHg5OGpEUTVhb1JkZVg5MW9JcGtvZjczVF8tTnllNzJMX1k0S0RSMWdlenk2dnhnU3N5MNIBb0FVX3lxTE8teWtqdGd2cGVta1d4WVl3aTZGdGdLSVVfdFJFYlZYMkphc3FqeHRPTDlaZVVnR002T1U0MHg5OGpEUTVhb1JkZVg5MW9JcGtvZjczVF8tTnllNzJMX1k0S0RSMWdlenk2dnhnU3N5MA?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-04T13:58:59Z",
-      "likes": 67
     }
   ]
 }

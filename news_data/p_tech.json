@@ -1,9 +1,20 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-04T23:19:15.771502Z",
+  "updatedAt": "2026-12-05T02:25:29.315510Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_tech_news_605275178",
+      "title": "Количество транзисторов в процессорах Huawei вырастет на 32% - prospect.com.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "emoji": "💻",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORzFCbnl3OTE0aWxrbVZDVDVEc3FlbFFfNXQ5U1dCVTJ0ejRJQVlGamg4YTBnY1FXeDItMndic3V4alQtdWg2V3hsVkkzaHRoUmMzNERuNFBucmJrLS1nOWlxNFJkVzZlQ0xyVGh2OEZyYnQxTlVRSUxJTUVBblhjY1FCX1hPY2FTM3EyUmVvMUJsREVlYTZOdVp1OVN6VWVubXBrMTR3?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-05T00:44:23Z",
+      "likes": 48
+    },
     {
       "id": "p_tech_news_1778799218",
       "title": "6000 циклов зарядки и срок службы 15 лет: EcoFlow представила новые накопители энергии за $230 и $3…",
@@ -47,17 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-04T18:36:34Z",
       "likes": 55
-    },
-    {
-      "id": "p_tech_news_2816012529",
-      "title": "Meta обдумывает выпуск смартфона вокруг ИИ-помощника Muse - Свободный взгляд",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Свободный взгляд.",
-      "emoji": "💻",
-      "sourceName": "Свободный взгляд",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdUxIYVY0X0NLMXpZQjQyUHByUDFYWjY2ZXV1dm0yWXNUT1BDTHJac3JLT2h0VXdoR2h1LTY4bFpUSk85WEVvaUEweWNxNzlVTm1TbDhlS3hYeVNYYUxtdlp5RjFRVGlIYkVpR2Z4aThWbG9MYlBfZWx5emZTeHFnOExEbzBmLVo5cVlWTXRSNjB5NC1RXzliOWJHX0lnd2M?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-04T18:21:31Z",
-      "likes": 56
     }
   ]
 }

@@ -1,9 +1,20 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-04T23:19:15.771502Z",
+  "updatedAt": "2026-12-05T02:25:29.315510Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_reading_news_974962344",
+      "title": "От слов к книге, или Казахстан между строк - http://yujanka.kz/",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: http://yujanka.kz/.",
+      "emoji": "📖",
+      "sourceName": "http://yujanka.kz/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hMnBXTVdUYjZhWWxrQkpqY29TeHV1VTdHcE9kU1JoQmdiVVc2dU1OVG5SUlRkTnNNY2lmWUZ3MlFzdm5EZXVYaUtjZjhxY0pzZTZuNGxPQ3BRejQzaUxsdzgxMWw3dXBDY3d2X280RQ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-04T23:44:24Z",
+      "likes": 75
+    },
     {
       "id": "p_reading_news_801018049",
       "title": "Артисты столичного театра прочитают на сцене знаменитую повесть о войне - Казахстанская правда",
@@ -12,7 +23,7 @@
       "sourceName": "Казахстанская правда",
       "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSlpyU0t3aUJHbGY5MHJyeXhKR3JPeWhtUlpCNVJZT01KRUFnakszM2Q5VUhyVkR5eGdHa3ZHazhCSUtGU2I4TlViTWpWN2tQV1FJYnJQbjg3bHNfQ2x4cEVjUFY0ZzdKLVlaRzNkekVjajR4U0lvYmJRVGxQd091b1F1Q3RIMkFRNUtiRWt3Mml6OWhDQ0VJSk1PalkzU3hJ?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-04T21:11:15Z",
+      "publishedAt": "2026-12-04T21:19:25Z",
       "likes": 25
     },
     {
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-04T20:26:00Z",
       "likes": 75
-    },
-    {
-      "id": "p_reading_news_3803595120",
-      "title": "The Art Newspaper Russia представила книгу «55 историй о реставрации. 2014–2026» первым читателям -…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: The Art Newspaper Russia.",
-      "emoji": "📖",
-      "sourceName": "The Art Newspaper Russia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15eE5lVFJKMk5DLTF1SjAxTXQ4X0FNZkZfWDc5NGt0b19ENUpuYjE2M2ttUEtIRld4Z3NmY1lRV1lzMXJWR09KYi10d3BKVElMN1pYUnNaVUtkaWFfYzMyYg?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-04T19:58:51Z",
-      "likes": 3
     }
   ]
 }

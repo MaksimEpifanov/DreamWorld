@@ -1,9 +1,20 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-04T23:19:15.771502Z",
+  "updatedAt": "2026-12-05T02:25:29.315510Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_nature_news_2195841971",
+      "title": "70 помощников ждут в Кроноцом заповеднике и Южно-Камчатском заказнике в 2027 году - Кроноцкий госуд…",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Кроноцкий государственный природный биосферный заповедник.",
+      "emoji": "🌲",
+      "sourceName": "Кроноцкий государственный природный биосферный заповедник",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IUHFVS0o0ZWlNdUVQSTNLRWhLdnMyTEpMUlVFeXRLWTZxTVVZNkJyQ1pLMzdNZ1Rmb05tRFU5WndMTDd2MG5lVVBBT2dKTmRicHRWa3haTTE?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T00:07:10Z",
+      "likes": 20
+    },
     {
       "id": "p_nature_news_3535875379",
       "title": "Зоопарк показал новорожденного аддакса, чей вид на грани исчезновения - Моя Планета",
@@ -36,17 +47,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-04T10:23:09Z",
       "likes": 68
-    },
-    {
-      "id": "p_nature_news_3696253088",
-      "title": "Экология глазами юных исследователей - Казахстанская правда",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Казахстанская правда.",
-      "emoji": "🌲",
-      "sourceName": "Казахстанская правда",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nQVpxeVR4MGJfNUNteFczbTdjcWtvQWdDc3FQWnJHU2ZhOHowX1NQRzZmS182T2g1eXBiYUJmQUVjSVFJQUd2TmR6eEtpeG9yZDhZb3dXRTRVdmlfWVdfbWd2dk9wd1djbkFMNEJTTQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-04T01:47:42Z",
-      "likes": 28
     },
     {
       "id": "p_nature_news_1770780882",

@@ -1,6 +1,6 @@
 {
   "planetId": "p_esoteric",
-  "updatedAt": "2026-12-04T23:19:15.771502Z",
+  "updatedAt": "2026-12-05T02:25:29.315510Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -14,17 +14,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-04T17:26:29Z",
       "likes": 82
-    },
-    {
-      "id": "p_esoteric_news_3323015846",
-      "title": "Не будите лихо: 4 знакам зодиака 5 декабря лучше не ворошить прошлое — гороскоп - нгс.новости",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: нгс.новости.",
-      "emoji": "🔮",
-      "sourceName": "нгс.новости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YaFdYbVZSMm9pZmFSX0h6Mnd3OFJNTE1ncG1oZ1BpY1JrSzJTRVlibGt6ZnpJODJMaS1HRi1KTUtsUWRSZEFVc2lQUWt2blB6WXJoLTc4UmUzTnh4TF94aEl5RVo?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-04T17:00:28Z",
-      "likes": 32
     },
     {
       "id": "p_esoteric_news_2938726302",
@@ -58,6 +47,17 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-04T11:03:58Z",
       "likes": 51
+    },
+    {
+      "id": "p_esoteric_news_1409831154",
+      "title": "Расширение горизонтов, новые знакомства. Что будет у Стрельцов в декабре — гороскоп - 72.ру",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: 72.ру.",
+      "emoji": "🔮",
+      "sourceName": "72.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fVjFNZGNfeDU2T0Y0NTJiMUJhaHNRVjljbE9mLUVkVWdZbjJOUFl2SVN3SlJ3aHRzZWgzdF9yNmJaa0dpWHVudjZUdlg5eDJEb211MVJVX2FlTmNtYWpDZGJRMA?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-04T08:22:00Z",
+      "likes": 10
     }
   ]
 }

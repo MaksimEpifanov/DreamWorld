@@ -1,9 +1,20 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-04T23:19:15.771502Z",
+  "updatedAt": "2026-12-05T02:25:29.315510Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_3579443274",
+      "title": "Не только оливье: три простых салата к Новому году для жителей Приморья - vostokmedia.com",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: vostokmedia.com.",
+      "emoji": "🍜",
+      "sourceName": "vostokmedia.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOUZkWFI3Y3NSM2J4SE96UjBQSlFkeEc2Qmx2eVVTR1VBemZxUkw1bS1TNG52bGw1Z1RQcE43Yjd3YnlSckdxRmM1QnphU1NxbnduYWdya3dZbm5fYUFQSDQ4c2ZtazZwdExxbmN5cjk1NlFPQk4zWjY1WjFyMXFuWkJFOUxOcTgzV3hXWmZwRzJPLUNKeGRZdkE2NHc0eVcxNHdRd2tvSWJWS0dUU2YzUjU0aTZod21vbGRj?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-05T01:45:00Z",
+      "likes": 78
+    },
     {
       "id": "p_food_news_773285414",
       "title": "Лучшие рестораны Владивостока: топ заведений, кухня, цены и адреса - RUSSPASS Журнал",
@@ -47,17 +58,6 @@
       "tag": "Кулинария",
       "publishedAt": "2026-12-04T13:17:23Z",
       "likes": 67
-    },
-    {
-      "id": "p_food_news_173904654",
-      "title": "Максим Мидзяев о проекте «Гастрономическое наследие»: «Мы фактически оцифровываем семейную память»…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Собака.ru — Журнал о людях в Петербурге.",
-      "emoji": "🍜",
-      "sourceName": "Собака.ru — Журнал о людях в Петербурге",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsM3dLd09DZDZUMURNTXN3ZnFtVHZiTTR5TVdWRkg2LWZObjhZSnRDLVNIc1JJeXh0ZHNNa3VkZm1PMzRYT3JmVlRPem0xSkdwRzgwSlhFaG1uZw?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-04T12:34:17Z",
-      "likes": 80
     }
   ]
 }

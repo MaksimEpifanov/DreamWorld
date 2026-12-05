@@ -1,9 +1,20 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-04T23:19:15.771502Z",
+  "updatedAt": "2026-12-05T02:25:29.315510Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cinema_news_2996922849",
+      "title": "108 килограммов: Лев Зулькарнаев изменился до неузнаваемости ради роли в сериале «Мошенник» - Vokru…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Vokrug.tv.",
+      "emoji": "🎬",
+      "sourceName": "Vokrug.tv",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HS29naHprQ2tMTjlHYWl4bHNVeVY1Q1hGQ1dWQlU2MERob0J5dlZ0bzVmbWUyU3JONDJaOUo1Qm03c3pEZnRPWjVnak1tUUlaTDBsei1rclFEOVXSAWBBVV95cUxOamViSm5EbTBiRC1zQVE5OE1rQnp2eEkxOWVSaThHNTJqVkFVNHFhTlhTdlYwanUyRF9yel9PMFpaLU10ektlSS1MUFdGMExFTWVjZ1FsUVY4WVB1eU9RSW8?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-05T00:05:02Z",
+      "likes": 23
+    },
     {
       "id": "p_cinema_news_6199736",
       "title": "Лучшие фильмы и сериалы года по версии AFI: кто попал в десятку - Главред",
@@ -14,6 +25,17 @@
       "tag": "Кино",
       "publishedAt": "2026-12-04T21:37:00Z",
       "likes": 77
+    },
+    {
+      "id": "p_cinema_news_824825658",
+      "title": "Украинские фильмы зимы 2026–2027: 5 премьер, которых стоит ждать - Нове українське кіно",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Нове українське кіно.",
+      "emoji": "🎬",
+      "sourceName": "Нове українське кіно",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRV0NEazc2MHFENEdXSVhsUm5iVHMxM0pDcXoxRG9oNnF1Ym5vdk4wTGtrY2pwRHNjbmdLcUdpSHRFY0dOdGNJRmFxUlJPZU5ZUW9lYVQtTzB3ZjZxT3J5RHAySXB6OWw3RFE?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-04T21:22:14Z",
+      "likes": 75
     },
     {
       "id": "p_cinema_news_2157415546",
@@ -36,28 +58,6 @@
       "tag": "Кино",
       "publishedAt": "2026-12-04T20:36:28Z",
       "likes": 39
-    },
-    {
-      "id": "p_cinema_news_3032399215",
-      "title": "Трейлер криминальной драмы «Ограбление» в стиле GTA с Робертом Паттинсоном - VK Play",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: VK Play.",
-      "emoji": "🎬",
-      "sourceName": "VK Play",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMWtadU9DVEd4amdJZUhjM2xxVGprTGFYUUxxSWFfbDN6bVdndEFBQzZkckNIcWx0YWpMUHkyM1lBREJqZDZVOElLcEhWZ2FON3Q3UGVjMnhBcjNCVnNQS2lhY1ZYdWwzZ3NDU0tSdmhxV2NUWEMtZFY4dkxhMGZtU0tIWFhfVTduVGZwUGEycnEyc3NSYWYxWjBOb1NuR2RRTWtV?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-04T19:49:14Z",
-      "likes": 6
-    },
-    {
-      "id": "p_cinema_news_1744828910",
-      "title": "Юная Марина Митрофанова и проблемы современных подростков - Кино-Театр.Ру",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
-      "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAzZEh3Z2tQYnRGNDFDRnJZUVhRRlZpcE5HXzhTTHFoOHNLdFpvUlRINXZIN1hLc1JXR3pzUFZBb210ZlVlSWtGb2c4THY3RV9FeFk2NFQ5MA?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-04T19:30:23Z",
-      "likes": 79
     }
   ]
 }

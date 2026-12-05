@@ -1,9 +1,20 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-04T23:19:15.771502Z",
+  "updatedAt": "2026-12-05T02:25:29.315510Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_fishing_news_2060919243",
+      "title": "Судак, окунь и налим: какая рыба клюет зимой в Новосибирской области и куда ехать за хорошим уловом…",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: нгс.новости.",
+      "emoji": "🎣",
+      "sourceName": "нгс.новости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAweUN2V2lheE0yS3VqWDNzbWx2X1pFcEVDU0ZnZTY0SkpZMGFHc09kM1RKZGJjWFd5dDZQRkwwN2UxN1Z6Mi1rMTYyaDFxLUtVVm00c0lMaXBPY3M?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T02:15:00Z",
+      "likes": 56
+    },
     {
       "id": "p_fishing_news_1148306320",
       "title": "В Бурятии коренным народам урезали годовую норму омуля и хариуса до жалких крох меньше суточного лимита обычного рыбака…",
@@ -14,17 +25,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-04T15:55:10Z",
       "likes": 25
-    },
-    {
-      "id": "p_fishing_news_1484044391",
-      "title": "Суд оштрафовал военнослужащего за вылов 1113 корюшек сачками в Мурманской области - Би-порт",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Би-порт.",
-      "emoji": "🎣",
-      "sourceName": "Би-порт",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9VUDJQUW9PcklFZ2lfanNPWndiaXJvRlZzWlIwNkRRenZWTE5IUjRydnB4X0ZvLWpvbzNpWXY0RDlCZlNz?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-04T14:03:00Z",
-      "likes": 72
     },
     {
       "id": "p_fishing_news_1657390536",

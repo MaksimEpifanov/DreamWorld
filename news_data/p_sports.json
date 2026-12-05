@@ -1,9 +1,31 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-04T23:19:15.771502Z",
+  "updatedAt": "2026-12-05T02:25:29.315510Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_sports_news_1018814086",
+      "title": "Владельцы «Бостона» отказались продать клуб НХЛ за $4 млрд — СМИ - Sportbox",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sportbox.",
+      "emoji": "⚽",
+      "sourceName": "Sportbox",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdVAzUkxRYUVHOXkxQ2tieHRIWmtidDhuOHFOaDNhS1d3QlgxZTdIMGZwYVdYTDdDWEtkRHVOR1A2UXVQZTZqbnN4bXJ1ZEVUU3czMnZIbklUdWNxTDlJbmxWWk5SUGdJUnlGdkM2dXdCclNzY3NwMzJ0dmpTTlI0cG8tTGxrMnNOTHFpeWVHemJSYnRVaWh2TmwwcXRyci14NlZadzVPRklXZjdpaXZwaE9Jb0lYUDBqSW9LNDZFb05NUQ?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-05T00:30:55Z",
+      "likes": 21
+    },
+    {
+      "id": "p_sports_news_3868479650",
+      "title": "Тарасенко наконец нашел клуб в НХЛ. Почему форвард так долго оставался без работы - sport-express.n…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
+      "emoji": "⚽",
+      "sourceName": "sport-express.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNUJIb1N3aUlmbWJsd2JINW13dGJpUGJTWnFmcXhTRGxpWjRpM2w1c2VqSk54bGpYaWZic0dsdnY4dGJ5VmppZjNfOEhKX2g5ZWR2WldYNFJqRXQ5UFkzcHVqVVR4emZZQVFrRGRzVVMxaFRXalFEUU9wUmRsVC1UVWRMX01CNzNRVE1iZ01URXRwV2JnZVhuRnhxTkpPOE1aemtsTkk5bmJCLUh1MmFyZlpLT3g2NjFjLXVYanE3a0pTNFd0dF9qaTA0UXdhbllSQS1sWlNKNmQ?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-05T00:30:00Z",
+      "likes": 7
+    },
     {
       "id": "p_sports_news_3842613669",
       "title": "«Спортинг» в меньшинстве обыграл «Маритиму» в матче чемпионата Португалии - Рейтинг Букмекеров",
@@ -16,6 +38,17 @@
       "likes": 59
     },
     {
+      "id": "p_sports_news_2466293109",
+      "title": "Профсоюз игроков НХЛ поддержал бейсболистов МЛБ на фоне локаута - legalbet.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: legalbet.ru.",
+      "emoji": "⚽",
+      "sourceName": "legalbet.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeHRRR2huVnlwaGhYVW9FNG0yV3hFRV9BdkdUQVdIeE5xQXl5SW50Y1YyYm9FUWNFVXRnOHl2ZENKR0NpYUxEeGF3bHFadkZGcERneTVmb2JUdjRfRlNpcDJjZUxoaU9jRG5JRVd4Zi1YTEJEOWwyMXVyaGZKVXpaTnlVRm1ibFFuVnlmenJmSk5QZFNBZUE?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-04T21:17:31Z",
+      "likes": 42
+    },
+    {
       "id": "p_sports_news_1769212076",
       "title": "НХЛ, расписание и видео голов 5 декабря: «Айлендерс» — «Сан-Хосе», «Сент-Луис» — «Чикаго». Все матч…",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
@@ -25,39 +58,6 @@
       "tag": "Спорт",
       "publishedAt": "2026-12-04T21:00:01Z",
       "likes": 30
-    },
-    {
-      "id": "p_sports_news_1855445246",
-      "title": "Роналду забил 988-й гол за карьеру в матче чемпионата Саудовской Аравии - Рейтинг Букмекеров",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
-      "emoji": "⚽",
-      "sourceName": "Рейтинг Букмекеров",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObm5xS0FMUFpEdUZiSHc2RHdUOUZGOUdzVWMzdXBnUFRKUDN0VWlqdllzck81bl9uT0MzdVcwdldQbUpGSnBKcWZWc0p6bTJzX3BGV0lFMmU1QUVlRmNXcGRiTDVSOGVFb0thMTkxbVRwaG1BdkJpQUpDanJ4Z05DcTdaMy1PbmhYNjJMU1RQODN0QUdSUGZMc3FSemRsUjBpVnA1d1BMT05USVE?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-04T19:14:17Z",
-      "likes": 20
-    },
-    {
-      "id": "p_sports_news_3968329607",
-      "title": "Сиэтл Кракен — Даллас Старз | Сезон НХЛ 2026/27 | 04.12.2026 - Rusbiathlon.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Rusbiathlon.ru.",
-      "emoji": "⚽",
-      "sourceName": "Rusbiathlon.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1nRHVfYlVQWFNhX2JDczdMbHh6Z1VNclpJVV9YU3Rpa2hzaHUzU3JrdmtvQWNlT3pIQ0xXVGV2MXNWMml4VFB4UHRpVzVrU2x6MFFMX3ZON3g?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-04T19:10:42Z",
-      "likes": 70
-    },
-    {
-      "id": "p_sports_news_3994108345",
-      "title": "Лос-Анджелес Кингз — Миннесота Уайлд | Сезон НХЛ 2026/27 | 04.12.2026 - Rusbiathlon.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Rusbiathlon.ru.",
-      "emoji": "⚽",
-      "sourceName": "Rusbiathlon.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WRGF0aGxhU1VodXJrbXBHTkZvUFpxTHF6cTVpRTVmZ1FpaVJLSmZCUlB6WFFyZndjX1lSdXVWQmgyU0haRm9hNXZITjI4M1dIcThkNkZIdmc?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-04T19:10:32Z",
-      "likes": 36
     }
   ]
 }

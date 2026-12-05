@@ -1,9 +1,20 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-04T23:19:15.771502Z",
+  "updatedAt": "2026-12-05T02:25:29.315510Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_volunteering_news_3731420082",
+      "title": "Теплые и душевные поздравления с Днем волонтера в стихах, прозе и смс - Толк – новости Барнаула, Ал…",
+      "summary": "Помощь людям, приютам и природе. Источник: Толк – новости Барнаула, Алтая и Алтайского края.",
+      "emoji": "🤝",
+      "sourceName": "Толк – новости Барнаула, Алтая и Алтайского края",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWFpYR2ZfRGt0VjVhbDN1YjJodFZxSUtWQTRFb1hxek5UUHBoNGU3S0dPUmNSZEx3a1RyWVIyYkJxeGtsNmMtOXpqanVhUEFZRWFoTEFycjdJeUN3N2RmZFpZSEVkcjRCTmFUcFpZTVpOd0JlODQzYzZFai1pODB4SFMyV1RfdGUydGdlVHBhYTR5VFJYSThMeWJyYThjaGo2T0ZhODBpV2ZIUdIBrwFBVV95cUxNTHFsU1VFS0ZENWttMUJkLXpHZF9taXFpb09VdnowaUt2VG91bS1lbjRHMFhyRTFmRWd4M0xONUZRQWsxUHdUZjhaRnI5M1JNX2phbk5oUy0wUFh4VEJkNXhyU0s1YUh5emUyeVdVY1FaRlJQMWFnRS1KNmNqaktDUkJfYTA3d0hTWEw1d1hCZ1B4enpCaWNJVUtpcmh5NDlJTVVjekhZc01Bcmt6ZjJr?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T00:09:00Z",
+      "likes": 54
+    },
     {
       "id": "p_volunteering_news_2520091831",
       "title": "Милосердие, решительность и доброта. В Минске наградили лучших активистов волонтерского движения БР…",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-04T13:52:46Z",
       "likes": 73
-    },
-    {
-      "id": "p_volunteering_news_492749951",
-      "title": "Республиканский молодежный конкурс \"Волонтер года\" стартовал в Минском дельфинарии - Новости Белару…",
-      "summary": "Помощь людям, приютам и природе. Источник: Новости Беларуси | БелТА.",
-      "emoji": "🤝",
-      "sourceName": "Новости Беларуси | БелТА",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNTNqRFRiU2ZlaGVvYy1JYWR5OVRaY2E4eS1uTkZuUFRxUUZLZlVNaDMzc19wOVRCVDRxZldUSUI1aUpEbHpidS1oVW5rc3lEc2lCbDZaT3Exb2RYbkVJTzhGU2ZaUHR1SXVwN3FSbE1kcF9WdXFhV3hRLUp5WFNnWHFlVThOV0hYaVVkQldnT0dGb29BVzZTQzhKSk92R1RydjhuZVRqYVZ2M3JTRHRJdXE3eTUzYkNnNnUwVEpVdVBxLTRsU0NDRTdHYw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-04T11:50:06Z",
-      "likes": 18
     }
   ]
 }

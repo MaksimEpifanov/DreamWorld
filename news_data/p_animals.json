@@ -1,9 +1,20 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-04T23:19:15.771502Z",
+  "updatedAt": "2026-12-05T02:25:29.315510Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_4227854554",
+      "title": "Фестиваль-пристройство «Котики, которые любят… и щенки!» 2026 - Куда сходить в Москве",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Куда сходить в Москве.",
+      "emoji": "🐾",
+      "sourceName": "Куда сходить в Москве",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVjJTMVllejRCOGp5aTVIWkxZM2g2YzE2Qmx5dFZKRGRLeWU2b1RnTjNITEJiZEYtNDhPNHVhN05TME95bjhNWmNEVWgtempEQVBZN3VvaHRTLThfZUlWSDZ2YjlpZmRQOWJhOXVZS3I3SWN1NW9CbmwzdGp5bFhqc2xCNWVfOUVITjRJdXJoMmhSQQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T01:11:43Z",
+      "likes": 57
+    },
     {
       "id": "p_animals_news_3204522635",
       "title": "Прогноз рынка сменных насадок для зубных щеток для домашних животных до 2035 года: спрос на профила…",
@@ -27,15 +38,15 @@
       "likes": 28
     },
     {
-      "id": "p_animals_news_3668852348",
-      "title": "Воспитанники центра допризывной подготовки в Ногинске собрали помощь приюту - http://pro-noginsk.ru/",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: http://pro-noginsk.ru/.",
+      "id": "p_animals_news_2185539140",
+      "title": "В Твери целая кошачья семья обрела новых хозяев - TVTver.ru",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: TVTver.ru.",
       "emoji": "🐾",
-      "sourceName": "http://pro-noginsk.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZEtMeS1URHBCMVFBOGFlWjJ6aVF6RjlTLUhTR01YYlV5RWZqRXhGbnZCLTZydWJ0bWVaMVpHQk5yaXd1cUE0ODlSNXN6QXYxNzZjSW1peEtNMGtYVWpOUExoZDhLUlhINTUxdFBUaHJQUHdUNldEanNzQW5YNkFuVHVZZUVGcTJPalRYSF9vQQ?oc=5",
+      "sourceName": "TVTver.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWnVobjFqWkdtSms1Zlh2bFJ5RG9EeUhDbV9INkhINkYyMVNpbXJpallyXzhwektBdlk0UW41Y245S3dXQlhDRnZ0bmswZmNpUDhNU0NWdzFacm5hS3lCNUNTbnNHNy1GNTZFMUlvQ0l0eEZlQWRUcEdXTmk1dUJFZw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-04T19:49:55Z",
-      "likes": 12
+      "publishedAt": "2026-12-04T17:52:24Z",
+      "likes": 71
     },
     {
       "id": "p_animals_news_332998755",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-04T17:30:03Z",
       "likes": 31
-    },
-    {
-      "id": "p_animals_news_3662305536",
-      "title": "\"Мои силы уже на исходе\": приют из Днепра, в котором живут 90 котиков и собачек, просит о помощи -…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: informator.ua.",
-      "emoji": "🐾",
-      "sourceName": "informator.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPamFfUEVvcFlqUTJYTzdkX00wUmc2Rzh5N1V4Nnlhd183MTREMmpqUnFQNVVoaWYxSjg3WmMwb0ozUnExSGQzTkgwQlh1Sm5pTWkwVEJkZEVDNm9GNnhhaHBDQXRMbk5zT0dmQjRRbkRxTjRzZWlheDJXVTNBVzBiY1FRd3ItNEpDNUdvX01ZNzJiRkJ6aUYtcnk3Z2V6dlN2R0NTSE45MjRMNlE3cXVPYk9Nd3RPRWVZMWJ4bXp2U1JoY0pu?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-04T17:26:40Z",
-      "likes": 33
     }
   ]
 }
