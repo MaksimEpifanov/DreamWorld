@@ -1,19 +1,30 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-05T17:09:55.803530Z",
+  "updatedAt": "2026-12-05T20:24:39.121789Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_food_news_3467379909",
-      "title": "Повар из России раскрыл секреты кухни ОАЭ: что на самом деле едят арабские шейхи - Самара Говорит",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Самара Говорит.",
+      "id": "p_food_news_2618379931",
+      "title": "МастерШеф Профессионалы 5: рождественские блюда – какая команда победила в битве \"12 блюд\" - Meta.ua",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Meta.ua.",
       "emoji": "🍜",
-      "sourceName": "Самара Говорит",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd3h3MzNoNkxSaVNOcy1pWUtnaVpxVjVEbXJTSG1KY0JPeFJfcnpXcG1hRU1DeEMyTC1TTDVjblc1WmNpWHlrR1REQjZnUktfc24yQklDVWxiUW56QUxBZ05IVDk0bnJHQU5yM1BxWk5ZMzh2LUlxWFBiY0c1SU9NRDQzMFRnbUxsaXNLOTkyblRBOF90dEtYTUF5dUg4Zy1CbEI1MnF4cWVyT1h3MDZmTEozaGFJOWhoSEFzaXY1a3A?oc=5",
+      "sourceName": "Meta.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOUQza2s1NUxtSW8zbGh4aTJTdkVwMEhmYS1wbXpTVGVvM1FLb0x4ZENjTFdvUDU0YVNLZ3RPQTFYNnNHTDJRNFdFTTRrcGEyYzRJT2dyUnF0ZHVOVDJfZ1p6Zm9WejVWMHkzeUJYTDN3aEVMeVBXZ1NhWi1aVmRTME12Ti05eXRURERZZ0JCZ3BINlZ0eElOODNIZW84STRsTFEzNU5KcFpJdFdqS3kycFVMeUNid1ZueGd0V0xGcjY2d1NX?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-05T17:03:03Z",
-      "likes": 6
+      "publishedAt": "2026-12-05T19:08:00Z",
+      "likes": 42
+    },
+    {
+      "id": "p_food_news_3899030067",
+      "title": "Что на самом деле едят арабские шейхи: повар из России раскрыл секреты кухни ОАЭ - Про Город Кирово…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Про Город Кирово-Чепецк.",
+      "emoji": "🍜",
+      "sourceName": "Про Город Кирово-Чепецк",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE13T0NOZ1ZTUHF3azdvd2ZDN2JrMjlIY0JNdWZIRWxVMmlWTzBGbklPalhaTmR4UWVnOGlJbTloOHZCLVNHWHBmRg?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-05T17:00:00Z",
+      "likes": 20
     },
     {
       "id": "p_food_news_2531596093",
@@ -47,17 +58,6 @@
       "tag": "Кулинария",
       "publishedAt": "2026-12-05T14:12:23Z",
       "likes": 19
-    },
-    {
-      "id": "p_food_news_4007842316",
-      "title": "Что приготовить к встрече Нового года-2027: советы от таролога - Люкс ФМ",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Люкс ФМ.",
-      "emoji": "🍜",
-      "sourceName": "Люкс ФМ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQWRJZW1jeUU3V3lWWXRqaEROVFY3dzA0SXZycVcwMW1FZlJWYmxTa2tYdllQVzI4X3Nibmw3WFpYdzN0YXR1cEtCdEtWT0d6SFI5TUdORVdvMUhXNGp1T2xFZFpKSnhDMFJTOWRBYUpQTWtaUHZiMVZ6R1phWEhBQjRNRkMzWUFFMTk3YjNTa0w1d9IBlwFBVV95cUxQNFRfYjdKX3NTalNqeHh2WnFxT3lyZEtVeGY3SXFCRC1rWFVTZEUxTjZfdFFEdVY5UTBwZDR5UUJPRUYzc1BLcnkxU0dKWTU4Q18wQlNmRFh5TW5NX190T1B2cGVVZENFU08xVUFFY3ZZS1hsLURPVGZycV9tbk1GR0sxNXUtWDllLWI4MGdfeFUtMWlISzQw?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-05T13:03:00Z",
-      "likes": 35
     }
   ]
 }

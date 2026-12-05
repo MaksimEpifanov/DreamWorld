@@ -1,19 +1,30 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-05T17:09:55.803530Z",
+  "updatedAt": "2026-12-05T20:24:39.121789Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cars_news_2201012058",
+      "id": "p_cars_news_3227623472",
+      "title": "Новинки к Новому году — BYD Ti 7 и SEALION 6 EV уже в дилерских центрах - UzNews.uz",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: UzNews.uz.",
+      "emoji": "🚗",
+      "sourceName": "UzNews.uz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE96UlhOdUV3clZSUWxtb3hFM3JaUTdEekVieEdMY2RFYVhtZ3BTWDJETkZFSlZHMW91NUxQS1NOTzFaN1NuMWdN?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-05T18:48:24Z",
+      "likes": 40
+    },
+    {
+      "id": "p_cars_news_4270382571",
       "title": "У водителей появился революционно новый способ определять поломку автомобиля. О чем речь - Автоново…",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
       "emoji": "🚗",
       "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0teUJqcFA5cDJwNHM0OGQ1R2VRaHpfRThGcGh3YV93aXlid0dqcEVva3BpQndLMjNnUkw1UUpvSkhxOVhETmYtRUw5M2tzTElsZFFWdHAxTWfSAV5BVV95cUxPOUJqY2VjeWVBY1F3RGh5V1JFeF8tRVB0X3gtUV9iTFFySkdMWkxtMFRkZERyVmV2akQzd1F5Vnh1YThRWWtLb0NHTmlKN091RUV5YmpBU0R6Si00SFVB?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85QmpjZWN5ZUFjUXdEaHlXUkV4Xy1FUHRfeC1RX2JMUXJKR0xaTG0wVGRkRHJWZXZqRDN3UXlWeHVhOFFZa0tvQ0dOaUo3T3VFRXliakFTRHpKLTRIVUHSAV5BVV95cUxPOUJqY2VjeWVBY1F3RGh5V1JFeF8tRVB0X3gtUV9iTFFySkdMWkxtMFRkZERyVmV2akQzd1F5Vnh1YThRWWtLb0NHTmlKN091RUV5YmpBU0R6Si00SFVB?oc=5",
       "tag": "Технологии",
       "publishedAt": "2026-12-05T15:59:45Z",
-      "likes": 70
+      "likes": 33
     },
     {
       "id": "p_cars_news_2287060162",
@@ -27,15 +38,15 @@
       "likes": 88
     },
     {
-      "id": "p_cars_news_830236453",
+      "id": "p_cars_news_1984188377",
       "title": "В России за месяц цены на автомобили изменили 8 брендов: какие машины подешевели и подорожали - Авт…",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
       "emoji": "🚗",
       "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5cEg5eEpnbXJOZDAyVV9oS2FVTzdTNlF2eWt5QzBVR1RNQURiRFJLM0V1V19HT21TenBlZVNtNWVhZXZTRGFpTVJuV25fbURZb1VxMNIBVEFVX3lxTFA5cEg5eEpnbXJOZDAyVV9oS2FVTzdTNlF2eWt5QzBVR1RNQURiRFJLM0V1V19HT21TenBlZVNtNWVhZXZTRGFpTVJuV25fbURZb1VxMA?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5MLUp6QWhncnVfd0JZajhDNlktNTAwSjBBZUk2VmhyVk5ZZmJEWW5CYTlPTk1LWU9DajRqUzZrWm1faDBERWl2c3dGeUE1clXSAVRBVV95cUxQOXBIOXhKZ21yTmQwMlVfaEthVU83UzZRdnlreUMwVUdUTUFEYkRSSzNFdVdfR09tU3pwZWVTbTVlYWV2U0RhaU1SblduX21EWW9VcTA?oc=5",
       "tag": "Технологии",
       "publishedAt": "2026-12-05T14:02:35Z",
-      "likes": 62
+      "likes": 50
     },
     {
       "id": "p_cars_news_1436563022",
@@ -47,17 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-05T13:00:00Z",
       "likes": 67
-    },
-    {
-      "id": "p_cars_news_501040276",
-      "title": "Дешевле «Лады» и с «вечным» двигателем: в России начали продавать новый надежный седан за 1,6 млн р…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
-      "emoji": "🚗",
-      "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05d0kySUYwQ2U5N2FQX0QxU0VkMThLM1p6WVF6VXpsNHJhdUp5QTM3SFJWaVNSTHVfclZkODAwbWFXT3ZzRkZyU1VDSXFEU2lxd0ptc3Jmb0FaQU12MVHSAV5BVV95cUxNOXdJMklGMENlOTdhUF9EMVNFZDE4SzNaellRelV6bDRyYXVKeUEzN0hSVmlTUkx1X3JWZDgwMG1hV092c0ZGclNVQ0lxRFNpcXdKbXNyZm9BWkFNdjFR?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-05T12:38:07Z",
-      "likes": 26
     }
   ]
 }

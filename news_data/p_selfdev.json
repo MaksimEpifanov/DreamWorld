@@ -1,6 +1,6 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-05T17:09:55.803530Z",
+  "updatedAt": "2026-12-05T20:24:39.121789Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
@@ -25,28 +25,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-04T20:43:56Z",
       "likes": 62
-    },
-    {
-      "id": "p_selfdev_news_4200746856",
-      "title": "«Главная мотивация – Олимпиада»: Светлана Анкичева – о чемпионстве, конкуренции с молодыми и планах…",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Sports24.kz.",
-      "emoji": "🚀",
-      "sourceName": "Sports24.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTThLaGdpT2FoaGMtaHNPQ2tBQzJPaE52TlVrejIzTkFZUG44c3BJN0dxUkZSUkJhTElVLXhia0pWT2RvblZMbGYteXoySTNJd1RLVGpvcHRkSEFWUFFtYUZWRGdQZjdIZTVaUlU1NTI5VHo0dUE5OHdiQWg2U0Q5cWlGekpLWDRRME5KWS1MQmJoblV5OHZOVjRoYXd6cmNocndkcm1oYXBPLVBQb0JpbUtOUDdmcEU4VTctRElFS1JDdnhqZWRPX2VqR3I5QWJXdEJ3S1hFWTMzdw?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-04T19:46:30Z",
-      "likes": 76
-    },
-    {
-      "id": "p_selfdev_news_3009390233",
-      "title": "Студенты разработают проекты развития прибрежных зон Генического округа - Херсонское Агентство Ново…",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Херсонское Агентство Новостей.",
-      "emoji": "🚀",
-      "sourceName": "Херсонское Агентство Новостей",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbkEzVWI5Um1SWVp1SGNkR1Jsa0xFTnZyY2x2N1h0VENtajVSZDdxdjFsR2NtdU9CYkMtWHN0N3dNZU93cVA0RmNydktrTFFibEloZXZMQmpiS1M4VTlxM282bjNtQ2lvRXVkaF9IOFoxQVBUMXE5Y2RPMnVuLVBSN0gydFY3MTlqcDA1R3lscFVmX05CVG5qX2FsQjZfb1Zv?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-04T18:43:21Z",
-      "likes": 6
     },
     {
       "id": "p_selfdev_news_1876664063",

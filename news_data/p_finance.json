@@ -1,9 +1,20 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-05T17:09:55.803530Z",
+  "updatedAt": "2026-12-05T20:24:39.121789Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_148846410",
+      "title": "Отзывы об Олесе Седовой: обзор услуг финансового советника - CoinSpot.io",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: CoinSpot.io.",
+      "emoji": "💰",
+      "sourceName": "CoinSpot.io",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KM29wU2hmX01uWGhEWGRwUjZlVHFYSGRjaTRKYmZ6bWNmdTdzUG9jVEVRV0s4aFRIQTFyU3J3Y2t0VG1xUGhTbC1RSTRCb29XbHZ2STFTc3E3WXNG?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-05T20:00:12Z",
+      "likes": 27
+    },
     {
       "id": "p_finance_news_3360971950",
       "title": "Эксперты обсудили инвестиции в экономику и ИИ - РИА «ТОП68",
@@ -27,37 +38,26 @@
       "likes": 67
     },
     {
-      "id": "p_finance_news_3168808402",
-      "title": "Бюджет Пензенской области перекроили почти на 600 миллионов рублей - The Penza Post",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: The Penza Post.",
+      "id": "p_finance_news_949582203",
+      "title": "5 декабря в Москве стартовал предновогодний День финансовой грамотности - Newsroom24",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Newsroom24.",
       "emoji": "💰",
-      "sourceName": "The Penza Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbjVaQ0ctSFlnMXE3UnphLTRMaUhodmI4ZzNoQUV2Ykt2WUQ3cnRFdXh5OVo0UWNtSTR2d2t3ZmR4SW1LMExKV2pLcXhIWWdRTHN5U1FPR09iaVZVYkd4eDkwT2paNzBwbzd4SlpkMkExS0VrSHh6bS0tSC1LR29EODFHRGNNT1pnLW4wNjJzQ2xYYWtxczhsQnZrTjc?oc=5",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PZU1YblNiV2JRRXVHWU9zdmlMOFYtS2puQWk4QW9VMVpxb3o5T0k1VXdvQ2V1UGxVTXExSEtuWFdqbWRDWlQ0ZnpaUWR6bDlvejdjSGY1VXNLUjJtRk5RUHJ3QnhOeG5F?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T06:06:00Z",
-      "likes": 33
+      "publishedAt": "2026-12-05T11:18:26Z",
+      "likes": 43
     },
     {
-      "id": "p_finance_news_2339739008",
-      "title": "Игра «Космический экспресс: миссия „Звездная закупка“» в Тульской области 19 февраля 2027 - Моифинансы.рф",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Моифинансы.рф.",
+      "id": "p_finance_news_2266466547",
+      "title": "Деньги больше не спят: выдержат ли трейдеры почти круглосуточную работу бирж - Правда.Ру",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Правда.Ру.",
       "emoji": "💰",
-      "sourceName": "Моифинансы.рф",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZUNhbWhfcVp4S0VuSDVoZmhvNmdnaFpFZm8wMmNiSld0MGxjUnkwWTRKQlpZVGl1ZW9IUDVkYk4yN3hQeVFVelhkMVlZZDFxeUN2YXplaW02T3R6YVFrNVpneXpkRGdVa1RrZm1ZbFdaVzdLdEppRXdkN1VXRklIVW40T0g5UlJnNld6eHoxSDJRMTJUX2U4QUhCS25WYzFDbGhnV2xDLXJTanNYOWRFb3pfbDlIV1hCcThBMWxNRzJFcXk3ZGkyZFdTWWR5QQ?oc=5",
+      "sourceName": "Правда.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLWlhZUNLbTkwYXpNQjQ1bDlfVDhyUjdNMkUtWDdjMENOcFBNTlNkYlM1UHhRTENndjI2b0RYVE5lRE84WENjazFWVUpaZ0RJZDFFQk4za1owTXhKblVMdTVGUUZlMFQ4NVFLanVQbm9nc0E2OGllQzdJNGtqUzk0SkhJdHFjV2c?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-04T18:12:59Z",
-      "likes": 77
-    },
-    {
-      "id": "p_finance_news_1484241866",
-      "title": "Урок финансовой грамотности: ребусы «Правила покупок в интернете» в Тульской области - Моифинансы.рф",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Моифинансы.рф.",
-      "emoji": "💰",
-      "sourceName": "Моифинансы.рф",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTVdYRk1LT2xKM1h4aUpuMncxTWN1T05UOG9IRF8wOFVtUUhGZDYzQmtVYzdEeDdGdEpSWkV5aHQ5WFp3Nl9ES01SUnE2b2pPeFdReUo3ZGxNSGRXODZDSlpORlN2c2lneFV0QlEyX2pIbGswd0JxeEpid2JjYURFTWN0eDJtTW9XSHp6TzltcjdWb283NHdLcURWTWNjMF83dkQ0aGN0X25keDJrazN3bGZHOHB1cTRsY0pKSHFoMlZTdVNuY2RneHY4YmhxVm1rT1I4SnNPN0M4VGF4cXc?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-04T18:12:58Z",
-      "likes": 18
+      "publishedAt": "2026-12-05T10:27:00Z",
+      "likes": 83
     }
   ]
 }

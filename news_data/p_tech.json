@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-05T17:09:55.803530Z",
+  "updatedAt": "2026-12-05T20:24:39.121789Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_3216277871",
-      "title": "Android раздаёт голос со смартфона на несколько устройств: кому это облегчит жизнь - Знай.ua",
+      "id": "p_tech_news_3544687724",
+      "title": "Meta готовит собственный смартфон: зачем компании целая экосистема гаджетов - Знай.ua",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Знай.ua.",
       "emoji": "💻",
       "sourceName": "Знай.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbWN4emttTGllM3YwR19xb0hvbWJfNG05MWFCaTMtaDlBRUhYNE1XOUs5TERWTEhsZE9WV293THJka2VTNWlJVkVyalJLaEZSZ0h4TTVCSlBnRy1pcHpGTWtDOXNMRWtmY0c5NlRlNmJpVTdBeTVhajFSTUl6TDdKVDNiTkdWd1ZrdTZQR2dJMUhxMFlmNFRxTDc0aktmaWVfd2lDYkgyaFU2VGhKd2ZTV3BjTjdLaW900gG4AUFVX3lxTFBtY3h6a21MaWUzdjBHX3FvSG9tYl80bTkxYUJpMy1oOUFFSFg0TVc5SzlMRFZMSGxkT1ZXb3dMcmRrZVM1aUlWRXJqUktoRlJnSHhNNUJKUGdHLWlwekZNa0M5c0xFa2ZjRzk2VGU2YmlVN0F5NWFqMVJNSXpMN0pUM2JOR1Z3Vmt1NlBHZ0kxSHEwWWY0VHFMNzRqS2ZpZV93aUNiSDJoVTZUaEp3ZlNXcGNON0tpb3Q?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbUdvLTNzWndFOHdlSHppaTU0UU14aEprdXZhOVdSOTFXd0ctVmJpb3owQ1NaZVVLazV3V1g4S2poYUVtTmxVbDFNYmZHM1JkdUVhZzFJWmhsRTNUd216NV91ZXk4Qk5WRndFRUo1d3RReS02QXdOaXFJQm9qN0RlLWp1eWx1WlZFMHNpMVItQ0ttcmNHdW1LVVJvUU9aa0tlTnVWc0Z6QnhUbknSAbABQVVfeXFMTlpZX3pMMWt2bl9JX0xrWjRlTTdYVEZmeFN5bW1uQV8yT2EwRk1qTGpCSE5YMmgtTS1nTmJ2ZnFUMkxPN2lHcm5uLXM3WmZ4STlpdUxIcENFNnpxNXBjSENrSjBfSlNDdlBMUlNwUEZEQWVOdkNSbHo4V205a3czZkZ2UDc4U1BNcEs2SEMxaUFSTDZzTHhQQzk3MDNQdjA4UXQzeFJ3VFMyRDVha2ItRVk?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T15:50:00Z",
-      "likes": 34
+      "publishedAt": "2026-12-05T19:50:00Z",
+      "likes": 4
     },
     {
-      "id": "p_tech_news_4230172374",
-      "title": "Яндекс восстановил сервисы после октябрьских атак и показал роботакси Kaiyi X7 - Электронная газета…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Электронная газета «Век.",
+      "id": "p_tech_news_2856811786",
+      "title": "OpenAI та Anthropic переведуть системи на постквантову криптографію до липня 2027 року ᐉ Погляд UA…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Погляд UA.",
       "emoji": "💻",
-      "sourceName": "Электронная газета «Век",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQkRjdlRaU3FUWnJLSVdoZGRTMWpQeEZjV2N2dnpjQnVhYUV3UF9xVXBwWDZhNDVTN3B0c3dOMGljaTM5REhTQWtqMHJtOWktUDZuajgwWjczZF9WQ2RmZXA5MTktcldxd3E3QkQweWpQY0UxUVhXdV9kdXY2eFlEYUczZG1kcE5hR0cxR3h3WlNiMGstamd1ZGt3?oc=5",
+      "sourceName": "Погляд UA",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeTFuMGRFUlVQOHpTdTl1bGc0cGFUNTdyWFVCYzlxYUlHSDh2VWlNVUpKY0ZaVC0zc0RlRFJYaU5kOHhucENCTjhWMHZvREFoOEhZZkFSQkpzVHRPYmh0M3A4RU5ycWEwaHBUNkdNVlc1MFJxazJfakVFTlJSTnRpcjRYUlNyUC1zRFdfTWF1bHhtUHBLRmY0aQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T13:30:00Z",
-      "likes": 48
+      "publishedAt": "2026-12-05T19:30:58Z",
+      "likes": 6
     },
     {
-      "id": "p_tech_news_825402652",
-      "title": "Автомеханик в смартфоне: Нейросеть определила неисправность машины по двухминутной записи - Life.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Life.ru.",
+      "id": "p_tech_news_1611827495",
+      "title": "OpenAI и Anthropic ускорят переход на постквантовую защиту - itzine.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: itzine.ru.",
       "emoji": "💻",
-      "sourceName": "Life.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjdteEdzc0ViOEFUcVVGMUo2d2tXY2x6dVlVMFlxcEJWMG9XWktDR2E2bGpCaUowVFA1RjRDOExxRVNOZU5acmpQRjVEd1FlcVUxTl9RQVZXbk5SOVBBbHB1MjE3aWhvYWk5WkM2U0pZSGRia1lvUmk1OU5DZ19qUUxXblhVZGQtNDNfdnpB?oc=5",
+      "sourceName": "itzine.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN1VrTG1YWjRzS05RbHpfX0F0bUxseTdWX1pOa0tfVmtCNVFqZGtDS1BGd1FpSjJrWHIzVENrT2VEMmdUOUc5QmxwWG03YWlVWmc3b2pHaGh4STBoRk1GeUE0TWJnMjdpZ1dLZk9lWkxNMGo1dGh2X1JZT3lFb0pNaTI5U2g1UWRqZ3ZuODZrWHNXUdIBmgFBVV95cUxOUGh6X3lNbFYyYWhJaTZlRVBQMGlCeWJJdDBmZ1o5QlZ5SVd6RTVsbURxMnIwaGwtNXJOSFpGWEY2RmNHY00yaHptenMzTXJ0YmVHbjBTQkpMeHVVU2F1WXA0NWw0TUlPVzFIdHJ1Sjk1ekdaNG15LVRiRUliOGhXMWN3elNaQlVxbk9LdTZOZ2VOYXFpeEhnY3R3?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T11:48:40Z",
-      "likes": 22
+      "publishedAt": "2026-12-05T18:46:26Z",
+      "likes": 9
     },
     {
-      "id": "p_tech_news_713966876",
-      "title": "Почему переученные нейросети теряют креативность и как «ум новичка» помогает ИИ решать сложные зада…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
+      "id": "p_tech_news_2516388173",
+      "title": "Google представила MedGemma 2 — ИИ-модель для медицины с автономной работой на смартфонах - iLenta",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iLenta.",
       "emoji": "💻",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMUcyRWtyeHBacjNIam4wMm5xeE9EWERGY1F3R1JXUWk2NmI5b3NsS2U0amhHNEE0c0N4OW5MVVpCTDJTZlE1d2lWZ0xDN1JBN3huREMzdmlCenhBV1prb3VYd0Z3bjVUNk5JRW1wOGs4OWdyaHNxRjNEUE9Nb2NVeUJrd085S3ZTWHNLa1UzekJWZjdJb1ljMVlfelo5bnBielNhUkV5TnVCWjA0NDhOazMyVXNSRXZTb1BQLW8wbU9CYW9pWWdTaVZKYk43TFNjejIyVjROZnBKZms?oc=5",
+      "sourceName": "iLenta",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0RFJpX0VnUUlDVC1SV0lxZWxzdVc3UEhhWktTRmVQTlRHSVl3d2lpeE1ZdHo1QkJweUN1UFVZcW1OYVdtWjBXdVFmYw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T11:28:21Z",
-      "likes": 3
+      "publishedAt": "2026-12-05T18:09:00Z",
+      "likes": 33
     },
     {
-      "id": "p_tech_news_2455287621",
-      "title": "Сбер представил оплату на Apple Watch, ИИ-переводчик жестового языка и другие продукты на конференц…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Региональный общественно-политический портал Oblvesti.ru.",
+      "id": "p_tech_news_1413662929",
+      "title": "Русский ИИ-чип за 5 миллиардов: кто в РФ делает нейропроцессоры и где их печатать - ТЕХНОСФЕРА Росс…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: ТЕХНОСФЕРА Россия.",
       "emoji": "💻",
-      "sourceName": "Региональный общественно-политический портал Oblvesti.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWGRYQTRNaExCQS12dURPY2RuRW85VUtNSTdLYzJiLTgzRDVmdGdkNi04d1NnV01RZEh0dzUyV2hsd2dqN1BiaVhFYjRvM2V5VjN4Rjc3WFRxU0FWNEdibzZWcmgxRkhHTmpTUW9neXM2YWc5M1JGemZBZFBSUExfb3djS284Q2QxSGRFcWRacUlVYkxiWmNUd3Y1c1otTVpuT1JZdTl6OFVjS0YtTUlEOW9pTGpuRDNfVmN4ampGQkZfd2g4bml2UjRkOUhvS1p0bFdyTmxPcw?oc=5",
+      "sourceName": "ТЕХНОСФЕРА Россия",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Jb3RZbUVBZ2tFb3d5aUh1NVU0VWxHMW5rUk9tRVVIZUNtdndydlJwYjJUTUdlcjgzV29pOU1vTEtEbFU4VkxRN1RyMA?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T11:04:41Z",
-      "likes": 84
+      "publishedAt": "2026-12-05T17:50:53Z",
+      "likes": 59
     }
   ]
 }

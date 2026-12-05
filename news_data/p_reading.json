@@ -1,9 +1,31 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-05T17:09:55.803530Z",
+  "updatedAt": "2026-12-05T20:24:39.121789Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_reading_news_2983265094",
+      "title": "Самые ожидаемые книги 2026 года: новые авторы и темы в Украине - 112.ua",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: 112.ua.",
+      "emoji": "📖",
+      "sourceName": "112.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV29oLUdILU91S1lpU3BYUDJudVVUSFA4QXVsMy04RFVOX3hGelhpS0J4cFBzcDdxb25iNldFQl8tXzBaMjg1SU1HOVpTNzJ3UVlwakJXUzlWNmNFQ2hPZmFXaXowNm80NGZTOWl1UXJEc2hHSTdtbFkyelIwWkNHVzd2SXEyc2VqU3B0aEZScUtaR2twdFQ4MkV3?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-05T16:48:49Z",
+      "likes": 37
+    },
+    {
+      "id": "p_reading_news_1007352214",
+      "title": "218 книг за год и 2 километра пешком каждый день: невероятная история 94-летней пенсионерки - На пе…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: На пенсии.",
+      "emoji": "📖",
+      "sourceName": "На пенсии",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbGxaaXlsSFpwSEM0ZlN0RUE0QmdDT2M2dUFKWWd4RnlOeUtuZWRjNnNOQms4djRrSnlfZlJjQzVjekJuVFY0aXhMSXd1Y3A1UklVVXk5QVNBUzB6dnZsT25DYURaS3VZME9BbWxBd0N5aFlOTy15eTRJZHAxeU9tV2NyVVhfMEl6bXJlR0xITnlGc3g4U2w4Ym5fSnhNaWpZaF9HWUhwb1BPM0NtQjN3T2FlWmExbldoMlhic284NmZfN1Q2UVHSAcsBQVVfeXFMT3ZhZUJpdWxLVURlTmhRLWJGYTA4dzBuaGtoX2J5ZDhuLUVhak1nRGlSZVhldExfRHZyMFpnVGhKMl9SUUxrOXR5UUNOMHRUbUFLR2hZaU54UnQzeGhpNGZTYmdnNEhIZFpBb0xHWjgtTjdTbFhGMHVWd01OSzNzcm15MHN3azAyVDM2R1FGTE03STBTcDYwWENNcTUwWTF0ZFN5U0JmeEpPZTU1UzcxUzhBUlREUTJYVnNTejFSWEJGLUxGcWRDUEVZWWs?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-05T15:43:00Z",
+      "likes": 56
+    },
     {
       "id": "p_reading_news_3721972045",
       "title": "Книга о дружбе народов России появится в Централизованной библиотечной системе Менделеевска - Новос…",
@@ -36,28 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-05T13:18:26Z",
       "likes": 13
-    },
-    {
-      "id": "p_reading_news_479523667",
-      "title": "5 книг, которые заставят вас снова полюбить чтение — их сюжет захватывает - Marie Claire",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Marie Claire.",
-      "emoji": "📖",
-      "sourceName": "Marie Claire",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLVA2U0NWNzBrV2dyMEVHZDhkQ3JUNnBHUTFyY0hmb1VTSmlGTUR0bVAxbVIySEU2MkxGVEdhWHJ6RFc2WEwxVVRRdGZZYUJqdHMtZFN3NXFiNXRWQXc1STkxWnYyRDI4eGdPZUhRMTh2TmdNRFV4N3NRS0s4Nm9sTlJDZ1R6eVNIdGt6dWtQM3lFaVNvNU9ja3AtQmZ6QTg1akpjazNDRTZ5cDM2WnhGWG9yUUFDMlk?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-05T13:03:29Z",
-      "likes": 88
-    },
-    {
-      "id": "p_reading_news_2368313369",
-      "title": "120 главных книг ярмарки non/fiction. Лучшие книги 2026-2027 - Правила жизни",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Правила жизни.",
-      "emoji": "📖",
-      "sourceName": "Правила жизни",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbkNYRERwNmZXM2pKZ3FmZVZLYkphRHhlcy0tSjBUa1BUMjh1Z0oyOXB0RFlTOUh1aUItU0NkV2w2YjFEOWxFZGk0dkhPVjBveTRQRWRiTmVRR0tjTjJpX2s5SWVDbHFjalRzV1FlNktXMHNTU28wN3lUQjJfZmdJX01ZREdlUQ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-05T12:14:00Z",
-      "likes": 55
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-05T17:09:55.803530Z",
+  "updatedAt": "2026-12-05T20:24:39.121789Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_985792066",
-      "title": "НХЛ. Егор Шарангович против братьев Протасов и другие встречи, где могут сыграть белорусские хоккеи…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Новости Хоккея Беларуси.",
-      "emoji": "⚽",
-      "sourceName": "Новости Хоккея Беларуси",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMzYxNWp2OHJneFFrSlNlV3MzNTBER2NlLXVGUDVudGhlb29vdFJORjF5N1A2NHJudHZKUElTdENORUtDNjF4V1lSQXpJbDJsR2Rtb3Nzb3FEelh1dDJkVXZjTlUwODYydFNNS2VoQTNkelBPY1RXRzB1QVNDbG82M2ZpRHVDUXJnTU9UV3ZrY25BNTFnZ1dPdmJXNUp3VVFuZ1E4ejF3ZkNmQzlNejc4X0lqTzA?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-05T15:11:27Z",
-      "likes": 69
-    },
-    {
-      "id": "p_sports_news_3088469857",
-      "title": "В России назвали три причины спада Александра Овечкина в НХЛ - Sports.kz",
+      "id": "p_sports_news_3395557606",
+      "title": "Клуб НХЛ выставил российского игрока на драфт отказов через день после обмена - Sports.kz",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sports.kz.",
       "emoji": "⚽",
       "sourceName": "Sports.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVjNWTUxaX2NGQ3Y3Y0sxVEJhT2dpcWU5NzFnR1pBWjdHaXJKRW9WMV85Z29QbnlPRVdKdVVseWxLWWtLTkRWeVVrVV9pSTN1eko4NzBlLUhCNmpSYkNOMThrdUZGSGw2cHpGb3F0VC0tVDVNSlRJbjd4Y0tFdjUxRVctaHdLRWROcjlPcVctVzN6czdm?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnJoSXh5dkdGalVyalE2ekNWQ3Y0dmJPNVBuaVlZc0VDR3R6S0o0ZEtSb29PMHdtMW0yTHVPbTZSMlhFMEZYSkUwQkN5WTgwVWY5U0hrX2JzcEVpU3lGaG9NR2hsOUllNjBlbERneUZRd2pubXZTMHl3ZUV6NV9jMFVqcDhhM1MtaXAzNFo4eURsRTlSS2std0k4NDhuWC1WWmxwY2x4Wkk?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-05T13:16:35Z",
-      "likes": 63
+      "publishedAt": "2026-12-05T19:59:40Z",
+      "likes": 25
     },
     {
-      "id": "p_sports_news_3782234129",
-      "title": "Александр Овечкин проведет 1600-й матч в НХЛ против «Калгари»: гол капитана «Вашингтона» оценили в…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
+      "id": "p_sports_news_3127586077",
+      "title": "Черкас об Овечкине: «Это похоже на гастроли» - airpress.kz",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: airpress.kz.",
       "emoji": "⚽",
-      "sourceName": "Рейтинг Букмекеров",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNVZzWXlGZG1ZU1I3S0E3SW1XUEV0NWZQZjVsRzlXdnJzZ2NMcUZ2RUNUcGpuY3ZVT3d2OWM3NEo1TW10ZlIxdE5lN2haazY4bXJtTks5U2hfU1g4VGw3QzdfR3ZKMWlCaXJtX3NHVGI5WW5JaG1MSEJ3alo4VGMxRWhNMmhSRFZWLU1Fbm0zSlUwQU8zVXBNOGtvYWd4c25iTDFlekpZM0lya2EzOXhHOEJ3?oc=5",
+      "sourceName": "airpress.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ITkI3Ql9MNW9VLUh2YTNoZE1nNjRBVUxpRUQ4T0diamdKd1BLU0ZSTWdpWk1ZMTZkZi12TW8ycU9kMnpGbHZEUzFuTzlScVdGR2J5Y0RraUhidHVYMzU0QWln?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-05T13:15:00Z",
+      "publishedAt": "2026-12-05T19:58:01Z",
       "likes": 80
     },
     {
-      "id": "p_sports_news_2304999402",
-      "title": "«Нью-Йорк Рейнджерс» — «Колорадо Эвеланш» 6 декабря: ждём крупный счет на табло - Советский спорт",
+      "id": "p_sports_news_3030830419",
+      "title": "Илья Набоков вызван в «Колорадо» из АХЛ - Советский спорт",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: Советский спорт.",
       "emoji": "⚽",
       "sourceName": "Советский спорт",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTDdsQkJUWFYzaUJqZ3JVRTlPMnQwRzhnbzFnQnl4akZ4amliM0pNNkxzU05NUHNnUHl0SUQzRG1KMGFfbnBWZ3N1NUNLZm9FWEJfZ19KM1VmV2tGR3JLZUtFQmFBLVJ1TGJ2Mkp0SkxqNy1tSmVWdnpNMlAyaEpBZEpPUFVPN2lVakdtRUVyQTNOZlpzNmtZT3YxTFA4NTVIVmpiM1B0WmZLS2U3QThmQWZHVVpva2xLTmlFUVZWRmVmYTg?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE55MXE4VTd4Rm5lY0xmTVJVRW5LcEZURzVWLXVMX2VZTWZndTVIMkg1WkRFbmluYjNRcWdkT0JfdHlobUdUeFdBWUxaR0lWeW91WUFuQnZBcHJzQnV2ZHZzLS14Q1VKak9qem9nVzlXbGtfYUNQdGRIU1RTOHF6UQ?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-05T12:47:00Z",
-      "likes": 29
+      "publishedAt": "2026-12-05T19:57:00Z",
+      "likes": 88
     },
     {
-      "id": "p_sports_news_4241675442",
-      "title": "Сменил клуб после всего одной игры. Что дальше у Любушкина в НХЛ? - https://www.championat.ru/",
+      "id": "p_sports_news_4147280722",
+      "title": "«Вашингтон» показал Овечкина перед юбилейным матчем в НХЛ. Фото - Sports.kz",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sports.kz.",
+      "emoji": "⚽",
+      "sourceName": "Sports.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbEFJZktpMXM2Y3JkMmo2R203RDZqRXkzN0stWDJ4M3d1elc3bXBrSE9CWjJVZDZXc2V2QU5tMkpVV081Z0lsWElOZG1kRXZ3cUNLbkhnV1FNQTJYQVFfaFdwakVrLUdmQklWNklpRXVqODBVM1dRaTNkV01waVJ0RHB2bmNxM3hkTjVzVWx2VGRPbjEyeG00?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-05T19:46:34Z",
+      "likes": 63
+    },
+    {
+      "id": "p_sports_news_320086039",
+      "title": "Черкас — об Овечкине: это похоже на гастроли, но вот так он завершает карьеру в НХЛ - https://www.c…",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
       "emoji": "⚽",
       "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSmsyTGpVcmdiMmFqZm8xZG9XUm5NVmVVa25MMUtOZWhmbnpqbWRYbUlpaEY1UmsxSktZTno2NzFsek91WnJjaUxnRzV3Y2hnZ056Y1p3OUVGRU1aVUZaVVBuWkpueEJ0QXljQjNLZUxpVThuWVRua2dkNWc0UXAxSXRteWVGcHNhekxsN0ZJUjhEcV9aOW1WQkNodWlnSGhUSkJqRTFoMWFMUG0wWkhEaWUzOXVUQ184UlhnWHRTdmhXejVjRXdHQ0p2T3pITDltMkxv?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPc0ZhMHZybWZ0MlFfUUJwRjJIaC1DUnZJU1dTN25VdG9weVcwOHY3QThBYkpmUXVEcE1xemZna0pjRDZxbVB5MFM4OElLUW9fdFJYTXJDOHUzSVQzTGJsTWxIU0dwZnNBdXBBT3lZaUpGVkhUNVNUOXBoN0ZfYU9wS2lxMzdkeVFKbXhwTm9tWE5zTXl3Y0pCRGNzX3BZSS00dll4VEI3bXFwcHNMWkNzVGk2cUR4RUdRVVpsWm9Bbjd5dFJBY3RPVkdxY0E3UQ?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-05T12:00:05Z",
-      "likes": 88
+      "publishedAt": "2026-12-05T18:56:51Z",
+      "likes": 56
     }
   ]
 }

@@ -1,9 +1,53 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-05T17:09:55.803530Z",
+  "updatedAt": "2026-12-05T20:24:39.121789Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_collecting_news_730283666",
+      "title": "Шесть советских вещей, за которые коллекционеры платят десятки тысяч рублей - РИА «7 новостей»",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: РИА «7 новостей».",
+      "emoji": "🧩",
+      "sourceName": "РИА «7 новостей»",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN2duZnBmLXNiaGRuWHFsRUV0Um56c3NKRzdSQlF0dm9qSUV1SENYWkNQRWhia3JQQkNJaTZrQ1BaSDh1bzZDNUQ4T0RHZTBwV0V5WUdMUW5SbDhjbDN1Vy1tWWd2ZGdUSHVPeWliZDZqbEtYRkJZRDQ3eDhYRnZhVGlKYlE5U1VaZl96bTFVVEx1SURQQUFFTnAwTGpQanA0YlVoalJLdEMzWG8?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-05T19:06:51Z",
+      "likes": 6
+    },
+    {
+      "id": "p_collecting_news_2676833857",
+      "title": "Маленькая деталь сделала монету за 10 долларов настоящим сокровищем - Новости Zakon.kz",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Новости Zakon.kz.",
+      "emoji": "🧩",
+      "sourceName": "Новости Zakon.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV0Y0MXdDQ1FCRENGMmNJRTR4cnhFWWdvTUY2TVNRWGlFc2hHOENnSGdDbC1UR09BOUlNX3Myc25CUGJPajd4YS14SnpIb3piZmlZMU83eEE2ZUk4ajk5V3FHc0pkMl9SLVVFZkk3ckJ6ZkVFX0JnNDM3UmJoalhJVU9wZk9ielRCWkJ0QW1zNE5RREJmTzFMRkZ0bzhkREFVSVkzT2VYbEpRZmdjV21tcNIBtgFBVV95cUxNUFV5Y2xveGFsMUFfaDBOU25vSWRpNmtteVFMaVFlRWdxMU5pcmxaUXZLT3lqcHoxa3F0Sk9tSnQ4Ul8zYmIxMTVGd3RpT05XRWFaUVRJNktvdk9QUVVBa3hVdmxnZ2pIVWNDTS1sclJvaFBZbmktZnQySUNkMHd3VUgwcThnWFhQNFBCOGRUVkxyeHFJTWIxU29mVmVfR09iQWM0bGJkWk5rT0JncHZPeURnblJVdw?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-05T17:54:00Z",
+      "likes": 78
+    },
+    {
+      "id": "p_collecting_news_911363913",
+      "title": "Крах коллекционеров: В Сети жалуются на «сгнившие» диски с играми для PS3 - GameMAG",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: GameMAG.",
+      "emoji": "🧩",
+      "sourceName": "GameMAG",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRVJoNUo3bE1QU2g3TERidlVNbWFRMk1aWXZiNkJPd0IxOTYzLXJSY3VIZnhoTmI5LUhRZmdtcHVWS3N4SjFXbU1iQ3BvZ1hPSThtU09lSXdrdjhPV1hfOE5sOEIyRF9XZW9wU2lNZ3IxaEVZS3ROTmZ6UmgyT3dnaWh5NmRrOXpuN0U4NnJTM3V3ei1TN0NjUVZaVWFzV0JIMGYyZVVWYng?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-05T15:44:01Z",
+      "likes": 42
+    },
+    {
+      "id": "p_collecting_news_1536929354",
+      "title": "Русская культура пользуется большим спросом у коллекционеров в США - ФОНД РУССКИЙ МИР",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: ФОНД РУССКИЙ МИР.",
+      "emoji": "🧩",
+      "sourceName": "ФОНД РУССКИЙ МИР",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1xSk5BUVNvcDRXVW1uVjVFRGNfd3A0ZU5mQ1VuS0RpMEx1Qjk0NUlQUmxKdElDVkc3Yl9Od1ZfWmlLNkFrSXRNcFVB?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-05T13:49:55Z",
+      "likes": 70
+    },
     {
       "id": "p_collecting_news_4219712590",
       "title": "Русское искусство остается востребованным у американских коллекционеров - BFM.ru",
@@ -14,50 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-05T13:15:06Z",
       "likes": 14
-    },
-    {
-      "id": "p_collecting_news_3516330771",
-      "title": "Загляните на антресоли прямо сейчас: за эти невзрачные советские игрушки коллекционеры готовы плати…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: РИА Твои Новости.",
-      "emoji": "🧩",
-      "sourceName": "РИА Твои Новости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QVUlHQ0VnT0lUazVLWVFIbWFnSC14QUg4VjlFY1ZwNWpFZEZsODQzeUZXNGIwN0JkMHVWMzIwLUx0M21zci1Ec0hUdw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-05T11:10:00Z",
-      "likes": 20
-    },
-    {
-      "id": "p_collecting_news_1640009385",
-      "title": "В США сохраняется интерес к русскому искусству: коллекционеры покупают Фаберже, живопись и предметы…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Клопс.",
-      "emoji": "🧩",
-      "sourceName": "Клопс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNNWJHQlNVejBEdWJrWDhPemh1YlprRlN3MnhtS05Sb0ZmLW1rREp4ekxSd3pZM0t5cm4xWjVRNnEwZmM4MkFhZk5EWE9oSURDeUROVjBXX0ZNT2ZvLVBkR05SQVRrRzZzUlRnMzNBQ2hqME41S1IxV2xYWFJCdlhpOFJxSEpkWjVtdHVxdE9FSDE1MVNqbUlMUEw3ZU5FYkpDTEFCcG1TaXJYdTVnNkVLRHNKVmJGaWJhYVRQcmNLMkpqT0FRaGNjRFdjSnZQNjBFcGdNa3RtMElHcEpMQ1IwOGRTejZlekwzd0dkYl9zYjRjZw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-05T09:53:05Z",
-      "likes": 52
-    },
-    {
-      "id": "p_collecting_news_2251701679",
-      "title": "Белоруска коллекционирует билеты из поездок по стране: сколько их сейчас? - NewGrodno.By",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: NewGrodno.By.",
-      "emoji": "🧩",
-      "sourceName": "NewGrodno.By",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6MGxLd3dVTE5CT2FBUkE2ZEp2RExCSGVVZDlHM3pUeEctaTV3aWJveVVra3Zlc2hjYlVUYm9vMXg0ck5ybjBubXlkaEZmTmZGQnF5ZExEby16RDVad210NENnVHVHOTl6cl9HYVBKRHIyZHo0Q1RGNTdERWZSMzDSAYQBQVVfeXFMTWdhOHpUTUNXdGhMQTdJTmZJVmhRbXFSYXlWZVhpUC1pR01UYlZBWmk0WEZNaWpuRzZLeDc2TEdzeVN5UTVLTGQtWDB6YWs1dlROQ19zU2I5eml6YVpRWmxOU3k1aVBNdFZZZDNNaGkzMVJUWFp4R2pLazM1Zkd1UE96ZjB4?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-05T05:11:20Z",
-      "likes": 41
-    },
-    {
-      "id": "p_collecting_news_1978294886",
-      "title": "Саудовская Аравия выпустит первую в мире монету из фиолетового золота - Казинформ",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Казинформ.",
-      "emoji": "🧩",
-      "sourceName": "Казинформ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT2EtcVBsMkJmYlJmaGxKdTNyZUtOOGVlRXVNa051V05xaW9DMjFjeXRLU3pVNkxYOWxiU296LXhyWkJhNkRGdXk1N1ZkSWNGOVp5bkFzenpBRnhrekcxek9adGZTejJ0cTNmdlJpRUZfSFdseloyUWk3V2x5QTV1UmtxQnJVTVpLQlpXQi1aa0VoU2t4UDFhNWFkR21RV0RfQlZpOU9YSmRjQdIBqwFBVV95cUxPTjM4Y09uc1d0RTRGamxFMVpQY2Ntbm9KZzdsN2JqZm1aakFuUVUxTUR6T2ZydDhtQWVycU43UFJ5dHEtUU5RckdiY3JEb3FzZFhSaTJ4VkUtSHp2bVRkNC1Jemx4R0NJTzlZMDNzVFZ2TWx4bWJIeFU5UWV1Zm1QeWl3RzhLUFhIVmVyVG1nN05qQW1MOVBvaVBOMzl4QUtMQUNETHY5ZUI4alE?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-04T19:18:00Z",
-      "likes": 58
     }
   ]
 }

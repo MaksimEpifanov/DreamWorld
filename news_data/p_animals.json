@@ -1,9 +1,20 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-05T17:09:55.803530Z",
+  "updatedAt": "2026-12-05T20:24:39.121789Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_2097809511",
+      "title": "Костромичи могут подарить праздник животным из приюта - Logos44",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Logos44.",
+      "emoji": "🐾",
+      "sourceName": "Logos44",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN0doNjJwR19IZEI5cV9GVmZ5Y0N2U3pZcmpXZjZ4M1ZibEpkMHFsMGc0VTYyVC14dWFlR3FyNzZxN2QwY0VOTjctR212QmZqM0pUUzhvTXVWZGxOYTA5ZmxXWTR2Y2NGNTdMN1ZWMTNyeUpQZDlTVGZiSUVCa3pCN1N3c2d4Zw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T16:07:24Z",
+      "likes": 10
+    },
     {
       "id": "p_animals_news_687663970",
       "title": "«Мам, давай заведем собаку!» Где в Москве познакомиться со щенками и котятами из приютов - Мел",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-05T11:00:00Z",
       "likes": 20
-    },
-    {
-      "id": "p_animals_news_442866226",
-      "title": "По велению сердца: как волонтеры и столичные спасатели вместе приходят на помощь - Комплекс городск…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Комплекс городского хозяйства Москвы.",
-      "emoji": "🐾",
-      "sourceName": "Комплекс городского хозяйства Москвы",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWHkzTGU5RWZ6NlJKb0lpUm1xVXpOb3NIVmw1dldrVF92eUZKczVVd1pNcS1QdHJKWHFCd1hmeTlCdkY4ajdsQ2FxRTVURHROSzZpT0JFNjZNVVV2UEtPUkpmbEFGaWlnd1RnOEtuSDdJZWpaVnZ6QU03TXpGOGg3a2hKU1dOWnBtV3dMZWpQeUZjS29iVzRMd1ZUUnRwT2FiUHphTHplT1BhV1UtM0ZN?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T10:53:40Z",
-      "likes": 86
     }
   ]
 }

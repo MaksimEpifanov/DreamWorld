@@ -1,6 +1,6 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-05T17:09:55.803530Z",
+  "updatedAt": "2026-12-05T20:24:39.121789Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -14,6 +14,17 @@
       "tag": "Природа",
       "publishedAt": "2026-12-05T11:14:00Z",
       "likes": 28
+    },
+    {
+      "id": "p_volunteering_news_3627236148",
+      "title": "Проект года: “Қарызсыз қоғам” партии “Әділет” помог полумиллиону казахстанцев и завоевал главную награду “Марафона добр…",
+      "summary": "Помощь людям, приютам и природе. Источник: Liter.kz.",
+      "emoji": "🤝",
+      "sourceName": "Liter.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRmZPYmJEV3VEQ0hoTDNuNmtFMjlTa1Jmelh4ai1hVExidGtVQ3FyTm55TWRodHZCNXJTRFZkc3dMNG16WjNTZDc2ZjRYZm5nbkdoWWJGXzQtZDBjNUg2ZFBVU3RIcnR5NUF0T3dzNUExVmFPS3pkMXd5ZEN4TWVoT3BrN3hPdlU1azJJN2YzS0lLX3lOMGlxNmN0MmJWSG4wRGZqRXJjNjBHVnpORzRaTHFHbHNob3BQNmRmZmF6ZVc2TmVoUGp4NzZfRmIwWWZzb25NQ1kwcWJwYVZhYmoyX3FOQVZQbGRNb1U2QWVHSFdYcHViWFVEUTFB0gH_AUFVX3lxTE1OUVg0V0NsMm11em9OX3dtdkxLT2tmZk5GeUVWOHBWSWZFZ2lmSnVGNERlVHRGTWFGc1pBZEVFVFpUZmltMF9JSFZNVjFvYzBYSUQ1bEFjNDk3RXR0QnZZTHZTUkNtQWE1ZC1EN0k1bnpmUFd6eUgyUTRfNFNjOHBIQkVmOWhBdUZabzBXOHBPTUpsUkMtMVA4VnZEc2RvbDYzdTVmT0w5Q2xNSUZzcWc0SU1oTEpXVnRWT25rZ1otNFQ0NENkck5jbFJDYV94WWNCT0pERmV4UEhuQ1pkQV83aW1kQXdhSGRFTWVGUllsT24xMnRtaW1MZDdGMDFoVQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T10:27:00Z",
+      "likes": 80
     },
     {
       "id": "p_volunteering_news_3874199205",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-05T07:28:25Z",
       "likes": 6
-    },
-    {
-      "id": "p_volunteering_news_3461368259",
-      "title": "Дмитрий Миляев поблагодарил волонтеров за надежду, взаимовыручку и веру в людей - ТулаСМИ",
-      "summary": "Помощь людям, приютам и природе. Источник: ТулаСМИ.",
-      "emoji": "🤝",
-      "sourceName": "ТулаСМИ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBsREdpbExlWW02dWpFZUhlTlVjR0FJMUJPNmZZb3poaWtrcjU3QzhmRElpU2MyOWZZMHduSWVDbG9HM0dS?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T07:25:56Z",
-      "likes": 29
     }
   ]
 }

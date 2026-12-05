@@ -1,9 +1,31 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-05T17:09:55.803530Z",
+  "updatedAt": "2026-12-05T20:24:39.121789Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_art_news_537753504",
+      "title": "В Музее современного искусства открылась персональная выставка Эльшана Караджи «Они говорят о нас»…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Day.Az.",
+      "emoji": "🎨",
+      "sourceName": "Day.Az",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YRDk3N2Vma3FHYnFsQk52SDVVemJYSzdlWWtXd1B2S18tclZGS2l2S3FsMERjUWxmdGloX0FudnNQc0VURzV5Nm5zRG9TeVNFaEE?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-05T20:14:40Z",
+      "likes": 5
+    },
+    {
+      "id": "p_art_news_1394988198",
+      "title": "«Картина мира не зафиксирована». Мила Нишатова и Елена Шевелева — об искусстве не знать - DELARTE M…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: DELARTE Magazine.",
+      "emoji": "🎨",
+      "sourceName": "DELARTE Magazine",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFBSNDNKM0x5ZnE3Xzc3MVJTZ1pzc2duTk5BaUxwazRnT2U3RjF1bjIyc25UUVpTdkxvZ2dmUHhjOF9ZZGVuQjU0TzcyU1dfUWhlZlJKNGJBam80VkdEZF9rZTM5RkNzR3Zxa0RzbVRBWGJZQzdsaHpHd25MTHFOYlgta082Nk9oOGYzRFEtMlBrZWl1U3NMZWRFU0dZLTF6TUJYYlZCaVhpWTN4N2lhSURjNnVkWTVs?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-05T18:43:54Z",
+      "likes": 91
+    },
     {
       "id": "p_art_news_2407593796",
       "title": "Как «Левиафан» превратил пустыню в пространство искусства - iznanka.news",
@@ -36,28 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-05T13:52:22Z",
       "likes": 45
-    },
-    {
-      "id": "p_art_news_3349594474",
-      "title": "Всего 51 рубль за море искусства: 9 декабря в Мурманске — особый день в Художественном музее - Вече…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Вечерний Мурманск.",
-      "emoji": "🎨",
-      "sourceName": "Вечерний Мурманск",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVEdQUk00LUJPdGV6eUl1TmJ3SW15UWhYbG9VNUIyaWxHYnoxQlh0OEE1STg5ZnhUcUZ6RmZwRGFaY0J2bW5nNlh6RVhtd3luX1JYUFp1SS0xdVE1V3RwamppdjE4LTlIN0ZVWHcybXFKc1ZUcmFlS2MxLWxGeE9uT0NiR2owbmdreTdHNkxSSjlXQnZUMUktVzl5b3pJdDVjRFVLdlN0TDYzb3FIblVYMlBUb2NOcDJveERoTzVjU1JPbUdQNGc?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-05T13:45:00Z",
-      "likes": 23
-    },
-    {
-      "id": "p_art_news_1837292122",
-      "title": "Наступила весна, что отражено на картинах 8 художников. - Vietnam.vn",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Vietnam.vn.",
-      "emoji": "🎨",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE42emk5bXlsRTRydkNBRHFER05hRDV4QlJBZ2JjdWhtUjI1UnhUcE1DenZxS1hVQnJyQjNJOGRNa1paaHN2UVlMMEhNQmFycWQ1bWlEYk9teVBYQ1ljbGtmYWRidW9rWWMxRk52OG5TMUl4dw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-05T12:58:50Z",
-      "likes": 36
     }
   ]
 }
