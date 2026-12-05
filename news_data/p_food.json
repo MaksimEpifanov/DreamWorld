@@ -1,63 +1,63 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-05T13:23:55.614193Z",
+  "updatedAt": "2026-12-05T17:09:55.803530Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_food_news_3376095418",
-      "title": "«Первый, но долгожданный»: лидер кулинаров Черноземья оценил новый ГОСТ русской кухни - Горком36",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Горком36.",
+      "id": "p_food_news_3467379909",
+      "title": "Повар из России раскрыл секреты кухни ОАЭ: что на самом деле едят арабские шейхи - Самара Говорит",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Самара Говорит.",
       "emoji": "🍜",
-      "sourceName": "Горком36",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNmc5WDVReEltNUczcVFVbHhXc3M3YjZTY3luUmVCYkxsUzF5QWpXd1hMcDBqVzlTX3Y5Qk9ual9zM0VpU21aOUpPdzRPaGg0ckJJRXZBWDNSamhFY081YnBNUTloeTlGQzFhWkRxVld6SUhrWk1zVG1veHYtenRISzBxaVBYMkxRQ1NldzBuZk5mLWR6NXYwNm05c1VkZjl4SXhIUEhmRTdGcnh2ZXZWNWVXWlM?oc=5",
+      "sourceName": "Самара Говорит",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd3h3MzNoNkxSaVNOcy1pWUtnaVpxVjVEbXJTSG1KY0JPeFJfcnpXcG1hRU1DeEMyTC1TTDVjblc1WmNpWHlrR1REQjZnUktfc24yQklDVWxiUW56QUxBZ05IVDk0bnJHQU5yM1BxWk5ZMzh2LUlxWFBiY0c1SU9NRDQzMFRnbUxsaXNLOTkyblRBOF90dEtYTUF5dUg4Zy1CbEI1MnF4cWVyT1h3MDZmTEozaGFJOWhoSEFzaXY1a3A?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-05T11:18:19Z",
-      "likes": 88
+      "publishedAt": "2026-12-05T17:03:03Z",
+      "likes": 6
     },
     {
-      "id": "p_food_news_216343685",
-      "title": "Вкусное угощение на Хануку: готовим традиционные картофельные латкес (ВИДЕО) - Телеканал Дім",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Телеканал Дім.",
+      "id": "p_food_news_2531596093",
+      "title": "Вареники с капустой и ароматный пирог: два рецепта ко Дню святого Николая - 5.ua",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: 5.ua.",
       "emoji": "🍜",
-      "sourceName": "Телеканал Дім",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUVZfM1hzUmhSZ284cllBcUdINlhLcElBZE5paE83V1Q1aHBXOXE5SVpUUVJlcFV6YVJBOWllNktmY1JGclNJcG1qM3d2RjBjOGJ4QlprRHk4MGlkZVJVSTFyM3JDelZvSXBlc3h1UU5UQWxNbGJZVWVQb3VlaEhTRXB6TVRLdkxaMEZ2YWdTalVabURjXzFBZjVfUUllVnFa?oc=5",
+      "sourceName": "5.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8zQmpOQjdGWkw5TWhSOFk2SUc0YzZhd09kYmhVWnB6NzFHRVg5VHpqYXFzaVZUSXJKUktoT3kwSDNkMlhzRlVzaE5n?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-05T09:00:53Z",
-      "likes": 8
+      "publishedAt": "2026-12-05T16:46:00Z",
+      "likes": 6
     },
     {
-      "id": "p_food_news_1716083519",
-      "title": "Что приготовить на Новый год 2027: какие блюда привлекут удачу и достаток - УНИАН",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: УНИАН.",
+      "id": "p_food_news_1717187235",
+      "title": "Многие местные жители и туристы знакомятся с культурой и кухней Чолонга. - Vietnam.vn",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Vietnam.vn.",
       "emoji": "🍜",
-      "sourceName": "УНИАН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLU5hcUx1bGdFVmlGMFNOa2ZGWVBNbGQtVUR6ZWxJQVJWbld3TXBUMDZiQ2cxaFpZR0hoTjdJRHhiVTVfNW5HRmFDYkM4RlRCNjF0ZkdMRHJRZ2doeFdaZHRPX09HSVFiMHpRWVpTaTROSGxneUQ2ZExzTDFkX3BMb0tvVlpoblFXOUM3cnpPMzFzTUpKSFU2T0d5TkZDZ2hVVTFKVkVxeGJySU9KRFFGeF93LWx3Q2VPZEI5Q1lxSF9tQXpya1hwUk54NVhaUi1BOVFlbNIB2gFBVV95cUxPMElfR05LeWRaM1NFcnBVamcxaFdDS2hfUzlGcjVqcW1hOEJVMWdSeGNPdDN5TmRScEs1eUFRZl9Dd1YzNEd6Y2g5TW8zN0x5NExBQmZyc01ta05LQ3ZLamEyWU4wUDRwbWtsZVg3bk83NkZzalZLWm0zV0lLNUJBUmFfUmczWU43dFVRZy13SVBkME5UenAydDkybU5TVFh6UFBzaG5QV0lRYnNhV1ZndTgtbGJDekllQVhDOEt2c1g3Z1IyQm0xMGppUElwdEppNkdVNlVnaHRZQQ?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRk4xRWYtLVRYSDJUQi1tb1dFR29NaDcwVzNuQ01tVkVrcVRLUjNlWnltSHRvN19URlNPcXlaMlMyc3pfdlIwdVVGdjQxeE4wSTFSX0hsOHFFS3ktUEZvZl92aS1jU2h3bFkwdkQ0R1dlWVA5ZDVBUGJhN0ZmdUR0aXJqWkhKSHFodkwwWkZSZlFYM3c?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-05T06:30:00Z",
-      "likes": 43
+      "publishedAt": "2026-12-05T14:55:16Z",
+      "likes": 79
     },
     {
-      "id": "p_food_news_2223050820",
-      "title": "«Отвратительно вкусно». Чем новосибирцы чем удивят гостей на новогоднем столе — от строганины до са…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: нгс.новости.",
+      "id": "p_food_news_698573921",
+      "title": "«Рецепты на удачу»: «Дежурный по кухне» готовит новогоднее меню для любви, счастья и достатка - tvm…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: tvmag.ru.",
       "emoji": "🍜",
-      "sourceName": "нгс.новости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SUkd1QndnLXlTdUpZQUpsMDFtdEZvcTFqX2poeC16cFhYUWZyalZLVFk3RWRaNUlxRDY3OEVKdmxkTVdvUGtnS2Y2ZzNyR0EtS3g0TXFneFM?oc=5",
+      "sourceName": "tvmag.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRzBsNXQ0RVl1R0VNQnpxVDhLeTF1Qkd4RTBnMXFFcnIxSHRBSDFWWjNWZjFZVHdTSURZOGV4bDNTV21TSzM4M2FiTlJVcU01cHp3QnJiaTZoNEZSNG9tUy1nR19BYlR3eEdwZ3p2bUJtNEVlNWcybHBUU2lEYmxtUk0tMko4NGdmQ3MtSTYySjVDQzFuUEczRUpRVDI3RE9jLXZtSkRRZ2pUU3NILVBzamc5VVE2X2t1QXR6Tw?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-05T05:05:00Z",
-      "likes": 72
+      "publishedAt": "2026-12-05T14:12:23Z",
+      "likes": 19
     },
     {
-      "id": "p_food_news_2819418075",
-      "title": "В Кургане проходит гастрокультурный фестиваль «Поваренная книга декабристов» - Газета Курган и кург…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Газета Курган и курганцы.",
+      "id": "p_food_news_4007842316",
+      "title": "Что приготовить к встрече Нового года-2027: советы от таролога - Люкс ФМ",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Люкс ФМ.",
       "emoji": "🍜",
-      "sourceName": "Газета Курган и курганцы",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTjhpb3NYR0paeGRpeHhEYjd6NHlucVNuM0FfVGZZeTN6WDhzUEE1Z3VyVDg2UjFZR2RFZ1JIWUVjTV9UaEVWRmFUMHZqdE4wY2JMeHVlVS1nSGtjT3hzZDdpZmZUZDUyaEk0SUg3N1poRmYyM0cwSzR3UjFOOFZfM2ZicVNtV1ZieURzcTkxdmI0MzJtblpHWG1RNGhvS2JlQmc?oc=5",
+      "sourceName": "Люкс ФМ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQWRJZW1jeUU3V3lWWXRqaEROVFY3dzA0SXZycVcwMW1FZlJWYmxTa2tYdllQVzI4X3Nibmw3WFpYdzN0YXR1cEtCdEtWT0d6SFI5TUdORVdvMUhXNGp1T2xFZFpKSnhDMFJTOWRBYUpQTWtaUHZiMVZ6R1phWEhBQjRNRkMzWUFFMTk3YjNTa0w1d9IBlwFBVV95cUxQNFRfYjdKX3NTalNqeHh2WnFxT3lyZEtVeGY3SXFCRC1rWFVTZEUxTjZfdFFEdVY5UTBwZDR5UUJPRUYzc1BLcnkxU0dKWTU4Q18wQlNmRFh5TW5NX190T1B2cGVVZENFU08xVUFFY3ZZS1hsLURPVGZycV9tbk1GR0sxNXUtWDllLWI4MGdfeFUtMWlISzQw?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-05T03:43:29Z",
-      "likes": 73
+      "publishedAt": "2026-12-05T13:03:00Z",
+      "likes": 35
     }
   ]
 }

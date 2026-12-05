@@ -1,19 +1,30 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-05T13:23:55.614193Z",
+  "updatedAt": "2026-12-05T17:09:55.803530Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_collecting_news_308951647",
+      "id": "p_collecting_news_4219712590",
       "title": "Русское искусство остается востребованным у американских коллекционеров - BFM.ru",
       "summary": "Редкости, обмен и полки сокровищ. Источник: BFM.ru.",
       "emoji": "🧩",
       "sourceName": "BFM.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBKNS1JaXdxc2o1U0dwX1hXUE4xWUN1WTk1N3l4cEVfOXBRRXVsaVlKcDNvekxNWTg3YzI3ekc3aXpHYVZ40gFKQVVfeXFMUG80ZG5aRXI3ejJXbTlZZUVzd2xDZ0RET1QyU25LdFJTWFI2Nl85bnE0elVtdHdKT3pSNUc5NkVYS3ZlV0V5bk1tOXc?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBvNGRuWkVyN3oyV205WWVFc3dsQ2dERE9UMlNuS3RSU1hSNjZfOW5xNHpVbXR3Sk96UjVHOTZFWEt2ZVdFeW5NbTl30gFKQVVfeXFMUG80ZG5aRXI3ejJXbTlZZUVzd2xDZ0RET1QyU25LdFJTWFI2Nl85bnE0elVtdHdKT3pSNUc5NkVYS3ZlV0V5bk1tOXc?oc=5",
       "tag": "Искусство",
       "publishedAt": "2026-12-05T13:15:06Z",
-      "likes": 63
+      "likes": 14
+    },
+    {
+      "id": "p_collecting_news_3516330771",
+      "title": "Загляните на антресоли прямо сейчас: за эти невзрачные советские игрушки коллекционеры готовы плати…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: РИА Твои Новости.",
+      "emoji": "🧩",
+      "sourceName": "РИА Твои Новости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QVUlHQ0VnT0lUazVLWVFIbWFnSC14QUg4VjlFY1ZwNWpFZEZsODQzeUZXNGIwN0JkMHVWMzIwLUx0M21zci1Ec0hUdw?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-05T11:10:00Z",
+      "likes": 20
     },
     {
       "id": "p_collecting_news_1640009385",
@@ -47,17 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-04T19:18:00Z",
       "likes": 58
-    },
-    {
-      "id": "p_collecting_news_4130225092",
-      "title": "Россияне устроили охоту на елочные игрушки от уральских брендов - INFOX.ru",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: INFOX.ru.",
-      "emoji": "🧩",
-      "sourceName": "INFOX.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcW9XS090aExINFJab0lfQUZ3Z0d6bDJqNGRCYXNOWUJob195SzNKeFNJNldSWmptRjUwYlk2eHRKY0gwQ0tUZ3FwYTk2TFYyTDUxVy1xa3ZBaFdnMWljelp4T3hhcDRvQ2hVcElmcG1uLU14d2U0b1BZTzVhR2xkbkVWTjhpanBNclZIeTk1QVZZanR1dVVLQmlYWmticTJ1Yzc3QlVmQdIBrAFBVV95cUxQRGpJc2N4bER4ZWYtazNtWDJWbDBBUEllU2kyM2Fadm91WEtYeGlmSGF0ZkdRUk9kZnN5aWFJVHBGa08tNnZWOFF3YW5uZTQxNmthWDBSWVY2eno4alRNMVM2ZkQ0T2dCMVlyX3FjYlpuTms2MmlHaWVobDZVX3NMQTlXaEZxNC1fR3BJZ18xWHdvU2I0RVUyV2xvRjRQT1lTeWt0VFZHYXdLeV9H?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-04T16:00:46Z",
-      "likes": 34
     }
   ]
 }

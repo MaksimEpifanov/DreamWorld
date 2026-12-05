@@ -1,63 +1,63 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-12-05T13:23:55.614193Z",
+  "updatedAt": "2026-12-05T17:09:55.803530Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gaming_news_1164070809",
-      "title": "100 круток и бесплатный персонаж — разработчики Silver Palace провели предрелизную презентацию - Go…",
+      "id": "p_gaming_news_3326242739",
+      "title": "В сериале «Life is Strange» от Amazon появятся две версии Макс Колфилд — как это связано с игрой? -…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: EGW.News.",
+      "emoji": "🎮",
+      "sourceName": "EGW.News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNXRPTTlZelBSNVNtV0Q0RXBhV3JFb25hdzRMVW8xSzVwU1lnd3pHd2ZBbEdCUngxRWxCSlNzaWFJMWRHU0dCaUJ2cEVtdW9qeXZuYy04SS0wNE1OQXltQmdfTFIyNXhqeW1CSmZMd01NY2NRcmFmMWlFVVhkU0hhMWF1elREenpKVW5MaGl0Q19VR2RwODJfNGg4MWp2dTE0?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-05T16:42:52Z",
+      "likes": 85
+    },
+    {
+      "id": "p_gaming_news_1175530988",
+      "title": "Заммэра Москвы Горбенко рассказал об особенностях турнира «Народные игры» - Независимая газета",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Независимая газета.",
+      "emoji": "🎮",
+      "sourceName": "Независимая газета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB6TjM5Ui1UdjZ1NmVKWWloRWZXUVp2bVU2VlFUYkJVbWVMcmZQZG9Pel9yNXpCenlWYnJGNWc1ME5mZmstVUhKeDlB?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-05T16:37:25Z",
+      "likes": 9
+    },
+    {
+      "id": "p_gaming_news_3263030772",
+      "title": "Warhammer 40,000: Darktide — более восьми минут игры за сестру-послушницу - GoHa.Ru",
       "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
       "emoji": "🎮",
       "sourceName": "GoHa.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ1JTeDBhbnhXUFZoQWo5aTZHU18yc1JPTzVvUHZSMk5SUmluNTVxZmdxX1BSNUptRVFjR0hyRzE3MzFRLWcza1duRjVfZGp0Z3dFWjJDZmhseGhBdHF0aldjTkl0dU5TNzhOS2lxYWdxZE9VNWRyYk5BZWRkUmp6M2Zoc1ZKdENNanlfMFgwbXIwa2F6UGtULVlrVWxZdEhPUDVPOTNuU181LWRaNENVd0pLR3IzZ3lQZUtfY25vZWY?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmNMY2VzLVRQZVpnZ0NrakZWT0lTVDlHcEFRVG9OZjdCbFdPdEZJZjFqS3NRUHZBXzBvbzl1QkpsNDlUa3ZFeEw3Nk1GZGxidEhOS3lsR1YtZy1MOFotc3ZmT3JkOHVBUFZBR0VUS2V1R05jb3ZabnlHVW13YldwZDV6a2NteGEyenhyYzlCU2NuOEFoTWsxaVR6a0Y?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-05T13:15:21Z",
-      "likes": 49
+      "publishedAt": "2026-12-05T16:20:46Z",
+      "likes": 41
     },
     {
-      "id": "p_gaming_news_1018180703",
-      "title": "Marvel's Iron Man: EA подтвердила релиз на физических дисках - games.gg",
-      "summary": "Кооп, рейды и вечерние катки. Источник: games.gg.",
-      "emoji": "🎮",
-      "sourceName": "games.gg",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingJBVV95cUxNNEZMc294dUlYREw0THVjOFZDdHg0bGR1TWM4R0J5TmtFUlJTeFVfY2VwYjVLbUR0anZHV1BndC11N2dZOWQxX19aMUE2N0Fkam0yX3p2N0VyZlNZVkdBTFJ6YjIybWh6TTcwa2RudmhjT3VISWZIZEN2VlpZZXZtTXFBbmU3My11c2VKX1FZZW1QZ1pLM2JnZ0hXb0JKdXQ4N1dxdEswanpoZ0RjOVF1dER1UVo0c1QyRWw0X2o3TlZzMC1iQWZYWlUxM0VGajVueTFIbmYyQ0R4NjktLXB4cl9HY2VZMGdvdzhlZ0NkTHJPUW1sZ29FQ3RVMzVGYm5sSnJUN2VrSzYzcUFKdndLb1FxN1B0ZkVTaHAyd3pB?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-05T13:14:54Z",
-      "likes": 79
-    },
-    {
-      "id": "p_gaming_news_3055743220",
-      "title": "Игрок на час перекрыл шоссе в GTA 6, и водители отреагировали на удивление спокойно - Shazoo",
+      "id": "p_gaming_news_585697253",
+      "title": "Cyberpunk 2077 выбила оригинальный Skyrim из тройки самых популярных игр на Nexus Mods - Shazoo",
       "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
       "emoji": "🎮",
       "sourceName": "Shazoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRld3eEFQVTAwZXF5cklXb1E4S2RVaUpNcVU1OUZYMEVFU1VzT1l0TFEtNC04RzJMclM1U1gzSHlRbGN2S1VXbERwLXdXSkJPcUFkQkZUNTdGZTZud3Z3VnVtVEwwQXNaaGV3R2tVVDBGb0s1c2FIYXhQSlFIT1hlMEhKZVBwM2RWV1Q1SFpaUy1LcUtYZFJCSmp0aHhHcmo1V2R1TjNFYUFRZ01TemZyekJ5c3Z2RFBwdlE?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcHBveW44MllMM3lOWU1IWFcyUUFNMWJUNlU0NDhDVmllSTNHVV9Db3MwLTRodDRyVl9NeGx5SG1jamJQcnZUYktCRUdfUnJjVFpkckd2NHl4eTRuSWJTS09tQS1SUUw3WGhHU2hjeVlhV1dPYmMtZmJVWjVVTi1LSTF3MnpYNHUxLUJ5eXZ0ejRfQjc1OGx5UWhmdE5icERoc3lVTHJnWUNiQU9nazMxRnpYYm5qdGV3c0tYOGV1Yw?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-05T13:00:00Z",
-      "likes": 63
+      "publishedAt": "2026-12-05T16:00:00Z",
+      "likes": 30
     },
     {
-      "id": "p_gaming_news_3660624228",
-      "title": "Fate/EXTRA Record: демоверсия игры выйдет 18 декабря - games.gg",
-      "summary": "Кооп, рейды и вечерние катки. Источник: games.gg.",
+      "id": "p_gaming_news_911363913",
+      "title": "Крах коллекционеров: В Сети жалуются на «сгнившие» диски с играми для PS3 - GameMAG",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GameMAG.",
       "emoji": "🎮",
-      "sourceName": "games.gg",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOVWswcWdBQ19HM0lza0dCc1VzWmRRZEVsN2Z1VFc4dmFLOV9ieV9hLXlYdW16Nklac2cyR2M5eDA3eHhLN2FJTjBhWDF0UjFnUXh4ZEVtanRqWFZ6Q0Q0a1pGR2FxXzJRSDNGN2xMRG93VW91YVh3SWxnU2NCMW9tN0pUdGVkY2JNOHFqZkRFeTZkUGpQX3F1OWlrbG1FVnRlS1JoM0xxcVNxYnRzbDQyN1VQNkpFdU4wM2Z5dnlMV3UwcnRYcjVzQ3lDS2Q2dVpGZk1IUVh1al9tWGZ2S3Y2QlpxSWZtd3BQVFNJVU90R1hTNVpOWE5MbzNkSnExbExLZWx1bjI4OXhBQjhVTVYtcDZRZnc?oc=5",
+      "sourceName": "GameMAG",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRVJoNUo3bE1QU2g3TERidlVNbWFRMk1aWXZiNkJPd0IxOTYzLXJSY3VIZnhoTmI5LUhRZmdtcHVWS3N4SjFXbU1iQ3BvZ1hPSThtU09lSXdrdjhPV1hfOE5sOEIyRF9XZW9wU2lNZ3IxaEVZS3ROTmZ6UmgyT3dnaWh5NmRrOXpuN0U4NnJTM3V3ei1TN0NjUVZaVWFzV0JIMGYyZVVWYng?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-05T12:54:06Z",
-      "likes": 92
-    },
-    {
-      "id": "p_gaming_news_524201701",
-      "title": "В Steam стартовало первое закрытое бета-тестирование рогалика Conan: The Black Pyramid - GoHa.Ru",
-      "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
-      "emoji": "🎮",
-      "sourceName": "GoHa.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNUotMmd0LXd4ZHlLZ21QeDRzX3MyNUg3Slp4UHJYZkhSRFZPV1RWY1I2QzdSUEJfS1FZLUJkNzYySmpfNDBzV1RRM0FZSEhkanBLWE9CRHlWd1dHV1lVeEJjSXdBNGxhNE5Za1Vyd3hwQWJ2d2JYMlZTV3VMdXNrcVZ3WjFieHpocVVlMkdVcU5jU0tlcWhHaVhjUE1fNURhSm5JQWVneFNMTUxkZkFrOXBn?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-05T12:53:24Z",
-      "likes": 32
+      "publishedAt": "2026-12-05T15:44:01Z",
+      "likes": 11
     }
   ]
 }

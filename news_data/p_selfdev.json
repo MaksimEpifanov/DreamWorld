@@ -1,7 +1,7 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-05T13:23:55.614193Z",
-  "source": "google-rss",
+  "updatedAt": "2026-12-05T17:09:55.803530Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
     {
@@ -12,7 +12,7 @@
       "sourceName": "irbis.spb.ru",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZHJIaHh5ZDhuZUtXa1ZrT0FpTWcxZ1hET2J2WkxabE5hNlVJTHptMDd1RjRSd0ljRFZKbnpqU0dfeC1oYy1LQkN5OUtzMHhpVFN5dUhxUHZtQTY2Tmx6M2ZHbnVKR2N6bnFCWkFrWjZia0RxZG5FTW8wbFRYNUxOTWxoZkEyZi12NkY5X2tpQ3JLdkgyY29fb1I1cjJsRFNGb1k4U05SQnpLR0FwczF6bEVHTGIyYmVKQXMwWTVRRE1SVkd3TC1naFFsMDlMdFEtazZnWnB3?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-05T08:00:25Z",
+      "publishedAt": "2026-12-05T12:21:04Z",
       "likes": 86
     },
     {
@@ -49,15 +49,15 @@
       "likes": 6
     },
     {
-      "id": "p_selfdev_news_3424238480",
-      "title": "Названы самые продуктивные дни недели для мужчин и женщин - Толк – новости Барнаула, Алтая и Алтайс…",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Толк – новости Барнаула, Алтая и Алтайского края.",
+      "id": "p_selfdev_news_1876664063",
+      "title": "5 признаков того, что ваше саморазвитие стало побегом от реальности",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Psychologies.ru.",
       "emoji": "🚀",
-      "sourceName": "Толк – новости Барнаула, Алтая и Алтайского края",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdjYzemFtemg3MmdrQzlvcFNnbWtEbWowOUNUWkF0cDJRbXVJRVdCVHJCemFOUk0wQlQ1MWdmWHpnTTNOTnlLTHV6QlpkSHJxcUxGUFFSUkI1LU43MFJvdThRalhYWFlkV19kYTRmOGhHZVV5cEZWbG5RX2FZS2NtR1JaWjRHUzgtLWJvbTU1b2poV2N3elhpY3JYZkRYMko1UGfSAacBQVVfeXFMTktPUnpqcTZoeGx0NGJScXBhN0pRMGZsTUtVM2dua3RWLW9ES2tMRWhSUFZlSzFDS0dWdWs0MlZlc1kyWk9ZcU5JY2dqTzN5NnhjM3pXMGlrUFozWTdtZTNncndDOU5FTk1uYUNtMWZoVkV2YWFRUFpZZ252N2VldkRCQmRpcFd3TFdhbTlCOTl6QXhXTkpydURxZ2RQME13dUhSU012SDg?oc=5",
+      "sourceName": "Psychologies.ru",
+      "sourceUrl": "https://www.psychologies.ru/articles/5-priznakov-togo-chto-vashe-samorazvitie-stalo-pobegom-ot-realnosti/",
       "tag": "Книги",
-      "publishedAt": "2026-12-04T15:17:55Z",
-      "likes": 56
+      "publishedAt": "2026-12-01T05:05:00Z",
+      "likes": 69
     }
   ]
 }

@@ -1,9 +1,20 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-05T13:23:55.614193Z",
+  "updatedAt": "2026-12-05T17:09:55.803530Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_psychology_news_1300732795",
+      "title": "Гороскоп на 6 декабря: Козерогов ждёт психологическая трансформация - Хабаровский край сегодня",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Хабаровский край сегодня.",
+      "emoji": "🧠",
+      "sourceName": "Хабаровский край сегодня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRd010cHB0ZzR1b0FRWkc2UFZ6djNXZjVPUGF4UW5NYXBHUGxCanA3d0tUNU1vbUlGcDhuQ2JuRFhPWjZFbnBCNExiclFZREFx?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-05T14:04:15Z",
+      "likes": 15
+    },
     {
       "id": "p_psychology_news_3448414631",
       "title": "Что удерживает супругов вместе – психолог объяснила - Tochka.by",
@@ -45,19 +56,8 @@
       "sourceName": "Минская правда",
       "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcEZvSjFsdjNqeHY0MVhPSzV6UUVNemlLWXdENDFRcnZ5eFNjMmg2akVMR0ZORDFiMjZnRWVzMjlyTmlyZFpEclFUZWw1TW1OMVQyeFJPZENPTmgzVzUwQ1VuUXUwWTY0Ui1MZUEzd0h0alpKdDd1OExHVUJTY3AxVG45SFc3TDN3LWJUb21RRWw3cjVteFpWc2ZuTEVyaklRZnFfd0FrVjgyYkREczBoV2V3?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-05T09:15:36Z",
+      "publishedAt": "2026-12-05T09:15:57Z",
       "likes": 16
-    },
-    {
-      "id": "p_psychology_news_688362490",
-      "title": "7 детей и 30 лет вместе: Почему рухнул брак звезды Первого канала психолога Ларисы Сурковой - Kultu…",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Kulturologia.ru.",
-      "emoji": "🧠",
-      "sourceName": "Kulturologia.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yVVB6bVFwRWFpc3kyTk5BcHJoblplQzJkcHRHLXFJY0txcVZBVC1nTWk3X0lfR1FIWWR3NnJuV1M3ZnBnUUxyN2hmcHlCNDZYVWZxdDJn?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-05T07:13:00Z",
-      "likes": 64
     }
   ]
 }

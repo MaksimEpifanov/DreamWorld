@@ -1,9 +1,20 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-05T13:23:55.614193Z",
+  "updatedAt": "2026-12-05T17:09:55.803530Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_3110555178",
+      "title": "Свежая зелень всю зиму: как правильно посадить лук на подоконнике - Главред",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Главред.",
+      "emoji": "🌱",
+      "sourceName": "Главред",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeG5wVEZJa3NHTmpuS1drNGY2SnhjaTBubXh0X0N0NGIwb05QdnBwNk1SUHVzWUo4WUx3NW1xc1NMUHlCX2E5MlJibHJ2YmtEbmlWNnA5Vy1ja1FDUEs2VVU4Zy1oMWNSLUVkZmpSaG5QckRUSU9RUzNmeXk5eW5TcThYWmlhU0QwREpHVFRxaFpPYzhFZE55SnV1MmFlZFhHZGZkMHdGaGl0QdIBrwFBVV95cUxOdmM2X1lnZ0p1SFJzSmxWRk1mLWdYcUo0aS1tTEZ5MXBENUlRUzdUeDV6dC1LaUFXem9OVFBtczM4SnRSN3lNMjBpS2dXV19uQWZWQW9JWTdsRkd1blVJZXpqV2ZaU01oRHVSSkUxdk5CRkdud0FnaDNWYWZvRGZrallfWWZkY1prNXJzeHEyakU1c1pCZ1ZLSjhrR21Na095QXJsWmZLcVd5VnJYbi1F?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T16:01:00Z",
+      "likes": 65
+    },
     {
       "id": "p_gardening_news_3900441875",
       "title": "Всего 4 соседа — и малинник не узнать: агроном рассказала, что посадить рядом для двойного урожая -…",
@@ -23,7 +34,7 @@
       "sourceName": "Вечерний Барнаул",
       "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWjFueHFKaTM5SjJkSlM0ZjNkRVN3VFU0R0c5NVNwb2tINHUzUHhzRVgzVlhESGE5aXpuaEJVZGJxSWpZR3Q2SnNNN1huMHJxdXc5d055SzBJMWZCRk11VURrckpzRlJlaWdTN1VndHQtWXd2YXhrVXl1TjdFZG9SX2hURzBwNm5qTkxkeThhQnBJQlZvUk44c09sSnFHcUVPODNsd1U1TU9MYk01V1NlRXZ3?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-05T10:55:15Z",
+      "publishedAt": "2026-12-05T10:57:23Z",
       "likes": 51
     },
     {
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-05T06:01:56Z",
       "likes": 60
-    },
-    {
-      "id": "p_gardening_news_1432102105",
-      "title": "Лунный календарь садовода и огородника на 5 декабря 2026 года - Погода Mail",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Погода Mail.",
-      "emoji": "🌱",
-      "sourceName": "Погода Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44OXJ1SVRQM3NNaGJZZXh1VU1FNzQ0QzdBQVV0MEFaYnB5V0dCYVUtSkhnYUktMjU0RE9RaUpoRUd1SEtiVDdBOWxNRFNyZw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T03:00:04Z",
-      "likes": 27
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-05T13:23:55.614193Z",
+  "updatedAt": "2026-12-05T17:09:55.803530Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cars_news_3306713316",
-      "title": "Consumer Reports назвал Ram 1500 самым ненадёжным новым автомобилем - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "id": "p_cars_news_2201012058",
+      "title": "У водителей появился революционно новый способ определять поломку автомобиля. О чем речь - Автоново…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
       "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLU55TWlNN3ptRmpKeTBSSXRJZGJlMTVzSWVBd2R5akpQWlVCUU9GVWp5QVA2cXlNNnJqeERUVURfYjE5RkFZeVVTM3ZSS3hHQnhsOEVzcF9PWktHeUxVS3J0NjBxdUtHc2FVdFVYNGlLUzdGbXNMQXlBZHRnQzU1SEh0WExEejVKVVZHNE1mWnVjY2VKT3BOcjZ0dDhBTUNuVVhzRTRXSdIBqwFBVV95cUxNb1M5S0ZrUXZ6ZENqOGVUUmdhR2dObEtFLXM3LV9FX3VJY0RlOTNjanp2RGduSV9kdUo1bEZpT0RucV9jeEhia0h6dG9NdmlsN2g5eVF1ZUFWMXpJNS1GRmktQXJ5YXo5RTlLY2FDZU5ON05GdERhaVE3VjdaMDZ2RDg0SmJLd3BfWjNqSU9uRnFoNVFwYW5fRnRacFI2ZmpLc1g0RjN5d0hnem8?oc=5",
+      "sourceName": "Автоновости дня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0teUJqcFA5cDJwNHM0OGQ1R2VRaHpfRThGcGh3YV93aXlid0dqcEVva3BpQndLMjNnUkw1UUpvSkhxOVhETmYtRUw5M2tzTElsZFFWdHAxTWfSAV5BVV95cUxPOUJqY2VjeWVBY1F3RGh5V1JFeF8tRVB0X3gtUV9iTFFySkdMWkxtMFRkZERyVmV2akQzd1F5Vnh1YThRWWtLb0NHTmlKN091RUV5YmpBU0R6Si00SFVB?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T08:07:54Z",
-      "likes": 77
+      "publishedAt": "2026-12-05T15:59:45Z",
+      "likes": 70
     },
     {
-      "id": "p_cars_news_562838380",
-      "title": "Доля вторичного рынка в расходах россиян на автомобили выросла до 60,7% - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "id": "p_cars_news_2287060162",
+      "title": "Японское качество и дешевле «Лады»: в России начали продавать новый семейный автомобиль за 1,8 млн…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
       "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT1ljSnRtUDBSMVM3YnhkaWFvaTB6ZE4tV25JN29WUFdVNTlNRm45dmpvcDFMSDY3dk9DVUVTV0VKN1pvMTR1b0t4Zzc2RUZVWXhXajVBaXlpLU1ERFV0RXVoSFAtZk5RVm1iOTJmYlhJV1hrWm1mMHNzV1dNbEhtNF92T2ExUElMV3kyQWMzaWI5Y1FwMTl4MG9ldXNDZmdSUkJydTM3SFpkQk1fUTN1LWpn0gGyAUFVX3lxTE5PWWNKdG1QMFIxUzdieGRpYW9pMHpkTi1Xbkk3b1ZQV1U1OU1Gbjl2am9wMUxINjd2T0NVRVNXRUo3Wm8xNHVvS3hnNzZFRlVZeFdqNUFpeWktTUREVXRFdWhIUC1mTlFWbWI5MmZiWElXWGtabWYwc3NXV01sSG00X3ZPYTFQSUxXeTJBYzNpYjljUXAxOXgwb2V1c0NmZ1JSQnJ1MzdIWmRCTV9RM3Utamc?oc=5",
+      "sourceName": "Автоновости дня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yUWNHWTBLYWxNeENzdEp1SW5SYzJPX1RvSmZjaWJEZThSVjVCZENOLUlwQlJBb0tKSDJrSUx2am5Mc3d5ZmZRalk2TzdBTEZkVmRXT0UtNFDSAV5BVV95cUxOWkZGSVpzM0FMcUdaMllHelZsTlNYalA2YUpYOEE0LUduTGNSUFZnVkI0eXJKN2pXNTdiSDRjRW1KYTJKUkpaWV9GRlJTY1prMHpRZEhLRTNQTXE3QU13?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T07:27:28Z",
+      "publishedAt": "2026-12-05T15:31:44Z",
       "likes": 88
     },
     {
-      "id": "p_cars_news_3299749017",
-      "title": "В Европе раскрыли ограничения 12-летней гарантии на китайские автомобили - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "id": "p_cars_news_830236453",
+      "title": "В России за месяц цены на автомобили изменили 8 брендов: какие машины подешевели и подорожали - Авт…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
       "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaFRUTVB5ckw2UUtnVTJGT1JMcHg5c1BULWptWmh5dV84ZjZZWE9LMUZMQ0NRNGlGbld6RTBOMnpaLW9QTmNkcGJOQTlRLWhVQmhPUXFjcE9HcDBYUS1nMWs1M29qSkFHSzlFQlNtS3dpQWxvNnBtZEU0aXRYeVpxbl9qbUdMZHVyVzhyNVJadTlDdmZHNFdfYjdvQTA3dWd4NTJiemVJU3V0aDRmZ21iQjlUZ9IBswFBVV95cUxOaFRUTVB5ckw2UUtnVTJGT1JMcHg5c1BULWptWmh5dV84ZjZZWE9LMUZMQ0NRNGlGbld6RTBOMnpaLW9QTmNkcGJOQTlRLWhVQmhPUXFjcE9HcDBYUS1nMWs1M29qSkFHSzlFQlNtS3dpQWxvNnBtZEU0aXRYeVpxbl9qbUdMZHVyVzhyNVJadTlDdmZHNFdfYjdvQTA3dWd4NTJiemVJU3V0aDRmZ21iQjlUZw?oc=5",
+      "sourceName": "Автоновости дня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5cEg5eEpnbXJOZDAyVV9oS2FVTzdTNlF2eWt5QzBVR1RNQURiRFJLM0V1V19HT21TenBlZVNtNWVhZXZTRGFpTVJuV25fbURZb1VxMNIBVEFVX3lxTFA5cEg5eEpnbXJOZDAyVV9oS2FVTzdTNlF2eWt5QzBVR1RNQURiRFJLM0V1V19HT21TenBlZVNtNWVhZXZTRGFpTVJuV25fbURZb1VxMA?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T06:53:33Z",
-      "likes": 37
+      "publishedAt": "2026-12-05T14:02:35Z",
+      "likes": 62
     },
     {
-      "id": "p_cars_news_2350507930",
-      "title": "Carwow проверил реальный запас хода пяти электрических седанов - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "id": "p_cars_news_1436563022",
+      "title": "Какие машины с пробегом россияне выбирали чаще всего осенью 2026 года - За рулем",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: За рулем.",
       "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUVFWdkRHRDFpRlYxYjZ2NmVGOENjX0dOamFxVWV0dXd3a0gyTmJ0UXNoMDBZaW9keFBHZnI5d0lWdnp2SWsydDIxY24tTlVVSmdrdlczR3pNbXJOMDJzWWRRNEdHTFFrNTNiV1hlM2ozRDIwVVdyMjYxQVJTa2szOUhIMENzeEVfcTBwRHJXaXFuN3ROWVlVaGJ5WnR6V1VyYUljUdIBpAFBVV95cUxOUVFWdkRHRDFpRlYxYjZ2NmVGOENjX0dOamFxVWV0dXd3a0gyTmJ0UXNoMDBZaW9keFBHZnI5d0lWdnp2SWsydDIxY24tTlVVSmdrdlczR3pNbXJOMDJzWWRRNEdHTFFrNTNiV1hlM2ozRDIwVVdyMjYxQVJTa2szOUhIMENzeEVfcTBwRHJXaXFuN3ROWVlVaGJ5WnR6V1VyYUljUQ?oc=5",
+      "sourceName": "За рулем",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnclFtN2ZOM1pPTnJnTjN5OXR6bmMxdF9KRUFiMUpwcWZ1MWdFNjJ1LWhpS3FXRGZ1MDhTMlJUZHlySWxaenJfS1lNcTBqdW1KeDFubmd2d3lBUHlKZEhNWl8wTG1JaWd5RnFBYzBnNW5VUFQtc1owRdIBfkFVX3lxTE1uaXYxWnM3ZDhQbHdDQ0NuQ24tc1BzVnl1SWt5X0hDdjBxLTl4VkVzTEZXZWVIVWpWODZtdFVJVmpITzZvODJMM3dlRW5fTWdhbHV4UnRxSnVGWG14aVdLTGRCeEk2Rnd1VzZVWE9iTUF1RDNRcUhVM0NobmVrZw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T05:58:34Z",
+      "publishedAt": "2026-12-05T13:00:00Z",
       "likes": 67
     },
     {
-      "id": "p_cars_news_640072683",
-      "title": "Автоэксперт Новиков объяснил правила расчёта запаса топлива зимой - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "id": "p_cars_news_501040276",
+      "title": "Дешевле «Лады» и с «вечным» двигателем: в России начали продавать новый надежный седан за 1,6 млн р…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
       "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdnlrZkxyYV8zbDhCbDVGVkN0Sjc0ZVVSR1dORTNvNG9BMzNHY1d4M3kzWUpOWm9NNm5LYUVQUGhZU0pROXNqYWlJeXJGT0diZlR0TE9rNS1lMG4xTVl3VS1tSHJacFpEQXl3ZDdTa3BwUk9HZDFob2lIUHBRUUNxLTFvRlRFWjNfaUJ0amprR0hMcEl3Z0pCRGVDVnVuYVotRU9nWNIBqAFBVV95cUxQTlNIQk9IOXhXejU2d25wUi1xRUtvbndLU0lmRTUyQlV6b21VdFBJbFotYzBZcEJPazlROHl0M21hNHMycU5rc0RYc01zeDRTenUwUTRfbFhFQUVIMi12dWJBeVdMMFZ1aE1SSE9pbldILTlZWXVGOEpHX0Jta2ViSy01RmFqUE9QU2JYMGpJSl9pOWNib3ZJdzB4Mk9COW1jSFlzM2xNRHk?oc=5",
+      "sourceName": "Автоновости дня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05d0kySUYwQ2U5N2FQX0QxU0VkMThLM1p6WVF6VXpsNHJhdUp5QTM3SFJWaVNSTHVfclZkODAwbWFXT3ZzRkZyU1VDSXFEU2lxd0ptc3Jmb0FaQU12MVHSAV5BVV95cUxNOXdJMklGMENlOTdhUF9EMVNFZDE4SzNaellRelV6bDRyYXVKeUEzN0hSVmlTUkx1X3JWZDgwMG1hV092c0ZGclNVQ0lxRFNpcXdKbXNyZm9BWkFNdjFR?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-04T15:18:12Z",
-      "likes": 38
+      "publishedAt": "2026-12-05T12:38:07Z",
+      "likes": 26
     }
   ]
 }

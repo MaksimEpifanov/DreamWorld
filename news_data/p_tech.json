@@ -1,9 +1,42 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-05T13:23:55.614193Z",
+  "updatedAt": "2026-12-05T17:09:55.803530Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_tech_news_3216277871",
+      "title": "Android раздаёт голос со смартфона на несколько устройств: кому это облегчит жизнь - Знай.ua",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Знай.ua.",
+      "emoji": "💻",
+      "sourceName": "Знай.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbWN4emttTGllM3YwR19xb0hvbWJfNG05MWFCaTMtaDlBRUhYNE1XOUs5TERWTEhsZE9WV293THJka2VTNWlJVkVyalJLaEZSZ0h4TTVCSlBnRy1pcHpGTWtDOXNMRWtmY0c5NlRlNmJpVTdBeTVhajFSTUl6TDdKVDNiTkdWd1ZrdTZQR2dJMUhxMFlmNFRxTDc0aktmaWVfd2lDYkgyaFU2VGhKd2ZTV3BjTjdLaW900gG4AUFVX3lxTFBtY3h6a21MaWUzdjBHX3FvSG9tYl80bTkxYUJpMy1oOUFFSFg0TVc5SzlMRFZMSGxkT1ZXb3dMcmRrZVM1aUlWRXJqUktoRlJnSHhNNUJKUGdHLWlwekZNa0M5c0xFa2ZjRzk2VGU2YmlVN0F5NWFqMVJNSXpMN0pUM2JOR1Z3Vmt1NlBHZ0kxSHEwWWY0VHFMNzRqS2ZpZV93aUNiSDJoVTZUaEp3ZlNXcGNON0tpb3Q?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-05T15:50:00Z",
+      "likes": 34
+    },
+    {
+      "id": "p_tech_news_4230172374",
+      "title": "Яндекс восстановил сервисы после октябрьских атак и показал роботакси Kaiyi X7 - Электронная газета…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Электронная газета «Век.",
+      "emoji": "💻",
+      "sourceName": "Электронная газета «Век",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQkRjdlRaU3FUWnJLSVdoZGRTMWpQeEZjV2N2dnpjQnVhYUV3UF9xVXBwWDZhNDVTN3B0c3dOMGljaTM5REhTQWtqMHJtOWktUDZuajgwWjczZF9WQ2RmZXA5MTktcldxd3E3QkQweWpQY0UxUVhXdV9kdXY2eFlEYUczZG1kcE5hR0cxR3h3WlNiMGstamd1ZGt3?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-05T13:30:00Z",
+      "likes": 48
+    },
+    {
+      "id": "p_tech_news_825402652",
+      "title": "Автомеханик в смартфоне: Нейросеть определила неисправность машины по двухминутной записи - Life.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Life.ru.",
+      "emoji": "💻",
+      "sourceName": "Life.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjdteEdzc0ViOEFUcVVGMUo2d2tXY2x6dVlVMFlxcEJWMG9XWktDR2E2bGpCaUowVFA1RjRDOExxRVNOZU5acmpQRjVEd1FlcVUxTl9RQVZXbk5SOVBBbHB1MjE3aWhvYWk5WkM2U0pZSGRia1lvUmk1OU5DZ19qUUxXblhVZGQtNDNfdnpB?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-05T11:48:40Z",
+      "likes": 22
+    },
     {
       "id": "p_tech_news_713966876",
       "title": "Почему переученные нейросети теряют креативность и как «ум новичка» помогает ИИ решать сложные зада…",
@@ -16,48 +49,15 @@
       "likes": 3
     },
     {
-      "id": "p_tech_news_1131550351",
-      "title": "Стартап Tacit создал наушники, которые могут заменить клавиатуру — они читают по губам - Лайфхакер",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Лайфхакер.",
+      "id": "p_tech_news_2455287621",
+      "title": "Сбер представил оплату на Apple Watch, ИИ-переводчик жестового языка и другие продукты на конференц…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Региональный общественно-политический портал Oblvesti.ru.",
       "emoji": "💻",
-      "sourceName": "Лайфхакер",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUl82c1h5QV9yNmEyWUtQUW9pS25tdnk4MDVUdnh2M254RERnekZWTzVHRHEtTGNfRnJEZ1p1bFFCOGwyTTdJRFhsaEFueXhzZ1VRSC04R1FuckVCT3pJZ1dBdTZKY1EyOU85cllRb1dYM05PLXp3RnlSb3hLWTRfM250djI1UkgweHMzZFBHbVVYcG1YUXRxR1ZMM1FZQk5USzlkUS1lTEN5Uk1pYl9sUTVR0gGyAUFVX3lxTFBSXzZzWHlBX3I2YTJZS1BRb2lLbm12eTgwNVR2eHYzbnhERGd6RlZPNUdEcS1MY19GckRnWnVsUUI4bDJNN0lEWGxoQW55eHNnVVFILThHUW5yRUJPeklnV0F1NkpjUTI5TzlyWVFvV1gzTk8tendGeVJveEtZNF8zbnR2MjVSSDB4czNkUEdtVVhwbVhRdHFHVkwzUVlCTlRLOWRRLWVMQ3lSTWliX2xRNVE?oc=5",
+      "sourceName": "Региональный общественно-политический портал Oblvesti.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWGRYQTRNaExCQS12dURPY2RuRW85VUtNSTdLYzJiLTgzRDVmdGdkNi04d1NnV01RZEh0dzUyV2hsd2dqN1BiaVhFYjRvM2V5VjN4Rjc3WFRxU0FWNEdibzZWcmgxRkhHTmpTUW9neXM2YWc5M1JGemZBZFBSUExfb3djS284Q2QxSGRFcWRacUlVYkxiWmNUd3Y1c1otTVpuT1JZdTl6OFVjS0YtTUlEOW9pTGpuRDNfVmN4ampGQkZfd2g4bml2UjRkOUhvS1p0bFdyTmxPcw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T09:53:33Z",
-      "likes": 29
-    },
-    {
-      "id": "p_tech_news_1638975943",
-      "title": "Ханой тестирует систему искусственного интеллекта для оповещения о пожарах и взрывах, а также испол…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
-      "emoji": "💻",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWUdoUk95WC1UU3l4MWRSLTVHREI3ejZ2dldKbExiRmpEaFdWX0J2Z0g5N2d2NXN2LXBPLUgxaU5TcFhYSV85Z2dUYjFaRTlLempERDN0WXZ1WEVIOHAyektXZ1poOWE4eThGNm9XOEJuNkV3M3duWWhZTEdxQ2xyTG5YcG9XV2pRaDV6TC1NZTRTY2pZZm9hajlldjAtbzBMVllJ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-05T09:50:13Z",
-      "likes": 53
-    },
-    {
-      "id": "p_tech_news_3279305436",
-      "title": "Смартфон HMD Rise, цена которого составляет 2,8 миллиона вьетнамских донгов, по-прежнему оснащен ло…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
-      "emoji": "💻",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOGNJY2ZNRDdDM2F4VGpVZFZXalpEUEdSRUYtSktGQlBTYUYwSFRYdmQ5OFlOQ0l0cWxrTUJ2d3NRbHBxQVMwS0w0VVdpWU5rNWVlWUJOMGc2cnY5SXdiVDZsVXJHdlZtUTMxVFJBRWFUb2xvVTF0Rk4wN2ZGd2ZSQlViSS14NmpuNnlGaHNkRQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-05T09:01:56Z",
-      "likes": 24
-    },
-    {
-      "id": "p_tech_news_1806345822",
-      "title": "Стекло вместо переводчика: японская технология может изменить жизнь путешественников - Правда.Ру",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Правда.Ру.",
-      "emoji": "💻",
-      "sourceName": "Правда.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeEZCcFpfVnJLUjFpTVREV09aV3dwaE5hMU4zdzNTZVEtaFd5WWlncERidGhhNC1aYUJWZVlZZ256NDA5SFpncUFaODZGVjg3Wlk0eWZET1htWThiR1l4RlZvcExyTURZXzRPYXZkeGFVOUdwQjNzOTdPUWFDSlFNcXBxeGFaT2RsWENr?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-05T09:00:00Z",
-      "likes": 39
+      "publishedAt": "2026-12-05T11:04:41Z",
+      "likes": 84
     }
   ]
 }

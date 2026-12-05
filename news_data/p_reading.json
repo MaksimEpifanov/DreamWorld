@@ -1,9 +1,42 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-05T13:23:55.614193Z",
+  "updatedAt": "2026-12-05T17:09:55.803530Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_reading_news_3721972045",
+      "title": "Книга о дружбе народов России появится в Централизованной библиотечной системе Менделеевска - Новос…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Новости Менделеевска.",
+      "emoji": "📖",
+      "sourceName": "Новости Менделеевска",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObnB6VWNqSzgtR3dhcXBGTjlvVUJlcjJGX3RWR1l4MHUtRjVxNjh6NGZuUjJFa1A3T2xQWk1SNWtmU2JXWHFhNGU4NDBfMjJ5UTFYMnhKWkozUmhGajhQdWxlb1NuZkwyelByRzlHcWxzNUFkLWlTUjNudm4yN0U3NGw5MzBObEJQZHBISktWYjAteTFKenY3RVRCZjlma2t3Q3N3dkNBY3M2RTFvbHFDTS1EM1BNbVUzMWdvc2pfVTU5WXBpYnpaT2JXajREeFpmTVJyX2pEczlBTDNMQWJIYVZ4UEp6UQ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-05T15:05:38Z",
+      "likes": 22
+    },
+    {
+      "id": "p_reading_news_3382723516",
+      "title": "ИИ-помощник будет продвигать чтение книг среди казахстанцев - Inbusiness.kz",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Inbusiness.kz.",
+      "emoji": "📖",
+      "sourceName": "Inbusiness.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOHRwWi14bzFFNDRiUTJPN3NMYUpVWmpBZ2ZTeUxIbXNqOTNPRVkzYjVDVkVrc1lfb1M5ajlyamlWd0UzdDFZeXY3Zi1zLUJpQnVYc1hDdGN0aEZIWGNFR0tkNWZKc3VscEdUUmxISkZtUG1UUXF2alNjRDhkMEpmQkJacGZtLTFhTXJhTWVDRXRPcmpx?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-05T14:32:24Z",
+      "likes": 16
+    },
+    {
+      "id": "p_reading_news_2034623567",
+      "title": "А вы точно знаете, о чём пишет Александра Маринина? - Год Литературы",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Год Литературы.",
+      "emoji": "📖",
+      "sourceName": "Год Литературы",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcEVqeUdBWWNBSGpFRThod292emZFYVpxa0VjRi1keUJNSm8tMTVZUGJHT1d5NDg0T0VOeVpqSE1Ec0lGUEtUUzE2bE9peXhvd1hnVmo2TzdKOFpVTTRjNlRYcDNUTTZQaV9KVFhVUXY4bEc4SHlNdTJFY3ZTa0d2S3ZQQW5PTFZsNkZ5ZE5ZRUtrckhlLXdXWTBQdU5CcXp5S2Y1S9IBpAFBVV95cUxOcEVqeUdBWWNBSGpFRThod292emZFYVpxa0VjRi1keUJNSm8tMTVZUGJHT1d5NDg0T0VOeVpqSE1Ec0lGUEtUUzE2bE9peXhvd1hnVmo2TzdKOFpVTTRjNlRYcDNUTTZQaV9KVFhVUXY4bEc4SHlNdTJFY3ZTa0d2S3ZQQW5PTFZsNkZ5ZE5ZRUtrckhlLXdXWTBQdU5CcXp5S2Y1Sw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-05T13:18:26Z",
+      "likes": 13
+    },
     {
       "id": "p_reading_news_479523667",
       "title": "5 книг, которые заставят вас снова полюбить чтение — их сюжет захватывает - Marie Claire",
@@ -25,39 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-05T12:14:00Z",
       "likes": 55
-    },
-    {
-      "id": "p_reading_news_319779864",
-      "title": "Шестой сборник своих стихов представила читателям врач уваровской больницы - Уваровская жизнь",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Уваровская жизнь.",
-      "emoji": "📖",
-      "sourceName": "Уваровская жизнь",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMDJFM2szbjU0ZEc1dVhBT21pSFZuME5UWlRJZi1uclRubkYzdTVSZ3lrd0FQZnVPUTJjVTVndFFIOE56clh5OTBRTHB2SnRrdXIwVEl4RGdkV3oxcGZRdnczWWt4V0dhaGhTNTU3ekk5cnJaa2wyTmw5VUhnMHhVSnlqenB1V1YxUWhremFfUktVR0RkMkNETVA2cU5mQVc2emd5TkI2bWRvMkRabUtSLTluN3dkVUI0bk1EQVZ6eEdZTHRpSHNhakJWUE83UU0?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-05T11:31:00Z",
-      "likes": 10
-    },
-    {
-      "id": "p_reading_news_3382723516",
-      "title": "ИИ-помощник будет продвигать чтение книг среди казахстанцев - Inbusiness.kz",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Inbusiness.kz.",
-      "emoji": "📖",
-      "sourceName": "Inbusiness.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOHRwWi14bzFFNDRiUTJPN3NMYUpVWmpBZ2ZTeUxIbXNqOTNPRVkzYjVDVkVrc1lfb1M5ajlyamlWd0UzdDFZeXY3Zi1zLUJpQnVYc1hDdGN0aEZIWGNFR0tkNWZKc3VscEdUUmxISkZtUG1UUXF2alNjRDhkMEpmQkJacGZtLTFhTXJhTWVDRXRPcmpx?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-05T10:32:12Z",
-      "likes": 16
-    },
-    {
-      "id": "p_reading_news_2361362855",
-      "title": "Православное издательство «Никея» и группа «Просвещение» объединяют усилия для развития духовно-про…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Официальный портал Московской Патриархии.",
-      "emoji": "📖",
-      "sourceName": "Официальный портал Московской Патриархии",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hZ0pkOUdQakhGS1NYTEFNMVN5cVloZDltRnc5ZnV6S2t6cG9XNDFCSFRxeGpTTE54RUt1MGRyNksyZEJjc1NsdXVwWm51QQ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-05T09:03:05Z",
-      "likes": 49
     }
   ]
 }

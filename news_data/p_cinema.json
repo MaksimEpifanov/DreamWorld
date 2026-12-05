@@ -1,63 +1,63 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-05T13:23:55.614193Z",
+  "updatedAt": "2026-12-05T17:09:55.803530Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cinema_news_3116218236",
-      "title": "«Гигантская леди». Трейлер на японском языке - Кино-Театр.Ру",
+      "id": "p_cinema_news_3505208870",
+      "title": "«Побудь со мной» - Кино-Театр.Ру",
       "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
       "emoji": "🎬",
       "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wQXhFS2pNM2VlWVJlNUFKXzR3NUwteGozbWdlNzFjbU15a0Q3TXNSaVVfSUJOVFk0OW9oVngwR2ROTTN2T2RYYzdvaHVkdGc?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nMGlZV053c2JPSTBoNWxRaE13MFI0TFVRcEtlM3JENXdWZXZnR2pLQ1J0MjNWcHBwZEN0OUxHU01uNV93UmdsQ3NfTGl4UW8?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-05T12:57:12Z",
-      "likes": 31
+      "publishedAt": "2026-12-05T17:00:13Z",
+      "likes": 37
     },
     {
-      "id": "p_cinema_news_3779266322",
-      "title": "Что посмотреть до Нового года: Variety назвал лучшие фильмы 2026 года - Ак Жайык",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Ак Жайык.",
+      "id": "p_cinema_news_2539790597",
+      "title": "Фильм «Сто лет тому вперёд» получит продолжение в виде сериала - CyberMeta",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: CyberMeta.",
       "emoji": "🎬",
-      "sourceName": "Ак Жайык",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBfWG1qeEJiUDg0WHZRRnBQTGs4SUJEZm1YSDNpVnJBeTA3QkdmLXBrbTd3N2xGOUMwajllajhGMUJqTndSR181Tm93?oc=5",
+      "sourceName": "CyberMeta",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQalBIRFFtS3BUV2dUTGVqdjVkYTQ4dkxoRm5CRlp4eWFDRV8za2tzVkRfWjFLWjhjVExyMGdrVFdaRlBXYmlGeWdCeHVhbVJnV0s0WVJ2alE0VUNSQV9WNEhpR1ZHbURhelJlUEl6WUh1UmV1X3FveGdzRm04eWFXdmlXdzhmR3NHQWtXY2RheDgwLTUyU1FQOVk4YUtFNkNSbzNDaw?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-05T12:38:10Z",
-      "likes": 70
+      "publishedAt": "2026-12-05T16:23:01Z",
+      "likes": 81
     },
     {
-      "id": "p_cinema_news_1345768502",
-      "title": "«Ван-Пис». Трейлер на английском языке - Кино-Театр.Ру",
+      "id": "p_cinema_news_3912533990",
+      "title": "«Обратная перспектива»: Оглянись без гнева - Кино-Театр.Ру",
       "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
       "emoji": "🎬",
       "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nZFRka0x4bDdlYzd1YWxqNXY0a212SDA3SHByUldNRURRMGJsQnYzeTZUOF95ZGt0V2xSSkNKQlpCa2F2SENiekptNXdMeDg?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMVzBqWThBcE9yYUtXb1NXTmdDOUMzUVZ2LU9jbGhXdWFSbmJVcks2V3JDdU9GYTNHLUVERlF5NGJGbGN3OThFYTN6aDg5OXhxckRoNFZZR2ZOdHM?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-05T12:36:28Z",
-      "likes": 91
+      "publishedAt": "2026-12-05T16:15:13Z",
+      "likes": 60
     },
     {
-      "id": "p_cinema_news_1433853926",
-      "title": "Крис Картер готовит перезапуск «Тысячелетия» - Кино-Театр.Ру",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
+      "id": "p_cinema_news_1573684962",
+      "title": "На Comic Con Игромир 2026 показали новые материалы анимационного сериала по \"Зайчику\" - PlayGround.…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: PlayGround.ru.",
       "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8xcVJXaTB1TmN3VDYxVFNldF9CdTh2YmMwaXo2dEUyYU5EeWoyOVZabzEtMHVfcEZYQmlUVFB3b3NhQ0V4MjhGb1hGNkdwZFpIUFNsQ3F0S1I3STI3b19RLUtnNA?oc=5",
+      "sourceName": "PlayGround.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYnVYMkotbWxxV3pHbF9HNjFwSnJUQ0Q0ZUxqMjhLUDJsVjIyMk9oTTFiXzctQWlPNHFweVNCcHBCQTl3OEpQUjBWN0tPcnB2SUVGM1ZoQXk0VkVtSGZjbmc2a2RVZ3IydmR5SXhBUWYzMTVoTDg4U0VvejN2dFlObmp2amY0LUNTRzBORjl4TVVhUWowbzlJUm1teEdJbkxSaDZKNUpTbFNtc0lyMmM1czBUbEpaM1NVb1FtejZSQXBJMldEVkxlUHlBNlBNTmFN?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-05T11:45:12Z",
-      "likes": 36
+      "publishedAt": "2026-12-05T16:04:21Z",
+      "likes": 22
     },
     {
-      "id": "p_cinema_news_466111301",
-      "title": "Сериал «Несломленная» Андреасяна получил разрешение на прокат - Kursiv Media Узбекистан",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Kursiv Media Узбекистан.",
+      "id": "p_cinema_news_178379267",
+      "title": "В Бишкеке покажут иранские анимационные фильмы - 24.KG",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: 24.KG.",
       "emoji": "🎬",
-      "sourceName": "Kursiv Media Узбекистан",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1Q1drdmlTS0x5NWdFMUloSFBGT1llU08zZzl1Rk8xbEh2VTR3enVLeG5JMzdxTGltN0lLZmtMMG5RWDJkWU11ZzFTaUFxaFYtRUtCR1lKa2tTc2ZGYkVMeE9fT3RNcEU?oc=5",
+      "sourceName": "24.KG",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5Ujhtd1FqSW5vSTNFNkZzTjFVYUQzOF81UVVOVV9OS25CTC1rNHNEaVlMekdJMmpMWjdmdGhzT0d2MGMtUzl5RUV0bHcyX19CcTB0Z0ZKT0M2SGZfWC1Hd0dqZ3NhYkJ0OFd5akRrZER1RTFURUhTZA?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-05T11:28:40Z",
-      "likes": 28
+      "publishedAt": "2026-12-05T15:30:32Z",
+      "likes": 18
     }
   ]
 }

@@ -1,9 +1,31 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-05T13:23:55.614193Z",
+  "updatedAt": "2026-12-05T17:09:55.803530Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_687663970",
+      "title": "«Мам, давай заведем собаку!» Где в Москве познакомиться со щенками и котятами из приютов - Мел",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Мел.",
+      "emoji": "🐾",
+      "sourceName": "Мел",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOGg0MU9DckRZS1U5RDYwdEZYRnhOVlhqOS0xYVl1VkxOM01GLXlsSmh6RkFXdzUwSnlMcXliX1V0MS0wVDlMSW40WFV4Y1BzQVF3QXpCLXZFLVpLNjVuWTI3NFNYNjJ0TmY1elg4X0dSSC1pRFlkS2YxR0lGaGNQdW5ENW84cmwwVzl6SXRoV0JUdDd2M1p2d05DYWpyR3hNZVpvcGt4SUxobEZPT1N2S2JacnVSTkx2M29YX3kxVWNZNFUwQUHSAcYBQVVfeXFMTThoNDFPQ3JEWUtVOUQ2MHRGWEZ4TlZYajktMWFZdVZMTjNNRi15bEpoekZBV3c1MEp5THF5Yl9VdDEtMFQ5TEluNFhVeGNQc0FRd0F6Qi12RS1aSzY1blkyNzRTWDYydE5mNXpYOF9HUkgtaURZZEtmMUdJRmhjUHVuRDVvOHJsMFc5ekl0aFdCVHQ3djNadndOQ2Fqckd4TWVab3BreElMaGxGT09TdktiWnJ1Uk5MdjNvWF95MVVjWTRVMEFB?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T15:36:06Z",
+      "likes": 28
+    },
+    {
+      "id": "p_animals_news_1710199935",
+      "title": "В Омске ликвидировали фонд помощи бездомным животным - СуперОмск",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: СуперОмск.",
+      "emoji": "🐾",
+      "sourceName": "СуперОмск",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVjF0RmJRajJtckV5V2hVRUFXd1Z0Umw5bHRiMlhUMnFCakxIeVRQaGc4VWhuMVNTUFBVNDJmaUxDY01BeExzUWZaaFNEbVRmLXBuOFV2QWVfUmRRUTFFcEdIRVN6dDF4SDdUc28zOGdwYmhVd01QV0w3cjJfRnV6MDBTTWxEYVBBNEpJb3QyNU4yTkhZ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T14:32:00Z",
+      "likes": 60
+    },
     {
       "id": "p_animals_news_1112280381",
       "title": "Два часа, которые могут изменить чью-то жизнь: как стать волонтёром, даже если у вас нет времени -…",
@@ -16,6 +38,17 @@
       "likes": 84
     },
     {
+      "id": "p_animals_news_37280954",
+      "title": "В «Моспитомце» появились анкеты кошек и собак из приютов: теперь питомца можно подобрать по образу…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Питомцы Mail.",
+      "emoji": "🐾",
+      "sourceName": "Питомцы Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbVlyTzhYMFRxU2E1OW13bzdpMHFqbndxUUotMmVrMkVtWGlxNDFxZ2UxUDBHbDAxck5hX1d2X3hKSUdaTVpIVE1yVkZONWJzdnNjVzJwZWUzSFBRdTUyYlI3bThPQjNkY3R6cVBnZ0VLTW5PLXJ5dUxLWWR6dGlxZWFlbThwUXk2VzEyNHFKajNySUpQRVk0b2gyRmpTTEoxZW5DUjlVejRnVkdQTnFZRDJsUE5CaHcxY3pwUmxPUXFtWGdzTlB3dnJn?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T11:00:00Z",
+      "likes": 20
+    },
+    {
       "id": "p_animals_news_442866226",
       "title": "По велению сердца: как волонтеры и столичные спасатели вместе приходят на помощь - Комплекс городск…",
       "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Комплекс городского хозяйства Москвы.",
@@ -23,41 +56,8 @@
       "sourceName": "Комплекс городского хозяйства Москвы",
       "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWHkzTGU5RWZ6NlJKb0lpUm1xVXpOb3NIVmw1dldrVF92eUZKczVVd1pNcS1QdHJKWHFCd1hmeTlCdkY4ajdsQ2FxRTVURHROSzZpT0JFNjZNVVV2UEtPUkpmbEFGaWlnd1RnOEtuSDdJZWpaVnZ6QU03TXpGOGg3a2hKU1dOWnBtV3dMZWpQeUZjS29iVzRMd1ZUUnRwT2FiUHphTHplT1BhV1UtM0ZN?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-05T10:28:56Z",
+      "publishedAt": "2026-12-05T10:53:40Z",
       "likes": 86
-    },
-    {
-      "id": "p_animals_news_902936881",
-      "title": "Около 2,5 тысячи волонтеров помогают животным в городских приютах Москвы / Новости города / Сайт Мо…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: mos.ru.",
-      "emoji": "🐾",
-      "sourceName": "mos.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mZHBOWERmVzFOVU9iYWNhYjJoMlpOVmgxV3BrZlY5Ymg3TFNoQU0wT0xmZUt4MFJBaldNbjNSbzFqTkRKQjRJU1FGWW9EWHdq?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T10:00:03Z",
-      "likes": 49
-    },
-    {
-      "id": "p_animals_news_2680563155",
-      "title": "Котов будут раздавать в торговом центре Петрозаводска - Фактор - новости Карелии",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Фактор - новости Карелии.",
-      "emoji": "🐾",
-      "sourceName": "Фактор - новости Карелии",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTzRaSkVpSUp4RHk0cHBSUVNMUmtudHRicUlUMjZZbWxWMDFGMkNabUdpemtBTzFNV3FfYm1BRElHbUhSQUhwY0tTOUVMdnBNMktTZFRLLTlVbHB3bkRCRGJqZE5CajdNMk5pVHNxVnljQllHNHFTQW5tM2NoRndGREh5LXRPSVhK?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T06:03:50Z",
-      "likes": 70
-    },
-    {
-      "id": "p_animals_news_92083637",
-      "title": "В Бишкеке дикое животное со сломанным крыльем доставили в центр реабилитации - Caravan-Info KG",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Caravan-Info KG.",
-      "emoji": "🐾",
-      "sourceName": "Caravan-Info KG",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVHc4Nld4ZzY2QlgtRlVtQVQ0aUFwSkM1cF9KWTN5cTRZbExlSi03cDN6WjVvQnNHOFdndV9BVFhJTFpsVFNWRG1uZjNIZ3hOVXN3UlRvckVXUG9ZVnhpU04yMy1zZmFTTEUzVlFHdXVqbXF0OTg2ZEM3Q1lPcnBCSzQtWU0yOTBPSFZzX1pIeDJpUlBkODhTREMyX2ZKYmhxNGswVHRYejZ2Tkt0WF8yal9iWENVWkZITFphUWllelpqWHZP?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T04:59:51Z",
-      "likes": 22
     }
   ]
 }

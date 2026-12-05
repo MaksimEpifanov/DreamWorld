@@ -1,9 +1,53 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-05T13:23:55.614193Z",
+  "updatedAt": "2026-12-05T17:09:55.803530Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_art_news_2407593796",
+      "title": "Как «Левиафан» превратил пустыню в пространство искусства - iznanka.news",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: iznanka.news.",
+      "emoji": "🎨",
+      "sourceName": "iznanka.news",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd0o3MjlSdlZ4NEdCSnhSRmZFY080Rlc3QlRUUVpZYXVVOWVMLVFuRVJBUWpMSmdpYXdHS042SkRjUWktbFV6NFpkMGNsZnJZVUpjLWFVR0hQcDRYMkFJV0lZc29LdFF4XzBKZlA1TVhiVjZhRVQ2UGZVNmJvV3gzcTYzbG1yOVBXeGY1c2liU3Y5QTFtUTN5NjFQc3V6OVRjdWNZTA?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-05T16:40:00Z",
+      "likes": 39
+    },
+    {
+      "id": "p_art_news_164717431",
+      "title": "В Русском музее открылась выставка Кандинского — первая за десять лет - «Бумага»",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: «Бумага».",
+      "emoji": "🎨",
+      "sourceName": "«Бумага»",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OUkdmQVYwT3R4dmxhaE5LRVdpY19DaklJVDVpeDJxektIUkFsaUJpNXUyU21QZDhSelJxN2pPZndnblFnN2pQcm5saHhEd3ZEelJHU1BsS1htVExWaUhYajgwSjJPNXppaHVj0gFwQVVfeXFMUHBSUFNWTGcxeFRDbm1WMGJWY0MxekVnYmxncEh1TU1RYWtRMUJMTk5hVWVEeEVDdnRQMXY0cDhhcUZ0dTJzTVRxdDBRSGxVUVJrNUZmdi1MOUg4NVlzQW5IekxKQjU3S25MWjNESFZWNA?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-05T14:17:31Z",
+      "likes": 16
+    },
+    {
+      "id": "p_art_news_1567162421",
+      "title": "В Мурманске музей предложил жителям посмотреть выставки за 51 рубль - Newsroom24",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Newsroom24.",
+      "emoji": "🎨",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zYnB1bEpUNmZvbVpVRE1mY1pVT1dhMnE4MnVCZlkyblVZT2VUanZaRUZpUWFRdmxvSGx4bm9xMl9GRndsUDhtdlRsbkJpUVQteG9reTF5dzFfWVdKRmQyejdJdXNvS2hi?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-05T13:52:22Z",
+      "likes": 45
+    },
+    {
+      "id": "p_art_news_3349594474",
+      "title": "Всего 51 рубль за море искусства: 9 декабря в Мурманске — особый день в Художественном музее - Вече…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Вечерний Мурманск.",
+      "emoji": "🎨",
+      "sourceName": "Вечерний Мурманск",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVEdQUk00LUJPdGV6eUl1TmJ3SW15UWhYbG9VNUIyaWxHYnoxQlh0OEE1STg5ZnhUcUZ6RmZwRGFaY0J2bW5nNlh6RVhtd3luX1JYUFp1SS0xdVE1V3RwamppdjE4LTlIN0ZVWHcybXFKc1ZUcmFlS2MxLWxGeE9uT0NiR2owbmdreTdHNkxSSjlXQnZUMUktVzl5b3pJdDVjRFVLdlN0TDYzb3FIblVYMlBUb2NOcDJveERoTzVjU1JPbUdQNGc?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-05T13:45:00Z",
+      "likes": 23
+    },
     {
       "id": "p_art_news_1837292122",
       "title": "Наступила весна, что отражено на картинах 8 художников. - Vietnam.vn",
@@ -14,50 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-05T12:58:50Z",
       "likes": 36
-    },
-    {
-      "id": "p_art_news_1592738248",
-      "title": "Искусство, которое видит сердцем - Бакинский рабочий",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Бакинский рабочий.",
-      "emoji": "🎨",
-      "sourceName": "Бакинский рабочий",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tSFlHOEFsVHhURGlmRXpIZDJocEx4U3JtNG15bUxrb3o2NXo3MTdwbFRZQjkteWR2bGItcTBKWnJBWGVQcEdaRjNLMzFqSlpyOU94UnBuMUpacy1hLWNCSXZGNnRyY2NnbG54WEln?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-05T11:13:39Z",
-      "likes": 52
-    },
-    {
-      "id": "p_art_news_592998809",
-      "title": "\"Посвящение Кандинскому\": Русский музей и Сбер представили выставку к 160-летию художника - Piter.tv",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Piter.tv.",
-      "emoji": "🎨",
-      "sourceName": "Piter.tv",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3Z1l5RG1yLUluWDl2c3JMWU1BdktRLWNuQVp5TUlLZ0QzZVUyVE5ialZVOWJCRVI0Z3hMSXNza0RsTlFyU3NHNWlHTUhoQjA0Uk51dWYwR0VyYlc2eWFv?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-05T11:02:43Z",
-      "likes": 52
-    },
-    {
-      "id": "p_art_news_3761701404",
-      "title": "Из Москвы за двумя китами. Как белгородские скульптуры, отцовский совет и доверие собственной интуи…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Fonar.tv.",
-      "emoji": "🎨",
-      "sourceName": "Fonar.tv",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQMjgtRkRoTWRaZlFucGgyS1RSeWZHOHRGN3RzZ0ZFLThTZUE0Qk1Pb0NCb05XZzNvS1pFUGRJd1VPcHdQNkNRVHItRmR2bDFBTGFuR0N0T3NDM2FKRGZTSndURUU4V3VIS01fWW52QXZtaFFfTFE5SHRtVjFlOEJwNVZSUnFkS0g2dWFabEQ5cTJnTkZSaTVrR3dGVEhXcEpMQUR6Y3lZNFJNekR1VHpjZGxWUkNoN3dFUGtYWl9GanljZVFtZFkteTdQa01EbkUxcHVraWptSUZsZ0NPY3lOY2JKT0pqNE9McFE0Tkk0VHdEcUNObk9zeWxPWGRaUFlkMzU5MFRqQQ?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-05T10:23:09Z",
-      "likes": 39
-    },
-    {
-      "id": "p_art_news_485161874",
-      "title": "В волгоградском музее открылась выставка «Пикник на культурной обочине» - Национальные проекты Росс…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Национальные проекты России.",
-      "emoji": "🎨",
-      "sourceName": "Национальные проекты России",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMmRKOEUwQnlMOWJJQnZJZkN6bklWR1hMOFV0WmJXOGFfbklVbjlkMWx2dFRudHJnVHNLZDR5bm82MW9qTkM3cGhsZVVpN1VOcnZ2a3lRR2Z1SDAtRHlXVUpJODRFazJsRmd4bURnYlNrYmZFdHpWblQ3QzRvOXhDSGROMzFfTnJLWWlyRFFZVWN3QWt2ZU1SMVpCeVdPN0dzQ2pEcndEWjdBUzFlZnlpdWljTGkzOUJ6SEg3Vw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-05T10:20:08Z",
-      "likes": 20
     }
   ]
 }

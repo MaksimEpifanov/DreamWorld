@@ -1,9 +1,53 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-05T13:23:55.614193Z",
+  "updatedAt": "2026-12-05T17:09:55.803530Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_travel_news_1466566667",
+      "title": "В Гвардейске обустраивают туристический экомаршрут вдоль Деймы - KGD.RU",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: KGD.RU.",
+      "emoji": "✈️",
+      "sourceName": "KGD.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdTRubFdwMXJ6VU93S0dMNDFDSTlySndVMzNxVTltMEY5VGRiQ1pTby14TGpUMFV0d0NuQzFtVHJHcUc5UFdiS1E0NWtaU3NBdXo3eHBndC1XUFhuWnljZFVyT2RQZEE3QVloc1VWZlI4ekxITGJuRE53VC1HX3ZNSnBfNXhyZkZkVFJzb3RCQ1RMUFFUaV8tTGotakJKellWSTdSQUVDYkfSAa4BQVVfeXFMUHZLcWhyRXJsQTRSdDVhSXVuU20zR1EydDQ0RGVfY2o5aWdTa2YwbUhqRlNQaFF2WVlaV1pubmEwWnpxWmh4cEhQRkk4NklTU2NHaGhkZzF4TjlvaEl2cWFIN09fYXdmaHB1RUhTY015SU9HMWJ3SGtsNmhWd25XbDJ5V2E3VjEwdS1TNnNaVm1vWDd4eUNpZmpzcnlWQjAzV0loU1hmQkFDRVl6TEtR?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-05T15:43:01Z",
+      "likes": 42
+    },
+    {
+      "id": "p_travel_news_580341984",
+      "title": "Представляем туристические услуги в Хошимине немецким и австрийским туристическим агентствам. - Vie…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
+      "emoji": "✈️",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLU9NeGFUSlB6SWU3UUpjeG0wSWlNRS1GS0FfWHB2b0NiT1l6U2VybUREdU9vdV92d2tRNWlwd2IwbkNTZmZGaUZkcFBVMlpKYzQ3cGdBVFM1SHFxWVBEb1dEUGJxd01BUk1aX3hKSDNzRGVsNC1JT2c5dkE1aU92cFhqN2wtWi1vdVdIa245azk3TDRMOW9MRzktRk05OU81ZTBoQWtyVko?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-05T13:43:17Z",
+      "likes": 15
+    },
+    {
+      "id": "p_travel_news_1139053624",
+      "title": "Новый маршрут открыли в дендрарии Свободного - The World Inform",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: The World Inform.",
+      "emoji": "✈️",
+      "sourceName": "The World Inform",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORGZqQjBQbE9LWmJvTU9mWmdMWVU5N2REZVF6ZmRJc25lamo4SW1XV1E2UFFzRk50QmFhelBrRFItUmhhZDgyb25JWEVQT1pWSnBYa3ZkQklRckVlX0ZHcXdaQTh2dnBRTGZrNF9vV0MyT1dQS3loS29BU3k1UGlFVC1pOVhTQ0g0ZDhLaHFB?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-05T13:06:23Z",
+      "likes": 89
+    },
+    {
+      "id": "p_travel_news_356620969",
+      "title": "Зимний Аркаим приглашает челябинцев в декабрьское путешествие - Урал-пресс-информ",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Урал-пресс-информ.",
+      "emoji": "✈️",
+      "sourceName": "Урал-пресс-информ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLWJoRlNoamJWaFc2OWxsM3dWLXdJV2VDUktOejhKQ2NvNkM5ZkdZZ0taMjFReVRYand0ODQxOFBwTGpNVUQ5N0VkN1hycXl4N3RIT2dqSjUwa0EtQXAzX0JTT3FFOWtDM2VtLU96R2tidjhwZ1N1eWVCRkxOYW5HSFJmak1vcVk3RWhRUC13aVZocEFPRi11dlEzVVZfY0p0bnpB?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-05T13:03:42Z",
+      "likes": 55
+    },
     {
       "id": "p_travel_news_3843186024",
       "title": "Развитие познавательного туризма: открытое направление для повышения качества туристических продукт…",
@@ -14,50 +58,6 @@
       "tag": "Путешествия",
       "publishedAt": "2026-12-05T12:48:53Z",
       "likes": 4
-    },
-    {
-      "id": "p_travel_news_2689287832",
-      "title": "Ребята из Косы стали лауреатами регионального конкурса «Путешествие по Пермскому краю - Парма-Новос…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Парма-Новости.",
-      "emoji": "✈️",
-      "sourceName": "Парма-Новости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fQWR3ajEtTWkwV1JuRThRa3N2a1ZRc1BaUFNid1B5WnVUSl95UWtfYmd6VF84cU9lZUhtUWZQRzQ4OHYzU0VWV2pFaw?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-05T12:37:39Z",
-      "likes": 81
-    },
-    {
-      "id": "p_travel_news_686067684",
-      "title": "Экскурсии вместо футболок: вдова Юрия Шатунова закрепила его имя как туристический бренд - TVCenter…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: TVCenter.ru.",
-      "emoji": "✈️",
-      "sourceName": "TVCenter.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTDUzUGJsZW9BSmFPRUpZTG8yVjNFRTFNWHl6Y1o4RkNiczl1bXB6bnRPeGYwRlgzXy1jTWJNSDhrQmxrYUpKTENhN2RxQnFzTDFYNDMzQnp2RDdlOTNuc0tNa295a0NxY2JpRmlfbWdERHVFV3dVUVFsV1VGTFNFbWhPMFFQM1FhY2RqLXpVZmVkTlNHR0hBenQ0akc4MTd1WVFvNWZCR1lkYVdpTWMxQnZiNFFBQnh1Xy03Zw?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-05T12:17:35Z",
-      "likes": 25
-    },
-    {
-      "id": "p_travel_news_105291782",
-      "title": "Монастыринг и болотинг: какие тренды в туризме россиян вытесняют привычный отдых в Турции - Новости…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Новости Сочи.",
-      "emoji": "✈️",
-      "sourceName": "Новости Сочи",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91dzZXUl9oWTJQX3pDZS1uTXZRdWRWd1E5T2hQMlVwN05mZ1h1emRNRkk3aDI2YWdXeE1yVE1ld2NYZ1U0RnpYOHVTV1NockgwY3FoSUgyQk9ZVi1Zd0w5WVZCcFNvZlF0?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-05T11:00:24Z",
-      "likes": 72
-    },
-    {
-      "id": "p_travel_news_1143600645",
-      "title": "Во Владимире назвали победителей новой туристической премии «Лев гостеприимства - 6 канал — Владимир",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: 6 канал — Владимир.",
-      "emoji": "✈️",
-      "sourceName": "6 канал — Владимир",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWHZNdHFrOFVQV0xIMVBqTGxkMFFvci1FUzNfZ1V3XzUxMFJvX05BQlpTTUtmc29YaTlfLUtZaG9NZ0xSZUNjYm10QTF0MTFIUTMtVUVhTng2UUdaNm1fMTh2Unhtb01iOGE2ZjZtYjduNHAzbEFieVRzZF91THl4V0ZHakRHRkdpLTNzMGpEVGNUemdTckNrV053?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-05T10:38:16Z",
-      "likes": 8
     }
   ]
 }

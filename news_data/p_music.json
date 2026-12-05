@@ -1,6 +1,6 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-05T13:23:55.614193Z",
+  "updatedAt": "2026-12-05T17:09:55.803530Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -14,6 +14,17 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-05T10:00:00Z",
       "likes": 65
+    },
+    {
+      "id": "p_music_news_4039691432",
+      "title": "От Kaskade до Crankdat: как EDM переосмысливает рождественские песни - DJ.RU",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: DJ.RU.",
+      "emoji": "🎵",
+      "sourceName": "DJ.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUXJnMEFLZFB2d3lrZ042Q04tUk9RNGlOT0VJYkhvSmxjaldzOGdQZmhfU1ZORmJnaVk5MzdQLThES2IyVGRtNTI3QjFrY05mVUhSbWxkM0RQX1pOcVR6eng4OFhjWHNwLVkzVVdEMkVJVGtVQjRGamthVnM3R2ZsdlZ4bVRLYS1MVHc5QVZudXpYOGRuaUtrbEY3UQ?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-05T09:00:05Z",
+      "likes": 82
     },
     {
       "id": "p_music_news_2976481469",
@@ -47,17 +58,6 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-04T21:48:00Z",
       "likes": 72
-    },
-    {
-      "id": "p_music_news_3245924022",
-      "title": "Симфонический оркестр Рахманинова удивляет: первый цифровой альбом уже доступен для прослушивания -…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: ВТамбове.",
-      "emoji": "🎵",
-      "sourceName": "ВТамбове",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOXA2NXF3RmowNnl5UHlDTU9pX2g2bTEzOUE3bTRFMnQ2SW1qV1BwOF9lWXFrREZfOVRMSkNTUmp6MGtJWU5naVE2QUY2MXUwTUR0aGlPSzFINWRxMlppT1NBODhoSTNUcEx6dkFLRXdOR2lwTWtHdmpNczZfbU9iZlJneTZHVmVWZFVPYndYVlJRSV9WUU83Vlc0aXdnb29mYUFQOXFvY18zMkdfSkgtUTZwUURsS011ajJUbnVuWXZYbml3UWg4?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-04T21:07:44Z",
-      "likes": 58
     }
   ]
 }

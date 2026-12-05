@@ -1,9 +1,31 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-05T13:23:55.614193Z",
-  "source": "google-rss+bing-rss",
+  "updatedAt": "2026-12-05T17:09:55.803530Z",
+  "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_nature_news_778558945",
+      "title": "«Брянский лес» поделился секретом незамерзающих зубров - РИА «Стрела",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: РИА «Стрела.",
+      "emoji": "🌲",
+      "sourceName": "РИА «Стрела",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBwWnpWaFZobUJ6U0tzVm4zaE5nVmhGRzFISUdNdnpvVHVYYi1ib196U1hEUkxxYU1FcFhYMzBHQUR6MzA2?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T16:41:15Z",
+      "likes": 34
+    },
+    {
+      "id": "p_nature_news_973349467",
+      "title": "Фотоловушки сняли игры семьи снежных барсов у водопоя в Саяно-Шушенском заповеднике - 47Channel.",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: 47Channel..",
+      "emoji": "🌲",
+      "sourceName": "47Channel.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRGxTYjY5cWd1c1g2LWNuYjZSM2ZUa0dtSlRjdm4xc1hiaTlLTEwyTnN6LU5hS2JWTzQ0OXpqc3dEWW12V1lSYWlsVmFkZExLbjBmdTY4VkFRVWx4bldIVXRITFlKZl9NcVhWYXlTaFhKOU5Ec1duR0VkVjdydlNHRmJ0RERRTWIwdjNlMVhSNm9GcWVabFhScTNEbWZaT21lNzBKRXIzMk1iZkl0cHVXM1lvVnZYbEY3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T08:16:15Z",
+      "likes": 75
+    },
     {
       "id": "p_nature_news_92775521",
       "title": "На страже природы: как экологические добровольцы помогают сохранять окружающую среду - НИА «Экология",

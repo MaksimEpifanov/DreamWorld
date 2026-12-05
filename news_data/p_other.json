@@ -1,6 +1,6 @@
 {
   "planetId": "p_other",
-  "updatedAt": "2026-12-05T13:23:55.614193Z",
+  "updatedAt": "2026-12-05T17:09:55.803530Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
@@ -14,17 +14,6 @@
       "tag": "Игры",
       "publishedAt": "2026-12-05T05:11:20Z",
       "likes": 66
-    },
-    {
-      "id": "p_other_news_255184919",
-      "title": "Флик высказался насчёт увлечения футболистов игрой GTA - prospect.com.ru",
-      "summary": "Необычные увлечения и темы вне списка. Источник: prospect.com.ru.",
-      "emoji": "✨",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWEpYc3BjSE5tc1hjY25YRmNESUtfUmVZLVRKRHhObllwUk5mTnRjcTJNY1RBY0x2SjRBUkRhT3M0aGF0S1V5VFRGbEpRblVOWjFlOHp5SGFmc2tCVlk3SGk5Y0FzUUxQckVVTmkzYkRkYmNScFQ2cXFRUmM1NkNXT3dDanRZbk5sUUxjekRFZ05WYVpnZWF2NlhKXy1fOFhQUkE?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-04T15:09:45Z",
-      "likes": 14
     },
     {
       "id": "p_other_news_1240198456",
@@ -58,6 +47,17 @@
       "tag": "Игры",
       "publishedAt": "2025-07-18T23:49:00Z",
       "likes": 11
+    },
+    {
+      "id": "p_other_news_2598521672",
+      "title": "Марафон «Комсомолки» о самых необычных хобби россиян стартует в «Одноклассниках»",
+      "summary": "Необычные увлечения и темы вне списка. Источник: Komsomolskaya Pravda.",
+      "emoji": "✨",
+      "sourceName": "Komsomolskaya Pravda",
+      "sourceUrl": "https://www.kp.ru/daily/27665/5016372/",
+      "tag": "Игры",
+      "publishedAt": "2024-11-25T21:55:00Z",
+      "likes": 49
     }
   ]
 }

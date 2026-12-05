@@ -1,63 +1,63 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-05T13:23:55.614193Z",
+  "updatedAt": "2026-12-05T17:09:55.803530Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_finance_news_949582203",
-      "title": "5 декабря в Москве стартовал предновогодний День финансовой грамотности - Newsroom24",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Newsroom24.",
+      "id": "p_finance_news_3360971950",
+      "title": "Эксперты обсудили инвестиции в экономику и ИИ - РИА «ТОП68",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: РИА «ТОП68.",
       "emoji": "💰",
-      "sourceName": "Newsroom24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PZU1YblNiV2JRRXVHWU9zdmlMOFYtS2puQWk4QW9VMVpxb3o5T0k1VXdvQ2V1UGxVTXExSEtuWFdqbWRDWlQ0ZnpaUWR6bDlvejdjSGY1VXNLUjJtRk5RUHJ3QnhOeG5F?oc=5",
+      "sourceName": "РИА «ТОП68",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZTgyaFp4NzJaRkxlenNidFk2Njk5TjVnRk1QTnNHMlJ4VXhfSmNUdng0S2RWeTJrSWtUejYxd1haMzVhSE5mUUhtd0gwVEtlUUR4MHV2bEhqaVZzd1BqS1ZoS01HX2FVb1dDckdFZHVKNW9xdnF1TDVTNVFuY2hUZ1RUTkJUeXpwMG9HbDV0R3dCbGQyVHJhaEZR?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T11:18:26Z",
-      "likes": 43
+      "publishedAt": "2026-12-05T13:38:00Z",
+      "likes": 15
     },
     {
-      "id": "p_finance_news_2266466547",
-      "title": "Деньги больше не спят: выдержат ли трейдеры почти круглосуточную работу бирж - Правда.Ру",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Правда.Ру.",
+      "id": "p_finance_news_2178731669",
+      "title": "Дефицит бюджета Германии в 2027 году: прогноз IW, рост до 217 млрд евро, причины - Финансы Mail",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Финансы Mail.",
       "emoji": "💰",
-      "sourceName": "Правда.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLWlhZUNLbTkwYXpNQjQ1bDlfVDhyUjdNMkUtWDdjMENOcFBNTlNkYlM1UHhRTENndjI2b0RYVE5lRE84WENjazFWVUpaZ0RJZDFFQk4za1owTXhKblVMdTVGUUZlMFQ4NVFLanVQbm9nc0E2OGllQzdJNGtqUzk0SkhJdHFjV2c?oc=5",
+      "sourceName": "Финансы Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSTdoR243Ull3eHJSR2NLY2JZN2R1ZUFGZU94OFVTZktXZW8zOGhRSlhBT09pRmdZemNtLXNYM1ZIa1YtdVJJRzI4WjNRM28xV3paSXRqMXVDVFVlNmZBSUZzQklDcWd5OVR3R3BBN2tGT0FsUHZfM2czVXRPMHJOUjlDZkJGbkdnWjJSaWZ6YmQ0Y1F0WDlZelp3MERGSnpTQmQ5aDlZNk4?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T10:27:00Z",
-      "likes": 83
+      "publishedAt": "2026-12-05T12:38:34Z",
+      "likes": 67
     },
     {
-      "id": "p_finance_news_3925131048",
-      "title": "ИИ в экономике, новый инвестцикл и долгосрочные вложения: что обсуждали на форуме «Россия зовет - Я…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: ЯСИА.",
+      "id": "p_finance_news_3168808402",
+      "title": "Бюджет Пензенской области перекроили почти на 600 миллионов рублей - The Penza Post",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: The Penza Post.",
       "emoji": "💰",
-      "sourceName": "ЯСИА",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaldJaFpQTEFrbmtEa2laYmY3YmltWWZsNndyRzJqRnJ4WWd1ZGE4eFJUeGFxUTZaempLdDdrb3Mxa2o3em9pa2F3NXBVeThFeUwwTmNiNFdTY0tLR2ZtUU9PdTJ3UHl2ZWx4RmpVbE5kemo1SDlKSUtBN1FUdzBUWkQ5TTNJOXpHX3lpNTkza1hMZk5Fc3pTNzBLdFowZ0lnTXBzVmRLVXREMzFIWW9sVWRzN1lMZmc?oc=5",
+      "sourceName": "The Penza Post",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbjVaQ0ctSFlnMXE3UnphLTRMaUhodmI4ZzNoQUV2Ykt2WUQ3cnRFdXh5OVo0UWNtSTR2d2t3ZmR4SW1LMExKV2pLcXhIWWdRTHN5U1FPR09iaVZVYkd4eDkwT2paNzBwbzd4SlpkMkExS0VrSHh6bS0tSC1LR29EODFHRGNNT1pnLW4wNjJzQ2xYYWtxczhsQnZrTjc?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T07:29:20Z",
-      "likes": 38
+      "publishedAt": "2026-12-05T06:06:00Z",
+      "likes": 33
     },
     {
-      "id": "p_finance_news_127258293",
-      "title": "Аналитика ВТБ: банковский сектор лидирует по масштабам инвестиций в ИИ - Newtambov",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Newtambov.",
+      "id": "p_finance_news_2339739008",
+      "title": "Игра «Космический экспресс: миссия „Звездная закупка“» в Тульской области 19 февраля 2027 - Моифинансы.рф",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Моифинансы.рф.",
       "emoji": "💰",
-      "sourceName": "Newtambov",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5GTW9jYmxCdXJBRnFRN0h2WnVvWEV5dmw1eEZBWklBQkZ0N1BmWUxxbjEwbFVfR2ttV3NKTTFjd3d3eVpNUmc?oc=5",
+      "sourceName": "Моифинансы.рф",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZUNhbWhfcVp4S0VuSDVoZmhvNmdnaFpFZm8wMmNiSld0MGxjUnkwWTRKQlpZVGl1ZW9IUDVkYk4yN3hQeVFVelhkMVlZZDFxeUN2YXplaW02T3R6YVFrNVpneXpkRGdVa1RrZm1ZbFdaVzdLdEppRXdkN1VXRklIVW40T0g5UlJnNld6eHoxSDJRMTJUX2U4QUhCS25WYzFDbGhnV2xDLXJTanNYOWRFb3pfbDlIV1hCcThBMWxNRzJFcXk3ZGkyZFdTWWR5QQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T07:05:53Z",
-      "likes": 83
+      "publishedAt": "2026-12-04T18:12:59Z",
+      "likes": 77
     },
     {
-      "id": "p_finance_news_657219045",
-      "title": "Пенсионерам, получающим выплаты на карту Сбербанка, дали совет: как сохранить деньги и защитить нак…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Сибкрай.",
+      "id": "p_finance_news_1484241866",
+      "title": "Урок финансовой грамотности: ребусы «Правила покупок в интернете» в Тульской области - Моифинансы.рф",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Моифинансы.рф.",
       "emoji": "💰",
-      "sourceName": "Сибкрай",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5DenB4VkRpSk9tUjZJSzVSMHdPOW53X20tcXl0T2hsR1dfQU80bnM0aHd6UXBBMWl5cHNlZ0VTSzRmN0ZM0gFMQVVfeXFMT0lQNE9hS3k4cm5ReEVjTVZqZVRBMlpOMEgwdC11WGhvRmd2ZEVtVGdlT3l0YnlVd01uYnNyYkRKMHBLZmxsUGo5c21kQQ?oc=5",
+      "sourceName": "Моифинансы.рф",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTVdYRk1LT2xKM1h4aUpuMncxTWN1T05UOG9IRF8wOFVtUUhGZDYzQmtVYzdEeDdGdEpSWkV5aHQ5WFp3Nl9ES01SUnE2b2pPeFdReUo3ZGxNSGRXODZDSlpORlN2c2lneFV0QlEyX2pIbGswd0JxeEpid2JjYURFTWN0eDJtTW9XSHp6TzltcjdWb283NHdLcURWTWNjMF83dkQ0aGN0X25keDJrazN3bGZHOHB1cTRsY0pKSHFoMlZTdVNuY2RneHY4YmhxVm1rT1I4SnNPN0M4VGF4cXc?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T06:17:09Z",
-      "likes": 90
+      "publishedAt": "2026-12-04T18:12:58Z",
+      "likes": 18
     }
   ]
 }
