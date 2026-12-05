@@ -1,7 +1,7 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-05T07:42:35.588178Z",
-  "source": "google-rss",
+  "updatedAt": "2026-12-05T13:23:55.614193Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
     {
@@ -36,28 +36,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-05T00:46:57Z",
       "likes": 20
-    },
-    {
-      "id": "p_nature_news_3569375404",
-      "title": "Два гуру маскировки попали в объектив фотоловушки Алтайского заповедника. Фото - Толк – новости Бар…",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Толк – новости Барнаула, Алтая и Алтайского края.",
-      "emoji": "🌲",
-      "sourceName": "Толк – новости Барнаула, Алтая и Алтайского края",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQamdqREZPb2JRTHlmQkdUdS13bTEtVGFjTmpSZEw2QTRTUjNGVTNxejgwSmdrX0Z2akFSZHplbGZiYXByZ0Y5ZVdYZE5fR3lqdWJHdDdYempTS3lDS0lLSlFMSlprWldYekVKVE9qaWd5ZHBGWW00RzZGY01VSk9oaTZVczAzdVozV3puQWY4YVhMYkJoMVhmXy1aRURSWC1IVmF1SjFYT1JGWFdfTXpUbmRjNjJERDF5SmJpV1NlWFB6QdIBzAFBVV95cUxOT1g5Nmh5QWZwNUdEVFotM3J0VkxMNVlPREpVeWNtSG9kLTJUeDcyek1tYlZyYlV1VEVObEFZR01EMEV4ZGtRSG9VSWJvTkl5VzQ5S3JiX1RZdVdKb1pTdW5QbE9PWmt1SWRNT0JqZm14U3lBc1Y4MlktX2haTFpXendfNmlfWElpRXBRUW8xTVFBVzZxbmFYUkZPR2UzNTktZV9aaVFEbTEtT2t3bklmMWN6VFdsazBON1FuTXVwUlBCa2NIbnlCWDdqcHg?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-04T10:46:06Z",
-      "likes": 89
-    },
-    {
-      "id": "p_nature_news_484496407",
-      "title": "Дикие животные заселяют запретную зону Чернобыля - DW.com",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: DW.com.",
-      "emoji": "🌲",
-      "sourceName": "DW.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcUFjNENmc2JKTnI3YzNSdmllV0ZHY1VqOHRnTElXVzdnYUNzY3M5QWtrU21VYzJWTEszb3VRS0xzTXA5MmZwTDRCODFEeE00QUNNOFJ0T3hTRWVCWHZ1YkhqWkNPampCTUkzSmJzQ3c4MkJwVnZGeUlpc0syVmVSUkQ0aUJZRmZq?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-04T10:27:53Z",
-      "likes": 74
     }
   ]
 }

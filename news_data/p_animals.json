@@ -1,9 +1,42 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-05T07:42:35.588178Z",
+  "updatedAt": "2026-12-05T13:23:55.614193Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_1112280381",
+      "title": "Два часа, которые могут изменить чью-то жизнь: как стать волонтёром, даже если у вас нет времени -…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Life.ru.",
+      "emoji": "🐾",
+      "sourceName": "Life.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcXlTdlhyMkdhYWhrbUNDZFMtNEFWSExTQnV1VUtpRE9kdHJBcHhCdGItZGt3eXBld0xUYlpxWXZtbXQ3bFAzbUxHWVVpX0RZclU1YkJqYVVxUl9wNG1hMk1EN0RsV2hmX3N1TWlCRzBHRjh5ZTFHazN5U0hwNlF6X3RCOWctVU1tX0xsMENKZWJtbjlRZWlXeEs1dE8?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T12:00:00Z",
+      "likes": 84
+    },
+    {
+      "id": "p_animals_news_442866226",
+      "title": "По велению сердца: как волонтеры и столичные спасатели вместе приходят на помощь - Комплекс городск…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Комплекс городского хозяйства Москвы.",
+      "emoji": "🐾",
+      "sourceName": "Комплекс городского хозяйства Москвы",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWHkzTGU5RWZ6NlJKb0lpUm1xVXpOb3NIVmw1dldrVF92eUZKczVVd1pNcS1QdHJKWHFCd1hmeTlCdkY4ajdsQ2FxRTVURHROSzZpT0JFNjZNVVV2UEtPUkpmbEFGaWlnd1RnOEtuSDdJZWpaVnZ6QU03TXpGOGg3a2hKU1dOWnBtV3dMZWpQeUZjS29iVzRMd1ZUUnRwT2FiUHphTHplT1BhV1UtM0ZN?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T10:28:56Z",
+      "likes": 86
+    },
+    {
+      "id": "p_animals_news_902936881",
+      "title": "Около 2,5 тысячи волонтеров помогают животным в городских приютах Москвы / Новости города / Сайт Мо…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: mos.ru.",
+      "emoji": "🐾",
+      "sourceName": "mos.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mZHBOWERmVzFOVU9iYWNhYjJoMlpOVmgxV3BrZlY5Ymg3TFNoQU0wT0xmZUt4MFJBaldNbjNSbzFqTkRKQjRJU1FGWW9EWHdq?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T10:00:03Z",
+      "likes": 49
+    },
     {
       "id": "p_animals_news_2680563155",
       "title": "Котов будут раздавать в торговом центре Петрозаводска - Фактор - новости Карелии",
@@ -25,39 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-05T04:59:51Z",
       "likes": 22
-    },
-    {
-      "id": "p_animals_news_2205231878",
-      "title": "В Смоленске отметят День рождения Деда Мороза в помощь бездомным животным - Newsroom24",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Newsroom24.",
-      "emoji": "🐾",
-      "sourceName": "Newsroom24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uQU1OZmprd1N0SDlmOXJ0bkdJcFNFOG5ZUVdlRjFrdmliSERVUGVwdElTQ3BJeGNnOVhFLUI2UDh4X3hyTG4yaDdOTThUOTF1SVpfZU96RHhkb0Izd0Z2RklUOWRXbHViSm44?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T04:50:54Z",
-      "likes": 76
-    },
-    {
-      "id": "p_animals_news_4227854554",
-      "title": "Фестиваль-пристройство «Котики, которые любят… и щенки!» 2026 - Куда сходить в Москве",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Куда сходить в Москве.",
-      "emoji": "🐾",
-      "sourceName": "Куда сходить в Москве",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVjJTMVllejRCOGp5aTVIWkxZM2g2YzE2Qmx5dFZKRGRLeWU2b1RnTjNITEJiZEYtNDhPNHVhN05TME95bjhNWmNEVWgtempEQVBZN3VvaHRTLThfZUlWSDZ2YjlpZmRQOWJhOXVZS3I3SWN1NW9CbmwzdGp5bFhqc2xCNWVfOUVITjRJdXJoMmhSQQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T01:11:43Z",
-      "likes": 57
-    },
-    {
-      "id": "p_animals_news_3204522635",
-      "title": "Прогноз рынка сменных насадок для зубных щеток для домашних животных до 2035 года: спрос на профила…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: IndexBox.",
-      "emoji": "🐾",
-      "sourceName": "IndexBox",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaXppRWpqcmtpaHpwZl9lNTRvdDlCRGk1Sk9sc3duOWNLQmRMVVNXSm1sUF9vUUtsQmloSmVnb2NqREpaVWRxcTBONmNGV25fcEFveEwzNl9nZWoxaVRFUGQ4MlAwNzdmNFdQTEJOc1g4UzJ5SFlna29oZGJicTBtallZU21UZVl5VTlKU2dqcXQ4U3lPV24xbHltUXF5RXJqUUxpUmhVbVp4SzNGTzJrNnJmMTlKQ19sREMzbkVfWQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-04T20:36:06Z",
-      "likes": 53
     }
   ]
 }

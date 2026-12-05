@@ -1,7 +1,7 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-05T07:42:35.588178Z",
-  "source": "google-rss",
+  "updatedAt": "2026-12-05T13:23:55.614193Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
     {
@@ -49,15 +49,15 @@
       "likes": 72
     },
     {
-      "id": "p_fishing_news_1657390536",
-      "title": "Зимняя рыбалка в Беларуси: какую рыбу ловить, снасти, водоемы и правила на льду - Слава працы",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Слава працы.",
+      "id": "p_fishing_news_1754987638",
+      "title": "Лунный календарь рыбака на декабрь 2026: когда рыба будет клевать лучше всего",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: РИА URA.RU.",
       "emoji": "🎣",
-      "sourceName": "Слава працы",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUExvYUtoTWZuZlBaZGdfaHdOYk1qU1RPdUpEWV83b0tiRGZfYVUweG1JSUljV2VfX3F1M2ZlSWgxUGdPLWdSV1lHMWZ1b01iM0RtU200ZVZqMVA3bXZfZDRLc21JbHlNQlMzcERUS3laVFkydFhPWDdacXVzUVRlV2ZiZkJ5Y2FIZ3pxRmYtRDB2Q09NN3ZmWTNZYk1lWEUtWVRFZEtMb0xwR3kxZ2VkTGU1Z0N3MlNOeEl1WXRR?oc=5",
+      "sourceName": "РИА URA.RU",
+      "sourceUrl": "https://ura.news/articles/1053146621",
       "tag": "Природа",
-      "publishedAt": "2026-12-04T13:07:15Z",
-      "likes": 22
+      "publishedAt": "2026-11-23T08:55:00Z",
+      "likes": 72
     }
   ]
 }

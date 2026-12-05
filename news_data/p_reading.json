@@ -1,63 +1,63 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-05T07:42:35.588178Z",
+  "updatedAt": "2026-12-05T13:23:55.614193Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_258109040",
-      "title": "В Шетском районе строят здание под современную библиотеку - Ratel.kz",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Ratel.kz.",
+      "id": "p_reading_news_479523667",
+      "title": "5 книг, которые заставят вас снова полюбить чтение — их сюжет захватывает - Marie Claire",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Marie Claire.",
       "emoji": "📖",
-      "sourceName": "Ratel.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUGY0TkNrLVM3T1RLRndwWUoxMTVqMzZaUDhlS2JWNEwxZkJSVHlRUENPNjlRbzNTV1NYMGxYVUhwaWxHZC1UYmFYbll2Vkw0WVhUU0dMOE5Rbkp5Y3p6SDRmNFhJQXUzeGhKNFJFbmtUUEtFR0xRMGFWR3pBWERKcktuWEtzS1ht?oc=5",
+      "sourceName": "Marie Claire",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLVA2U0NWNzBrV2dyMEVHZDhkQ3JUNnBHUTFyY0hmb1VTSmlGTUR0bVAxbVIySEU2MkxGVEdhWHJ6RFc2WEwxVVRRdGZZYUJqdHMtZFN3NXFiNXRWQXc1STkxWnYyRDI4eGdPZUhRMTh2TmdNRFV4N3NRS0s4Nm9sTlJDZ1R6eVNIdGt6dWtQM3lFaVNvNU9ja3AtQmZ6QTg1akpjazNDRTZ5cDM2WnhGWG9yUUFDMlk?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-05T07:40:46Z",
-      "likes": 4
+      "publishedAt": "2026-12-05T13:03:29Z",
+      "likes": 88
     },
     {
-      "id": "p_reading_news_2893424609",
-      "title": "Директор издательских программ «ГЭС-2» Григорий Чередов — о том, как издают книги об искусстве - Сн…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Сноб.",
+      "id": "p_reading_news_2368313369",
+      "title": "120 главных книг ярмарки non/fiction. Лучшие книги 2026-2027 - Правила жизни",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Правила жизни.",
       "emoji": "📖",
-      "sourceName": "Сноб",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZWlKTENqeUhEbG1IdXlHUVpaREt2U0JFd1h6ZGN0U3M5SkJMRy1wRzJyZG80SDlOa2FSMWRPSkttNVZNeGJpMnBneV9BNHkyUTJwX1Ezc0hYa2piOVJ5QTBlRGQ2X013Q3NHQmVkQklzWnozODdsSmpGeDktM1pnc0pJWDFLRmdBdlRtSjVTaUpnaHpxdndnS1Z0empxWVNoZ2hvQjdlREZRRkl1VUJmaEpvRXlWM03SAUJBVV95cUxOSlVPWHhRQ3pjTU5KSEdmX0hIb2NMU3Eyd1hBaGtfLTQxdVU5MEVJVzNMVnhjVU9oelhXU2MwcXQxUHc?oc=5",
+      "sourceName": "Правила жизни",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbkNYRERwNmZXM2pKZ3FmZVZLYkphRHhlcy0tSjBUa1BUMjh1Z0oyOXB0RFlTOUh1aUItU0NkV2w2YjFEOWxFZGk0dkhPVjBveTRQRWRiTmVRR0tjTjJpX2s5SWVDbHFjalRzV1FlNktXMHNTU28wN3lUQjJfZmdJX01ZREdlUQ?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-05T06:43:26Z",
-      "likes": 68
+      "publishedAt": "2026-12-05T12:14:00Z",
+      "likes": 55
     },
     {
-      "id": "p_reading_news_1486030835",
-      "title": "94-летняя Евдокия прочитала 218 книг за год и поразила пользователей сети: она сделала откровенное…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: ТСН.",
+      "id": "p_reading_news_319779864",
+      "title": "Шестой сборник своих стихов представила читателям врач уваровской больницы - Уваровская жизнь",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Уваровская жизнь.",
       "emoji": "📖",
-      "sourceName": "ТСН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRjh0TjZPeHcwN1U4OURNeFFOM1dUb2toQ1VTZVFaSU5vNHpPU1lBOGlHbV9NQjZFY2ZFVXJwcGF0UDVybkhUc2pfdGRhb1FuZmJ3N2IwdWRwSHpiNU1iazk0SzZJZS10Q1U3NHV4NmRwSU1fOXMzZy1IM2gwUHRZYTZuejZrVUhnZ01MZHZTeEpoNE1ISFpUc1o2dmR3c3BJS1dNYlhHaVk1aWY0MVA5QU1jU3pBbGY3V2RsTUlqM1ZKdGh4REtINmI4b0t1S0pyLTRFTWNJVHBzZkNWbDhaRTlBVTRtbTE2SHlQdDNR0gHzAUFVX3lxTE5iLTFDYkRXSjF5M2hfOHpqbVRfU1NzYm5TNGdfSWM1Rm5TZDFmZ3M0ejA3ZlZjNXRfVEJPalBrVHYweXVMVXZpeERXc2tVbnE4cW9wcF83RnkyeG1xSVA3aGpXQ0tvRi02N3pwYTl2X2JMRDQtOGVRZ1lSb1NWYTZ6cEtsSTRfYktXc0Y3dkg2bTYzTVR6cVFVMjFxclhPMzBaRWNlelJZWkk0LUZyS1J4NS1CdktFSFpYak5sNlJkcFdPWlZoMGhKTlBwdnpQZ3ZfR0laVUl2bkNBWUhWVmJUcGItT2Y0a3JQTTlzMzdPOHl4dw?oc=5",
+      "sourceName": "Уваровская жизнь",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMDJFM2szbjU0ZEc1dVhBT21pSFZuME5UWlRJZi1uclRubkYzdTVSZ3lrd0FQZnVPUTJjVTVndFFIOE56clh5OTBRTHB2SnRrdXIwVEl4RGdkV3oxcGZRdnczWWt4V0dhaGhTNTU3ekk5cnJaa2wyTmw5VUhnMHhVSnlqenB1V1YxUWhremFfUktVR0RkMkNETVA2cU5mQVc2emd5TkI2bWRvMkRabUtSLTluN3dkVUI0bk1EQVZ6eEdZTHRpSHNhakJWUE83UU0?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-05T06:11:00Z",
-      "likes": 61
+      "publishedAt": "2026-12-05T11:31:00Z",
+      "likes": 10
     },
     {
-      "id": "p_reading_news_3103973702",
-      "title": "В районе прошёл литературный вечер в рамках проекта «Maqat Kitap Fest» - Прикаспийская коммуна",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Прикаспийская коммуна.",
+      "id": "p_reading_news_3382723516",
+      "title": "ИИ-помощник будет продвигать чтение книг среди казахстанцев - Inbusiness.kz",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Inbusiness.kz.",
       "emoji": "📖",
-      "sourceName": "Прикаспийская коммуна",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOHNXbDhSLVk1c05tQl9VZ1NOVEdxNXlZTmxJdzZObFR1RHlzcWl5SVRuN0ZfNFhMZHBzMTZTS2VmQjhFVk5ZSFowTVl6ZktIR1hla1RHdkFCLUIwWUhLdGJQTllYSF95VTlrbW9GNkR2TXVVd3lpdjBjRFdpOVM0bmI0clZFVzV3T1lUWURER09IMXEwdFU2QTY0eWZTNHFxMkF3RVFDUEM?oc=5",
+      "sourceName": "Inbusiness.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOHRwWi14bzFFNDRiUTJPN3NMYUpVWmpBZ2ZTeUxIbXNqOTNPRVkzYjVDVkVrc1lfb1M5ajlyamlWd0UzdDFZeXY3Zi1zLUJpQnVYc1hDdGN0aEZIWGNFR0tkNWZKc3VscEdUUmxISkZtUG1UUXF2alNjRDhkMEpmQkJacGZtLTFhTXJhTWVDRXRPcmpx?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-05T05:52:14Z",
-      "likes": 31
+      "publishedAt": "2026-12-05T10:32:12Z",
+      "likes": 16
     },
     {
-      "id": "p_reading_news_3850676797",
-      "title": "Влияние Дня национального сопротивления на литературу - Vietnam.vn",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
+      "id": "p_reading_news_2361362855",
+      "title": "Православное издательство «Никея» и группа «Просвещение» объединяют усилия для развития духовно-про…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Официальный портал Московской Патриархии.",
       "emoji": "📖",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sN2FYcVh1NWlHRUFNV0IzUlJDVVEtQWwzVTdRV3ZSNzVmYktJbWxkYXYxYVBNY01OWFdGQ0JhRGdVZG9WRmU0V0dPVDRzS1k1LU45SXY5bDFiNWMtSW9Ta05RUXhaeVgzNVZUQm85Tzd1bDN5ell1VXJLcGtXUQ?oc=5",
+      "sourceName": "Официальный портал Московской Патриархии",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hZ0pkOUdQakhGS1NYTEFNMVN5cVloZDltRnc5ZnV6S2t6cG9XNDFCSFRxeGpTTE54RUt1MGRyNksyZEJjc1NsdXVwWm51QQ?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-05T05:39:24Z",
-      "likes": 83
+      "publishedAt": "2026-12-05T09:03:05Z",
+      "likes": 49
     }
   ]
 }

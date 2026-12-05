@@ -1,9 +1,42 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-05T07:42:35.588178Z",
+  "updatedAt": "2026-12-05T13:23:55.614193Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_selfdev_news_3931567214",
+      "title": "Вероника Степанова: «Если бы у меня не было мотивации, то меня бы здесь не было, не было бы таких о…",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: irbis.spb.ru.",
+      "emoji": "🚀",
+      "sourceName": "irbis.spb.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZHJIaHh5ZDhuZUtXa1ZrT0FpTWcxZ1hET2J2WkxabE5hNlVJTHptMDd1RjRSd0ljRFZKbnpqU0dfeC1oYy1LQkN5OUtzMHhpVFN5dUhxUHZtQTY2Tmx6M2ZHbnVKR2N6bnFCWkFrWjZia0RxZG5FTW8wbFRYNUxOTWxoZkEyZi12NkY5X2tpQ3JLdkgyY29fb1I1cjJsRFNGb1k4U05SQnpLR0FwczF6bEVHTGIyYmVKQXMwWTVRRE1SVkd3TC1naFFsMDlMdFEtazZnWnB3?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-05T08:00:25Z",
+      "likes": 86
+    },
+    {
+      "id": "p_selfdev_news_1551713206",
+      "title": "Хабиб Нурмагомедов назвал главную мотивацию в карьере: «Хотел доказать отцу, что могу стать лучшим…",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: prospect.com.ru.",
+      "emoji": "🚀",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZVFKWGtOZWI3THVUazdzRF9xNGNOVmN6ZlJpV3Y0ejhUTDZNTnhnaWtSWE56cm5oUHpfN0o1RGxsTzltU2ZkUzZoRW5yZUNxVGkxd0UxX0czNURBeGh4X0g3LVl3R084SElWTjQ1X0hoLVJMRUE1SzR2Q21ZbG1nNFVUWkpLUFhLcVlfZ2lUNXF1a0RzUUZNdDFwcWdzM3VWM0tOeUdQZWFnT2U5ckFDRUdJTkd0UndhWVRaVkNQTXZycDl0NDZFOTVKbzRTSk1mS3YxWkxBWDlZZw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-04T20:43:56Z",
+      "likes": 62
+    },
+    {
+      "id": "p_selfdev_news_4200746856",
+      "title": "«Главная мотивация – Олимпиада»: Светлана Анкичева – о чемпионстве, конкуренции с молодыми и планах…",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Sports24.kz.",
+      "emoji": "🚀",
+      "sourceName": "Sports24.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTThLaGdpT2FoaGMtaHNPQ2tBQzJPaE52TlVrejIzTkFZUG44c3BJN0dxUkZSUkJhTElVLXhia0pWT2RvblZMbGYteXoySTNJd1RLVGpvcHRkSEFWUFFtYUZWRGdQZjdIZTVaUlU1NTI5VHo0dUE5OHdiQWg2U0Q5cWlGekpLWDRRME5KWS1MQmJoblV5OHZOVjRoYXd6cmNocndkcm1oYXBPLVBQb0JpbUtOUDdmcEU4VTctRElFS1JDdnhqZWRPX2VqR3I5QWJXdEJ3S1hFWTMzdw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-04T19:46:30Z",
+      "likes": 76
+    },
     {
       "id": "p_selfdev_news_3009390233",
       "title": "Студенты разработают проекты развития прибрежных зон Генического округа - Херсонское Агентство Ново…",
@@ -25,39 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-04T15:17:55Z",
       "likes": 56
-    },
-    {
-      "id": "p_selfdev_news_1656553302",
-      "title": "Пятницы в офисах становятся менее продуктивными: латвийский эксперт объяснила, что происходит - Otk…",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Otkrito.lv.",
-      "emoji": "🚀",
-      "sourceName": "Otkrito.lv",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZTRKak9uOGhjc0xZM2N6NFZ2N1BTMHNuQVBmY1JabGY1cjVNRE81RlRhQ1ZPRGRhWm1NNkRSaXM4dTJCYlVTUmhkbkxrMmlNNlItRkNOZ0pOSExlZ3FGVGp0SXc3S0x3WF9tM1VnTFRLVWdUTnktRTQ4UHlWUWkydDZGNDZWMXZfMDZFV0MtdFZOdWZOTGNDOE9NV1RkY0VUOTY0aXVKLWJxMVozMllyeWwzSWZBdGFTY3FEcVZBWjM0Z0d5WUV0UEp4c2R3YVdza3FOakNheGJ4QQ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-04T12:34:38Z",
-      "likes": 56
-    },
-    {
-      "id": "p_selfdev_news_336126190",
-      "title": "Россияне назвали самый продуктивный рабочий день недели - Newsler.ru",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Newsler.ru.",
-      "emoji": "🚀",
-      "sourceName": "Newsler.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRmRlVDNPZkxuWVdTUTlkOWducmQ0S24tbEY5clo1SVNhUUltRzhQVXh6d1Z2LUdYS1hzMDE1cnNTTHQzcmRVZ0IzNlY1TnlYa0YyVmJ6YmdFUDdid0p2eUd6V2JxZVVpSlZHQjNiUE5aQk9YaHE5bEdlS280ODc0cWVPRjRxWTM2YkphTklhZGQ1ejZtaVZ4YUln?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-04T09:13:00Z",
-      "likes": 9
-    },
-    {
-      "id": "p_selfdev_news_2065974105",
-      "title": "Пятницу любят, во вторник работают — россияне оценили свою продуктивность - Newsroom24",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Newsroom24.",
-      "emoji": "🚀",
-      "sourceName": "Newsroom24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNZk1LeS14RzU2UzBlYk5BQUkycTAyVmdZLVliNUFkUzZoTnhsVmhpN2xGYXJPdWdINkFqRTVPSEwwRVIyb2RJaHROeVlqNVN1eW9LelhtNGt4QWVpaDROV1c4VEJsdnNWclE?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-04T08:23:48Z",
-      "likes": 36
     }
   ]
 }

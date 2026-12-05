@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-05T07:42:35.588178Z",
+  "updatedAt": "2026-12-05T13:23:55.614193Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_3296306352",
-      "title": "Ни один ребенок не должен остаться в стороне от цифровой трансформации. - Vietnam.vn",
+      "id": "p_tech_news_713966876",
+      "title": "Почему переученные нейросети теряют креативность и как «ум новичка» помогает ИИ решать сложные зада…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
+      "emoji": "💻",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMUcyRWtyeHBacjNIam4wMm5xeE9EWERGY1F3R1JXUWk2NmI5b3NsS2U0amhHNEE0c0N4OW5MVVpCTDJTZlE1d2lWZ0xDN1JBN3huREMzdmlCenhBV1prb3VYd0Z3bjVUNk5JRW1wOGs4OWdyaHNxRjNEUE9Nb2NVeUJrd085S3ZTWHNLa1UzekJWZjdJb1ljMVlfelo5bnBielNhUkV5TnVCWjA0NDhOazMyVXNSRXZTb1BQLW8wbU9CYW9pWWdTaVZKYk43TFNjejIyVjROZnBKZms?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-05T11:28:21Z",
+      "likes": 3
+    },
+    {
+      "id": "p_tech_news_1131550351",
+      "title": "Стартап Tacit создал наушники, которые могут заменить клавиатуру — они читают по губам - Лайфхакер",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Лайфхакер.",
+      "emoji": "💻",
+      "sourceName": "Лайфхакер",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUl82c1h5QV9yNmEyWUtQUW9pS25tdnk4MDVUdnh2M254RERnekZWTzVHRHEtTGNfRnJEZ1p1bFFCOGwyTTdJRFhsaEFueXhzZ1VRSC04R1FuckVCT3pJZ1dBdTZKY1EyOU85cllRb1dYM05PLXp3RnlSb3hLWTRfM250djI1UkgweHMzZFBHbVVYcG1YUXRxR1ZMM1FZQk5USzlkUS1lTEN5Uk1pYl9sUTVR0gGyAUFVX3lxTFBSXzZzWHlBX3I2YTJZS1BRb2lLbm12eTgwNVR2eHYzbnhERGd6RlZPNUdEcS1MY19GckRnWnVsUUI4bDJNN0lEWGxoQW55eHNnVVFILThHUW5yRUJPeklnV0F1NkpjUTI5TzlyWVFvV1gzTk8tendGeVJveEtZNF8zbnR2MjVSSDB4czNkUEdtVVhwbVhRdHFHVkwzUVlCTlRLOWRRLWVMQ3lSTWliX2xRNVE?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-05T09:53:33Z",
+      "likes": 29
+    },
+    {
+      "id": "p_tech_news_1638975943",
+      "title": "Ханой тестирует систему искусственного интеллекта для оповещения о пожарах и взрывах, а также испол…",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
       "emoji": "💻",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSFN2SVJwVVlvVElYcWZJWFlTc2psWm9mSUFCSHRneFl5eEdCdUFCYWpNVS1va1F2TFZfY1hoSUkwRFFsWkVSaDBfTjA0RnZvZ2ZRdF9xQUpDMUp4S3k4bHl0UU9XWUlkVzBTcWZUR21jVHNPVVhNenRzRGt0QjM2eThNWEl4dm93T2VUYw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWUdoUk95WC1UU3l4MWRSLTVHREI3ejZ2dldKbExiRmpEaFdWX0J2Z0g5N2d2NXN2LXBPLUgxaU5TcFhYSV85Z2dUYjFaRTlLempERDN0WXZ1WEVIOHAyektXZ1poOWE4eThGNm9XOEJuNkV3M3duWWhZTEdxQ2xyTG5YcG9XV2pRaDV6TC1NZTRTY2pZZm9hajlldjAtbzBMVllJ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T07:01:44Z",
-      "likes": 36
+      "publishedAt": "2026-12-05T09:50:13Z",
+      "likes": 53
     },
     {
-      "id": "p_tech_news_661429205",
-      "title": "ИИ с до 100 млрд параметров: Qualcomm скоро представит ИИ-чип для смартфонов - prospect.com.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
-      "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ1lRQ21LVncwWEhwQWhZQXF3RmRlMmZBd0UyQS1ob0FSQWZEcGtJSzI0NE9pWFc3UmtMSWVCcEtlZlRudTZ2TjBFbU9mcXVoV254bEVORlBKSkpveUNtLTNsNVgzOEN0TEw2UnkxWE9OMTdudzhyZnhlUUpCNXNOVjllbk11Q29NM0dUR19DUjlKdmNuVjdmaGFFaG1wMXVtY2p1Sk96akpWYkdMY053SmkxUlJ0NExiRUE?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-05T07:01:25Z",
-      "likes": 90
-    },
-    {
-      "id": "p_tech_news_656877741",
-      "title": "ИИ-телевизоры и новые бренды: Samsung анонсировала презентацию The First Look 2027 - prospect.com.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
-      "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUFkydnVfRVBZclI4M0lCOERrS09Hbk0zSEx6NEs1ckNZTUY0XzdrNFVyaDFHcFdiczNyTzZoR3ZIRFpUZmxQU2t4RDBaUG9uaXpjVUlFVW1VNElBU3ViMGtWX0xtS2YzVFlJdTNJX2RhUUlZT1RBSXRRdWp5Wjdodm1iaFowa3BwaTJnVVNzZFREOXExMWZHcFpPbmxNUHFwVUlRV1JYRi1kbUtwamN5eWZBamc1Y0dzYTdzbXU0NXVfQQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-05T05:10:38Z",
-      "likes": 5
-    },
-    {
-      "id": "p_tech_news_1014669750",
-      "title": "ИИ поставил под угрозу интернет-шифрование, Китай против любви к роботам, в РФ создают базу смартфо…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: БИЗНЕС Online — Новости Казани.",
-      "emoji": "💻",
-      "sourceName": "БИЗНЕС Online — Новости Казани",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GTXk3ejVibHN2MnpSTlRoMGJLNVJYRWE5Wjl6dlByWERuMkhVQ0RxZ29OTVJTN08zbVBRZ21hY0lNUldtSTA4TVA1MFp3cTVIOVVV0gFTQVVfeXFMTUZNeTd6NWJsc3YyelJOVGgwYks1UlhFYTlaOXp2UHJYRG4ySFVDRHFnb05NUlM3TzNtUFFnbWFjSU1SV21JMDhNUDUwWndxNUg5VVU?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-05T04:20:00Z",
-      "likes": 47
-    },
-    {
-      "id": "p_tech_news_3736556287",
-      "title": "Собирается ли компания Meta выпустить смартфон со встроенным искусственным интеллектом? - Vietnam.vn",
+      "id": "p_tech_news_3279305436",
+      "title": "Смартфон HMD Rise, цена которого составляет 2,8 миллиона вьетнамских донгов, по-прежнему оснащен ло…",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
       "emoji": "💻",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZmVvaWJsQUR3QVFxWk1wOElSSmJyZTBxcXdRY3pvWFU0MEVkdXczZzQ4NnNmdWJOZ3hlblNmYVhjdFdHeHpqbDBlN0VSaTdSQ3JsZFNiRkZ5eS1KTFh3cUpIRHN5amtQNmZhR1cxaHBuUWx4MTRyOEF1Yk5SNEdVMmhB?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOGNJY2ZNRDdDM2F4VGpVZFZXalpEUEdSRUYtSktGQlBTYUYwSFRYdmQ5OFlOQ0l0cWxrTUJ2d3NRbHBxQVMwS0w0VVdpWU5rNWVlWUJOMGc2cnY5SXdiVDZsVXJHdlZtUTMxVFJBRWFUb2xvVTF0Rk4wN2ZGd2ZSQlViSS14NmpuNnlGaHNkRQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T02:44:57Z",
-      "likes": 9
+      "publishedAt": "2026-12-05T09:01:56Z",
+      "likes": 24
+    },
+    {
+      "id": "p_tech_news_1806345822",
+      "title": "Стекло вместо переводчика: японская технология может изменить жизнь путешественников - Правда.Ру",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Правда.Ру.",
+      "emoji": "💻",
+      "sourceName": "Правда.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeEZCcFpfVnJLUjFpTVREV09aV3dwaE5hMU4zdzNTZVEtaFd5WWlncERidGhhNC1aYUJWZVlZZ256NDA5SFpncUFaODZGVjg3Wlk0eWZET1htWThiR1l4RlZvcExyTURZXzRPYXZkeGFVOUdwQjNzOTdPUWFDSlFNcXBxeGFaT2RsWENr?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-05T09:00:00Z",
+      "likes": 39
     }
   ]
 }

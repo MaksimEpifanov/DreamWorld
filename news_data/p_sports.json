@@ -1,52 +1,30 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-05T07:42:35.588178Z",
+  "updatedAt": "2026-12-05T13:23:55.614193Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_2776580278",
-      "title": "Михайлов: \"Карбери специально не даёт Овечкину побить рекорд Гретцки\" - Sport.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport.ru.",
+      "id": "p_sports_news_3088469857",
+      "title": "В России назвали три причины спада Александра Овечкина в НХЛ - Sports.kz",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sports.kz.",
       "emoji": "⚽",
-      "sourceName": "Sport.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTlQ3RG9CbXBhNGVVdXVtMUxGUS0zM0hWeUR0UV94ei03cFR6Rk9UZHNKc3diYWVONXBTWFNjbndnM1hzMHBObTRHUGRNTEROWS1YcmZaRUVZUnFRVnV6NVk5ay1Mbmx1VkVNT1ZoZ2NYSHpJOVZnR2txWjdiWnByQ2ZHWTZCVHlVUE1fbmpTWmo3V19scU8tQ2JnTTd1eU9OZ0VxMF9LYTdKSzBBMnVz?oc=5",
+      "sourceName": "Sports.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVjNWTUxaX2NGQ3Y3Y0sxVEJhT2dpcWU5NzFnR1pBWjdHaXJKRW9WMV85Z29QbnlPRVdKdVVseWxLWWtLTkRWeVVrVV9pSTN1eko4NzBlLUhCNmpSYkNOMThrdUZGSGw2cHpGb3F0VC0tVDVNSlRJbjd4Y0tFdjUxRVctaHdLRWROcjlPcVctVzN6czdm?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-05T07:35:42Z",
-      "likes": 12
+      "publishedAt": "2026-12-05T13:16:35Z",
+      "likes": 63
     },
     {
-      "id": "p_sports_news_2449512392",
-      "title": "«Нэшвилл» выменял у «Виннипега» Нино Нидеррайтера – четвертого швейцарского бомбардира в истории НХЛ - Хоккей Беларуси",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Хоккей Беларуси.",
+      "id": "p_sports_news_3782234129",
+      "title": "Александр Овечкин проведет 1600-й матч в НХЛ против «Калгари»: гол капитана «Вашингтона» оценили в…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
       "emoji": "⚽",
-      "sourceName": "Хоккей Беларуси",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBERTA5VllfSTF3UTVFWTVEemp4dVlvazNTZ19EUk9NVlNwMjRjQ0hlTGJISjh4QlFCbDZDd1VtSGJlTThwU1JYZENTbktLZ295VlZ4cXlMYXpVUQ?oc=5",
+      "sourceName": "Рейтинг Букмекеров",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNVZzWXlGZG1ZU1I3S0E3SW1XUEV0NWZQZjVsRzlXdnJzZ2NMcUZ2RUNUcGpuY3ZVT3d2OWM3NEo1TW10ZlIxdE5lN2haazY4bXJtTks5U2hfU1g4VGw3QzdfR3ZKMWlCaXJtX3NHVGI5WW5JaG1MSEJ3alo4VGMxRWhNMmhSRFZWLU1Fbm0zSlUwQU8zVXBNOGtvYWd4c25iTDFlekpZM0lya2EzOXhHOEJ3?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-05T07:24:59Z",
-      "likes": 32
-    },
-    {
-      "id": "p_sports_news_2743082102",
-      "title": "Тарасенко нашёл себе новую команду в НХЛ - LiveResult",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: LiveResult.",
-      "emoji": "⚽",
-      "sourceName": "LiveResult",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU0VvOGhHOGlNOXA1enlSenBIU19mYnY0TWUwYk5sUFVKMWYzV0V2YU9nV2Y2bmhBQmNMdzRlZjk2X3llMGM3d2hrd0NfZU5JT0JwS21HRjgtOTVYWGlCX1ZzM1V6Uy1kaUg2TmVaVVdsZWVCNDBWN0dyelh2WFczMDQzOWVESlN2VmpmOHpGVFJBdw?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-05T07:19:51Z",
-      "likes": 51
-    },
-    {
-      "id": "p_sports_news_1656771939",
-      "title": "«Он там надолго». Егор Римашевский спрогнозировал будущее Егора Борикова в НХЛ - Новости Хоккея Бел…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Новости Хоккея Беларуси.",
-      "emoji": "⚽",
-      "sourceName": "Новости Хоккея Беларуси",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQjNiNWdkVVV5dlRabVQ2WTZ1cmJTUXZrdjZ1WndRejlJUjN6MFlJaUhrZDF2cjAyTEcxXzFXdXp3YzRONC1TSFpBbk11c2E5UGc0ZkdWRk5nN0lnOVdraWFMdlVuVE5SWmFfMGpyUURfSU5Wb1I4cGFLOWRIYUVaQVhteFBGcUczZGg3NkdrMTFHbTczZlhNcGJYaHJuMEpLb09BeEVDNjViQm9xLXphV1pMa1ExYkQ1ZEZXTS10eV9JZTQzdnRteDR3?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-05T07:08:49Z",
-      "likes": 46
+      "publishedAt": "2026-12-05T13:15:00Z",
+      "likes": 80
     },
     {
       "id": "p_sports_news_2591749868",
@@ -56,8 +34,30 @@
       "sourceName": "Bet News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcnUyUHRqejBRNzhLYnhfdG9DVTBGTTN6dzR3WHVoTEtRaW5hVWhzTEZMblBBSkctU3VQSVF3TkVRT3IyaDhPMzVrQVhMUi1OVzk0V0ZtVnlFVnRPek05eHhHYnBaeDJtX1hTeXJna3VrMWozSGhBQjcxZXpLdF9aS3BvNGtyWWZkbm02MFZXblhXOXhaLUJr?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-05T07:06:24Z",
+      "publishedAt": "2026-12-05T12:08:45Z",
       "likes": 59
+    },
+    {
+      "id": "p_sports_news_409671418",
+      "title": "Двукратный обладатель Кубка Стэнли из России перешел в новый клуб НХЛ - Sports.kz",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sports.kz.",
+      "emoji": "⚽",
+      "sourceName": "Sports.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQzRPQ3Ezc19VQnhjU0xWLWZLSXVfcEVvOTVkOUFQcjFiY3Bvc2Q0ZEg3Z1ZydWVUVkhrenM3a3VaWkRZaXU3MnNwZlZWTzlaNTg4dk5halNRZ1BrdWFVRzlWSEdxUDBWVVI1RjI1a3ozZjNmMzNFcXRvYWpSaFd6N3NmOHZLX0pvWTlWTlp5TDRoeUNQRDIyVmtyTHc?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-05T11:59:10Z",
+      "likes": 64
+    },
+    {
+      "id": "p_sports_news_2095078302",
+      "title": "Сольберг установил историческое достижение в НХЛ - StavkiPrognozy.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
+      "emoji": "⚽",
+      "sourceName": "StavkiPrognozy.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPemVaLWw3Zk5ha0VNT3hhTTVJWDFfdS0wcFBpekloX2V2NmE1WGxDRzZIcm5qZUU2ODVaLWFJd3FjeklrNWc4R19wTUs3U3ZPTkFWYXU5S2tDNHdYcjIwa1hjNVdVTGlYNUhERmVvTVVub3BJUFBpSkVHWHRJXzJhb2poRGcxcFVpT1JQbVhNampUWmFNOGc?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-05T11:51:47Z",
+      "likes": 69
     }
   ]
 }

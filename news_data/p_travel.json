@@ -1,62 +1,62 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-05T07:42:35.588178Z",
+  "updatedAt": "2026-12-05T13:23:55.614193Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_travel_news_4269735851",
-      "title": "В Кунгуре Пермского края более 400 туристов посетили экскурсию-квест - Национальные проекты России",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Национальные проекты России.",
-      "emoji": "✈️",
-      "sourceName": "Национальные проекты России",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY3FFR3g5eVk2U0N4TGxJTm9xQ01kQ2JNT1pBeWF5Mk5pU0hwZzRsTnhGdGpvZUhUM1BHeFlXdVV3SXg5RXEyRG0zY0tsQ2JpaTN1Y2dDRFg1SDZPR2xwYVhoR3hBM0ZPa3pHOV9hY1R5QzlIaVdPNmRrNXRUc2dkdEw4YkJ5c3BWZ1Iza3ZSdFQ4S1IwS0tGYzlrb3lmbl9FX3pRZ0RLMEZ3QTBZS0FCV2t2d1BfNTNHXzItQ0Rhdw?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-05T07:20:54Z",
-      "likes": 36
-    },
-    {
-      "id": "p_travel_news_2436929420",
-      "title": "В селе Великорецкое Юрьянского района появился новый туристический маршрут «Святыни и чудеса села В…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: 1istochnik.",
-      "emoji": "✈️",
-      "sourceName": "1istochnik",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5YR3VUYTVZdEVCdVhkTFpnZUVTdThFTG1DMURKdm4xaTV6YUJFZGl5QjlBNk92R3ZTa2FMMUN5bndxQnJBVHF6Ng?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-05T07:00:00Z",
-      "likes": 53
-    },
-    {
-      "id": "p_travel_news_1360500476",
-      "title": "В Москве открыли туристический маршрут «Россия Льва Толстого» - Национальные проекты России",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Национальные проекты России.",
-      "emoji": "✈️",
-      "sourceName": "Национальные проекты России",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQelo0WWZEWmRQT2ZaMWtTU25CZlJXUU5tWndDaS1KV2NpTzBUS2ppMDE1NUg0b0huNEVQSGNNdUkwQ29oU0g5bm1SNUZ2TUxTc2FMcDRxU191YndwMG5JWkhmVkZQanhsT0FiNkpwejk3cFotNzRzSlN1Zk5Bb2JaQkhGMHhBb1dPeHZ2N09tQi1uakxpM3JlOGl3cFNoNjJ4MDZxVHhpeTlGZkpfdmR5dTVJQQ?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-05T06:10:04Z",
-      "likes": 77
-    },
-    {
-      "id": "p_travel_news_1017989661",
-      "title": "Ветврач назвала главные правила путешествий с питомцами - prospect.com.ru",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: prospect.com.ru.",
-      "emoji": "✈️",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSC0xa3ZEN3Y4bDh5MHBCdUZoSW9DY1VrbXlrdUZWdFB0UnFWeDh1VXozQnh1ZWt1V2xpSlpma19WRXJ6MmlGMC05RzVGeGtjMXg0Y1UzTXJIWnRacHRnVTh3Y2tadk1LY2JZMjZXc0FDdlM3ZDN4LUJtOFFFdXJTWkJPOFFKdWlaN2x6dHhpQTRmYXFzbXJGck11c1ZaVlFVQ1E?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-05T05:00:37Z",
-      "likes": 79
-    },
-    {
-      "id": "p_travel_news_2873712089",
-      "title": "Вьетнамские туристы, путешествующие за границу: меньше покупок, больше впечатлений. - Vietnam.vn",
+      "id": "p_travel_news_3843186024",
+      "title": "Развитие познавательного туризма: открытое направление для повышения качества туристических продукт…",
       "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
       "emoji": "✈️",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVldNNXNEZTJNRmRGRTAxSmNHOFlwWUQ5Vk93MkJzU1pkX1ZvVHkzczZ4b3Bxd1B4ejJ2Nk1RazI5NHNxUlRRRVVOVVpCbkpQWlZ5X1l0c2h0MkhNYnhtQ1JDTnJveXpTZjJCVng2VFcxWDNsSldVa05uOU01dkdRR1VtN3ZjWXlzd0N1MGo4NnA?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNXE1U2ZGWEhvY1Ayb1QtY2g5Q3RpZmY1X3JUTk9CaEhGbFR2M1NORlRIeDVIa0FVQi1XeVNMLVR2RnBISTEya2ZjaVdfOWUxVDh0RWZEYUFMamNIZVhTX0VIQ2pERlpDbGFCRXJlWkRfSEh3MjhFMVBZbmFwZkxXcDZzai13ay1DTnZxQjFoWUhDUUFIRGV3elM5UXZMNzBYMjFz?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-05T02:44:56Z",
+      "publishedAt": "2026-12-05T12:48:53Z",
+      "likes": 4
+    },
+    {
+      "id": "p_travel_news_2689287832",
+      "title": "Ребята из Косы стали лауреатами регионального конкурса «Путешествие по Пермскому краю - Парма-Новос…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Парма-Новости.",
+      "emoji": "✈️",
+      "sourceName": "Парма-Новости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fQWR3ajEtTWkwV1JuRThRa3N2a1ZRc1BaUFNid1B5WnVUSl95UWtfYmd6VF84cU9lZUhtUWZQRzQ4OHYzU0VWV2pFaw?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-05T12:37:39Z",
+      "likes": 81
+    },
+    {
+      "id": "p_travel_news_686067684",
+      "title": "Экскурсии вместо футболок: вдова Юрия Шатунова закрепила его имя как туристический бренд - TVCenter…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: TVCenter.ru.",
+      "emoji": "✈️",
+      "sourceName": "TVCenter.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTDUzUGJsZW9BSmFPRUpZTG8yVjNFRTFNWHl6Y1o4RkNiczl1bXB6bnRPeGYwRlgzXy1jTWJNSDhrQmxrYUpKTENhN2RxQnFzTDFYNDMzQnp2RDdlOTNuc0tNa295a0NxY2JpRmlfbWdERHVFV3dVUVFsV1VGTFNFbWhPMFFQM1FhY2RqLXpVZmVkTlNHR0hBenQ0akc4MTd1WVFvNWZCR1lkYVdpTWMxQnZiNFFBQnh1Xy03Zw?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-05T12:17:35Z",
+      "likes": 25
+    },
+    {
+      "id": "p_travel_news_105291782",
+      "title": "Монастыринг и болотинг: какие тренды в туризме россиян вытесняют привычный отдых в Турции - Новости…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Новости Сочи.",
+      "emoji": "✈️",
+      "sourceName": "Новости Сочи",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91dzZXUl9oWTJQX3pDZS1uTXZRdWRWd1E5T2hQMlVwN05mZ1h1emRNRkk3aDI2YWdXeE1yVE1ld2NYZ1U0RnpYOHVTV1NockgwY3FoSUgyQk9ZVi1Zd0w5WVZCcFNvZlF0?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-05T11:00:24Z",
+      "likes": 72
+    },
+    {
+      "id": "p_travel_news_1143600645",
+      "title": "Во Владимире назвали победителей новой туристической премии «Лев гостеприимства - 6 канал — Владимир",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: 6 канал — Владимир.",
+      "emoji": "✈️",
+      "sourceName": "6 канал — Владимир",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWHZNdHFrOFVQV0xIMVBqTGxkMFFvci1FUzNfZ1V3XzUxMFJvX05BQlpTTUtmc29YaTlfLUtZaG9NZ0xSZUNjYm10QTF0MTFIUTMtVUVhTng2UUdaNm1fMTh2Unhtb01iOGE2ZjZtYjduNHAzbEFieVRzZF91THl4V0ZHakRHRkdpLTNzMGpEVGNUemdTckNrV053?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-05T10:38:16Z",
       "likes": 8
     }
   ]

@@ -1,63 +1,63 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-05T07:42:35.588178Z",
+  "updatedAt": "2026-12-05T13:23:55.614193Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_psychology_news_2500718838",
-      "title": "Психолог назвал идеальный возраст для переезда от родителей - ВФокусе Mail",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: ВФокусе Mail.",
+      "id": "p_psychology_news_3448414631",
+      "title": "Что удерживает супругов вместе – психолог объяснила - Tochka.by",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Tochka.by.",
       "emoji": "🧠",
-      "sourceName": "ВФокусе Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR2VFbkVUZVdWSlI1VUFNYnkzMHVCd0tEZEF5Nl93b3hobGhPRUN1b2syZHJGRXBkTkNkT0E3bUlzVmJoaFRUMURuQ2hidXhCRXQ3VlpLeXZnSXlXZ0NiR0prT3h4TlFSc2o1NlhhTzg4c2RoOFJyX3VabmdlU3NMQXNXWGp2ekVtOHlDRGlvQW9CUmJjUHJST1VYRGw5bUg0?oc=5",
+      "sourceName": "Tochka.by",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX1RlUkhIenpsbG45VG83NlFUcWxwUXhiWnJoNW5qSE5DcDdDTDc0bVhMOUdYWmJQalUtbC0wSzZxR0lZQTEtblpGQjNGeU1yZE51dlNqdjAzUDdxUi1fWExfU3pVQkZtMjhnSEREak5OZzNBTXdJMDhPcHYwcGdSLU1pWkVSc01BZEtDQnhWQQ?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-04T15:08:54Z",
-      "likes": 46
+      "publishedAt": "2026-12-05T12:57:24Z",
+      "likes": 57
     },
     {
-      "id": "p_psychology_news_325842317",
-      "title": "Почему Новый год больше не радует? Психолог объяснил, откуда берётся декабрьская тоска - ВК Пресс»…",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: ВК Пресс» Краснодар.",
+      "id": "p_psychology_news_3249983358",
+      "title": "Московским родителям рассказали, как выстроить доверительные отношения с подростками - mos.ru",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: mos.ru.",
       "emoji": "🧠",
-      "sourceName": "ВК Пресс» Краснодар",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbnhZX1ZtMmhvU2Z1MmloOVdjaDJNX0RiSEZobXJtVExlOEtHQ24tUXM4eWdXdTd6S0dzUUhONzFNYWVDUmRQRFpxR3cxNHRSTlcwcktvbWhUQUNfS2J6cWY2VjQ3OVhqVnV5TnpqZ3FQallEbXNJSnpXWEg0NUxIaFVMRVBhUWxfTWlhakI3VE8tMUJJdzV6czlkdkFuRmg2NUhaOTU4bUZobmZ4a1NITWM1UjB1aWd3ZXhiWm1qbk5kaXQ1WkE?oc=5",
+      "sourceName": "mos.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00UWY3cmxxQzJYVWlkUHYxTXlXZFJxQ1RYLUhQOFFyVDNUMFZfZ1ZYTWdiYVhoRzNnV0hSN0cyYUx5clJMOEJUMndyT25FMldV?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-04T12:00:27Z",
-      "likes": 25
+      "publishedAt": "2026-12-05T10:38:01Z",
+      "likes": 68
     },
     {
-      "id": "p_psychology_news_573913572",
-      "title": "Психологи описали четыре полезных механизма влияния спорта на психику - Наука: новости и видео - Те…",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Телеканал «Наука.",
+      "id": "p_psychology_news_4028029500",
+      "title": "Психологи: хорошее чувство юмора у ребенка – признак развитости - 47 новостей из Ленинградской обла…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: 47 новостей из Ленинградской области.",
       "emoji": "🧠",
-      "sourceName": "Телеканал «Наука",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTm9KN2NtbmlWbC12bjBjZGxqa2lSdUEtaFRpVFBQdGZLdGNJbzlELS1yaWhHdWRrMERPT3BURlpXR0FXSG1NM1VVT1dsMnRRckI4bkNKVTlmbGFtemVOeUdTS1ZXR1M1TXV3UlV6T0NKNDl5WFNDVUs2WDdpLVo5Q2R1WFRzS3pNLVd2TEhXODBGYVdXUVNkbzVEZFNpcEpYRVE?oc=5",
+      "sourceName": "47 новостей из Ленинградской области",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBONzh4clVvRnY0blFJR3M4UVZwaVdFY1N0RTRkWnlZX01rS3c3Y1F1dU5hQUVKMU5XaS1rN1lHQXE3dlJfVzlhZGtMMTN5S1U?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-04T11:25:55Z",
-      "likes": 72
+      "publishedAt": "2026-12-05T09:53:00Z",
+      "likes": 4
     },
     {
-      "id": "p_psychology_news_1397294046",
-      "title": "Главные ошибки женщин в отношениях назвал психолог - Cursorinfo",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Cursorinfo.",
+      "id": "p_psychology_news_980640193",
+      "title": "Любовь или привычка? Психолог объяснила, что на самом деле удерживает супругов вместе - Минская пра…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Минская правда.",
       "emoji": "🧠",
-      "sourceName": "Cursorinfo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdG5uclhQUUtrVHFqbDg0TE9vZ1Z4dHoyVkFzOE8xTlpuNGlIU1hYaUtPVU5DaF9KT2F6UWtfTVFiVG9Rb1lNNUhNUW9yaXlUdFFfdkdYYngzdGcwV2NtSzVndXYxZlhlWUVNb0VOX19yS1NFako3QkZrT0gwcXpWNzZfOU95bG5XTmZvajVmQW5GUjcxeEHSAZsBQVVfeXFMT2VoR0MtWkpRcWZLZXhiUTJ4cktQVlFWNVN0Q3k0eFEtMW01M3NVUzZ4ekU2c195MVNqZzNoT2o1UXR5TFpnQlRyV0R4bzI2aUcyR2Y1OFRKb1VDTTF4MkRrbzJPUFlsZkUwTHNKVThuc2JDTll4NTRYWmFnZWl2cFRXSk5aZDRkVC1pa0t6UkJVdjJLNFRPaXpxMms?oc=5",
+      "sourceName": "Минская правда",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcEZvSjFsdjNqeHY0MVhPSzV6UUVNemlLWXdENDFRcnZ5eFNjMmg2akVMR0ZORDFiMjZnRWVzMjlyTmlyZFpEclFUZWw1TW1OMVQyeFJPZENPTmgzVzUwQ1VuUXUwWTY0Ui1MZUEzd0h0alpKdDd1OExHVUJTY3AxVG45SFc3TDN3LWJUb21RRWw3cjVteFpWc2ZuTEVyaklRZnFfd0FrVjgyYkREczBoV2V3?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-04T10:59:16Z",
-      "likes": 17
+      "publishedAt": "2026-12-05T09:15:36Z",
+      "likes": 16
     },
     {
-      "id": "p_psychology_news_315382557",
-      "title": "Оптимизм после 70 лет может продлить жизнь: психологи назвали условие - Cursorinfo",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Cursorinfo.",
+      "id": "p_psychology_news_688362490",
+      "title": "7 детей и 30 лет вместе: Почему рухнул брак звезды Первого канала психолога Ларисы Сурковой - Kultu…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Kulturologia.ru.",
       "emoji": "🧠",
-      "sourceName": "Cursorinfo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLXJQVWNwOGJSNk1POUR3eE5XNEdsRnpQZTJ6azJZSFR4SFBQT01iQUpMR0NUckRrX251VDZLbExXbXUtWUxocWhmMEdhRG52Y2RuMXFyc05BTGJWR2hUb3ZRYTB6Q2Z2LVRXYk9ucGN3alA5UzU0WEgwRmNmVFhleUpNdzlDY1FXTWplVGdVUWxfRHcwQmJaWHZrRmoyUTFzY1JMTUlIVUhwMVXSAasBQVVfeXFMTi1yUFVjcDhiUjZNTzlEd3hOVzRHbEZ6UGUyemsyWUhUeEhQUE9NYkFKTEdDVHJEa19udVQ2S2xMV211LVlMaHFoZjBHYURudmNkbjFxcnNOQUxiVkdoVG92UWEwekNmdi1UV2JPbnBjd2pQOVM1NFhIMEZjZlRYZXlKTXc5Q2NRV01qZVRnVVFsX0R3MEJiWlh2a0ZqMlExc2NSTE1JSFVIcDFV?oc=5",
+      "sourceName": "Kulturologia.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yVVB6bVFwRWFpc3kyTk5BcHJoblplQzJkcHRHLXFJY0txcVZBVC1nTWk3X0lfR1FIWWR3NnJuV1M3ZnBnUUxyN2hmcHlCNDZYVWZxdDJn?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-04T09:01:34Z",
-      "likes": 88
+      "publishedAt": "2026-12-05T07:13:00Z",
+      "likes": 64
     }
   ]
 }

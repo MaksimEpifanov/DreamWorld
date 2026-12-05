@@ -1,9 +1,42 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-05T07:42:35.588178Z",
+  "updatedAt": "2026-12-05T13:23:55.614193Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_3900441875",
+      "title": "Всего 4 соседа — и малинник не узнать: агроном рассказала, что посадить рядом для двойного урожая -…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: EAOMedia.",
+      "emoji": "🌱",
+      "sourceName": "EAOMedia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE16QkI2cHZpbmg5WU5FWnk4ZDFSMVdBTnNsSU1TeXh2Sjd6VUpreFFCaEl1SnNQeG8wZUlsSTVNVjRBSktTYkVmRg?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T12:24:00Z",
+      "likes": 55
+    },
+    {
+      "id": "p_gardening_news_4250385547",
+      "title": "Красота круглый год: какие комнатные растения выбрать начинающим цветоводам - Вечерний Барнаул",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Вечерний Барнаул.",
+      "emoji": "🌱",
+      "sourceName": "Вечерний Барнаул",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWjFueHFKaTM5SjJkSlM0ZjNkRVN3VFU0R0c5NVNwb2tINHUzUHhzRVgzVlhESGE5aXpuaEJVZGJxSWpZR3Q2SnNNN1huMHJxdXc5d055SzBJMWZCRk11VURrckpzRlJlaWdTN1VndHQtWXd2YXhrVXl1TjdFZG9SX2hURzBwNm5qTkxkeThhQnBJQlZvUk44c09sSnFHcUVPODNsd1U1TU9MYk01V1NlRXZ3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T10:55:15Z",
+      "likes": 51
+    },
+    {
+      "id": "p_gardening_news_3760376942",
+      "title": "Жителям Татарстана рассказали, как подготовить участок к зиме и сохранить урожай - Новая жизнь (Яна…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Новая жизнь (Яна тормыш).",
+      "emoji": "🌱",
+      "sourceName": "Новая жизнь (Яна тормыш)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT3A2Rzg0Mnd2eEFjUlk5dGpvaWZ4QWJLSGFteGFCYm5tTWhGSzJvc3VleFZIMDdVZmlvRzRSeXh0UWRlUU5PODhDT0FkMnA4UU15Z3gweFFYYUdLRlNwRUVKdUVIbU5vZjhRRW9jdU1UZHRONjNZb1lSbUhybnBtLXQ4dldURVhhdWFpNWk4U1lteFFkbHZTbW0zazV6MUVNRVV1VERLV3dVQ0VVQTFoMWIxYmV5VmVUUHc?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T09:30:58Z",
+      "likes": 40
+    },
     {
       "id": "p_gardening_news_1836476991",
       "title": "Не цветок, а троянский конь: почему бархатцы на грядках – это медвежья услуга для урожая - Городовой",
@@ -16,48 +49,15 @@
       "likes": 60
     },
     {
-      "id": "p_gardening_news_1534516282",
-      "title": "Перцы растут стеной и гнутся от урожая — 5 урожайных сортов, от которых ветки приходится спасать по…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Про Город Киров.",
+      "id": "p_gardening_news_1432102105",
+      "title": "Лунный календарь садовода и огородника на 5 декабря 2026 года - Погода Mail",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Погода Mail.",
       "emoji": "🌱",
-      "sourceName": "Про Город Киров",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5RdndLMWlzX2hyTGdtazc3aE1fbjNMT2FXUDIyRkU1UDBmQXNjeVA4VDFhLTRsU1dPMlN3N2ppMFZjdHlET3ZFZg?oc=5",
+      "sourceName": "Погода Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44OXJ1SVRQM3NNaGJZZXh1VU1FNzQ0QzdBQVV0MEFaYnB5V0dCYVUtSkhnYUktMjU0RE9RaUpoRUd1SEtiVDdBOWxNRFNyZw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-05T00:38:27Z",
-      "likes": 74
-    },
-    {
-      "id": "p_gardening_news_2840627311",
-      "title": "Дачники присматриваются к томату «Вспышка»: секрет сорта оказался не только в раннем урожае - Стерл…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Стерлеград.",
-      "emoji": "🌱",
-      "sourceName": "Стерлеград",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZDZTY2haRkhuUHhnb2cxa2k3TWI2S0ozdDN5VUhOZGN0aWlqV1B3MUxDY0drY2xzdENkMWVrMTZ5ZXpTeXIzR0FYUk04U2tVUXY1R2JLQVo4cnRCOVZWSlhWQjdKS093anFpZG9jQnF2eElkT0tHdFdua0tMaUZjNElBdkxRYXE4UHRmb3F5bVMzSHRqMElyQVl2UEtnX0hIekxpWElfM2k2T1lXS3hHckdud2t6WU50WkdFeTk4Z2FkQkdzRXo1YXdHWmNlZS1NZjQ5LWszSHF3QQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-04T21:07:47Z",
-      "likes": 39
-    },
-    {
-      "id": "p_gardening_news_258173730",
-      "title": "Неугомонные дачники не заканчивают сезон круглый год: скупают теплички \"всё включено\" и растят на б…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Progorod33.",
-      "emoji": "🌱",
-      "sourceName": "Progorod33",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE95anR3TjFFRzJFcHg1N01nX081eXl4emtOa3N0eTNPdkFpRWFSQ1ZzYkxYX0RzU3A5RUlzTTZyVS11UzE2LWY2Wg?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-04T19:04:00Z",
-      "likes": 48
-    },
-    {
-      "id": "p_gardening_news_3348741777",
-      "title": "Помидоры на подоконнике: шаги, которые помогут вырастить домашний урожай даже зимой - ТСН",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: ТСН.",
-      "emoji": "🌱",
-      "sourceName": "ТСН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTWxpWlZpU3QzcEpwTjNQNklpVnFxcTVfYzJ2Z1lUQ3JvajNWSVJkV2N6bl9CcGpBTnctcGN5ZEdRbmhXcGJqMk4tcFZ6SEtRS0lfM1FfTEhtNExTYmliTl9xbFpJaU1XMWt4WTFMNlNYLUhSXzFPaEE2ZFd0bFVHQmNERmdsZllVTHlDWHFBcHNFQWJ0TmQ3Y244dS1Gbld2czlCTXRqVUxaaEdFeng3LXV6YUdPS2VrYUU0WGRoWGUxbVRTWG1wSmJieVFuOWxk0gHWAUFVX3lxTE5qclNPN2U3NUtEOUVSd0pkNVZzSldsUXRhbHpRQ1NDNlhKUlN0eEQzQ1RvWjNDalR0MnF2OEtTd3ZZU0RkZWxUcXZxNEdCcXFPRHQ5SDZyS19CV2pxd3lHdHAwcnlfOE5Kb3IzTUpKSlBXT2VVek1CT2JQTFBrOWNIQ0Vac1hScHp4OHdEWG5OdWxvTk1ONVpHUTAwUTg1SHExWFdCYlBRSFZDazh2SHBvQThaMHlLZHNfRnJNNnpkRHBYVnZGa2Y3dWJkeTE5T0FsMTNGelE?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-04T18:34:01Z",
-      "likes": 43
+      "publishedAt": "2026-12-05T03:00:04Z",
+      "likes": 27
     }
   ]
 }

@@ -1,9 +1,31 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-05T07:42:35.588178Z",
+  "updatedAt": "2026-12-05T13:23:55.614193Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_3376095418",
+      "title": "«Первый, но долгожданный»: лидер кулинаров Черноземья оценил новый ГОСТ русской кухни - Горком36",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Горком36.",
+      "emoji": "🍜",
+      "sourceName": "Горком36",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNmc5WDVReEltNUczcVFVbHhXc3M3YjZTY3luUmVCYkxsUzF5QWpXd1hMcDBqVzlTX3Y5Qk9ual9zM0VpU21aOUpPdzRPaGg0ckJJRXZBWDNSamhFY081YnBNUTloeTlGQzFhWkRxVld6SUhrWk1zVG1veHYtenRISzBxaVBYMkxRQ1NldzBuZk5mLWR6NXYwNm05c1VkZjl4SXhIUEhmRTdGcnh2ZXZWNWVXWlM?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-05T11:18:19Z",
+      "likes": 88
+    },
+    {
+      "id": "p_food_news_216343685",
+      "title": "Вкусное угощение на Хануку: готовим традиционные картофельные латкес (ВИДЕО) - Телеканал Дім",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Телеканал Дім.",
+      "emoji": "🍜",
+      "sourceName": "Телеканал Дім",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUVZfM1hzUmhSZ284cllBcUdINlhLcElBZE5paE83V1Q1aHBXOXE5SVpUUVJlcFV6YVJBOWllNktmY1JGclNJcG1qM3d2RjBjOGJ4QlprRHk4MGlkZVJVSTFyM3JDelZvSXBlc3h1UU5UQWxNbGJZVWVQb3VlaEhTRXB6TVRLdkxaMEZ2YWdTalVabURjXzFBZjVfUUllVnFa?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-05T09:00:53Z",
+      "likes": 8
+    },
     {
       "id": "p_food_news_1716083519",
       "title": "Что приготовить на Новый год 2027: какие блюда привлекут удачу и достаток - УНИАН",
@@ -36,28 +58,6 @@
       "tag": "Кулинария",
       "publishedAt": "2026-12-05T03:43:29Z",
       "likes": 73
-    },
-    {
-      "id": "p_food_news_3579443274",
-      "title": "Не только оливье: три простых салата к Новому году для жителей Приморья - vostokmedia.com",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: vostokmedia.com.",
-      "emoji": "🍜",
-      "sourceName": "vostokmedia.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOUZkWFI3Y3NSM2J4SE96UjBQSlFkeEc2Qmx2eVVTR1VBemZxUkw1bS1TNG52bGw1Z1RQcE43Yjd3YnlSckdxRmM1QnphU1NxbnduYWdya3dZbm5fYUFQSDQ4c2ZtazZwdExxbmN5cjk1NlFPQk4zWjY1WjFyMXFuWkJFOUxOcTgzV3hXWmZwRzJPLUNKeGRZdkE2NHc0eVcxNHdRd2tvSWJWS0dUU2YzUjU0aTZod21vbGRj?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-05T01:45:00Z",
-      "likes": 78
-    },
-    {
-      "id": "p_food_news_4225179387",
-      "title": "От огненного козленка до оливье: что рестораны приготовят к Новому году навынос (ОБЗОР) - Новости Х…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Новости Хабаровска.",
-      "emoji": "🍜",
-      "sourceName": "Новости Хабаровска",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81ejVlaDdfR3dlQUFjeFJDbHdJSWxlMmo2cFR5N2J5b2tmU2d4MFBVdjVSSWIwSXdYR3czWExaQUxZOU5NQjlnN3FybXQ2VTVTMzNVZ1dtQ3JVVzBP?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-05T01:30:29Z",
-      "likes": 50
     }
   ]
 }

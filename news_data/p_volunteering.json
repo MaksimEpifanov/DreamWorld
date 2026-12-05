@@ -1,9 +1,42 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-05T07:42:35.588178Z",
+  "updatedAt": "2026-12-05T13:23:55.614193Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_volunteering_news_508613150",
+      "title": "«Люди особой закалки»: Минниханов вручил премию в сфере добровольчества «Добрый Татарстан» - Газета…",
+      "summary": "Помощь людям, приютам и природе. Источник: Газета «Республика Татарстан.",
+      "emoji": "🤝",
+      "sourceName": "Газета «Республика Татарстан",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWkk1WV8tMU9IZFRyM0JaYnZra3ptMUNKcm8wejJydElvYlpDb3Zjc0ZJOURHRmJWVFJHOFpKdFBZd3p6aWxsdDhVWjVVdTlPdTlLMHR4dW5BdURjOXRDZlowMFIwRjdfVXNWSjNVcV9Helh0UTdDMzUwQnozUHdwTXJXSG9Mb2o1VnktajRSNnk5azY3b1FjdFN4WUlmNWNIMnhKRzQwOXBZS3lCMS1ZcGZTV0kzTnVHXzJn?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T11:14:00Z",
+      "likes": 28
+    },
+    {
+      "id": "p_volunteering_news_3874199205",
+      "title": "«Чем больше вокруг людей, готовых делать добрые дела, тем лучше»: студенты института № 11 МАИ — о с…",
+      "summary": "Помощь людям, приютам и природе. Источник: МАИ.",
+      "emoji": "🤝",
+      "sourceName": "МАИ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aWkdTYXRCNDNwRXN0TG1oRkM2a0JRT0JvTkVLT3Ytc0VrcTZLOFJSc3FhX0V1a3o1MmRqd1ZkMFdSUUR1V05ZTkVaMndmX0ZxSXdmdU9PbS1aUQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T08:50:15Z",
+      "likes": 61
+    },
+    {
+      "id": "p_volunteering_news_2326713683",
+      "title": "Более половины россиян готовы тратить личное время на добрые дела: результаты опроса Ассоциации Доб…",
+      "summary": "Помощь людям, приютам и природе. Источник: ВФокусе Mail.",
+      "emoji": "🤝",
+      "sourceName": "ВФокусе Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNblZuWTg4dDU0dzZ3VmlONEpkX0tsQkgyWWhtOTJmbDlqRmZoVG9ZTXkzSmFyS0trNmxVM0M5czVSQjZVc0ZqWjhrU2s4Q1FWcjVnSy1sRlVpRTAwVDlNNG1Ja3Z3bzBnQTljY0lnWE9zb0VQQVBsRFpvMGNvRFBrWUlWZV9rU0xJZ1drS08xT1JFU1JxWDVsb0RReTVqQ0hBS1ZiZUFaNnZfdW5pSjVjdGpjemhHNUJUZVFxQnRMUEJSdkJnQTFCb0RZWHRyOV9zcnVXS1lDeFZVQ1RuakhwS1BGaTZwT1RnR2p4c2NjNFpMTHhONVViT0Ryd1d3bEVEZ2t6Y2VDVncwLTR6dmVr?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T08:17:02Z",
+      "likes": 22
+    },
     {
       "id": "p_volunteering_news_3736877814",
       "title": "Чем живет волонтерский отряд «Крыніцы дабрыні» в Гродно - Гродненская правда",
@@ -23,41 +56,8 @@
       "sourceName": "ТулаСМИ",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBsREdpbExlWW02dWpFZUhlTlVjR0FJMUJPNmZZb3poaWtrcjU3QzhmRElpU2MyOWZZMHduSWVDbG9HM0dS?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-05T06:45:33Z",
+      "publishedAt": "2026-12-05T07:25:56Z",
       "likes": 29
-    },
-    {
-      "id": "p_volunteering_news_1121893554",
-      "title": "Добрые дела елабужан: истории волонтёров, которые заслуживают внимания - Газета Новая Кама",
-      "summary": "Помощь людям, приютам и природе. Источник: Газета Новая Кама.",
-      "emoji": "🤝",
-      "sourceName": "Газета Новая Кама",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLWJKb0U5RjZaQlI3d0N5dVVxbUdYeUREdU1qcU5LWXBwWHdBbmlWZXhESGxqQWE4RTA0angzR2F6Vm1DdEF1d18xMTlMM0lRMVotcEFqTTVJd1c4aWg0RUZjMnZSOFg3S1ZKRURTbzNET01fR1pXcU8wRXROY0RxWFRUVkNIUVJ5TGxHeVJ0RXl1aTZCdlgyNmdCdkRQUGlOVWRhQ0FuQ2txM0U?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T05:01:49Z",
-      "likes": 10
-    },
-    {
-      "id": "p_volunteering_news_3731420082",
-      "title": "Теплые и душевные поздравления с Днем волонтера в стихах, прозе и смс - Толк – новости Барнаула, Ал…",
-      "summary": "Помощь людям, приютам и природе. Источник: Толк – новости Барнаула, Алтая и Алтайского края.",
-      "emoji": "🤝",
-      "sourceName": "Толк – новости Барнаула, Алтая и Алтайского края",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWFpYR2ZfRGt0VjVhbDN1YjJodFZxSUtWQTRFb1hxek5UUHBoNGU3S0dPUmNSZEx3a1RyWVIyYkJxeGtsNmMtOXpqanVhUEFZRWFoTEFycjdJeUN3N2RmZFpZSEVkcjRCTmFUcFpZTVpOd0JlODQzYzZFai1pODB4SFMyV1RfdGUydGdlVHBhYTR5VFJYSThMeWJyYThjaGo2T0ZhODBpV2ZIUdIBrwFBVV95cUxNTHFsU1VFS0ZENWttMUJkLXpHZF9taXFpb09VdnowaUt2VG91bS1lbjRHMFhyRTFmRWd4M0xONUZRQWsxUHdUZjhaRnI5M1JNX2phbk5oUy0wUFh4VEJkNXhyU0s1YUh5emUyeVdVY1FaRlJQMWFnRS1KNmNqaktDUkJfYTA3d0hTWEw1d1hCZ1B4enpCaWNJVUtpcmh5NDlJTVVjekhZc01Bcmt6ZjJr?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T00:09:00Z",
-      "likes": 54
-    },
-    {
-      "id": "p_volunteering_news_1175718642",
-      "title": "Милосердие, решительность и доброта. В Минске наградили лучших активистов волонтерского движения БР…",
-      "summary": "Помощь людям, приютам и природе. Источник: Новости Беларуси | БелТА.",
-      "emoji": "🤝",
-      "sourceName": "Новости Беларуси | БелТА",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNT05DZTBWQ1c1cVMzVkxJbWd5YU1wZ2t1QkNkdU5Hckx4b0hIbDViX1lKODVsNjVWcFFPTEhaRkdYZG03ZVNwN0ctQ3hKRUZ0dkFJNGt2aG9DVDh5Z0c1SnRNcE1nVDNNdWZFeFgyT2pDTEYxRElodlRKNzIwVGZfeU0wa3pUWlNseDE5eG5zc3F5a01fZ1M4VkdKTVAxMkRKM2dGeVVpVnJtMFlqZmk1TDJGWm9BNHhHdTdhQ3R1ZnJxT0tvcGl5LTVtWHhtdnAwTEk0MDhlbmlQaHdoTmc?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-04T18:30:52Z",
-      "likes": 35
     }
   ]
 }

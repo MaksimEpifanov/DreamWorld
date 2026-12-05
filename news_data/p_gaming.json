@@ -1,63 +1,63 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-12-05T07:42:35.588178Z",
+  "updatedAt": "2026-12-05T13:23:55.614193Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gaming_news_2082314996",
-      "title": "Почему действие GTA 7 должно происходить в Либерти-Сити - EGW.News",
-      "summary": "Кооп, рейды и вечерние катки. Источник: EGW.News.",
-      "emoji": "🎮",
-      "sourceName": "EGW.News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdThveHVET08tVGZmMUNSWnAtdkVFVzUySHhpSlpOa2hHTUhnUFJ0d20yQXZzRnVlSXgyQ3hXUGtJTE02LWVNY1pOQ3ZJMGJGb0tOZ2VvdjlzTmY4OUhuRHJGSkQzbXVSdzZsb05TbjVIZ1B4dzM2U3ZQY3FKQVlCSHBMRWNuY3Z3Wm9kemIyQi1qd1laRlRr?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-05T07:40:30Z",
-      "likes": 88
-    },
-    {
-      "id": "p_gaming_news_3197833369",
-      "title": "Для Dead or Alive Xtreme Venus Vacation вышла новая девочка, Оливия, и игра вошла в топ-5 самых про…",
+      "id": "p_gaming_news_1164070809",
+      "title": "100 круток и бесплатный персонаж — разработчики Silver Palace провели предрелизную презентацию - Go…",
       "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
       "emoji": "🎮",
       "sourceName": "GoHa.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdk41NC1ialg5RnlMb3AzdGVBcXRrTE1WSXhmRHJqRFhiRDdaZ29HZXlVSGFwTGNxekFvYm9WSVAyWExJNUU2QXZlRVFHdEpMdGkwdE8yb0M5TFNVQ3Fnc3YwWDJlUDZNblJWZjFiSGRGVGF5LUVLSWlDY2lhZllKend6NmNFZDhGdm90dFgzZ2hPUkFCWmlpLU0zUnUxaTBYSkl5OVFPSmFkTmE5N0E0N0tuV0xRMnFOaXBXR3ZTQW9welFXRVFTdlBwc1I3aEhfWWg3Yk9QSXg5NHJieDV1Q3p0WmtWeUJLZjdjbi0takQwdw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ1JTeDBhbnhXUFZoQWo5aTZHU18yc1JPTzVvUHZSMk5SUmluNTVxZmdxX1BSNUptRVFjR0hyRzE3MzFRLWcza1duRjVfZGp0Z3dFWjJDZmhseGhBdHF0aldjTkl0dU5TNzhOS2lxYWdxZE9VNWRyYk5BZWRkUmp6M2Zoc1ZKdENNanlfMFgwbXIwa2F6UGtULVlrVWxZdEhPUDVPOTNuU181LWRaNENVd0pLR3IzZ3lQZUtfY25vZWY?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-05T07:16:28Z",
-      "likes": 62
+      "publishedAt": "2026-12-05T13:15:21Z",
+      "likes": 49
     },
     {
-      "id": "p_gaming_news_2983148248",
-      "title": "Лусия и Джейсон могут сыграть в американский футбол в GTA 6, но только в одной локации - Shazoo",
+      "id": "p_gaming_news_1018180703",
+      "title": "Marvel's Iron Man: EA подтвердила релиз на физических дисках - games.gg",
+      "summary": "Кооп, рейды и вечерние катки. Источник: games.gg.",
+      "emoji": "🎮",
+      "sourceName": "games.gg",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingJBVV95cUxNNEZMc294dUlYREw0THVjOFZDdHg0bGR1TWM4R0J5TmtFUlJTeFVfY2VwYjVLbUR0anZHV1BndC11N2dZOWQxX19aMUE2N0Fkam0yX3p2N0VyZlNZVkdBTFJ6YjIybWh6TTcwa2RudmhjT3VISWZIZEN2VlpZZXZtTXFBbmU3My11c2VKX1FZZW1QZ1pLM2JnZ0hXb0JKdXQ4N1dxdEswanpoZ0RjOVF1dER1UVo0c1QyRWw0X2o3TlZzMC1iQWZYWlUxM0VGajVueTFIbmYyQ0R4NjktLXB4cl9HY2VZMGdvdzhlZ0NkTHJPUW1sZ29FQ3RVMzVGYm5sSnJUN2VrSzYzcUFKdndLb1FxN1B0ZkVTaHAyd3pB?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-05T13:14:54Z",
+      "likes": 79
+    },
+    {
+      "id": "p_gaming_news_3055743220",
+      "title": "Игрок на час перекрыл шоссе в GTA 6, и водители отреагировали на удивление спокойно - Shazoo",
       "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
       "emoji": "🎮",
       "sourceName": "Shazoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPa0Q1X3dMYmZpZlZtYlVqeTl3cFBfMi1XVUpTcm9BTktCaENHTi1ta3o4LUdTR0szTXNpa2x1clozVi1xMTRKV0dxWmE2eUNxRW9DNEZaenhOaWViZWNCb3ptQjgwR2xkTFNJVktPSHF1ZXlPampZUW9uU3RBWkFTT1JPRDdyWDJra2N4a2N6VDg1VDI0THk3aWpfTTNuSHhyTmlXd1k2eWpRODhGQnV2czJ5LXJZYmZtWW9HbQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRld3eEFQVTAwZXF5cklXb1E4S2RVaUpNcVU1OUZYMEVFU1VzT1l0TFEtNC04RzJMclM1U1gzSHlRbGN2S1VXbERwLXdXSkJPcUFkQkZUNTdGZTZud3Z3VnVtVEwwQXNaaGV3R2tVVDBGb0s1c2FIYXhQSlFIT1hlMEhKZVBwM2RWV1Q1SFpaUy1LcUtYZFJCSmp0aHhHcmo1V2R1TjNFYUFRZ01TemZyekJ5c3Z2RFBwdlE?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-05T07:00:00Z",
-      "likes": 26
+      "publishedAt": "2026-12-05T13:00:00Z",
+      "likes": 63
     },
     {
-      "id": "p_gaming_news_2306505460",
-      "title": "Кузьмин: «Против «Краснодара» планируем играть позиционно и контролировать игру. Готовимся дать бой…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Sport24.ru.",
+      "id": "p_gaming_news_3660624228",
+      "title": "Fate/EXTRA Record: демоверсия игры выйдет 18 декабря - games.gg",
+      "summary": "Кооп, рейды и вечерние катки. Источник: games.gg.",
       "emoji": "🎮",
-      "sourceName": "Sport24.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVTNIQUhfU3VrSmtJWGdIREtmdWxCb1B5b3FjTU1QdF82d1dQTV9Ia1RuR3lySFBQWW0yUW93QVBwV3V3bUY1aUFoSW05V1hkX2pZY3Y2U212bTlmUWxLZFRqTkN0clQ2eHU3X3NTN2JLWG56NlJNWjVvc2M5Y284bnc4bFZUbzVGTEFRRFk5M1d5dS1lOFZsYTNhbEpEazM5aTFKZXBlcVlpVllUNWt4WVhuV016RXc4RWpsQ3I4YlhKZDN3Nno0NnZacWJLd9IB0wFBVV95cUxPSWM0dE00Ym11Nmg0V3FLb1RvUzEzZEhhNHdhRmdhNFBDaG5CaXpRSVFDczhKd0o4S095MGpjeEdCdTE5VzZvWnpPU3NiU0phNllVREphOWJic25Nb3hSczBVcTF0bUsxVWU4RUZMMklzMy1oMUcwVjdhTDFlVEVPckxCRGZhQWl6bk95NTBrTkxvbVBoNkpoLTFpTzd5dFlJdnNWSFdXdVllZndRUGlkZTRnMWdJTG5fM0NVMno5TU1SYmxHMUI0RVBNNGJmaDF0andB?oc=5",
+      "sourceName": "games.gg",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOVWswcWdBQ19HM0lza0dCc1VzWmRRZEVsN2Z1VFc4dmFLOV9ieV9hLXlYdW16Nklac2cyR2M5eDA3eHhLN2FJTjBhWDF0UjFnUXh4ZEVtanRqWFZ6Q0Q0a1pGR2FxXzJRSDNGN2xMRG93VW91YVh3SWxnU2NCMW9tN0pUdGVkY2JNOHFqZkRFeTZkUGpQX3F1OWlrbG1FVnRlS1JoM0xxcVNxYnRzbDQyN1VQNkpFdU4wM2Z5dnlMV3UwcnRYcjVzQ3lDS2Q2dVpGZk1IUVh1al9tWGZ2S3Y2QlpxSWZtd3BQVFNJVU90R1hTNVpOWE5MbzNkSnExbExLZWx1bjI4OXhBQjhVTVYtcDZRZnc?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-05T06:48:36Z",
-      "likes": 25
+      "publishedAt": "2026-12-05T12:54:06Z",
+      "likes": 92
     },
     {
-      "id": "p_gaming_news_2641928142",
-      "title": "Monster Hunter Wilds вышла на Nintendo Switch 2 - GoHa.Ru",
+      "id": "p_gaming_news_524201701",
+      "title": "В Steam стартовало первое закрытое бета-тестирование рогалика Conan: The Black Pyramid - GoHa.Ru",
       "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
       "emoji": "🎮",
       "sourceName": "GoHa.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNem5SREY1SXQwbUVzdW1ZejV6bnRmZ3lLME1lalIwSzYtTmZkVTh5eG4yR1dpdm5WaHZQU0pPdlNzYlpKMTVUcW9DMmJ4b1g4bnBETmhvd0xlaklOQlhOMjJwbDNObk9tZ2ttdGRXY2FQQ1AyUTF3VEJKdkU4V0Z5Sg?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNUotMmd0LXd4ZHlLZ21QeDRzX3MyNUg3Slp4UHJYZkhSRFZPV1RWY1I2QzdSUEJfS1FZLUJkNzYySmpfNDBzV1RRM0FZSEhkanBLWE9CRHlWd1dHV1lVeEJjSXdBNGxhNE5Za1Vyd3hwQWJ2d2JYMlZTV3VMdXNrcVZ3WjFieHpocVVlMkdVcU5jU0tlcWhHaVhjUE1fNURhSm5JQWVneFNMTUxkZkFrOXBn?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-05T06:45:00Z",
-      "likes": 31
+      "publishedAt": "2026-12-05T12:53:24Z",
+      "likes": 32
     }
   ]
 }

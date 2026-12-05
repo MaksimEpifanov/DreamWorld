@@ -1,30 +1,30 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-05T07:42:35.588178Z",
+  "updatedAt": "2026-12-05T13:23:55.614193Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_collecting_news_7369142",
-      "title": "В честь Кими Антонелли выпустят серебряную монету - Мир Формулы-1",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Мир Формулы-1.",
+      "id": "p_collecting_news_308951647",
+      "title": "Русское искусство остается востребованным у американских коллекционеров - BFM.ru",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: BFM.ru.",
       "emoji": "🧩",
-      "sourceName": "Мир Формулы-1",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ybUVKLWZoS2JYeE9FNzNXcjRpTEwzT1phZVBHOWRxcl9ZYnBQR3JTdE10N1lYRDVhcGQwVGZKT0pXT1p0Z0k2NVJCU0V1Uk1PbjF5TEprRGoyNXB1dVU1aHRlcktCNjg?oc=5",
+      "sourceName": "BFM.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBKNS1JaXdxc2o1U0dwX1hXUE4xWUN1WTk1N3l4cEVfOXBRRXVsaVlKcDNvekxNWTg3YzI3ekc3aXpHYVZ40gFKQVVfeXFMUG80ZG5aRXI3ejJXbTlZZUVzd2xDZ0RET1QyU25LdFJTWFI2Nl85bnE0elVtdHdKT3pSNUc5NkVYS3ZlV0V5bk1tOXc?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-05T07:12:41Z",
+      "publishedAt": "2026-12-05T13:15:06Z",
       "likes": 63
     },
     {
-      "id": "p_collecting_news_877012799",
-      "title": "Софья Троценко — о ярмарке |catalog| и юбилее «Винзавода» - www.kleo.ru",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: www.kleo.ru.",
+      "id": "p_collecting_news_1640009385",
+      "title": "В США сохраняется интерес к русскому искусству: коллекционеры покупают Фаберже, живопись и предметы…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Клопс.",
       "emoji": "🧩",
-      "sourceName": "www.kleo.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVVZQdkxPYUQ5TDNibzlMdG1yZnUtNTdYbXBsOGVwSXNGM2pqc2lFUkkxVlhoWmtJbFNNUFdNWFRGMWlaY0czTnBzRkVLMkFrRDY4LXBhNkhEUnZ5ekhNaDMteVdncEh1Q2hELXE5dlliNmpHcHkzem5SV2RkQVNMMl9hWTY?oc=5",
+      "sourceName": "Клопс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNNWJHQlNVejBEdWJrWDhPemh1YlprRlN3MnhtS05Sb0ZmLW1rREp4ekxSd3pZM0t5cm4xWjVRNnEwZmM4MkFhZk5EWE9oSURDeUROVjBXX0ZNT2ZvLVBkR05SQVRrRzZzUlRnMzNBQ2hqME41S1IxV2xYWFJCdlhpOFJxSEpkWjVtdHVxdE9FSDE1MVNqbUlMUEw3ZU5FYkpDTEFCcG1TaXJYdTVnNkVLRHNKVmJGaWJhYVRQcmNLMkpqT0FRaGNjRFdjSnZQNjBFcGdNa3RtMElHcEpMQ1IwOGRTejZlekwzd0dkYl9zYjRjZw?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-05T05:59:26Z",
-      "likes": 25
+      "publishedAt": "2026-12-05T09:53:05Z",
+      "likes": 52
     },
     {
       "id": "p_collecting_news_2251701679",
@@ -38,26 +38,26 @@
       "likes": 41
     },
     {
-      "id": "p_collecting_news_863058658",
-      "title": "Саудовская Аравия выпустит первую в мире фиолетовую золотую монету - BAQ.KZ",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: BAQ.KZ.",
+      "id": "p_collecting_news_1978294886",
+      "title": "Саудовская Аравия выпустит первую в мире монету из фиолетового золота - Казинформ",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Казинформ.",
       "emoji": "🧩",
-      "sourceName": "BAQ.KZ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU182UjdqRlY4d2lPbGhHeXFiRUxZQWVtWk1vSnNBYnN3NE5wMFhJQlpDbnNYOXI0bFNpdGRFUVN6WEhOei12dTQ1RVdDOVRZVmh0Z2hlSTg4Rm04Z2RvaTEzaWgzVm9YVllWWEFQQVFVYUF4LVYyb3ZyRnFFRU9IajZnVlFySmN1VzhoeWVCV1lWVW5FUWlZYmNTNENaNmxkTUYw0gGvAUFVX3lxTE5DTWJoQ2syQkIxSlVocmo2QWw0Zzh2M21IeXBhV1J6a2VWNHJsSW05RWJpQTA5VkNQb0ktUGVHcjM2a1hyTHBmeFlaVTQzeVd4dXFwc3k2VjhjRzVEUzBVdDVVYUNqR2FlS1VpamhRRXVIUDRWM0NYVjhlSnJFLWNoOGFOaE43ODVCNHh5aWZvTlpMWVpXejBBVzNmRzRxMVNLME44YWtpQldwU0lsZDg?oc=5",
+      "sourceName": "Казинформ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT2EtcVBsMkJmYlJmaGxKdTNyZUtOOGVlRXVNa051V05xaW9DMjFjeXRLU3pVNkxYOWxiU296LXhyWkJhNkRGdXk1N1ZkSWNGOVp5bkFzenpBRnhrekcxek9adGZTejJ0cTNmdlJpRUZfSFdseloyUWk3V2x5QTV1UmtxQnJVTVpLQlpXQi1aa0VoU2t4UDFhNWFkR21RV0RfQlZpOU9YSmRjQdIBqwFBVV95cUxPTjM4Y09uc1d0RTRGamxFMVpQY2Ntbm9KZzdsN2JqZm1aakFuUVUxTUR6T2ZydDhtQWVycU43UFJ5dHEtUU5RckdiY3JEb3FzZFhSaTJ4VkUtSHp2bVRkNC1Jemx4R0NJTzlZMDNzVFZ2TWx4bWJIeFU5UWV1Zm1QeWl3RzhLUFhIVmVyVG1nN05qQW1MOVBvaVBOMzl4QUtMQUNETHY5ZUI4alE?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-04T22:38:00Z",
-      "likes": 41
+      "publishedAt": "2026-12-04T19:18:00Z",
+      "likes": 58
     },
     {
-      "id": "p_collecting_news_1116060373",
-      "title": "Саудовская Аравия выпустит первые в мире монеты из фиолетового золота - The Insider",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: The Insider.",
+      "id": "p_collecting_news_4130225092",
+      "title": "Россияне устроили охоту на елочные игрушки от уральских брендов - INFOX.ru",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: INFOX.ru.",
       "emoji": "🧩",
-      "sourceName": "The Insider",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5ybGl2MWYzNXhQcXpISGRhRVl5ODNTcHk5TERSUXgyLWZQQ19tb2oyUEx6Q0hEY25KazMyaUN6N3pBTHc?oc=5",
+      "sourceName": "INFOX.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcW9XS090aExINFJab0lfQUZ3Z0d6bDJqNGRCYXNOWUJob195SzNKeFNJNldSWmptRjUwYlk2eHRKY0gwQ0tUZ3FwYTk2TFYyTDUxVy1xa3ZBaFdnMWljelp4T3hhcDRvQ2hVcElmcG1uLU14d2U0b1BZTzVhR2xkbkVWTjhpanBNclZIeTk1QVZZanR1dVVLQmlYWmticTJ1Yzc3QlVmQdIBrAFBVV95cUxQRGpJc2N4bER4ZWYtazNtWDJWbDBBUEllU2kyM2Fadm91WEtYeGlmSGF0ZkdRUk9kZnN5aWFJVHBGa08tNnZWOFF3YW5uZTQxNmthWDBSWVY2eno4alRNMVM2ZkQ0T2dCMVlyX3FjYlpuTms2MmlHaWVobDZVX3NMQTlXaEZxNC1fR3BJZ18xWHdvU2I0RVUyV2xvRjRQT1lTeWt0VFZHYXdLeV9H?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-04T19:54:45Z",
-      "likes": 66
+      "publishedAt": "2026-12-04T16:00:46Z",
+      "likes": 34
     }
   ]
 }

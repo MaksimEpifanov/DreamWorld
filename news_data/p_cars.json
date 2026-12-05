@@ -1,63 +1,63 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-05T07:42:35.588178Z",
+  "updatedAt": "2026-12-05T13:23:55.614193Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cars_news_1322243018",
-      "title": "Их отговаривали, а они никого не слушали. Машины, которые были куплены вопреки здравому смыслу - On…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Onlíner.",
+      "id": "p_cars_news_3306713316",
+      "title": "Consumer Reports назвал Ram 1500 самым ненадёжным новым автомобилем - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
       "emoji": "🚗",
-      "sourceName": "Onlíner",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSmVIeE1pX0pXY3dMQ1QxNnhMZGhrdWtLR2RDWTBNSFQyRDdxakdpOFVxaERENzNYdW9OTlVTVWhZMlVoSGNueGxDU3JSd0ZOaFJydGM4a1Q3MjRmbW9fNFJ0ZUVZVWt3WDBMb2VjLUJXM1l6eW53S2F6UUc5SnVTcm93WWxIdw?oc=5",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLU55TWlNN3ptRmpKeTBSSXRJZGJlMTVzSWVBd2R5akpQWlVCUU9GVWp5QVA2cXlNNnJqeERUVURfYjE5RkFZeVVTM3ZSS3hHQnhsOEVzcF9PWktHeUxVS3J0NjBxdUtHc2FVdFVYNGlLUzdGbXNMQXlBZHRnQzU1SEh0WExEejVKVVZHNE1mWnVjY2VKT3BOcjZ0dDhBTUNuVVhzRTRXSdIBqwFBVV95cUxNb1M5S0ZrUXZ6ZENqOGVUUmdhR2dObEtFLXM3LV9FX3VJY0RlOTNjanp2RGduSV9kdUo1bEZpT0RucV9jeEhia0h6dG9NdmlsN2g5eVF1ZUFWMXpJNS1GRmktQXJ5YXo5RTlLY2FDZU5ON05GdERhaVE3VjdaMDZ2RDg0SmJLd3BfWjNqSU9uRnFoNVFwYW5fRnRacFI2ZmpLc1g0RjN5d0hnem8?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T05:00:40Z",
-      "likes": 78
+      "publishedAt": "2026-12-05T08:07:54Z",
+      "likes": 77
     },
     {
-      "id": "p_cars_news_843471515",
-      "title": "Lada Azimut: тест-драйв самого нафаршированного ВАЗа в истории - novostivolgograda.ru",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: novostivolgograda.ru.",
+      "id": "p_cars_news_562838380",
+      "title": "Доля вторичного рынка в расходах россиян на автомобили выросла до 60,7% - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
       "emoji": "🚗",
-      "sourceName": "novostivolgograda.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0E4V2owZTJVazI0OWg4bWR1TVp6dDFablZZRjRtOWNiUDhLN2VRVkItOWJQTTMtRm84ZFhBeHRTcUlYU0V4OEt1b3NHM3FDYjVuX3ZuQXJUNEFONlF3bUx1eDlIYlBVYmJCRTZRdWkteFVJTkZnMlZWZDJSczRDZ3JWek1fd0lvNnl3UDA3U0pJZWZHa0I4Mzh5ZTBWSVpQUGtjc3VIZHVQRDNlOFQ3LXJmNGF0dw?oc=5",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT1ljSnRtUDBSMVM3YnhkaWFvaTB6ZE4tV25JN29WUFdVNTlNRm45dmpvcDFMSDY3dk9DVUVTV0VKN1pvMTR1b0t4Zzc2RUZVWXhXajVBaXlpLU1ERFV0RXVoSFAtZk5RVm1iOTJmYlhJV1hrWm1mMHNzV1dNbEhtNF92T2ExUElMV3kyQWMzaWI5Y1FwMTl4MG9ldXNDZmdSUkJydTM3SFpkQk1fUTN1LWpn0gGyAUFVX3lxTE5PWWNKdG1QMFIxUzdieGRpYW9pMHpkTi1Xbkk3b1ZQV1U1OU1Gbjl2am9wMUxINjd2T0NVRVNXRUo3Wm8xNHVvS3hnNzZFRlVZeFdqNUFpeWktTUREVXRFdWhIUC1mTlFWbWI5MmZiWElXWGtabWYwc3NXV01sSG00X3ZPYTFQSUxXeTJBYzNpYjljUXAxOXgwb2V1c0NmZ1JSQnJ1MzdIWmRCTV9RM3Utamc?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T04:30:00Z",
-      "likes": 9
+      "publishedAt": "2026-12-05T07:27:28Z",
+      "likes": 88
     },
     {
-      "id": "p_cars_news_1876739049",
-      "title": "Volkswagen Polo V, 2011 - Авто.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "id": "p_cars_news_3299749017",
+      "title": "В Европе раскрыли ограничения 12-летней гарантии на китайские автомобили - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
       "emoji": "🚗",
-      "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LeG8zaDJHVVpQTUs4d3ZBVlhXajFTaDhOM1ZDXzBITkZySmxDM3lQd3lObzJwYi1ISUV5S0VtTUN1SFB2azcwTWoyVEhuZEE0c0M2MTJGUlZTajJHZEpDLUJXd0Z2YWxlWTA3dWc3VXRmVVNPaXc?oc=5",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaFRUTVB5ckw2UUtnVTJGT1JMcHg5c1BULWptWmh5dV84ZjZZWE9LMUZMQ0NRNGlGbld6RTBOMnpaLW9QTmNkcGJOQTlRLWhVQmhPUXFjcE9HcDBYUS1nMWs1M29qSkFHSzlFQlNtS3dpQWxvNnBtZEU0aXRYeVpxbl9qbUdMZHVyVzhyNVJadTlDdmZHNFdfYjdvQTA3dWd4NTJiemVJU3V0aDRmZ21iQjlUZ9IBswFBVV95cUxOaFRUTVB5ckw2UUtnVTJGT1JMcHg5c1BULWptWmh5dV84ZjZZWE9LMUZMQ0NRNGlGbld6RTBOMnpaLW9QTmNkcGJOQTlRLWhVQmhPUXFjcE9HcDBYUS1nMWs1M29qSkFHSzlFQlNtS3dpQWxvNnBtZEU0aXRYeVpxbl9qbUdMZHVyVzhyNVJadTlDdmZHNFdfYjdvQTA3dWd4NTJiemVJU3V0aDRmZ21iQjlUZw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T02:27:57Z",
-      "likes": 31
+      "publishedAt": "2026-12-05T06:53:33Z",
+      "likes": 37
     },
     {
-      "id": "p_cars_news_1132012013",
-      "title": "Lada Azimut включили в программу льготного автокредитования - prospect.com.ru",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: prospect.com.ru.",
+      "id": "p_cars_news_2350507930",
+      "title": "Carwow проверил реальный запас хода пяти электрических седанов - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
       "emoji": "🚗",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSTNENncwdnFHd1pDR0dMa3MyUm8wY056V1Y4azZKVEFRaWhXd3JuM1lTZWhSLUdSQzB0U1RKY2pPS1h3cXNZRFMtRnNBUGpBX0RPSjhDRk44SVZHeHpqT2F4STlGbGhMMjFoUTZJTVp4Q243YWNleEtGOWlWbjZjWl95blhtV29qa0d6RW1QT0QwcXJ0cEl1YUd3QzFYQmRoM2wzdkJB?oc=5",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUVFWdkRHRDFpRlYxYjZ2NmVGOENjX0dOamFxVWV0dXd3a0gyTmJ0UXNoMDBZaW9keFBHZnI5d0lWdnp2SWsydDIxY24tTlVVSmdrdlczR3pNbXJOMDJzWWRRNEdHTFFrNTNiV1hlM2ozRDIwVVdyMjYxQVJTa2szOUhIMENzeEVfcTBwRHJXaXFuN3ROWVlVaGJ5WnR6V1VyYUljUdIBpAFBVV95cUxOUVFWdkRHRDFpRlYxYjZ2NmVGOENjX0dOamFxVWV0dXd3a0gyTmJ0UXNoMDBZaW9keFBHZnI5d0lWdnp2SWsydDIxY24tTlVVSmdrdlczR3pNbXJOMDJzWWRRNEdHTFFrNTNiV1hlM2ozRDIwVVdyMjYxQVJTa2szOUhIMENzeEVfcTBwRHJXaXFuN3ROWVlVaGJ5WnR6V1VyYUljUQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T02:00:13Z",
-      "likes": 85
+      "publishedAt": "2026-12-05T05:58:34Z",
+      "likes": 67
     },
     {
-      "id": "p_cars_news_1971123824",
-      "title": "«Ладу Азимут» выставили на продажу в Красноярске — сколько просят за новый кроссовер - ngs24.ru",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: ngs24.ru.",
+      "id": "p_cars_news_640072683",
+      "title": "Автоэксперт Новиков объяснил правила расчёта запаса топлива зимой - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
       "emoji": "🚗",
-      "sourceName": "ngs24.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xUUdubzRoeG16OHI5enFMU3NLMmdWUDBKcXd5N3RPRGM5Y3hQUkwtSlRHRzE0NjIxeVNKbUc2NmFTRlpfc3M3TXdNQ3BIR0tZX3ZhTXUzUXpjX2c?oc=5",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdnlrZkxyYV8zbDhCbDVGVkN0Sjc0ZVVSR1dORTNvNG9BMzNHY1d4M3kzWUpOWm9NNm5LYUVQUGhZU0pROXNqYWlJeXJGT0diZlR0TE9rNS1lMG4xTVl3VS1tSHJacFpEQXl3ZDdTa3BwUk9HZDFob2lIUHBRUUNxLTFvRlRFWjNfaUJ0amprR0hMcEl3Z0pCRGVDVnVuYVotRU9nWNIBqAFBVV95cUxQTlNIQk9IOXhXejU2d25wUi1xRUtvbndLU0lmRTUyQlV6b21VdFBJbFotYzBZcEJPazlROHl0M21hNHMycU5rc0RYc01zeDRTenUwUTRfbFhFQUVIMi12dWJBeVdMMFZ1aE1SSE9pbldILTlZWXVGOEpHX0Jta2ViSy01RmFqUE9QU2JYMGpJSl9pOWNib3ZJdzB4Mk9COW1jSFlzM2xNRHk?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-04T23:30:00Z",
-      "likes": 35
+      "publishedAt": "2026-12-04T15:18:12Z",
+      "likes": 38
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-05T07:42:35.588178Z",
+  "updatedAt": "2026-12-05T13:23:55.614193Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_art_news_1759125431",
-      "title": "Идем в Русский музей 5 и 6 декабря! - Санкт-Петербургские ведомости",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Санкт-Петербургские ведомости.",
+      "id": "p_art_news_1837292122",
+      "title": "Наступила весна, что отражено на картинах 8 художников. - Vietnam.vn",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Vietnam.vn.",
       "emoji": "🎨",
-      "sourceName": "Санкт-Петербургские ведомости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xa2sxSG8xNDBQRGpfQUlzS1h4TFNhbXpRU2pPWXZ2d05hcEZZMTkzUVhERkk0bkxyN0J2TTFrV1g0S3BxVTB4MWRZWUZLVVMwYXkwNFpCcmlXSG5Mb2xtLUZWWDZhcjhvenVLV2JJenhVblNzckJnNjhTdU85UQ?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE42emk5bXlsRTRydkNBRHFER05hRDV4QlJBZ2JjdWhtUjI1UnhUcE1DenZxS1hVQnJyQjNJOGRNa1paaHN2UVlMMEhNQmFycWQ1bWlEYk9teVBYQ1ljbGtmYWRidW9rWWMxRk52OG5TMUl4dw?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-05T07:37:10Z",
-      "likes": 7
-    },
-    {
-      "id": "p_art_news_2412205075",
-      "title": "Выставку картин тамбовского художника открыли в Пичаевском краеведческом музее - Пичаевский вестник",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Пичаевский вестник.",
-      "emoji": "🎨",
-      "sourceName": "Пичаевский вестник",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVTZ4czRIb3lsYWFSVk5NNzZWbVF1TE02d2owVm11YWtyM1hKSU9zTkI1VnllSF8talBFazc2eFJfa3pHY1Q5MktCYW5MaGczeTJNcmxVUHVDM0gtVk9ONHZLRDlTSkxER3lsOGxtU0xpa1VaSlVhejdmSDFIYmZKVDQ5YnBUWXFoM1NqOEt1eXdfaE1zSkRxbmV5UThNUE9WdHlZUW1BV1lIMUVPTXFEM0NkdmFtLUJnMTBGbFhFazEtanRCb0hkMzhnemZFQUhHbUdCeg?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-05T05:43:00Z",
-      "likes": 77
-    },
-    {
-      "id": "p_art_news_3944402805",
-      "title": "В Риме торжественно открыли выставку картины Караваджо из Одесского музея - Ukr.net",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Ukr.net.",
-      "emoji": "🎨",
-      "sourceName": "Ukr.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Rd2p2UDdzU1JxMG9reGZkaHBfZDB3Rmk0LW0wVS1SWHJDZHVIWHc3VFRockVRcmQ5NmtBcHltVzNHcWVBZHJBRGhJSEJmSUMya1FmQTVaY3pDemM5SGNmbzZJeDE2Z0pyMUE?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-05T05:41:58Z",
-      "likes": 83
-    },
-    {
-      "id": "p_art_news_1902585003",
-      "title": "В музеях США хранятся не менее 74 работ Казимира Малевича – ОСН - Общественная служба новостей",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Общественная служба новостей.",
-      "emoji": "🎨",
-      "sourceName": "Общественная служба новостей",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXBaVEFNVm5sTTlsX3k1dkY0ZmtJNk1CRjg3ZTJBT2RzVW5UaHBVSGpHNGZ3b1Z5M1pMVzNBWFdQdWxsMTVnaDNOd2NWMmVmdWd5R0Y3RkFWb2U5LXB1OXpPcTdBaXlUT3lyUVFhdHB6aFFoRjRfdUp2RWltZlRoWEZCbzdvaWNVaV9BUWp5MDRmTlE0VWpjUFFzV1lDQlVy?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-05T05:17:57Z",
-      "likes": 88
-    },
-    {
-      "id": "p_art_news_1730052273",
-      "title": "Папа-философ, мама-хитрюга и упитанный художник: семья тюленей в объективе ИА PrimaMedia - prospect…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: prospect.com.ru.",
-      "emoji": "🎨",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQWVfby1hWmZXY0lpd293SHVyaDhOQ0VicmRkQVpaQ3lqTFpfYjdnTnNpNEVOZkdpSUJOTndUbndrMlgyTnBRSEc0Q2NYOExLZ24xTU82T0hsNFhWNmFOcXJTN0szRHF5WlJlb3M0R0hkU1J2b1hJSVpldVlHRTYyMHNWeVlVeGRWR0dTQUlJWmhsa1JwVHE1Zm12UUZ4eE1OVmV1dDdpaWg5WmFOT0RDYTFUUWJ1RUhtdm5ZV3J0ZDJDUm4xVGc?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-05T05:01:15Z",
+      "publishedAt": "2026-12-05T12:58:50Z",
       "likes": 36
+    },
+    {
+      "id": "p_art_news_1592738248",
+      "title": "Искусство, которое видит сердцем - Бакинский рабочий",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Бакинский рабочий.",
+      "emoji": "🎨",
+      "sourceName": "Бакинский рабочий",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tSFlHOEFsVHhURGlmRXpIZDJocEx4U3JtNG15bUxrb3o2NXo3MTdwbFRZQjkteWR2bGItcTBKWnJBWGVQcEdaRjNLMzFqSlpyOU94UnBuMUpacy1hLWNCSXZGNnRyY2NnbG54WEln?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-05T11:13:39Z",
+      "likes": 52
+    },
+    {
+      "id": "p_art_news_592998809",
+      "title": "\"Посвящение Кандинскому\": Русский музей и Сбер представили выставку к 160-летию художника - Piter.tv",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Piter.tv.",
+      "emoji": "🎨",
+      "sourceName": "Piter.tv",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3Z1l5RG1yLUluWDl2c3JMWU1BdktRLWNuQVp5TUlLZ0QzZVUyVE5ialZVOWJCRVI0Z3hMSXNza0RsTlFyU3NHNWlHTUhoQjA0Uk51dWYwR0VyYlc2eWFv?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-05T11:02:43Z",
+      "likes": 52
+    },
+    {
+      "id": "p_art_news_3761701404",
+      "title": "Из Москвы за двумя китами. Как белгородские скульптуры, отцовский совет и доверие собственной интуи…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Fonar.tv.",
+      "emoji": "🎨",
+      "sourceName": "Fonar.tv",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQMjgtRkRoTWRaZlFucGgyS1RSeWZHOHRGN3RzZ0ZFLThTZUE0Qk1Pb0NCb05XZzNvS1pFUGRJd1VPcHdQNkNRVHItRmR2bDFBTGFuR0N0T3NDM2FKRGZTSndURUU4V3VIS01fWW52QXZtaFFfTFE5SHRtVjFlOEJwNVZSUnFkS0g2dWFabEQ5cTJnTkZSaTVrR3dGVEhXcEpMQUR6Y3lZNFJNekR1VHpjZGxWUkNoN3dFUGtYWl9GanljZVFtZFkteTdQa01EbkUxcHVraWptSUZsZ0NPY3lOY2JKT0pqNE9McFE0Tkk0VHdEcUNObk9zeWxPWGRaUFlkMzU5MFRqQQ?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-05T10:23:09Z",
+      "likes": 39
+    },
+    {
+      "id": "p_art_news_485161874",
+      "title": "В волгоградском музее открылась выставка «Пикник на культурной обочине» - Национальные проекты Росс…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Национальные проекты России.",
+      "emoji": "🎨",
+      "sourceName": "Национальные проекты России",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMmRKOEUwQnlMOWJJQnZJZkN6bklWR1hMOFV0WmJXOGFfbklVbjlkMWx2dFRudHJnVHNLZDR5bm82MW9qTkM3cGhsZVVpN1VOcnZ2a3lRR2Z1SDAtRHlXVUpJODRFazJsRmd4bURnYlNrYmZFdHpWblQ3QzRvOXhDSGROMzFfTnJLWWlyRFFZVWN3QWt2ZU1SMVpCeVdPN0dzQ2pEcndEWjdBUzFlZnlpdWljTGkzOUJ6SEg3Vw?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-05T10:20:08Z",
+      "likes": 20
     }
   ]
 }

@@ -1,9 +1,42 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-05T07:42:35.588178Z",
+  "updatedAt": "2026-12-05T13:23:55.614193Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_music_news_2009784200",
+      "title": "Лана Дель Рей выпустила рождественский сингл «Calico Christmas» и завершила два альбома - ЕвроСМИ",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: ЕвроСМИ.",
+      "emoji": "🎵",
+      "sourceName": "ЕвроСМИ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZEdfZ1FSbG1sLXdITUlKdFdtVlU3cGpzQ2FlcG5uaGdJeGpMaVVKejY1c1o4Z3J1WFQ1MFRXSTd0dE5NQ0lWczl3ZU16MWJuOWlUcTNtdTA1THh6WGJTdkdPZWlod241eGhTU1FaWDYwYVhReHozdzlPR0lyMmlxQnJhVkl2UzExQ0tqZ0ZwcDRoWnQyTUN5TUhwZVJMWF80MERCc2hYVjljcmtvcFg5OVFZMm5xa3FX?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-05T10:00:00Z",
+      "likes": 65
+    },
+    {
+      "id": "p_music_news_2976481469",
+      "title": "Томский симфонический оркестр впервые выпустил альбом на цифровых площадках - vtomske.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: vtomske.ru.",
+      "emoji": "🎵",
+      "sourceName": "vtomske.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWW95VjE2b2doZUYwcW1ZNVFuREhkcUlEUG9JZ0tweWlxU3FUMUZLaTF1M3VXLWxRQWdCTVRaYTNwNTlhQTlGRXlZOS1temRFeGwyN2NEVi1KR19BQk9ESmc0Z3R5RUMyazB5MWJZM1FETkMzQzR4LXBzd0E0YUpRaGh6MWctTzZlZE9VTVA5TnhJUFI4SEREcTNwbUd4ZGRGQW9GYU52bVEzWDY30gGsAUFVX3lxTE9Zb3lWMTZvZ2hlRjBxbVk1UW5ESGRxSURQb0lnS3B5aXFTcVQxRktpMXUzdVctbFFBZ0JNVFphM3A1OWFBOUZFeVk5LW16ZEV4bDI3Y0RWLUpHX0FCT0RKZzRndHlFQzJrMHkxYlkzUUROQzNDNHgtcHN3QTRhSlFoaHoxZy1PNmVkT1VNUDlOeElQUjhIRERxM3BtR3hkZEZBb0ZhTnZtUTNYNjc?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-05T07:00:00Z",
+      "likes": 92
+    },
+    {
+      "id": "p_music_news_1520253261",
+      "title": "От эйфории до тупика и прощания: Макс Барских выпустил 10-й альбом \"Не говори никому\" - News.Hochu.…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: News.Hochu.ua.",
+      "emoji": "🎵",
+      "sourceName": "News.Hochu.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUEFrWFVaSzBWNXlGU3EzSWpJR3pxX19XSFV5R3JidjI1Uzlrdkh2NWtFbUNTTEg5aEVIVFdNR2hPMUJWZEdubGNia1MzM3p1LUlBc2UzNXVpcm1SZ2owTjZuNDk2MW5Xa1d3UjQ2WmF6VGdMblJJa09QeWlNQkFKQW9HYWZpdl9VRXI0VGFzdWFYU2VuZlhocnRSUVNkQmQ0NHBsY2F1RDY2TVVFUDBPdWJNaEIxWDhTOE9MZ3ZEUzhDM2Q0V0t1MGpRc1owR1NUU1hucFV4OTk0aGZsUGc?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-05T06:35:00Z",
+      "likes": 10
+    },
     {
       "id": "p_music_news_4063529815",
       "title": "Rockstar Games и CircoLoco Records анонсировали музыкальный альбом Vice City Dreamin' по мотивам GT…",
@@ -25,39 +58,6 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-04T21:07:44Z",
       "likes": 58
-    },
-    {
-      "id": "p_music_news_3869337711",
-      "title": "Форрест Фрэнк выпускает альбом «The Jesus Generation» - https://hristiane.net/",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: https://hristiane.net/.",
-      "emoji": "🎵",
-      "sourceName": "https://hristiane.net/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2NSOFA5M19uWDVITjZmdG5lYnRrWWlBN1V5WjQ1Y0xDZFBKQ19oQ2FFQlR1ZU1NMi0zaEpyMHdBZ2dVYXJYY3BOVFdlTFFtT3V1dy1salhTUTNJbDY4eHQ0cS01aDhwdjM4UDlFN2VscE5uTWJOWFVpdV8tY2VMWUp5VQ?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-04T20:28:52Z",
-      "likes": 21
-    },
-    {
-      "id": "p_music_news_2795277633",
-      "title": "Мадонна рассказала, какой из ее альбомов может получить сиквел - Soyuz.Ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Soyuz.Ru.",
-      "emoji": "🎵",
-      "sourceName": "Soyuz.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdm5jRHVmcFJfX2RfZVBuV1B5emJKMWRxYTQ1bGJkdkNxZURHdTkwM0cyV0pnbnppMDJNaUxvYTRvRDYyVHU0bDNxTkJheUxKcjRjYjlpNGR2RXRxX1N4TFVyZXZGOExHdDg2czlvTjkwb3A0Y2wyel9sMzJ3TDRQY2FaU29IUUlYclNjUGZGd1E?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-04T18:21:54Z",
-      "likes": 3
-    },
-    {
-      "id": "p_music_news_3732328365",
-      "title": "К праздничному плейлисту: Лана Дель Рэй представила первую авторскую рождественскую песню - РБК-Укр…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: РБК-Україна.",
-      "emoji": "🎵",
-      "sourceName": "РБК-Україна",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaGJ3UjhvYWFkdHNwM0x2c1V5ZDlMZTJGVmlBNjRiV3dnN09fb1dNODJxdHJrcWhWTE1CTjVpNVpCWXA3REZGbHgzSVRLWXotQ3lRMmFhaTM1SDlNdWp6TGcyWmVZbW1LYlA4bUZFMkdUTTBUVmdQbkxzT3VGMzZ6ZU5IdHBIa0ZHZ1owc0taYnEyYUlxbWdvQdIBngFBVV95cUxOVUQzemc3dENMVU1OX0RoSlFzMFFPYnVYTm1vLVFDRzNkZXdTaUh1YVZ1Sk95WHk3N2g5UW55anJuNi1HTktvQ2RPMEtWQXRTdEJRUzFpNmdoM2Z0RXl2NmlOay1MOGZJSE1oVEFSNDh1amZFb2VrWjhSM05xOEtYX3E4VXBOZ2hNZ0JVakxPaTVjSFFkOF9TV0Z5eWVFQQ?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-04T15:30:59Z",
-      "likes": 31
     }
   ]
 }
