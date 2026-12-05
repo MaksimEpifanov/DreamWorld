@@ -1,6 +1,6 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-05T02:25:29.315510Z",
+  "updatedAt": "2026-12-05T07:42:35.588178Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -27,6 +27,28 @@
       "likes": 25
     },
     {
+      "id": "p_fishing_news_910842588",
+      "title": "Правительство утвердило новый план для дельты Дуная / Рыболовство, туризм и строительство будут рег…",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Informat.ro.",
+      "emoji": "🎣",
+      "sourceName": "Informat.ro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeXIxd0RvTEF0bl9vMFpaUmRkdEh5OXFVMDVDWGZkbndGOElOelROaHU3emQ1ZE1SbTRqcUNRQWFiMklmOUlrLXVnUTI1NjdOdkp4TW02aDJYanYzdVJTMUJnRkNLV2VOZ3I4Sk1tU043Nmo0Zjd3S1RldzRHMzlyTk8xdmJITnpMY0hGVDBSbVNtYUhoRURJRHROYlA3ZWJVZ2c?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-04T15:19:06Z",
+      "likes": 82
+    },
+    {
+      "id": "p_fishing_news_1484044391",
+      "title": "Суд оштрафовал военнослужащего за вылов 1113 корюшек сачками в Мурманской области - Би-порт",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Би-порт.",
+      "emoji": "🎣",
+      "sourceName": "Би-порт",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9VUDJQUW9PcklFZ2lfanNPWndiaXJvRlZzWlIwNkRRenZWTE5IUjRydnB4X0ZvLWpvbzNpWXY0RDlCZlNz?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-04T14:03:00Z",
+      "likes": 72
+    },
+    {
       "id": "p_fishing_news_1657390536",
       "title": "Зимняя рыбалка в Беларуси: какую рыбу ловить, снасти, водоемы и правила на льду - Слава працы",
       "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Слава працы.",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-04T13:07:15Z",
       "likes": 22
-    },
-    {
-      "id": "p_fishing_news_1536199024",
-      "title": "Зимняя рыбалка 2026/2027: сводка правил, запретов, штрафов - Своё Фермерство",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Своё Фермерство.",
-      "emoji": "🎣",
-      "sourceName": "Своё Фермерство",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ2N3b2toXzVPTDlUYUlzYVh5a0o5bFNVTktkNkYyQXZDd2NDRXVJRVVVazR1aS1GdGwxYjNiOXJjeDZSQk1YU2JsOWpXbVlfVW9HTy1YYndaV3hmc01qdEQ5N3FqM2dYRnhxZGVHYmgxTVlqS2thUHh2N3E4YU9Ya0pXNXczcnpXRk1PM1dlRWZLZHpwdDBaUWVheFNFeEFtdmlwYXZn?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-04T12:54:24Z",
-      "likes": 53
-    },
-    {
-      "id": "p_fishing_news_535658431",
-      "title": "5 рыбных мест России, куда зимой съезжаются рыбаки со всей страны — от Байкала до Карелии - PrimaMe…",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: PrimaMedia.ru.",
-      "emoji": "🎣",
-      "sourceName": "PrimaMedia.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90ajQ4eWthS0tiNllaTmZ2ZUFFa0ZRQm5KRUdZdTVjMXBFeEVaU3c4TTRqajMzRXBQVVZWd2MyOFZqVmk3dTBwaWtHWQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-04T12:20:00Z",
-      "likes": 73
     }
   ]
 }

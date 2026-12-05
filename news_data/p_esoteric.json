@@ -1,6 +1,6 @@
 {
   "planetId": "p_esoteric",
-  "updatedAt": "2026-12-05T02:25:29.315510Z",
+  "updatedAt": "2026-12-05T07:42:35.588178Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -27,6 +27,17 @@
       "likes": 63
     },
     {
+      "id": "p_esoteric_news_245062198",
+      "title": "Гороскоп на 5 декабря 2026 г. Овнам стоит сбавить темп, Близнецам — изменить привычный ритм - Meta.…",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Meta.ua.",
+      "emoji": "🔮",
+      "sourceName": "Meta.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTW9nQW9VcEl0X1YzZndlc0w4OFU0TngzUGY4YlZhNlhLd1FXZTVPdlJnT2lMSTBoMHlPRVd1dGs5c0RUbmhGUUJ0eUROTlhYN19lcERaZXlLY0lsVFE2LW5Pc0EzSHZDMXFPSlZOZldMdC1uWWdMZTJGcG9BRmVGVHpuSTEwRGc4N2sycGM0eUxnajFSYndPWFVEeWVWS0RMM1hEd212RFhpd1JfT3JxWGJYOG1VeGk4NjdBLUhBMGd4MkREOHRsSUZn?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-04T15:30:00Z",
+      "likes": 60
+    },
+    {
       "id": "p_esoteric_news_3840964496",
       "title": "Точный гороскоп на 4–10 декабря — знакам Зодиака действовать или сдаться. Тельцы, выберите себя - M…",
       "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Meta.ua.",
@@ -38,26 +49,15 @@
       "likes": 79
     },
     {
-      "id": "p_esoteric_news_492013814",
-      "title": "Гороскоп Таро на 5 декабря: Овны рванут навстречу приключениям, а Тельцы соберут близких - Mixnews",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Mixnews.",
+      "id": "p_esoteric_news_2167961680",
+      "title": "Астролог назвала знаки Зодиака, которые стоят на пороге судьбоносных событий - УНИАН",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: УНИАН.",
       "emoji": "🔮",
-      "sourceName": "Mixnews",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcFhpQnZRVzZBakZHTUMyMTVYN3JnR01tQ0xqcWNkeFlQeFBQT1dtWjBsV2VteTdZSlVYalBVcG1fNHBYSHNCc1FQSzJHUTZtdHNOY0V5RTU0SDJwRUpGcm1SOEhIM2hIWWN4cWxJdkROa2xzcUx1T1B6SE1udzd6aW9uMzhrdXBCSlI3T1lLYnY5WWFuU196UEZDQUJRd3QzTzYwRDlaQ3hVaE5HbUMwdzhKa0gzUXRtY0t2YzhmbmMwU05jTlpwQ2JpVQ?oc=5",
+      "sourceName": "УНИАН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0txbzM5Y1JoNExveG14ZVQ1NGMwdUtWSGMySVkyczZOZ2RaZFVzY0l5aTlkdmN0WVpOMGZLclBzNlcwOV8wZWlqR3VLNDE0WTlMNlA5ZERyQm9sWDBULUdPOW1hU1ZIUkVSM3lPbVFjd0M4akpYajVkakgzT1FNYnhURTJ1QkZlYVE4NHpGSVljeXBpdHIwXzc1WTUtLVEtemVoVVhHSWN1YmNCcVZHS1F4MDUwejjSAbwBQVVfeXFMTmlrNTRDdGNjdFlRWEhsc1JpQ1ZXSnBSVUE4RXJIVFZwTklwVlJrYms1VXZ1bVNELWFvcTVkandoanBjMlEwQVZGcXpkWUZXSjNNWVhFeFl3Ull4QmhrMERXVEhyd1l3QmFSYlFXUG5FeV91dVJVZ1R3UldaTVdWZWxQTjhrWmJGajh5N1JBNDlIRTU4UW1KV3ZnN193VERPMEFJdXVUQXNIVDhQNHB2UXBSc3dZQnBvRFNlU0o?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-04T11:03:58Z",
-      "likes": 51
-    },
-    {
-      "id": "p_esoteric_news_1409831154",
-      "title": "Расширение горизонтов, новые знакомства. Что будет у Стрельцов в декабре — гороскоп - 72.ру",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: 72.ру.",
-      "emoji": "🔮",
-      "sourceName": "72.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fVjFNZGNfeDU2T0Y0NTJiMUJhaHNRVjljbE9mLUVkVWdZbjJOUFl2SVN3SlJ3aHRzZWgzdF9yNmJaa0dpWHVudjZUdlg5eDJEb211MVJVX2FlTmNtYWpDZGJRMA?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-04T08:22:00Z",
-      "likes": 10
+      "publishedAt": "2026-12-04T12:10:00Z",
+      "likes": 29
     }
   ]
 }

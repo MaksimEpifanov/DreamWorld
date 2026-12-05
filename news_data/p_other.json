@@ -1,9 +1,20 @@
 {
   "planetId": "p_other",
-  "updatedAt": "2026-12-05T02:25:29.315510Z",
+  "updatedAt": "2026-12-05T07:42:35.588178Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_other_news_2251701679",
+      "title": "Белоруска коллекционирует билеты из поездок по стране: сколько их сейчас? - NewGrodno.By",
+      "summary": "Необычные увлечения и темы вне списка. Источник: NewGrodno.By.",
+      "emoji": "✨",
+      "sourceName": "NewGrodno.By",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6MGxLd3dVTE5CT2FBUkE2ZEp2RExCSGVVZDlHM3pUeEctaTV3aWJveVVra3Zlc2hjYlVUYm9vMXg0ck5ybjBubXlkaEZmTmZGQnF5ZExEby16RDVad210NENnVHVHOTl6cl9HYVBKRHIyZHo0Q1RGNTdERWZSMzDSAYQBQVVfeXFMTWdhOHpUTUNXdGhMQTdJTmZJVmhRbXFSYXlWZVhpUC1pR01UYlZBWmk0WEZNaWpuRzZLeDc2TEdzeVN5UTVLTGQtWDB6YWs1dlROQ19zU2I5eml6YVpRWmxOU3k1aVBNdFZZZDNNaGkzMVJUWFp4R2pLazM1Zkd1UE96ZjB4?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-05T05:11:20Z",
+      "likes": 66
+    },
     {
       "id": "p_other_news_255184919",
       "title": "Флик высказался насчёт увлечения футболистов игрой GTA - prospect.com.ru",
@@ -47,17 +58,6 @@
       "tag": "Игры",
       "publishedAt": "2025-07-18T23:49:00Z",
       "likes": 11
-    },
-    {
-      "id": "p_other_news_2598521672",
-      "title": "Марафон «Комсомолки» о самых необычных хобби россиян стартует в «Одноклассниках»",
-      "summary": "Необычные увлечения и темы вне списка. Источник: Komsomolskaya Pravda.",
-      "emoji": "✨",
-      "sourceName": "Komsomolskaya Pravda",
-      "sourceUrl": "https://www.kp.ru/daily/27665/5016372/",
-      "tag": "Игры",
-      "publishedAt": "2024-11-25T21:55:00Z",
-      "likes": 49
     }
   ]
 }

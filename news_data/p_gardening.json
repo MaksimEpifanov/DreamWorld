@@ -1,9 +1,31 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-05T02:25:29.315510Z",
+  "updatedAt": "2026-12-05T07:42:35.588178Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_1836476991",
+      "title": "Не цветок, а троянский конь: почему бархатцы на грядках – это медвежья услуга для урожая - Городовой",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Городовой.",
+      "emoji": "🌱",
+      "sourceName": "Городовой",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPamhEb21nMnJyRkM3b0FIa2RHaTBfM1pzNW9fMWpLNXhIV2o2a3ZydXZDTWJNTTBEQjIzRXk3RnVaMEQ2dG1SNS1zTFhxZFQwS2VBZzV5SVN2WjhBUTNUM1JYSG1UZF9RUDBvX0c3QVg3OV96Wm1OQURUSmNyd05ybWFITldhczRKalZNa2dYNmtVS0ZzYjVPenQwbDJVaFI4WHVDZGlUTTQyMWpKRThJTjhfcmdqbnBMWk1VVFdvQ1hjU1phRGVmRGVEdW0zdE9EMXhCblVxdWphMFE?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T06:01:56Z",
+      "likes": 60
+    },
+    {
+      "id": "p_gardening_news_1534516282",
+      "title": "Перцы растут стеной и гнутся от урожая — 5 урожайных сортов, от которых ветки приходится спасать по…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Про Город Киров.",
+      "emoji": "🌱",
+      "sourceName": "Про Город Киров",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5RdndLMWlzX2hyTGdtazc3aE1fbjNMT2FXUDIyRkU1UDBmQXNjeVA4VDFhLTRsU1dPMlN3N2ppMFZjdHlET3ZFZg?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T00:38:27Z",
+      "likes": 74
+    },
     {
       "id": "p_gardening_news_2840627311",
       "title": "Дачники присматриваются к томату «Вспышка»: секрет сорта оказался не только в раннем урожае - Стерл…",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-04T18:34:01Z",
       "likes": 43
-    },
-    {
-      "id": "p_gardening_news_2369266444",
-      "title": "Желтая малина: 5 причин, почему ее нужно посадить вместо красной - Своё Фермерство",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Своё Фермерство.",
-      "emoji": "🌱",
-      "sourceName": "Своё Фермерство",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeW9DM0I2eFZCeUhGRm8zQUJDWkdTWnJndDBFcXh1Q0J3SEhobzg5ajhyWnFqUUhRcHpETU9UOTNzejU3ZE5MR2o4Y1ROdF9hMjNFQUhlT2FiaUw4XzhPQlgxcXduYXhpNUxJUEFVS0xNUUlFSFoydl91bnFVNE1KZnBvM2N3M1ptVnJWbDFVYllsNGVTaW1JUHhHYlNicy1CME0wWi1RN2gwWkpNZlhLV1o0bw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-04T16:50:27Z",
-      "likes": 28
-    },
-    {
-      "id": "p_gardening_news_3402297644",
-      "title": "Как укрыть чеснок на зиму: назвали ошибку, которая уничтожает урожай - Politeka",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Politeka.",
-      "emoji": "🌱",
-      "sourceName": "Politeka",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa2RrRGlOUHFCbW1HekNEZmZHVWRCU1pOTGN0eUZvdkdaQkxLV0EwRXFmRjRjZWRVUk9DSTFFcmJwbFRGNlUxNDMxWkVuQUNEajVQbzlvUmh2TlpEaGR3NDdMUVdWNDZyU0Zhd0ZjQjdOYXdyQ2w2R3lKZ0NzN3RyQkdFaW01VWdsQ0JIYnBPYS0zanFJZVBaSE1TZUFOVE5EWXY4SNIBqgFBVV95cUxOMjhIVTd3c3dKa2lDNTl3TXBHQ2xVMW85eXBNb3dnMkNIeVZQRGtOUEVlZEpKamlrb3dhX3BPNV9qWGowbnVnNWVEMUhZVUZ6OUEycWdWV2gyWUI3WVRsT1poX3QyYWpNZVBPRHpIeWY1eHN0NTFwOFhkSXd4VGZBWDNQNkxYd1VoTlpIU2VTSG02M2ZNNkpQSWdLWS1mYlVmdlNxeWhhY3ZUQQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-04T12:10:00Z",
-      "likes": 44
     }
   ]
 }

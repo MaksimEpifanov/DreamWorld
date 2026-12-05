@@ -1,9 +1,42 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-05T02:25:29.315510Z",
+  "updatedAt": "2026-12-05T07:42:35.588178Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_1716083519",
+      "title": "Что приготовить на Новый год 2027: какие блюда привлекут удачу и достаток - УНИАН",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: УНИАН.",
+      "emoji": "🍜",
+      "sourceName": "УНИАН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLU5hcUx1bGdFVmlGMFNOa2ZGWVBNbGQtVUR6ZWxJQVJWbld3TXBUMDZiQ2cxaFpZR0hoTjdJRHhiVTVfNW5HRmFDYkM4RlRCNjF0ZkdMRHJRZ2doeFdaZHRPX09HSVFiMHpRWVpTaTROSGxneUQ2ZExzTDFkX3BMb0tvVlpoblFXOUM3cnpPMzFzTUpKSFU2T0d5TkZDZ2hVVTFKVkVxeGJySU9KRFFGeF93LWx3Q2VPZEI5Q1lxSF9tQXpya1hwUk54NVhaUi1BOVFlbNIB2gFBVV95cUxPMElfR05LeWRaM1NFcnBVamcxaFdDS2hfUzlGcjVqcW1hOEJVMWdSeGNPdDN5TmRScEs1eUFRZl9Dd1YzNEd6Y2g5TW8zN0x5NExBQmZyc01ta05LQ3ZLamEyWU4wUDRwbWtsZVg3bk83NkZzalZLWm0zV0lLNUJBUmFfUmczWU43dFVRZy13SVBkME5UenAydDkybU5TVFh6UFBzaG5QV0lRYnNhV1ZndTgtbGJDekllQVhDOEt2c1g3Z1IyQm0xMGppUElwdEppNkdVNlVnaHRZQQ?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-05T06:30:00Z",
+      "likes": 43
+    },
+    {
+      "id": "p_food_news_2223050820",
+      "title": "«Отвратительно вкусно». Чем новосибирцы чем удивят гостей на новогоднем столе — от строганины до са…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: нгс.новости.",
+      "emoji": "🍜",
+      "sourceName": "нгс.новости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SUkd1QndnLXlTdUpZQUpsMDFtdEZvcTFqX2poeC16cFhYUWZyalZLVFk3RWRaNUlxRDY3OEVKdmxkTVdvUGtnS2Y2ZzNyR0EtS3g0TXFneFM?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-05T05:05:00Z",
+      "likes": 72
+    },
+    {
+      "id": "p_food_news_2819418075",
+      "title": "В Кургане проходит гастрокультурный фестиваль «Поваренная книга декабристов» - Газета Курган и кург…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Газета Курган и курганцы.",
+      "emoji": "🍜",
+      "sourceName": "Газета Курган и курганцы",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTjhpb3NYR0paeGRpeHhEYjd6NHlucVNuM0FfVGZZeTN6WDhzUEE1Z3VyVDg2UjFZR2RFZ1JIWUVjTV9UaEVWRmFUMHZqdE4wY2JMeHVlVS1nSGtjT3hzZDdpZmZUZDUyaEk0SUg3N1poRmYyM0cwSzR3UjFOOFZfM2ZicVNtV1ZieURzcTkxdmI0MzJtblpHWG1RNGhvS2JlQmc?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-05T03:43:29Z",
+      "likes": 73
+    },
     {
       "id": "p_food_news_3579443274",
       "title": "Не только оливье: три простых салата к Новому году для жителей Приморья - vostokmedia.com",
@@ -16,48 +49,15 @@
       "likes": 78
     },
     {
-      "id": "p_food_news_773285414",
-      "title": "Лучшие рестораны Владивостока: топ заведений, кухня, цены и адреса - RUSSPASS Журнал",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: RUSSPASS Журнал.",
+      "id": "p_food_news_4225179387",
+      "title": "От огненного козленка до оливье: что рестораны приготовят к Новому году навынос (ОБЗОР) - Новости Х…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Новости Хабаровска.",
       "emoji": "🍜",
-      "sourceName": "RUSSPASS Журнал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUFptcG13ZXlKaVAtVy1VX2h2WHRuOXNFQVk4RmFaVVJibkN1NllKQ3c5QXU2X3RLbXhKTzMxSFV4QWJSeExNM04tM3M3MHdhX3hpSjJyaDVELVFKRXJMems3aWR6YWtsazJIUFllY0otbUlvbk9HRDhlMy1YZl9ucA?oc=5",
+      "sourceName": "Новости Хабаровска",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81ejVlaDdfR3dlQUFjeFJDbHdJSWxlMmo2cFR5N2J5b2tmU2d4MFBVdjVSSWIwSXdYR3czWExaQUxZOU5NQjlnN3FybXQ2VTVTMzNVZ1dtQ3JVVzBP?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-04T14:37:03Z",
+      "publishedAt": "2026-12-05T01:30:29Z",
       "likes": 50
-    },
-    {
-      "id": "p_food_news_962365421",
-      "title": "Названы самые хлопотные блюда новогоднего стола - KudaGo - продвижение событий и мест в Интернете",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: KudaGo - продвижение событий и мест в Интернете.",
-      "emoji": "🍜",
-      "sourceName": "KudaGo - продвижение событий и мест в Интернете",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdHR6Q2dfRHd3UExkV3hJRVBQVlQ5TWNMVzBsZExFcVFScmpvM3YxVG5rMklackJsYkRWSXEwWDBjQ25Rcjc0VVc3UUFaM05fa3JEbTBzR3RWMzdBSTNNeGVVNDVaMk5tZHVsWjJRUFpDazlzS3lMNklGLVNSY1RrRXVQam5kWFk?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-04T14:11:15Z",
-      "likes": 83
-    },
-    {
-      "id": "p_food_news_1500663221",
-      "title": "«Праздник без лишнего»: «ПП-переделка» превращает любимые блюда в полезные новогодние хиты - tvmag.…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: tvmag.ru.",
-      "emoji": "🍜",
-      "sourceName": "tvmag.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWGNNckhXWGJ3cDgyNWNIcF9QMGxHTVFXUFJTczQ1TkpQZEdEWE5vaDVBdm1iTkg0MjJvVVNqWTctY1FYRFVZZG16Wk9XckFZeHVrRzZJOTU2ajhmMkpYcnlkNHpDcDhXd2s5Rnd0Wmk0M1N5NGxtLW9mOUFCdnNFWWJSUTZuZHB0cFRFOEVWbGZfM0hCU25tT2hLcFpRQUJRZ2FldkZFZFNjNnU3ZU9TeE51Y1Q?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-04T13:52:22Z",
-      "likes": 33
-    },
-    {
-      "id": "p_food_news_945704445",
-      "title": "Меню новогоднего стола в 2027 году: что приготовить на год Красной Огненной Козы? - Lenta News",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Lenta News.",
-      "emoji": "🍜",
-      "sourceName": "Lenta News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTWJVamcxU2c2dWRFRmRjWVdMSk9wOUd6ZmRrVG14T1U1MWVSSHdFREg1WW1VZ3hxeHJNUkMxM2VWZWh2blJJaFRoY0hPcjFVdkFkR3FUaGNTWUNfZVpVRmRtUmNCTTZQV2xXOUVMZXZ6dTdxT3hPUktzLXoydEFORtIBhgFBVV95cUxPc0dBbTYySFdCMU1DRW10TFNiNUl3dFJZTTV4UE5ibUVUekNGR0dMakRVX1JzTzJoaWw0aHlBOExMYXUyaFVLdU9XTnY4a0h6X0JCQWYtM0NlTnVzNnRwZHRoOERqVnBXenhmME9jN2xJUTY1ejA0MVJMVXMxZlloR2EwanV1Zw?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-04T13:17:23Z",
-      "likes": 67
     }
   ]
 }

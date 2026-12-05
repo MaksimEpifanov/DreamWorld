@@ -1,9 +1,31 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-05T02:25:29.315510Z",
+  "updatedAt": "2026-12-05T07:42:35.588178Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cinema_news_759192945",
+      "title": "Новый «Гарри Поттер», Доктор Дум и третья «Дюна»: самые горячие кинособытия декабря 2026, которые о…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: 7Дней.ру.",
+      "emoji": "🎬",
+      "sourceName": "7Дней.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQN0lIWGZmYWVOeW1rd3p3LUpvbmhkb1FZdkU5aHZXbHlIUzA1cC14UnNwMjQwNTlVRXhnMWkxN2R6WnZSdjJMUk5ob1V6VXAzRjJaZTc5bC1XNzBBMWhyRlpheDRiUHRhck0wZWJvMXpJZFZIN1dKamc5d2lFNHp6VUJST053OS1jU21wUVRWZGozMWcyVkZSWGF6NjNtU2FkZTg3eDR4Z3hscmhMbGtKcTc1cVNQSXY1MXV1R2YzczhPN05BMmtITVFZaXpjd2Na?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-05T07:10:27Z",
+      "likes": 87
+    },
+    {
+      "id": "p_cinema_news_3721610369",
+      "title": "«ТВ Центр» запускает показ нового детективного сериала «Была такая история» - tvmag.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: tvmag.ru.",
+      "emoji": "🎬",
+      "sourceName": "tvmag.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUzVCTHlhRk8tQkc3MVNDdnNzdW1ib0FXRTBqWVlzZnZJX2ZYV0NnLW15S3Z5RmFfTnNTRnhnaDZtTWgyVUxzSTlVS3JHZmI1UUZWZk42MFBFZDNNNmx3RnFZU0QwaFZFWDVUVXZlQjRFZW1tQ0VkYjk1NEUxNUJRNDNzaHBUQXZGSWkxaERGM3NoaHVXckRZQnFfaF8wdTQ?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-05T05:14:59Z",
+      "likes": 17
+    },
     {
       "id": "p_cinema_news_2996922849",
       "title": "108 килограммов: Лев Зулькарнаев изменился до неузнаваемости ради роли в сериале «Мошенник» - Vokru…",
@@ -36,28 +58,6 @@
       "tag": "Кино",
       "publishedAt": "2026-12-04T21:22:14Z",
       "likes": 75
-    },
-    {
-      "id": "p_cinema_news_2157415546",
-      "title": "Стало известно расписание выхода сериала «Гарри Поттер и философский камень» - СБ. Беларусь сегодня",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: СБ. Беларусь сегодня.",
-      "emoji": "🎬",
-      "sourceName": "СБ. Беларусь сегодня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbE8wenZkRTFjOUFpZHJBUlBXTU1uekpiZlI1LWJmeVJuZ25aN001TEFsc1dNZ0pncTMzVDQ2V3NqbE9PSGQ0Nzk5bk8wRjFCampVTGJDbERkSHJrZ0lhX2pGZ04tYW5XWjZQbkFmRTlWcVhOOVFaUTJ5Q2VRaWdXcVl0REZuYWtZY0NrdnJVN3lSWkZmcWZFUFFKR2RCX2lqaGVLVzNGb2NjcHZ3bzFXUVlR0gGyAUFVX3lxTE1sTzB6dmRFMWM5QWlkckFSUFdNTW56SmJmUjUtYmZ5Um5nblo3TTVMQWxzV01nSmdxMzNUNDZXc2psT09IZDQ3OTluTzBGMUJqalVMYkNsRGRIcmtnSWFfakZnTi1hbldaNlBuQWZFOVZxWE45UVpRMnlDZVFpZ1dxWXRERm5ha1ljQ2t2clU3eVJaRmZxZkVQUUpHZEJfaWpoZUtXM0ZvY2NwdndvMVdRWVE?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-04T20:50:00Z",
-      "likes": 27
-    },
-    {
-      "id": "p_cinema_news_3665726270",
-      "title": "Новогодние каникулы 2026: какие фильмы посмотреть всей семьёй в кинотеатре? - Sortir à Paris",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Sortir à Paris.",
-      "emoji": "🎬",
-      "sourceName": "Sortir à Paris",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPd01oNDVWTDdoTDB0bEt3OW9jcDNJY3ZjYXZ2QkFNNW0wMkIwYW1oTk9oMHFTRHZmX0JqWmJnWmNpZFRUUW5hczRZUWlaczZYSWNLT2huZ3BESFZTSWI0RVFUcnM3d0o4NFlwaEpacHZBbV9BOXFoRExfaDF6WXhtTFA5a1hlX09jdXoyUVpMM1NxS3k1akJESlZ2YmUzYXRRVmxhbkd6UTdKUVVyT09nZkRpUnRORUxxY3pRWHJNYWF6Q2twZ1FCUXI3Z3NRWmQ5eEVRaDhPRFNzNU1oMkdZZTZwcWt0VVlVTHNTQUU3TjBQT05OSzhaMV9KNjEtbU1i?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-04T20:36:28Z",
-      "likes": 39
     }
   ]
 }

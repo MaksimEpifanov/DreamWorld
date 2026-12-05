@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-05T02:25:29.315510Z",
+  "updatedAt": "2026-12-05T07:42:35.588178Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_605275178",
-      "title": "Количество транзисторов в процессорах Huawei вырастет на 32% - prospect.com.ru",
+      "id": "p_tech_news_3296306352",
+      "title": "Ни один ребенок не должен остаться в стороне от цифровой трансформации. - Vietnam.vn",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
+      "emoji": "💻",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSFN2SVJwVVlvVElYcWZJWFlTc2psWm9mSUFCSHRneFl5eEdCdUFCYWpNVS1va1F2TFZfY1hoSUkwRFFsWkVSaDBfTjA0RnZvZ2ZRdF9xQUpDMUp4S3k4bHl0UU9XWUlkVzBTcWZUR21jVHNPVVhNenRzRGt0QjM2eThNWEl4dm93T2VUYw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-05T07:01:44Z",
+      "likes": 36
+    },
+    {
+      "id": "p_tech_news_661429205",
+      "title": "ИИ с до 100 млрд параметров: Qualcomm скоро представит ИИ-чип для смартфонов - prospect.com.ru",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
       "emoji": "💻",
       "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORzFCbnl3OTE0aWxrbVZDVDVEc3FlbFFfNXQ5U1dCVTJ0ejRJQVlGamg4YTBnY1FXeDItMndic3V4alQtdWg2V3hsVkkzaHRoUmMzNERuNFBucmJrLS1nOWlxNFJkVzZlQ0xyVGh2OEZyYnQxTlVRSUxJTUVBblhjY1FCX1hPY2FTM3EyUmVvMUJsREVlYTZOdVp1OVN6VWVubXBrMTR3?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ1lRQ21LVncwWEhwQWhZQXF3RmRlMmZBd0UyQS1ob0FSQWZEcGtJSzI0NE9pWFc3UmtMSWVCcEtlZlRudTZ2TjBFbU9mcXVoV254bEVORlBKSkpveUNtLTNsNVgzOEN0TEw2UnkxWE9OMTdudzhyZnhlUUpCNXNOVjllbk11Q29NM0dUR19DUjlKdmNuVjdmaGFFaG1wMXVtY2p1Sk96akpWYkdMY053SmkxUlJ0NExiRUE?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T00:44:23Z",
-      "likes": 48
+      "publishedAt": "2026-12-05T07:01:25Z",
+      "likes": 90
     },
     {
-      "id": "p_tech_news_1778799218",
-      "title": "6000 циклов зарядки и срок службы 15 лет: EcoFlow представила новые накопители энергии за $230 и $3…",
+      "id": "p_tech_news_656877741",
+      "title": "ИИ-телевизоры и новые бренды: Samsung анонсировала презентацию The First Look 2027 - prospect.com.ru",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
       "emoji": "💻",
       "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbk5mdEpGYkk1QzhpNDdXWm04QVFZdHJnRFU5alQtUUY1dHJXRGUyMEtZUnoxUlpnMi1nR0xIZ0J3WnY2WnUzNnNMb0pFckhUOXBNVGFxYVJTbW9odjY3TTR3NEVrTGRYNVVOZnJ5eEVjN2FrdlpEaXdWQkduVXFhYVBhZzVUUWhuMDVyY1dHRXl4cWtkSUtqODNodHZSVWVOX01uRnl3akZLWlo5WVJGdksycUcwclhHZkNVVWtPMDd3V2h1M2tNVVFnN0hwRC1RRDdIck4waHNZUQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUFkydnVfRVBZclI4M0lCOERrS09Hbk0zSEx6NEs1ckNZTUY0XzdrNFVyaDFHcFdiczNyTzZoR3ZIRFpUZmxQU2t4RDBaUG9uaXpjVUlFVW1VNElBU3ViMGtWX0xtS2YzVFlJdTNJX2RhUUlZT1RBSXRRdWp5Wjdodm1iaFowa3BwaTJnVVNzZFREOXExMWZHcFpPbmxNUHFwVUlRV1JYRi1kbUtwamN5eWZBamc1Y0dzYTdzbXU0NXVfQQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-04T22:04:16Z",
-      "likes": 86
+      "publishedAt": "2026-12-05T05:10:38Z",
+      "likes": 5
     },
     {
-      "id": "p_tech_news_2117014750",
-      "title": "Qualcomm продемонстрирует отдельный ИИ-копроцессор для смартфонов и планшетов в марте - Свободный в…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Свободный взгляд.",
+      "id": "p_tech_news_1014669750",
+      "title": "ИИ поставил под угрозу интернет-шифрование, Китай против любви к роботам, в РФ создают базу смартфо…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: БИЗНЕС Online — Новости Казани.",
       "emoji": "💻",
-      "sourceName": "Свободный взгляд",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeHBDcDZ3V0xCcTFrUDBLVzgyNzBKdmNoT05FSUwxdTU5amtTRG12VHlKX21rSWhXUXVHMXNlOElVUm5tampFUWY1UzROR01ibVRwRW5oeHhtWDJiRDZHTDBZZWFPSlZyYmE0ZlY1UV8yZVlaVUFaZ0FWU1lHWk9JN05Hb09GNkZWRnY5TVdWdWc5RThFT2NIN2dOWE5ZM002M3BKSk5yemQwelBHek9qanlfcVdCUUt1cTczMzVJNlNXczN4?oc=5",
+      "sourceName": "БИЗНЕС Online — Новости Казани",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GTXk3ejVibHN2MnpSTlRoMGJLNVJYRWE5Wjl6dlByWERuMkhVQ0RxZ29OTVJTN08zbVBRZ21hY0lNUldtSTA4TVA1MFp3cTVIOVVV0gFTQVVfeXFMTUZNeTd6NWJsc3YyelJOVGgwYks1UlhFYTlaOXp2UHJYRG4ySFVDRHFnb05NUlM3TzNtUFFnbWFjSU1SV21JMDhNUDUwWndxNUg5VVU?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-04T21:12:44Z",
-      "likes": 42
+      "publishedAt": "2026-12-05T04:20:00Z",
+      "likes": 47
     },
     {
-      "id": "p_tech_news_2819048316",
-      "title": "Компания Qualcomm в марте следующего года представит специальный чип ориентированный на задачи ИИ д…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
+      "id": "p_tech_news_3736556287",
+      "title": "Собирается ли компания Meta выпустить смартфон со встроенным искусственным интеллектом? - Vietnam.vn",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
       "emoji": "💻",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQY3RucUp6VktqU3NUWVM5UVAzMXpadlY3TTlzUVF5MlBHWEFVMzM3NDBuNi04eEhCTkMtNE1PYzdSUmNRRFRtdVpoOTgySWdhTnQxYkliLXlFX1hYZGsycWZtNy1VVGprTUJkQl9Sd3N1MEs4clRPYl9DZ0VpVFFqYmo1UXVzQ1htVThZcHlCdXVZOWl1SXIzX25CSDZHLWEyUS0yZDdXRmZqamN6RnAyZkxWckZVT1lrTjdFS0pCd0JjMEtTVE9FZmoxb0lNcjhFekRFdmUzaHBTYV9wenl4TEZEak9XUUc4cG9IUkszMkhUUlpFaXMtY1RaeTZKRFVfeXfSAYICQVVfeXFMUGN0bnFKelZLalNzVFlTOVFQMzF6WnZWN005c1FReTJQR1hBVTMzNzQwbjYtOHhIQk5DLTRNT2M3UlJjUURUbXVaaDk4MklnYU50MWJJYi15RV9YWGRrMnFmbTctVVRqa01CZEJfUndzdTBLOHJUT2JfQ2dFaVRRamJqNVF1c0NYbVU4WXB5QnV1WTlpdUlyM19uQkg2Ry1hMlEtMmQ3V0ZmampjekZwMmZMVnJGVU9Za043RUtKQndCYzBLU1RPRWZqMW9JTXI4RXpERXZlM2hwU2FfcHp5eExGRGpPV1FHOHBvSFJLMzJIVFJaRWlzLWNUWnk2SkRVX3l3?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZmVvaWJsQUR3QVFxWk1wOElSSmJyZTBxcXdRY3pvWFU0MEVkdXczZzQ4NnNmdWJOZ3hlblNmYVhjdFdHeHpqbDBlN0VSaTdSQ3JsZFNiRkZ5eS1KTFh3cUpIRHN5amtQNmZhR1cxaHBuUWx4MTRyOEF1Yk5SNEdVMmhB?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-04T18:40:10Z",
-      "likes": 74
-    },
-    {
-      "id": "p_tech_news_777953775",
-      "title": "ИИ-сопроцессор Qualcomm: память на кристалле - DGL.RU",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: DGL.RU.",
-      "emoji": "💻",
-      "sourceName": "DGL.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1aV2QtNExURmhYeE94Mzc1ZllzaTloV0pJUnB1MGJHMWtXaGZCMl9QbTJnWUlQT1RhRjY5OTByX3VDZ0tMa2lWVUVFdElrNVhvQkNFU2Y2YWJDT0p0NUhRTEc5X05BUUp3T2Z6V1pyV2I1WTJkZUs0ZFFR?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-04T18:36:34Z",
-      "likes": 55
+      "publishedAt": "2026-12-05T02:44:57Z",
+      "likes": 9
     }
   ]
 }

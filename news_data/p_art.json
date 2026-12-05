@@ -1,63 +1,63 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-05T02:25:29.315510Z",
+  "updatedAt": "2026-12-05T07:42:35.588178Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_art_news_2044350994",
-      "title": "Выставка «Памяти художника» - Welcome.mosreg",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Welcome.mosreg.",
+      "id": "p_art_news_1759125431",
+      "title": "Идем в Русский музей 5 и 6 декабря! - Санкт-Петербургские ведомости",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Санкт-Петербургские ведомости.",
       "emoji": "🎨",
-      "sourceName": "Welcome.mosreg",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzWk5XNThLTnctekVOdVEwTnM0OE9FMURPWUdtSTZMdFpHaGFCM1U2TjQ5Szh2WXJEZkt6THdPRWRRTXl5VlFaYjRDdjZ0THZQTmV1WjNadUFRZmtJam5uM1lLZGliMmpJdThHVEZYV04?oc=5",
+      "sourceName": "Санкт-Петербургские ведомости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xa2sxSG8xNDBQRGpfQUlzS1h4TFNhbXpRU2pPWXZ2d05hcEZZMTkzUVhERkk0bkxyN0J2TTFrV1g0S3BxVTB4MWRZWUZLVVMwYXkwNFpCcmlXSG5Mb2xtLUZWWDZhcjhvenVLV2JJenhVblNzckJnNjhTdU85UQ?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-04T22:02:49Z",
-      "likes": 69
-    },
-    {
-      "id": "p_art_news_1908072210",
-      "title": "В Риме представили картину из одесского музея, авторство которой связывают с Караваджо - NikVesti",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: NikVesti.",
-      "emoji": "🎨",
-      "sourceName": "NikVesti",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTFdGeVVuaFQtTlR1cVZBV0hnS1ZzZlk0d29qVFRfN0RQckRST2xFeldpQkFUdnBLaDBESlNycU9oVk94cDBNR3YwbGk4MVlPcmZ3UTRSVTZRclVSQXVUeExXYWZuTEZEWU10YmozSHRBZnlTVmktYjRVQVkwdzh1anVxSUNnUlJGSFhyNFZhQU9ZS3JBT3Fpc2dIYklId3NBUS1IckRGaXpmMmhyV0840gGvAUFVX3lxTE9MV0Z5VW5oVC1OVHVxVkFXSGdLVnNmWTR3b2pUVF83RFByRFJPbEV6V2lCQVR2cEtoMERKU3JxT2hWT3hwME1HdjBsaTgxWU9yZndRNFJVNlFyVVJBdVR4TFdhZm5MRkRZTXRiajNIdEFmeVNWaS1iNFVBWTB3OHVqdXFJQ2dSUkZIWHI0VmFBT1lLckFPcWlzZ0hiSUh3c0FRLUhyREZpemYyaHJXTzg?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-04T21:19:00Z",
-      "likes": 3
-    },
-    {
-      "id": "p_art_news_1138829522",
-      "title": "Галерее искусств Леонида Щемелёва будет передан «Портрет Маргариты» | Новости культуры - ОНТ",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: ОНТ.",
-      "emoji": "🎨",
-      "sourceName": "ОНТ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRGU1ODFQREo4U3VkTnJJVUdXZl93eW5xTG5qYi1JTEh2S3dGNFRQLWJTaTJHU2o2ejZLV05uMjlMRllySjl2d2JPeUlwdGZ3bDFfUzB0RWQyYlZUa1JjYXNWTnJqWU1qaVN0Z05zMTBUeTI3WUk1WVEweDFnMzdXSDNhQUdXenpESkU2WGd2UVhmZ3UxU1Joc2RhMGhlYTZPdDJzYVItZTBtZ3kxTkhJYUMtUzc?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-04T21:01:40Z",
-      "likes": 61
-    },
-    {
-      "id": "p_art_news_2353896686",
-      "title": "В Махачкале откроется выставка художницы Гаянэ Хачатурян · EIA - eia.media",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: eia.media.",
-      "emoji": "🎨",
-      "sourceName": "eia.media",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbW5xYl8xS3R4ZmlUNmNoYmQ2cGd4OHVudHM4aV9WREZfcnBHYmgxdW4yNjJoY3VUUTUwM2ZhZzkta0xJVEhaXzdSMl96LUFJY24xYlJPdm51YVJDcGFOSG5oQXJjZTY2RW5GUTU5a25FbmR0WW0tZjVMR041YUNpTlhvWl9MRnFtWHJGNUc0Zjg5TnUzVDQ1ZXdjR1NFMlZ0?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-04T19:58:56Z",
+      "publishedAt": "2026-12-05T07:37:10Z",
       "likes": 7
     },
     {
-      "id": "p_art_news_637174640",
-      "title": "«Рождество Коляды» и «Давай уже после Нового года?!»: в Художественной галерее «Ростов» откроются д…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: kg-rostov.ru.",
+      "id": "p_art_news_2412205075",
+      "title": "Выставку картин тамбовского художника открыли в Пичаевском краеведческом музее - Пичаевский вестник",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Пичаевский вестник.",
       "emoji": "🎨",
-      "sourceName": "kg-rostov.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVjlITVVHZUFhR0Fack9xXzhrVEJfZ05SenpwajJ4WGxXZnJ6akNxWEZGbEp1emVtSjNJOGpFZEtlelk5VC1zMTB2Zm5GWlY0UzRfMmNOQlZfRU1pLTlYQjBYMUNyQm0taS00cGpnZGtaYWtnc1RjRTBkbkpGV0owZ0t0WkdIN0tGbko0QjJvUGluMUdkVUJkcy1PN1VIanZiWmhUUUxQU1Ewb3NPOUN0S1hIVmdUZmRmM3pQT1NpelRUcFg5bkY3M3FuVQ?oc=5",
+      "sourceName": "Пичаевский вестник",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVTZ4czRIb3lsYWFSVk5NNzZWbVF1TE02d2owVm11YWtyM1hKSU9zTkI1VnllSF8talBFazc2eFJfa3pHY1Q5MktCYW5MaGczeTJNcmxVUHVDM0gtVk9ONHZLRDlTSkxER3lsOGxtU0xpa1VaSlVhejdmSDFIYmZKVDQ5YnBUWXFoM1NqOEt1eXdfaE1zSkRxbmV5UThNUE9WdHlZUW1BV1lIMUVPTXFEM0NkdmFtLUJnMTBGbFhFazEtanRCb0hkMzhnemZFQUhHbUdCeg?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-04T19:51:23Z",
-      "likes": 19
+      "publishedAt": "2026-12-05T05:43:00Z",
+      "likes": 77
+    },
+    {
+      "id": "p_art_news_3944402805",
+      "title": "В Риме торжественно открыли выставку картины Караваджо из Одесского музея - Ukr.net",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Ukr.net.",
+      "emoji": "🎨",
+      "sourceName": "Ukr.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Rd2p2UDdzU1JxMG9reGZkaHBfZDB3Rmk0LW0wVS1SWHJDZHVIWHc3VFRockVRcmQ5NmtBcHltVzNHcWVBZHJBRGhJSEJmSUMya1FmQTVaY3pDemM5SGNmbzZJeDE2Z0pyMUE?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-05T05:41:58Z",
+      "likes": 83
+    },
+    {
+      "id": "p_art_news_1902585003",
+      "title": "В музеях США хранятся не менее 74 работ Казимира Малевича – ОСН - Общественная служба новостей",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Общественная служба новостей.",
+      "emoji": "🎨",
+      "sourceName": "Общественная служба новостей",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXBaVEFNVm5sTTlsX3k1dkY0ZmtJNk1CRjg3ZTJBT2RzVW5UaHBVSGpHNGZ3b1Z5M1pMVzNBWFdQdWxsMTVnaDNOd2NWMmVmdWd5R0Y3RkFWb2U5LXB1OXpPcTdBaXlUT3lyUVFhdHB6aFFoRjRfdUp2RWltZlRoWEZCbzdvaWNVaV9BUWp5MDRmTlE0VWpjUFFzV1lDQlVy?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-05T05:17:57Z",
+      "likes": 88
+    },
+    {
+      "id": "p_art_news_1730052273",
+      "title": "Папа-философ, мама-хитрюга и упитанный художник: семья тюленей в объективе ИА PrimaMedia - prospect…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: prospect.com.ru.",
+      "emoji": "🎨",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQWVfby1hWmZXY0lpd293SHVyaDhOQ0VicmRkQVpaQ3lqTFpfYjdnTnNpNEVOZkdpSUJOTndUbndrMlgyTnBRSEc0Q2NYOExLZ24xTU82T0hsNFhWNmFOcXJTN0szRHF5WlJlb3M0R0hkU1J2b1hJSVpldVlHRTYyMHNWeVlVeGRWR0dTQUlJWmhsa1JwVHE1Zm12UUZ4eE1OVmV1dDdpaWg5WmFOT0RDYTFUUWJ1RUhtdm5ZV3J0ZDJDUm4xVGc?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-05T05:01:15Z",
+      "likes": 36
     }
   ]
 }

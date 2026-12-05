@@ -1,63 +1,63 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-05T02:25:29.315510Z",
+  "updatedAt": "2026-12-05T07:42:35.588178Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_974962344",
-      "title": "От слов к книге, или Казахстан между строк - http://yujanka.kz/",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: http://yujanka.kz/.",
+      "id": "p_reading_news_258109040",
+      "title": "В Шетском районе строят здание под современную библиотеку - Ratel.kz",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Ratel.kz.",
       "emoji": "📖",
-      "sourceName": "http://yujanka.kz/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hMnBXTVdUYjZhWWxrQkpqY29TeHV1VTdHcE9kU1JoQmdiVVc2dU1OVG5SUlRkTnNNY2lmWUZ3MlFzdm5EZXVYaUtjZjhxY0pzZTZuNGxPQ3BRejQzaUxsdzgxMWw3dXBDY3d2X280RQ?oc=5",
+      "sourceName": "Ratel.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUGY0TkNrLVM3T1RLRndwWUoxMTVqMzZaUDhlS2JWNEwxZkJSVHlRUENPNjlRbzNTV1NYMGxYVUhwaWxHZC1UYmFYbll2Vkw0WVhUU0dMOE5Rbkp5Y3p6SDRmNFhJQXUzeGhKNFJFbmtUUEtFR0xRMGFWR3pBWERKcktuWEtzS1ht?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-04T23:44:24Z",
-      "likes": 75
+      "publishedAt": "2026-12-05T07:40:46Z",
+      "likes": 4
     },
     {
-      "id": "p_reading_news_801018049",
-      "title": "Артисты столичного театра прочитают на сцене знаменитую повесть о войне - Казахстанская правда",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Казахстанская правда.",
+      "id": "p_reading_news_2893424609",
+      "title": "Директор издательских программ «ГЭС-2» Григорий Чередов — о том, как издают книги об искусстве - Сн…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Сноб.",
       "emoji": "📖",
-      "sourceName": "Казахстанская правда",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSlpyU0t3aUJHbGY5MHJyeXhKR3JPeWhtUlpCNVJZT01KRUFnakszM2Q5VUhyVkR5eGdHa3ZHazhCSUtGU2I4TlViTWpWN2tQV1FJYnJQbjg3bHNfQ2x4cEVjUFY0ZzdKLVlaRzNkekVjajR4U0lvYmJRVGxQd091b1F1Q3RIMkFRNUtiRWt3Mml6OWhDQ0VJSk1PalkzU3hJ?oc=5",
+      "sourceName": "Сноб",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZWlKTENqeUhEbG1IdXlHUVpaREt2U0JFd1h6ZGN0U3M5SkJMRy1wRzJyZG80SDlOa2FSMWRPSkttNVZNeGJpMnBneV9BNHkyUTJwX1Ezc0hYa2piOVJ5QTBlRGQ2X013Q3NHQmVkQklzWnozODdsSmpGeDktM1pnc0pJWDFLRmdBdlRtSjVTaUpnaHpxdndnS1Z0empxWVNoZ2hvQjdlREZRRkl1VUJmaEpvRXlWM03SAUJBVV95cUxOSlVPWHhRQ3pjTU5KSEdmX0hIb2NMU3Eyd1hBaGtfLTQxdVU5MEVJVzNMVnhjVU9oelhXU2MwcXQxUHc?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-04T21:19:25Z",
-      "likes": 25
+      "publishedAt": "2026-12-05T06:43:26Z",
+      "likes": 68
     },
     {
-      "id": "p_reading_news_3449561456",
-      "title": "Третье «Слово» - Литературная газета",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Литературная газета.",
+      "id": "p_reading_news_1486030835",
+      "title": "94-летняя Евдокия прочитала 218 книг за год и поразила пользователей сети: она сделала откровенное…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: ТСН.",
       "emoji": "📖",
-      "sourceName": "Литературная газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8wM0k1dmpBSG9hX1hCRVdfNTVRQVNMdUhWYU1yM2tJVEJXUGpSaVIzMUJ0TVBjRVlKRDRuNjF6amphVVNWVnBF?oc=5",
+      "sourceName": "ТСН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRjh0TjZPeHcwN1U4OURNeFFOM1dUb2toQ1VTZVFaSU5vNHpPU1lBOGlHbV9NQjZFY2ZFVXJwcGF0UDVybkhUc2pfdGRhb1FuZmJ3N2IwdWRwSHpiNU1iazk0SzZJZS10Q1U3NHV4NmRwSU1fOXMzZy1IM2gwUHRZYTZuejZrVUhnZ01MZHZTeEpoNE1ISFpUc1o2dmR3c3BJS1dNYlhHaVk1aWY0MVA5QU1jU3pBbGY3V2RsTUlqM1ZKdGh4REtINmI4b0t1S0pyLTRFTWNJVHBzZkNWbDhaRTlBVTRtbTE2SHlQdDNR0gHzAUFVX3lxTE5iLTFDYkRXSjF5M2hfOHpqbVRfU1NzYm5TNGdfSWM1Rm5TZDFmZ3M0ejA3ZlZjNXRfVEJPalBrVHYweXVMVXZpeERXc2tVbnE4cW9wcF83RnkyeG1xSVA3aGpXQ0tvRi02N3pwYTl2X2JMRDQtOGVRZ1lSb1NWYTZ6cEtsSTRfYktXc0Y3dkg2bTYzTVR6cVFVMjFxclhPMzBaRWNlelJZWkk0LUZyS1J4NS1CdktFSFpYak5sNlJkcFdPWlZoMGhKTlBwdnpQZ3ZfR0laVUl2bkNBWUhWVmJUcGItT2Y0a3JQTTlzMzdPOHl4dw?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-04T20:44:56Z",
-      "likes": 57
+      "publishedAt": "2026-12-05T06:11:00Z",
+      "likes": 61
     },
     {
-      "id": "p_reading_news_1479136841",
-      "title": "В Казани презентуют книгу о знаменитой купеческой династии Агафуровых - ProKazan.ru",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: ProKazan.ru.",
+      "id": "p_reading_news_3103973702",
+      "title": "В районе прошёл литературный вечер в рамках проекта «Maqat Kitap Fest» - Прикаспийская коммуна",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Прикаспийская коммуна.",
       "emoji": "📖",
-      "sourceName": "ProKazan.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZENnSlVoZXRxTmtjVF9jSVJLRjlmRjVIdE9vNEM2SEVJaTNUT3BUWWZQOWVXQ0xaQ0l6UjQwMVJNMEFOWW1ISEJad1lVS3dKOUE2SUJmV0I1bXdET3JZcGs5OFpScElYaDgyR3NUaDBFSnRia2dkV1U1Qm8zUGJ3OUNxYXlIdFNwMjFFU3Z2ZW4xWGxHSUJJUmRMcEdVd3RB?oc=5",
+      "sourceName": "Прикаспийская коммуна",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOHNXbDhSLVk1c05tQl9VZ1NOVEdxNXlZTmxJdzZObFR1RHlzcWl5SVRuN0ZfNFhMZHBzMTZTS2VmQjhFVk5ZSFowTVl6ZktIR1hla1RHdkFCLUIwWUhLdGJQTllYSF95VTlrbW9GNkR2TXVVd3lpdjBjRFdpOVM0bmI0clZFVzV3T1lUWURER09IMXEwdFU2QTY0eWZTNHFxMkF3RVFDUEM?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-04T20:34:15Z",
-      "likes": 73
+      "publishedAt": "2026-12-05T05:52:14Z",
+      "likes": 31
     },
     {
-      "id": "p_reading_news_1092620337",
-      "title": "В Москве объявили победителей литературной Премии им. Арсеньева - StolicaMedia",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: StolicaMedia.",
+      "id": "p_reading_news_3850676797",
+      "title": "Влияние Дня национального сопротивления на литературу - Vietnam.vn",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
       "emoji": "📖",
-      "sourceName": "StolicaMedia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4TG5NRjdjOVYyVTlwbks3c3FYazZVNEdqQlcxLXU1SU8zNXZvRTRTbHg0MWdiRVhTXzFGSzJRaXN2eE1VdV8wNlllaFBlZw?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sN2FYcVh1NWlHRUFNV0IzUlJDVVEtQWwzVTdRV3ZSNzVmYktJbWxkYXYxYVBNY01OWFdGQ0JhRGdVZG9WRmU0V0dPVDRzS1k1LU45SXY5bDFiNWMtSW9Ta05RUXhaeVgzNVZUQm85Tzd1bDN5ell1VXJLcGtXUQ?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-04T20:26:00Z",
-      "likes": 75
+      "publishedAt": "2026-12-05T05:39:24Z",
+      "likes": 83
     }
   ]
 }

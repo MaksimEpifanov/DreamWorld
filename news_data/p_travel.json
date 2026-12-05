@@ -1,63 +1,63 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-05T02:25:29.315510Z",
+  "updatedAt": "2026-12-05T07:42:35.588178Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_travel_news_1885075144",
-      "title": "5 000 рублей в день — и живу у моря, как на Бали: 7 мест, где отдых стоит почти копейки - PrimaMedi…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: PrimaMedia.ru.",
+      "id": "p_travel_news_4269735851",
+      "title": "В Кунгуре Пермского края более 400 туристов посетили экскурсию-квест - Национальные проекты России",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Национальные проекты России.",
       "emoji": "✈️",
-      "sourceName": "PrimaMedia.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rNGhWbjBxNmVRbmEtNWZneGNSVmY2eXJrZUZnczFpUjV2R3pXZFRzXy1wc2cwQW1Jd0xpcXA2a1BZVENnRGpES1MxQQ?oc=5",
+      "sourceName": "Национальные проекты России",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY3FFR3g5eVk2U0N4TGxJTm9xQ01kQ2JNT1pBeWF5Mk5pU0hwZzRsTnhGdGpvZUhUM1BHeFlXdVV3SXg5RXEyRG0zY0tsQ2JpaTN1Y2dDRFg1SDZPR2xwYVhoR3hBM0ZPa3pHOV9hY1R5QzlIaVdPNmRrNXRUc2dkdEw4YkJ5c3BWZ1Iza3ZSdFQ4S1IwS0tGYzlrb3lmbl9FX3pRZ0RLMEZ3QTBZS0FCV2t2d1BfNTNHXzItQ0Rhdw?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-05T02:20:00Z",
-      "likes": 69
+      "publishedAt": "2026-12-05T07:20:54Z",
+      "likes": 36
     },
     {
-      "id": "p_travel_news_4147532772",
-      "title": "Конкурс на лучший экскурсионный маршрут «Абакан гостеприимный город» определяет победителей - Абака…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Абакан 24.",
+      "id": "p_travel_news_2436929420",
+      "title": "В селе Великорецкое Юрьянского района появился новый туристический маршрут «Святыни и чудеса села В…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: 1istochnik.",
       "emoji": "✈️",
-      "sourceName": "Абакан 24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQMU5wWW9vdmVUNzNialR4RDNZandSSFZ2QnM3RWNhOW5USXAzZ2h0M2FnZ0JUOG5vaFFkS0RQczNZaDlxSGpqQXFCcTczRUs5UWZPcmswWkoyVXkyNkQ1QUktQTBsWkowZFdGdm4wQTdvT0N0enJCTThBODc2LWdaMFU2MlZwejdyaVBWOVg2Mldmd0ZWbmdWdUJKOXR0UlNhVnJmTGZfVTZ4T05iZG5mTDhST2xsTGg4RjNTYnM0THdpU3JRN2lpZnRXMER5ZVVIdmhqWkp1SFV0VHZ6eG5PbHBjUHB3OHhXNDZuU1RnN2NzYklXRHQ5eHMyNnMzX3pwU20wWHRKM0ViQ3l0THBNOXNHNi14VVFIbmR6M1lRSEdCaS00LWNjWVVENnNaSXdpdmRvR2VFLWw0NGlzVURtT3BB?oc=5",
+      "sourceName": "1istochnik",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5YR3VUYTVZdEVCdVhkTFpnZUVTdThFTG1DMURKdm4xaTV6YUJFZGl5QjlBNk92R3ZTa2FMMUN5bndxQnJBVHF6Ng?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-05T02:07:00Z",
-      "likes": 80
+      "publishedAt": "2026-12-05T07:00:00Z",
+      "likes": 53
     },
     {
-      "id": "p_travel_news_3359807921",
-      "title": "АТЭС 2027: Укрепление туристической инфраструктуры Центрального Вьетнама и Центрального нагорья, ис…",
+      "id": "p_travel_news_1360500476",
+      "title": "В Москве открыли туристический маршрут «Россия Льва Толстого» - Национальные проекты России",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Национальные проекты России.",
+      "emoji": "✈️",
+      "sourceName": "Национальные проекты России",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQelo0WWZEWmRQT2ZaMWtTU25CZlJXUU5tWndDaS1KV2NpTzBUS2ppMDE1NUg0b0huNEVQSGNNdUkwQ29oU0g5bm1SNUZ2TUxTc2FMcDRxU191YndwMG5JWkhmVkZQanhsT0FiNkpwejk3cFotNzRzSlN1Zk5Bb2JaQkhGMHhBb1dPeHZ2N09tQi1uakxpM3JlOGl3cFNoNjJ4MDZxVHhpeTlGZkpfdmR5dTVJQQ?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-05T06:10:04Z",
+      "likes": 77
+    },
+    {
+      "id": "p_travel_news_1017989661",
+      "title": "Ветврач назвала главные правила путешествий с питомцами - prospect.com.ru",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: prospect.com.ru.",
+      "emoji": "✈️",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSC0xa3ZEN3Y4bDh5MHBCdUZoSW9DY1VrbXlrdUZWdFB0UnFWeDh1VXozQnh1ZWt1V2xpSlpma19WRXJ6MmlGMC05RzVGeGtjMXg0Y1UzTXJIWnRacHRnVTh3Y2tadk1LY2JZMjZXc0FDdlM3ZDN4LUJtOFFFdXJTWkJPOFFKdWlaN2x6dHhpQTRmYXFzbXJGck11c1ZaVlFVQ1E?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-05T05:00:37Z",
+      "likes": 79
+    },
+    {
+      "id": "p_travel_news_2873712089",
+      "title": "Вьетнамские туристы, путешествующие за границу: меньше покупок, больше впечатлений. - Vietnam.vn",
       "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
       "emoji": "✈️",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ3d1b0tLbXBSV0tDd3JWLUlybHRxMzYydkZZMkY0blRvVXBGTkJJbFExcElfdnZuT3liZTdPcjF0TVFVWWVQcl9uMUtqbXNDSXBNaWF6Snd6aFBLU1ktMTN4cHozaXgwZzl2UkhWcjVDQi14VU01Vm14LUFGd0o4azQ1MHdTVFRleDhUR1lURVlpeFU?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVldNNXNEZTJNRmRGRTAxSmNHOFlwWUQ5Vk93MkJzU1pkX1ZvVHkzczZ4b3Bxd1B4ejJ2Nk1RazI5NHNxUlRRRVVOVVpCbkpQWlZ5X1l0c2h0MkhNYnhtQ1JDTnJveXpTZjJCVng2VFcxWDNsSldVa05uOU01dkdRR1VtN3ZjWXlzd0N1MGo4NnA?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-04T23:57:15Z",
-      "likes": 88
-    },
-    {
-      "id": "p_travel_news_729890758",
-      "title": "Не только море: чем Зеленоградск привлекает туристов в любое время года - Lipetsknews",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Lipetsknews.",
-      "emoji": "✈️",
-      "sourceName": "Lipetsknews",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1Yc1Q4Tk5BTDlsYmMzcFlHdjFQQnZhNHZLOW9xNmN2VEg1WmtWQkpLaU5IenlaUlZveWtiZzRVSTBqZlRWYVBJ?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-04T23:36:33Z",
-      "likes": 61
-    },
-    {
-      "id": "p_travel_news_2743371290",
-      "title": "Маршруты, Wi-Fi и SOS: как смартборд Jerry помогает туристам в Алматы - GOV.KZ",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: GOV.KZ.",
-      "emoji": "✈️",
-      "sourceName": "GOV.KZ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90Q3k0dXI0aW1odEd0WVJtU1ZuQmhwV3Q0U2pxbTRhd1hvSFl1WVF5V21NampETTNZd0tsV21LaGZOcHJQRm9kRlBZZmNjYndxcnZCNUZCejJBdklxcS1XYlcxb3l2cjJFSmRjeVIwQWNseWM?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-04T21:56:06Z",
-      "likes": 23
+      "publishedAt": "2026-12-05T02:44:56Z",
+      "likes": 8
     }
   ]
 }

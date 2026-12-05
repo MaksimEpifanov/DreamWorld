@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-05T02:25:29.315510Z",
+  "updatedAt": "2026-12-05T07:42:35.588178Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_1018814086",
-      "title": "Владельцы «Бостона» отказались продать клуб НХЛ за $4 млрд — СМИ - Sportbox",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sportbox.",
+      "id": "p_sports_news_2776580278",
+      "title": "Михайлов: \"Карбери специально не даёт Овечкину побить рекорд Гретцки\" - Sport.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport.ru.",
       "emoji": "⚽",
-      "sourceName": "Sportbox",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdVAzUkxRYUVHOXkxQ2tieHRIWmtidDhuOHFOaDNhS1d3QlgxZTdIMGZwYVdYTDdDWEtkRHVOR1A2UXVQZTZqbnN4bXJ1ZEVUU3czMnZIbklUdWNxTDlJbmxWWk5SUGdJUnlGdkM2dXdCclNzY3NwMzJ0dmpTTlI0cG8tTGxrMnNOTHFpeWVHemJSYnRVaWh2TmwwcXRyci14NlZadzVPRklXZjdpaXZwaE9Jb0lYUDBqSW9LNDZFb05NUQ?oc=5",
+      "sourceName": "Sport.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTlQ3RG9CbXBhNGVVdXVtMUxGUS0zM0hWeUR0UV94ei03cFR6Rk9UZHNKc3diYWVONXBTWFNjbndnM1hzMHBObTRHUGRNTEROWS1YcmZaRUVZUnFRVnV6NVk5ay1Mbmx1VkVNT1ZoZ2NYSHpJOVZnR2txWjdiWnByQ2ZHWTZCVHlVUE1fbmpTWmo3V19scU8tQ2JnTTd1eU9OZ0VxMF9LYTdKSzBBMnVz?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-05T00:30:55Z",
-      "likes": 21
+      "publishedAt": "2026-12-05T07:35:42Z",
+      "likes": 12
     },
     {
-      "id": "p_sports_news_3868479650",
-      "title": "Тарасенко наконец нашел клуб в НХЛ. Почему форвард так долго оставался без работы - sport-express.n…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
+      "id": "p_sports_news_2449512392",
+      "title": "«Нэшвилл» выменял у «Виннипега» Нино Нидеррайтера – четвертого швейцарского бомбардира в истории НХЛ - Хоккей Беларуси",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Хоккей Беларуси.",
       "emoji": "⚽",
-      "sourceName": "sport-express.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNUJIb1N3aUlmbWJsd2JINW13dGJpUGJTWnFmcXhTRGxpWjRpM2w1c2VqSk54bGpYaWZic0dsdnY4dGJ5VmppZjNfOEhKX2g5ZWR2WldYNFJqRXQ5UFkzcHVqVVR4emZZQVFrRGRzVVMxaFRXalFEUU9wUmRsVC1UVWRMX01CNzNRVE1iZ01URXRwV2JnZVhuRnhxTkpPOE1aemtsTkk5bmJCLUh1MmFyZlpLT3g2NjFjLXVYanE3a0pTNFd0dF9qaTA0UXdhbllSQS1sWlNKNmQ?oc=5",
+      "sourceName": "Хоккей Беларуси",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBERTA5VllfSTF3UTVFWTVEemp4dVlvazNTZ19EUk9NVlNwMjRjQ0hlTGJISjh4QlFCbDZDd1VtSGJlTThwU1JYZENTbktLZ295VlZ4cXlMYXpVUQ?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-05T00:30:00Z",
-      "likes": 7
+      "publishedAt": "2026-12-05T07:24:59Z",
+      "likes": 32
     },
     {
-      "id": "p_sports_news_3842613669",
-      "title": "«Спортинг» в меньшинстве обыграл «Маритиму» в матче чемпионата Португалии - Рейтинг Букмекеров",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
+      "id": "p_sports_news_2743082102",
+      "title": "Тарасенко нашёл себе новую команду в НХЛ - LiveResult",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: LiveResult.",
       "emoji": "⚽",
-      "sourceName": "Рейтинг Букмекеров",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ1lQa044NDdaMmdGaHNwVmlSTkxHbER0M0VFMzBreG5kbDRQUnZiOHFPRDZSVjNLQ21jMzRGczdRa2gwSnBpUzJzM2wtdlhpOHRBTDlsc2Z4cVl0MXNueE5fRjFRZllKeU5penRDWmFxV0ZLZ3NuR1FHUTJlSUl2YmphQ3FuczhQdGJRYlpGNmlDLTBRajFLdmc5TXo0R2tFRDNxUms3SGtZdw?oc=5",
+      "sourceName": "LiveResult",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU0VvOGhHOGlNOXA1enlSenBIU19mYnY0TWUwYk5sUFVKMWYzV0V2YU9nV2Y2bmhBQmNMdzRlZjk2X3llMGM3d2hrd0NfZU5JT0JwS21HRjgtOTVYWGlCX1ZzM1V6Uy1kaUg2TmVaVVdsZWVCNDBWN0dyelh2WFczMDQzOWVESlN2VmpmOHpGVFJBdw?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-04T22:20:33Z",
+      "publishedAt": "2026-12-05T07:19:51Z",
+      "likes": 51
+    },
+    {
+      "id": "p_sports_news_1656771939",
+      "title": "«Он там надолго». Егор Римашевский спрогнозировал будущее Егора Борикова в НХЛ - Новости Хоккея Бел…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Новости Хоккея Беларуси.",
+      "emoji": "⚽",
+      "sourceName": "Новости Хоккея Беларуси",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQjNiNWdkVVV5dlRabVQ2WTZ1cmJTUXZrdjZ1WndRejlJUjN6MFlJaUhrZDF2cjAyTEcxXzFXdXp3YzRONC1TSFpBbk11c2E5UGc0ZkdWRk5nN0lnOVdraWFMdlVuVE5SWmFfMGpyUURfSU5Wb1I4cGFLOWRIYUVaQVhteFBGcUczZGg3NkdrMTFHbTczZlhNcGJYaHJuMEpLb09BeEVDNjViQm9xLXphV1pMa1ExYkQ1ZEZXTS10eV9JZTQzdnRteDR3?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-05T07:08:49Z",
+      "likes": 46
+    },
+    {
+      "id": "p_sports_news_2591749868",
+      "title": "Римашевский высказался о перспективах Борикова в НХЛ - Bet News",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Bet News.",
+      "emoji": "⚽",
+      "sourceName": "Bet News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcnUyUHRqejBRNzhLYnhfdG9DVTBGTTN6dzR3WHVoTEtRaW5hVWhzTEZMblBBSkctU3VQSVF3TkVRT3IyaDhPMzVrQVhMUi1OVzk0V0ZtVnlFVnRPek05eHhHYnBaeDJtX1hTeXJna3VrMWozSGhBQjcxZXpLdF9aS3BvNGtyWWZkbm02MFZXblhXOXhaLUJr?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-05T07:06:24Z",
       "likes": 59
-    },
-    {
-      "id": "p_sports_news_2466293109",
-      "title": "Профсоюз игроков НХЛ поддержал бейсболистов МЛБ на фоне локаута - legalbet.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: legalbet.ru.",
-      "emoji": "⚽",
-      "sourceName": "legalbet.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeHRRR2huVnlwaGhYVW9FNG0yV3hFRV9BdkdUQVdIeE5xQXl5SW50Y1YyYm9FUWNFVXRnOHl2ZENKR0NpYUxEeGF3bHFadkZGcERneTVmb2JUdjRfRlNpcDJjZUxoaU9jRG5JRVd4Zi1YTEJEOWwyMXVyaGZKVXpaTnlVRm1ibFFuVnlmenJmSk5QZFNBZUE?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-04T21:17:31Z",
-      "likes": 42
-    },
-    {
-      "id": "p_sports_news_1769212076",
-      "title": "НХЛ, расписание и видео голов 5 декабря: «Айлендерс» — «Сан-Хосе», «Сент-Луис» — «Чикаго». Все матч…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
-      "emoji": "⚽",
-      "sourceName": "sport-express.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNN0lLekk2c2IySW93VTlUT2s4TlpRYzg1UnRISGo4MjZ3d1ZyWlA0THlmZTh3Ni1WR2ozMnhHanNxemNvbWVKS1RxQlZKTFA5OTFNOXAzcDdMSjJsUXNJcmFpNHlHUEVqQjU4ai0zWUowT2FGMzJiQ3pKck5tVkdiREgxWWlURHZaOXBPMkV2WXNrc0p1RFY3eDlhMUM0SmxZMWVWMU5hU2FpSEViWTd4UU5rSVRXR2toQ1FoRkpDX2FNVFRkb215b0c2bFhIaDRheDdOaXJSVlBmVlI2dk9hNXhfQUtfUm5wYzBjREpSbFVnMXhfOEE?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-04T21:00:01Z",
-      "likes": 30
     }
   ]
 }

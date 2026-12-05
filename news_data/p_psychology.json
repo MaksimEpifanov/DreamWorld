@@ -1,9 +1,20 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-05T02:25:29.315510Z",
+  "updatedAt": "2026-12-05T07:42:35.588178Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_psychology_news_2500718838",
+      "title": "Психолог назвал идеальный возраст для переезда от родителей - ВФокусе Mail",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: ВФокусе Mail.",
+      "emoji": "🧠",
+      "sourceName": "ВФокусе Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR2VFbkVUZVdWSlI1VUFNYnkzMHVCd0tEZEF5Nl93b3hobGhPRUN1b2syZHJGRXBkTkNkT0E3bUlzVmJoaFRUMURuQ2hidXhCRXQ3VlpLeXZnSXlXZ0NiR0prT3h4TlFSc2o1NlhhTzg4c2RoOFJyX3VabmdlU3NMQXNXWGp2ekVtOHlDRGlvQW9CUmJjUHJST1VYRGw5bUg0?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-04T15:08:54Z",
+      "likes": 46
+    },
     {
       "id": "p_psychology_news_325842317",
       "title": "Почему Новый год больше не радует? Психолог объяснил, откуда берётся декабрьская тоска - ВК Пресс»…",
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-04T09:01:34Z",
       "likes": 88
-    },
-    {
-      "id": "p_psychology_news_3768590807",
-      "title": "«А вот я в твоём возрасте…»: пять фраз, которые могут испортить отношения со взрослыми детьми - BB.…",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: BB.LV.",
-      "emoji": "🧠",
-      "sourceName": "BB.LV",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNmFWT1R2dmp4WUJSNXl0NVY3ai1BYUNpM2FiMkgydFYwZGJFRkt3VFZMQ1hjSm12dWZDX0pVOHE3V2RCcldfYkZzWVBYRF9Gb2p4Z3gzWjNTdzlmd2hSZWt2cmxQWHJYRFlpMkxGR0kxUWZMTXY4R1dFNzNhd1drcks1V2Z4Y1VMUEd4RFVxaTRmbWQwWDdTTFNWd2NFOUl2TGgzTnB1TjJsUFBPZUhIX01Bcl95ZjZwcWMyenFqdmpuZ0VDMjdB0gHMAUFVX3lxTE9TaVlFMDB0b0x1eUFBVDUxWmRNX3ZVZ2FfbVRRSHM0YjM1RVJsWU5UbUpMckhwTmJ0d0hNNVp2dVdJZVl0UjZiWjFnMUJMT1J4dXBMNXdkNl9kMHkzcWVteWEtLXFTbEdlMGVSOFpmVzBaZnRYdjl0NjM0SEZMbDJjSVVOZlZ1eWdaamo0R2VEWUdRUzlLY0o0YVRZTUdhZzFWVktxZmFGOTQ3ajJrd2N6cnlIQzJPdXFtVGhNUFNsMzhpRGttUWtzN2J3NQ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-04T07:46:21Z",
-      "likes": 52
     }
   ]
 }

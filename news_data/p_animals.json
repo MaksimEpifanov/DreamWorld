@@ -1,9 +1,42 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-05T02:25:29.315510Z",
+  "updatedAt": "2026-12-05T07:42:35.588178Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_2680563155",
+      "title": "Котов будут раздавать в торговом центре Петрозаводска - Фактор - новости Карелии",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Фактор - новости Карелии.",
+      "emoji": "🐾",
+      "sourceName": "Фактор - новости Карелии",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTzRaSkVpSUp4RHk0cHBSUVNMUmtudHRicUlUMjZZbWxWMDFGMkNabUdpemtBTzFNV3FfYm1BRElHbUhSQUhwY0tTOUVMdnBNMktTZFRLLTlVbHB3bkRCRGJqZE5CajdNMk5pVHNxVnljQllHNHFTQW5tM2NoRndGREh5LXRPSVhK?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T06:03:50Z",
+      "likes": 70
+    },
+    {
+      "id": "p_animals_news_92083637",
+      "title": "В Бишкеке дикое животное со сломанным крыльем доставили в центр реабилитации - Caravan-Info KG",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Caravan-Info KG.",
+      "emoji": "🐾",
+      "sourceName": "Caravan-Info KG",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVHc4Nld4ZzY2QlgtRlVtQVQ0aUFwSkM1cF9KWTN5cTRZbExlSi03cDN6WjVvQnNHOFdndV9BVFhJTFpsVFNWRG1uZjNIZ3hOVXN3UlRvckVXUG9ZVnhpU04yMy1zZmFTTEUzVlFHdXVqbXF0OTg2ZEM3Q1lPcnBCSzQtWU0yOTBPSFZzX1pIeDJpUlBkODhTREMyX2ZKYmhxNGswVHRYejZ2Tkt0WF8yal9iWENVWkZITFphUWllelpqWHZP?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T04:59:51Z",
+      "likes": 22
+    },
+    {
+      "id": "p_animals_news_2205231878",
+      "title": "В Смоленске отметят День рождения Деда Мороза в помощь бездомным животным - Newsroom24",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Newsroom24.",
+      "emoji": "🐾",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uQU1OZmprd1N0SDlmOXJ0bkdJcFNFOG5ZUVdlRjFrdmliSERVUGVwdElTQ3BJeGNnOVhFLUI2UDh4X3hyTG4yaDdOTThUOTF1SVpfZU96RHhkb0Izd0Z2RklUOWRXbHViSm44?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T04:50:54Z",
+      "likes": 76
+    },
     {
       "id": "p_animals_news_4227854554",
       "title": "Фестиваль-пристройство «Котики, которые любят… и щенки!» 2026 - Куда сходить в Москве",
@@ -25,39 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-04T20:36:06Z",
       "likes": 53
-    },
-    {
-      "id": "p_animals_news_3254994392",
-      "title": "Американка случайно отправила кота по почте – посылка уехала за 1000 км - Tochka.by",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Tochka.by.",
-      "emoji": "🐾",
-      "sourceName": "Tochka.by",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYTRPNW9KS2ZQUk01MURab0N3dXN4WTM0SXoxR2FVa2JnVmEtRTJOcXFBUHQtcWJLYS1zbkFyTUtadnp5TlJBRGdCYmtyTTFUcEtXZ1p6UnFnSkZ4M1NEb2ZGaURucWp1a3JyMVoyTkpVeVc3ejJuc3FHTzUzRmZWSnJwNjdGMXhsNUxyb0NtcE43MVZvSmxiV0E2STRYMFIzNnJEM3JsdWRrQQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-04T19:58:55Z",
-      "likes": 28
-    },
-    {
-      "id": "p_animals_news_2185539140",
-      "title": "В Твери целая кошачья семья обрела новых хозяев - TVTver.ru",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: TVTver.ru.",
-      "emoji": "🐾",
-      "sourceName": "TVTver.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWnVobjFqWkdtSms1Zlh2bFJ5RG9EeUhDbV9INkhINkYyMVNpbXJpallyXzhwektBdlk0UW41Y245S3dXQlhDRnZ0bmswZmNpUDhNU0NWdzFacm5hS3lCNUNTbnNHNy1GNTZFMUlvQ0l0eEZlQWRUcEdXTmk1dUJFZw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-04T17:52:24Z",
-      "likes": 71
-    },
-    {
-      "id": "p_animals_news_332998755",
-      "title": "Приют для животных \"Лакшми\" | Самара - ВКонтакте",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: ВКонтакте.",
-      "emoji": "🐾",
-      "sourceName": "ВКонтакте",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE40dXQ4akd4M1plYnU3eXlKdzhwR2R1LS1Ud1JBQmdRay13WUhrdkZ4N3Q4NUNpWTIyMFRFSEdB?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-04T17:30:03Z",
-      "likes": 31
     }
   ]
 }
