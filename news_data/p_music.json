@@ -1,63 +1,63 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-05T20:24:39.121789Z",
+  "updatedAt": "2026-12-05T22:43:03.833634Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_music_news_2009784200",
-      "title": "Лана Дель Рей выпустила рождественский сингл «Calico Christmas» и завершила два альбома - ЕвроСМИ",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: ЕвроСМИ.",
+      "id": "p_music_news_1785877164",
+      "title": "Долина о паузе в концертах после тяжелого года: «На радость недоброжелателям. Потерпите меня еще не…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: StarHit.",
       "emoji": "🎵",
-      "sourceName": "ЕвроСМИ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZEdfZ1FSbG1sLXdITUlKdFdtVlU3cGpzQ2FlcG5uaGdJeGpMaVVKejY1c1o4Z3J1WFQ1MFRXSTd0dE5NQ0lWczl3ZU16MWJuOWlUcTNtdTA1THh6WGJTdkdPZWlod241eGhTU1FaWDYwYVhReHozdzlPR0lyMmlxQnJhVkl2UzExQ0tqZ0ZwcDRoWnQyTUN5TUhwZVJMWF80MERCc2hYVjljcmtvcFg5OVFZMm5xa3FX?oc=5",
+      "sourceName": "StarHit",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOG8tYVk3a2lyQURVQzJDTnJfRnBGeDI0UzI4czNEc2lkSEpDMWx6UlF1OER5Y2kxYXBQME9EREV6cVZybWJCeUh6VW53TXpKUHJwTTVTaVQ2RUtCUy01OTlzZUUyMUxTWXJrb05pZ2pIZlowV2E4ODlVOXJ3eEJsT3ljX1VQTktKcy1BbGtESVc4TUk4M21iT0ctamdBSFE3MDRJeGd0ZU1reGpNMVJkSEhYdlotbE1fMFlNc3hONDYwTXEyX0dzcHF1QzVlQThCQ25QUkZYbEk1TFpjcHZlaXF3?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-05T10:00:00Z",
-      "likes": 65
+      "publishedAt": "2026-12-05T19:10:00Z",
+      "likes": 13
     },
     {
-      "id": "p_music_news_4039691432",
-      "title": "От Kaskade до Crankdat: как EDM переосмысливает рождественские песни - DJ.RU",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: DJ.RU.",
+      "id": "p_music_news_3064940851",
+      "title": "Певица Ха Мё представит на шоу Тан Да песни \"Hanoi Xam\" и \"Vietnamese Melodies\". - Vietnam.vn",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Vietnam.vn.",
       "emoji": "🎵",
-      "sourceName": "DJ.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUXJnMEFLZFB2d3lrZ042Q04tUk9RNGlOT0VJYkhvSmxjaldzOGdQZmhfU1ZORmJnaVk5MzdQLThES2IyVGRtNTI3QjFrY05mVUhSbWxkM0RQX1pOcVR6eng4OFhjWHNwLVkzVVdEMkVJVGtVQjRGamthVnM3R2ZsdlZ4bVRLYS1MVHc5QVZudXpYOGRuaUtrbEY3UQ?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb19ka25JUmM0aHdTSHlsay10RFYtc2NYQ05zM0VWWGZxUGpWcHNmVXlrZW9IVVpSWHN3NWtvdVVBQi0wV1ZZN25kZlRkYzgxNkoyOV8yeHd1T2YtYTNJaXJKSkZKU0xRVjhqQTdMX0NWd3FUMi1VWk42SjJhLUxtdS0wR21QVE1Zcnc5Yy14V2VMcGpwc0k4STdNdEZrZw?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-05T09:00:05Z",
-      "likes": 82
+      "publishedAt": "2026-12-05T17:33:55Z",
+      "likes": 34
     },
     {
-      "id": "p_music_news_2976481469",
-      "title": "Томский симфонический оркестр впервые выпустил альбом на цифровых площадках - vtomske.ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: vtomske.ru.",
+      "id": "p_music_news_638973799",
+      "title": "Концерт в Алматы к 95-летию Мукагали Макатаева - ElemNews.KZ",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: ElemNews.KZ.",
       "emoji": "🎵",
-      "sourceName": "vtomske.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWW95VjE2b2doZUYwcW1ZNVFuREhkcUlEUG9JZ0tweWlxU3FUMUZLaTF1M3VXLWxRQWdCTVRaYTNwNTlhQTlGRXlZOS1temRFeGwyN2NEVi1KR19BQk9ESmc0Z3R5RUMyazB5MWJZM1FETkMzQzR4LXBzd0E0YUpRaGh6MWctTzZlZE9VTVA5TnhJUFI4SEREcTNwbUd4ZGRGQW9GYU52bVEzWDY30gGsAUFVX3lxTE9Zb3lWMTZvZ2hlRjBxbVk1UW5ESGRxSURQb0lnS3B5aXFTcVQxRktpMXUzdVctbFFBZ0JNVFphM3A1OWFBOUZFeVk5LW16ZEV4bDI3Y0RWLUpHX0FCT0RKZzRndHlFQzJrMHkxYlkzUUROQzNDNHgtcHN3QTRhSlFoaHoxZy1PNmVkT1VNUDlOeElQUjhIRERxM3BtR3hkZEZBb0ZhTnZtUTNYNjc?oc=5",
+      "sourceName": "ElemNews.KZ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWTMzaUpFRDhjUG5ING1UcHpXdDhRVDdHVzlIRTlscGhBZFlrTmF5NXhRU3JGcEl6VnNiQWVPVzNfZ0U1aVNiTlJMY2VIeE82dmwtemRPQkkySXNrVmgtRk1VMFBRd05NRFJMT1NWSGJyejZVYXhWWi1BNGtwT3dmdWwyTGo4WFA3?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-05T07:00:00Z",
-      "likes": 92
+      "publishedAt": "2026-12-05T16:04:36Z",
+      "likes": 69
     },
     {
-      "id": "p_music_news_1520253261",
-      "title": "От эйфории до тупика и прощания: Макс Барских выпустил 10-й альбом \"Не говори никому\" - News.Hochu.…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: News.Hochu.ua.",
+      "id": "p_music_news_1994036903",
+      "title": "Завершают торжества по случаю 50-летия группы Onnigaza выступления исполнителей народной музыки. -…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: L'Unione Sarda.",
       "emoji": "🎵",
-      "sourceName": "News.Hochu.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUEFrWFVaSzBWNXlGU3EzSWpJR3pxX19XSFV5R3JidjI1Uzlrdkh2NWtFbUNTTEg5aEVIVFdNR2hPMUJWZEdubGNia1MzM3p1LUlBc2UzNXVpcm1SZ2owTjZuNDk2MW5Xa1d3UjQ2WmF6VGdMblJJa09QeWlNQkFKQW9HYWZpdl9VRXI0VGFzdWFYU2VuZlhocnRSUVNkQmQ0NHBsY2F1RDY2TVVFUDBPdWJNaEIxWDhTOE9MZ3ZEUzhDM2Q0V0t1MGpRc1owR1NUU1hucFV4OTk0aGZsUGc?oc=5",
+      "sourceName": "L'Unione Sarda",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgZBVV95cUxNaGxLcXkxYUlyN2Iwa2hzS1JLdUkteTRBaGJwUEdWeTM4bjlVS09nX3RmVE1xT3BSWE1yQW42bEo5YXdLeGxwVWtUZVNYTURZS3NEZS1tNHlIR2ktUE5KaUVDZS0yWjF0d3BHTEY1SHR3YW1pS3JQNzE3dU13VlMyUDExdDc2ZlZKMHZZM1F3ekRrQWRTaXBVakJQQS0teEs4ZzdUMEpFelJsRHJXVDVlS1pHUmZybVNGN21IdnA5ZVRtNTdMSlgwUk5rSXFWSUE0cFFpZW9GNmRyZlAzSzIwYjlFUW9RLVlfLThXSlJiM2NiaGJGbFZJRkl3NmdxM0VhdVlKOWFGUXZIdlRaVWJpM3Z1dDJKTDl5TlVxLWZ0b0FnTjJiVk0wZWFwTm9zY2M2dWdnSGtUTF9OTFQxYVRkR2NDVE0xZDRKWEFuS2Fqdk1TZmx0WGFrU2RTWFh0TGdxdWpkZjdxTzlKS2lrdWdwQ2ZIa2g5MEM2NUFoa181SjQ1eEdqeE10Yjhqc2ZQUFRnUXFaeDE4cl9OT1ozMWFHXzI4ZWh0ZUI4ZVQ1OHU4MU1rQUt3aVl2MVZzWUZsd1Y0ejZyLWdqMzJoLXhpR1Zxc0NRRUhSWW9vMXUxTlVmcHRTU0VfcGlNRk1aTW9SUGxnTUJqOUVVUkg0aGdiNEhySjhHVHdRZUtJOHozTFdicDgteUpWaXdwY0dpb2w1WjR6X3o2SWdrZlNsYXRtTHFVWUpXZmNHajc1cS1WUGNKTnhRUmxZUUp5Y24wVWF6eHZvTnJKZURUVzNZZzJMWkJOUlBUTmlZS0w3VWttUmFyQll0eXkwVEIteHV0M0VFeVk3OGVvVFE5OWQ4ZGVHRmhpZl9qZnZsNUVZdEtCSGtUeUVZNUJuOTJsQVVvVGIzd0NBdFl0bTJmcmlYLUVIOHZPYW8zWUV6YjdhME4tandCamZlaklmMUc4OTQ1YWtQTEZsV3hYY2JGU3RJU210ZVZXRndQdjhMUmEwcFNGWGZsYURCM1NOeFHSAYYGQVVfeXFMTWhsS3F5MWFJcjdiMGtoc0tSS3VJLXk0QWhicFBHVnkzOG45VUtPZ190ZlRNcU9wUlhNckFuNmxKOWF3S3hscFVrVGVTWE1EWUtzRGUtbTR5SEdpLVBOSmlFQ2UtMloxdHdwR0xGNUh0d2FtaUtyUDcxN3VNd1ZTMlAxMXQ3NmZWSjB2WTNRd3pEa0FkU2lwVWpCUEEtLXhLOGc3VDBKRXpSbERyV1Q1ZUtaR1Jmcm1TRjdtSHZwOWVUbTU3TEpYMFJOa0lxVklBNHBRaWVvRjZkcmZQM0syMGI5RVFvUS1ZXy04V0pSYjNjYmhiRmxWSUZJdzZncTNFYXVZSjlhRlF2SHZUWlViaTN2dXQySkw5eU5VcS1mdG9BZ04yYlZNMGVhcE5vc2NjNnVnZ0hrVExfTkxUMWFUZEdjQ1RNMWQ0SlhBbkthanZNU2ZsdFhha1NkU1hYdExncXVqZGY3cU85Sktpa3VncENmSGtoOTBDNjVBaGtfNUo0NXhHanhNdGI4anNmUFBUZ1FxWngxOHJfTk9aMzFhR18yOGVodGVCOGVUNTh1ODFNa0FLd2lZdjFWc1lGbHdWNHo2ci1najMyaC14aUdWcXNDUUVIUllvbzF1MU5VZnB0U1NFX3BpTUZNWk1vUlBsZ01CajlFVVJINGhnYjRIcko4R1R3UWVLSTh6M0xXYnA4LXlKVml3cGNHaW9sNVo0el96Nklna2ZTbGF0bUxxVVlKV2ZjR2o3NXEtVlBjSk54UVJsWVFKeWNuMFVhenh2b05ySmVEVFczWWcyTFpCTlJQVE5pWUtMN1VrbVJhckJZdHl5MFRCLXh1dDNFRXlZNzhlb1RROTlkOGRlR0ZoaWZfamZ2bDVFWXRLQkhrVHlFWTVCbjkybEFVb1RiM3dDQXRZdG0yZnJpWC1FSDh2T2FvM1lFemI3YTBOLWp3QmpmZWpJZjFHODk0NWFrUExGbFd4WGNiRlN0SVNtdGVWV0Z3UHY4TFJhMHBTRlhmbGFEQjNTTnhR?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-05T06:35:00Z",
-      "likes": 10
+      "publishedAt": "2026-12-05T15:45:33Z",
+      "likes": 50
     },
     {
-      "id": "p_music_news_4063529815",
-      "title": "Rockstar Games и CircoLoco Records анонсировали музыкальный альбом Vice City Dreamin' по мотивам GT…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: GameGPU.",
+      "id": "p_music_news_1801822299",
+      "title": "В Альгеро в час ночи гремела рождественская музыка. Жители были возмущены и объяснили всё «техничес…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: L'Unione Sarda.",
       "emoji": "🎵",
-      "sourceName": "GameGPU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS2tCS0NGT20wQm1xSWFGU21TcXFUZ3E5U3otMUUyZjY2WG4za213Q1p1NnhYU0lqR0hsbXJLRUhDWVM3SVlCM0lEeFBFS1d5STA2aWM1TEZya1kxY0NGQjdscTZaaHhENFJ0b0tPa0xyakpXTHpvTk10UUVXMDZyNlEyQ24tVVZnQ0NGa2dkNnNHZktFcjBUWHd3QThyektjdmo0S0RvR292dFNkLU9KN05ITjBfdmI3a2tROFpFMEo3QVh4bjBscg?oc=5",
+      "sourceName": "L'Unione Sarda",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingdBVV95cUxPLU1qWlk4LWRqS0Z2YU1fSm5UN3k1UzQ2dlkyNlZndTRzUkk3di1GNWRGX2tHUHJ4d3NjZ1o5VTZIV3JHaDRwZFB6anVyajd2dXNWSkFNMW9YZllDOGdfd0hCMGZxU0hlYTlfdnk1YXJCT05BX1lFM2ZKN1FhM19uWEpHQWw2dnZNSjBNbm5Ib1oxNnp3OFpDcm95UUx2aG5WN3lwVVdEVHBKcW4zTFRfUzdCcEswSXhDZXVWdHNIMkJKdEE2TEJiMXczZlRIVDFpa1BXQTVPeHNqVHpUVklyeVljTk5tUDIxd182RUowV20tRVc1WHRqV212SE5jQm5fWGsxX3oxUGg3T2Viemx5LVJOWEpVN1BpdURIMGpBYWc3Zk9XS09BQzlaNjItLS1tU0dHT1pUY2ZFdXA1RThqVGRQeTFCdHAwVTJFc1BoVDV4Y0YybXVVdS1GRDFUV2U3cTF4QnJnWmNYZkF2dkNaX01wT09yTklEOGNJV2FYaWdZSnhlVjA3QzZqdEpta041dF9vd3lSNU43LXdxQ1o2MUNwY2tCdDVKWGI3cGNFbWVkQnkyRVhQbV9fcTlGYk0zOWpwMjVpalFRRTExY2M2MXhCaXF5YXFwOEwtNUdxOWdsV1U4bnNCRmcybEJEdENDMDZ3dDdlMVl4Tm9Fc2lOT1d0WjFSaURvSzluQ2VQcmFZeHlvTkVpdnlyblRuTHRCOGZzU25XVVNqWmQ3NnZHTzNPSWVuWEhFMGVZS0FYcXpLN0MzbjJRb0dld3dPMWpFTW9OWktzQXRqOUdiQzRaMHRrN05uQXJQXzR5MmFRYzhZLUtkMUMyY2RILS1vcU16bUFrX0lhdDdRVzF4MHRCU3FvTzM0ODZTNW1QQkZiMExhblhBVWtzOXdOcEFHSUVnRG5YRFgxUXpZRTQ2WVNtX2o3Sm9iS0h3bkNud05tM19YX3JYa1ZhazduRmcwTElFZE5yT3IwdkRVUGVEM05tREgzM2dBUnozU01ZQmlkZWc1d2pDZEo2RndNUnpFVXhHbngyTTVPcUZiOXNNUnA1MkNvTVlCeXdjUlpmZi1ESGRrWUFTMTA4SWZTMVpsRndZajY4cVI5LXV3a3pnamkybGYyN21Vb095MVpCYU5hNkJ5OVl6MVRpQUFCcVlwdHIzNXNPM0xKSHEzUXNfWFYtMnBEUGhDWTlCbzEyYy1JVWJfOTRvZTZmN2JzM2pTUdIBpgdBVV95cUxOUE80TmMzaUdrNE9KVVJ3QUQtVmx6SGxMdldnUDZfakRUZEdXSVUyZUxBU2VUc1NfTzc2Nks0cUVoeTkzRndUMUxxUmNhOVRoX1lwbld6SmZvTXVGNHVpNThSTjBRUzNyYWhqVHpVR0ZMSllmekxTTW8wUXBUOElNOFlGSUZ0WkhlM2hkbWNncUhIZXluZXdnS0Y1SXZVbmJyeUNSRmxwaEo3djljNzNTcERFc3BQOTlmMFpuN0V1MmZyTlJ4OS1aejJiVGZFRWpWU1NTTmJ0cHRaRmc1SzlKZ0xOdnFwdFVRRTkzWm9seUZ6NmR3OXg3TG1pbUVmVDVYeXBwc3hVTlk5MVdONGl1NVl3cGlmbVlNejJGd3FlY3NhTVJQQW8wb1ZQM1k5NV9PeE1TUVhzZ2FhdE1XQ3lIM2ZYYmw4cnRwdEo4YzZTYy1aN0Qxa3JfTlcybmpUbWZhN3dvZTZMZ19ZNVFJWEdPMEJUV0huTEY4aXRLbi04WFB5LXFaUlVMQlNsTUFhQUZ3cHN3eHlMcjlMb3NwV1BVdkR4d245ZlQydlA0S1N1UlVGY3ZoZGVVcmpXLVNudXMycURzTy1pUDRxMkV3OEdOR2VxT2ZVOGw2YThiUHVTNVFPcU1KYk5xSEd6a2xiWnhmR3FsV0dmN2hQREs3VFNRWlF5TTdIbWVKUGM5aE8yVHF6UXc5V2NZcEJJZW5XdGtjWUsyai0wTUlxSGk2UklRbmFzTnJjR2dodUtOeU1vWURVOERRNm5saS00SjBhVnlEaGlUOGdEendadmdyZXZvU1BWcnltaU5aMUUzZVM0czlrd1JRanFLMUFVdzh2OGg0YmRsRldaS2VvWmVXWTM5WlBkT09JVUo1SkdUWkZZNXhUY2NNLTJLRGJGOWZLXzdIN1VkOXZnSEJYbnNBRkNGSUtaQmxMTTdobUp4bFVIQzlLVDJNenh6N2dvOEllTHdOUEZUb1ZDOWNfYjFBSmptam15YjdrX3BHOVJTVVZIWjJJLWtSU0pnbmtqNUhzbDZpbzBuQk9JcHJWSXlHVjF2bnFZejFwanVKRl9ydjdyNkFsRWlRTTFTbVI2aHZid3ZWRXF1SzRod2Vwamdvd05tLXlsX1h0ZUxRSk5JS0IycGVQaE5OdGI0VE1UZ3hfc1Q4aFFqMUdRaGZnUUh6YjFPb21GMkNCRzE0Y081V25fSmRqV25iYzliSVpyTnkzQ0ptdVV4dVV3?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-04T21:48:00Z",
-      "likes": 72
+      "publishedAt": "2026-12-05T15:35:35Z",
+      "likes": 57
     }
   ]
 }

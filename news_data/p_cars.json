@@ -1,19 +1,30 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-05T20:24:39.121789Z",
+  "updatedAt": "2026-12-05T22:43:03.833634Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cars_news_3227623472",
-      "title": "Новинки к Новому году — BYD Ti 7 и SEALION 6 EV уже в дилерских центрах - UzNews.uz",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: UzNews.uz.",
+      "id": "p_cars_news_2083616334",
+      "title": "Если забыть о размерах: тест-драйв пикапа GWM Poer 2.4 - Китайские автомобили",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Китайские автомобили.",
       "emoji": "🚗",
-      "sourceName": "UzNews.uz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE96UlhOdUV3clZSUWxtb3hFM3JaUTdEekVieEdMY2RFYVhtZ3BTWDJETkZFSlZHMW91NUxQS1NOTzFaN1NuMWdN?oc=5",
+      "sourceName": "Китайские автомобили",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbUhXWm8wcXBEMlNTTlpxUHdkaEJjZTlCckU5Sl9VUVR2em9kdlRqV2Vrc0RzWFZBMWtCOUZJZHQyZVBvUVYySzlvYXNqbU16SFAzeXZ4b29XdHF2N0VfWU5QSWpldmZ4allUYTRSWTc3ZlNWWXA4VVZ2OEl3NnpZWFZR?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T18:48:24Z",
-      "likes": 40
+      "publishedAt": "2026-12-05T20:50:17Z",
+      "likes": 45
+    },
+    {
+      "id": "p_cars_news_887615060",
+      "title": "Hyundai Solaris II, 2017 - Авто.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "emoji": "🚗",
+      "sourceName": "Авто.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CZElXVkVIZHlFYjJCYVRWakg5NkxSZE8zNm9Wb2YzMzhmOTROR1RpTmQ2NDF3Z1ktYTA4eHFnMTlOZm8tTzBlS3pZaHFIa1VjRzNVWmJ6dkVFeWlLZTRGRjhpTDB2dHJWY21iNUNYSmNwUjJWelE?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-05T20:09:29Z",
+      "likes": 68
     },
     {
       "id": "p_cars_news_4270382571",
@@ -47,17 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-05T14:02:35Z",
       "likes": 50
-    },
-    {
-      "id": "p_cars_news_1436563022",
-      "title": "Какие машины с пробегом россияне выбирали чаще всего осенью 2026 года - За рулем",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: За рулем.",
-      "emoji": "🚗",
-      "sourceName": "За рулем",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnclFtN2ZOM1pPTnJnTjN5OXR6bmMxdF9KRUFiMUpwcWZ1MWdFNjJ1LWhpS3FXRGZ1MDhTMlJUZHlySWxaenJfS1lNcTBqdW1KeDFubmd2d3lBUHlKZEhNWl8wTG1JaWd5RnFBYzBnNW5VUFQtc1owRdIBfkFVX3lxTE1uaXYxWnM3ZDhQbHdDQ0NuQ24tc1BzVnl1SWt5X0hDdjBxLTl4VkVzTEZXZWVIVWpWODZtdFVJVmpITzZvODJMM3dlRW5fTWdhbHV4UnRxSnVGWG14aVdLTGRCeEk2Rnd1VzZVWE9iTUF1RDNRcUhVM0NobmVrZw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-05T13:00:00Z",
-      "likes": 67
     }
   ]
 }

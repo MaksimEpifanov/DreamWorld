@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-05T20:24:39.121789Z",
+  "updatedAt": "2026-12-05T22:43:03.833634Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_3395557606",
-      "title": "Клуб НХЛ выставил российского игрока на драфт отказов через день после обмена - Sports.kz",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sports.kz.",
+      "id": "p_sports_news_3529797494",
+      "title": "Овечкин сократил отставание от Гретцки до девяти голов по общему числу шайб в НХЛ - Sport.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport.ru.",
       "emoji": "⚽",
-      "sourceName": "Sports.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnJoSXh5dkdGalVyalE2ekNWQ3Y0dmJPNVBuaVlZc0VDR3R6S0o0ZEtSb29PMHdtMW0yTHVPbTZSMlhFMEZYSkUwQkN5WTgwVWY5U0hrX2JzcEVpU3lGaG9NR2hsOUllNjBlbERneUZRd2pubXZTMHl3ZUV6NV9jMFVqcDhhM1MtaXAzNFo4eURsRTlSS2std0k4NDhuWC1WWmxwY2x4Wkk?oc=5",
+      "sourceName": "Sport.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbktEbVFPZ1VkaElwMFlxSzN2Zm9kc04tZkRYNl9qRDd2UnUzS216cXZSanNTUWJjQlo4LWdpY0doMTBoakN2T3FQLUlGUnpVMkNEZ05BQlVtdlJnak41VzBvRGVFMWItOHhNU3ZSSFo0OWFmYUNWRkxoRTZJcUxEX0U4LWNBWGtFLVBPRzB1VGwwamlhakUxT0tPdmc5em5zTHNjZmNpMDhHamZvUDNYejdlUEdtN29GcUtvLQ?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-05T19:59:40Z",
-      "likes": 25
+      "publishedAt": "2026-12-05T22:42:55Z",
+      "likes": 53
     },
     {
-      "id": "p_sports_news_3127586077",
-      "title": "Черкас об Овечкине: «Это похоже на гастроли» - airpress.kz",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: airpress.kz.",
+      "id": "p_sports_news_589954571",
+      "title": "Евгений Малкин и партнёры по «Питтсбургу» превзошли рекорд НХЛ - StavkiPrognozy.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
       "emoji": "⚽",
-      "sourceName": "airpress.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ITkI3Ql9MNW9VLUh2YTNoZE1nNjRBVUxpRUQ4T0diamdKd1BLU0ZSTWdpWk1ZMTZkZi12TW8ycU9kMnpGbHZEUzFuTzlScVdGR2J5Y0RraUhidHVYMzU0QWln?oc=5",
+      "sourceName": "StavkiPrognozy.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORDU2Q2tEaWw3dDRQbmxCVkFIWGt5XzBoZnQwQjN2NDNEamF5OHYyOVZfajhZb2RHSUdvMDF5ZlhXLVpBT1dMekU3NEpqUnl6Z29LajMwRmRDTTVmRExPTElNSHpPMS1PY1pIT2FWWHlFRWY0ODVGcFlNenluT20tb01EbjJCaUVON24yMEF4X3lRSjdMMEp1QU43QTBYNXB0R2dzU3VUcw?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-05T19:58:01Z",
-      "likes": 80
+      "publishedAt": "2026-12-05T22:36:41Z",
+      "likes": 85
     },
     {
-      "id": "p_sports_news_3030830419",
-      "title": "Илья Набоков вызван в «Колорадо» из АХЛ - Советский спорт",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Советский спорт.",
+      "id": "p_sports_news_2367959884",
+      "title": "Овечкин сократил отставание от рекорда Гретцки по числу голов в НХЛ с учетом плей-офф до 8 шайб - S…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport24.ru.",
       "emoji": "⚽",
-      "sourceName": "Советский спорт",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE55MXE4VTd4Rm5lY0xmTVJVRW5LcEZURzVWLXVMX2VZTWZndTVIMkg1WkRFbmluYjNRcWdkT0JfdHlobUdUeFdBWUxaR0lWeW91WUFuQnZBcHJzQnV2ZHZzLS14Q1VKak9qem9nVzlXbGtfYUNQdGRIU1RTOHF6UQ?oc=5",
+      "sourceName": "Sport24.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMUVmakxTeFlRZ1h5V1lKYnFFU2JLZjJUN1VEeTFJbWIwYlEtRHliOV9xZlRpZEZrZlFNLWYzUmVFM1VCR21nRHZiMXRFUklMc3V0QTNYMmtHZ0dkNlpKY2luVlZ5UERBZlJrTy1RS1dRb0lLcXVyRTk5T2tTRXN6OWdudWdNQ21yN0QzQ2F4ZmhHSXpieFhXLWx2b2NMR3lQT3VuVVB0MGNYRDdXamI3VTZuaWdMMk5IRGpRUUlZemNxZWZSMHJYRTA0ZFNMZjY1ZlhzOTF0VdIB3AFBVV95cUxQZmVyN0Y5WjBjS2IyWDBkT19kLW8tOXBleGdIbThpaEo0X21vTDNxMVlqQWpsajFuXzRkNVo0VUJKQzg5eE52d0h0THFIT2JnZ042UzZwcDJQN2x2bTM5NklSVThGQ3ppRjlDYlltemQ0d3MxVW1ja1BfSENIdmM0Q1l0b0dndzlNYXpjUWJVY19pVDFwandpekJXNXp4NDAxUVhTTlpTU0RhR3dEOU5VMTRucUZBNkNOaEFXNENneVdJYXlhRDVaaTVqbTBzUUY5bGNLQW95aVBwYjg3?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-05T19:57:00Z",
-      "likes": 88
+      "publishedAt": "2026-12-05T22:33:01Z",
+      "likes": 23
     },
     {
-      "id": "p_sports_news_4147280722",
-      "title": "«Вашингтон» показал Овечкина перед юбилейным матчем в НХЛ. Фото - Sports.kz",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sports.kz.",
+      "id": "p_sports_news_2826142358",
+      "title": "Овечкин забросил 931-ю шайбу в НХЛ и увеличил отрыв от Гретцки - 360.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: 360.ru.",
       "emoji": "⚽",
-      "sourceName": "Sports.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbEFJZktpMXM2Y3JkMmo2R203RDZqRXkzN0stWDJ4M3d1elc3bXBrSE9CWjJVZDZXc2V2QU5tMkpVV081Z0lsWElOZG1kRXZ3cUNLbkhnV1FNQTJYQVFfaFdwakVrLUdmQklWNklpRXVqODBVM1dRaTNkV01waVJ0RHB2bmNxM3hkTjVzVWx2VGRPbjEyeG00?oc=5",
+      "sourceName": "360.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWWpYaFFrRWtCLTV3X1J0aGNNU29OdnRkbTVYdzduVFRqTVpidkdUWi0yajlrVzhUekdtVFozc0lBb1A3OXBPWDR2MERwQnFwNm5wTE1xUThSdk8xUjlhbFBzVEhEazNVZ2JmeEtlOE1JY0g1QVFQcmZJUmd2VTItWndXZ2tHeUxBMjVlYTJYYzZpSWNXdFBXa3ZB?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-05T19:46:34Z",
-      "likes": 63
+      "publishedAt": "2026-12-05T22:32:00Z",
+      "likes": 16
     },
     {
-      "id": "p_sports_news_320086039",
-      "title": "Черкас — об Овечкине: это похоже на гастроли, но вот так он завершает карьеру в НХЛ - https://www.c…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
+      "id": "p_sports_news_2615163830",
+      "title": "Овечкин в матче с «Калгари» реализовал большинство и прервал безголевую серию - Матч ТВ",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
       "emoji": "⚽",
-      "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPc0ZhMHZybWZ0MlFfUUJwRjJIaC1DUnZJU1dTN25VdG9weVcwOHY3QThBYkpmUXVEcE1xemZna0pjRDZxbVB5MFM4OElLUW9fdFJYTXJDOHUzSVQzTGJsTWxIU0dwZnNBdXBBT3lZaUpGVkhUNVNUOXBoN0ZfYU9wS2lxMzdkeVFKbXhwTm9tWE5zTXl3Y0pCRGNzX3BZSS00dll4VEI3bXFwcHNMWkNzVGk2cUR4RUdRVVpsWm9Bbjd5dFJBY3RPVkdxY0E3UQ?oc=5",
+      "sourceName": "Матч ТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSHVibDFxZ0U4d3F4eDVyX3ZvSl9EQk9yMWY3Z0lSeGY5X2tIeWtORWw4U3ZrSl9pVFVHSmNESW1MZm8xdjNnRkFaV3Q5YmRsVl9SUkxtVXhJSFpzQU9EaE45RnRPUUxYTjM0blNrdHZ5eER1OUdIZTY0bzdQSVVmR1Z2OEltc0p1elZSTXVGbFNKNDlqYXYzcTlxdnV0YW01Y3F2WVBfQzdEYURmbHZnU0d0S1k5RndsVllFS3VzbmxSWnhzcHc?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-05T18:56:51Z",
-      "likes": 56
+      "publishedAt": "2026-12-05T22:23:11Z",
+      "likes": 7
     }
   ]
 }

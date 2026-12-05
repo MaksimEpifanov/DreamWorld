@@ -1,9 +1,20 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-05T20:24:39.121789Z",
+  "updatedAt": "2026-12-05T22:43:03.833634Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_art_news_721394597",
+      "title": "А писал ли Вермеер эти картины? Появились сомнения по двум его работам - Э Вести",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Э Вести.",
+      "emoji": "🎨",
+      "sourceName": "Э Вести",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNczZpWlBqM3pEdlpmYlJvVEV5X3poZkVQbHFwaENMeVNzYkV5Z2xqNmFFNmtpeVJoak82V1Izam1mLWJiS3QwYkU2OUlkUUg4OGJRZlJ0NUxWaDNCQXJBcmJqalhrQXRDaGdnd1JpUkFWQ21PMkZMY04zOVlaWEVVTXpxXzliOEZjYmY5ZzlGT1NBWDd0cmJuNA?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-05T20:47:16Z",
+      "likes": 90
+    },
     {
       "id": "p_art_news_537753504",
       "title": "В Музее современного искусства открылась персональная выставка Эльшана Караджи «Они говорят о нас»…",
@@ -28,36 +39,25 @@
     },
     {
       "id": "p_art_news_2407593796",
-      "title": "Как «Левиафан» превратил пустыню в пространство искусства - iznanka.news",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: iznanka.news.",
+      "title": "Как «Левиафан» превратил пустыню в пространство искусства - Iznanka.news",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Iznanka.news.",
       "emoji": "🎨",
-      "sourceName": "iznanka.news",
+      "sourceName": "Iznanka.news",
       "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd0o3MjlSdlZ4NEdCSnhSRmZFY080Rlc3QlRUUVpZYXVVOWVMLVFuRVJBUWpMSmdpYXdHS042SkRjUWktbFV6NFpkMGNsZnJZVUpjLWFVR0hQcDRYMkFJV0lZc29LdFF4XzBKZlA1TVhiVjZhRVQ2UGZVNmJvV3gzcTYzbG1yOVBXeGY1c2liU3Y5QTFtUTN5NjFQc3V6OVRjdWNZTA?oc=5",
       "tag": "Искусство",
       "publishedAt": "2026-12-05T16:40:00Z",
       "likes": 39
     },
     {
-      "id": "p_art_news_164717431",
-      "title": "В Русском музее открылась выставка Кандинского — первая за десять лет - «Бумага»",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: «Бумага».",
+      "id": "p_art_news_1008465008",
+      "title": "В Самарском художественном музее 10 декабря откроются две выставки - Самара онлайн 24",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Самара онлайн 24.",
       "emoji": "🎨",
-      "sourceName": "«Бумага»",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OUkdmQVYwT3R4dmxhaE5LRVdpY19DaklJVDVpeDJxektIUkFsaUJpNXUyU21QZDhSelJxN2pPZndnblFnN2pQcm5saHhEd3ZEelJHU1BsS1htVExWaUhYajgwSjJPNXppaHVj0gFwQVVfeXFMUHBSUFNWTGcxeFRDbm1WMGJWY0MxekVnYmxncEh1TU1RYWtRMUJMTk5hVWVEeEVDdnRQMXY0cDhhcUZ0dTJzTVRxdDBRSGxVUVJrNUZmdi1MOUg4NVlzQW5IekxKQjU3S25MWjNESFZWNA?oc=5",
+      "sourceName": "Самара онлайн 24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOREJ0TUx4ZXZVb1RXdjVrdzlvUkRKZmFmR0Q4WURqektPRWNub3QtR2dUNXFBUlMyZnpVVW1paE9Qdk5INFdiOFMydElDdU9EVlN6SEVMdFNGZFkzODlpaUpmREM2YW43SXlUbUtqQnhVWWtBeVl6WFFOczFrNmdCOXJrUlVDb1ZLMFQwd0Y1d0ZUS2FOSmNUTWQ5QlNET3BNS1E4OU1yMA?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-05T14:17:31Z",
-      "likes": 16
-    },
-    {
-      "id": "p_art_news_1567162421",
-      "title": "В Мурманске музей предложил жителям посмотреть выставки за 51 рубль - Newsroom24",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Newsroom24.",
-      "emoji": "🎨",
-      "sourceName": "Newsroom24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zYnB1bEpUNmZvbVpVRE1mY1pVT1dhMnE4MnVCZlkyblVZT2VUanZaRUZpUWFRdmxvSGx4bm9xMl9GRndsUDhtdlRsbkJpUVQteG9reTF5dzFfWVdKRmQyejdJdXNvS2hi?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-05T13:52:22Z",
-      "likes": 45
+      "publishedAt": "2026-12-05T15:27:17Z",
+      "likes": 24
     }
   ]
 }

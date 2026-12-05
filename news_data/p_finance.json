@@ -1,19 +1,19 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-05T20:24:39.121789Z",
+  "updatedAt": "2026-12-05T22:43:03.833634Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_finance_news_148846410",
-      "title": "Отзывы об Олесе Седовой: обзор услуг финансового советника - CoinSpot.io",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: CoinSpot.io.",
+      "id": "p_finance_news_2386090810",
+      "title": "«Легкий доход» обошелся в миллион: уральская пенсионерка поверила мошенникам и осталась без накопле…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Е1.ру.",
       "emoji": "💰",
-      "sourceName": "CoinSpot.io",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KM29wU2hmX01uWGhEWGRwUjZlVHFYSGRjaTRKYmZ6bWNmdTdzUG9jVEVRV0s4aFRIQTFyU3J3Y2t0VG1xUGhTbC1RSTRCb29XbHZ2STFTc3E3WXNG?oc=5",
+      "sourceName": "Е1.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95Um1JZXY3WHNHTWlsYmhiYmVpdlllVTFWY2Z2UW5HTm55OGctWElidW53RVFINGZCTUF6R1pVNk5JV1M5ekEyekNRSE9rWVdNOGtCWEcxVms2bVFpdU9HelpNTQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T20:00:12Z",
-      "likes": 27
+      "publishedAt": "2026-12-05T21:05:00Z",
+      "likes": 57
     },
     {
       "id": "p_finance_news_3360971950",
@@ -38,26 +38,26 @@
       "likes": 67
     },
     {
-      "id": "p_finance_news_949582203",
-      "title": "5 декабря в Москве стартовал предновогодний День финансовой грамотности - Newsroom24",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Newsroom24.",
+      "id": "p_finance_news_3932988760",
+      "title": "Родиться с капиталом: как страны создают финансовое будущее для детей - Казинформ",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Казинформ.",
       "emoji": "💰",
-      "sourceName": "Newsroom24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PZU1YblNiV2JRRXVHWU9zdmlMOFYtS2puQWk4QW9VMVpxb3o5T0k1VXdvQ2V1UGxVTXExSEtuWFdqbWRDWlQ0ZnpaUWR6bDlvejdjSGY1VXNLUjJtRk5RUHJ3QnhOeG5F?oc=5",
+      "sourceName": "Казинформ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUWxJY215LW1uY2RlZFBDV05YZzIxNENCVExoRGVEZGN5UHYyR3REVHFnMkZqMUJXbVl4X1Z4RDdKQWotOUdEREh3YS10TXNQZGNqQU9EMldQa0JQRWppRFhmbWZ4eFlTWm1iU3A1MXJiRTNoVnd0R05LV3o2RWhjT3lTQmR2V1FQQ1Npc3RqbkJxcXpsSW1ZQTYtaE5qUW9uUkRNYzAxZ3VGZ9IBqgFBVV95cUxQUWxJY215LW1uY2RlZFBDV05YZzIxNENCVExoRGVEZGN5UHYyR3REVHFnMkZqMUJXbVl4X1Z4RDdKQWotOUdEREh3YS10TXNQZGNqQU9EMldQa0JQRWppRFhmbWZ4eFlTWm1iU3A1MXJiRTNoVnd0R05LV3o2RWhjT3lTQmR2V1FQQ1Npc3RqbkJxcXpsSW1ZQTYtaE5qUW9uUkRNYzAxZ3VGZw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T11:18:26Z",
-      "likes": 43
+      "publishedAt": "2026-12-05T06:02:00Z",
+      "likes": 32
     },
     {
-      "id": "p_finance_news_2266466547",
-      "title": "Деньги больше не спят: выдержат ли трейдеры почти круглосуточную работу бирж - Правда.Ру",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Правда.Ру.",
+      "id": "p_finance_news_3414999071",
+      "title": "Как сформировать сбережения и защитить семью - Kapital.kz",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Kapital.kz.",
       "emoji": "💰",
-      "sourceName": "Правда.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLWlhZUNLbTkwYXpNQjQ1bDlfVDhyUjdNMkUtWDdjMENOcFBNTlNkYlM1UHhRTENndjI2b0RYVE5lRE84WENjazFWVUpaZ0RJZDFFQk4za1owTXhKblVMdTVGUUZlMFQ4NVFLanVQbm9nc0E2OGllQzdJNGtqUzk0SkhJdHFjV2c?oc=5",
+      "sourceName": "Kapital.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQUhaVmszQ2JYUC1OdmROR21lNnBSZEt4S2g5R1h4c0kySWpQMW9taUdCTnZ3aTFIMDJHbGVTVDRYOGJ2cEdpTEJzOTJtT2tUblMtQkZKYzVIVkVrcUJISU9CSlItd256QkV4TU9DdXhkODZQX2N4TGp0d3RQbUxKdk9vNTNwMVdnd2xUWQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T10:27:00Z",
-      "likes": 83
+      "publishedAt": "2026-12-05T05:37:19Z",
+      "likes": 63
     }
   ]
 }

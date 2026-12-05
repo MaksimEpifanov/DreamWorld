@@ -1,9 +1,20 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-05T20:24:39.121789Z",
+  "updatedAt": "2026-12-05T22:43:03.833634Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_travel_news_82244211",
+      "title": "Маршруты растут, а пассажиры исчезают: как меняется карта полётов при падении спроса - irbis.spb.ru",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: irbis.spb.ru.",
+      "emoji": "✈️",
+      "sourceName": "irbis.spb.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUnJxOHRSeXF0QWJ2ZXkwdERVMTlnREVHcUlGNDUybk1Rc0pUQnlEQmY0UkNadTQwTXJ4WVI2SmdYcHRDUGtiTXB0LWtjLW4zekpiOFpkS0NmTXFYbVl0bmYwYVFfZWFoTFJZc1RLTFpQazhXQTZRVHRFZXdHQmp6dU5HVzg5akN1eWk1Qlc2eVpKX21Pek14bV94REJJdFlfNW45M2ZoSUliNHhVMWpfeU9XQzEwU0FSNDVsYmhLZWNLT1Zl?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-05T21:42:53Z",
+      "likes": 75
+    },
     {
       "id": "p_travel_news_2672283278",
       "title": "30 дней без визы: как новые сроки упрощают поездки в Китай и какие цели требуют для оформления - ir…",
@@ -16,15 +27,15 @@
       "likes": 59
     },
     {
-      "id": "p_travel_news_3563614774",
+      "id": "p_travel_news_2273099462",
       "title": "Азия готовит совсем другое путешествие: в 2027 году привычные маршруты приобретут новые смыслы - Mo…",
       "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Moneytimes.Ru.",
       "emoji": "✈️",
       "sourceName": "Moneytimes.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FLV9vZF9OeVhMMGdKR2JhZlI2bUtxeWpCdi1kLTlYdnRBcnNJRjY5Vktidko3Tm82Z2NPeHFIVndqcVVGSG5tTm9jNnlOVnREekp1UmJCWi1GSFI0Q1dvbl9fb2NfVmtmS2k40gFrQVVfeXFMTkUtX29kX055WEwwZ0pHYmFmUjZtS3F5akJ2LWQtOVh2dEFyc0lGNjlWS2J2SjdObzZnY094cUhWd2pxVUZIbm1Ob2M2eU5WdER6SnVSYkJaLUZIUjRDV29uX19vY19Wa2ZLaTg?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10bjBCYVZhcVNGUnp0WW5FYkw2YzJ2YzRpaFBVUF9WcENDYjFwdkZiLXIwUWl3Sk8xWVlXZ2VacjRac3BHNnF2MHZhTXAyaHFNWkpKMklSV25BamZ2Q3V6UlYyMnpZZ9IBa0FVX3lxTE5FLV9vZF9OeVhMMGdKR2JhZlI2bUtxeWpCdi1kLTlYdnRBcnNJRjY5Vktidko3Tm82Z2NPeHFIVndqcVVGSG5tTm9jNnlOVnREekp1UmJCWi1GSFI0Q1dvbl9fb2NfVmtmS2k4?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-05T18:29:40Z",
-      "likes": 29
+      "publishedAt": "2026-12-05T18:29:35Z",
+      "likes": 14
     },
     {
       "id": "p_travel_news_686067684",
@@ -47,17 +58,6 @@
       "tag": "Путешествия",
       "publishedAt": "2026-12-05T15:43:01Z",
       "likes": 42
-    },
-    {
-      "id": "p_travel_news_580341984",
-      "title": "Представляем туристические услуги в Хошимине немецким и австрийским туристическим агентствам. - Vie…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
-      "emoji": "✈️",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLU9NeGFUSlB6SWU3UUpjeG0wSWlNRS1GS0FfWHB2b0NiT1l6U2VybUREdU9vdV92d2tRNWlwd2IwbkNTZmZGaUZkcFBVMlpKYzQ3cGdBVFM1SHFxWVBEb1dEUGJxd01BUk1aX3hKSDNzRGVsNC1JT2c5dkE1aU92cFhqN2wtWi1vdVdIa245azk3TDRMOW9MRzktRk05OU81ZTBoQWtyVko?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-05T13:43:17Z",
-      "likes": 15
     }
   ]
 }

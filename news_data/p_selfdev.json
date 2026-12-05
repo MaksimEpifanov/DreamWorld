@@ -1,6 +1,6 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-05T20:24:39.121789Z",
+  "updatedAt": "2026-12-05T22:43:03.833634Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
@@ -16,17 +16,6 @@
       "likes": 86
     },
     {
-      "id": "p_selfdev_news_1551713206",
-      "title": "Хабиб Нурмагомедов назвал главную мотивацию в карьере: «Хотел доказать отцу, что могу стать лучшим…",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: prospect.com.ru.",
-      "emoji": "🚀",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZVFKWGtOZWI3THVUazdzRF9xNGNOVmN6ZlJpV3Y0ejhUTDZNTnhnaWtSWE56cm5oUHpfN0o1RGxsTzltU2ZkUzZoRW5yZUNxVGkxd0UxX0czNURBeGh4X0g3LVl3R084SElWTjQ1X0hoLVJMRUE1SzR2Q21ZbG1nNFVUWkpLUFhLcVlfZ2lUNXF1a0RzUUZNdDFwcWdzM3VWM0tOeUdQZWFnT2U5ckFDRUdJTkd0UndhWVRaVkNQTXZycDl0NDZFOTVKbzRTSk1mS3YxWkxBWDlZZw?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-04T20:43:56Z",
-      "likes": 62
-    },
-    {
       "id": "p_selfdev_news_1876664063",
       "title": "5 признаков того, что ваше саморазвитие стало побегом от реальности",
       "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Psychologies.ru.",
@@ -36,6 +25,39 @@
       "tag": "Книги",
       "publishedAt": "2026-12-01T05:05:00Z",
       "likes": 69
+    },
+    {
+      "id": "p_selfdev_news_2561145541",
+      "title": "Саморазвитие не работает",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: habr.",
+      "emoji": "🚀",
+      "sourceName": "habr",
+      "sourceUrl": "https://habr.com/ru/articles/868722/",
+      "tag": "Книги",
+      "publishedAt": "2024-12-22T03:37:00Z",
+      "likes": 46
+    },
+    {
+      "id": "p_selfdev_news_4197845330",
+      "title": "Саморазвитие: пять способов инвестировать в себя",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Учительская Газета.",
+      "emoji": "🚀",
+      "sourceName": "Учительская Газета",
+      "sourceUrl": "https://ug.ru/samorazvitie-pyat-sposobov-investirovat-v-sebya/",
+      "tag": "Книги",
+      "publishedAt": "2023-11-26T07:32:00Z",
+      "likes": 84
+    },
+    {
+      "id": "p_selfdev_news_2409537725",
+      "title": "Что такое саморазвитие личности",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: woman.rambler.",
+      "emoji": "🚀",
+      "sourceName": "woman.rambler",
+      "sourceUrl": "https://woman.rambler.ru/love/51683663-chto-takoe-samorazvitie-lichnosti/",
+      "tag": "Книги",
+      "publishedAt": "2023-10-30T07:53:00Z",
+      "likes": 61
     }
   ]
 }

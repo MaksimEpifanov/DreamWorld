@@ -1,19 +1,52 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-05T20:24:39.121789Z",
+  "updatedAt": "2026-12-05T22:43:03.833634Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_3544687724",
+      "id": "p_tech_news_4019199641",
+      "title": "Инвестор Anthropic призвал остановить обучение ИИ из-за угрозы для человечества - Today.ua",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Today.ua.",
+      "emoji": "💻",
+      "sourceName": "Today.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMzRrZUMyVkE0UEtPT0lmTmNjN29JWkpuTDFnRWNQSFFleHpaNUdVbTFEWXI3SzltM1NLX0dIYlh6b3RyZVJXWHJ4OU5OZHZYOWZuSmF6bklNeWJONXhuTERIVkJPdHhJYk5WdHFkMmtEcTRDZl8xVTAzanJ6RTk5SVhMR0NTdjVhbkRNNUZwMmdMQ3hnTFRBdk5NeERiRHRsSkgwQk55cFVKdURSeXJWNUhkakM4SEgwMzRXZHZ6RmM3Z3FVMTJQN2htTERNVXVua3JFaA?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-05T22:21:00Z",
+      "likes": 28
+    },
+    {
+      "id": "p_tech_news_3392222063",
+      "title": "Wylsacom: дешевые смартфоны исчезнут, а вся техника подорожает на 50% уже этой зимой - prospect.com…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "emoji": "💻",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeEVnUktaeEQ2SWVPYWNSdnhuUVdtM3BWUTJlY0FhNXVzQnk2dzBoOHB4bFkyOFVKekZBRjlaU29yajF6d1M0Q05aSGZBbnBBbmR1Z0pKVWtreDVZdy12Q0tCQXE4Tm5WWFdPWVhUSnFFYVpaYU9ZUmxCbjFTZGVZZC1MeHBSUmZtbnlxaHZ6NjZOdkF1SGZFd2N1UHNFLTdvNkhsNkJsQS15WldMck9CLWROZVJtR0ZoTkd0ZnV4R2dxSmxL?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-05T20:24:27Z",
+      "likes": 75
+    },
+    {
+      "id": "p_tech_news_4055687758",
       "title": "Meta готовит собственный смартфон: зачем компании целая экосистема гаджетов - Знай.ua",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Знай.ua.",
       "emoji": "💻",
       "sourceName": "Знай.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbUdvLTNzWndFOHdlSHppaTU0UU14aEprdXZhOVdSOTFXd0ctVmJpb3owQ1NaZVVLazV3V1g4S2poYUVtTmxVbDFNYmZHM1JkdUVhZzFJWmhsRTNUd216NV91ZXk4Qk5WRndFRUo1d3RReS02QXdOaXFJQm9qN0RlLWp1eWx1WlZFMHNpMVItQ0ttcmNHdW1LVVJvUU9aa0tlTnVWc0Z6QnhUbknSAbABQVVfeXFMTlpZX3pMMWt2bl9JX0xrWjRlTTdYVEZmeFN5bW1uQV8yT2EwRk1qTGpCSE5YMmgtTS1nTmJ2ZnFUMkxPN2lHcm5uLXM3WmZ4STlpdUxIcENFNnpxNXBjSENrSjBfSlNDdlBMUlNwUEZEQWVOdkNSbHo4V205a3czZkZ2UDc4U1BNcEs2SEMxaUFSTDZzTHhQQzk3MDNQdjA4UXQzeFJ3VFMyRDVha2ItRVk?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWllfekwxa3ZuX0lfTGtaNGVNN1hURmZ4U3ltbW5BXzJPYTBGTWpMakJITlgyaC1NLWdOYnZmcVQyTE83aUdybm4tczdaZnhJOWl1TEhwQ0U2enE1cGNIQ2tKMF9KU0N2UExSU3BQRkRBZU52Q1JsejhXbTlrdzNmRnZQNzhTUE1wSzZIQzFpQVJMNnNMeFBDOTcwM1B2MDhRdDN4UndUUzJENWFrYi1FWdIBsAFBVV95cUxOWllfekwxa3ZuX0lfTGtaNGVNN1hURmZ4U3ltbW5BXzJPYTBGTWpMakJITlgyaC1NLWdOYnZmcVQyTE83aUdybm4tczdaZnhJOWl1TEhwQ0U2enE1cGNIQ2tKMF9KU0N2UExSU3BQRkRBZU52Q1JsejhXbTlrdzNmRnZQNzhTUE1wSzZIQzFpQVJMNnNMeFBDOTcwM1B2MDhRdDN4UndUUzJENWFrYi1FWQ?oc=5",
       "tag": "Технологии",
       "publishedAt": "2026-12-05T19:50:00Z",
-      "likes": 4
+      "likes": 92
+    },
+    {
+      "id": "p_tech_news_893744914",
+      "title": "Путин: инфраструктура «Сириуса» ускорит развитие федеральной территории - Ведомости",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Ведомости.",
+      "emoji": "💻",
+      "sourceName": "Ведомости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXM3Q2M4cmVROGIyeHRabElIMDdlbnpQQnkzWDNQZm94eUNXbk9ndWNjd0s2bEwzWGZVQXFiNzIzdWFBb3FrcWZpcWZFbHE1bjZwRl9heWNoM2J1djNVMnVER19BNVphTXUyemdiWTdodkM1MTFZRFpFbFhIYzd0WjBSZy13UVE?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-05T19:45:37Z",
+      "likes": 10
     },
     {
       "id": "p_tech_news_2856811786",
@@ -25,39 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-05T19:30:58Z",
       "likes": 6
-    },
-    {
-      "id": "p_tech_news_1611827495",
-      "title": "OpenAI и Anthropic ускорят переход на постквантовую защиту - itzine.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: itzine.ru.",
-      "emoji": "💻",
-      "sourceName": "itzine.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN1VrTG1YWjRzS05RbHpfX0F0bUxseTdWX1pOa0tfVmtCNVFqZGtDS1BGd1FpSjJrWHIzVENrT2VEMmdUOUc5QmxwWG03YWlVWmc3b2pHaGh4STBoRk1GeUE0TWJnMjdpZ1dLZk9lWkxNMGo1dGh2X1JZT3lFb0pNaTI5U2g1UWRqZ3ZuODZrWHNXUdIBmgFBVV95cUxOUGh6X3lNbFYyYWhJaTZlRVBQMGlCeWJJdDBmZ1o5QlZ5SVd6RTVsbURxMnIwaGwtNXJOSFpGWEY2RmNHY00yaHptenMzTXJ0YmVHbjBTQkpMeHVVU2F1WXA0NWw0TUlPVzFIdHJ1Sjk1ekdaNG15LVRiRUliOGhXMWN3elNaQlVxbk9LdTZOZ2VOYXFpeEhnY3R3?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-05T18:46:26Z",
-      "likes": 9
-    },
-    {
-      "id": "p_tech_news_2516388173",
-      "title": "Google представила MedGemma 2 — ИИ-модель для медицины с автономной работой на смартфонах - iLenta",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iLenta.",
-      "emoji": "💻",
-      "sourceName": "iLenta",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0RFJpX0VnUUlDVC1SV0lxZWxzdVc3UEhhWktTRmVQTlRHSVl3d2lpeE1ZdHo1QkJweUN1UFVZcW1OYVdtWjBXdVFmYw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-05T18:09:00Z",
-      "likes": 33
-    },
-    {
-      "id": "p_tech_news_1413662929",
-      "title": "Русский ИИ-чип за 5 миллиардов: кто в РФ делает нейропроцессоры и где их печатать - ТЕХНОСФЕРА Росс…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: ТЕХНОСФЕРА Россия.",
-      "emoji": "💻",
-      "sourceName": "ТЕХНОСФЕРА Россия",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Jb3RZbUVBZ2tFb3d5aUh1NVU0VWxHMW5rUk9tRVVIZUNtdndydlJwYjJUTUdlcjgzV29pOU1vTEtEbFU4VkxRN1RyMA?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-05T17:50:53Z",
-      "likes": 59
     }
   ]
 }

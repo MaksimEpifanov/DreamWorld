@@ -1,9 +1,20 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-05T20:24:39.121789Z",
+  "updatedAt": "2026-12-05T22:43:03.833634Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_1228444624",
+      "title": "Битва чёрных на МастерШеф Профессионалы-5: кто не справился с секретными боксами и покинул кухню -…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Meta.ua.",
+      "emoji": "🍜",
+      "sourceName": "Meta.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORnJOM0l6OFVJcUZsYmlYUXZxc2IxSjFJa2d5RV9RYmp4a1VMWWh2MXZ6Q3VPSUdZQmhYQkVzZVItU1ZXM21WMjJ4QTQtQ0RkUlJWTGxnLUZfYTU2V1A0RGFVMi1FR0V3a3lDdHNrajlpd3ptbThNQ1pyRF9FUHFJUDdTWUlCWDU0NHRHV0drU2JOVkxQYmlMQ1h4ckh6UVRKUHNESzJnV2R0NjZ1UUdNVVBRdjM0Sk1GemVKejNodXl1YmFqMmNUQnYzT08xSUxaRnc?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-05T21:06:00Z",
+      "likes": 29
+    },
     {
       "id": "p_food_news_2618379931",
       "title": "МастерШеф Профессионалы 5: рождественские блюда – какая команда победила в битве \"12 блюд\" - Meta.ua",
@@ -47,17 +58,6 @@
       "tag": "Кулинария",
       "publishedAt": "2026-12-05T14:55:16Z",
       "likes": 79
-    },
-    {
-      "id": "p_food_news_698573921",
-      "title": "«Рецепты на удачу»: «Дежурный по кухне» готовит новогоднее меню для любви, счастья и достатка - tvm…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: tvmag.ru.",
-      "emoji": "🍜",
-      "sourceName": "tvmag.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRzBsNXQ0RVl1R0VNQnpxVDhLeTF1Qkd4RTBnMXFFcnIxSHRBSDFWWjNWZjFZVHdTSURZOGV4bDNTV21TSzM4M2FiTlJVcU01cHp3QnJiaTZoNEZSNG9tUy1nR19BYlR3eEdwZ3p2bUJtNEVlNWcybHBUU2lEYmxtUk0tMko4NGdmQ3MtSTYySjVDQzFuUEczRUpRVDI3RE9jLXZtSkRRZ2pUU3NILVBzamc5VVE2X2t1QXR6Tw?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-05T14:12:23Z",
-      "likes": 19
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-05T20:24:39.121789Z",
-  "source": "google-rss+bing-rss",
+  "updatedAt": "2026-12-05T22:43:03.833634Z",
+  "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gardening_news_2889173139",
-      "title": "До 30 перцев с одного куста — эти сорта удивляют урожайностью: какие семена стоит купить к сезону 2…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Peterburg2.ru.",
+      "id": "p_gardening_news_3842820689",
+      "title": "Свежий урожай к Новому году: как вырастить зелень прямо в квартире - Мой ГОРОД",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Мой ГОРОД.",
       "emoji": "🌱",
-      "sourceName": "Peterburg2.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVUw3ZHZWdjl2VENRXzBqZXRDWmp3V21VTnhrcVVwVUw5MTdzeGZjRWt3RFBVVzhkVnpnUXlMVENucDhRb01DR3ZQZW1wQU1YR2NtWUZaZDUwVDRyR0JRZ1ZidXUxTHNMVjA1ZkFwYldBTXQ1ODA3S2RzTTI5SU1EUHNNUFc4cFlXdFgzZmE1UU9lZkJISDlfXzZBM0ZjT3VBbXfSAaIBQVVfeXFMTVVMN2R2VnY5dlRDUV8wamV0Q1pqd1dtVU54a3FVcFVMOTE3c3hmY0Vrd0RQVVc4ZFZ6Z1F5TFRDbnA4UW9NQ0d2UGVtcEFNWEdjbVlGWmQ1MFQ0ckdCUWdWYnV1MUxzTFYwNWZBcGJXQU10NTgwN0tkc00yOUlNRFBzTVBXOHBZV3RYM2ZhNVFPZWZCSEg5X182QTNGY091QW13?oc=5",
+      "sourceName": "Мой ГОРОД",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdjRCbGJwUEdwYXBIdnhwUTRTblBraVc4YTlTQjB5blVyaWtJYnNVQXVHbkJLcWFKcFQ5dDNUc0ZSa0VTUjhnQlN0MGJqdXdRRHY2ZjBjZ0ZpTjh6UTdBajJQOHVxM0dOV0xsQWMxSzYxb1dyLTlyUmlBWUk0Z3NQenBuT0JIQU1xVW1Xdy1nLTRyMDQ?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-05T08:36:00Z",
-      "likes": 39
+      "publishedAt": "2026-12-05T18:18:00Z",
+      "likes": 52
     },
     {
-      "id": "p_gardening_news_3660725364",
-      "title": "Удобрение огорода в декабре: готовим грядки к весне",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: УНИАН.",
-      "emoji": "🌱",
-      "sourceName": "УНИАН",
-      "sourceUrl": "https://www.unian.net/lite/ogorod/kak-udobrit-zemlyu-na-zimu-podgotovka-gryadok-k-vesne-13579368.html",
-      "tag": "Природа",
-      "publishedAt": "2026-12-04T05:28:00Z",
-      "likes": 91
-    },
-    {
-      "id": "p_gardening_news_2967156634",
-      "title": "Сильный снег способен повредить сад за одну ночь: какие растения следует защитить",
+      "id": "p_gardening_news_297152342",
+      "title": "Растение теряет листья и засыхает: как восстановить его с помощью перекиси водорода - Главред",
       "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Главред.",
       "emoji": "🌱",
       "sourceName": "Главред",
-      "sourceUrl": "https://glavred.info/sad-ogorod/silnyy-sneg-sposoben-povredit-sad-za-odnu-noch-kakie-rasteniya-sleduet-zashchitit-10818029.html",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZEpVMzVqSXREbFB1bDZYSTVkQU45T1ZGTTZsZzloRFJqM2U2UjViWG4wdEdRaV9jQzdCaEZDMlVmbVZWOTF2bWhBOHlUV05jWURBaXdFM3VLMXJUeFZnMDYwdkRiSlhIU2loN2FRaFAzVnRVVDY4WmZ3dFMtamNxY21GRnk5SVBXYzRaVkcxRTZnb0xlTXBZMjJFWUxTREtmbXd3V2JwVUFDTVlEcXZaRW1rQnZuaUdDdUJmSjBJY0xxeFVNQmfSAcsBQVVfeXFMTWtoVWtZcnhfWEQzcXpGbkRhOFY2cUx4S0xJTENwSGVCQkktNnNNdmQzS3hJbFdpV0ZpMEF3WTJDRnJsOUlNcEtGT3dxMFlwb3ZDY3pMdWlfMVN1SWxfaXlEaWF0RFZHdl9reE0weFFnbnBqOVluZl9rNmlkSmR3bVgza25Hc19NSEdQS2ctOGZRVmtRZnFqMXJ1YmVfZ2JLdkdPdi1wX1dydDMwSTE2OTczMjRWZGFYMWNKR1hFUjE0U1NpSlBWV1hBRjQ?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-04T05:02:00Z",
-      "likes": 44
+      "publishedAt": "2026-12-05T16:52:00Z",
+      "likes": 58
     },
     {
-      "id": "p_gardening_news_1027677038",
-      "title": "Огород на подоконнике зимой: что посеять дома и как не получить вытянутую рассаду",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Кубанские новости.",
+      "id": "p_gardening_news_3110555178",
+      "title": "Свежая зелень всю зиму: как правильно посадить лук на подоконнике - Главред",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Главред.",
       "emoji": "🌱",
-      "sourceName": "Кубанские новости",
-      "sourceUrl": "https://kubnews.ru/interesy/2026/12/03/ogorod-na-podokonnike-zimoy-chto-poseyat-doma-i-kak-ne-poluchit-vytyanutuyu-rassadu/",
+      "sourceName": "Главред",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeG5wVEZJa3NHTmpuS1drNGY2SnhjaTBubXh0X0N0NGIwb05QdnBwNk1SUHVzWUo4WUx3NW1xc1NMUHlCX2E5MlJibHJ2YmtEbmlWNnA5Vy1ja1FDUEs2VVU4Zy1oMWNSLUVkZmpSaG5QckRUSU9RUzNmeXk5eW5TcThYWmlhU0QwREpHVFRxaFpPYzhFZE55SnV1MmFlZFhHZGZkMHdGaGl0QdIBrwFBVV95cUxOdmM2X1lnZ0p1SFJzSmxWRk1mLWdYcUo0aS1tTEZ5MXBENUlRUzdUeDV6dC1LaUFXem9OVFBtczM4SnRSN3lNMjBpS2dXV19uQWZWQW9JWTdsRkd1blVJZXpqV2ZaU01oRHVSSkUxdk5CRkdud0FnaDNWYWZvRGZrallfWWZkY1prNXJzeHEyakU1c1pCZ1ZLSjhrR21Na095QXJsWmZLcVd5VnJYbi1F?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-02T16:00:00Z",
-      "likes": 12
+      "publishedAt": "2026-12-05T16:01:00Z",
+      "likes": 65
     },
     {
-      "id": "p_gardening_news_3674246552",
-      "title": "Огород засыпает, но не весь урожай обречён: некоторые овощи становятся вкуснее после заморозков",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: NewsInfo.Ru.",
+      "id": "p_gardening_news_3900441875",
+      "title": "Всего 4 соседа — и малинник не узнать: агроном рассказала, что посадить рядом для двойного урожая -…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: EAOMedia.",
       "emoji": "🌱",
-      "sourceName": "NewsInfo.Ru",
-      "sourceUrl": "https://www.newsinfo.ru/news/garden-first-frost/976034/",
+      "sourceName": "EAOMedia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE16QkI2cHZpbmg5WU5FWnk4ZDFSMVdBTnNsSU1TeXh2Sjd6VUpreFFCaEl1SnNQeG8wZUlsSTVNVjRBSktTYkVmRg?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-11-28T12:17:00Z",
-      "likes": 39
+      "publishedAt": "2026-12-05T12:24:00Z",
+      "likes": 55
+    },
+    {
+      "id": "p_gardening_news_4250385547",
+      "title": "Красота круглый год: какие комнатные растения выбрать начинающим цветоводам - Вечерний Барнаул",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Вечерний Барнаул.",
+      "emoji": "🌱",
+      "sourceName": "Вечерний Барнаул",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWjFueHFKaTM5SjJkSlM0ZjNkRVN3VFU0R0c5NVNwb2tINHUzUHhzRVgzVlhESGE5aXpuaEJVZGJxSWpZR3Q2SnNNN1huMHJxdXc5d055SzBJMWZCRk11VURrckpzRlJlaWdTN1VndHQtWXd2YXhrVXl1TjdFZG9SX2hURzBwNm5qTkxkeThhQnBJQlZvUk44c09sSnFHcUVPODNsd1U1TU9MYk01V1NlRXZ3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T10:57:23Z",
+      "likes": 51
     }
   ]
 }

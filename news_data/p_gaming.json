@@ -1,9 +1,31 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-12-05T20:24:39.121789Z",
+  "updatedAt": "2026-12-05T22:43:03.833634Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gaming_news_3263030772",
+      "title": "Warhammer 40,000: Darktide — более восьми минут игры за сестру-послушницу - GoHa.Ru",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
+      "emoji": "🎮",
+      "sourceName": "GoHa.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmNMY2VzLVRQZVpnZ0NrakZWT0lTVDlHcEFRVG9OZjdCbFdPdEZJZjFqS3NRUHZBXzBvbzl1QkpsNDlUa3ZFeEw3Nk1GZGxidEhOS3lsR1YtZy1MOFotc3ZmT3JkOHVBUFZBR0VUS2V1R05jb3ZabnlHVW13YldwZDV6a2NteGEyenhyYzlCU2NuOEFoTWsxaVR6a0Y?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-05T22:02:37Z",
+      "likes": 41
+    },
+    {
+      "id": "p_gaming_news_3038195995",
+      "title": "Фанатский порт GTA VI на ПК получил настройки от Low до Ultra и 23 FPS на RX 6700 XT - GameGPU",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GameGPU.",
+      "emoji": "🎮",
+      "sourceName": "GameGPU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSV9TMlFiRm9YUnJJOVFnbDFWd3JfcEUtcnl3UEtsTjBfeXdHblhSSXVoNF9iNmtlMlF5d1ZyQmNnZFNwRVQ3UldLaUNsSnBRYnlxNjVEVUVvVUpnQkp4bnk5c3dCTGRDUGVnVmxEQmoxb29tbXRWM2hOT3E2anhIVnVmMjNXb20za2hubHBkbGxyZlZKcFF1dlNhbnM0Z3VhUW1lendWbEd4Tm9KaDgtOE50YWNvUQ?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-05T21:35:11Z",
+      "likes": 60
+    },
     {
       "id": "p_gaming_news_1566756726",
       "title": "Новости Game Pass за 28 ноября - 5 декабря: много новинок, анонсов, игр к удалению и прочее - Newxb…",
@@ -16,6 +38,17 @@
       "likes": 84
     },
     {
+      "id": "p_gaming_news_3744406139",
+      "title": "VALORANT: Cloud9 покидает киберспорт спустя 6 лет - games.gg",
+      "summary": "Кооп, рейды и вечерние катки. Источник: games.gg.",
+      "emoji": "🎮",
+      "sourceName": "games.gg",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPbElGR0RUM3hTZWVPQkhDZDVkcV9pYTZuQW54V2FCQldxWnQxRHpDb1pYcUhTOWlrQ1A5VzFFQ0RaRWFoRFhYZC1WMGxJMXFqdExLZ1ozZUc1Nnoyam5QNnZxT05EcjMtc3MybFFfRzYyYTVPU1BIX3pPcmQ2YUc5Z0Ftbk5GX1JablVpWVNqT0JMZ1p5LW03SHp5YVAzaXU3YVF6Vk14YU11eFNjek1HVjFrX1lTeXpwMHpvZmNzZk5wM1JaZ0JwUTJ2d1E5R1JCS3FIb3JiQ2toRzlpMFVCT2hGMkZCbndydnhVLTlJbEJMXzRTdXNmWnRCLUhrdzE2d3l3SlBnR2dNUVR0bWhEV0hSU3hfbTRqNEtmbjB2Y29Nbko5Xy02dmhtdVVKVEhzWVNVZ2kyaG9kRjV5ajNvNGNjWWU?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-05T20:19:04Z",
+      "likes": 20
+    },
+    {
       "id": "p_gaming_news_3083601679",
       "title": "«Новой игры не будет»: об аресте «Джейсона из ГТА 6» рассказала прокурор Вашингтона - RTVI",
       "summary": "Кооп, рейды и вечерние катки. Источник: RTVI.",
@@ -25,39 +58,6 @@
       "tag": "Игры",
       "publishedAt": "2026-12-05T20:08:22Z",
       "likes": 40
-    },
-    {
-      "id": "p_gaming_news_1121038756",
-      "title": "Clair Obscur: Expedition 33: продажи выросли после победы в номинации «Игра года» - games.gg",
-      "summary": "Кооп, рейды и вечерние катки. Источник: games.gg.",
-      "emoji": "🎮",
-      "sourceName": "games.gg",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixANBVV95cUxNOVJhTGxzZ0pwVWpkMlJuVnRYeWZVSU1jY29qNXZQUWZCRENtcXhjVF84elhqQzlYWVZyX1lyRkV3SU1QT0k0M2FCNHBoQlV4S0NKQmlra2x3ZFlXZC12Q2JPa05mZlhDN25uUHdEN2N4U1JPbE9PWm14UUVMVGU2VlYyMEZqVjFJRFBuSUVYeENjTm1DNTFZVlI0em4zLVFzd2dSWWotWU1rUzBiN0JLVjJwRTlVTDFJNjdOaER2NENBQ0luUExVWnVtMGIzM0FxSmV1YmVpSXZhQUhteG03ampULXIxS1JNYWNKSEd4c3FpcUk4UU5Sa2VmYVdKMWN5SFhsYzNoTGJzakM0SmV6S3ByNnVaZXNqMFFVdS0zcmRCOVZuNzFGbHpEaEJUUGk5SGczNUpnTC00MHlxYWNuR3BUT1ZwbjJpbGR4VkZRRmhwbjlCVnZxWnFoSjZITFdCaEpCQnBIQXRKTWg4UGF1ZGJLN3Vra09RSkFWYl9WY18zWk9EYlNkOFNkOXNHVTNldkJ1UVlkVnV2XzVHNlVfVk8wVFRNRGFsRGtWSlJ6X21JQ1liLXgzeHFsZHRSWEotNC0zMw?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-05T20:04:08Z",
-      "likes": 29
-    },
-    {
-      "id": "p_gaming_news_2355404791",
-      "title": "В Steam вышел симулятор расчистки свалки, на которой нужно найти потерянный биткоин-кошелёк — он пр…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
-      "emoji": "🎮",
-      "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPR2hlbDhsVzZJQnlLZ0Q0TTVfZTV2YjJJbUI0UkcyX1p6clp1YUlQRFQ5N2tuU2RYdEY0b05LbC1zN0JCMml5ZkU1c2dTdktWRU1YLS1PYjlMUng1OVg4R2NOT3hsbXdPYUdKZi1NM21LemR6Rm9kdWFkSERucEVBMzVaWk54T2ZqV0FzY1lvSHBPXzBQUEJpZTExZldGR1RxeVRVbUVMVWNxZ0p0SmU2Zm5VSmdicEhTZ3lXdk1qV0tzTjhodlJjVGhfUFlaWkowN2hkT2tuRFFLZVJ5SndKYVN0UUdFV3FfaHloclVUTnTSAfYBQVVfeXFMTlk2TjAtSFlCMXZDclNyM1hfUVFUZFZnaktGRlFzb0wtRzQ3NlFCSVh3dVNnMFlxaWJKaW5xQ3ppT1E4LW5iUkx4WnZKZERLOEp0NGxlclpOZ2h5VWJqaURFNklBZ2lYUkdvOS11OVJNMk1qeG05NU5tanlCeEdFeWZ3bXBESXgweTJpc0k5blVDdFZCSmdTNm9FaFBYc2dMLWJUY2Y2aVhZSHZ2aThBbjR2SWRxd3hHb3NuSlhLbXRPU1JYU3FjWVU1V1NjTXg1cDNmY2Z2OWxHU25YRExSRVl6S0FfWWFSbXF4bnV0dTJ0OTJ2R1d3?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-05T19:52:00Z",
-      "likes": 48
-    },
-    {
-      "id": "p_gaming_news_3935213754",
-      "title": "Вышло ПО ZeroHook, которое без всякого разгона может увеличить производительность в играх вплоть до…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.com.",
-      "emoji": "🎮",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOd1BKbGFoNl83TjlXcWlvV1dodE5vTXdzcThlandOWUJVOXA0Rmtyd3JkOUlmRFJiN1ZpSGI0Um1mNm5PNTlWQVpUYWVjMktEZ0R0YWlzOWc0MVlhXzk5WXdPUzdZZWd0X0dEdzl6ZVNzNWNuNE40bk1oNjFYTERST1Vvc2xKQm5PX1RubDNsNU9RbHZyX2dsVVA2R1VKTmdQSVhnYnMyU3B3Q1I1SmtldHM2eTFNMEk3T0JyOWJqeTg3N1ZQc1ZwcGlTN0ZnZjBQZ0hocnVrVdIB3AFBVV95cUxOWEdBak85OWhlZm1YUDVnYVZtY1ZILVMwRVh5VmU4Tzl4SlhzMFN5eFRZSVNfTUxlYVUwS0hQV3FIQ3d6UUN5Zzh3U0RSaTgzYjNjOXNqWFNObjgxLVU0R2d0YXQ4STBjczFVUVFFUlNjemstZjRoTzVaeFp2ejY5ZGZmWmZaT0cyMU56OUgxYzFLUlZ6Y2tiTW9taWJnRUNzTWttUENHcnVQc0ZmS0tTaUdoREhFVEJBaXdvUTF0Xzd2bjVoMWdfZThsTUtIOG9SbXVTSFZ0ZXVWNXpI?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-05T19:41:00Z",
-      "likes": 12
     }
   ]
 }

@@ -1,9 +1,20 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-05T20:24:39.121789Z",
+  "updatedAt": "2026-12-05T22:43:03.833634Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cinema_news_2121748099",
+      "title": "Половинки судьбы (2026): кадры - Кино-Театр.Ру",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
+      "emoji": "🎬",
+      "sourceName": "Кино-Театр.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RUDJoZ3NWeElHNTBuVnYwc0RTRVNJUEZLSVcyc0tuS1dOUTB2cWZUUUhJdFNjYXR2aF9Jb1NDdmhXcEF5Q0l2R2h5eUVnVFJRejFHTktlMUMwRkp5N1ZINmhsZw?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-05T21:42:06Z",
+      "likes": 69
+    },
     {
       "id": "p_cinema_news_3885970184",
       "title": "Prime Video: 19 фильмов и короткометражек для рождественских вечеров - Sortir à Paris",
@@ -47,17 +58,6 @@
       "tag": "Кино",
       "publishedAt": "2026-12-05T17:30:30Z",
       "likes": 39
-    },
-    {
-      "id": "p_cinema_news_3832972780",
-      "title": "Вин Дизель спродюсирует сериал по вселенной «Форсажа» - Кино Mail",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино Mail.",
-      "emoji": "🎬",
-      "sourceName": "Кино Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVjFaRll5cmVDakp3OXo3SVRDa29hckVSQjc1TkM4dFJEaHVTYXRWbXVzMXlFZUlZY1gzZDV0RzA5YkVfSEJPek1OYTd2andSQmVxd0tUVXhVeHRkRVgtZl9HekM3bXpXaWwxZmNZY0JOUFBjX1JMejFmVkRzb0JFcGVvdzBTQ196SW9iRzBLOA?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-05T16:41:37Z",
-      "likes": 87
     }
   ]
 }
