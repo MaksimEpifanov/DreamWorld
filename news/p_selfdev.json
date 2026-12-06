@@ -1,9 +1,20 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-06T01:40:17.163407Z",
+  "updatedAt": "2026-12-06T07:28:37.666109Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_selfdev_news_237695250",
+      "title": "Бедные тратят деньги на статус, а богатые скрывают достаток: одна простая привычка выдает человека…",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: РИА Твои Новости.",
+      "emoji": "🚀",
+      "sourceName": "РИА Твои Новости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtUzBCeTNkWG9URF9JTjM2bUl3TldFMnhrV05OUERXQ00wVnpHWU93VWhHUFhONkVHQ2xfYjI3NkhBb3U5c2swM0gwNHVyM0U?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-06T02:38:42Z",
+      "likes": 9
+    },
     {
       "id": "p_selfdev_news_3931567214",
       "title": "Вероника Степанова: «Если бы у меня не было мотивации, то меня бы здесь не было, не было бы таких о…",
@@ -25,39 +36,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-01T05:05:00Z",
       "likes": 69
-    },
-    {
-      "id": "p_selfdev_news_2561145541",
-      "title": "Саморазвитие не работает",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: habr.",
-      "emoji": "🚀",
-      "sourceName": "habr",
-      "sourceUrl": "https://habr.com/ru/articles/868722/",
-      "tag": "Книги",
-      "publishedAt": "2024-12-22T03:37:00Z",
-      "likes": 46
-    },
-    {
-      "id": "p_selfdev_news_4197845330",
-      "title": "Саморазвитие: пять способов инвестировать в себя",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Учительская Газета.",
-      "emoji": "🚀",
-      "sourceName": "Учительская Газета",
-      "sourceUrl": "https://ug.ru/samorazvitie-pyat-sposobov-investirovat-v-sebya/",
-      "tag": "Книги",
-      "publishedAt": "2023-11-26T07:32:00Z",
-      "likes": 84
-    },
-    {
-      "id": "p_selfdev_news_2409537725",
-      "title": "Что такое саморазвитие личности",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: woman.rambler.",
-      "emoji": "🚀",
-      "sourceName": "woman.rambler",
-      "sourceUrl": "https://woman.rambler.ru/love/51683663-chto-takoe-samorazvitie-lichnosti/",
-      "tag": "Книги",
-      "publishedAt": "2023-10-30T07:53:00Z",
-      "likes": 61
     }
   ]
 }

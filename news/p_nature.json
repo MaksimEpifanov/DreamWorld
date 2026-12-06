@@ -1,9 +1,20 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-06T01:40:17.163407Z",
+  "updatedAt": "2026-12-06T07:28:37.666109Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_nature_news_2361184618",
+      "title": "🐐 Фотоловушка сняла горных козлов с детенышами в Чарынском парке В Чарынском национальном парке фот…",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Instagram.",
+      "emoji": "🌲",
+      "sourceName": "Instagram",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BcENOZ3Rjdl9XdjZnREZXWDh3S3Vfd3hKWXdGLWJpZ0xmWUpzMmJqTDBNQy1jT0N2ZEZScmV2VlJSVnpMaWpYM1RxM0RFd3dRQjVVYjR3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-06T05:57:30Z",
+      "likes": 56
+    },
     {
       "id": "p_nature_news_778558945",
       "title": "«Брянский лес» поделился секретом незамерзающих зубров - РИА «Стрела",
@@ -36,17 +47,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-05T07:43:55Z",
       "likes": 18
-    },
-    {
-      "id": "p_nature_news_2501258759",
-      "title": "Россия и Китай объединили усилия по экологическому просвещению в целях сохранения стерха - НИА «Эко…",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: НИА «Экология.",
-      "emoji": "🌲",
-      "sourceName": "НИА «Экология",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5PUXYxUngxT3BYdVRSbEpRSVEyWXZZN0RrUml0MmttOTVFSENNc2Z0TjBlSEJrM3ZHcUV5XzVLekJxVGlhcUp3MWVB?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T05:45:49Z",
-      "likes": 30
     }
   ]
 }

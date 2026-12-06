@@ -1,63 +1,63 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-06T01:40:17.163407Z",
+  "updatedAt": "2026-12-06T07:28:37.666109Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_food_news_3098583511",
-      "title": "Праздничный стол на День Николая 2026 года: пять рецептов вкусных блюд - Ukr.net",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Ukr.net.",
+      "id": "p_food_news_1543494476",
+      "title": "Новогодний хит 2027: салат «Чайка» — советская классика, которая может затмить «Оливье» и «Сельдь п…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Стерлеград.",
       "emoji": "🍜",
-      "sourceName": "Ukr.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wRHpnM2VreEVsek9XZXlrUDRsME9wUkFmWUNJbGFLN0JKekZIa0ZyUVdXSjRDbzByMnZDTzEtMGNsTjBjWE1HcEtiUXhlbjZsN2dsV3FSSlBTZjRYZlFqZS10MUdVdw?oc=5",
+      "sourceName": "Стерлеград",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNblFMcWtpTjlHZTZKazBmbmZZVFpJaTA2ZVRXMUZVd2RMYVNTT0YzY1ZkNTZmcEktNWtHLTItWGxIMUo4czZJeUJLM29ZVkZ5cEhVcEh5YmZjeEZTbncxb2tZNnN6RjJYSXhoT1VyN2lXUmZpTmxOVmtzYU0xclJ0TzZERElwYzAzdjdHOUx0cXd2Z0o1a083UkZWYmR1TnpXRzRuQVpvT1VzT1k2a3JmcnNhazdhQy1HQXNZRDQ1Mk5xdW1rdFdHbnBaWTd4a2pqYnhQUVlua0cxREg3aWM4OFR3?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-06T00:00:58Z",
-      "likes": 3
+      "publishedAt": "2026-12-06T07:01:51Z",
+      "likes": 92
     },
     {
-      "id": "p_food_news_1228444624",
-      "title": "Битва чёрных на МастерШеф Профессионалы-5: кто не справился с секретными боксами и покинул кухню -…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Meta.ua.",
+      "id": "p_food_news_2344727414",
+      "title": "В омских ресторанах могут появиться необычные блюда из Узбекистана - omskinform.ru",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: omskinform.ru.",
       "emoji": "🍜",
-      "sourceName": "Meta.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORnJOM0l6OFVJcUZsYmlYUXZxc2IxSjFJa2d5RV9RYmp4a1VMWWh2MXZ6Q3VPSUdZQmhYQkVzZVItU1ZXM21WMjJ4QTQtQ0RkUlJWTGxnLUZfYTU2V1A0RGFVMi1FR0V3a3lDdHNrajlpd3ptbThNQ1pyRF9FUHFJUDdTWUlCWDU0NHRHV0drU2JOVkxQYmlMQ1h4ckh6UVRKUHNESzJnV2R0NjZ1UUdNVVBRdjM0Sk1GemVKejNodXl1YmFqMmNUQnYzT08xSUxaRnc?oc=5",
+      "sourceName": "omskinform.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE81cGRNZF9MS04xb0E4bEZKUnN3ajRpVnpHZ3lyU0hRV3N2NEY0Q1FOenBzelNhdV82aHRRVjZtUVh6MldwV3R2cQ?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-05T21:06:00Z",
-      "likes": 29
+      "publishedAt": "2026-12-06T06:59:00Z",
+      "likes": 79
     },
     {
-      "id": "p_food_news_2618379931",
-      "title": "МастерШеф Профессионалы 5: рождественские блюда – какая команда победила в битве \"12 блюд\" - Meta.ua",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Meta.ua.",
+      "id": "p_food_news_3376677027",
+      "title": "Гастрономический праздник 6 декабря 2026 года — День гаспачо: три рецепта - UA.NEWS",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: UA.NEWS.",
       "emoji": "🍜",
-      "sourceName": "Meta.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOUQza2s1NUxtSW8zbGh4aTJTdkVwMEhmYS1wbXpTVGVvM1FLb0x4ZENjTFdvUDU0YVNLZ3RPQTFYNnNHTDJRNFdFTTRrcGEyYzRJT2dyUnF0ZHVOVDJfZ1p6Zm9WejVWMHkzeUJYTDN3aEVMeVBXZ1NhWi1aVmRTME12Ti05eXRURERZZ0JCZ3BINlZ0eElOODNIZW84STRsTFEzNU5KcFpJdFdqS3kycFVMeUNid1ZueGd0V0xGcjY2d1NX?oc=5",
+      "sourceName": "UA.NEWS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWUtwS3NnRDdYNW16R1J1UWZGOFk0LVBSNzE4ajBQUldTakpOelV1X1IyMnNfSDhBTFdsZ3FmVlFvcEM0SFpHTk9HVXRZRzNOQ1FScHBxS3pEN1J3NUlSd1ZaMGVHREgxMmNEREdmNm96OW1aUVhCRUdSYmRpR0lEZjU5UVRBc0tuTy1WY2VDdGk?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-05T19:08:00Z",
-      "likes": 42
+      "publishedAt": "2026-12-06T06:06:08Z",
+      "likes": 25
     },
     {
-      "id": "p_food_news_3899030067",
-      "title": "Что на самом деле едят арабские шейхи: повар из России раскрыл секреты кухни ОАЭ - Про Город Кирово…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Про Город Кирово-Чепецк.",
+      "id": "p_food_news_2661797840",
+      "title": "Сытные, разнообразные и совсем не скучные блюда: готовое постное меню на 3–4 неделю Рождественского…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: 24 Канал.",
       "emoji": "🍜",
-      "sourceName": "Про Город Кирово-Чепецк",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE13T0NOZ1ZTUHF3azdvd2ZDN2JrMjlIY0JNdWZIRWxVMmlWTzBGbklPalhaTmR4UWVnOGlJbTloOHZCLVNHWHBmRg?oc=5",
+      "sourceName": "24 Канал",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2lNekVfb0Z2VGJZai12d2RXbWM4TGU4YWhMQ0NSWkhfdFFLQnNFTGwzeGxTU1Bsa3NsUlZibTVaMm5LSUU1dWY0UUYzV2UwYk0tU3BiZy1CUUVybDZ0Q0ZOdmNYM0l1YV9UQTFTZFg2R0ZOOThSRDg3LWlmTldSY29fZVhkSGZvalJUY25fUXc3MFl2SThSeWNKVUdfTHpDODNfOWdhdU9TNmxrdm1qNFlZN3lfN1Rk0gG-AUFVX3lxTE0tV1FFWFNjN3kzcWpLbjlWb2EzU19GVlBYaFJrd294NFhUYzBCOVdlV0JEZmczVF91TFY4dDdqZVU0MmNySElUUUZHNFFwN3RkVmY5OGVDNVN2M2hXOE5yLWdTLUVlZ1JlbzloWVFyZ0lzUzdUbGV0RVBpSXplRXZqdjdrT0hYZmxtYmpaUzI2RW9aNm03NTUxbzZXMEltQmlNYng5SV8wMW9xN3c0Ull1d2pJdy1hOVFIbDRUOUE?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-05T17:00:00Z",
-      "likes": 20
+      "publishedAt": "2026-12-06T06:00:00Z",
+      "likes": 75
     },
     {
-      "id": "p_food_news_2531596093",
-      "title": "Вареники с капустой и ароматный пирог: два рецепта ко Дню святого Николая - 5.ua",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: 5.ua.",
+      "id": "p_food_news_2589685930",
+      "title": "Омские шеф-повара отправились за новыми рецептами в Узбекистан - Om1.ru",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Om1.ru.",
       "emoji": "🍜",
-      "sourceName": "5.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8zQmpOQjdGWkw5TWhSOFk2SUc0YzZhd09kYmhVWnB6NzFHRVg5VHpqYXFzaVZUSXJKUktoT3kwSDNkMlhzRlVzaE5n?oc=5",
+      "sourceName": "Om1.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFZ3TDVWZFp0eVhQVTNndlFZQ3dBZzRnRjJUc3BfSi12a3VMX3pkd3NzMmdtUHIzQlNQelUwWXFzUnFLM0xsaHpYUzBidjZwRFlZLTRVa3ExTFRzWVFGb1ZfTXU3NG1GN0kxT1lEakpmWlZOTzZMYkdRd3FKSW9kd3VON3pQa2dfU21mRjdBdWNQWTRaWU5xaTVaX2E0ay0xdkhESQ?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-05T16:46:00Z",
-      "likes": 6
+      "publishedAt": "2026-12-06T05:34:00Z",
+      "likes": 40
     }
   ]
 }

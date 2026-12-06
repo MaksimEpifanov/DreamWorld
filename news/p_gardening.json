@@ -1,9 +1,31 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-06T01:40:17.163407Z",
+  "updatedAt": "2026-12-06T07:28:37.666109Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_1899841639",
+      "title": "Лунный календарь садовода и огородника на 6 декабря 2026 года - Погода Mail",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Погода Mail.",
+      "emoji": "🌱",
+      "sourceName": "Погода Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXQThGLUZaSnFPQ0NfekdELXJkUGRIbU9XYzBuVnVEVW4zd1FfcWdhRzNnSTA3N1pVMWVTNUtzVTRmcVFSeDZLa0hiN3ZTQQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-06T03:00:04Z",
+      "likes": 59
+    },
+    {
+      "id": "p_gardening_news_3237593458",
+      "title": "Зимняя подкормка чеснока и яблонь: выбор удобрений и правила внесения - Главред",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Главред.",
+      "emoji": "🌱",
+      "sourceName": "Главред",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ2lUdDdfWXNONmlCR21MQUt2Sm9WS0pXakU4QjZlZG9PbHRSMERUd1JCQnprcUZqRGdrRXZIWlBHMDdIdWpoMVhoV0V4TEZkWXlIYW1wcEVkVkh3MkZrN3o5bVhEcWFuWnJITFNrVUNKWnNWYUo5UDVsQ1JMWGt2M3JZLVdHeHVFUnJUY0dTSW5YbmpqbWxqWXZab3JLZW91Um8zbFpqbUttZFNSelY1QllQM1o3dE1UUUHSAb8BQVVfeXFMTURjZTRFNk5tWHpHeVBEM0VDWmpnWmxENTZROTZ6RW9PdU9ITVZGWk5QRFZWSGV1Mk45OW0yaExaZjl1ZXVYWG5iLXJKTlBzZFZlSU44TDlZX2dCOFFZMzhTOEZNaFlydy1vT01DZkRuQkJFOEt6ZUxZbHJBMzZxeDZJdGNFS2xLRmZRd0RyWURCMXBrWWY3Slh6N1VFdW1QSUdPWXJNUDI5X051aDNvOU9ZbWlPallZYzRFSml5a2s?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-06T02:04:00Z",
+      "likes": 34
+    },
     {
       "id": "p_gardening_news_3392175865",
       "title": "Посеял дважды, а урожай собирает почти 25 лет: восточная пряность сама захватила огород агронома -…",
@@ -12,7 +34,7 @@
       "sourceName": "NewsInfo.Ru",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HempNSVBZaHRoVlJnc2ZWU1E4V1h1elJRT2JIQmhQMy1SRWowWUhUZ2dldWpaUUUwRzd6NzAyVTZKZDU1Yng0MGo4Q3RGZnA4ZlpMRmM3d3d1blpvVkUxT3JwdVRjcEtN0gFuQVVfeXFMUEFpekgxdERTNXVSZm9qbUpMa2Y4X0FRZWZQQ2x1LVVMdUNZUTBxbmZRcnBmM2pkN19RSERJR2VhMDNLNV9TRHNsaHJZMkZTUnlZX0JtQmpTUFZVLUx2NW1RdEdHc2VCTzNmNVl4YXc?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-05T22:32:37Z",
+      "publishedAt": "2026-12-05T22:39:29Z",
       "likes": 45
     },
     {
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-05T16:52:00Z",
       "likes": 58
-    },
-    {
-      "id": "p_gardening_news_3110555178",
-      "title": "Свежая зелень всю зиму: как правильно посадить лук на подоконнике - Главред",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Главред.",
-      "emoji": "🌱",
-      "sourceName": "Главред",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeG5wVEZJa3NHTmpuS1drNGY2SnhjaTBubXh0X0N0NGIwb05QdnBwNk1SUHVzWUo4WUx3NW1xc1NMUHlCX2E5MlJibHJ2YmtEbmlWNnA5Vy1ja1FDUEs2VVU4Zy1oMWNSLUVkZmpSaG5QckRUSU9RUzNmeXk5eW5TcThYWmlhU0QwREpHVFRxaFpPYzhFZE55SnV1MmFlZFhHZGZkMHdGaGl0QdIBrwFBVV95cUxOdmM2X1lnZ0p1SFJzSmxWRk1mLWdYcUo0aS1tTEZ5MXBENUlRUzdUeDV6dC1LaUFXem9OVFBtczM4SnRSN3lNMjBpS2dXV19uQWZWQW9JWTdsRkd1blVJZXpqV2ZaU01oRHVSSkUxdk5CRkdud0FnaDNWYWZvRGZrallfWWZkY1prNXJzeHEyakU1c1pCZ1ZLSjhrR21Na095QXJsWmZLcVd5VnJYbi1F?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T16:01:00Z",
-      "likes": 65
-    },
-    {
-      "id": "p_gardening_news_3900441875",
-      "title": "Всего 4 соседа — и малинник не узнать: агроном рассказала, что посадить рядом для двойного урожая -…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: EAOMedia.",
-      "emoji": "🌱",
-      "sourceName": "EAOMedia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE16QkI2cHZpbmg5WU5FWnk4ZDFSMVdBTnNsSU1TeXh2Sjd6VUpreFFCaEl1SnNQeG8wZUlsSTVNVjRBSktTYkVmRg?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T12:24:00Z",
-      "likes": 55
     }
   ]
 }

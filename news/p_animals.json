@@ -1,9 +1,42 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-06T01:40:17.163407Z",
+  "updatedAt": "2026-12-06T07:28:37.666109Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_1144084682",
+      "title": "Сотрудники Россельхознадзора помогли приюту для животных - LiveAngarsk.ru",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: LiveAngarsk.ru.",
+      "emoji": "🐾",
+      "sourceName": "LiveAngarsk.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUDRjMlNGX0tKSmd1TDFMY2RzNlZhQURoXzJfZ2lrOU5ucEdMWGpFTWw4QTlBQl94OExHVTdSSDk0MXNkRlE1U0RmOVFYTGVlV3FoY1h4RWQ0NWVYeFo0bDZ0bmwzS3VkdkQ3dldCakVsdjdTNVk2d2NpNUpqX24tTkJaZ3EtZmo4aGFSXzh0OTJTbzJ2eVh1dzdRWGZCdw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-06T06:21:00Z",
+      "likes": 79
+    },
+    {
+      "id": "p_animals_news_3949191597",
+      "title": "Как барнаульцы могут помочь животным, оставшимся без хозяев в зоне СВО? - Amic.ru",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Amic.ru.",
+      "emoji": "🐾",
+      "sourceName": "Amic.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbzk2WmZyRERGR2txbmFhbjlMeUx1amtWOEV3N2xEb083VlFoVVdhdGN2bW40YUQ1RU52Vm1VSGRnLVRCSnlkcmdmai1GanFUWEZsclFLdEZLWW9JbDhWQUZjTzNIYWxMVy13ZlVlNURoRktPQ2FMQlM0U0U1R0Nxc2NEdmZaOGx2Rnd1aVF5V2xhS0tTYWFmazlHZUZZNDQ5NFBnSG9VTTFxZUltUEhaNE4weWw5a3lJRTNET0Jn0gFLQVVfeXFMTzZwaWpiaEhKSjNFQXd4M2hvYjJGU2RHb2hrZU9RTHBBcG5iZHptLWtDSlFWa1I0N3FNYmoyd1BnX3FmS2x0RkJlcUxj?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-06T04:32:00Z",
+      "likes": 87
+    },
+    {
+      "id": "p_animals_news_4227854554",
+      "title": "Фестиваль-пристройство «Котики, которые любят… и щенки!» 2026 - Куда сходить в Москве",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Куда сходить в Москве.",
+      "emoji": "🐾",
+      "sourceName": "Куда сходить в Москве",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVjJTMVllejRCOGp5aTVIWkxZM2g2YzE2Qmx5dFZKRGRLeWU2b1RnTjNITEJiZEYtNDhPNHVhN05TME95bjhNWmNEVWgtempEQVBZN3VvaHRTLThfZUlWSDZ2YjlpZmRQOWJhOXVZS3I3SWN1NW9CbmwzdGp5bFhqc2xCNWVfOUVITjRJdXJoMmhSQQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-06T02:30:05Z",
+      "likes": 57
+    },
     {
       "id": "p_animals_news_2097809511",
       "title": "Костромичи могут подарить праздник животным из приюта - Logos44",
@@ -25,39 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-05T15:36:06Z",
       "likes": 28
-    },
-    {
-      "id": "p_animals_news_1710199935",
-      "title": "В Омске ликвидировали фонд помощи бездомным животным - СуперОмск",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: СуперОмск.",
-      "emoji": "🐾",
-      "sourceName": "СуперОмск",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVjF0RmJRajJtckV5V2hVRUFXd1Z0Umw5bHRiMlhUMnFCakxIeVRQaGc4VWhuMVNTUFBVNDJmaUxDY01BeExzUWZaaFNEbVRmLXBuOFV2QWVfUmRRUTFFcEdIRVN6dDF4SDdUc28zOGdwYmhVd01QV0w3cjJfRnV6MDBTTWxEYVBBNEpJb3QyNU4yTkhZ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T14:32:00Z",
-      "likes": 60
-    },
-    {
-      "id": "p_animals_news_1112280381",
-      "title": "Два часа, которые могут изменить чью-то жизнь: как стать волонтёром, даже если у вас нет времени -…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Life.ru.",
-      "emoji": "🐾",
-      "sourceName": "Life.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcXlTdlhyMkdhYWhrbUNDZFMtNEFWSExTQnV1VUtpRE9kdHJBcHhCdGItZGt3eXBld0xUYlpxWXZtbXQ3bFAzbUxHWVVpX0RZclU1YkJqYVVxUl9wNG1hMk1EN0RsV2hmX3N1TWlCRzBHRjh5ZTFHazN5U0hwNlF6X3RCOWctVU1tX0xsMENKZWJtbjlRZWlXeEs1dE8?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T12:00:00Z",
-      "likes": 84
-    },
-    {
-      "id": "p_animals_news_37280954",
-      "title": "В «Моспитомце» появились анкеты кошек и собак из приютов: теперь питомца можно подобрать по образу…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Питомцы Mail.",
-      "emoji": "🐾",
-      "sourceName": "Питомцы Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbVlyTzhYMFRxU2E1OW13bzdpMHFqbndxUUotMmVrMkVtWGlxNDFxZ2UxUDBHbDAxck5hX1d2X3hKSUdaTVpIVE1yVkZONWJzdnNjVzJwZWUzSFBRdTUyYlI3bThPQjNkY3R6cVBnZ0VLTW5PLXJ5dUxLWWR6dGlxZWFlbThwUXk2VzEyNHFKajNySUpQRVk0b2gyRmpTTEoxZW5DUjlVejRnVkdQTnFZRDJsUE5CaHcxY3pwUmxPUXFtWGdzTlB3dnJn?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T11:00:00Z",
-      "likes": 20
     }
   ]
 }

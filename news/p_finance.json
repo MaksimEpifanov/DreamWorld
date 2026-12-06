@@ -1,9 +1,31 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-06T01:40:17.163407Z",
+  "updatedAt": "2026-12-06T07:28:37.666109Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_295644554",
+      "title": "Сколько нужно денег для комфортной жизни в России: опрос показал запросы по городам и поколениям - Финансы Mail",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Финансы Mail.",
+      "emoji": "💰",
+      "sourceName": "Финансы Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdjVFVWk2d18takJiZWtBa3czbjJJMmNrcS0wYmRCMklKQTdsemNSaml3bmFMUUtWX2VoX1p0ZUZFUDdLdEtlNnZqOC10SmlrblhEV0h3aExxbDROeVJfaXQwT0FGZjhiRUJqdWtyWW1obktOQ1VhdDBVNXlLZC1idG9nWHNQaE5seG1TdTc0ZzZpcVBTSTZWWUh5NzRaalFwenNzMzdkV0RsZw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-06T07:00:00Z",
+      "likes": 4
+    },
+    {
+      "id": "p_finance_news_1957488506",
+      "title": "Как распознать неблагонадежный банк: признаки, критерии надежности, советы эксперта - Финансы Mail",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Финансы Mail.",
+      "emoji": "💰",
+      "sourceName": "Финансы Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdEhaWlNic3F6VmRwSG5ibmZhRXRiak5GSVVub1FsUVBWNmZjaFlzLUdITGhvT0tkUEdYUFhlTlNvXzNjcTlOQ0M2S0dDakVURnZvVFFLVm9ZR19mSUdHRWpubTFZU2ktdmlsTldLUm5wQmJsRThDS29GYWJ3NS05YkZCZU1qdGlYZ3hDeHh0N1dSX0NTeTVGTUYySW02Yjg2SXl2RUNjbw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-06T06:00:00Z",
+      "likes": 26
+    },
     {
       "id": "p_finance_news_2386090810",
       "title": "«Легкий доход» обошелся в миллион: уральская пенсионерка поверила мошенникам и осталась без накопле…",
@@ -16,6 +38,17 @@
       "likes": 57
     },
     {
+      "id": "p_finance_news_148846410",
+      "title": "Отзывы об Олесе Седовой: обзор услуг финансового советника - CoinSpot.io",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: CoinSpot.io.",
+      "emoji": "💰",
+      "sourceName": "CoinSpot.io",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KM29wU2hmX01uWGhEWGRwUjZlVHFYSGRjaTRKYmZ6bWNmdTdzUG9jVEVRV0s4aFRIQTFyU3J3Y2t0VG1xUGhTbC1RSTRCb29XbHZ2STFTc3E3WXNG?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-05T20:00:12Z",
+      "likes": 27
+    },
+    {
       "id": "p_finance_news_3360971950",
       "title": "Эксперты обсудили инвестиции в экономику и ИИ - РИА «ТОП68",
       "summary": "Бюджет, накопления и инвестиции без воды. Источник: РИА «ТОП68.",
@@ -25,39 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-05T13:38:00Z",
       "likes": 15
-    },
-    {
-      "id": "p_finance_news_2178731669",
-      "title": "Дефицит бюджета Германии в 2027 году: прогноз IW, рост до 217 млрд евро, причины - Финансы Mail",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Финансы Mail.",
-      "emoji": "💰",
-      "sourceName": "Финансы Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSTdoR243Ull3eHJSR2NLY2JZN2R1ZUFGZU94OFVTZktXZW8zOGhRSlhBT09pRmdZemNtLXNYM1ZIa1YtdVJJRzI4WjNRM28xV3paSXRqMXVDVFVlNmZBSUZzQklDcWd5OVR3R3BBN2tGT0FsUHZfM2czVXRPMHJOUjlDZkJGbkdnWjJSaWZ6YmQ0Y1F0WDlZelp3MERGSnpTQmQ5aDlZNk4?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-05T12:38:34Z",
-      "likes": 67
-    },
-    {
-      "id": "p_finance_news_3932988760",
-      "title": "Родиться с капиталом: как страны создают финансовое будущее для детей - Казинформ",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Казинформ.",
-      "emoji": "💰",
-      "sourceName": "Казинформ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUWxJY215LW1uY2RlZFBDV05YZzIxNENCVExoRGVEZGN5UHYyR3REVHFnMkZqMUJXbVl4X1Z4RDdKQWotOUdEREh3YS10TXNQZGNqQU9EMldQa0JQRWppRFhmbWZ4eFlTWm1iU3A1MXJiRTNoVnd0R05LV3o2RWhjT3lTQmR2V1FQQ1Npc3RqbkJxcXpsSW1ZQTYtaE5qUW9uUkRNYzAxZ3VGZ9IBqgFBVV95cUxQUWxJY215LW1uY2RlZFBDV05YZzIxNENCVExoRGVEZGN5UHYyR3REVHFnMkZqMUJXbVl4X1Z4RDdKQWotOUdEREh3YS10TXNQZGNqQU9EMldQa0JQRWppRFhmbWZ4eFlTWm1iU3A1MXJiRTNoVnd0R05LV3o2RWhjT3lTQmR2V1FQQ1Npc3RqbkJxcXpsSW1ZQTYtaE5qUW9uUkRNYzAxZ3VGZw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-05T06:02:00Z",
-      "likes": 32
-    },
-    {
-      "id": "p_finance_news_3414999071",
-      "title": "Как сформировать сбережения и защитить семью - Kapital.kz",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Kapital.kz.",
-      "emoji": "💰",
-      "sourceName": "Kapital.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQUhaVmszQ2JYUC1OdmROR21lNnBSZEt4S2g5R1h4c0kySWpQMW9taUdCTnZ3aTFIMDJHbGVTVDRYOGJ2cEdpTEJzOTJtT2tUblMtQkZKYzVIVkVrcUJISU9CSlItd256QkV4TU9DdXhkODZQX2N4TGp0d3RQbUxKdk9vNTNwMVdnd2xUWQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-05T05:37:19Z",
-      "likes": 63
     }
   ]
 }

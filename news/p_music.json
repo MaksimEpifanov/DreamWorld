@@ -1,63 +1,63 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-06T01:40:17.163407Z",
+  "updatedAt": "2026-12-06T07:28:37.666109Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_music_news_3987367080",
-      "title": "Концерт \"Брат преодолевает тысячу препятствий\" собрал 50 000 зрителей. - Vietnam.vn",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Vietnam.vn.",
+      "id": "p_music_news_621745197",
+      "title": "Симфонический оркестр имени С.В. Рахманинова выпустил первый альбом на российских и международных м…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Телекомпания \"Новый век\".",
       "emoji": "🎵",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWWI0RHNvYW1maWdjazg3MUJjU2Y1SVp4cUJZR3BLd0I0d095YU5kNVFBTEdackxibFh4SWtVWm5IVHV1dGY4NW1OaG93LXVCYmNGT2Zncnh6eV9qNUhQNE9vbVdPdEVaZ0UyYVVjWFhua2x0WWFWTldOYS1MWWwzbHlwQlc3ajV2aklkREpwbw?oc=5",
+      "sourceName": "Телекомпания \"Новый век\"",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWmxkRUJwWHdJZFBsWTRsclNxYXZ6TzBINDVHVG5VWFh0bEtKZnVscU5XbFBNTHZ0OUpkNllnN1BuR29MOFFHbXJIS0doRDVxNzN6akxiWk9GamJGaDg3QU5tMXFPQXJfVVVxYXNzcDY4QVI3cFdqbnVrVm1veEh6YmhLN0NIU2VtVzNKUFVBeFZBTFUt?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-06T01:20:09Z",
-      "likes": 16
+      "publishedAt": "2026-12-06T07:01:07Z",
+      "likes": 91
     },
     {
-      "id": "p_music_news_1785877164",
-      "title": "Долина о паузе в концертах после тяжелого года: «На радость недоброжелателям. Потерпите меня еще не…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: StarHit.",
+      "id": "p_music_news_639706254",
+      "title": "Эмин Агаларов представил бакинской публике новую концертную программу «Жизнь — игра» ВИДЕО - Azərtac",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Azərtac.",
       "emoji": "🎵",
-      "sourceName": "StarHit",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOG8tYVk3a2lyQURVQzJDTnJfRnBGeDI0UzI4czNEc2lkSEpDMWx6UlF1OER5Y2kxYXBQME9EREV6cVZybWJCeUh6VW53TXpKUHJwTTVTaVQ2RUtCUy01OTlzZUUyMUxTWXJrb05pZ2pIZlowV2E4ODlVOXJ3eEJsT3ljX1VQTktKcy1BbGtESVc4TUk4M21iT0ctamdBSFE3MDRJeGd0ZU1reGpNMVJkSEhYdlotbE1fMFlNc3hONDYwTXEyX0dzcHF1QzVlQThCQ25QUkZYbEk1TFpjcHZlaXF3?oc=5",
+      "sourceName": "Azərtac",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN2kwMVdfYUFFUEJEVGFwTzZMc3Zzdk52cENjOFdfOURRazFQeGZuZDNsV20yQmYzczYteG1LeWRSUlotVzA1VVhPLW1kc2JYYklHY3BrUkstcnRBWWdqenhLYTRYRGJHSE1qMUlYVTZLR3NQWGVnQjVPLUp1cDduZ2tFenktemc5THlJZ181MXVJejFrVlY4Z1I1X0RzYjhkaW1zNEVxUUtxMFQ5QzBIbDZWd2dPSjFSdFU3ZlZGUzlVRWxK?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-05T19:10:00Z",
-      "likes": 13
+      "publishedAt": "2026-12-05T18:38:00Z",
+      "likes": 51
     },
     {
-      "id": "p_music_news_3064940851",
-      "title": "Певица Ха Мё представит на шоу Тан Да песни \"Hanoi Xam\" и \"Vietnamese Melodies\". - Vietnam.vn",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Vietnam.vn.",
+      "id": "p_music_news_153689441",
+      "title": "Slayyyter выпустила альбом «Worst Man in America» - Soyuz.Ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Soyuz.Ru.",
       "emoji": "🎵",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb19ka25JUmM0aHdTSHlsay10RFYtc2NYQ05zM0VWWGZxUGpWcHNmVXlrZW9IVVpSWHN3NWtvdVVBQi0wV1ZZN25kZlRkYzgxNkoyOV8yeHd1T2YtYTNJaXJKSkZKU0xRVjhqQTdMX0NWd3FUMi1VWk42SjJhLUxtdS0wR21QVE1Zcnc5Yy14V2VMcGpwc0k4STdNdEZrZw?oc=5",
+      "sourceName": "Soyuz.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1rUjQ3a0lLRTZHT2ZDWUpfSmg0bnFDYjNxVnRVUFZQUWFDSUY5NUJPM0F5czlRQTlsSG9FRXF5bXJhRkZYOVY0SDFLd2FFWWRyTnJNMkxqcjh5bVZpaEhDOXd5aFNoY24yWVN2b1Y5ektHUU5rZ2Z4TEFrS3A?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-05T17:33:55Z",
-      "likes": 34
+      "publishedAt": "2026-12-05T16:22:31Z",
+      "likes": 28
     },
     {
-      "id": "p_music_news_638973799",
-      "title": "Концерт в Алматы к 95-летию Мукагали Макатаева - ElemNews.KZ",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: ElemNews.KZ.",
+      "id": "p_music_news_2009784200",
+      "title": "Лана Дель Рей выпустила рождественский сингл «Calico Christmas» и завершила два альбома - ЕвроСМИ",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: ЕвроСМИ.",
       "emoji": "🎵",
-      "sourceName": "ElemNews.KZ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWTMzaUpFRDhjUG5ING1UcHpXdDhRVDdHVzlIRTlscGhBZFlrTmF5NXhRU3JGcEl6VnNiQWVPVzNfZ0U1aVNiTlJMY2VIeE82dmwtemRPQkkySXNrVmgtRk1VMFBRd05NRFJMT1NWSGJyejZVYXhWWi1BNGtwT3dmdWwyTGo4WFA3?oc=5",
+      "sourceName": "ЕвроСМИ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZEdfZ1FSbG1sLXdITUlKdFdtVlU3cGpzQ2FlcG5uaGdJeGpMaVVKejY1c1o4Z3J1WFQ1MFRXSTd0dE5NQ0lWczl3ZU16MWJuOWlUcTNtdTA1THh6WGJTdkdPZWlod241eGhTU1FaWDYwYVhReHozdzlPR0lyMmlxQnJhVkl2UzExQ0tqZ0ZwcDRoWnQyTUN5TUhwZVJMWF80MERCc2hYVjljcmtvcFg5OVFZMm5xa3FX?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-05T16:04:36Z",
-      "likes": 69
+      "publishedAt": "2026-12-05T10:00:00Z",
+      "likes": 65
     },
     {
-      "id": "p_music_news_3383717686",
-      "title": "Завершают торжества по случаю 50-летия группы Onnigaza выступления исполнителей народной музыки. -…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: L'Unione Sarda.",
+      "id": "p_music_news_2184134353",
+      "title": "Новости Харькова - LELY45 возвращается под новым именем: 6 декабря Люда Белоусова представит альбом…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: ИА Status Quo.",
       "emoji": "🎵",
-      "sourceName": "L'Unione Sarda",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi_gVBVV95cUxNYUNGVTQwU1NXOU1nbjRlYnJIbld4djlCRjRKeXprQXZoS0dTbVo4ejdWTVE1c1VDbGxPNXAzS3dJRDRBOXJpbHFrNXQ3d0tDSk1SWHB6d1p5enNZNmlNaDk3Q2dUajlMWHpmcTJ1WUo3MlFxbF91N2c5dVh6RjVxcWFKRUlMYU5sRk05SERtNUdLY0FZeUp4LXVCS1k4dW44OHFRYTM5NmQ3ZHBhcEFCTXFkR042eWxDczlTeVJpMnhUSE5RZ1lxQ2J5WC1RZXJnMlVMM2c2V3FUcWUyUFRhaHNPVzByS2NkcWtOdzBsQjZORnY1dmQxWUd0M2NabU9ib2d6VnNkd3pETlIyUDNSb1YtMjZ4ZmwzazJaMkFGR19XZjVhMVE0aHRGNEhBYVZGRTN4RVY5U2RYanJPSU05QjZSOEtiTFM0N2JaaFJYanVEaTlUcDVQUzBybGw2X3VfejNSRlZ1cGFYcUwxUTMzRUxGQk1uNG8wZkwxV0lpMDBHUTk4eWtVX3gtajZCWUI5N3Rhd2ZtcFl6NUc0cVBHemFVemdzOUppRUlmNENJYTI5QzZQY3c1ZERhb1VRQVpGYUdERjdINkJJZmlrSVN5MTFXSkpHdHJrMl90TllMUmcxMFlUMnpyaFFuelRtdjNvbnQ3NnZzWWhFd2pmZjZjWEpsbDZfLVhjb29rUUt0dnZGZjhSTVhPaTJkRkY1aHZlRTdXQ1dJRUVwY3d0M3YtNzlYUndpSWJST0ZhUDJRVm43RWdzYm8xZG9fSFNqUUdLbFBNdTI4V190UVlZWUpzZ2w5bWN2Z2h6S19UMm9UTGJLYlpHNUZPSkFPZ1N6aEJEYzZrcm9WLWJrd0s1S1RtY1F3c29yVGVWcVVRbmx6OGdHb1hXUEh3SkU5OG5jSXg1eHc0NkluNXVHSzA1VFVaUGZ2MzJLcWJFdVVVeGR3SmFuTmhVanYyNDFBZ3A3dkRvUHJMY2FqNlR2UHFpaWhadE5SX1V2eVMydHU4bmtB0gGGBkFVX3lxTE1obEtxeTFhSXI3YjBraHNLUkt1SS15NEFoYnBQR1Z5MzhuOVVLT2dfdGZUTXFPcFJYTXJBbjZsSjlhd0t4bHBVa1RlU1hNRFlLc0RlLW00eUhHaS1QTkppRUNlLTJaMXR3cEdMRjVIdHdhbWlLclA3MTd1TXdWUzJQMTF0NzZmVkowdlkzUXd6RGtBZFNpcFVqQlBBLS14SzhnN1QwSkV6UmxEcldUNWVLWkdSZnJtU0Y3bUh2cDllVG01N0xKWDBSTmtJcVZJQTRwUWllb0Y2ZHJmUDNLMjBiOUVRb1EtWV8tOFdKUmIzY2JoYkZsVklGSXc2Z3EzRWF1WUo5YUZRdkh2VFpVYmkzdnV0MkpMOXlOVXEtZnRvQWdOMmJWTTBlYXBOb3NjYzZ1Z2dIa1RMX05MVDFhVGRHY0NUTTFkNEpYQW5LYWp2TVNmbHRYYWtTZFNYWHRMZ3F1amRmN3FPOUpLaWt1Z3BDZkhraDkwQzY1QWhrXzVKNDV4R2p4TXRiOGpzZlBQVGdRcVp4MThyX05PWjMxYUdfMjhlaHRlQjhlVDU4dTgxTWtBS3dpWXYxVnNZRmx3VjR6NnItZ2ozMmgteGlHVnFzQ1FFSFJZb28xdTFOVWZwdFNTRV9waU1GTVpNb1JQbGdNQmo5RVVSSDRoZ2I0SHJKOEdUd1FlS0k4ejNMV2JwOC15SlZpd3BjR2lvbDVaNHpfejZJZ2tmU2xhdG1McVVZSldmY0dqNzVxLVZQY0pOeFFSbFlRSnljbjBVYXp4dm9OckplRFRXM1lnMkxaQk5SUFROaVlLTDdVa21SYXJCWXR5eTBUQi14dXQzRUV5WTc4ZW9UUTk5ZDhkZUdGaGlmX2pmdmw1RVl0S0JIa1R5RVk1Qm45MmxBVW9UYjN3Q0F0WXRtMmZyaVgtRUg4dk9hbzNZRXpiN2EwTi1qd0JqZmVqSWYxRzg5NDVha1BMRmxXeFhjYkZTdElTbXRlVldGd1B2OExSYTBwU0ZYZmxhREIzU054UQ?oc=5",
+      "sourceName": "ИА Status Quo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZjYtc1B2c3BGdkZhX2FBQ2hTYW1neUdLU3dJZ3lWRGpUbGowRC1SSkxWR05BZFJEdHdFZFpQTEkydzBzVGhQMGRIRHVKZ3RWbzYzMTRncURsU056TFdWQUhNMGlrM0dBUnJ1TDl3MHMtUDRFdW53MFVJSkplWUZXSTVWYjI3ejNGbGVsT245VUljNmNUUWk5aW5KZkNOakE4RFJ5aFBlWHBkRDBLcHUxVUhfMVFUM01CcXVzT0xrcktvZEFoNUFJSXVBaHhadnF1MHp5bFRhZDFVSEVMUUVtYmE1eXNFZ3o2Zmc?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-05T15:37:08Z",
-      "likes": 17
+      "publishedAt": "2026-12-05T09:40:00Z",
+      "likes": 27
     }
   ]
 }

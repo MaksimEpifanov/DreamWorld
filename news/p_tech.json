@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-06T01:40:17.163407Z",
+  "updatedAt": "2026-12-06T07:28:37.666109Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_2287619409",
-      "title": "Qualcomm придумала, как заставить смартфон перегреваться еще быстрее: новый ИИ-чип с потреблением 8…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
+      "id": "p_tech_news_1336782877",
+      "title": "Российский автопром получит единую ИИ-платформу — что изменится для российских водителей - Новости…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Новости Тольятти.",
       "emoji": "💻",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPUFZfX1lCSklXSDh5RUt0bzd2Yjl4Uy11eC1qQzBTUmluaWM3TnZJVEhxU0dVRm8tWTlNMEZ5aGQ3WjQxdU1BQjg0eWZnQzFLa2V2RndiaWJxQkNRZkxONTBsakoxaFJiaXczcDFxSTNoRkN5bnJkWU16YVdLV1NyRlM3bGF6TDBmdFFVYXRmdThWS2dYdEtQVHhYcU42SVNSN1J5M2p4M1pOYTc1cGFoai1ta0tVek1sUzlYMXo3R3UxdnpGTTlSbVNXV0FXSFUxbVFfMkc5alRvSXR2bHlFUXlaX0FUVUxYbUl2RHFlR1ctRElMc09fQ251emdBSjJHRzlreC0tZ1U0M0tuQjd6UFY0VGo3bGw4RktvMjk2b050WDFpUXNPQmZvTGbSAbICQVVfeXFMTThTZUVQei1PYlJOdVl6d2NXcHdOWGpJR0c1ajNMZlhsVmZ4T3R4RTVMdmdUUGVTOFZMWW9Hc1pVVG9feUJMcnhzZjZlbXNJemdXRWNNclpSTEJEZlFXbjg5eHlvR0FycnBiWHVRZ1lXNUtQODNWR3dYaDVodVhEZGk0bUlwYkh6TS1sUW9WTi1vWHdMdTVqU2V0RkJMZmxTRmRlM0ZSZG9mbVlfUXVKUkN5Yl9vd2dkWEROV2kta3IyemlZT2dEMFc4RjkwYThqMnU5R2JCdUxiSWR6dEx3SEFDNXdvdnJBUXBvNWVSQkhudFNWY2oxNzlWQy1KQjllMUFqR1hpU3pMR2xJWkNSSnZEME1BU1lIZkFpdTZ1azFUa3F2MjREbzIxdDBUWHFDa1Z3?oc=5",
+      "sourceName": "Новости Тольятти",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT1VFbW1EaG1WU1FXMEJKUk1HLXJjMTFnSlloeEZvSEJlYUxOdUxBTlFtOWNuU0JZOUtDcFlxU3BQdzlHU3N0WmxRaXhnQjQ5dEhQakdUTmFSMFlXSTlxNjh4emYzdzlCSW0wcGJCUE5BUm1ESGY0dnJKTjFzWmNwN20ybGU5RkVPVjJXM3Z2dWpSbEVHemRpTzFtS2l6VFZieHdpZzdnLWhXZXVJNTRUc3dWUXc?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T23:20:00Z",
-      "likes": 26
+      "publishedAt": "2026-12-06T06:34:16Z",
+      "likes": 33
     },
     {
-      "id": "p_tech_news_4019199641",
-      "title": "Власти не готовы к тому, что надвигается: инвестор Anthropic призвал приостановить развитие искусственного интеллекта -…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Today.ua.",
-      "emoji": "💻",
-      "sourceName": "Today.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMzRrZUMyVkE0UEtPT0lmTmNjN29JWkpuTDFnRWNQSFFleHpaNUdVbTFEWXI3SzltM1NLX0dIYlh6b3RyZVJXWHJ4OU5OZHZYOWZuSmF6bklNeWJONXhuTERIVkJPdHhJYk5WdHFkMmtEcTRDZl8xVTAzanJ6RTk5SVhMR0NTdjVhbkRNNUZwMmdMQ3hnTFRBdk5NeERiRHRsSkgwQk55cFVKdURSeXJWNUhkakM4SEgwMzRXZHZ6RmM3Z3FVMTJQN2htTERNVXVua3JFaA?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-05T22:21:00Z",
-      "likes": 28
-    },
-    {
-      "id": "p_tech_news_2604422983",
-      "title": "Александр Беглов: Национальный кампус технологического лидерства и развития критических технологий…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: spbdnevnik.ru.",
-      "emoji": "💻",
-      "sourceName": "spbdnevnik.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNMWlPc3Z1OFc0cmZ6WTh3TUpEUEs2SFhqdkZENk1xdkNJcnB3VkFaLW5oVE1sS3NtbThxMDctYzZFU29ab3FpdDdpcjlVcnZIMGtBSEd4Y2pzazYzaF95QTIycFluT1ZmVjl6d1NrM1pIdzNJRll4WjExUHJRUUtiZDJNMmp3MVlPWUJXUDR5Q0RPRUtoRXQtdmJYVTJDTlhiZ2x6MHlOc3htRUdHZDdTRm9kcGd4My1GcGdwb2NDQ1NVTFdnTktrV0Z6ZGUxemNqWnhVTmJfM0l5MDRsSWNrck5vVkF3RXpIQzJMRWowdnExQU9lSGRMbm1iUnRQeTNhR1dLLWl1SC1nQllPM0pBLS1DcXdhdm01ekZpZw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-05T20:33:48Z",
-      "likes": 44
-    },
-    {
-      "id": "p_tech_news_3392222063",
-      "title": "Wylsacom: дешевые смартфоны исчезнут, а вся техника подорожает на 50% уже этой зимой - prospect.com…",
+      "id": "p_tech_news_1580883986",
+      "title": "Стартап заявил о планах создать популяцию лютоволков - prospect.com.ru",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
       "emoji": "💻",
       "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeEVnUktaeEQ2SWVPYWNSdnhuUVdtM3BWUTJlY0FhNXVzQnk2dzBoOHB4bFkyOFVKekZBRjlaU29yajF6d1M0Q05aSGZBbnBBbmR1Z0pKVWtreDVZdy12Q0tCQXE4Tm5WWFdPWVhUSnFFYVpaYU9ZUmxCbjFTZGVZZC1MeHBSUmZtbnlxaHZ6NjZOdkF1SGZFd2N1UHNFLTdvNkhsNkJsQS15WldMck9CLWROZVJtR0ZoTkd0ZnV4R2dxSmxL?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWElROGRuOXA0b1B4LUd2c0QyQlpvTVUwai1wc3drM2FxZU0tQm1ZdXVvRWZfMFRMb0ZjRi1wZW1fYXZBem9ZdXRZUDlkdGJhXzVsXzlhdXZDSHY5NkE4b2FSMG9URnNpZ3FQS01JMGptSTVabWNydHc1aEdyT0MzeG9qa1dHX0h1QzlIQTEyQ2dMZ3RsX2t3TUlOejJDbU0?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T20:24:27Z",
-      "likes": 75
+      "publishedAt": "2026-12-06T06:33:15Z",
+      "likes": 45
     },
     {
-      "id": "p_tech_news_4055687758",
-      "title": "Meta готовит собственный смартфон: зачем компании целая экосистема гаджетов - Знай.ua",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Знай.ua.",
+      "id": "p_tech_news_248902024",
+      "title": "Китайская компания, занимающаяся разработкой искусственного интеллекта, ужесточает требования к вып…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
       "emoji": "💻",
-      "sourceName": "Знай.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWllfekwxa3ZuX0lfTGtaNGVNN1hURmZ4U3ltbW5BXzJPYTBGTWpMakJITlgyaC1NLWdOYnZmcVQyTE83aUdybm4tczdaZnhJOWl1TEhwQ0U2enE1cGNIQ2tKMF9KU0N2UExSU3BQRkRBZU52Q1JsejhXbTlrdzNmRnZQNzhTUE1wSzZIQzFpQVJMNnNMeFBDOTcwM1B2MDhRdDN4UndUUzJENWFrYi1FWdIBsAFBVV95cUxOWllfekwxa3ZuX0lfTGtaNGVNN1hURmZ4U3ltbW5BXzJPYTBGTWpMakJITlgyaC1NLWdOYnZmcVQyTE83aUdybm4tczdaZnhJOWl1TEhwQ0U2enE1cGNIQ2tKMF9KU0N2UExSU3BQRkRBZU52Q1JsejhXbTlrdzNmRnZQNzhTUE1wSzZIQzFpQVJMNnNMeFBDOTcwM1B2MDhRdDN4UndUUzJENWFrYi1FWQ?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnlfMDVLd19JZTBTSW5FVS1vT0lhaDRPMnA0QnBrWTRBRGRzY2xwc2FzZG5TQUYyWURUVXNWY3I2dzJ6T0JUY0FYMzh1OC1VVzZEcXhjd002QnhGUG12Z00zaVp5enVuc2dLNlBfaTlqZ2Fob3hUQm15Z0lDc0t0Wi0xbFc3TUFjOGhNYkRIMVFsVzdSejFqWnBiQkdRTFBrWmNLQQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T19:50:00Z",
-      "likes": 92
+      "publishedAt": "2026-12-06T05:58:55Z",
+      "likes": 52
+    },
+    {
+      "id": "p_tech_news_2908621338",
+      "title": "Год назад ИИ не мог говорить по-узбекски — о стартапе Kotib AI, основатель которого встретился с пр…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Daryo.",
+      "emoji": "💻",
+      "sourceName": "Daryo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYUdweGZ0c1FtNU9EY1lIVkNxMHFneHJIOFNWNFVLODJZU1FTYmFacGQ2MmlDYmJLN3NxYXBLcWR4ZXdCNkJyN2dxWlgtNkdGMlI4SjVDX0ZLWTFycHBNT09EVjBSN1czR1lBTk9lTlV2UGdocThUNjZVOHU3djh3NDlVTXhwNFh6bHl0ZHJWY0syWmpuLWUteXUyZXVKN3ZRVE1KZG51ZWdid2JRSG9RWkd4S2w2cUF6RS12MTBhRmUxVWRZMzVkOXprbHB4a1JPLUE?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-06T05:32:32Z",
+      "likes": 69
+    },
+    {
+      "id": "p_tech_news_1182574518",
+      "title": "«Цифровые человеческие ресурсы» с использованием агентов искусственного интеллекта - Vietnam.vn",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
+      "emoji": "💻",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1SWljSUJnY19fdmhhbDVfeFZ1VmRJeWZGc2pQS1VRV1hUeHVRUFFGQXBBRnI2QktRNGN2ZEgzaXJ6Ty1mTDBXb0dIQlhiRS1XSGJEMG40eHlsenJmcUxj?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-06T05:24:17Z",
+      "likes": 34
     }
   ]
 }

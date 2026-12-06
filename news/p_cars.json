@@ -1,63 +1,63 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-06T01:40:17.163407Z",
+  "updatedAt": "2026-12-06T07:28:37.666109Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cars_news_2645176617",
-      "title": "Яндексовский форсаж. IT-гигант расширяет поставки электромобилей в Россию - 74.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: 74.ру.",
+      "id": "p_cars_news_3351483166",
+      "title": "Honda выпустила необычный доступный кроссовер - За рулем",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: За рулем.",
       "emoji": "🚗",
-      "sourceName": "74.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGM2lPR05jY3dzQjZ1TDJaX292SlRaMzRUbG9Fa3BFb2lGYV8zRUhZU2JJOGZzMVlXX0x1TGJCMzlSU092STU0VjNIdkU1OVVkVDV2UFJnMA?oc=5",
+      "sourceName": "За рулем",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zNlBUbTdXNWoyU21SSTRvb0NRQnQyOTNRYS1xdnl1LWM0LXZUV2R1VzYtRC1ZeG5jWkNHVkZXQmxNT0lEUGF1N2E1NTVSV2g0THk0T1JGTjRIeXNuQUctb2thaTdJdnJIRTFCU0t1bldnTmkwN1FZd2xB0gF_QVVfeXFMTXZWRWhwWm1uZ1RPVFFDNVpvRTZmV2E0dHBEaWRqTGpzdDhfMlNNS0VTb0djakdHSGRWUlNwQkxKTU9xN0ExbTBoY1V1U3pDVllPNmNrLUJIb1pBNVVCMDIwdk1CUTBmYUpId2o4UXJoN05tcHl0QXRhWkxmZnRkdw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-06T01:00:00Z",
-      "likes": 78
+      "publishedAt": "2026-12-06T05:30:00Z",
+      "likes": 88
     },
     {
-      "id": "p_cars_news_2083616334",
-      "title": "Если забыть о размерах… Что мы поняли о GWM Poer 2.4 за десять дней теста - Китайские автомобили",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Китайские автомобили.",
+      "id": "p_cars_news_531128924",
+      "title": "Hyundai Palisade получил награду «Автомобиль года 2026». - Vietnam.vn",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Vietnam.vn.",
       "emoji": "🚗",
-      "sourceName": "Китайские автомобили",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbUhXWm8wcXBEMlNTTlpxUHdkaEJjZTlCckU5Sl9VUVR2em9kdlRqV2Vrc0RzWFZBMWtCOUZJZHQyZVBvUVYySzlvYXNqbU16SFAzeXZ4b29XdHF2N0VfWU5QSWpldmZ4allUYTRSWTc3ZlNWWXA4VVZ2OEl3NnpZWFZR?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40NHczSmxMU0I5Um1EWUlJZ2FURUx0aWZHU2syRDl6ZmhWMG9MRWRKWjFWWHdhd2N3d0NLR3FsVlF5YjlmYTNfdTRCTnNNMDg0VU9ORks5RC1KdjVqZk4zUmRsUVpPWGpGWHYzV1V0cTdoaVBkNmdSekNZYw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T20:50:17Z",
-      "likes": 45
+      "publishedAt": "2026-12-06T03:10:21Z",
+      "likes": 87
     },
     {
-      "id": "p_cars_news_887615060",
-      "title": "Hyundai Solaris II, 2017 - Авто.ру",
+      "id": "p_cars_news_3547047858",
+      "title": "Geely EX5 Гибрид EM-R, 2026 - Авто.ру",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
       "emoji": "🚗",
       "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CZElXVkVIZHlFYjJCYVRWakg5NkxSZE8zNm9Wb2YzMzhmOTROR1RpTmQ2NDF3Z1ktYTA4eHFnMTlOZm8tTzBlS3pZaHFIa1VjRzNVWmJ6dkVFeWlLZTRGRjhpTDB2dHJWY21iNUNYSmNwUjJWelE?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSmRKTDB1cXkydmV3VWJzLS1TeUpQNFpsVjNLMENObDBxY2RTa0puQVViNWZUbjNFQzJ1VHNPV0lIMFY2cG51YTBsQVl6S0NYT3dzRG1lazI1aTJDVjdOZC1seFIyUmR3X3JSRDZBS3pkQVJva1NGZmhyWXBHXzhqeWJhRUNSV0pjSjljNm1QUQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T20:09:29Z",
-      "likes": 68
+      "publishedAt": "2026-12-06T03:02:56Z",
+      "likes": 3
     },
     {
-      "id": "p_cars_news_4270382571",
-      "title": "У водителей появился революционно новый способ определять поломку автомобиля. О чем речь - Автоново…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
+      "id": "p_cars_news_2545269426",
+      "title": "Geely Cityray, 2026 - Авто.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
       "emoji": "🚗",
-      "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85QmpjZWN5ZUFjUXdEaHlXUkV4Xy1FUHRfeC1RX2JMUXJKR0xaTG0wVGRkRHJWZXZqRDN3UXlWeHVhOFFZa0tvQ0dOaUo3T3VFRXliakFTRHpKLTRIVUHSAV5BVV95cUxPOUJqY2VjeWVBY1F3RGh5V1JFeF8tRVB0X3gtUV9iTFFySkdMWkxtMFRkZERyVmV2akQzd1F5Vnh1YThRWWtLb0NHTmlKN091RUV5YmpBU0R6Si00SFVB?oc=5",
+      "sourceName": "Авто.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWVhPY3l0ZVY1ZnVMQjhrY2drMWdCVDQ4cnFSaV9rZjBSbWE4dnAyX2VrSmxxZUlJQmRPdXlxeHI4YVBkNHRpNU1VT0pOMjNnV1dWNTNEZkJMQTV4VXdVN2hZdjNjNzVlM2NFZHZST3Z2Q3ByRE5aV242eGNKY0dKUmdvNk44cGJkYVE4?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T15:59:45Z",
-      "likes": 33
+      "publishedAt": "2026-12-06T02:56:51Z",
+      "likes": 87
     },
     {
-      "id": "p_cars_news_2287060162",
-      "title": "Японское качество и дешевле «Лады»: в России начали продавать новый семейный автомобиль за 1,8 млн…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
+      "id": "p_cars_news_3343499650",
+      "title": "Lada Azimut разобрали до винтика — нашли китайские детали и японские подушки безопасности - prospec…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: prospect.com.ru.",
       "emoji": "🚗",
-      "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yUWNHWTBLYWxNeENzdEp1SW5SYzJPX1RvSmZjaWJEZThSVjVCZENOLUlwQlJBb0tKSDJrSUx2am5Mc3d5ZmZRalk2TzdBTEZkVmRXT0UtNFDSAV5BVV95cUxOWkZGSVpzM0FMcUdaMllHelZsTlNYalA2YUpYOEE0LUduTGNSUFZnVkI0eXJKN2pXNTdiSDRjRW1KYTJKUkpaWV9GRlJTY1prMHpRZEhLRTNQTXE3QU13?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcnlNRll0R09ZOVpVTW5UUEZqcWZxUjFBdUJWeWVFN3BLY0UyZDFXUEl5RGJRNFRHWmVfNW1BM1dCWWs2ZkRwWl9XQnU5OHdVZVRjdV9oQm0yQ21HOW1CNFYtRHBoRWFob3pBUUVKcW1vd2lFZXQta2VVOFNPNmZsWGJ2dXp6WlFUZFNZQ0xnZVJRUThWYmRkRmhBLWN3YTFYTVAxdEFKSWM4U0R3TnVzdFBlZ1ZCODM3ZXNVT1pmY3otMW5SQ2RENHRjaW4?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-05T15:31:44Z",
-      "likes": 88
+      "publishedAt": "2026-12-06T02:13:01Z",
+      "likes": 52
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-06T01:40:17.163407Z",
+  "updatedAt": "2026-12-06T07:28:37.666109Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_1951185823",
-      "title": "Фанаты забросали лед кепками после гола Овечкина в матче «Калгари» — «Вашингтон» - sport-express.net",
+      "id": "p_sports_news_2522590009",
+      "title": "«Рейнджерс» — «Колорадо»: видеообзор матча НХЛ - sport-express.net",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
       "emoji": "⚽",
       "sourceName": "sport-express.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQblRfbkdDV21RdHdiNU5lQ1Y2eGdjaFN6Mms1SE44cWthTTQxeTZQZENIUkpCeV9mRk1MdktlUENtNWdBVy0wTktpc1VqNDZ6RHR1alVrMTA1YjBmRXQ2SVM2eGZtcnFFNWhJb3JxWTBpMVVONWhTQmk4Mmx0T1dlYWhLVGFITTlrTm80akJCTnJTRi00R2x3a3BfbTJ0ME1QRFhSQ2hXeExxRWgxWHY0bmpMaGdvcFhNQ1cwVFRGVmNjaDM1bUQ3aGg2Q0VxZjgwMFowUGszM3FyZ1ZTNFpaWXUzME1iT2lxWHJtamVOaGpfZFJT?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTzVpdXUxQXZsX28yTTVqbGxrZ3pEN0JIS1FGS1A2MzdaTDY2WDFuVjR1aktBUWs1a1RNWlMzOFJhV1MzbGtuU0RkU2txNDdPWTduVHZFMzRlYXBuRDNUamluM0VsNVJqVVFNWGg1cVhoSnlFWExoMEZhOEZIZE9OV2s5LTlqVzY0UWpsTDY2aDBVbjctTmtTaW4zaWhUdGE4V2p0OTVCSGVwc1MyUU1fVjBR?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-06T00:53:00Z",
-      "likes": 89
+      "publishedAt": "2026-12-06T07:15:01Z",
+      "likes": 74
     },
     {
-      "id": "p_sports_news_3863371854",
-      "title": "Овечкин впервые в сезоне набрал больше одного очка за матч НХЛ - Sport24.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport24.ru.",
+      "id": "p_sports_news_3008273393",
+      "title": "ОВЕЧКИН НАКОНЕЦ ЭТО СДЕЛАЛ! Забил, прервал кошмарную сухую серию и приблизился к Гретцки! - https:/…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
       "emoji": "⚽",
-      "sourceName": "Sport24.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSzhrU19Qd2d4TXRlNUFzUFE3UkFmcVEtaU5RU3loYUw2X09iWkU2ZDdIb0pWalNDc0JMOFU1dFE0Q09hdmxWUGZacjNIYUtwTkg2UGJONWNNdVRrX3FwdEhJaWtQbUd3dFRWaTVOYzZaOVg0ck95cEJJSVB4Ynp1YXI5aDZUY0xjSkU5emRaeTNoU2hRYlZPOE5IcHZmRzc1Um9iRlhnSS3SAa4BQVVfeXFMTlpFekZxbFFld01RaWlMVUV1VWJrWHhjZnFDQWJPaENlcXBpV2w5RTV3QnNNLVBleGQ1X2RmUG9KRXFwSWtidjExTTItYnVPWHEwZW5lMjlVSDdlNk56SUJGU3VDemg1M0ZURHlBWmZ5Wl9MQnVJV3lGdVkxOVJ3ZnZoajFUZXIxQW5wV0ZqNTdPb0NyY3pGTGNkWE9nQkNfN3kwU2l5ZU5mZlh3aTJB?oc=5",
+      "sourceName": "https://www.championat.ru/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNUUFoaUJ5THRZUkViTGdrYTNoWHpjM0hIbW9kbmFKSFJNQTJtNVpoTWpnakQyb1M5QnBXMDdEQzVyMTVSM2ZxTHllWTFRb1NLQnRxV21YUXp6UUpVYVk3TTZ4LVJlS1BuU25MRGpUaFNlZWNOdDdvQjl0QWQzUTVqS2M4cERUWlBoeGt2Q0kxSFNZWk42LUwtam1yazF0R2k4NTVwV1UwX0RDaHBFOU41Z1djWHhvNXJTYTMyQXo2cVJxa2N4cGVVOEhqbGpRQmRrUlktQV81Ym5KRzBxRnVyWm84eElpLWN2WlkzbU1sRDhYc1hlTDBFQWlhMHVWZEUwUlY0MzI3LUpCRl9W?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-06T00:52:41Z",
-      "likes": 26
+      "publishedAt": "2026-12-06T07:13:00Z",
+      "likes": 19
     },
     {
-      "id": "p_sports_news_426124127",
-      "title": "Овечкин признан первой звездой матча с «Калгари» - sport-express.net",
+      "id": "p_sports_news_424729811",
+      "title": "Бернс стал 10-м хоккеистом в истории НХЛ с голами в 23 сезонах подряд - sport-express.net",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
       "emoji": "⚽",
       "sourceName": "sport-express.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSTE3ZkZ5cWgxNkNaTmxuWXlrWXdodzZVYmY1MGIxbE5oSDViLW9FT3V0TUdJN0U0bnV6SUlKMGNWSVdGOTRyTzlKM3Z5R0VCOGJuVlF1c3lueml1OFEyd2lPdm9mWTdSU2p6dU01WXAtc0F4N09QSVN1ZDUxYlE3Zks1aFU5QzlIdEpaSEREbTA2cndZX0tLWkRmSG9DV1VMTkZEeHUySlY1M0ZFWkNHS05IYWQ0Q3ZKRTQwaVVoWkZNaDBPX0kwZFVPd055Y2pyMWViUzBR?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbkRHN0RjMmRiY3Z5ZkhlbzI0OTZncHFwUnNlekVTZ0Zvc293YkMySC0zQm1yOFZ5d290aEpDUTFzQlJCelB3bjlrMldxT1o0dlBBTzNGUWNxRGxKenFIMXNsSENVbzRPWDJrd3kxWjk5UU9Yd3F1VXNlbXRteVBmMldkRkZPNnFaTEp2NjFnVjlZU2Y4QW96ZXVyT3Jfd0ZFY1VYNXNYRDFhWFBERldmRDZ0dkVGUGxFbWNLUGM0ZkRzMDZNWDBfMjZuU1pKd0ZvaWI1dzhYZ2s0NXExQ3dqM2ZLWTZuZw?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-06T00:44:00Z",
-      "likes": 51
+      "publishedAt": "2026-12-06T07:09:00Z",
+      "likes": 66
     },
     {
-      "id": "p_sports_news_336375845",
-      "title": "Спенсер Карбери заработал удаление до конца встречи в НХЛ - StavkiPrognozy.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
+      "id": "p_sports_news_1816824815",
+      "title": "Алексей Дементьев: Было понятно, что в один день засуха Овечкина закончится - Рейтинг Букмекеров",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
       "emoji": "⚽",
-      "sourceName": "StavkiPrognozy.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU0NfSjVBZW5BckY1LVVRcEg4dFZrN3pYTG13d3BDaG43YzhqbG1CTEtsam1JNG5QM1Y5dC1US3BUSkhsU0lfZmZSdDJteHdCYUxHdjZuSC1ubkRPckE2TGIyLTRRdXJ3eGdoVXhhTFZ5TkJDLXFTSFVzZHkxb2VFUTJIMm15eFZXWEk3clJqVFA5SkVQMXhkMGNRVTZVdzFxb3Nv?oc=5",
+      "sourceName": "Рейтинг Букмекеров",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVkhxbFU2YTA4cjVBRzRtWmU1Wk10R2lKcEhKWm5vU09FYTV4ZUpPSWFwalNZNXUwTFo5RDNqUWtvWGg0U2lfdEU0QnpDSXg3b0x5M0gwQUp0WUpBdmY4d29GVk1PSXR5ZWttempFWXhYZHRxREJ4MmRhOXBxbElrcmJEUnBUNEUxdExUR1JMeFR5eGlTZmE3ZGpaODBHd1NDb1I0cHpZM1R2ZlpCcUpucg?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-06T00:41:37Z",
-      "likes": 12
+      "publishedAt": "2026-12-06T07:05:34Z",
+      "likes": 47
     },
     {
-      "id": "p_sports_news_3899068859",
-      "title": "«Овечкин — о голе в ворота «Калгари»: «Нужно продолжать работать» - Sportbox",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sportbox.",
+      "id": "p_sports_news_3689881431",
+      "title": "Александр Овечкин прервал безголевую серию из 22 матчей в НХЛ - Sport5.by",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport5.by.",
       "emoji": "⚽",
-      "sourceName": "Sportbox",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbjBtODhNaThjcXdIc0JsNTAwcnhvQTRfeW5VZTRoV0JoWW9qaXBscDhqaGxhbVREMzRSeGhQMkoxMEJneHlDRjBVS0YwNzFoVVpqRmFZVHFnRzNWSHF6MXByR1Vtc1pPLXhkdVlCYXlZdG8tYk45ZHZENjRkUGZvRU1LTDN2VmhCT1djTGktMGJRd09sdl9NcWFhaExSc1BTRUR2Y0tnX0ZiMmdxeXhuQnFjbXpsVTNDazB6MDdlU0JlcUU?oc=5",
+      "sourceName": "Sport5.by",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPck1KSEFxWmtzM212RDB6N1JjYjYwZXF6aFZuY1hTQXRfY0dvWE9qYlFSNmUybl9UOUFrZWhHeUZ2QzZlaHVsMnpJQ1RKUW1QdndOQTYyOFhVUXE0YjA1U2lob2pJUWlhdnJmYjVQa3NGZUtOVkg3VmhXLU5EWVhsSHVZV1lwY1hDT3h1NW95dG1Nd2V2eTVN?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-06T00:38:45Z",
-      "likes": 50
+      "publishedAt": "2026-12-06T07:03:17Z",
+      "likes": 80
     }
   ]
 }

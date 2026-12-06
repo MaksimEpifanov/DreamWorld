@@ -1,63 +1,63 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-06T01:40:17.163407Z",
+  "updatedAt": "2026-12-06T07:28:37.666109Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_collecting_news_3880109653",
-      "title": "Ярмарка, где прошлое шепчет о чудесах. Айда в «Кружало»! - Новости Якутии и Якутска | SakhaNews",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Новости Якутии и Якутска | SakhaNews.",
+      "id": "p_collecting_news_352579774",
+      "title": "Художники Узбекистана, на чьи картины стоит обратить внимание коллекционерам — Афиша Ташкента - Afi…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Afisha.uz.",
       "emoji": "🧩",
-      "sourceName": "Новости Якутии и Якутска | SakhaNews",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HbkJsYXJIbVFuMGFtLWZoMklsQzlkV1VuR0VsX1UzVzAwcTU1RktkaDVRWFhKWlI2RzZKSDh4RVNnTnh4ZFBCZDhjR0d5dEpETmV0bDRMWTU4SG9tZHRmUG5UZHJ2VU9OWmNieWs4aTdTbmVUUHc?oc=5",
+      "sourceName": "Afisha.uz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qNTdJXzUzbXZabUVBN0JZMkR6NzRFQTZLSlB2WjZuSnV0Zl83ZDgtOUc2MzVQd0dzWEZUZFVuNXh1ajIyMG1yQVhQSlFpYkFzakxMN1BqVFN4T1MyVzZENg?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-06T00:28:00Z",
-      "likes": 60
+      "publishedAt": "2026-12-06T06:59:06Z",
+      "likes": 56
     },
     {
-      "id": "p_collecting_news_730283666",
-      "title": "Шесть советских вещей, за которые коллекционеры платят десятки тысяч рублей - РИА «7 новостей»",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: РИА «7 новостей».",
+      "id": "p_collecting_news_1364405456",
+      "title": "Раритет с биографией: за этим Ferrari рок-звезды охотятся коллекционеры - За рулем",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: За рулем.",
       "emoji": "🧩",
-      "sourceName": "РИА «7 новостей»",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN2duZnBmLXNiaGRuWHFsRUV0Um56c3NKRzdSQlF0dm9qSUV1SENYWkNQRWhia3JQQkNJaTZrQ1BaSDh1bzZDNUQ4T0RHZTBwV0V5WUdMUW5SbDhjbDN1Vy1tWWd2ZGdUSHVPeWliZDZqbEtYRkJZRDQ3eDhYRnZhVGlKYlE5U1VaZl96bTFVVEx1SURQQUFFTnAwTGpQanA0YlVoalJLdEMzWG8?oc=5",
+      "sourceName": "За рулем",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SbVE5WHI3T2dHQVRXZ1dBMTBxZ2dadGJFdWo0NGxnWU9yMnpnSklMb2ROVVV3cWMwaVFqUzJ2aUM3WG00Mm5oajRDNkUwNm1HNElNWFV6UkVnVk9xTTloYm9hWkYxX0s3blAwdnFYQ3dzWFk4SmJZ0gF8QVVfeXFMT0J2S05HZUJsRVpqcjJYUVRPeFRxdE5Zc1pzNTA2S3g5akhDZEZCa1RQcWx1RmNsYTN1RnE4MVdOaDF6M005SThtM2ZXdlZBRDVIS3VROVd3dFNmVV9BRDR2WjA2NC1pYkM2MzJDQnZlenpKTHEwVFA3YlktTg?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-05T20:56:15Z",
-      "likes": 6
+      "publishedAt": "2026-12-06T05:45:00Z",
+      "likes": 29
     },
     {
-      "id": "p_collecting_news_2676833857",
-      "title": "Маленькая деталь сделала монету за 10 долларов настоящим сокровищем - Новости Zakon.kz",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Новости Zakon.kz.",
+      "id": "p_collecting_news_2517475956",
+      "title": "Московский суд признал коллекционера владельцем картины Рубенса - ГИПОРТ",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: ГИПОРТ.",
       "emoji": "🧩",
-      "sourceName": "Новости Zakon.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV0Y0MXdDQ1FCRENGMmNJRTR4cnhFWWdvTUY2TVNRWGlFc2hHOENnSGdDbC1UR09BOUlNX3Myc25CUGJPajd4YS14SnpIb3piZmlZMU83eEE2ZUk4ajk5V3FHc0pkMl9SLVVFZkk3ckJ6ZkVFX0JnNDM3UmJoalhJVU9wZk9ielRCWkJ0QW1zNE5RREJmTzFMRkZ0bzhkREFVSVkzT2VYbEpRZmdjV21tcNIBtgFBVV95cUxNUFV5Y2xveGFsMUFfaDBOU25vSWRpNmtteVFMaVFlRWdxMU5pcmxaUXZLT3lqcHoxa3F0Sk9tSnQ4Ul8zYmIxMTVGd3RpT05XRWFaUVRJNktvdk9QUVVBa3hVdmxnZ2pIVWNDTS1sclJvaFBZbmktZnQySUNkMHd3VUgwcThnWFhQNFBCOGRUVkxyeHFJTWIxU29mVmVfR09iQWM0bGJkWk5rT0JncHZPeURnblJVdw?oc=5",
+      "sourceName": "ГИПОРТ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSXNtcHM5U0tCMnpvYjZwZTJraWZ0cDdiUHg0SlhtQUhRNEJUZDRKbDIxM2FTMmpjcm1JdV9ickRNdzBsYWdFLTNkZkZpVkFSMzdKaFZJY05VcHNxR0c0T3AxQ2lQcnF0RnFJRUVKLTdZZlY0T2E5X0J4WEZWVEllMlBoUTlXQkNDWjFVY0dhVy1RTW9EVFpuRjZPQnRral8tMlE?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-05T17:54:00Z",
-      "likes": 78
+      "publishedAt": "2026-12-06T05:12:05Z",
+      "likes": 55
     },
     {
-      "id": "p_collecting_news_911363913",
-      "title": "Крах коллекционеров: В Сети жалуются на «сгнившие» диски с играми для PS3 - GameMAG",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: GameMAG.",
+      "id": "p_collecting_news_2887235887",
+      "title": "Суд утвердил право коллекционера Логвиненко на картину Рубенса - prospect.com.ru",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: prospect.com.ru.",
       "emoji": "🧩",
-      "sourceName": "GameMAG",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRVJoNUo3bE1QU2g3TERidlVNbWFRMk1aWXZiNkJPd0IxOTYzLXJSY3VIZnhoTmI5LUhRZmdtcHVWS3N4SjFXbU1iQ3BvZ1hPSThtU09lSXdrdjhPV1hfOE5sOEIyRF9XZW9wU2lNZ3IxaEVZS3ROTmZ6UmgyT3dnaWh5NmRrOXpuN0U4NnJTM3V3ei1TN0NjUVZaVWFzV0JIMGYyZVVWYng?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnZHZElrV1pOVFBmVFB0N3phXzgtc29sbGptWE1NWXpqWk1TZVRqSFB1VldNUUNST2dQR25SeldZR0xqVXNQLW4teFNqdTBpTC1IN1huM3FjWllUSmx2WVdDSC1DRVNWZm1yZENLZEs2d0NDZlBQazJabjhQWEdibmRuZ2VWMmtxa0pEUVpqa2hsbjdMV2p2aTVBNUd2aUI5YW1KLS1VXy0?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-05T15:44:01Z",
-      "likes": 42
+      "publishedAt": "2026-12-06T04:34:06Z",
+      "likes": 56
     },
     {
-      "id": "p_collecting_news_1536929354",
-      "title": "Русская культура пользуется большим спросом у коллекционеров в США - ФОНД РУССКИЙ МИР",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: ФОНД РУССКИЙ МИР.",
+      "id": "p_collecting_news_1313337117",
+      "title": "В Якутске проходит ярмарка коллекционеров и ретро «Ленские клады» - Информационное агентство SakhaT…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Информационное агентство SakhaTime.",
       "emoji": "🧩",
-      "sourceName": "ФОНД РУССКИЙ МИР",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1xSk5BUVNvcDRXVW1uVjVFRGNfd3A0ZU5mQ1VuS0RpMEx1Qjk0NUlQUmxKdElDVkc3Yl9Od1ZfWmlLNkFrSXRNcFVB?oc=5",
+      "sourceName": "Информационное агентство SakhaTime",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wMWZxUGNGb0VhOWQxN2JMRXl3VlVxYkl3a2pjeW9ic2dxM3JXVXh1QVpteVphNFV1NVZieE9zMEN6TExrV3VQNVJsOEc?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-05T13:49:55Z",
-      "likes": 70
+      "publishedAt": "2026-12-06T03:25:23Z",
+      "likes": 36
     }
   ]
 }

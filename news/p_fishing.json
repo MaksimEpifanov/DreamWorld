@@ -1,63 +1,63 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-06T01:40:17.163407Z",
+  "updatedAt": "2026-12-06T07:28:37.666109Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_fishing_news_2158592075",
+      "id": "p_fishing_news_956535502",
+      "title": "В России добыли более 4,2 млн тонн рыбы и скорректировали правила рыболовства - НИА «Экология",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: НИА «Экология.",
+      "emoji": "🎣",
+      "sourceName": "НИА «Экология",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE41OEZPX3BDU1VaWkRQNDlpcEE4aXJkYlJEbXhHMHN5blBwNVhOeG9LTmFRX20wOUFyU3EycTRyRzRkT3JhZjFFMDFR?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-06T05:56:52Z",
+      "likes": 87
+    },
+    {
+      "id": "p_fishing_news_2188203239",
       "title": "Первый лед на водоемах: каких правил безопасности следует придерживаться зимой рыбакам - Наше Місто",
       "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Наше Місто.",
       "emoji": "🎣",
       "sourceName": "Наше Місто",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQVlIYTdUNzBqNWpCeEZKWXVhTFZFUjNpNlVGbGNDdDhBM3NSeE1NWWVGeGdESndUaEN6RlJNdkhSV1Y4R0NUaFNyejFQQVZxZEJ4RFlReS12d1RHS3hubDNlNTYxNDczUWtPVTJvbGI4b0JKQUl2eUZzZ1o4b21sTXF2TkFEbHJqZlhsUDdoMUs0N2ZZRlROak4zVmtGbTUwNHdJd1dmd0E5LVMzajA0RUM5TU1pWHlVY2RjX2NvN3pKZUhp?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQVlIYTdUNzBqNWpCeEZKWXVhTFZFUjNpNlVGbGNDdDhBM3NSeE1NWWVGeGdESndUaEN6RlJNdkhSV1Y4R0NUaFNyejFQQVZxZEJ4RFlReS12d1RHS3hubDNlNTYxNDczUWtPVTJvbGI4b0JKQUl2eUZzZ1o4b21sTXF2TkFEbHJqZlhsUDdoMUs0N2ZZRlROak4zVmtGbTUwNHdJd1dmd0E5LVMzajA0RUM5TU1pWHlVY2RjX2NvN3pKZUhp0gHKAUFVX3lxTE45SC1pRjhZZUd3b0lWa1I1UjlnYmxzZ1lrSUxVS3ZueFRNZkQ5anVZX0FjY1ZyTU1UUkl0SXpHNDhOSWNFaGR1MFVHNTVyWmtiXzNnbkFwNlhOUV9NNU9qMUN6QVI5cmVUeUQtckZLaGRnVHVNTlBCM2FTU0lJc05VWW9CYnh4VUxRa1NRLVY1VVJqc0N3UUE4TmZQRDBuaHBXTVJsaVB6NU5pWmcxbGZZMmRWXzBwb21ScUR3TXFTVWtOYjR0ZUxNV2c?oc=5",
       "tag": "Природа",
       "publishedAt": "2026-12-05T15:00:00Z",
-      "likes": 24
+      "likes": 70
     },
     {
-      "id": "p_fishing_news_2060919243",
-      "title": "Судак, окунь и налим: какая рыба клюет зимой в Новосибирской области и куда ехать за хорошим уловом…",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: нгс.новости.",
+      "id": "p_fishing_news_630531293",
+      "title": "Карелия вошла в топ-5 мест для зимней рыбалки в России",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Новости Петрозаводска.",
       "emoji": "🎣",
-      "sourceName": "нгс.новости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAweUN2V2lheE0yS3VqWDNzbWx2X1pFcEVDU0ZnZTY0SkpZMGFHc09kM1RKZGJjWFd5dDZQRkwwN2UxN1Z6Mi1rMTYyaDFxLUtVVm00c0lMaXBPY3M?oc=5",
+      "sourceName": "Новости Петрозаводска",
+      "sourceUrl": "https://factornews.ru/news/karelija-voshla-v-top-5-mest-dlja-zimnej-rybalki-v-rossii/",
       "tag": "Природа",
-      "publishedAt": "2026-12-05T02:15:00Z",
-      "likes": 56
+      "publishedAt": "2026-12-05T01:45:00Z",
+      "likes": 10
     },
     {
-      "id": "p_fishing_news_444326655",
-      "title": "Топ-9 самых рыбных рек и озер Свердловской области: где ловить щуку, леща, хариуса и тугуна после .…",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: ku66.",
+      "id": "p_fishing_news_139244559",
+      "title": "Судак, окунь и налим: какая рыба клюет зимой в Новосибирской области и куда ехать за хорошим уловом",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: НГС.",
       "emoji": "🎣",
-      "sourceName": "ku66",
-      "sourceUrl": "https://ku66.ru/news/top_9_samykh_rybnykh_rek_i_ozer_sverdlovskoy_oblasti_gde_lovit_shchuku_leshcha_khariusa_i_tuguna_pos",
+      "sourceName": "НГС",
+      "sourceUrl": "https://ngs.ru/text/winter/2026/12/05/76809475/",
       "tag": "Природа",
-      "publishedAt": "2026-03-21T06:15:00Z",
-      "likes": 75
+      "publishedAt": "2026-12-05T01:16:00Z",
+      "likes": 53
     },
     {
-      "id": "p_fishing_news_199776313",
-      "title": "«Клевые» места для рыбалки в Пермском крае",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: KP in Perm.",
+      "id": "p_fishing_news_3152479653",
+      "title": "Зимняя рыбалка в Беларуси: какую рыбу ловить, снасти, водоемы и правила на льду",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: kopyl.",
       "emoji": "🎣",
-      "sourceName": "KP in Perm",
-      "sourceUrl": "https://www.perm.kp.ru/daily/26404.4/3279779/",
+      "sourceName": "kopyl",
+      "sourceUrl": "https://kopyl.by/svezhie-novosti/item/45572-zimnyaya-rybalka-v-belarusi-kakuyu-rybu-lovit-snasti-vodoemy-i-pravila-na-ldu",
       "tag": "Природа",
-      "publishedAt": "2015-07-08T19:53:00Z",
-      "likes": 20
-    },
-    {
-      "id": "p_fishing_news_1809771923",
-      "title": "Места для рыбалки в Пермском крае, где точно повезет с уловом",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: KP in Perm.",
-      "emoji": "🎣",
-      "sourceName": "KP in Perm",
-      "sourceUrl": "https://www.perm.kp.ru/daily/26254/3133756/",
-      "tag": "Природа",
-      "publishedAt": "2014-07-09T21:59:00Z",
-      "likes": 64
+      "publishedAt": "2026-12-03T21:10:00Z",
+      "likes": 21
     }
   ]
 }

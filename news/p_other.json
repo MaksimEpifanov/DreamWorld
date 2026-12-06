@@ -1,20 +1,9 @@
 {
   "planetId": "p_other",
-  "updatedAt": "2026-12-06T01:40:17.163407Z",
-  "source": "google-rss+bing-rss",
+  "updatedAt": "2026-12-06T07:28:37.666109Z",
+  "source": "bing-rss",
   "mode": "template",
   "news": [
-    {
-      "id": "p_other_news_2251701679",
-      "title": "Белоруска коллекционирует билеты из поездок по стране: сколько их сейчас? - NewGrodno.By",
-      "summary": "Необычные увлечения и темы вне списка. Источник: NewGrodno.By.",
-      "emoji": "✨",
-      "sourceName": "NewGrodno.By",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6MGxLd3dVTE5CT2FBUkE2ZEp2RExCSGVVZDlHM3pUeEctaTV3aWJveVVra3Zlc2hjYlVUYm9vMXg0ck5ybjBubXlkaEZmTmZGQnF5ZExEby16RDVad210NENnVHVHOTl6cl9HYVBKRHIyZHo0Q1RGNTdERWZSMzDSAYQBQVVfeXFMTWdhOHpUTUNXdGhMQTdJTmZJVmhRbXFSYXlWZVhpUC1pR01UYlZBWmk0WEZNaWpuRzZLeDc2TEdzeVN5UTVLTGQtWDB6YWs1dlROQ19zU2I5eml6YVpRWmxOU3k1aVBNdFZZZDNNaGkzMVJUWFp4R2pLazM1Zkd1UE96ZjB4?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-05T05:11:20Z",
-      "likes": 66
-    },
     {
       "id": "p_other_news_1240198456",
       "title": "«Хобби — это социальный лифт»: почему бизнес выбирает падел и триатлон",
@@ -58,6 +47,17 @@
       "tag": "Игры",
       "publishedAt": "2024-11-25T21:55:00Z",
       "likes": 49
+    },
+    {
+      "id": "p_other_news_1588390584",
+      "title": "«Хочу, чтобы хобби делали меня загадочной»: как зумеры выбирают себе увлечения",
+      "summary": "Необычные увлечения и темы вне списка. Источник: daily.afisha.ru.",
+      "emoji": "✨",
+      "sourceName": "daily.afisha.ru",
+      "sourceUrl": "https://daily.afisha.ru/infoporn/28098-hochu-chtoby-hobbi-delali-menya-zagadochnoy-kak-zumery-vybirayut-sebe-uvlecheniya/",
+      "tag": "Игры",
+      "publishedAt": "2024-10-11T09:30:00Z",
+      "likes": 57
     }
   ]
 }

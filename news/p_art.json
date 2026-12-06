@@ -1,63 +1,63 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-06T01:40:17.163407Z",
+  "updatedAt": "2026-12-06T07:28:37.666109Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_art_news_2618991444",
-      "title": "Во Франции похитили скульптуру русского художника Осипа Цадкина за 400 тыс. евро - prospect.com.ru",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: prospect.com.ru.",
+      "id": "p_art_news_420679128",
+      "title": "В Запорожье обстрел повредил галерею Центра современного искусства (фото, видео) - Газета МИГ",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Газета МИГ.",
       "emoji": "🎨",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdnh4dWdrYUVUME5OczdHTE9Zc2FNWi1TX2NuMWZyTHgxYU83dy1CbEg5QkJWaU5ObnYwblNHTWl2bFRDZkpONHBLd0VYc3R0cS13dnphVlRKQVVrU1lLM3dCX3pESTNGZkEtSWo0Y2l5VjJkOGhhYXE4dHlnZEhuYnB0NjdrQTNGV3l3UGVtOTFQUmNrXzJBdll2bkd1dHBGenVwcUJ0SEhrTWc3UXE5NXdPaE1QYWpVTHZaOUJYaw?oc=5",
+      "sourceName": "Газета МИГ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWG1ELUR5TVBZX25Rc0FWRjl5a3daT1Q0QllNektzS3ZqXzhISEEzNzJwWWZPdnkyZE1NT2hiRFRybmtkYjFYZkppTFIyWHFubUF2dloxYVFxcHRFR2ZyQXZpOUQ5RmszWkJiaHROcjhmT1MzZDJNdm5MTUpXVTR2SjB1SWp4bURZY0ZFOFBfQ1pyZXVidDFybFJKcDhEVzE0M3ZiTg?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-06T00:02:11Z",
-      "likes": 79
+      "publishedAt": "2026-12-06T07:02:32Z",
+      "likes": 81
     },
     {
-      "id": "p_art_news_1394988198",
-      "title": "«Картина мира не зафиксирована». Мила Нишатова и Елена Шевелева — об искусстве не знать - DELARTE M…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: DELARTE Magazine.",
+      "id": "p_art_news_352579774",
+      "title": "Художники Узбекистана, на чьи картины стоит обратить внимание коллекционерам — Афиша Ташкента - Afi…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Afisha.uz.",
       "emoji": "🎨",
-      "sourceName": "DELARTE Magazine",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFBSNDNKM0x5ZnE3Xzc3MVJTZ1pzc2duTk5BaUxwazRnT2U3RjF1bjIyc25UUVpTdkxvZ2dmUHhjOF9ZZGVuQjU0TzcyU1dfUWhlZlJKNGJBam80VkdEZF9rZTM5RkNzR3Zxa0RzbVRBWGJZQzdsaHpHd25MTHFOYlgta082Nk9oOGYzRFEtMlBrZWl1U3NMZWRFU0dZLTF6TUJYYlZCaVhpWTN4N2lhSURjNnVkWTVs?oc=5",
+      "sourceName": "Afisha.uz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qNTdJXzUzbXZabUVBN0JZMkR6NzRFQTZLSlB2WjZuSnV0Zl83ZDgtOUc2MzVQd0dzWEZUZFVuNXh1ajIyMG1yQVhQSlFpYkFzakxMN1BqVFN4T1MyVzZENg?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-05T21:45:00Z",
-      "likes": 91
+      "publishedAt": "2026-12-06T06:59:06Z",
+      "likes": 31
     },
     {
-      "id": "p_art_news_721394597",
-      "title": "А писал ли Вермеер эти картины? Появились сомнения по двум его работам - Э Вести",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Э Вести.",
+      "id": "p_art_news_2645457441",
+      "title": "В Русский музей выстроилась очередь на выставку Кандинского утром в воскресенье - Газета.СПб",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Газета.СПб.",
       "emoji": "🎨",
-      "sourceName": "Э Вести",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNczZpWlBqM3pEdlpmYlJvVEV5X3poZkVQbHFwaENMeVNzYkV5Z2xqNmFFNmtpeVJoak82V1Izam1mLWJiS3QwYkU2OUlkUUg4OGJRZlJ0NUxWaDNCQXJBcmJqalhrQXRDaGdnd1JpUkFWQ21PMkZMY04zOVlaWEVVTXpxXzliOEZjYmY5ZzlGT1NBWDd0cmJuNA?oc=5",
+      "sourceName": "Газета.СПб",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qZnJHYVRtdURlWmRwM1ZUdi03NzBjTjdUWTZTcUMxSl9SakRfRDdOUVd6RkRwbGFWSWdnMzdSR2VGa1JPUU5NSGR1bDJ2Y28?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-05T20:47:16Z",
-      "likes": 90
+      "publishedAt": "2026-12-06T06:38:28Z",
+      "likes": 14
     },
     {
-      "id": "p_art_news_779076348",
-      "title": "Путин посетил выставку Конгресса молодых ученых - prospect.com.ru",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: prospect.com.ru.",
+      "id": "p_art_news_2574867154",
+      "title": "Выставка постерных работ знаменитого художника проходит в старинной усадьбе Уваровского округа - Ув…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Уваровская жизнь.",
       "emoji": "🎨",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUFRyXzBDa2JsQjBRR0pFWjFFM29kSkx2N240bW8xVlEtcUQ3c0ZsWHpDRE5xTFo1cndpdlZkUkx0SUR1NUJtUVBUeFY1REx3NF8wTDhvckJmRFg5V3dHZGdaQTY4SmszNzlhNTI4UGlGU1BXTVJUU2M0cXZOeF83NGpnWE90RWREalJibWZ2REl0S3Fu?oc=5",
+      "sourceName": "Уваровская жизнь",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdG5sMTQ2NUNwdFZna0VZRjA2S2lTVl9RZGpDb1B4RGl1aWR2dUxGRGk1TXNwVVRHZV9wUEJobGtSNnBCTWx6MEhQWjJVRlBnTEtSd2FJMlJRSmRRcWM5LWxBN21zMFVMaTdYeU9IcC1zX3VWOXZJN0oyNnNSaS13cHFzYzBvUzVPZHYwcG1YVDlWajNuclFEQTRoWmtXSmY3SGEwYXFUNFZ5ang0SDdfMHZQVUxneVBFN2R5N3d2cnVud0xOZWxvT3lkY29XLWJxR0xoR0hOdnlPbF9Vd2lSOWdrQ0s?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-05T20:24:27Z",
-      "likes": 25
+      "publishedAt": "2026-12-06T06:08:00Z",
+      "likes": 85
     },
     {
-      "id": "p_art_news_537753504",
-      "title": "В Музее современного искусства открылась персональная выставка Эльшана Караджи «Они говорят о нас»…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Day.Az.",
+      "id": "p_art_news_3810103803",
+      "title": "Мировое древо: в Хабаровске представят искусство коренных народов Приамурья - AmurMedia",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: AmurMedia.",
       "emoji": "🎨",
-      "sourceName": "Day.Az",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YRDk3N2Vma3FHYnFsQk52SDVVemJYSzdlWWtXd1B2S18tclZGS2l2S3FsMERjUWxmdGloX0FudnNQc0VURzV5Nm5zRG9TeVNFaEE?oc=5",
+      "sourceName": "AmurMedia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1aVzNoN2tJVkpOSzRhNjBYZ2hMaEFVRUUtcnRnWW93TDR2YUFoTWFjb0psTWNYYWVCek1EeUtRY25FM3A0NjZFY1BR?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-05T20:14:40Z",
-      "likes": 5
+      "publishedAt": "2026-12-06T06:00:00Z",
+      "likes": 29
     }
   ]
 }
