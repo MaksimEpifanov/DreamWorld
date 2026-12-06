@@ -1,0 +1,63 @@
+{
+  "planetId": "p_gardening",
+  "updatedAt": "2026-12-06T01:40:17.163407Z",
+  "source": "google-rss",
+  "mode": "template",
+  "news": [
+    {
+      "id": "p_gardening_news_3392175865",
+      "title": "Посеял дважды, а урожай собирает почти 25 лет: восточная пряность сама захватила огород агронома -…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: NewsInfo.Ru.",
+      "emoji": "🌱",
+      "sourceName": "NewsInfo.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HempNSVBZaHRoVlJnc2ZWU1E4V1h1elJRT2JIQmhQMy1SRWowWUhUZ2dldWpaUUUwRzd6NzAyVTZKZDU1Yng0MGo4Q3RGZnA4ZlpMRmM3d3d1blpvVkUxT3JwdVRjcEtN0gFuQVVfeXFMUEFpekgxdERTNXVSZm9qbUpMa2Y4X0FRZWZQQ2x1LVVMdUNZUTBxbmZRcnBmM2pkN19RSERJR2VhMDNLNV9TRHNsaHJZMkZTUnlZX0JtQmpTUFZVLUx2NW1RdEdHc2VCTzNmNVl4YXc?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T22:32:37Z",
+      "likes": 45
+    },
+    {
+      "id": "p_gardening_news_3842820689",
+      "title": "Свежий урожай к Новому году: как вырастить зелень прямо в квартире - Мой ГОРОД",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Мой ГОРОД.",
+      "emoji": "🌱",
+      "sourceName": "Мой ГОРОД",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdjRCbGJwUEdwYXBIdnhwUTRTblBraVc4YTlTQjB5blVyaWtJYnNVQXVHbkJLcWFKcFQ5dDNUc0ZSa0VTUjhnQlN0MGJqdXdRRHY2ZjBjZ0ZpTjh6UTdBajJQOHVxM0dOV0xsQWMxSzYxb1dyLTlyUmlBWUk0Z3NQenBuT0JIQU1xVW1Xdy1nLTRyMDQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T18:18:00Z",
+      "likes": 52
+    },
+    {
+      "id": "p_gardening_news_297152342",
+      "title": "Растение теряет листья и засыхает: как восстановить его с помощью перекиси водорода - Главред",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Главред.",
+      "emoji": "🌱",
+      "sourceName": "Главред",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZEpVMzVqSXREbFB1bDZYSTVkQU45T1ZGTTZsZzloRFJqM2U2UjViWG4wdEdRaV9jQzdCaEZDMlVmbVZWOTF2bWhBOHlUV05jWURBaXdFM3VLMXJUeFZnMDYwdkRiSlhIU2loN2FRaFAzVnRVVDY4WmZ3dFMtamNxY21GRnk5SVBXYzRaVkcxRTZnb0xlTXBZMjJFWUxTREtmbXd3V2JwVUFDTVlEcXZaRW1rQnZuaUdDdUJmSjBJY0xxeFVNQmfSAcsBQVVfeXFMTWtoVWtZcnhfWEQzcXpGbkRhOFY2cUx4S0xJTENwSGVCQkktNnNNdmQzS3hJbFdpV0ZpMEF3WTJDRnJsOUlNcEtGT3dxMFlwb3ZDY3pMdWlfMVN1SWxfaXlEaWF0RFZHdl9reE0weFFnbnBqOVluZl9rNmlkSmR3bVgza25Hc19NSEdQS2ctOGZRVmtRZnFqMXJ1YmVfZ2JLdkdPdi1wX1dydDMwSTE2OTczMjRWZGFYMWNKR1hFUjE0U1NpSlBWV1hBRjQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T16:52:00Z",
+      "likes": 58
+    },
+    {
+      "id": "p_gardening_news_3110555178",
+      "title": "Свежая зелень всю зиму: как правильно посадить лук на подоконнике - Главред",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Главред.",
+      "emoji": "🌱",
+      "sourceName": "Главред",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeG5wVEZJa3NHTmpuS1drNGY2SnhjaTBubXh0X0N0NGIwb05QdnBwNk1SUHVzWUo4WUx3NW1xc1NMUHlCX2E5MlJibHJ2YmtEbmlWNnA5Vy1ja1FDUEs2VVU4Zy1oMWNSLUVkZmpSaG5QckRUSU9RUzNmeXk5eW5TcThYWmlhU0QwREpHVFRxaFpPYzhFZE55SnV1MmFlZFhHZGZkMHdGaGl0QdIBrwFBVV95cUxOdmM2X1lnZ0p1SFJzSmxWRk1mLWdYcUo0aS1tTEZ5MXBENUlRUzdUeDV6dC1LaUFXem9OVFBtczM4SnRSN3lNMjBpS2dXV19uQWZWQW9JWTdsRkd1blVJZXpqV2ZaU01oRHVSSkUxdk5CRkdud0FnaDNWYWZvRGZrallfWWZkY1prNXJzeHEyakU1c1pCZ1ZLSjhrR21Na095QXJsWmZLcVd5VnJYbi1F?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T16:01:00Z",
+      "likes": 65
+    },
+    {
+      "id": "p_gardening_news_3900441875",
+      "title": "Всего 4 соседа — и малинник не узнать: агроном рассказала, что посадить рядом для двойного урожая -…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: EAOMedia.",
+      "emoji": "🌱",
+      "sourceName": "EAOMedia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE16QkI2cHZpbmg5WU5FWnk4ZDFSMVdBTnNsSU1TeXh2Sjd6VUpreFFCaEl1SnNQeG8wZUlsSTVNVjRBSktTYkVmRg?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T12:24:00Z",
+      "likes": 55
+    }
+  ]
+}

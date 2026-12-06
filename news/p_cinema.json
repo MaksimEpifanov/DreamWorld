@@ -1,0 +1,63 @@
+{
+  "planetId": "p_cinema",
+  "updatedAt": "2026-12-06T01:40:17.163407Z",
+  "source": "google-rss",
+  "mode": "template",
+  "news": [
+    {
+      "id": "p_cinema_news_1021406099",
+      "title": "Эксперты Associated Press назвали лучшие фильмы 2026 года - Mixnews",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Mixnews.",
+      "emoji": "🎬",
+      "sourceName": "Mixnews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZk1fQ0hXTEdBVTNJX1BIaDBDR0RWSkk2RVk2eTczNDh1dl9TZEFCQTRDanE5eTFGNHVaZVFVQy02b2ktTklrY1IzbkNPV0pQeHJrZlVodkhqTFZIV0hnRmpLNUlKRkN0RzlMN2dHdlVfRk9VRTNUREw2RnZPSm42dG1EOEVrZXY3MjhJazQ4eVNaNkJTMDJVLXdDcG51dw?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-05T19:49:03Z",
+      "likes": 60
+    },
+    {
+      "id": "p_cinema_news_3885970184",
+      "title": "Prime Video: 19 фильмов и короткометражек для рождественских вечеров - Sortir à Paris",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Sortir à Paris.",
+      "emoji": "🎬",
+      "sourceName": "Sortir à Paris",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNaE1uMWxybnNPa0RBLTNmbjZRRVdTT0ltZGRkLUxsbDhNcW9HR0wxSlhsUFNoc3c0UWtocTJvbkVoWjF0ak5raDFVdmdMNUdxTl9VQzNwWmJrTVhyZDhTQnRFT1JGa3gySlppRDFkYjFiSk5BX3ZQdXU2eHJkdFpCNTZrWjRXZDFTZDh2VDJvck1YRlRrSmRYdFVGdXFSamZmRU01Wkh4QjhxUENscklsNTdxX2dEWERVVENEQUJtWWxhaDBiNEZTZkxTZVhXQWg2M2NMRFFEb0pEdU9TVFBNQXV3Z2VHVEhZNzdQZ0ZuM2ctNUhzeUpLVm9UeXpheFU?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-05T19:01:06Z",
+      "likes": 4
+    },
+    {
+      "id": "p_cinema_news_3456619327",
+      "title": "Сан-Себастьян-2026: главные фильмы и победители 74-го кинофестиваля - DELARTE Magazine",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: DELARTE Magazine.",
+      "emoji": "🎬",
+      "sourceName": "DELARTE Magazine",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObF9GR0xxa19PNkRlVVpqaHpnUWtJa0RlYk85UTRiOHpsMm5OOHJNMEd0aG5ON1owYW1rSHVJZ2hmNTVGX0E2M2plQ3JtRFZfMXVYa191RVpYLVNwSkxSLWZlREJaOWpXekVzRHotei05eEFhWXFfeHJFMUJZU0QwUEtkR0JyaFA4MXVtN2IxeFdWc3k3VlNvUjd2NmpqV3NGZ1Rj?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-05T18:23:42Z",
+      "likes": 38
+    },
+    {
+      "id": "p_cinema_news_1772625809",
+      "title": "9 самых популярных сериалов 2026 года: высокие рейтинги и куча наград - ФОКУС",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: ФОКУС.",
+      "emoji": "🎬",
+      "sourceName": "ФОКУС",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcXJLV1RxTERvLWpiYnpQb25JTW1LNDZRWXpNeDZlLUpDbTVONGNQaUZ5aXpmOU5EdUdzTmRnX1FxNTlJMVJtbkFVYTV5UnhXZ3B6TzlUTDdWcjhRMUZLX0g4QVA2Qld3ejgtYm1DU0d4UEE3S3h5eG91X1Q0OTFETklLaFhLUHhwX195WVhMMnNVR3EwYXAyNjJMTmpBT1ZCUklfd1I4UkdNc0xrbktsQ3Y3Z1VVVnRkSXNHalo4WTPSAcYBQVVfeXFMTkViM24wWmVYN05iaF8zeG8yV0ozSjNNZ1d0UXQ2QUQ4ejcxZGlCX3VEc1hhdWg5dkVYLVZQdE9kSjdRV1JzLUt6LVQwUzBmRmg0ZE5YU21qTy1yRHAxZVNJbVZOMHRZYVp0cmp5YlRDVnprU0hBMjN5Q3p0LXNuNW5RcE1mWTRnUTVOWnpaVGNVdmZhWTJvXzZIM29pSTdqcEhwQzk0YTh1Q3FsVEtTVnBQQkxua25RdUFBUkFYYUF4dmxDODF3?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-05T18:01:00Z",
+      "likes": 24
+    },
+    {
+      "id": "p_cinema_news_2838062158",
+      "title": "10 главных сериалов декабря: «Гордость и предубеждение», «Убийства в одном здании» и «Гарри Поттер»…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Film.ru.",
+      "emoji": "🎬",
+      "sourceName": "Film.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pSTZPc1NDcnlMbE1BeGJpdDZlZ3I5X1hzWFMxQ0dmVzdueFBGRTdfYmo0MVl0T1lJdlIxZ1ZMa2FxSFo5OUZzR3V5OHF3cEVTb2FZdnRmdlEyX2RxSnhTNWxiTnEwQldpbngw?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-05T17:30:30Z",
+      "likes": 39
+    }
+  ]
+}

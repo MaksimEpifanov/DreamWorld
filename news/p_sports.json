@@ -1,0 +1,63 @@
+{
+  "planetId": "p_sports",
+  "updatedAt": "2026-12-06T01:40:17.163407Z",
+  "source": "google-rss",
+  "mode": "template",
+  "news": [
+    {
+      "id": "p_sports_news_1951185823",
+      "title": "Фанаты забросали лед кепками после гола Овечкина в матче «Калгари» — «Вашингтон» - sport-express.net",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
+      "emoji": "⚽",
+      "sourceName": "sport-express.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQblRfbkdDV21RdHdiNU5lQ1Y2eGdjaFN6Mms1SE44cWthTTQxeTZQZENIUkpCeV9mRk1MdktlUENtNWdBVy0wTktpc1VqNDZ6RHR1alVrMTA1YjBmRXQ2SVM2eGZtcnFFNWhJb3JxWTBpMVVONWhTQmk4Mmx0T1dlYWhLVGFITTlrTm80akJCTnJTRi00R2x3a3BfbTJ0ME1QRFhSQ2hXeExxRWgxWHY0bmpMaGdvcFhNQ1cwVFRGVmNjaDM1bUQ3aGg2Q0VxZjgwMFowUGszM3FyZ1ZTNFpaWXUzME1iT2lxWHJtamVOaGpfZFJT?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-06T00:53:00Z",
+      "likes": 89
+    },
+    {
+      "id": "p_sports_news_3863371854",
+      "title": "Овечкин впервые в сезоне набрал больше одного очка за матч НХЛ - Sport24.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport24.ru.",
+      "emoji": "⚽",
+      "sourceName": "Sport24.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSzhrU19Qd2d4TXRlNUFzUFE3UkFmcVEtaU5RU3loYUw2X09iWkU2ZDdIb0pWalNDc0JMOFU1dFE0Q09hdmxWUGZacjNIYUtwTkg2UGJONWNNdVRrX3FwdEhJaWtQbUd3dFRWaTVOYzZaOVg0ck95cEJJSVB4Ynp1YXI5aDZUY0xjSkU5emRaeTNoU2hRYlZPOE5IcHZmRzc1Um9iRlhnSS3SAa4BQVVfeXFMTlpFekZxbFFld01RaWlMVUV1VWJrWHhjZnFDQWJPaENlcXBpV2w5RTV3QnNNLVBleGQ1X2RmUG9KRXFwSWtidjExTTItYnVPWHEwZW5lMjlVSDdlNk56SUJGU3VDemg1M0ZURHlBWmZ5Wl9MQnVJV3lGdVkxOVJ3ZnZoajFUZXIxQW5wV0ZqNTdPb0NyY3pGTGNkWE9nQkNfN3kwU2l5ZU5mZlh3aTJB?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-06T00:52:41Z",
+      "likes": 26
+    },
+    {
+      "id": "p_sports_news_426124127",
+      "title": "Овечкин признан первой звездой матча с «Калгари» - sport-express.net",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
+      "emoji": "⚽",
+      "sourceName": "sport-express.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSTE3ZkZ5cWgxNkNaTmxuWXlrWXdodzZVYmY1MGIxbE5oSDViLW9FT3V0TUdJN0U0bnV6SUlKMGNWSVdGOTRyTzlKM3Z5R0VCOGJuVlF1c3lueml1OFEyd2lPdm9mWTdSU2p6dU01WXAtc0F4N09QSVN1ZDUxYlE3Zks1aFU5QzlIdEpaSEREbTA2cndZX0tLWkRmSG9DV1VMTkZEeHUySlY1M0ZFWkNHS05IYWQ0Q3ZKRTQwaVVoWkZNaDBPX0kwZFVPd055Y2pyMWViUzBR?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-06T00:44:00Z",
+      "likes": 51
+    },
+    {
+      "id": "p_sports_news_336375845",
+      "title": "Спенсер Карбери заработал удаление до конца встречи в НХЛ - StavkiPrognozy.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
+      "emoji": "⚽",
+      "sourceName": "StavkiPrognozy.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU0NfSjVBZW5BckY1LVVRcEg4dFZrN3pYTG13d3BDaG43YzhqbG1CTEtsam1JNG5QM1Y5dC1US3BUSkhsU0lfZmZSdDJteHdCYUxHdjZuSC1ubkRPckE2TGIyLTRRdXJ3eGdoVXhhTFZ5TkJDLXFTSFVzZHkxb2VFUTJIMm15eFZXWEk3clJqVFA5SkVQMXhkMGNRVTZVdzFxb3Nv?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-06T00:41:37Z",
+      "likes": 12
+    },
+    {
+      "id": "p_sports_news_3899068859",
+      "title": "«Овечкин — о голе в ворота «Калгари»: «Нужно продолжать работать» - Sportbox",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sportbox.",
+      "emoji": "⚽",
+      "sourceName": "Sportbox",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbjBtODhNaThjcXdIc0JsNTAwcnhvQTRfeW5VZTRoV0JoWW9qaXBscDhqaGxhbVREMzRSeGhQMkoxMEJneHlDRjBVS0YwNzFoVVpqRmFZVHFnRzNWSHF6MXByR1Vtc1pPLXhkdVlCYXlZdG8tYk45ZHZENjRkUGZvRU1LTDN2VmhCT1djTGktMGJRd09sdl9NcWFhaExSc1BTRUR2Y0tnX0ZiMmdxeXhuQnFjbXpsVTNDazB6MDdlU0JlcUU?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-06T00:38:45Z",
+      "likes": 50
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "planetId": "p_food",
+  "updatedAt": "2026-12-06T01:40:17.163407Z",
+  "source": "google-rss",
+  "mode": "template",
+  "news": [
+    {
+      "id": "p_food_news_3098583511",
+      "title": "Праздничный стол на День Николая 2026 года: пять рецептов вкусных блюд - Ukr.net",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Ukr.net.",
+      "emoji": "🍜",
+      "sourceName": "Ukr.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wRHpnM2VreEVsek9XZXlrUDRsME9wUkFmWUNJbGFLN0JKekZIa0ZyUVdXSjRDbzByMnZDTzEtMGNsTjBjWE1HcEtiUXhlbjZsN2dsV3FSSlBTZjRYZlFqZS10MUdVdw?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-06T00:00:58Z",
+      "likes": 3
+    },
+    {
+      "id": "p_food_news_1228444624",
+      "title": "Битва чёрных на МастерШеф Профессионалы-5: кто не справился с секретными боксами и покинул кухню -…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Meta.ua.",
+      "emoji": "🍜",
+      "sourceName": "Meta.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORnJOM0l6OFVJcUZsYmlYUXZxc2IxSjFJa2d5RV9RYmp4a1VMWWh2MXZ6Q3VPSUdZQmhYQkVzZVItU1ZXM21WMjJ4QTQtQ0RkUlJWTGxnLUZfYTU2V1A0RGFVMi1FR0V3a3lDdHNrajlpd3ptbThNQ1pyRF9FUHFJUDdTWUlCWDU0NHRHV0drU2JOVkxQYmlMQ1h4ckh6UVRKUHNESzJnV2R0NjZ1UUdNVVBRdjM0Sk1GemVKejNodXl1YmFqMmNUQnYzT08xSUxaRnc?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-05T21:06:00Z",
+      "likes": 29
+    },
+    {
+      "id": "p_food_news_2618379931",
+      "title": "МастерШеф Профессионалы 5: рождественские блюда – какая команда победила в битве \"12 блюд\" - Meta.ua",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Meta.ua.",
+      "emoji": "🍜",
+      "sourceName": "Meta.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOUQza2s1NUxtSW8zbGh4aTJTdkVwMEhmYS1wbXpTVGVvM1FLb0x4ZENjTFdvUDU0YVNLZ3RPQTFYNnNHTDJRNFdFTTRrcGEyYzRJT2dyUnF0ZHVOVDJfZ1p6Zm9WejVWMHkzeUJYTDN3aEVMeVBXZ1NhWi1aVmRTME12Ti05eXRURERZZ0JCZ3BINlZ0eElOODNIZW84STRsTFEzNU5KcFpJdFdqS3kycFVMeUNid1ZueGd0V0xGcjY2d1NX?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-05T19:08:00Z",
+      "likes": 42
+    },
+    {
+      "id": "p_food_news_3899030067",
+      "title": "Что на самом деле едят арабские шейхи: повар из России раскрыл секреты кухни ОАЭ - Про Город Кирово…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Про Город Кирово-Чепецк.",
+      "emoji": "🍜",
+      "sourceName": "Про Город Кирово-Чепецк",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE13T0NOZ1ZTUHF3azdvd2ZDN2JrMjlIY0JNdWZIRWxVMmlWTzBGbklPalhaTmR4UWVnOGlJbTloOHZCLVNHWHBmRg?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-05T17:00:00Z",
+      "likes": 20
+    },
+    {
+      "id": "p_food_news_2531596093",
+      "title": "Вареники с капустой и ароматный пирог: два рецепта ко Дню святого Николая - 5.ua",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: 5.ua.",
+      "emoji": "🍜",
+      "sourceName": "5.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8zQmpOQjdGWkw5TWhSOFk2SUc0YzZhd09kYmhVWnB6NzFHRVg5VHpqYXFzaVZUSXJKUktoT3kwSDNkMlhzRlVzaE5n?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-05T16:46:00Z",
+      "likes": 6
+    }
+  ]
+}

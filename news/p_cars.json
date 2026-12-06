@@ -1,0 +1,63 @@
+{
+  "planetId": "p_cars",
+  "updatedAt": "2026-12-06T01:40:17.163407Z",
+  "source": "google-rss",
+  "mode": "template",
+  "news": [
+    {
+      "id": "p_cars_news_2645176617",
+      "title": "Яндексовский форсаж. IT-гигант расширяет поставки электромобилей в Россию - 74.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: 74.ру.",
+      "emoji": "🚗",
+      "sourceName": "74.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGM2lPR05jY3dzQjZ1TDJaX292SlRaMzRUbG9Fa3BFb2lGYV8zRUhZU2JJOGZzMVlXX0x1TGJCMzlSU092STU0VjNIdkU1OVVkVDV2UFJnMA?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-06T01:00:00Z",
+      "likes": 78
+    },
+    {
+      "id": "p_cars_news_2083616334",
+      "title": "Если забыть о размерах… Что мы поняли о GWM Poer 2.4 за десять дней теста - Китайские автомобили",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Китайские автомобили.",
+      "emoji": "🚗",
+      "sourceName": "Китайские автомобили",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbUhXWm8wcXBEMlNTTlpxUHdkaEJjZTlCckU5Sl9VUVR2em9kdlRqV2Vrc0RzWFZBMWtCOUZJZHQyZVBvUVYySzlvYXNqbU16SFAzeXZ4b29XdHF2N0VfWU5QSWpldmZ4allUYTRSWTc3ZlNWWXA4VVZ2OEl3NnpZWFZR?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-05T20:50:17Z",
+      "likes": 45
+    },
+    {
+      "id": "p_cars_news_887615060",
+      "title": "Hyundai Solaris II, 2017 - Авто.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "emoji": "🚗",
+      "sourceName": "Авто.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CZElXVkVIZHlFYjJCYVRWakg5NkxSZE8zNm9Wb2YzMzhmOTROR1RpTmQ2NDF3Z1ktYTA4eHFnMTlOZm8tTzBlS3pZaHFIa1VjRzNVWmJ6dkVFeWlLZTRGRjhpTDB2dHJWY21iNUNYSmNwUjJWelE?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-05T20:09:29Z",
+      "likes": 68
+    },
+    {
+      "id": "p_cars_news_4270382571",
+      "title": "У водителей появился революционно новый способ определять поломку автомобиля. О чем речь - Автоново…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
+      "emoji": "🚗",
+      "sourceName": "Автоновости дня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85QmpjZWN5ZUFjUXdEaHlXUkV4Xy1FUHRfeC1RX2JMUXJKR0xaTG0wVGRkRHJWZXZqRDN3UXlWeHVhOFFZa0tvQ0dOaUo3T3VFRXliakFTRHpKLTRIVUHSAV5BVV95cUxPOUJqY2VjeWVBY1F3RGh5V1JFeF8tRVB0X3gtUV9iTFFySkdMWkxtMFRkZERyVmV2akQzd1F5Vnh1YThRWWtLb0NHTmlKN091RUV5YmpBU0R6Si00SFVB?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-05T15:59:45Z",
+      "likes": 33
+    },
+    {
+      "id": "p_cars_news_2287060162",
+      "title": "Японское качество и дешевле «Лады»: в России начали продавать новый семейный автомобиль за 1,8 млн…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
+      "emoji": "🚗",
+      "sourceName": "Автоновости дня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yUWNHWTBLYWxNeENzdEp1SW5SYzJPX1RvSmZjaWJEZThSVjVCZENOLUlwQlJBb0tKSDJrSUx2am5Mc3d5ZmZRalk2TzdBTEZkVmRXT0UtNFDSAV5BVV95cUxOWkZGSVpzM0FMcUdaMllHelZsTlNYalA2YUpYOEE0LUduTGNSUFZnVkI0eXJKN2pXNTdiSDRjRW1KYTJKUkpaWV9GRlJTY1prMHpRZEhLRTNQTXE3QU13?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-05T15:31:44Z",
+      "likes": 88
+    }
+  ]
+}
