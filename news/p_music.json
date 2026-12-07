@@ -1,63 +1,63 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-06T07:28:37.666109Z",
+  "updatedAt": "2026-12-07T01:51:50.521058Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_music_news_621745197",
-      "title": "Симфонический оркестр имени С.В. Рахманинова выпустил первый альбом на российских и международных м…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Телекомпания \"Новый век\".",
+      "id": "p_music_news_2368339887",
+      "title": "Дженни помогает группе Tame Impala достичь нового рубежа с альбомом Dracula. - Vietnam.vn",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Vietnam.vn.",
       "emoji": "🎵",
-      "sourceName": "Телекомпания \"Новый век\"",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWmxkRUJwWHdJZFBsWTRsclNxYXZ6TzBINDVHVG5VWFh0bEtKZnVscU5XbFBNTHZ0OUpkNllnN1BuR29MOFFHbXJIS0doRDVxNzN6akxiWk9GamJGaDg3QU5tMXFPQXJfVVVxYXNzcDY4QVI3cFdqbnVrVm1veEh6YmhLN0NIU2VtVzNKUFVBeFZBTFUt?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcDViRWtpbmpZZVItUXNxanpGYkpSdl8tYzhiTGNqMzA2UGtJQm5feVJHaVEzLW9hbTlkaDBnYVhxMmFPSGVyMEd5cjVvZEV2bkZnQ1ZjTGlreFVxVjNwajQ4aWR6N0RSUHRuT3Ezc2xuUl9RMGR1U2wxcUcwcjc3Rm9Haw?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-06T07:01:07Z",
-      "likes": 91
+      "publishedAt": "2026-12-07T00:36:48Z",
+      "likes": 37
     },
     {
-      "id": "p_music_news_639706254",
-      "title": "Эмин Агаларов представил бакинской публике новую концертную программу «Жизнь — игра» ВИДЕО - Azərtac",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Azərtac.",
+      "id": "p_music_news_1141984729",
+      "title": "Розэ из BLACKPINK выпустила лирик-видео на «two years» через 2 года после релиза - в честь второй годовщины альбома \"ro…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: YesAsia.ru.",
       "emoji": "🎵",
-      "sourceName": "Azərtac",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN2kwMVdfYUFFUEJEVGFwTzZMc3Zzdk52cENjOFdfOURRazFQeGZuZDNsV20yQmYzczYteG1LeWRSUlotVzA1VVhPLW1kc2JYYklHY3BrUkstcnRBWWdqenhLYTRYRGJHSE1qMUlYVTZLR3NQWGVnQjVPLUp1cDduZ2tFenktemc5THlJZ181MXVJejFrVlY4Z1I1X0RzYjhkaW1zNEVxUUtxMFQ5QzBIbDZWd2dPSjFSdFU3ZlZGUzlVRWxK?oc=5",
+      "sourceName": "YesAsia.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIYmtLbmdCZXRvRGEtTGs1RnhDT3ZYRUpfMVppTUJsZ1hyQTl4MkJJeEtBOUVIclRZYjktMUtRTWVpSEZ1VnFRUDhIWnp0bG8?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-05T18:38:00Z",
-      "likes": 51
+      "publishedAt": "2026-12-06T18:20:29Z",
+      "likes": 57
     },
     {
-      "id": "p_music_news_153689441",
-      "title": "Slayyyter выпустила альбом «Worst Man in America» - Soyuz.Ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Soyuz.Ru.",
+      "id": "p_music_news_2074040541",
+      "title": "В столице назвали победителей международного конкурса композиторов хоровой музыки - prospect.com.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: prospect.com.ru.",
       "emoji": "🎵",
-      "sourceName": "Soyuz.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1rUjQ3a0lLRTZHT2ZDWUpfSmg0bnFDYjNxVnRVUFZQUWFDSUY5NUJPM0F5czlRQTlsSG9FRXF5bXJhRkZYOVY0SDFLd2FFWWRyTnJNMkxqcjh5bVZpaEhDOXd5aFNoY24yWVN2b1Y5ektHUU5rZ2Z4TEFrS3A?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRXdYWjF1N1Q3RnpOTDdUcEhtY09OU2VXT0o1V0ZzWmlMTFFSMnZGU3NjNDQtRl9zb280YXpkaUlqbzEwZzFTWVFsLW1PSnY1MkE0NXBqcnh2Z2I1S0lzVk1CR204dFBMM0d2Y1g3VnhGemhLUUlSWjNza2hES05SOGlaOVhWWnYwaWpkNmVyTFVlY1ZKNDQzMWlSaHJHTENyUlNpNXNUUEJ3Wm5mZGZzYnRIc1UzVGtaUGR4dklEWGExUQ?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-05T16:22:31Z",
-      "likes": 28
+      "publishedAt": "2026-12-06T14:41:10Z",
+      "likes": 45
     },
     {
-      "id": "p_music_news_2009784200",
-      "title": "Лана Дель Рей выпустила рождественский сингл «Calico Christmas» и завершила два альбома - ЕвроСМИ",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: ЕвроСМИ.",
+      "id": "p_music_news_1944530446",
+      "title": "Чем запомнился концерт EMIN’a в Баку: 20 лет на сцене и особая любовь родной публики, ИИ и день рож…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Trend - Новости Азербайджана. Турция, Иран, Центральна Азия.",
       "emoji": "🎵",
-      "sourceName": "ЕвроСМИ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZEdfZ1FSbG1sLXdITUlKdFdtVlU3cGpzQ2FlcG5uaGdJeGpMaVVKejY1c1o4Z3J1WFQ1MFRXSTd0dE5NQ0lWczl3ZU16MWJuOWlUcTNtdTA1THh6WGJTdkdPZWlod241eGhTU1FaWDYwYVhReHozdzlPR0lyMmlxQnJhVkl2UzExQ0tqZ0ZwcDRoWnQyTUN5TUhwZVJMWF80MERCc2hYVjljcmtvcFg5OVFZMm5xa3FX?oc=5",
+      "sourceName": "Trend - Новости Азербайджана. Турция, Иран, Центральна Азия",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHRldFcDlBMTNTU3ZDUVctVktBMENVZ3h2ZEd3MC1taGJ6SWpIeFZOWVNwNnNVMjd6RjhWWXk4THE2Mm83MGZfcWZjOENQd2F1V1N4NkhIRzQ?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-05T10:00:00Z",
-      "likes": 65
+      "publishedAt": "2026-12-06T11:16:00Z",
+      "likes": 29
     },
     {
-      "id": "p_music_news_2184134353",
-      "title": "Новости Харькова - LELY45 возвращается под новым именем: 6 декабря Люда Белоусова представит альбом…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: ИА Status Quo.",
+      "id": "p_music_news_2895629294",
+      "title": "10 неудачных метал-альбомов с одной отличной песней - Роккульт",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Роккульт.",
       "emoji": "🎵",
-      "sourceName": "ИА Status Quo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZjYtc1B2c3BGdkZhX2FBQ2hTYW1neUdLU3dJZ3lWRGpUbGowRC1SSkxWR05BZFJEdHdFZFpQTEkydzBzVGhQMGRIRHVKZ3RWbzYzMTRncURsU056TFdWQUhNMGlrM0dBUnJ1TDl3MHMtUDRFdW53MFVJSkplWUZXSTVWYjI3ejNGbGVsT245VUljNmNUUWk5aW5KZkNOakE4RFJ5aFBlWHBkRDBLcHUxVUhfMVFUM01CcXVzT0xrcktvZEFoNUFJSXVBaHhadnF1MHp5bFRhZDFVSEVMUUVtYmE1eXNFZ3o2Zmc?oc=5",
+      "sourceName": "Роккульт",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLVYxbkg3RWpILTVJNzhvZUdlZkhMeFNmVm4xbk14SUh5RlVDdjJDZmNzZlVHYnBVWXkzM1NWZHU4anJvN0N3b2xIaGZ5SWJOTE9VcjdzU3Q2QWRYT3NIYWJCdHhQQ2JzT2U0ZUhRVGhfWlNtZTREemhPSy1IODNIS0NKWmo?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-05T09:40:00Z",
-      "likes": 27
+      "publishedAt": "2026-12-06T10:24:17Z",
+      "likes": 67
     }
   ]
 }

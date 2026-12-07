@@ -1,9 +1,53 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-06T07:28:37.666109Z",
-  "source": "google-rss+bing-rss",
+  "updatedAt": "2026-12-07T01:51:50.521058Z",
+  "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_nature_news_1585906210",
+      "title": "В Кроноцком заповеднике на Камчатке фотоловушки помогают изучать жизнь лис - KamchatkaMedia",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: KamchatkaMedia.",
+      "emoji": "🌲",
+      "sourceName": "KamchatkaMedia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmSmVrTFFWR0tVZkFLdjlpR3g2RjVqTERCNVZRUHJtUVFnN2QtVTlUY2RCY1FGVmJaX3BMaElNT3RhZkt3REF1M0RTMXZuS2V6?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-07T01:03:00Z",
+      "likes": 80
+    },
+    {
+      "id": "p_nature_news_486444284",
+      "title": "Кроноцкий заповедник открыл набор волонтёров на 2027 год - Камчатский край — Единая Камчатка",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Камчатский край — Единая Камчатка.",
+      "emoji": "🌲",
+      "sourceName": "Камчатский край — Единая Камчатка",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN3FXNVBMd0U5UWI4eGtmc0NsMUJDWlY4X1BvRXZGeTdkWjVyaE54OXFYUm5UOEtwNG1JUkxHLV81bmI2b0tNUXdLRkRhU190eUpfUHFuQ0tBODRJZVU3MHEzWUhvNUQzODh3S0hubDQ4NVMyYVZNbjcyRkkySkhhMm9Xc3A2ZVZXUERRR1IyMEl0WXJMajBWRA?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "likes": 13
+    },
+    {
+      "id": "p_nature_news_2944149580",
+      "title": "Кроноцкий заповедник и Южно-Камчатский заказник ищут волонтеров - Камчатка Сегодня",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Камчатка Сегодня.",
+      "emoji": "🌲",
+      "sourceName": "Камчатка Сегодня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVElFRTdRNW5XaGhqQm15bE9kQ3o1THB4UGVrc0dmbEhMb3EtOEk0c3RkSVZCWFRCLUFMRnA1eUVUbWdUS0pCdUN4R0p4SDl3Q1B2d1J6cDVPQWFGNU5BZ1JDZGJUUVhlQkFRTGRnMFM3VWRxY2VlRGZiUnRmS2lKZmJtOXU3QzlrcFpobWJpc2Y5T3NZV1BNdGJXVHV5ek1oajI0alNxdXIwWjA?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-06T22:30:26Z",
+      "likes": 6
+    },
+    {
+      "id": "p_nature_news_2719832338",
+      "title": "Селфи с дикими животными: почему туристам это запрещают - TravelPress.kz",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: TravelPress.kz.",
+      "emoji": "🌲",
+      "sourceName": "TravelPress.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd3l2Skd3VXRISzVRcDJBOExVaFBSRmw2RXVPMHotQ2RESl9sRTRweVJiV1Z5a2QxV1c5cDlWcW5rZTc5bWllYUxzaVRKZUJBVEE2ejB1RGFwRW5MYXl0ZXdMLXVScktlVkJEei0yVW96UjA3OEtuR0k3Mk5RWThJcHNwbUFLS2N2OUVMT0FZaXNkdnZaX2dSVldiYVNnVEpCUTZ2WWRR0gGrAUFVX3lxTE81VkxlVzZ3NmxxTEwwR3MzWE9IeU8tc0FVVWJadjFrS3VHV3FqVHlRQS04NURGWlFtSFA1cGFXazJkcW10eEk5UE50UUhndXNjWU5YczQtbE1Da0FJUVlHWmFPNVRlakh6dzRMaXRINWxpMUFhVXdiWE5tTl9mTDlBdTNTdi04QkNMZ2txeFdFOGhCbkJWMjJldU9CU19nWE5EV19oRUp3VmhKaw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-06T16:52:00Z",
+      "likes": 9
+    },
     {
       "id": "p_nature_news_2361184618",
       "title": "🐐 Фотоловушка сняла горных козлов с детенышами в Чарынском парке В Чарынском национальном парке фот…",
@@ -14,39 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-06T05:57:30Z",
       "likes": 56
-    },
-    {
-      "id": "p_nature_news_778558945",
-      "title": "«Брянский лес» поделился секретом незамерзающих зубров - РИА «Стрела",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: РИА «Стрела.",
-      "emoji": "🌲",
-      "sourceName": "РИА «Стрела",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBwWnpWaFZobUJ6U0tzVm4zaE5nVmhGRzFISUdNdnpvVHVYYi1ib196U1hEUkxxYU1FcFhYMzBHQUR6MzA2?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T16:41:28Z",
-      "likes": 34
-    },
-    {
-      "id": "p_nature_news_973349467",
-      "title": "Фотоловушки сняли игры семьи снежных барсов у водопоя в Саяно-Шушенском заповеднике - 47Channel.",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: 47Channel..",
-      "emoji": "🌲",
-      "sourceName": "47Channel.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRGxTYjY5cWd1c1g2LWNuYjZSM2ZUa0dtSlRjdm4xc1hiaTlLTEwyTnN6LU5hS2JWTzQ0OXpqc3dEWW12V1lSYWlsVmFkZExLbjBmdTY4VkFRVWx4bldIVXRITFlKZl9NcVhWYXlTaFhKOU5Ec1duR0VkVjdydlNHRmJ0RERRTWIwdjNlMVhSNm9GcWVabFhScTNEbWZaT21lNzBKRXIzMk1iZkl0cHVXM1lvVnZYbEY3?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T08:16:15Z",
-      "likes": 75
-    },
-    {
-      "id": "p_nature_news_92775521",
-      "title": "На страже природы: как экологические добровольцы помогают сохранять окружающую среду - НИА «Экология",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: НИА «Экология.",
-      "emoji": "🌲",
-      "sourceName": "НИА «Экология",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9qUG5PRGxtaWRkNjRUOU5HOUt4U0F0bEl2Uk5OYWpGLUpsNjFzZ2Jwczh1YzhrQkJBVFNfdkpmd1FtdC1McVhOYTF3?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T07:43:55Z",
-      "likes": 18
     }
   ]
 }

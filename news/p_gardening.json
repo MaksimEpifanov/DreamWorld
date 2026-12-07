@@ -1,63 +1,63 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-06T07:28:37.666109Z",
+  "updatedAt": "2026-12-07T01:51:50.521058Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gardening_news_1899841639",
-      "title": "Лунный календарь садовода и огородника на 6 декабря 2026 года - Погода Mail",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Погода Mail.",
+      "id": "p_gardening_news_4112152471",
+      "title": "Не картофель и не батат: забытый корнеплод, который дает щедрый урожай и почти не требует ухода - П…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Про Город Ярославль.",
       "emoji": "🌱",
-      "sourceName": "Погода Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXQThGLUZaSnFPQ0NfekdELXJkUGRIbU9XYzBuVnVEVW4zd1FfcWdhRzNnSTA3N1pVMWVTNUtzVTRmcVFSeDZLa0hiN3ZTQQ?oc=5",
+      "sourceName": "Про Город Ярославль",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1qZjMyamtfajRoTWFHNG02SlNnQlpDZ1pfdWxlZ0owZkFHNXlfQzBnUC1wZFV0ZU9BMXVrYnpydzJQTmJkNmxLQQ?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-06T03:00:04Z",
-      "likes": 59
+      "publishedAt": "2026-12-06T22:30:00Z",
+      "likes": 19
     },
     {
-      "id": "p_gardening_news_3237593458",
-      "title": "Зимняя подкормка чеснока и яблонь: выбор удобрений и правила внесения - Главред",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Главред.",
+      "id": "p_gardening_news_2369266444",
+      "title": "Желтая малина: 5 причин, почему ее нужно посадить вместо красной - Своё Фермерство",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Своё Фермерство.",
       "emoji": "🌱",
-      "sourceName": "Главред",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ2lUdDdfWXNONmlCR21MQUt2Sm9WS0pXakU4QjZlZG9PbHRSMERUd1JCQnprcUZqRGdrRXZIWlBHMDdIdWpoMVhoV0V4TEZkWXlIYW1wcEVkVkh3MkZrN3o5bVhEcWFuWnJITFNrVUNKWnNWYUo5UDVsQ1JMWGt2M3JZLVdHeHVFUnJUY0dTSW5YbmpqbWxqWXZab3JLZW91Um8zbFpqbUttZFNSelY1QllQM1o3dE1UUUHSAb8BQVVfeXFMTURjZTRFNk5tWHpHeVBEM0VDWmpnWmxENTZROTZ6RW9PdU9ITVZGWk5QRFZWSGV1Mk45OW0yaExaZjl1ZXVYWG5iLXJKTlBzZFZlSU44TDlZX2dCOFFZMzhTOEZNaFlydy1vT01DZkRuQkJFOEt6ZUxZbHJBMzZxeDZJdGNFS2xLRmZRd0RyWURCMXBrWWY3Slh6N1VFdW1QSUdPWXJNUDI5X051aDNvOU9ZbWlPallZYzRFSml5a2s?oc=5",
+      "sourceName": "Своё Фермерство",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeW9DM0I2eFZCeUhGRm8zQUJDWkdTWnJndDBFcXh1Q0J3SEhobzg5ajhyWnFqUUhRcHpETU9UOTNzejU3ZE5MR2o4Y1ROdF9hMjNFQUhlT2FiaUw4XzhPQlgxcXduYXhpNUxJUEFVS0xNUUlFSFoydl91bnFVNE1KZnBvM2N3M1ptVnJWbDFVYllsNGVTaW1JUHhHYlNicy1CME0wWi1RN2gwWkpNZlhLV1o0bw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-06T02:04:00Z",
-      "likes": 34
+      "publishedAt": "2026-12-06T21:33:18Z",
+      "likes": 28
     },
     {
-      "id": "p_gardening_news_3392175865",
-      "title": "Посеял дважды, а урожай собирает почти 25 лет: восточная пряность сама захватила огород агронома -…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: NewsInfo.Ru.",
+      "id": "p_gardening_news_2493330302",
+      "title": "Вместо химии — иммунитет: как растительные экстракты защищают урожай - СБ. Беларусь сегодня",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: СБ. Беларусь сегодня.",
       "emoji": "🌱",
-      "sourceName": "NewsInfo.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HempNSVBZaHRoVlJnc2ZWU1E4V1h1elJRT2JIQmhQMy1SRWowWUhUZ2dldWpaUUUwRzd6NzAyVTZKZDU1Yng0MGo4Q3RGZnA4ZlpMRmM3d3d1blpvVkUxT3JwdVRjcEtN0gFuQVVfeXFMUEFpekgxdERTNXVSZm9qbUpMa2Y4X0FRZWZQQ2x1LVVMdUNZUTBxbmZRcnBmM2pkN19RSERJR2VhMDNLNV9TRHNsaHJZMkZTUnlZX0JtQmpTUFZVLUx2NW1RdEdHc2VCTzNmNVl4YXc?oc=5",
+      "sourceName": "СБ. Беларусь сегодня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UV0F2NWVpU1dQWXc1T0s2YzdCSzlxS3NYTG9hSlVLY0RyRzkwdWkzdmJuVm45NGlKTS1LVHNCZnoxOUdpLXRZRFAyblhaNlpTV3BhampCNkRTcXFESkM5RzkyTHNZUdIBZkFVX3lxTE1UV0F2NWVpU1dQWXc1T0s2YzdCSzlxS3NYTG9hSlVLY0RyRzkwdWkzdmJuVm45NGlKTS1LVHNCZnoxOUdpLXRZRFAyblhaNlpTV3BhampCNkRTcXFESkM5RzkyTHNZUQ?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-05T22:39:29Z",
-      "likes": 45
+      "publishedAt": "2026-12-06T20:06:00Z",
+      "likes": 74
     },
     {
-      "id": "p_gardening_news_3842820689",
-      "title": "Свежий урожай к Новому году: как вырастить зелень прямо в квартире - Мой ГОРОД",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Мой ГОРОД.",
+      "id": "p_gardening_news_3851260182",
+      "title": "Лунный календарь для садоводов и огородников с 7 декабря по 10 декабря 2026 года - СБ. Беларусь сег…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: СБ. Беларусь сегодня.",
       "emoji": "🌱",
-      "sourceName": "Мой ГОРОД",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdjRCbGJwUEdwYXBIdnhwUTRTblBraVc4YTlTQjB5blVyaWtJYnNVQXVHbkJLcWFKcFQ5dDNUc0ZSa0VTUjhnQlN0MGJqdXdRRHY2ZjBjZ0ZpTjh6UTdBajJQOHVxM0dOV0xsQWMxSzYxb1dyLTlyUmlBWUk0Z3NQenBuT0JIQU1xVW1Xdy1nLTRyMDQ?oc=5",
+      "sourceName": "СБ. Беларусь сегодня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaW53Zmc1MlVQd01hbjRJNEV5c0JkWXgxalNRQW1OaURtVVU3VFpwam1UOVBCVGhJVm9XVFpmSW1vV295dTl0ejZJS3Eza0M3NVNnV21CT3dHREJHcDhRaVBDa3ZfTWdmTlNVTnFwLWVrOHpKcE41UGpzUDlIMDVHcm1HcmlIYkJia3BVUmVOWVJ3TE5kU0hGRmJ3b25SNEZaOUdMOHBhb1ZxWjZ3Z3ZWSGVLNEdjQ3B2d1RhcdIBvAFBVV95cUxQaW53Zmc1MlVQd01hbjRJNEV5c0JkWXgxalNRQW1OaURtVVU3VFpwam1UOVBCVGhJVm9XVFpmSW1vV295dTl0ejZJS3Eza0M3NVNnV21CT3dHREJHcDhRaVBDa3ZfTWdmTlNVTnFwLWVrOHpKcE41UGpzUDlIMDVHcm1HcmlIYkJia3BVUmVOWVJ3TE5kU0hGRmJ3b25SNEZaOUdMOHBhb1ZxWjZ3Z3ZWSGVLNEdjQ3B2d1RhcQ?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-05T18:18:00Z",
+      "publishedAt": "2026-12-06T20:06:00Z",
+      "likes": 89
+    },
+    {
+      "id": "p_gardening_news_3406515610",
+      "title": "Берем пустой тюбик от зубной пасты – и спасаем урожай от вредителей: главный помощник всех дачников…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: IrkutskMedia.",
+      "emoji": "🌱",
+      "sourceName": "IrkutskMedia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBHcEhCZ2kwdzZUVC1ITWpLcWx5aGZPZThWY3ZQTHE4eFNTdzJGQVY2NFI4VXNqY2hSRDZYb19oaE8wVTRraHBXR1hNMEVNdw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-06T19:17:00Z",
       "likes": 52
-    },
-    {
-      "id": "p_gardening_news_297152342",
-      "title": "Растение теряет листья и засыхает: как восстановить его с помощью перекиси водорода - Главред",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Главред.",
-      "emoji": "🌱",
-      "sourceName": "Главред",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZEpVMzVqSXREbFB1bDZYSTVkQU45T1ZGTTZsZzloRFJqM2U2UjViWG4wdEdRaV9jQzdCaEZDMlVmbVZWOTF2bWhBOHlUV05jWURBaXdFM3VLMXJUeFZnMDYwdkRiSlhIU2loN2FRaFAzVnRVVDY4WmZ3dFMtamNxY21GRnk5SVBXYzRaVkcxRTZnb0xlTXBZMjJFWUxTREtmbXd3V2JwVUFDTVlEcXZaRW1rQnZuaUdDdUJmSjBJY0xxeFVNQmfSAcsBQVVfeXFMTWtoVWtZcnhfWEQzcXpGbkRhOFY2cUx4S0xJTENwSGVCQkktNnNNdmQzS3hJbFdpV0ZpMEF3WTJDRnJsOUlNcEtGT3dxMFlwb3ZDY3pMdWlfMVN1SWxfaXlEaWF0RFZHdl9reE0weFFnbnBqOVluZl9rNmlkSmR3bVgza25Hc19NSEdQS2ctOGZRVmtRZnFqMXJ1YmVfZ2JLdkdPdi1wX1dydDMwSTE2OTczMjRWZGFYMWNKR1hFUjE0U1NpSlBWV1hBRjQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T16:52:00Z",
-      "likes": 58
     }
   ]
 }

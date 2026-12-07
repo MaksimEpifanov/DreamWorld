@@ -1,63 +1,63 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-06T07:28:37.666109Z",
+  "updatedAt": "2026-12-07T01:51:50.521058Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_2983265094",
-      "title": "Самые ожидаемые книги 2026 года: новые авторы и темы в Украине - 112.ua",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: 112.ua.",
+      "id": "p_reading_news_2707263237",
+      "title": "100-летие со дня рождения писателя Сон Нама: сохранение и продление жизни его литературного наследи…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
       "emoji": "📖",
-      "sourceName": "112.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV29oLUdILU91S1lpU3BYUDJudVVUSFA4QXVsMy04RFVOX3hGelhpS0J4cFBzcDdxb25iNldFQl8tXzBaMjg1SU1HOVpTNzJ3UVlwakJXUzlWNmNFQ2hPZmFXaXowNm80NGZTOWl1UXJEc2hHSTdtbFkyelIwWkNHVzd2SXEyc2VqU3B0aEZScUtaR2twdFQ4MkV3?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYU85Y0JrSFZ4RzllV29LWEdxLUNuTFlHS1NsYW9vZWhqNm9qcUMybG1xRjdNUmVrYnJGR1ZzXzlTRmhJaVNrWnF4UnBRVUFhbEFjd3ZFZ1ItbzVVdUlSVEY4b1lTWVRsWFduc1pPOG9FZU1RVldOb1ZGeXdiQjBBcTROZXRpaHUxdzM3RXhnRWRDZ2s1TGJiWlRR?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-05T16:48:49Z",
-      "likes": 37
+      "publishedAt": "2026-12-06T18:26:19Z",
+      "likes": 30
     },
     {
-      "id": "p_reading_news_1007352214",
-      "title": "218 книг за год и 2 километра пешком каждый день: невероятная история 94-летней пенсионерки - На пе…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: На пенсии.",
+      "id": "p_reading_news_259070802",
+      "title": "Эхо звучит, не умолкая... - Литературная газета",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Литературная газета.",
       "emoji": "📖",
-      "sourceName": "На пенсии",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbGxaaXlsSFpwSEM0ZlN0RUE0QmdDT2M2dUFKWWd4RnlOeUtuZWRjNnNOQms4djRrSnlfZlJjQzVjekJuVFY0aXhMSXd1Y3A1UklVVXk5QVNBUzB6dnZsT25DYURaS3VZME9BbWxBd0N5aFlOTy15eTRJZHAxeU9tV2NyVVhfMEl6bXJlR0xITnlGc3g4U2w4Ym5fSnhNaWpZaF9HWUhwb1BPM0NtQjN3T2FlWmExbldoMlhic284NmZfN1Q2UVHSAcsBQVVfeXFMT3ZhZUJpdWxLVURlTmhRLWJGYTA4dzBuaGtoX2J5ZDhuLUVhak1nRGlSZVhldExfRHZyMFpnVGhKMl9SUUxrOXR5UUNOMHRUbUFLR2hZaU54UnQzeGhpNGZTYmdnNEhIZFpBb0xHWjgtTjdTbFhGMHVWd01OSzNzcm15MHN3azAyVDM2R1FGTE03STBTcDYwWENNcTUwWTF0ZFN5U0JmeEpPZTU1UzcxUzhBUlREUTJYVnNTejFSWEJGLUxGcWRDUEVZWWs?oc=5",
+      "sourceName": "Литературная газета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xZ1Nxa2xfVWoyd1EtR1J5Tkh0RVFsV2RVUFhMbTEzZ0RvUHM5NG5LanFhWnlKakRId2lQX1BqdFozYVpDVGo4cElySy15ZDVFNDNEdkhjRDdlMkE?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-05T15:43:00Z",
-      "likes": 56
+      "publishedAt": "2026-12-06T16:00:25Z",
+      "likes": 80
     },
     {
-      "id": "p_reading_news_3721972045",
-      "title": "Книга о дружбе народов России появится в Централизованной библиотечной системе Менделеевска - Новос…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Новости Менделеевска.",
+      "id": "p_reading_news_2447429456",
+      "title": "«Дочь крысолова» — свежий роман Антона Чижа - Культура ВРН",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Культура ВРН.",
       "emoji": "📖",
-      "sourceName": "Новости Менделеевска",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObnB6VWNqSzgtR3dhcXBGTjlvVUJlcjJGX3RWR1l4MHUtRjVxNjh6NGZuUjJFa1A3T2xQWk1SNWtmU2JXWHFhNGU4NDBfMjJ5UTFYMnhKWkozUmhGajhQdWxlb1NuZkwyelByRzlHcWxzNUFkLWlTUjNudm4yN0U3NGw5MzBObEJQZHBISktWYjAteTFKenY3RVRCZjlma2t3Q3N3dkNBY3M2RTFvbHFDTS1EM1BNbVUzMWdvc2pfVTU5WXBpYnpaT2JXajREeFpmTVJyX2pEczlBTDNMQWJIYVZ4UEp6UQ?oc=5",
+      "sourceName": "Культура ВРН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYSkI4eGFxaTRuV2xKXzl2UV8wLTBKeFdaeTVsMjJ0OEgtZC1TSGIwUEJ4MkNiZHV5Mzl0ak5QenF4SnhSWnhQTjlCRjQ1R1k?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-05T15:05:38Z",
+      "publishedAt": "2026-12-06T15:50:00Z",
       "likes": 22
     },
     {
-      "id": "p_reading_news_3382723516",
-      "title": "ИИ-помощник будет продвигать чтение книг среди казахстанцев - Inbusiness.kz",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Inbusiness.kz.",
+      "id": "p_reading_news_108569572",
+      "title": "Главный редактор Ольга Кашпор – об издательстве Booksetter, книжных новинках и какие рукописи ищут…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: MY.UA.",
       "emoji": "📖",
-      "sourceName": "Inbusiness.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOHRwWi14bzFFNDRiUTJPN3NMYUpVWmpBZ2ZTeUxIbXNqOTNPRVkzYjVDVkVrc1lfb1M5ajlyamlWd0UzdDFZeXY3Zi1zLUJpQnVYc1hDdGN0aEZIWGNFR0tkNWZKc3VscEdUUmxISkZtUG1UUXF2alNjRDhkMEpmQkJacGZtLTFhTXJhTWVDRXRPcmpx?oc=5",
+      "sourceName": "MY.UA",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUzRrcmd0eHhmNXF1WGdFbGkzM18wc1N1QndtNWxrNFRveVJIVHBtWnRfeEtVRXdkQTZWWGlSME1UVDVjc0RuUFFsbFE1MmNXTHhuU0xPbHFrS2dZV3BQRkdaQTNKa3NwQUJPa1pwVDcxMFBtcUJPXzI2Y01UUTB6TlRQeVp6TEowcjNJcURjSElJYVpXUlVSN3RsY1dqRVRhcm1zUFNudmFmdTlyeDhzcE93Xy1nbU9CeFVhZ0NhdXI5NHVQVTBSNFkzQkN6enFBQlBfb001VlnSAY8CQVVfeXFMTy1URGxNdnAtZG12eXRPRHdNTVpUcDRockJqUTNiNWs5QV9SR3dPSTBhdkRRX2ZVREFkOWxtU2FjQkdweFhwZ0w0akhraXBaOXZIdDFwX29DNFNrV3RPMjV6eDV4NUdxMmpIMEVTbkYxcmFDWDdNQjI2RmRnRF8tVWdPZlJUMlhteFBYejN6V3Z0MDFOSEJXQkpJcEZGTE5YZnB4S081dGJUQTV0SjFpZ2RueVRYUERhdTZnX2ZPdFAydWNhdHNiRlkwMGlCOUFQSHYzOU1ZNWt2dTlPMmEzcTNHYXdrLUw2ZUdoeElZTEhocmVJUmxTZnhrV1BhSG05Q3k2SktJWDk2bVJGa1dQdw?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-05T14:32:24Z",
-      "likes": 16
+      "publishedAt": "2026-12-06T14:05:09Z",
+      "likes": 86
     },
     {
-      "id": "p_reading_news_2034623567",
-      "title": "А вы точно знаете, о чём пишет Александра Маринина? - Год Литературы",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Год Литературы.",
+      "id": "p_reading_news_428872044",
+      "title": "Детская библиотека им. С.Я. Маршака в Тамбове отметила 70-летие - https://novostitambova.ru/",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: https://novostitambova.ru/.",
       "emoji": "📖",
-      "sourceName": "Год Литературы",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcEVqeUdBWWNBSGpFRThod292emZFYVpxa0VjRi1keUJNSm8tMTVZUGJHT1d5NDg0T0VOeVpqSE1Ec0lGUEtUUzE2bE9peXhvd1hnVmo2TzdKOFpVTTRjNlRYcDNUTTZQaV9KVFhVUXY4bEc4SHlNdTJFY3ZTa0d2S3ZQQW5PTFZsNkZ5ZE5ZRUtrckhlLXdXWTBQdU5CcXp5S2Y1S9IBpAFBVV95cUxOcEVqeUdBWWNBSGpFRThod292emZFYVpxa0VjRi1keUJNSm8tMTVZUGJHT1d5NDg0T0VOeVpqSE1Ec0lGUEtUUzE2bE9peXhvd1hnVmo2TzdKOFpVTTRjNlRYcDNUTTZQaV9KVFhVUXY4bEc4SHlNdTJFY3ZTa0d2S3ZQQW5PTFZsNkZ5ZE5ZRUtrckhlLXdXWTBQdU5CcXp5S2Y1Sw?oc=5",
+      "sourceName": "https://novostitambova.ru/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VNzg4cVdaMkt5MHQ0QldmRHd1TzN1cjRQVkVrcWhvT0FfSE9MWVlYT1ZPcVVsXzRkVFIzOVRUTmVZRmFFY0NxeTZ2MnRlRnZlREptUmJpcFE?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-05T13:18:26Z",
-      "likes": 13
+      "publishedAt": "2026-12-06T12:02:59Z",
+      "likes": 69
     }
   ]
 }

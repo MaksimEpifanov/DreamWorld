@@ -1,30 +1,41 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-06T07:28:37.666109Z",
+  "updatedAt": "2026-12-07T01:51:50.521058Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_animals_news_1144084682",
-      "title": "Сотрудники Россельхознадзора помогли приюту для животных - LiveAngarsk.ru",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: LiveAngarsk.ru.",
+      "id": "p_animals_news_2174922294",
+      "title": "Харьковские патрульные и городские службы спасли брошенную собаку - Головне в Україні",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Головне в Україні.",
       "emoji": "🐾",
-      "sourceName": "LiveAngarsk.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUDRjMlNGX0tKSmd1TDFMY2RzNlZhQURoXzJfZ2lrOU5ucEdMWGpFTWw4QTlBQl94OExHVTdSSDk0MXNkRlE1U0RmOVFYTGVlV3FoY1h4RWQ0NWVYeFo0bDZ0bmwzS3VkdkQ3dldCakVsdjdTNVk2d2NpNUpqX24tTkJaZ3EtZmo4aGFSXzh0OTJTbzJ2eVh1dzdRWGZCdw?oc=5",
+      "sourceName": "Головне в Україні",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSWZ1RWIwaU43LU14eWowdko3R0NtSUJ4QVhfRExmeS1uTzJKMHVIZGtsQ0E1WWRvdUhZNTVNY0FkU09ubURVUG4wWUY3ZXJJTWx3OUNoVVhqNzVRV2JLZzRvVGxJTU9xUS1YN0hVdTc3M2FpRXE5LV9DRlFQa1FfM1ZZcm1EQTkxeEg1WVlYOGVGMlMtWGZoa2hkejlPc2J50gGmAUFVX3lxTE9wMmo2T1RWVDZhMjVXRk45Q3BiTFNzYTd4dEVHS1YwNXFaWEdzTUtCNzVydFl4WUxPVUxKVVFWMXBLS3JkTm1Jd2FUelFDQUN6ODNRV0Z1SEI4aW1nLW1RODZvcFkzcmN1NHVVZVRlMXZLMC1jRnhZNHdwZGRUMnlRWi01WDI2Q2djNVliTlN3N1ZjX0V1STVrV2xXS0lrM2ZZT3RjWXc?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-06T06:21:00Z",
-      "likes": 79
+      "publishedAt": "2026-12-06T18:03:00Z",
+      "likes": 32
     },
     {
-      "id": "p_animals_news_3949191597",
-      "title": "Как барнаульцы могут помочь животным, оставшимся без хозяев в зоне СВО? - Amic.ru",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Amic.ru.",
+      "id": "p_animals_news_2296397409",
+      "title": "Всe нoвoсти Нижнегo Тaгилa | Четверть собак, отловленных на улицах Нижнего Тагила, попадают в семью…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: http://vsenovostint.ru/feed/.",
       "emoji": "🐾",
-      "sourceName": "Amic.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbzk2WmZyRERGR2txbmFhbjlMeUx1amtWOEV3N2xEb083VlFoVVdhdGN2bW40YUQ1RU52Vm1VSGRnLVRCSnlkcmdmai1GanFUWEZsclFLdEZLWW9JbDhWQUZjTzNIYWxMVy13ZlVlNURoRktPQ2FMQlM0U0U1R0Nxc2NEdmZaOGx2Rnd1aVF5V2xhS0tTYWFmazlHZUZZNDQ5NFBnSG9VTTFxZUltUEhaNE4weWw5a3lJRTNET0Jn0gFLQVVfeXFMTzZwaWpiaEhKSjNFQXd4M2hvYjJGU2RHb2hrZU9RTHBBcG5iZHptLWtDSlFWa1I0N3FNYmoyd1BnX3FmS2x0RkJlcUxj?oc=5",
+      "sourceName": "http://vsenovostint.ru/feed/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMzR1Rjg5TW1iLWJ3cDg1T3puVmdYVlZ6dXp3bDhCRllZOGM4ekRRcEdOanpfYlg2Mm1kVlZ5ZEZrNXg1MFBTQm5ib2dBU0RqRlZrZUc1SDRqdjVRZ1BiN0xPVjF1LXJnTHF5MVpWSXl0VnpJWFJuaGc5azhFWHctRjFHQUVleHFmNmxET2dQZ0lUV3NNYUlBakVkTFgxaE41XzRCQk50aEdWZzg?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-06T04:32:00Z",
-      "likes": 87
+      "publishedAt": "2026-12-06T13:48:08Z",
+      "likes": 18
+    },
+    {
+      "id": "p_animals_news_2052239738",
+      "title": "С надеждой найти семью: в Одессе устроили парад собак в праздничных нарядах (фото) - Думская",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Думская.",
+      "emoji": "🐾",
+      "sourceName": "Думская",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJYmp1WUJQTzlpQmNUNkVScXQ1Zk8zdGtheHNiN2c5aGQzVUZldDhEekVHVWl1cnB6UGFuOEFvMkZid1F2YlVVRVhwOEEtRnlCYWp4SHlUTGZfcFlvQ2NV?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-06T13:18:00Z",
+      "likes": 53
     },
     {
       "id": "p_animals_news_4227854554",
@@ -34,30 +45,19 @@
       "sourceName": "Куда сходить в Москве",
       "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVjJTMVllejRCOGp5aTVIWkxZM2g2YzE2Qmx5dFZKRGRLeWU2b1RnTjNITEJiZEYtNDhPNHVhN05TME95bjhNWmNEVWgtempEQVBZN3VvaHRTLThfZUlWSDZ2YjlpZmRQOWJhOXVZS3I3SWN1NW9CbmwzdGp5bFhqc2xCNWVfOUVITjRJdXJoMmhSQQ?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-06T02:30:05Z",
+      "publishedAt": "2026-12-06T11:42:14Z",
       "likes": 57
     },
     {
-      "id": "p_animals_news_2097809511",
-      "title": "Костромичи могут подарить праздник животным из приюта - Logos44",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Logos44.",
+      "id": "p_animals_news_2417935525",
+      "title": "До и после приюта: Теди наконец-то обрел свой дом - Питомцы Mail",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Питомцы Mail.",
       "emoji": "🐾",
-      "sourceName": "Logos44",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN0doNjJwR19IZEI5cV9GVmZ5Y0N2U3pZcmpXZjZ4M1ZibEpkMHFsMGc0VTYyVC14dWFlR3FyNzZxN2QwY0VOTjctR212QmZqM0pUUzhvTXVWZGxOYTA5ZmxXWTR2Y2NGNTdMN1ZWMTNyeUpQZDlTVGZiSUVCa3pCN1N3c2d4Zw?oc=5",
+      "sourceName": "Питомцы Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeGFkZjdxYnZ3MV9idC1HTWE2eXpJWkpFRTlhaTBqbUNQQmRHeHI2QWh3MDRvb0hNM3dvYWpQcnMzNHRRTjNkQ3c1aWhWaXQ3SEJtelE1bGRWLVhYam5JYVRwM2VabmNDemRfTy1ORkhhcmtMekVnVktuRDRfMXBhdFhiWFdBckEtYlZ0OTVB?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-05T16:07:24Z",
-      "likes": 10
-    },
-    {
-      "id": "p_animals_news_687663970",
-      "title": "«Мам, давай заведем собаку!» Где в Москве познакомиться со щенками и котятами из приютов - Мел",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Мел.",
-      "emoji": "🐾",
-      "sourceName": "Мел",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOGg0MU9DckRZS1U5RDYwdEZYRnhOVlhqOS0xYVl1VkxOM01GLXlsSmh6RkFXdzUwSnlMcXliX1V0MS0wVDlMSW40WFV4Y1BzQVF3QXpCLXZFLVpLNjVuWTI3NFNYNjJ0TmY1elg4X0dSSC1pRFlkS2YxR0lGaGNQdW5ENW84cmwwVzl6SXRoV0JUdDd2M1p2d05DYWpyR3hNZVpvcGt4SUxobEZPT1N2S2JacnVSTkx2M29YX3kxVWNZNFUwQUHSAcYBQVVfeXFMTThoNDFPQ3JEWUtVOUQ2MHRGWEZ4TlZYajktMWFZdVZMTjNNRi15bEpoekZBV3c1MEp5THF5Yl9VdDEtMFQ5TEluNFhVeGNQc0FRd0F6Qi12RS1aSzY1blkyNzRTWDYydE5mNXpYOF9HUkgtaURZZEtmMUdJRmhjUHVuRDVvOHJsMFc5ekl0aFdCVHQ3djNadndOQ2Fqckd4TWVab3BreElMaGxGT09TdktiWnJ1Uk5MdjNvWF95MVVjWTRVMEFB?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T15:36:06Z",
-      "likes": 28
+      "publishedAt": "2026-12-06T11:00:00Z",
+      "likes": 27
     }
   ]
 }

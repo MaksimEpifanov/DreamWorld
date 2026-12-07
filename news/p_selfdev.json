@@ -1,41 +1,63 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-06T07:28:37.666109Z",
+  "updatedAt": "2026-12-07T01:51:50.521058Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_selfdev_news_237695250",
-      "title": "Бедные тратят деньги на статус, а богатые скрывают достаток: одна простая привычка выдает человека…",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: РИА Твои Новости.",
+      "id": "p_selfdev_news_1950968295",
+      "title": "Как работа на каникулах вредит продуктивности: советы HR-директора по отдыху - Финансы Mail",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Финансы Mail.",
       "emoji": "🚀",
-      "sourceName": "РИА Твои Новости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtUzBCeTNkWG9URF9JTjM2bUl3TldFMnhrV05OUERXQ00wVnpHWU93VWhHUFhONkVHQ2xfYjI3NkhBb3U5c2swM0gwNHVyM0U?oc=5",
+      "sourceName": "Финансы Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTjRNTG1CVWVpS3lqM0g3b3ZhS0g0SVc5ZlBhRmVOU1dDY3NRNFByMWphU3NNeHNuZUMydTFaTG5aYmRjQkxyclY1VDhYRGQ1QWtWXzQwd3pocUx0SDREOUw5QVFGMWlCSFd3ZGNudUVBTXZkZWZsN20zVW8xMXNkTlVnMkx0Q2tESHVwSVc3UTQ2dEhEYnVGaXdUSy1zc3M2SHc?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-06T02:38:42Z",
-      "likes": 9
+      "publishedAt": "2026-12-06T11:33:34Z",
+      "likes": 91
     },
     {
-      "id": "p_selfdev_news_3931567214",
-      "title": "Вероника Степанова: «Если бы у меня не было мотивации, то меня бы здесь не было, не было бы таких о…",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: irbis.spb.ru.",
+      "id": "p_selfdev_news_4278466783",
+      "title": "Токсичная продуктивность: что это и как парадокс эффективности мешает работать",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: dtf.ru.",
       "emoji": "🚀",
-      "sourceName": "irbis.spb.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZHJIaHh5ZDhuZUtXa1ZrT0FpTWcxZ1hET2J2WkxabE5hNlVJTHptMDd1RjRSd0ljRFZKbnpqU0dfeC1oYy1LQkN5OUtzMHhpVFN5dUhxUHZtQTY2Tmx6M2ZHbnVKR2N6bnFCWkFrWjZia0RxZG5FTW8wbFRYNUxOTWxoZkEyZi12NkY5X2tpQ3JLdkgyY29fb1I1cjJsRFNGb1k4U05SQnpLR0FwczF6bEVHTGIyYmVKQXMwWTVRRE1SVkd3TC1naFFsMDlMdFEtazZnWnB3?oc=5",
+      "sourceName": "dtf.ru",
+      "sourceUrl": "https://dtf.ru/id3057463/5266706-tokstichnaya-produktyvnost-paradoks-effektivnosti",
       "tag": "Книги",
-      "publishedAt": "2026-12-05T12:21:04Z",
-      "likes": 86
+      "publishedAt": "2026-09-04T00:33:00Z",
+      "likes": 16
     },
     {
-      "id": "p_selfdev_news_1876664063",
-      "title": "5 признаков того, что ваше саморазвитие стало побегом от реальности",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Psychologies.ru.",
+      "id": "p_selfdev_news_3901258042",
+      "title": "Кто платит за ИИ‑продуктивность: почему выгорают middle‑инженеры",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: habr.",
       "emoji": "🚀",
-      "sourceName": "Psychologies.ru",
-      "sourceUrl": "https://www.psychologies.ru/articles/5-priznakov-togo-chto-vashe-samorazvitie-stalo-pobegom-ot-realnosti/",
+      "sourceName": "habr",
+      "sourceUrl": "https://habr.com/ru/companies/otus/articles/1059842/",
       "tag": "Книги",
-      "publishedAt": "2026-12-01T05:05:00Z",
-      "likes": 69
+      "publishedAt": "2026-07-16T06:50:00Z",
+      "likes": 17
+    },
+    {
+      "id": "p_selfdev_news_4120112345",
+      "title": "HR-директор ответила, что повышает продуктивность сотрудников",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: NEWS.ru.",
+      "emoji": "🚀",
+      "sourceName": "NEWS.ru",
+      "sourceUrl": "https://news.ru/society/hr-direktor-otvetila-chto-povyshaet-produktivnost-sotrudnikov",
+      "tag": "Книги",
+      "publishedAt": "2026-07-08T03:23:00Z",
+      "likes": 84
+    },
+    {
+      "id": "p_selfdev_news_1646654864",
+      "title": "Как работать быстрее: шесть необычных способов повысить продуктивность",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Rambler.Ru.",
+      "emoji": "🚀",
+      "sourceName": "Rambler.Ru",
+      "sourceUrl": "https://www.rambler.ru/pro/produktivnost/56703473-kak-rabotat-bystree-shest-neobychnyh-sposobov-povysit-produktivnost/",
+      "tag": "Книги",
+      "publishedAt": "2026-07-06T09:25:00Z",
+      "likes": 67
     }
   ]
 }

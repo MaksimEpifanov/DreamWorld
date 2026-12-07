@@ -1,63 +1,63 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-06T07:28:37.666109Z",
-  "source": "google-rss",
+  "updatedAt": "2026-12-07T01:51:50.521058Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_psychology_news_1300732795",
-      "title": "Гороскоп на 6 декабря: Козерогов ждёт психологическая трансформация - Хабаровский край сегодня",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Хабаровский край сегодня.",
+      "id": "p_psychology_news_3045262367",
+      "title": "10 — 11 марта. Москва, online - Психологическая газета",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Психологическая газета.",
       "emoji": "🧠",
-      "sourceName": "Хабаровский край сегодня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRd010cHB0ZzR1b0FRWkc2UFZ6djNXZjVPUGF4UW5NYXBHUGxCanA3d0tUNU1vbUlGcDhuQ2JuRFhPWjZFbnBCNExiclFZREFx?oc=5",
+      "sourceName": "Психологическая газета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE51ZDNsSjY0aTlsMjBfSlJRZGZCSEItek5tdDNNMXd5UEMwMUZTZ1RrQTVzNWcwcWZfQThBa29YYkRkcjItQWY4?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-05T14:04:15Z",
-      "likes": 15
+      "publishedAt": "2026-12-06T20:25:50Z",
+      "likes": 82
     },
     {
-      "id": "p_psychology_news_3448414631",
-      "title": "Что удерживает супругов вместе – психолог объяснила - Tochka.by",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Tochka.by.",
+      "id": "p_psychology_news_585498865",
+      "title": "Как отношения с родителями в детстве могут сказываться на здоровье спустя годы - Главред",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Главред.",
       "emoji": "🧠",
-      "sourceName": "Tochka.by",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX1RlUkhIenpsbG45VG83NlFUcWxwUXhiWnJoNW5qSE5DcDdDTDc0bVhMOUdYWmJQalUtbC0wSzZxR0lZQTEtblpGQjNGeU1yZE51dlNqdjAzUDdxUi1fWExfU3pVQkZtMjhnSEREak5OZzNBTXdJMDhPcHYwcGdSLU1pWkVSc01BZEtDQnhWQQ?oc=5",
+      "sourceName": "Главред",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUTZSU3J5X3pZZG5nc2xCWjNMenMxSzBSVjR3RWFrUVlzMmpiUE5saUZLRE1URm9IWkNzNFJVSlVuakhEUXJiNUxGQXRqYkR1ekdmcDBOSEJKaHZqVWhkdWU3MDZjTEx5S00xOGpGYjZlcFNBaGt4cXNQTG1lY0tmcWNRbXU2TGdDQW1LR0NSSmRWUm4wLXBxMTcyRGxfYS1SVDNvR0N0aDNLNDdiXzRiSGFia2lDTHdtcWtFc3JB0gHDAUFVX3lxTE9kOXFMWkpQak9hVExnMHJyd3VNLVpWWEJYMFF5UGdIU3ZVUDNWcFJnelo0UG56THpCb0l3dGFnUTktaGpVQ2ZEZDEtRXVpdmpSejhFVDlERG1FbFZmR0s1dXdRUC10dnpYX3ZEdF9nT09UXzlGaXFpRzNjUGJadFZBQi0zbzlmUklybXQxSkR5WHhKa1lveGIydldkTTIwOWpqLVNZb09GWllYa3V1dDRwdVNFbjdReDdFUzJjNGQ4dVdkWQ?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-05T12:57:24Z",
-      "likes": 57
+      "publishedAt": "2026-12-06T09:09:00Z",
+      "likes": 44
     },
     {
-      "id": "p_psychology_news_3249983358",
-      "title": "Московским родителям рассказали, как выстроить доверительные отношения с подростками - mos.ru",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: mos.ru.",
+      "id": "p_psychology_news_3454118324",
+      "title": "Как распознать тревожную привязанность у детей: психологи назвали четыре признака",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: shkola.obozrevatel.",
       "emoji": "🧠",
-      "sourceName": "mos.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00UWY3cmxxQzJYVWlkUHYxTXlXZFJxQ1RYLUhQOFFyVDNUMFZfZ1ZYTWdiYVhoRzNnV0hSN0cyYUx5clJMOEJUMndyT25FMldV?oc=5",
+      "sourceName": "shkola.obozrevatel",
+      "sourceUrl": "https://shkola.obozrevatel.com/section-news/news-yak-rozpiznaty-tryvozhnu-pryvyazanist-u-ditey-psykholohy-nazvaly-chotyry-oznaky-06-12-2026.html",
       "tag": "Книги",
-      "publishedAt": "2026-12-05T10:38:01Z",
-      "likes": 68
+      "publishedAt": "2026-12-06T00:39:00Z",
+      "likes": 56
     },
     {
-      "id": "p_psychology_news_4028029500",
-      "title": "Психологи: хорошее чувство юмора у ребенка – признак развитости - 47 новостей из Ленинградской обла…",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: 47 новостей из Ленинградской области.",
+      "id": "p_psychology_news_1211332518",
+      "title": "Психолог объяснила, почему умные люди часто принимают невыгодные решения",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: EADaily.",
       "emoji": "🧠",
-      "sourceName": "47 новостей из Ленинградской области",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBONzh4clVvRnY0blFJR3M4UVZwaVdFY1N0RTRkWnlZX01rS3c3Y1F1dU5hQUVKMU5XaS1rN1lHQXE3dlJfVzlhZGtMMTN5S1U?oc=5",
+      "sourceName": "EADaily",
+      "sourceUrl": "https://eadaily.com/ru/news/2026/12/04/psiholog-obyasnila-pochemu-umnye-lyudi-chasto-prinimayut-nevygodnye-resheniya",
       "tag": "Книги",
-      "publishedAt": "2026-12-05T09:53:00Z",
-      "likes": 4
+      "publishedAt": "2026-12-04T12:23:00Z",
+      "likes": 86
     },
     {
-      "id": "p_psychology_news_980640193",
-      "title": "Любовь или привычка? Психолог объяснила, что на самом деле удерживает супругов вместе - Минская пра…",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Минская правда.",
+      "id": "p_psychology_news_927596226",
+      "title": "Как понять, что человек действительно влюблен - психолог назвала 7 признаков",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Главред.",
       "emoji": "🧠",
-      "sourceName": "Минская правда",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcEZvSjFsdjNqeHY0MVhPSzV6UUVNemlLWXdENDFRcnZ5eFNjMmg2akVMR0ZORDFiMjZnRWVzMjlyTmlyZFpEclFUZWw1TW1OMVQyeFJPZENPTmgzVzUwQ1VuUXUwWTY0Ui1MZUEzd0h0alpKdDd1OExHVUJTY3AxVG45SFc3TDN3LWJUb21RRWw3cjVteFpWc2ZuTEVyaklRZnFfd0FrVjgyYkREczBoV2V3?oc=5",
+      "sourceName": "Главред",
+      "sourceUrl": "https://glavred.info/stosunky/yak-zrozumiti-shcho-lyudina-spravdi-zakohana-psihologinya-nazvala-7-oznak-10816577.html",
       "tag": "Книги",
-      "publishedAt": "2026-12-05T09:15:57Z",
-      "likes": 16
+      "publishedAt": "2026-11-29T05:59:00Z",
+      "likes": 39
     }
   ]
 }
