@@ -1,9 +1,31 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-07T01:51:50.521058Z",
+  "updatedAt": "2026-12-07T15:27:36.706681Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_2501123880",
+      "title": "Иран рискует потерять все свои доходы от нефти к концу года. - Vietnam.vn",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
+      "emoji": "💰",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZGl3SXRuQ09GeVFjTEVCejlSYUwzUnZJQlNmS3IwVnRaY0MyajlNdHpaYUZJYU5oU3NqckxiZmZLREg0dzB6bVMwdHZGS0g1Q2FqR1BQaEtqUGdjUFB4bGdVVjZjaUJ3UW9aNlBhU1VqeHR6QWgzSjNORDI4YzdiQ0FTOERTbERwQ3V2T2Zwek5nUQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-07T13:13:53Z",
+      "likes": 5
+    },
+    {
+      "id": "p_finance_news_2668310673",
+      "title": "ЕС планирует увеличить финансирование Украины в следующем семилетнем бюджете - InvestFuture",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: InvestFuture.",
+      "emoji": "💰",
+      "sourceName": "InvestFuture",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdW9QSnRQM0lXVUtRZm1JRVVjMU42ZzV6MmRCckZoUEwySWxHWUNSamVZc0JOeTZEWmhMUElGM0hfdDZZdUcwY1J1NjJMaXkzMXdManBScnpzRURYNWVxOTJ3cHNNOEpudklSSUY4VTNSTGFiT0hrUnhRbzItRG1CNXpjbXczb2UyRXBzYTk5aGZqWjJHVVNtcFI1M0NQNlloOHdCSk9nYXBBeTRZQTFhTjRseVBDd0FyWlZmSm5QNE12X05HQnZLY2pkR2c?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-07T08:27:45Z",
+      "likes": 91
+    },
     {
       "id": "p_finance_news_417244473",
       "title": "Откладывайте 25% своего дохода на сбережения и инвестиции: 5 принципов накопления богатства от амер…",
@@ -36,28 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-06T16:44:56Z",
       "likes": 36
-    },
-    {
-      "id": "p_finance_news_797736012",
-      "title": "Бюджет Украины в этом году недополучит $1,5 млрд налоговых поступлений - logos-pres.md",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: logos-pres.md.",
-      "emoji": "💰",
-      "sourceName": "logos-pres.md",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV0dKLVNNYzBhYXd5MUNJSmltdFZfOEdnQlJJbXg1WmR4SzlYUWxkS29uWFJ6Wmt5M2NzbEZHXzlyd0RzR0lpOFBfaWVEWDkxenhhTnJrN1p0ODltZzVNOVZubnJycG9ZR3JKLVloSVJ5LWxSQndjZXBCWGlfUTZURVVSRzU4MDl5WlFzRFFfQk10RUFIRUcxdDV1TlFIMThfS1MzUGVyQ0c?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-06T15:18:39Z",
-      "likes": 90
-    },
-    {
-      "id": "p_finance_news_2507455852",
-      "title": "Налоговая увидит доходы украинцев: какие деньги проверят в 2027 году - Dengi.ua",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Dengi.ua.",
-      "emoji": "💰",
-      "sourceName": "Dengi.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeEd0d19fMjlkbGpRdzdGTlc2TGVpbVEwVnl1aWpHdkFFR2FYT3F5Z0NnTnlZenl4V3NzemliREt1akJObjBEZWxvbXk4a1NqMzJnbFNKY2l6dmxLVHMyVnktUDBXV1hCLXhiemlLenRBMXhXUS1mLWNhZFV0clVVNGV5YlpFN2lHRDFaajBJR2dqZWJCUkRFQlI0VnRfUTlaYV9N0gGvAUFVX3lxTE13U0JVQ1Btak9RNU9PSU85UG4wellnQmk2T3oxZG5sNFhOaDBkTjNvR1dsaXdVck1KYmpfYkZjN3dtaW5aTGFNN0pjZDVITUZDc2NxMUpHZUY0UVF1YmRGZWdWZktOempNWk5jOWw0NGVqWkQzY3A5UG9lUW43c09ZcXVhZEpTbGZaQjhPRnhpX1ZUV3FzNFp5X3YycUQyTG9veUs3cnJVdVEzWnM3c0k?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-06T11:25:00Z",
-      "likes": 22
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-07T01:51:50.521058Z",
+  "updatedAt": "2026-12-07T15:27:36.706681Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_art_news_4135666553",
-      "title": "Колледжу культуры и искусств Биробиджана — 80 лет - prospect.com.ru",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: prospect.com.ru.",
+      "id": "p_art_news_2258610187",
+      "title": "Картина М. В. Дхурандхара - похищенное произведение вернули в музей - Дзеркало тижня",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Дзеркало тижня.",
       "emoji": "🎨",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR2tDV0Itc29oX19BRXBSR2ZUYVpWbGxFZV8zSmxYMlRmay14VUNibW81ZFd4bk5iSUFUVF9LVGYtZWhJdjdweTVhM1pLSi0ycU1uU1dhbURMWVdmMkZYTnFHTVYtVzBJQWZqb1MzXzAzZWZ2X0tpMEZvSjB4TmdzOC1aSE10dWRieVF6MlNqek8tZw?oc=5",
+      "sourceName": "Дзеркало тижня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTHhlUndnaC1sOU9mVXpVMVNkbF83WkM1ZmhWZktOc3BmNUJ2bFlPcnlKR19LQWpFa2RyeFVLYzF4ME9jbjhUb042U2NsTkRiQU1jbFpYeS1IZEpseVdfMkRwYklPVlVSZmxYa0ctdThrazgzdm1HQnYxdjViZ3ZHUjVtemp5WmhNRVBaSkpOYkR3V3hkNms5SGpoNk5RVHhldVFaVUNVMUZpNWRMNUdkUWFrZF9fV2ZGb3JfeWFvd0NUS2t6VWRNYVZmdTFJZkxKc0dlNlNTSXRJVVhyYVVrVWFDRFo2R2taVjViX3RibEE?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-07T01:43:41Z",
-      "likes": 51
-    },
-    {
-      "id": "p_art_news_2609790101",
-      "title": "Портал в другие миры. Открылась выставка фантастической графики известного барнаульского художника…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Алтапресс — новости Барнаула и Алтайского края.",
-      "emoji": "🎨",
-      "sourceName": "Алтапресс — новости Барнаула и Алтайского края",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaGVlcDNBRTRmZi1JSHdvTUttQnByQ1RKUVhzSzR2WkZZZFR1OHhnOWlNVWJxN2ItODMwbVdsUDA2YUVlR3ZyTFp0eWdsczV3YWpXcGMtRk54dGNFUjR3bWVMeHk2VHljRHExa0JXUDB6M2c5ZUVvNDVIS2Q2SnA5Q1BENGRLQW5oMkZoS2FqNUZPU3NPc0VGMmhqWEgxTktLOUxtWklTTDFBb3lPeXhrdVVGYmtoNUN4bWhZbkVFMGViY3hsZkFYN1RPdw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-07T00:34:00Z",
-      "likes": 10
-    },
-    {
-      "id": "p_art_news_1483116122",
-      "title": "Выставка сразу 14 сахалинских художников работает в Охе - Сахалин-Курилы",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Сахалин-Курилы.",
-      "emoji": "🎨",
-      "sourceName": "Сахалин-Курилы",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaGlERXk4c3hxUmhZUWFjMkJxbEZnYWY3MHhHcUhhZk9CNmE3N2YtbTVXVGV2YkN1Y2YwWmhQbzJhbEd6VGFBeUNQd193SDN3X1d2LWVYR042d0FqS2JMVU1ZMkY3UU1RQl9pZDEzbUtsd3ZaVm1jOFJOdlgtck53Y2RERm95RktlSkVjYmozQjdpRUFlcUl5TTM4N05ja1hoUnFqaA?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-06T23:15:00Z",
-      "likes": 5
-    },
-    {
-      "id": "p_art_news_3148150436",
-      "title": "Купил как неизвестного художника: россиянин отсудил право на пропавший шедевр Рубенса - prospect.co…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: prospect.com.ru.",
-      "emoji": "🎨",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcEEwcEgwdEN4RFNVMzFJSXdPU1FmclhJR194RkhLWXhCQTRieC1oQzEtTDVBRXkxVV9kazUwVWc5M20tVzhwTmpzYnBxUXNUVGM0UWNPSEl4S2pMcThZYjVaejJVZjhHclNpY2lWM3FkQ2lEX1JqY2lOZUhlVmswYmd0akhKTjJEaVZ6YzZ4RXRDaFlFdHc3ZXQ3TngweWJtWE9UQ1ZYYVNwQ2hLUHJHLW11SHFPNEZEOHR2SERoYXZLaWtXTGpFbw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-06T22:23:29Z",
-      "likes": 59
-    },
-    {
-      "id": "p_art_news_2897551583",
-      "title": "В историко-краеведческом музее Дашогуза представили работы юных художников - vestiabad.ru",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: vestiabad.ru.",
-      "emoji": "🎨",
-      "sourceName": "vestiabad.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcTV1dEd4UGd6VGQ0OGZmc0d5SHdrc0wydVl0djFqVjBlRC05UjZZT0syVTNSa1RWTUV1NEVkZnJlMHl6TkVadUZLU1Y3bmdRS09QcTFiQ01XSXRlbjJZaGE3YjliWXVZTWFSanFvM0xGbEU0LXZQZkN1S0pGX056UEUzdzIzRURRenBjclE2ckowZ3VjbE9pV09VRmZ3RWVrYnRrNi1JWQ?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-06T17:16:23Z",
+      "publishedAt": "2026-12-07T15:20:00Z",
       "likes": 29
+    },
+    {
+      "id": "p_art_news_2616877180",
+      "title": "Музей Машкова порадовал волгоградцев новой виртуальной выставкой о театре - МТВ.онлайн",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: МТВ.онлайн.",
+      "emoji": "🎨",
+      "sourceName": "МТВ.онлайн",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNY2V6R0dKb3g0UFE3aENZTUhXV3BvYU1SVGt4TWdBMW5wWk1STjQyODVUT0pCN0ZiN2hlVUFseFptOE1YMEprUHdJUTVxQTBoSG1Sd3ZZVml2ZTJRVUUtd09tRmFpcV9sWWJzZ1ZiM0ZYa21lemJldmVrRVk3ajV0YnFRUWVZMjVkbjlxVWhGSkFWazdiNjk4VnQ1ZjdBOUlIS2k0RjhjZE81OU15TGpzdVdqTU0xVktrd1NEQ2NHU0JaU1F1V2Q2RmxlMWhsVzg?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-07T15:11:44Z",
+      "likes": 6
+    },
+    {
+      "id": "p_art_news_819097220",
+      "title": "Выставка «Картины Жанны»: Жанна Марсель пишет о своих путешествиях в галерее Libre est l'Art - Sort…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Sortir à Paris.",
+      "emoji": "🎨",
+      "sourceName": "Sortir à Paris",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQTWRiSThZSUtsU0pQWjRKSmtyNnZGWWxoSmVLbHdsUnJJbGVPSmp3VkdMVjRrWjBQdVdzc1p5dE95bi15cG9BaGp5QUo5cURzUmVVcmlYRnVBV2VINVY5d2VVMGh3Ukh6Z0Y5ZXZzNWVkMmtzb1BjM25weEtuZ3FMWXFVUzZQUTBUWVN0TnczUkliY0E5dV9NeDhhMHFURk1nVmE0dzVWZmlfeTJ3RWtHZEx3ZlVRbjltd0pRY1dHal9RTUxHdVZuWGdnRFR6WHhMLVlua2xQaFR5eWZBYmtUXzFBX082aVl2eExXdmhOa0dEVUt0NzkydUJyN1VtQjkwMDh3?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-07T15:05:24Z",
+      "likes": 4
+    },
+    {
+      "id": "p_art_news_1113294098",
+      "title": "В Выставочном зале Тулы показали работы московского художника Олега Нефедкина - ТулаСМИ",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: ТулаСМИ.",
+      "emoji": "🎨",
+      "sourceName": "ТулаСМИ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBienBVVmRpMVZKOTI3X0I4MG9QOTduSW1xOEtHeVJDVzFTVXpGQ2ZsdHQ0eHlSMnAyTW1ld0k2VzBkZGVo?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-07T14:51:16Z",
+      "likes": 37
+    },
+    {
+      "id": "p_art_news_1904498747",
+      "title": "На «Фабрике Алафузова» откроется галерея ресайклинг-арта «ХрамХлама» - Enter",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Enter.",
+      "emoji": "🎨",
+      "sourceName": "Enter",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTjJROXAtWk1mdzBTOUg5eDBDVXp5U3A3UDJVTVRnandlQ1BYVmJOM1ZSMlA3Rmx6Q0xDdmxkemkwWXg5ZzZwdHpmRjVRUjlCbmlEWDZsWS0yOUVhbE02bnBjdmZnWnRsZVczNkwzYzJnbVdCVFpHMlB4YjRleVRCb3l6TVd3RWwtdkZjMGxnQXNBYVZmUzNOS2lB0gGiAUFVX3lxTE5tMDg0dlRjVThGamZSLURUUFFScy1vUUNlbnItMVAwdTVuN3lMNjBHVFBkNUZXendjbFFDTnhqRFNVY18yM1kxMkd5NF80VzBXS2c3dDMzTDJkMUUwUGZZTG5Rei1QVktSRHYzbnhIX2djd2hkdWhLRHZGdG5VUjdmbl8wbXE2SzlKSDlTZXFPRE14a3ZXUjB0SjNxZWVkeDEzQQ?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-07T14:46:00Z",
+      "likes": 82
     }
   ]
 }

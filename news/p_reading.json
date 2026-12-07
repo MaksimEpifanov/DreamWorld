@@ -1,63 +1,63 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-07T01:51:50.521058Z",
+  "updatedAt": "2026-12-07T15:27:36.706681Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_2707263237",
-      "title": "100-летие со дня рождения писателя Сон Нама: сохранение и продление жизни его литературного наследи…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
+      "id": "p_reading_news_2763839217",
+      "title": "Самый читающий муниципалитет Югры определил лучших читателей - UGRA-NEWS.RU",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: UGRA-NEWS.RU.",
       "emoji": "📖",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYU85Y0JrSFZ4RzllV29LWEdxLUNuTFlHS1NsYW9vZWhqNm9qcUMybG1xRjdNUmVrYnJGR1ZzXzlTRmhJaVNrWnF4UnBRVUFhbEFjd3ZFZ1ItbzVVdUlSVEY4b1lTWVRsWFduc1pPOG9FZU1RVldOb1ZGeXdiQjBBcTROZXRpaHUxdzM3RXhnRWRDZ2s1TGJiWlRR?oc=5",
+      "sourceName": "UGRA-NEWS.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT3FjcXFobTdnc3BMZGp0SzQxeXNNZU83b3F4ZFNMUTZYQUdXSUhmNl9BX29aTmpKLTZXODhuaS1vZDBDMUs3eWQwaHpOX0J6X0NYMy1sczRJa0hXTUVvb0RYUVZoVW1PZnUyb2piWXdsVm5MZnhhR3doQUZrbFRXTWd4ZlJHUzZacXliRVlCODdtNnU2UUNuS0ptOXBFWEgxVjFF?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-06T18:26:19Z",
-      "likes": 30
+      "publishedAt": "2026-12-07T13:06:57Z",
+      "likes": 55
     },
     {
-      "id": "p_reading_news_259070802",
-      "title": "Эхо звучит, не умолкая... - Литературная газета",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Литературная газета.",
+      "id": "p_reading_news_2851894434",
+      "title": "В Сургутском районе определили лучших читателей года - Югорский снегирь",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Югорский снегирь.",
       "emoji": "📖",
-      "sourceName": "Литературная газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xZ1Nxa2xfVWoyd1EtR1J5Tkh0RVFsV2RVUFhMbTEzZ0RvUHM5NG5LanFhWnlKakRId2lQX1BqdFozYVpDVGo4cElySy15ZDVFNDNEdkhjRDdlMkE?oc=5",
+      "sourceName": "Югорский снегирь",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR1o5ejE1aG1TWFE4Mm9sdTU4S2ZZbXdnMWdHRFZBb1pYaXpTU25oTFVSNFJqa2MzQjl4empTeFk5RUgxMGp4cEVXdmdRTEhvUEt3Y3F3NFdFVUZxd1A3QW1yX0JyS1h5czFSSTI3eTdkTERnRFdVMGdLcGpwT1hDNjM1bXdTeWRBWUJtWlFjNGl2cjk2?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-06T16:00:25Z",
-      "likes": 80
+      "publishedAt": "2026-12-07T10:57:00Z",
+      "likes": 14
     },
     {
-      "id": "p_reading_news_2447429456",
-      "title": "«Дочь крысолова» — свежий роман Антона Чижа - Культура ВРН",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Культура ВРН.",
+      "id": "p_reading_news_1197279240",
+      "title": "\"Вчоріч\" и биография Долли Партон. Самые популярные книги 2026 года - РБК-Україна",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: РБК-Україна.",
       "emoji": "📖",
-      "sourceName": "Культура ВРН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYSkI4eGFxaTRuV2xKXzl2UV8wLTBKeFdaeTVsMjJ0OEgtZC1TSGIwUEJ4MkNiZHV5Mzl0ak5QenF4SnhSWnhQTjlCRjQ1R1k?oc=5",
+      "sourceName": "РБК-Україна",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYWRTZDh1elZ1RU1ZWDZHN0diN3pOUkRQWkVwQWZHOWdfaW51blNVM1RwcmUwSWhvYXNnU3Y5bEhVbWpjUE1LbG8xVElzSVJ2b0dTSVI5d1RXV1lNbTZOQjlSMDFjZTBCbEdFd2liTUJBUGJEWTBfaFVtcEo5Tlg1RE45Y2llWGMxbklQVkVfOUlBUldvVUt2THNweVpzUVB6MUZB0gGoAUFVX3lxTE1TNzNXRW9Nb3E2Q2xZZXR5M0xzSUVhRkRBSmtmM0RLd1dDU2taaU9LaDFJSHpTdjAzdzIwZ240RW5OZm5ZVDZwZ0x6czhqdDNLQzZSeHZrdkZndGpsTHBrUHpjTWZ4N0dCekNRdzBIb2Q5TFdRazBwdG96Z3pQaHFtZU1odFlaRmszaFNSWG82SmRpa0dNUlZ3VWYybjBBcUh0by01eUNJTg?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-06T15:50:00Z",
-      "likes": 22
+      "publishedAt": "2026-12-07T10:39:40Z",
+      "likes": 12
     },
     {
-      "id": "p_reading_news_108569572",
-      "title": "Главный редактор Ольга Кашпор – об издательстве Booksetter, книжных новинках и какие рукописи ищут…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: MY.UA.",
+      "id": "p_reading_news_786096492",
+      "title": "Тепло книжной семьи. В Украине стартовала Национальная неделя чтения детской литературы — что в про…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: NV.",
       "emoji": "📖",
-      "sourceName": "MY.UA",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUzRrcmd0eHhmNXF1WGdFbGkzM18wc1N1QndtNWxrNFRveVJIVHBtWnRfeEtVRXdkQTZWWGlSME1UVDVjc0RuUFFsbFE1MmNXTHhuU0xPbHFrS2dZV3BQRkdaQTNKa3NwQUJPa1pwVDcxMFBtcUJPXzI2Y01UUTB6TlRQeVp6TEowcjNJcURjSElJYVpXUlVSN3RsY1dqRVRhcm1zUFNudmFmdTlyeDhzcE93Xy1nbU9CeFVhZ0NhdXI5NHVQVTBSNFkzQkN6enFBQlBfb001VlnSAY8CQVVfeXFMTy1URGxNdnAtZG12eXRPRHdNTVpUcDRockJqUTNiNWs5QV9SR3dPSTBhdkRRX2ZVREFkOWxtU2FjQkdweFhwZ0w0akhraXBaOXZIdDFwX29DNFNrV3RPMjV6eDV4NUdxMmpIMEVTbkYxcmFDWDdNQjI2RmRnRF8tVWdPZlJUMlhteFBYejN6V3Z0MDFOSEJXQkpJcEZGTE5YZnB4S081dGJUQTV0SjFpZ2RueVRYUERhdTZnX2ZPdFAydWNhdHNiRlkwMGlCOUFQSHYzOU1ZNWt2dTlPMmEzcTNHYXdrLUw2ZUdoeElZTEhocmVJUmxTZnhrV1BhSG05Q3k2SktJWDk2bVJGa1dQdw?oc=5",
+      "sourceName": "NV",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSzk1ZGhPbUJZR1EzR1hCRHo1UTBZbkJ1RnY3Q2poT3g4bWt1aFhqZnF6eFRkbUhLbW9keEtXS04ybXBhbTBxYXRtaFhLTlI5SEJEM0RoamFuaERyZ2ZGaDhJVGczb0o0NFlnamNEN2g5c3d6Nmg2VEtJRm5EV3JKZjB5V2k0UHhRdTdLOUxiVjN4VXdQN24za2NLYXQ3M21RSEpTUHFtVUZ0TkXSAagBQVVfeXFMTkhRX3IwSzR5T3pnRHNjMDRUTHp6TUxEeU13RnlRTV9fU1BiRHhSM2tZUnVmNGZmQUN5cE11dFdMQ3AxMTBueXFacGVWNDhUQXJxcDVoRVFjaHR4ZnZRaU82enV1aERacXhSVjBrS1d2Y2h0UWVyMVhlaEg3ZGU3U2VkQzNERFlqeWQzc2JwcEhUb3NWTjJYZlVSRGlDb2ZudTFXalp2MkJr?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-06T14:05:09Z",
-      "likes": 86
+      "publishedAt": "2026-12-07T10:04:00Z",
+      "likes": 34
     },
     {
-      "id": "p_reading_news_428872044",
-      "title": "Детская библиотека им. С.Я. Маршака в Тамбове отметила 70-летие - https://novostitambova.ru/",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: https://novostitambova.ru/.",
+      "id": "p_reading_news_1205264090",
+      "title": "Грибная шизофрения читательского ноября - Т—Ж",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Т—Ж.",
       "emoji": "📖",
-      "sourceName": "https://novostitambova.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VNzg4cVdaMkt5MHQ0QldmRHd1TzN1cjRQVkVrcWhvT0FfSE9MWVlYT1ZPcVVsXzRkVFIzOVRUTmVZRmFFY0NxeTZ2MnRlRnZlREptUmJpcFE?oc=5",
+      "sourceName": "Т—Ж",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XNExZcG9ucmM4RmxmSjR6SzA4RlBUZ0tFSE5NcE9RVl9uZjZqaXAwY3FmWGdrNTJrVHpaNk5LMk9QMzM0SDF0X1dFa3MwWHZzU2d2M3VuWXoyY3UzbHdjUTVrOA?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-06T12:02:59Z",
-      "likes": 69
+      "publishedAt": "2026-12-07T08:22:11Z",
+      "likes": 82
     }
   ]
 }

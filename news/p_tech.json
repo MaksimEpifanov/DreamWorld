@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-07T01:51:50.521058Z",
+  "updatedAt": "2026-12-07T15:27:36.706681Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_466867133",
-      "title": "Кремний, молибден и нитрид алюминия: в России создали резонатор для повышения скорости передачи дан…",
+      "id": "p_tech_news_2181929730",
+      "title": "Xiaomi представит флагманский смартфон Xiaomi 18 с двумя камерами на 200 Мп - prospect.com.ru",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
       "emoji": "💻",
       "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbEQxY0wyZnF6UTZaQ0RNT0Y3SkZFUVhoNTNDUEJsV3R6RldkLU5rakFmOVZ2SEZ3bDJQZDMyQXVhaXpiTW4tNkNnT0JRcmZKRTBPWHVpNU9EbXd4d09kSUx6ZXNXeGk0eXJaOE81N0dmZy11VFVycVJncUxWSndJWDdJM192UzE0U1hvWlhNSWdhWmFTa1czQ2Q2ZDA3aWJ4QmVwUVRqYVdSQmtXdi1hRy1HTmdXZXdCcS1ZTG9fT2V3dENwRUYyYnl2N1RkRlZELVRNcEt3dVFvUQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZmhKUDhoVzZvZWM5V1dmdDcwcXRBY01aQ1lfdmU4UmdRNkc1RHJBMDJlZjBFMTF4dE5DeXRZNGg5MkJGc0RyVEplZ29FRkthcWNLb1p6Y0dNYVYxWVgyb2FsdVZLS2pNU0FLbzVWdERxcEtWV2IxVzZJa1p3RW5wNTV0eHhPMmJueDdKbVN6R0t4MnNKMlFrZkxwNURZc1BqUTZzZ1JSbUpPc2FzYm1hSmlRY2VZVWlycVE?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-07T01:23:58Z",
-      "likes": 17
+      "publishedAt": "2026-12-07T12:01:44Z",
+      "likes": 67
     },
     {
-      "id": "p_tech_news_2215820709",
-      "title": "Сравнение процессоров Snapdragon 8 Elite Gen 6 и Snapdragon 8 Elite Extreme Gen 6: охлаждение решае…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Mobile-review.com.",
+      "id": "p_tech_news_3466685959",
+      "title": "ИИ в смартфоне перестаёт быть бесплатным: за какие функции придётся доплачивать - Знай.ua",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Знай.ua.",
       "emoji": "💻",
-      "sourceName": "Mobile-review.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPekhiN2FqRWU5TmdCc3FRNGt0U0hucFQyeEZvSDlFUEtaSnZRVmpGZk1fZ2M1QkFBMTBXbmtVSXMzOFhsUmlNcktLSkZQTHg3VUN5YmFYUUJBVWMzZHc3OG1EUWN0WTNHbGdjUm9GX215TmxYVmtMWm9DbFBDNGMzMXFiYmV3czJzYkQ2QWliV1BsZFphYUZrRGNZbXM2Mlo5ZE1GNW1DY3VMZ3dUSmRpUEd3bVI0TmhKcmRkRm1Ka1E0TFRvbXE0N3oxWW5sZjl3NXJMV2RfZWY1Z2VKWUxBYQ?oc=5",
+      "sourceName": "Знай.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdGpYd1NKZFhTWGhxcG5NSHdzb2t4T2NUY0hDNHp5SHhPcDMwMkFGZnBuV3dEZ19ZR1JzMExkUEFSY3Rxb3ZUeWZsbkxGMXVZd1lIUExEN3pxd1B6MG5mQnVLaTBabzVLeTNjR2hYWFhyU3p3b0lRMkZ4akQxTHdFcm13ZlJITmJCemo5RzVDZ0NzVFg1bnFzTHIzclUyQ0V2aDVpVlZWOVIzdVFfTURrTWF1UkF0OFZyZXlBeUZwa9IBvwFBVV95cUxOdGpYd1NKZFhTWGhxcG5NSHdzb2t4T2NUY0hDNHp5SHhPcDMwMkFGZnBuV3dEZ19ZR1JzMExkUEFSY3Rxb3ZUeWZsbkxGMXVZd1lIUExEN3pxd1B6MG5mQnVLaTBabzVLeTNjR2hYWFhyU3p3b0lRMkZ4akQxTHdFcm13ZlJITmJCemo5RzVDZ0NzVFg1bnFzTHIzclUyQ0V2aDVpVlZWOVIzdVFfTURrTWF1UkF0OFZyZXlBeUZwaw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-07T00:52:54Z",
-      "likes": 25
+      "publishedAt": "2026-12-07T10:50:00Z",
+      "likes": 41
     },
     {
-      "id": "p_tech_news_682161845",
-      "title": "Samsung разработала 4-нм оптический чип для ускорения работы ИИ-дата-центров - prospect.com.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "id": "p_tech_news_505821791",
+      "title": "Xiaomi 18 получил дату презентации и новые фото - Root-Nation.com",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Root-Nation.com.",
       "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUFJucVhLYmFxV2dFU2lkMllZSE5UREhlbmVweV9RSDF5ck9ORV9WZElDNkdpWmcwYlF6eFlST1kyLXdLelc4bVpyVlpmNkJqYWtiR292eVhZMjBNY3VRNkM4TnF6bjVSNHM4b3M1Mmp2SjlIeGNuMGVaSDg1alpZM2k1RzFMRTdpTFAtY3RqTHdpOHdZODd3aldsTTNDOTh1RENFNVU3aUtlQTFyN0NYUTd0NUU0QTFwTjFkUA?oc=5",
+      "sourceName": "Root-Nation.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jV21lY2Q0M3hZMnRNUHRNWW5pLXRKMlhLSjlfWVNKQlAtQzduWE4xNFVTMlJaMEJsNHQ2SmMwMjBaLThxYnF1N0xiamdmU0pjQXZHMmVaeDdfYW1BVU0xWW9relFwM0U1XzlOSTNFQ290U2xoYURBYm9Nb2Jvdw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-06T22:53:41Z",
-      "likes": 43
+      "publishedAt": "2026-12-07T10:01:00Z",
+      "likes": 52
     },
     {
-      "id": "p_tech_news_3126956400",
-      "title": "Покупатели Google Pixel 11 массово получают пустые коробки вместо смартфонов - prospect.com.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "id": "p_tech_news_2243728723",
+      "title": "Xiaomi 18 уже засветился в Geekbench: Xiaomi назвала дату премьеры смартфона, часов Watch 6 и умных…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
       "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd0J6Nl94MVBMZkg5R0lkSlNQRnQwbTRaTXFTbHlOcE8yazVpd3ZqN1lWNmJGYjJmTzRzdlItX05tMlVObDVsMTBJVTVYWkVWSFRNVnlxQmZKV20yQnVlOTFpeVJPalhuWmFVTDhSQUJSNjhUNGZwSEhZODlvUjQ0ZXJDTGhOejlFMkJIcUFVQlVJSEotYmJoZjN4aUIxWGVPUDRuU3BIR0dZS3VNcENBX0l0RkY3aGdzbEpXNw?oc=5",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOU14dkUwejgtbWVFVUVaMV9VVG9WUG9VSHhNYnN0aEQ0QlNIZXZWdFdKcnNWWjV6ZFJ2TWNwSVRyRjV5MmRsYjBySjF6NG9WUVpGV05NRWIxbzJjb2N3akNkNnhaNnhZNzZ5bU1rTnh0bjNkcEhJMWhUcW9RcGVncjBIYU5lUFZBZWE4UEcycmE1NVk3MVVSRzhGTWdSUWt3U2JXSldHN2Rmclk5UHJscVdUQlFwNHFDakxIQWZIY2o1ZE1NRzZxaGUzRGZfYnpTZFEwVEhTbHI1VFZBOW0zdTZMZnFDZjdGeTk2b2VFWndHQ0d3YnfSAfYBQVVfeXFMTjlNeHZFMHo4LW1lRVVFWjFfVVRvVlBvVUh4TWJzdGhENEJTSGV2VnRXSnJzVlo1emRSdk1jcElUckY1eTJkbGIwckoxejRvVlFaRldOTUViMW8yY29jd2pDZDZ4WjZ4WTc2eW1Na054dG4zZHBISTFoVHFvUXBlZ3IwSGFOZVBWQWVhOFBHMnJhNTVZNzFVUkc4Rk1nUlFrd1NiV0pXRzdkZnJZOVBybHFXVEJRcDRxQ2pMSEFmSGNqNWRNTUc2cWhlM0RmX2J6U2RRMFRIU2xyNVRWQTltM3U2TGZxQ2Y3Rnk5Nm9lRVp3R0NHd2J3?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-06T22:53:37Z",
-      "likes": 46
+      "publishedAt": "2026-12-07T09:52:22Z",
+      "likes": 64
     },
     {
-      "id": "p_tech_news_3825112737",
-      "title": "Google представила MedGemma 2 — ИИ-модель для медицины с автономной работой на смартфонах - prospec…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "id": "p_tech_news_4162367726",
+      "title": "Apple перевернула график премьер: iPhone 18 выйдет раньше нового iPhone Air - iXBT.com",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
       "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaGZVQWdvbDZtQ1B5RHNGNC1xaFBRbWpBU0huWnhYa0FYRUhaRXVkV3lkMWhDNjl6dldzODloSjF1ZFpjeURpb1BJM3dKSmJtVXpRTlFISFdwNlpxS2RYdFFwLXRSd0Q1MDBjeVExdThocXBFaWo4c0NPRGt3MFJIRTdDY2dVUktBQU1sY2tXU3UtWnlKdWNTdHlqT1FKXzBweEpvUGZIck1lT2kzbW15ajRUWUpxUGhJQmk5YnhKcWZBejNhSFRxRQ?oc=5",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdEVEekp4ZHNnSmVTOVV4bXBHUG51TjQ2TnRiTExPbU1Vb0hralYtXzhMX3Y2akFmQUNjSUhzNEVZSS05eTdBeFdHeTI0VHdzQWtqM2xHbVFNWU14QURwTHFNSml0SVp2WmY0aU9sZXdnWGxTY1BrZi1pRlJWM1RDWHNOUTBKWEpwcFUwNFFCUGxoVzZZdmJhdC04S1E5Yzlrb0lnMHlhWEh3Rzc2cDlGVWtzNmQ4d9IBtgFBVV95cUxNdEVEekp4ZHNnSmVTOVV4bXBHUG51TjQ2TnRiTExPbU1Vb0hralYtXzhMX3Y2akFmQUNjSUhzNEVZSS05eTdBeFdHeTI0VHdzQWtqM2xHbVFNWU14QURwTHFNSml0SVp2WmY0aU9sZXdnWGxTY1BrZi1pRlJWM1RDWHNOUTBKWEpwcFUwNFFCUGxoVzZZdmJhdC04S1E5Yzlrb0lnMHlhWEh3Rzc2cDlGVWtzNmQ4dw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-06T22:53:29Z",
-      "likes": 10
+      "publishedAt": "2026-12-07T09:51:10Z",
+      "likes": 56
     }
   ]
 }

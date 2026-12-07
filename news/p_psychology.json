@@ -1,63 +1,63 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-07T01:51:50.521058Z",
-  "source": "google-rss+bing-rss",
+  "updatedAt": "2026-12-07T15:27:36.706681Z",
+  "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_psychology_news_3045262367",
-      "title": "10 — 11 марта. Москва, online - Психологическая газета",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Психологическая газета.",
+      "id": "p_psychology_news_2484580030",
+      "title": "Как заинтересовать любого мужчину - подсказки психологов - Cursorinfo",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Cursorinfo.",
       "emoji": "🧠",
-      "sourceName": "Психологическая газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE51ZDNsSjY0aTlsMjBfSlJRZGZCSEItek5tdDNNMXd5UEMwMUZTZ1RrQTVzNWcwcWZfQThBa29YYkRkcjItQWY4?oc=5",
+      "sourceName": "Cursorinfo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObllNTjI5OEoyd0NIMW9qQWx4WTdoRFM2Y2NRSW9NOTg5MW9RSnVMZll5M2hlNURVSEYyX3dYYTZ5UHdkQlM1QzNzYkE1R1U2cnBNNHJVZ1B5OWl3QVZTZjhFVGUtZ2xjQWU5WGEwQTZXZjdMSGN3MUkyRUhEVDFzUUh1SVl6VFBkeHoyTTZvWm9ZQjcxbkHSAZsBQVVfeXFMTUxmTEJsS2g0NW1nbE5zdGZXazlRZWh3UThmMC15Y0dqdmM3VWQyeDJIWjVTdC1PcjUxVHFMYUdwZGJveTBfbmxGZ0F6Q2l6TEptRjRIX0dNZk02UmNMSlV0UThFakpZekZhMU94WnVybnU0cDkxY2lyVE0wVUlWdkh3RkhVUWE2WDZRT3FOa3VwZ1JCVWZWdDF6Z0k?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-06T20:25:50Z",
-      "likes": 82
+      "publishedAt": "2026-12-07T13:43:11Z",
+      "likes": 11
     },
     {
-      "id": "p_psychology_news_585498865",
-      "title": "Как отношения с родителями в детстве могут сказываться на здоровье спустя годы - Главред",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Главред.",
+      "id": "p_psychology_news_767198122",
+      "title": "Психолог Светлана Ладейщикова: если кто-то не любит Новый год, оставьте его в покое - Вечерний Санк…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Вечерний Санкт-Петербург.",
       "emoji": "🧠",
-      "sourceName": "Главред",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUTZSU3J5X3pZZG5nc2xCWjNMenMxSzBSVjR3RWFrUVlzMmpiUE5saUZLRE1URm9IWkNzNFJVSlVuakhEUXJiNUxGQXRqYkR1ekdmcDBOSEJKaHZqVWhkdWU3MDZjTEx5S00xOGpGYjZlcFNBaGt4cXNQTG1lY0tmcWNRbXU2TGdDQW1LR0NSSmRWUm4wLXBxMTcyRGxfYS1SVDNvR0N0aDNLNDdiXzRiSGFia2lDTHdtcWtFc3JB0gHDAUFVX3lxTE9kOXFMWkpQak9hVExnMHJyd3VNLVpWWEJYMFF5UGdIU3ZVUDNWcFJnelo0UG56THpCb0l3dGFnUTktaGpVQ2ZEZDEtRXVpdmpSejhFVDlERG1FbFZmR0s1dXdRUC10dnpYX3ZEdF9nT09UXzlGaXFpRzNjUGJadFZBQi0zbzlmUklybXQxSkR5WHhKa1lveGIydldkTTIwOWpqLVNZb09GWllYa3V1dDRwdVNFbjdReDdFUzJjNGQ4dVdkWQ?oc=5",
+      "sourceName": "Вечерний Санкт-Петербург",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbzltWmFjdTRvd2o3ZGxmQnFUdEZYVXUyTlZFV0FvVjgxTWduUjlyTHZaZDU5QWVuVXBGZ1IwZHRKdXE3bUxnN05wZ2lzTGVNYnNJdTh1R1RtTzhEejhVWEpkSDBtUkJpVmZLUm5SY2dUZTRZamtlTWk5ZXdEQ0xaRmpUVTRBZFFxcTlaM2FZa05OZzFOd0tlX2o0UlplMGlfS21mdkpHakNsMzVvb1FBUlppVTJ3ZFdHb0lNRGpB?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-06T09:09:00Z",
-      "likes": 44
+      "publishedAt": "2026-12-07T12:38:43Z",
+      "likes": 60
     },
     {
-      "id": "p_psychology_news_3454118324",
-      "title": "Как распознать тревожную привязанность у детей: психологи назвали четыре признака",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: shkola.obozrevatel.",
+      "id": "p_psychology_news_1132082757",
+      "title": "Психологи рассказали, какие тренинги улучшают настрой сотрудников - Газета",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Газета.",
       "emoji": "🧠",
-      "sourceName": "shkola.obozrevatel",
-      "sourceUrl": "https://shkola.obozrevatel.com/section-news/news-yak-rozpiznaty-tryvozhnu-pryvyazanist-u-ditey-psykholohy-nazvaly-chotyry-oznaky-06-12-2026.html",
+      "sourceName": "Газета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YdFppNzhxV1ZaNy16RnFCTVVSV05mRDBtd0F1X0hfa0RsUXlrS01qcTI3dFZ1TmowY1hfR3NHRnJ2emlYTmRTczYxWldGU0ZwUkZOQ2pMQ2s1LTlxVDgtZHJfOGxRbHpCejI2UFJ0SDXSAXZBVV95cUxPaXpOYzBKblo4Vy1EOTJldEUzb3RicmxReC1mY2NMYnljS1RNRkMwZW50cVlWNWdIeHljZ3Vidjh0ZjRkU2VkUVlPZWE1bzFVX0xkS3dEM2ttVThTYnNWZzBROW1Yd1Z3RFg1NHFDa3hyMkxsalVn?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-06T00:39:00Z",
-      "likes": 56
+      "publishedAt": "2026-12-07T12:13:31Z",
+      "likes": 45
     },
     {
-      "id": "p_psychology_news_1211332518",
-      "title": "Психолог объяснила, почему умные люди часто принимают невыгодные решения",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: EADaily.",
+      "id": "p_psychology_news_2223408283",
+      "title": "«Не только чувство голода»: психологи нашли объяснение перееданию - Здоровье Mail",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Здоровье Mail.",
       "emoji": "🧠",
-      "sourceName": "EADaily",
-      "sourceUrl": "https://eadaily.com/ru/news/2026/12/04/psiholog-obyasnila-pochemu-umnye-lyudi-chasto-prinimayut-nevygodnye-resheniya",
+      "sourceName": "Здоровье Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQckZSakZSVW1IYkY2blBRSkFyTE9WbWpFRUN2TzlqVzdCUzlkLVduVjFxaHFuVW9VQVJBSUc1SjZycHdRRm9mdGM4Y2lfeG9oaG00UUxMT1RlU1hhQno3WmVYR2ViZS1LOElEVDhhSjlkQ2J5cUJNRUNUTDh0Ym16X2hHTV9MQ1VIdEZDQ1RkZUFfVnhOdEwyQ3BtTEhtX2c2QWZR?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-04T12:23:00Z",
-      "likes": 86
+      "publishedAt": "2026-12-07T12:00:05Z",
+      "likes": 76
     },
     {
-      "id": "p_psychology_news_927596226",
-      "title": "Как понять, что человек действительно влюблен - психолог назвала 7 признаков",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Главред.",
+      "id": "p_psychology_news_3525799619",
+      "title": "Мой пес со мной — тревоги долой? Почему собаки на самом деле не лечат никого от депрессии - Вокруг…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Вокруг света.",
       "emoji": "🧠",
-      "sourceName": "Главред",
-      "sourceUrl": "https://glavred.info/stosunky/yak-zrozumiti-shcho-lyudina-spravdi-zakohana-psihologinya-nazvala-7-oznak-10816577.html",
+      "sourceName": "Вокруг света",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZm5CaFY1YTRrUTZEYXVzU0VtMFpQUEtSeml0Sm9vVGR2ZS1jLUN2MnpyRGdmRzY0R3JkNTQ0Ylp5T1EySU9XYmFKNWFqc2lrUzlGZFJpdndtbUx3WFZDd0RjS1NROTk0ZjBrU2FtZmFWczA1Xy0zbzA3T1lsRzQyRy1NTVpFOHpuN0RTZHFvT2RBb0JmN2lqaEUwX3d2aUFsQTZ6M25RdXhfVXZFR3pFa1laUGNGdW1CTTl4eUVqdGtfclJWNFVuekVEbEM?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-11-29T05:59:00Z",
-      "likes": 39
+      "publishedAt": "2026-12-07T11:16:46Z",
+      "likes": 33
     }
   ]
 }

@@ -1,9 +1,31 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-07T01:51:50.521058Z",
+  "updatedAt": "2026-12-07T15:27:36.706681Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_music_news_840929064",
+      "title": "Slayyyter, Mujuice и потерянный альбом Morphine: что послушать на этой неделе - Собака.ru — Журнал…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Собака.ru — Журнал о людях в Петербурге.",
+      "emoji": "🎵",
+      "sourceName": "Собака.ru — Журнал о людях в Петербурге",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1STkRndjRiVnBYbjlkSUJoVGlhaWJwM1BsRU9ScnhZMHRsMWJyanlFTzJ0V3VxdVAxbHNjZlBZeW9sdE9uRmt5cVJmNzBqWWZvMEFhdXJPNER2QQ?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-07T15:14:00Z",
+      "likes": 21
+    },
+    {
+      "id": "p_music_news_377942655",
+      "title": "Певица, родившаяся в 2003 году, оказалась в центре внимания. - Vietnam.vn",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Vietnam.vn.",
+      "emoji": "🎵",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mdkp4aHppQTg2djhlN1dpU2hHY2R1NFBwMWFrMGUwNXM2Mmx5R295eTZrOFFsd3ZEengwWHFSQUQ5UnR2eVVHaEpFYWM5UUVmcUppTWdzeHFvNnItWmhqbHBJSHZuMHpXZ0FlM19peFY?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-07T14:34:20Z",
+      "likes": 26
+    },
     {
       "id": "p_music_news_2368339887",
       "title": "Дженни помогает группе Tame Impala достичь нового рубежа с альбомом Dracula. - Vietnam.vn",
@@ -16,6 +38,17 @@
       "likes": 37
     },
     {
+      "id": "p_music_news_30735779",
+      "title": "Стивен Пейдж о новом праздничном альбоме «Steven’s Greetings» и отношении к Рождеству - Torontovka",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Torontovka.",
+      "emoji": "🎵",
+      "sourceName": "Torontovka",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMmw5Yk5sWkVXcjJkWU9namVNb3VFMG9WZ3ZHVF92amJYMTBrMF9OaHIxR0cwc2J1YVRiQ3NzS0dNaXZTS2VOWE50RTkxd183MkNtclFPdnExQjRmaHJQSVM1a2kyQmthZ3BSbFdaMFJjY3NZTlhMdUJWdU90Wnl1R0h5cW9BRUdrZENDN3dkcTl3MUJCcFlEUTAycTdBWi1JYnRoVGpuZ1BjcVZwZkhZcDRlMXBJaHA0d2Rib0FPNkhlZ2s?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-06T23:04:32Z",
+      "likes": 44
+    },
+    {
       "id": "p_music_news_1141984729",
       "title": "Розэ из BLACKPINK выпустила лирик-видео на «two years» через 2 года после релиза - в честь второй годовщины альбома \"ro…",
       "summary": "Плейлисты, концерты и разговоры о звуке. Источник: YesAsia.ru.",
@@ -25,39 +58,6 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-06T18:20:29Z",
       "likes": 57
-    },
-    {
-      "id": "p_music_news_2074040541",
-      "title": "В столице назвали победителей международного конкурса композиторов хоровой музыки - prospect.com.ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: prospect.com.ru.",
-      "emoji": "🎵",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRXdYWjF1N1Q3RnpOTDdUcEhtY09OU2VXT0o1V0ZzWmlMTFFSMnZGU3NjNDQtRl9zb280YXpkaUlqbzEwZzFTWVFsLW1PSnY1MkE0NXBqcnh2Z2I1S0lzVk1CR204dFBMM0d2Y1g3VnhGemhLUUlSWjNza2hES05SOGlaOVhWWnYwaWpkNmVyTFVlY1ZKNDQzMWlSaHJHTENyUlNpNXNUUEJ3Wm5mZGZzYnRIc1UzVGtaUGR4dklEWGExUQ?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-06T14:41:10Z",
-      "likes": 45
-    },
-    {
-      "id": "p_music_news_1944530446",
-      "title": "Чем запомнился концерт EMIN’a в Баку: 20 лет на сцене и особая любовь родной публики, ИИ и день рож…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Trend - Новости Азербайджана. Турция, Иран, Центральна Азия.",
-      "emoji": "🎵",
-      "sourceName": "Trend - Новости Азербайджана. Турция, Иран, Центральна Азия",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHRldFcDlBMTNTU3ZDUVctVktBMENVZ3h2ZEd3MC1taGJ6SWpIeFZOWVNwNnNVMjd6RjhWWXk4THE2Mm83MGZfcWZjOENQd2F1V1N4NkhIRzQ?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-06T11:16:00Z",
-      "likes": 29
-    },
-    {
-      "id": "p_music_news_2895629294",
-      "title": "10 неудачных метал-альбомов с одной отличной песней - Роккульт",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Роккульт.",
-      "emoji": "🎵",
-      "sourceName": "Роккульт",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLVYxbkg3RWpILTVJNzhvZUdlZkhMeFNmVm4xbk14SUh5RlVDdjJDZmNzZlVHYnBVWXkzM1NWZHU4anJvN0N3b2xIaGZ5SWJOTE9VcjdzU3Q2QWRYT3NIYWJCdHhQQ2JzT2U0ZUhRVGhfWlNtZTREemhPSy1IODNIS0NKWmo?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-06T10:24:17Z",
-      "likes": 67
     }
   ]
 }

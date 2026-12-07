@@ -1,9 +1,42 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-07T01:51:50.521058Z",
-  "source": "google-rss",
+  "updatedAt": "2026-12-07T15:27:36.706681Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_fishing_news_3224738721",
+      "title": "Зимняя рыбалка в Беларуси: какие лимиты снастей и запреты действуют на водоемах - PinskMedia",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: PinskMedia.",
+      "emoji": "🎣",
+      "sourceName": "PinskMedia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wRnJmVk45QUtPT0hZMDMzbkJPelF0TVZ1OE1WSG55c0NORjNpSnRaZlJzS243dDYzbkI0R00wMFlVc2NUQjF6dm82a0dpSFNsclQwUTRuLXg3VDNjZkRJaGFnQjJCVVBGUkxUUXdBck9PN2RCNmc?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-07T12:36:34Z",
+      "likes": 46
+    },
+    {
+      "id": "p_fishing_news_2948345644",
+      "title": "Рыбакам грозит штраф до 680 грн даже за одну рыбу: какие размеры улова разрешены - Today.ua",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Today.ua.",
+      "emoji": "🎣",
+      "sourceName": "Today.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZkxmXzVjdHZyVTBrQVlCM3BnbFh5QWxmckgyMUhRdllZT3dDMWxmZzZ2ZEhja0JkOXdqZmJJVFk1LXJTYjBNSWNaWkhZQ2g3amN2T21MRkRmUzJkTGhITExXV2loYWtVVVVCcHhjdlFRLXd4X3ozWGR3VHM5UHhoR1BYLUlXTkxVMkFkdWdxa1JONzF1MENNclZ0dzQtLWt0blhSeTd3X09xMDh1LTZxbmEtZ2FWZw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-07T11:07:00Z",
+      "likes": 84
+    },
+    {
+      "id": "p_fishing_news_688780465",
+      "title": "Ярославским рыбакам-любителям напомнили о правилах и штрафах- Яррег - новости Ярославской области -…",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Ярославский регион.",
+      "emoji": "🎣",
+      "sourceName": "Ярославский регион",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZHdXeUdiWGpoandyWjJNd3VuQUh0dzllaFhPZ2RMZ0ZUUlBSb3l4OGpHNFNucWVncHljems4SnZNMnBKWjhwby1YcUxkMHByV2FIbFVvNEN3bWd6ekN0TDBoWFYyc2FlUWxUUDR5M0JPUlRVYXI1eGdiRjlickpXT2p2OU81bjlUYWRybDZiU1pHWDNKUkFB?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-06T23:00:05Z",
+      "likes": 70
+    },
     {
       "id": "p_fishing_news_4044026014",
       "title": "Штраф за рыбалку в Украине: какую рыбу запрещено забирать домой в 2026 году - OBOZ.UA",
@@ -16,48 +49,15 @@
       "likes": 16
     },
     {
-      "id": "p_fishing_news_4100934302",
-      "title": "Штраф за рыбалку: какой размер рыбы считается нарушением - Novyny.LIVE",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Novyny.LIVE.",
+      "id": "p_fishing_news_139244559",
+      "title": "Судак, окунь и налим: какая рыба клюет зимой в Новосибирской области и куда ехать за хорошим уловом",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: НГС.",
       "emoji": "🎣",
-      "sourceName": "Novyny.LIVE",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcGJ0ZnBBbDhWZFFmWHlDOTBDNVJfaTlxRThuMEsxZTZCZXBPaG9TQnVvU2s1cC1QdFlicEpHWkVKaVVLOU9OSzhQak1hcHEyRTN1Tk1kNU01M0lEN3FxaHl4Ym05bl9SamJyVXJxeC1BZnM2T2xYdWJPU1dOZXJjZE1lelVlaVdWX19lRDFua0JuQjJSVGNQTnhSQVZXUkJxWGdUMtIBqgFBVV95cUxPMklYbTJUZUFTdXRMR0hDWVNSNUdtTnRzSnI1eHpueGNPZnlJZ01DTl9ZS2JhWF9uZERNSGctTHpGdjJhUVBDRjNTUHhiSXhVMW5hUmdfUm9SdU5fbklNU1I5eWM4aEVUSDR6cWJBTHRnSHlHa3N3WFBpSURYcE5OemwzWFFtajdoV1hEeTdpUDdtUVpvMTBhczdWSEVta3gxT1dTMzdTdmdaUQ?oc=5",
+      "sourceName": "НГС",
+      "sourceUrl": "https://ngs.ru/text/winter/2026/12/05/76809475/",
       "tag": "Природа",
-      "publishedAt": "2026-12-06T11:11:30Z",
-      "likes": 6
-    },
-    {
-      "id": "p_fishing_news_3298025687",
-      "title": "Запрет на рыбалку в зимовальных ямах вводится в Кашире до апреля » Информационный портал г. Кашира…",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Первоисточник.",
-      "emoji": "🎣",
-      "sourceName": "Первоисточник",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOREIyN0JrQVk4MFBjZ2wyRDYxVGQ0NE5pN1FEdHJDemU0VlNLSkdhLUREc3BBQ0pLb1Qydi1Bd3RHWkJmX2ptNHl2TUI5TWRCZHI0X0FmVm4xRXJ0dVktQkJLQ1ZLZVBKTzd6QTE2V2dCQXZveFNjZkk2RS1mb0k2YUlubDZkMGZ5eUV2TFB3WTIzNUMxdC1ZYkhOamNrdTBCOU5qdGlVVHVLQQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-06T11:10:10Z",
-      "likes": 88
-    },
-    {
-      "id": "p_fishing_news_3977267519",
-      "title": "Тонкий лед и зимние запреты: Днепропетровский рыбоохранный патруль обратился к рыбакам с важным пре…",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: MIC.",
-      "emoji": "🎣",
-      "sourceName": "MIC",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTWJvRW5WWGt3ZlZTMVgzVE5VRzRNdV9FNzZaLS1XckJGY3ZxQmNLcHF5TlRTNzVXZjlDc19RcXBScnRybEhiMVJiZkI4SkVBWUZ4XzJfekVCaWNYZ0QtSHRvd0NvTWFKU2thTGZiTC1uTnNfV3VSMGE3RUxETEJtNlF1dEpyWVBBQVY5SndZczVBdmNoaXR5aVNOUlNIZVh2eV9VVDd5UkdmdjhMVEo1UjQ0Q0ZhLTBWUVdXdDVNSVFhdE9PcTg5Qi0tZUo2eUo4S0QxYlVWY3J5aVBqVTY3bi0wR21KSEFkbVhB?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-06T09:37:02Z",
-      "likes": 60
-    },
-    {
-      "id": "p_fishing_news_956535502",
-      "title": "В России добыли более 4,2 млн тонн рыбы и скорректировали правила рыболовства - НИА «Экология",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: НИА «Экология.",
-      "emoji": "🎣",
-      "sourceName": "НИА «Экология",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE41OEZPX3BDU1VaWkRQNDlpcEE4aXJkYlJEbXhHMHN5blBwNVhOeG9LTmFRX20wOUFyU3EycTRyRzRkT3JhZjFFMDFR?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-06T05:56:52Z",
-      "likes": 87
+      "publishedAt": "2026-12-05T01:16:00Z",
+      "likes": 53
     }
   ]
 }

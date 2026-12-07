@@ -1,63 +1,63 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-07T01:51:50.521058Z",
+  "updatedAt": "2026-12-07T15:27:36.706681Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cars_news_1628197701",
-      "title": "Доступный отечественный кроссовер получит механическую коробку передач - За рулем",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: За рулем.",
+      "id": "p_cars_news_2835356853",
+      "title": "Новинки к Новому году: BYD Ti 7 и SEALION 6 EV уже в дилерских центрах – Новости Узбекистана - Газе…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Газета.uz.",
       "emoji": "🚗",
-      "sourceName": "За рулем",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4WWNHZjc4R2tBODhHa1ZFT3Z6WU1Sam1pbnpySVZmWVVmUGRiWGRpQldyVWFid3dyOTlIVVBXZkVmRDdKWG05M1pHVmUwUEg3ZFpLQnhodW9Kck51enZjUnUzcHd6WnRVVlMxNWlJSEhvdTFDbGlwOVNNX0RVZ1HSAYQBQVVfeXFMT19pMi1wSXkyWkhRY0FlVjFnUGt0b2tCblE5ZGh4aUstT0RBNFJtTHZjOERQSnoyY0UxVUZ5QXF2a0VZZUNUQmdYaDJ3VXNuMGJGTE53Nk1adGI3NVJtM2wyQjItYlhvWXBza1VCd3lyVFlReW44VWQzLThGTXd0NGNSWXBp?oc=5",
+      "sourceName": "Газета.uz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51U3dVU1FMaUU1UDQ5bHdSMGNFSTRjTExsa25ZZ2dKRnVucXhBVkxMUVV5MEpWNWM3TVVXSERtTEk4X2pQcXpnLUhlTnhyck1ieXc?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-07T01:00:00Z",
-      "likes": 44
+      "publishedAt": "2026-12-07T14:00:12Z",
+      "likes": 50
     },
     {
-      "id": "p_cars_news_439041925",
-      "title": "Lada Azimut получила баллы локализации. Их мало, поэтому покупатели доплачивают УТИЛЬ - prospect.co…",
+      "id": "p_cars_news_1594137428",
+      "title": "В память о Renault Duster. Рассказываем, как едет новая Lada Azimut и в чем ее главный минус - ufa1…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: ufa1.ru.",
+      "emoji": "🚗",
+      "sourceName": "ufa1.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMRmVOWFFvbktoeVRiUjFobVFaSXNlcW91aWUtby0wcjV6T2xZd0k5cnFsTEVtSmIwVmFnbkRiOVFZemFEQmxidUpuNlNqWnJEUXdOR1h1Sm1HZw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-07T13:35:51Z",
+      "likes": 80
+    },
+    {
+      "id": "p_cars_news_799830194",
+      "title": "Lada Azimut метит в семейные любимцы, но Belgee X50+ приготовил ему очень неприятное сравнение - pr…",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: prospect.com.ru.",
       "emoji": "🚗",
       "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQWpOd2lRZWVvdHZ5WmYyMzc4SzVYSTBPUDVZMW1DNVEtQ3c3M1U3cVQxSlFHZGpWbWtidFJmMXBnZG9UcGZRcS1ULWpiM0ZSdGUwSjRYOXhGVkhORHVKbm1wVUwxWFBVMUZoeHZKV2ZrbXJlWEN5elRRM3l6YlJjZXU4R29RSHdpOGJ5S0dCYmFwTWlEX3pScmxNUFpweExhVFYwcWUzVnpEUmxJUnNhNjljLTlqa0VqbGV0dFZFSENibE0zTzk0?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLVVmVW1YdEZ0R29vd29iMjBlSV9TUUtqVlJVRHYwSUMyejRWMS1Rc1lfVEN5cnFYV21yczFySVhHYlpxRXhrMjdWWnp6NWVYZkJVVGFBb0pHR3Z5VlRzMm9lZ25ud0RyVG1TLVpNRUZ2TXR0djl6akZiUGJCU3AzeXcyN0djSXN3ZDZ5ekdlWVlHVElsVHJpM2pJLUlBbWhjeUlnb0NudU1pSlNHcWJIbTZuc2FPSVF4elJobG00ZTNpOU5WTlNlc3NWRFl1OWZ5bGpV?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-07T00:53:52Z",
-      "likes": 15
+      "publishedAt": "2026-12-07T12:51:44Z",
+      "likes": 61
     },
     {
-      "id": "p_cars_news_206356292",
-      "title": "Смотрите, какая машина: Kia Rio IV 2018 года за 1 199 000 рублей на Авто.ру! - Авто.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "id": "p_cars_news_2648827103",
+      "title": "В России могут наладить производство дешевых китайских автомобилей. О чем речь - Автоновости дня",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
       "emoji": "🚗",
-      "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RM09jMl9WNnJjMjM0RGRpTldhQm9NU2lNZE1RQXFnRXpmemVvUUhJRV9tWVBnOG1BTDAzc3RlSEhxRnQ1b2c0ZUR3UFVpblNoX0RjWTdwbHQyT1gwZE5PSmY1MlN1ZUMybW5n?oc=5",
+      "sourceName": "Автоновости дня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TZkdLSFJhS0lRaV9UYWVVMkw0aU4tQVR4S2pZVE1fcV9FN2ZvOVR5MW5IUVhRVGJubU5CSmlrTnlxd3IyTlRHYVJiMnBpdGRyQjR4UnhvZ07SAVhBVV95cUxOU2ZHS0hSYUtJUWlfVGFlVTJMNGlOLUFUeEtqWVRNX3FfRTdmbzlUeTFuSFFYUVRibm1OQkppa055cXdyMk5UR2FSYjJwaXRkckI0eFJ4b2dO?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-06T20:56:01Z",
-      "likes": 69
+      "publishedAt": "2026-12-07T12:37:04Z",
+      "likes": 32
     },
     {
-      "id": "p_cars_news_3127017879",
-      "title": "Haval F7x I Рестайлинг, 2022 - Авто.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "id": "p_cars_news_365772038",
+      "title": "Кроссоверы с бывших заводов Volkswagen и Hyundai: заработала онлайн-витрина Votour - Автоновости дня",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
       "emoji": "🚗",
-      "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wTklFYk0zZC1hY2tSVTlqMEhaRnJhYWRkWUhGZ0hLdDVtcWlTLUNOV3RZek9rU0p2R2JaYmpQbE5pYkxPU1ZkaUtlYXBMN1hVQ1FxMVNXVG1vWFZyM0VJWVo1LTI0aXlKS2s5RG5n?oc=5",
+      "sourceName": "Автоновости дня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4zbDUzZTRXajBWRWxPSnpraUhIX3NBTElHbVN5Tl9TbFBQWnhWMVpuRDJ2WjdpdldCUmgzd0hpYjBfeXlsa0c3S0h4SmFJc3E3S0xaWkg2cUMwU2FnZHfSAV5BVV95cUxOM2w1M2U0V2owVkVsT0p6a2lISF9zQUxJR21TeU5fU2xQUFp4VjFabkQydlo3aXZXQlJoM3dIaWIwX3l5bGtHN0tIeEphSXNxN0tMWlpINnFDMFNhZ2R3?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-06T19:02:43Z",
-      "likes": 67
-    },
-    {
-      "id": "p_cars_news_3683860286",
-      "title": "Toyota Camry VI (XV40) Рестайлинг, 2010 - Авто.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
-      "emoji": "🚗",
-      "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JYUY4RjhIUm4zbE5fRlMxTHFxTTdRQ2xENWJFUFFkTC1BX1pFX2lDUF9XWWRfMkYyMHRaU0taeTJfb3BFOVR5eDE0djdKVUtYejZzSGNpMXRqazdMLXpBd096UUhJUWZKc05oTjh3clJXUQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-06T18:40:10Z",
-      "likes": 78
+      "publishedAt": "2026-12-07T11:16:01Z",
+      "likes": 52
     }
   ]
 }

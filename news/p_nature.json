@@ -1,6 +1,6 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-07T01:51:50.521058Z",
+  "updatedAt": "2026-12-07T15:27:36.706681Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -12,8 +12,30 @@
       "sourceName": "KamchatkaMedia",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmSmVrTFFWR0tVZkFLdjlpR3g2RjVqTERCNVZRUHJtUVFnN2QtVTlUY2RCY1FGVmJaX3BMaElNT3RhZkt3REF1M0RTMXZuS2V6?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-07T01:03:00Z",
+      "publishedAt": "2026-12-07T13:03:55Z",
       "likes": 80
+    },
+    {
+      "id": "p_nature_news_3115508004",
+      "title": "Окский заповедник показал свежие кадры диких животных под Рязанью · EIA - eia.media",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: eia.media.",
+      "emoji": "🌲",
+      "sourceName": "eia.media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdUEzbU9ReF9rM0tnbXdCUXFGNWhZUnRmbWNSeElxaTlLODZiTVRHamdaZEtYNmdoOEljT1hEazdFTXhSSzdaZzRGNUduZm1SMEVzbnJ6WlZ2aTY2bDluM2RPYlBzYWFpZExoc1ROd0pSYXB2OUlLRkpzR0lwQ1VSMEw1cnRYaEJuSmJQYzdGUEg5THdMU2J2VTI1NC1jWWlKT3drTkUxVQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-07T08:29:34Z",
+      "likes": 82
+    },
+    {
+      "id": "p_nature_news_1661807323",
+      "title": "Красноярский фотограф шёл 14 лет к созданию уникального снимка снежного барса - НИА «Экология",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: НИА «Экология.",
+      "emoji": "🌲",
+      "sourceName": "НИА «Экология",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9oNGQxWEt0bzk3Ukp0aThlaWd0SEo1NEhTcWNyTWRXTnJMaDFIcEJJcXgzMzhLYTFaRWg4TEtTT21BMGpBN1ZzTWV3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-07T06:01:55Z",
+      "likes": 82
     },
     {
       "id": "p_nature_news_486444284",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-06T22:30:26Z",
       "likes": 6
-    },
-    {
-      "id": "p_nature_news_2719832338",
-      "title": "Селфи с дикими животными: почему туристам это запрещают - TravelPress.kz",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: TravelPress.kz.",
-      "emoji": "🌲",
-      "sourceName": "TravelPress.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd3l2Skd3VXRISzVRcDJBOExVaFBSRmw2RXVPMHotQ2RESl9sRTRweVJiV1Z5a2QxV1c5cDlWcW5rZTc5bWllYUxzaVRKZUJBVEE2ejB1RGFwRW5MYXl0ZXdMLXVScktlVkJEei0yVW96UjA3OEtuR0k3Mk5RWThJcHNwbUFLS2N2OUVMT0FZaXNkdnZaX2dSVldiYVNnVEpCUTZ2WWRR0gGrAUFVX3lxTE81VkxlVzZ3NmxxTEwwR3MzWE9IeU8tc0FVVWJadjFrS3VHV3FqVHlRQS04NURGWlFtSFA1cGFXazJkcW10eEk5UE50UUhndXNjWU5YczQtbE1Da0FJUVlHWmFPNVRlakh6dzRMaXRINWxpMUFhVXdiWE5tTl9mTDlBdTNTdi04QkNMZ2txeFdFOGhCbkJWMjJldU9CU19nWE5EV19oRUp3VmhKaw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-06T16:52:00Z",
-      "likes": 9
-    },
-    {
-      "id": "p_nature_news_2361184618",
-      "title": "🐐 Фотоловушка сняла горных козлов с детенышами в Чарынском парке В Чарынском национальном парке фот…",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Instagram.",
-      "emoji": "🌲",
-      "sourceName": "Instagram",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BcENOZ3Rjdl9XdjZnREZXWDh3S3Vfd3hKWXdGLWJpZ0xmWUpzMmJqTDBNQy1jT0N2ZEZScmV2VlJSVnpMaWpYM1RxM0RFd3dRQjVVYjR3?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-06T05:57:30Z",
-      "likes": 56
     }
   ]
 }

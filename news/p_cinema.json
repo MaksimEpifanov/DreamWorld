@@ -1,63 +1,63 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-07T01:51:50.521058Z",
+  "updatedAt": "2026-12-07T15:27:36.706681Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cinema_news_2989918292",
-      "title": "Случайное такси (2026): кадр 7 из 11 - Кино-Театр.Ру",
+      "id": "p_cinema_news_4095056705",
+      "title": "Сериал «Гарри Поттер» покажет невиданные ранее комнаты Хогвартса и расширит историю Дамблдора - VGT…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: VGTimes.",
+      "emoji": "🎬",
+      "sourceName": "VGTimes",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPd3NhQUhvb1lxLU9mMEVwdk9Lc3QyY29pYXhKTDBBQVpsdXpUeWdZcUlOUWZjcm9aTWxXVFh3MWxBZ0JTUEtWZGVVTjFuMGxINTkwN25JN2NlZXl5M0ZuYUdKS21tOXVRQkxBWU5YLVBCRWU5ekRuRjRsYTZiRzZDWGZ2VkIxSktzYUIwZmRTWllVendwaGRUSmNTNE5TMG9kOGw2RlRjd3hHVGxLRm1kTW1seEJOdzc2cWhpVFRvMlQyT2RTaHJEd0FKS2hwNEVPY0xQQWZxMW9kZEdVT3lV?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-07T14:11:21Z",
+      "likes": 47
+    },
+    {
+      "id": "p_cinema_news_1210642819",
+      "title": "«Папины дочки. Свадьбы не будет!» - Кино-Театр.Ру",
       "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
       "emoji": "🎬",
       "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4NlZqbURmUDBwZjhoYUxhakdWYWdGbEE4aGk0QV9xWjdsQnBja0NRTjZidGN3VFlRNk0zdGMzTk1jWDFTVkF6ZGpubl8zako4cG5haHhtM3FHSG5KN0ZLRlZqRlUtZ3Z3WGtJX0xn?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zVklUQkJFSmMxWGsyTkthcUtBNWctdGl0SnlPd0YtcDFJYjZ6OFBuS25ZU0tlS21JZ2pWV29lV3QxRlFZVHlPRjN4V3BWN0U?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-06T21:40:43Z",
-      "likes": 88
+      "publishedAt": "2026-12-07T14:10:44Z",
+      "likes": 26
     },
     {
-      "id": "p_cinema_news_3788315200",
-      "title": "«Увидеть все» и «Одиссея»: кинокритики Associated Press назвали лучшие фильмы 2026 года - Правила ж…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Правила жизни.",
+      "id": "p_cinema_news_2911156",
+      "title": "Романтика, супергерои и рождественское настроение: 10 фильмов, возглавивших украинский рейтинг Netf…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: 24 Канал.",
       "emoji": "🎬",
-      "sourceName": "Правила жизни",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWUpvX1o0QTBtTDhpZENOSFo4c2RYMXlDUE9CUXpJbmFYLXdxcW9wckdGVU1PcWwtdXM5d1FpOWFUZXE5eDRfa0FMYTJsemdZUThXXzYyaGdUeXB4eU5IOFNrNXdXaE9IMDB2RkYybFpKekNjS1owdU5MUnBxMXZwMFZqSjlpQ1dXWGdGRmdQSFhyZzN6Y2JwVVdxa0dsWk8xLW5zT0lGa3FLOHlUSVdOcElESmRHczZVRkMtenFLaWM0VkMxZERKT19hZTdycnkxVUphNmxiYlFjNE9kSlgzR1l3?oc=5",
+      "sourceName": "24 Канал",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXJhNEFaNG9UQzRRbFFzTlMwMWN0V0lqNDkyemVIRXZnRGFxM2xwdm9PWkpveXRDV3lMZHhxcTVCd3hVZ2p4U2p0c2Q2TWIxeEwyOGpIaUNtOWlYWWFPNW1UQzFJSTUxOWdrcVVHSHBlMXRjWnVkQjB6U0FHdWRDaF96U0FUNXdFRWtrMU41Z2t4RVJKLW9PQVNDeFZzQdIBowFBVV95cUxQbldlV0dsOGhLMXB1Y2UwOTJydkRBdlNpOWdnbHlPejZTY3UzUTZkSzNEeFpDY1BfSE1heV9aQTVQN0tLcFk4NGNsaGN5Y3U2R1F5ejdqVzNxOXBZSU15amtuTDZxWmdpSVpNeW11bVA1Z1pTbGdvNU9VdUxwMkJyNExWZWJEVVhYdU1sTUZPaExQdGY4QlhBZDRCaWJJcE9KazVN?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-06T19:22:00Z",
-      "likes": 11
+      "publishedAt": "2026-12-07T14:00:00Z",
+      "likes": 3
     },
     {
-      "id": "p_cinema_news_627715459",
-      "title": "Сериал \"Сталин\" вызвал истерику в Германии - prospect.com.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: prospect.com.ru.",
-      "emoji": "🎬",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdmMxeFF5UDF5Mld5dGh6T2hNRU4xSXc1ZnNlSDVGbjJpRS1seVQ4MEhoU2o5Y2xFUE9jTjVLUjJfdHNBQnhTY2RhVWMtSlhCM3dVdUVhVGVQZTF0LUhRekg1YXVWcFh3anRGd19rVHhlMzA2NVZaQ0lZSkZYbDRoaVZDQ1Z3NzIySWc?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-06T18:12:37Z",
-      "likes": 35
-    },
-    {
-      "id": "p_cinema_news_3854915287",
-      "title": "Пока неясно - Кино-Театр.Ру",
+      "id": "p_cinema_news_3888412881",
+      "title": "«Прайм-тайм» с Робертом Паттинсоном выйдет в росссийский прокат 21 января - Кино-Театр.Ру",
       "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
       "emoji": "🎬",
       "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KSnp1aENTRW5yRXBBNURYMndZVzZlOFRlZkNRUXllaGwzbnphdExFMEV0N0FfMl9WRVNCWEdiSVRQQkdPdUpKckJwa3huUWc2WHVTaGpYaw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UUzEzMFN2NkREMG04aFNSc0x6QldCdk9xbWx2SklmUl8tcWdsSk1HbzRwSDV5aTZNbndPQmUzOEVvc3dyRHN1V3NaQkljZlFHMEtEN3pOX3NBTVZPZTZKdjZRMA?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-06T17:05:10Z",
-      "likes": 84
+      "publishedAt": "2026-12-07T13:11:46Z",
+      "likes": 63
     },
     {
-      "id": "p_cinema_news_1494713138",
-      "title": "Подарок от бывшего (2026): кадры - Кино-Театр.Ру",
+      "id": "p_cinema_news_3993374306",
+      "title": "Сарик и беспощадные 90-е, совершенно не красивые - Кино-Театр.Ру",
       "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
       "emoji": "🎬",
       "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JR1RETzdCOUh3QlJwRHFCR042UjNRTGZMMDlNSmo3QUIxalF0VUpkaTY1RlFTeWYwSFIzUk1SNUo1VS01STBPczVxelo4U2J3aGVFRmFPT0gxU2JrOFkyWXE5aw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzbU44enNyVUpLUEZsSzdPT0hmaXVybE53czZjOUlKQ1JST2xXMG5NbERFYml6RkVHRmdxTXU3T2g3RHRieHVBXzgzelNsZjR0YnFyMC1WTQ?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-06T17:02:38Z",
-      "likes": 22
+      "publishedAt": "2026-12-07T12:58:51Z",
+      "likes": 31
     }
   ]
 }

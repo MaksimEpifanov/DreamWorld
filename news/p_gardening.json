@@ -1,63 +1,63 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-07T01:51:50.521058Z",
+  "updatedAt": "2026-12-07T15:27:36.706681Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gardening_news_4112152471",
-      "title": "Не картофель и не батат: забытый корнеплод, который дает щедрый урожай и почти не требует ухода - П…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Про Город Ярославль.",
+      "id": "p_gardening_news_2072142561",
+      "title": "Древесная зола на огороде: под какие растения ее нельзя сыпать, чтобы не испортить урожай - Politeka",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Politeka.",
       "emoji": "🌱",
-      "sourceName": "Про Город Ярославль",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1qZjMyamtfajRoTWFHNG02SlNnQlpDZ1pfdWxlZ0owZkFHNXlfQzBnUC1wZFV0ZU9BMXVrYnpydzJQTmJkNmxLQQ?oc=5",
+      "sourceName": "Politeka",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN2xOaDZMSkltWTh1Ym9WcktiOHo5alZ5TmJVOWZUYjA3TzZnNXZqbHZVanJ6SlNoZmZDMnFxdHBSMF9fcU9GRE8xQXFta29VckZQRzh6Ry1BQ1NFTU94MnFVajJGNEI2ZFFBRl9FalNDR09KclUxQVdaVDMxclhVS3pUNHJRc2N1S3J0VllscUpvZGJoeDh1cGh5dDVSTXp4VmowSEpYa3huNE5NdEZmckp6VGRVREpDdG9fVTRqbUZqbk92UF9qMNIByAFBVV95cUxNN2xOaDZMSkltWTh1Ym9WcktiOHo5alZ5TmJVOWZUYjA3TzZnNXZqbHZVanJ6SlNoZmZDMnFxdHBSMF9fcU9GRE8xQXFta29VckZQRzh6Ry1BQ1NFTU94MnFVajJGNEI2ZFFBRl9FalNDR09KclUxQVdaVDMxclhVS3pUNHJRc2N1S3J0VllscUpvZGJoeDh1cGh5dDVSTXp4VmowSEpYa3huNE5NdEZmckp6VGRVREpDdG9fVTRqbUZqbk92UF9qMA?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-06T22:30:00Z",
+      "publishedAt": "2026-12-07T11:10:00Z",
+      "likes": 15
+    },
+    {
+      "id": "p_gardening_news_3557884298",
+      "title": "Чем полезны и опасны сугробы: что происходит на даче зимой - NEWS.ru",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: NEWS.ru.",
+      "emoji": "🌱",
+      "sourceName": "NEWS.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLXVxdDBvTDRVNlZTYkZDMnVDM3JpT1NsQnI3QWUyRk1vcFlPZ1VtWVRPSUhfQXFkMkM5aVhQZU9uMmxlSU9yX2d3ZGs4QTF1bTBGTzdPTTFwVEd1NkVNS0V4VU5LZmx2RE9feXpCYWtJa3BjRTVzTml3YkxwaFYwcTBZalpWeUdXRHlrQndpZjNxc3NqOXBiY3NLb3d1YmpnRGfSAaIBQVVfeXFMTS11cXQwb0w0VTZWU2JGQzJ1QzNyaU9TbEJyN0FlMkZNb3BZT2dVbVlUT0lIX0FxZDJDOWlYUGVPbjJsZUlPcl9nd2RrOEExdW0wRk83T00xcFRHdTZFTUtFeFVOS2ZsdkRPX3l6QmFrSWtwY0U1c05pd2JMcGhWMHEwWWpaVnlHV0R5a0J3aWYzcXNzajlwYmNzS293dWJqZ0Rn?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-07T10:53:48Z",
+      "likes": 4
+    },
+    {
+      "id": "p_gardening_news_2381525861",
+      "title": "Что сделать с яблоней в декабре: 4 главные задачи - УНИАН",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: УНИАН.",
+      "emoji": "🌱",
+      "sourceName": "УНИАН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWFhJUEU0U2tJUkpmbEpFd1VreXMxQmhDWlBtcGthSmJ2bW1NT0Roem10S1N0dXdYbXFYczRtZUFTemROeEpYSS1LbDZjX0pKVVJ4WHBNbzFVSlg5WlJIdGpyZ0huZGwwdzgyMHQzSVNDMjlFSmQ1UjY2UHd4T0Y1YmtTOVhWaVE3bnVjcTUxRGxDSjZmeWtDLWQxeWxseGtzNjFYQjFsNGhTLWc1VDZFQ3FDaUx5NFROSVZn0gHAAUFVX3lxTE1neDBGY3JiLXB0eDFpZmRZeGYzclVVZkJTOUJhbUdNeVZMRWNwMGtIYkp5bW9QOFg2aVItUVhrZTdSLTFvOHhPd2ZiY0VleVZGZC14M3lqNW5aRm5haXdvMGdGV2trcWl0YXk5ZlY5eDl4VjIwcU1CTmc2TGZ3a3p0QW1rUTRQc2I3dHpXdjFpakJqeHV6dUVJRVNQMHNpYm9pWW0zbDlZTEJ4MjZxZVcwQVd5d09mMUhXUHI4dkFXMw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-07T09:26:00Z",
+      "likes": 53
+    },
+    {
+      "id": "p_gardening_news_2248494132",
+      "title": "После сбора урожая рассыпаю по грядкам всего 3–4 г на квадратный метр: к весне почва становится рых…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Подоляка.",
+      "emoji": "🌱",
+      "sourceName": "Подоляка",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMWJsM2ZhT25RdkVBVjBDUTJKc1FBbXBOZzAwZWlkX3FBVXZrVFdDbDZsaFRGV1ZnQ2YyQjAyVjdLU1h1RGVWMElqeS1XRnpXV2gxRy1SQUozS3NZRmNCcndGZkxTSkNYNGJHdG5MbjFad1dENVVzY2NHS3BBQ3FYbDlnc0Z4U3hKMmlQYlBGejZQUWEwTnNxMElwdlZ1b0NlQm9Ub2pyUm1fQUdHNTFVb2FQSkxjY0pwdjFQSjF0ZGxjWTJmYTQ4LVN3b0EzajhNQmlfRUVvT2M2ZWM?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-07T07:43:26Z",
       "likes": 19
     },
     {
-      "id": "p_gardening_news_2369266444",
-      "title": "Желтая малина: 5 причин, почему ее нужно посадить вместо красной - Своё Фермерство",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Своё Фермерство.",
+      "id": "p_gardening_news_695521316",
+      "title": "Мороз страшен не сам по себе: затяжная оттепель лишает растения естественной защиты от холода - New…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: NewsInfo.Ru.",
       "emoji": "🌱",
-      "sourceName": "Своё Фермерство",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeW9DM0I2eFZCeUhGRm8zQUJDWkdTWnJndDBFcXh1Q0J3SEhobzg5ajhyWnFqUUhRcHpETU9UOTNzejU3ZE5MR2o4Y1ROdF9hMjNFQUhlT2FiaUw4XzhPQlgxcXduYXhpNUxJUEFVS0xNUUlFSFoydl91bnFVNE1KZnBvM2N3M1ptVnJWbDFVYllsNGVTaW1JUHhHYlNicy1CME0wWi1RN2gwWkpNZlhLV1o0bw?oc=5",
+      "sourceName": "NewsInfo.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hRDJlQ1dsdEhtUDFtMW96TmJQNVZsNU5OM01zb1ZHdVZSZ2VpbzY0T21pTHdRdWQ4R1RkbDhLdHByRUZDdkx2eDNSZzBpMTdoRE1uRXJ1WXdVV1VZZzFmRURIdjhETEw0TVNBYUh6YUzSAXZBVV95cUxPU2dDTU9pS1hrS1RhUHVuS2dIYUpNUGNYUHFINjJvQmRyZHN1a3Q1Sms5OUhua3ZzanVVSFhPckZzZWIxazh4WVh0X2pzQm5FaVdsT1NNTnNIWVZtMFZ6d0QtWUtyVWF1VW9nVm41c2hlT0tDUDVR?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-06T21:33:18Z",
-      "likes": 28
-    },
-    {
-      "id": "p_gardening_news_2493330302",
-      "title": "Вместо химии — иммунитет: как растительные экстракты защищают урожай - СБ. Беларусь сегодня",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: СБ. Беларусь сегодня.",
-      "emoji": "🌱",
-      "sourceName": "СБ. Беларусь сегодня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UV0F2NWVpU1dQWXc1T0s2YzdCSzlxS3NYTG9hSlVLY0RyRzkwdWkzdmJuVm45NGlKTS1LVHNCZnoxOUdpLXRZRFAyblhaNlpTV3BhampCNkRTcXFESkM5RzkyTHNZUdIBZkFVX3lxTE1UV0F2NWVpU1dQWXc1T0s2YzdCSzlxS3NYTG9hSlVLY0RyRzkwdWkzdmJuVm45NGlKTS1LVHNCZnoxOUdpLXRZRFAyblhaNlpTV3BhampCNkRTcXFESkM5RzkyTHNZUQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-06T20:06:00Z",
-      "likes": 74
-    },
-    {
-      "id": "p_gardening_news_3851260182",
-      "title": "Лунный календарь для садоводов и огородников с 7 декабря по 10 декабря 2026 года - СБ. Беларусь сег…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: СБ. Беларусь сегодня.",
-      "emoji": "🌱",
-      "sourceName": "СБ. Беларусь сегодня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaW53Zmc1MlVQd01hbjRJNEV5c0JkWXgxalNRQW1OaURtVVU3VFpwam1UOVBCVGhJVm9XVFpmSW1vV295dTl0ejZJS3Eza0M3NVNnV21CT3dHREJHcDhRaVBDa3ZfTWdmTlNVTnFwLWVrOHpKcE41UGpzUDlIMDVHcm1HcmlIYkJia3BVUmVOWVJ3TE5kU0hGRmJ3b25SNEZaOUdMOHBhb1ZxWjZ3Z3ZWSGVLNEdjQ3B2d1RhcdIBvAFBVV95cUxQaW53Zmc1MlVQd01hbjRJNEV5c0JkWXgxalNRQW1OaURtVVU3VFpwam1UOVBCVGhJVm9XVFpmSW1vV295dTl0ejZJS3Eza0M3NVNnV21CT3dHREJHcDhRaVBDa3ZfTWdmTlNVTnFwLWVrOHpKcE41UGpzUDlIMDVHcm1HcmlIYkJia3BVUmVOWVJ3TE5kU0hGRmJ3b25SNEZaOUdMOHBhb1ZxWjZ3Z3ZWSGVLNEdjQ3B2d1RhcQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-06T20:06:00Z",
-      "likes": 89
-    },
-    {
-      "id": "p_gardening_news_3406515610",
-      "title": "Берем пустой тюбик от зубной пасты – и спасаем урожай от вредителей: главный помощник всех дачников…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: IrkutskMedia.",
-      "emoji": "🌱",
-      "sourceName": "IrkutskMedia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBHcEhCZ2kwdzZUVC1ITWpLcWx5aGZPZThWY3ZQTHE4eFNTdzJGQVY2NFI4VXNqY2hSRDZYb19oaE8wVTRraHBXR1hNMEVNdw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-06T19:17:00Z",
-      "likes": 52
+      "publishedAt": "2026-12-07T05:25:24Z",
+      "likes": 83
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-07T01:51:50.521058Z",
+  "updatedAt": "2026-12-07T15:27:36.706681Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_volunteering_news_2818393536",
-      "title": "Уважаемые добровольцы и волонтеры! От всей души поздравляем вас с Днем добровольца (волонтера)! - Н…",
-      "summary": "Помощь людям, приютам и природе. Источник: Наш Бийск.",
+      "id": "p_volunteering_news_83733223",
+      "title": "Волонтерская помощь по всей России / Общество - Независимая газета",
+      "summary": "Помощь людям, приютам и природе. Источник: Независимая газета.",
       "emoji": "🤝",
-      "sourceName": "Наш Бийск",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYUlWS3JhMkZYTGVOY0V4Y3cxUnE1dEJ2NG1sQUlFWjI5WFZZUXpieUxZX0Z6eXk1akNqdUV5STMtSmdoYWdVX3JSUzdxZnVyYUlKd3VoU010TXdnd01URUl0UEhFV2dxaVJSMUxzaUJNTGlfbEU1OHlIdkVWbWJOWkRIc2pWb3lYMW9RU3REMTQ3LWhVbEI4NzdTM25aVjV5cHJNNkh0eWdNNUgxMlJocDZ4SjJmSnNjMTk5Y0JQYVRpdms?oc=5",
+      "sourceName": "Независимая газета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BX2dSeXFSbzhMbGpaZ01HQmpmWWEwU3lZblZRUlFWVWlpUWZiTzFGeHREOW1vTHBPbEhISEJETldUN1FzdndjRGx6Q1RfWlR1UFlmcmEzQ1hSOTJ1UjkydE9YaEY4ejcw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-06T11:10:32Z",
-      "likes": 49
+      "publishedAt": "2026-12-07T15:08:12Z",
+      "likes": 81
     },
     {
-      "id": "p_volunteering_news_4166664857",
-      "title": "Брянские добровольцы посвятили помощи людям почти полмиллиона часов - Брянская Губерния",
-      "summary": "Помощь людям, приютам и природе. Источник: Брянская Губерния.",
+      "id": "p_volunteering_news_2011812765",
+      "title": "Стало известно, как волонтёры «Росатома» помогают приютам в регионах - Адыгея Сегодня",
+      "summary": "Помощь людям, приютам и природе. Источник: Адыгея Сегодня.",
       "emoji": "🤝",
-      "sourceName": "Брянская Губерния",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HZmZ3d21NQXhvczR0Rm9zMEJnM2lMNDkzelBWdlNKcURUclZkblJKM1o0VWtjSVhRa1BGbWZBYnQ3b042ODEwYmU0UWxQNUk?oc=5",
+      "sourceName": "Адыгея Сегодня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IbjRzRmo4RWNLaVFBY2dLc3ZOc2pQM2o0Qi1Ld1E2TEpXQmsxUkVJaDhoVzFkVnh6a3ZVWW0tTDNVc2xSR0V1emhsOW5KUVU?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-06T10:53:20Z",
-      "likes": 67
+      "publishedAt": "2026-12-07T14:08:34Z",
+      "likes": 65
     },
     {
-      "id": "p_volunteering_news_3035755966",
-      "title": "От помощи приютам до поддержки военнослужащих: как школьники Москвы занимаются волонтерством - mos.…",
-      "summary": "Помощь людям, приютам и природе. Источник: mos.ru.",
+      "id": "p_volunteering_news_2204159155",
+      "title": "В Казани впервые прошло вручение премии «Добрый Татарстан» - IslamNews",
+      "summary": "Помощь людям, приютам и природе. Источник: IslamNews.",
       "emoji": "🤝",
-      "sourceName": "mos.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uSzJRVk9VclgzME53eUZYc01rdmVISW1MMTFFdEx4Sks3RXFiTDQ0cFEyNDNpeFpVMzN0dVBrTjdodGV6aEVnNGdBeEtsNTdD?oc=5",
+      "sourceName": "IslamNews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOT3Y0UWJ6UExJNXZXc0g4bjJoS1Rjc00wU1FISHVMX0tfaTNfSS1US1poZTJXUWQzak5iN1ZTelVTbU1Wd2Q1eFZXWnZWRlZCUkJZSEZ1TXd6VW9JeUdYdGp0SlV3TGx6ZlQwV1lVU2RGWFVScXMwaUpVdHJRbGk2UHhhaFkzUFRMWTVqc18xZGprbG8?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-06T09:01:02Z",
+      "publishedAt": "2026-12-07T10:26:40Z",
+      "likes": 39
+    },
+    {
+      "id": "p_volunteering_news_1628933315",
+      "title": "Активисты «Единой России» и волонтёры утеплили приют «Дорога к дому» перед зимой - ТК Город",
+      "summary": "Помощь людям, приютам и природе. Источник: ТК Город.",
+      "emoji": "🤝",
+      "sourceName": "ТК Город",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTTZmLVZVYU5SWWlfN21oTmRWOW51c1F5Y21PUjFEcVVURG1tamlkTEVHd3J5dVV5c3NVY0lzSnpYOUtHT1ZrWUdlRE1nV01jSTF0MVhLTVkyYzRvLUxHVzFXVFVOUDJVQWFTU3d0ZUtEMWpvRXQ0bWMxZW1WX094a0c1VEh6aHZuR0JxYWg4ZGhweHdmZVlncE5uS0hmZ1loN0VKNXg1VFJuSGtiekE?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-07T07:21:00Z",
+      "likes": 24
+    },
+    {
+      "id": "p_volunteering_news_3007114058",
+      "title": "«Титан» передал омскому приюту для животных 70 кг корма и медикаменты - omskinform.ru",
+      "summary": "Помощь людям, приютам и природе. Источник: omskinform.ru.",
+      "emoji": "🤝",
+      "sourceName": "omskinform.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE80UUwyQ3cyMnpTdUEwelRpSVd0QzdLZERNN25OWFRTT3FOQUtsUGlydW9HSkhZdkdTM1NhZ1hYZlhfY0NZY2ZaYw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-07T05:10:00Z",
       "likes": 8
-    },
-    {
-      "id": "p_volunteering_news_2793231173",
-      "title": "В Тобольске пройдет благотворительная акция «Подари хвостику чудо» - Тюменская область сегодня",
-      "summary": "Помощь людям, приютам и природе. Источник: Тюменская область сегодня.",
-      "emoji": "🤝",
-      "sourceName": "Тюменская область сегодня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY2hvSXVPTlpqRXZORXJROGRVa2toOU45U3BvT0dydUd2by1tZUFoNjJUYkRKdzhIZHVPSUx0cDBIUmg0alJWOTJWa1JjYkstR2gwQ2o3X2JMZW1uNWNRZWZiMXllYk9lSVpGRVhsZkxDdTNZVk5JQk5tZmlRX2RvcklGdEVEQXNZcVBzSVFUT1hMUmp4NU1ScDlOb3JQSFlXSkpn?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-06T07:29:00Z",
-      "likes": 38
-    },
-    {
-      "id": "p_volunteering_news_3866178311",
-      "title": "Волонтёры Коми отметили День добровольца добрыми делами - КомиОнлайн",
-      "summary": "Помощь людям, приютам и природе. Источник: КомиОнлайн.",
-      "emoji": "🤝",
-      "sourceName": "КомиОнлайн",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORzk3emlpZTk2aUVobDF4X052R2FQXzg4cUZycVZRZnJCcDhqSG9PamlSY0sxcmZ5ZlhxS013UG91VDZta0t2dW5pWHpYYng3Q2ExSEpjVmc0LS1aem5sS3lRelNHdTVwSF9sdnlrYWY3RXpkZkhyRF9kUkE5VFR3VFJwbTlLYzJYNVE?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-06T07:25:44Z",
-      "likes": 12
     }
   ]
 }

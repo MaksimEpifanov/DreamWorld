@@ -1,63 +1,63 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-07T01:51:50.521058Z",
+  "updatedAt": "2026-12-07T15:27:36.706681Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_travel_news_513008827",
-      "title": "Архитектурой и величием Амура покорил Хабаровск идущих из Москвы путешественников (ФОТО) - Новости…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Новости Хабаровска.",
+      "id": "p_travel_news_1558943998",
+      "title": "Узнавай Крым с «Макс»: топ-20 каналов о путешествиях и туризме - Туристический портал Республики Кр…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Туристический портал Республики Крым.",
       "emoji": "✈️",
-      "sourceName": "Новости Хабаровска",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oRkJqYVdkVkl0Mzk3RlBMSmtvSThnbU8xdHJOdk54bWd5MnAwN2s0T1p1TTlMZFFZOHRSTlo0WXV3LWhVUnRSeFVSemtxLUNCZlZhWTdSaGpBZXJY?oc=5",
+      "sourceName": "Туристический портал Республики Крым",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtNkZPWDl4QVJIMjFtWHlKY1NQczB4YUh2NzlwYTNHTkZQZnBUTWZLcXZ2WEdMU2F4ZDdDcjZIY0xiLTZCc3BlZ04zcENqYnpudWR3Qmxfa2JheV9obElobFc3dGY?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-06T23:53:25Z",
-      "likes": 40
+      "publishedAt": "2026-12-07T14:32:00Z",
+      "likes": 86
     },
     {
-      "id": "p_travel_news_3342515256",
-      "title": "Справки: Куда поехать на Новый год 2027: отдых в России, теплые страны и поездки без визы - prospec…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: prospect.com.ru.",
+      "id": "p_travel_news_253117581",
+      "title": "Власти впервые вручили туристические премии «Лев гостеприимства» - Зебра ТВ",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Зебра ТВ.",
       "emoji": "✈️",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdFJOd25McFJ3WC1LOTI2aGZaYWtXUDZKUWVtdWc0dC1CX0hLVmx1ajhMbUp6V0IteDE3cnV2Y3M1T2RtQ25GakhVVGxoVmIwbGpOOENBaWxvX1J0dU1WNXZEQzRpdXdvRzhaN2UwM1ZOYk15TUVuX0oxcHlJYXExTVFxcGRwLXU3UmVGbGtjR0liZFBLSXpZZkJmZjNJYm8yWVIzR1NkMjIwRlJXaHMxUDF1amp5V0FOTGdKRGp0Mm9GZDJ6UGc?oc=5",
+      "sourceName": "Зебра ТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1hUdjU3X3RRM0dJb3dxNGJpSWpTTE1DY2FIVmZBM0tvRC1UZFB2b0t5MjJwdzUtNTdGMGwwdDhEU2FkdWZyOVhmS2Uxblg4UXRhSG5HUVJGaG53RkRUaFBabHh1Y2ViWnE4aXFVRXdhRVdKa1lWRXJPTEdtQTNYdzdZSjhaOXI1TkI5emJpdk91R2JkNEhhX21IMnRLZ0JuSXZnN1lxaDU3ZGlqLUVZa2lHZw?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-06T21:14:28Z",
-      "likes": 67
+      "publishedAt": "2026-12-07T13:40:00Z",
+      "likes": 64
     },
     {
-      "id": "p_travel_news_4054525044",
-      "title": "Путеводитель по Новогодней столице России – 2027 запущен на турпортале «Путешествуй по Вологодчине»…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: СеверИнфо.",
+      "id": "p_travel_news_8540699",
+      "title": "Камбоджа ближе, но не проще: почему новый рейс требует от путешественника особой внимательности - П…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Правда.Ру.",
       "emoji": "✈️",
-      "sourceName": "СеверИнфо",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ2YxTmxaTnhRN1laSFdFNzBCa211Ykc4RHg1czZMTXdkczJGTEppSUVpSGN4NHZkN04taDNOVjMtTm9vMlY4c2ZRbmFHaFBDajNwalk1RGxNUk5CdzNFWGV3MXp1SzIzR0x6bmwwLWVIZ3cxYTd1X3VfM3RLLVU2Y3g0TnpOUHNyZ1M1SE1wQnZ5UWVHYnNDalNpTGdFS2FFcXVLNFJHc3h0Ql9YSjExYUR4bG9BU05RSTZsUkpKaHlvSzQwbGRCcVNRREdQUGJmbVVPQjg2TmdIZw?oc=5",
+      "sourceName": "Правда.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjJ6RHROc2VFZFpNa2VmODFwT2syR0xmbVdyS09uckdaUWVfb2Myam5GU2ZwSUowMlBEcHppbUdjSk1zeVdzMXNKaGdtY29QTnJhVlNEVWxoRmMxcEllQjBmYWhoRW1NcC02MFNwM2drYXZzaExqbTZabXAyMTNLb0NwYW13SWVEbWhlX2tn?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-06T19:07:53Z",
-      "likes": 30
+      "publishedAt": "2026-12-07T13:21:00Z",
+      "likes": 18
     },
     {
-      "id": "p_travel_news_1115491396",
-      "title": "\"Все включено\" еще не предел расходов: новогодний отдых в Турции потребует внимательного расчета -…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Moneytimes.Ru.",
+      "id": "p_travel_news_3503620248",
+      "title": "«Путь с героем» идет на Дальний Восток: ветераны СВО будут проводить экскурсии по Якутии - Агентств…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Агентство стратегических инициатив.",
       "emoji": "✈️",
-      "sourceName": "Moneytimes.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5ajhiRklCd1B2WVFFNmNLQmt5b0M3dkFsQXNlY3kwTndudmlUdWx3cEctOVJwZHZIcWF0SVFOUG1YamNnOHg4S1pfRksxYW1ub1k0OWs0RC1QTXdKLTdGMjlUWmUzeUQ3WVVKSVBn0gFzQVVfeXFMUHJtZW5lS2hQdXFwLWptWUFRMUd1NXFwNG83dXlRM1hCT1M1a0tMXzZFWHNLUXU3bnl1Tmg3VlFwby1takVqUHdsTGktNkhVWlc2dG9adm1mcy1GeUthd0RmTXJRTTFYb1dUU3RvakpnR3FpWQ?oc=5",
+      "sourceName": "Агентство стратегических инициатив",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9TWk9TcTgtd1U1c2xjeHI2dmFvSDJ5Y3JOVnluS3ljX3h1aHVWRnV1akthaGp2Vjc5dWkxRmpzQQ?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-06T18:03:45Z",
-      "likes": 41
+      "publishedAt": "2026-12-07T12:54:01Z",
+      "likes": 75
     },
     {
-      "id": "p_travel_news_2691838186",
-      "title": "В Италии представили туристические достопримечательности Туркменистана - https://terra-news.ru/",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: https://terra-news.ru/.",
+      "id": "p_travel_news_3170218198",
+      "title": "Экскурсионный тур «По следам великих цивилизаций»: опубликован график туров на весну – осень 2027 г…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Республиканский союз туристических организаций.",
       "emoji": "✈️",
-      "sourceName": "https://terra-news.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRFBWcVQxeU00YWxBRml6NHhvUGxZX0hNdDA3MEdZS1JFbzF4YmZubG1xTjJHTWpkcXhWaHBNU3JnYWFJcEFvY2VyaDc4UUljV1ZUUkl0OWUyOWg5aWhFN2h5dFBlYjNueW0xQjVHdGx2ekFkUDliNVBwaXJtbkVTNno3dlRfdDk3bkNDb0R1Z2xCZ0FPdVUwMmdmMEtuTktlTDlqSFJuZw?oc=5",
+      "sourceName": "Республиканский союз туристических организаций",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU013VjF6R21pTWZCQ3FMdU93NzFFc2tLb0V3VkxMU1dtZVFIeUZoRXRGY2hBSHVNYlhCVlFiYVI2UVNwamUtSXZvVHhKOXJaQWlVZERTdzd4WG4zWG5TMV9KNlNKbTdNWWc2dWFvYTdsS2RiTEt5Q0x3bkxkZjM1ckVYTGZwbE1xN2ZObmNnMmRPUFJvNDVYRFk4c2hWaDBGdUc2WWp4RGlmcmZqQkFaTXN6QTlGUWtObl9adzdPbjdWWW50dTJYcGZSM1BBQ2k2?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-06T16:42:30Z",
-      "likes": 30
+      "publishedAt": "2026-12-07T12:52:32Z",
+      "likes": 7
     }
   ]
 }
