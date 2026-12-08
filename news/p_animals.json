@@ -1,63 +1,63 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-08T10:55:27.179164Z",
+  "updatedAt": "2026-12-08T15:32:11.114529Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_animals_news_737155948",
-      "title": "Украинка разработала приложение для поиска потерявшихся животных - Rubryka",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Rubryka.",
+      "id": "p_animals_news_2729643144",
+      "title": "«Пожалуйста, не забудьте про нас!»: в Калининграде собирают деньги на доставку 15 тонн корма для бездомных животных - К…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Клопс - новости Калининград.",
       "emoji": "🐾",
-      "sourceName": "Rubryka",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUEltZjNMM0tweVJnOVZUSVRDb0F4djNGNjBxQTUxU1ZlX0ZPV3ZpMVA5bm9TeFNCLW5XUGZkSmNOTzdRT2tLY2RPUXVXbTZGTmxvQjhqZUxwNVoxaXFzUnpUdjNmQ2ZZbDJSWnlqSUNYemdVUWhFMVNvRG43MTZzT2RkMXZTNm13STRLOWVQTXlaT0QzUzEtblAwcUs?oc=5",
+      "sourceName": "Клопс - новости Калининград",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWHNYc09lZVBEM0k5WncybHRFM1VPNlctaHlpZ0tONks4ZnZCZTFENXFpSDNKX09URFRpM1JfdF9fMDF6QzlRSUFLSXVucVo3b040eVp1aC1vREY5bHlWMll1SXROdlBwVk5RZWg3Wm5YaFo0ckpNM1djRW4yZHcxT0hWN1JuNmc1NXlDZzBEZVBTVFRHWGJwWXBsY0V0Q2pUZ2hYWEItdnFTam5HaUVzeDlnSWwwSVhCcEtCTlVmV19xQ2RxZkRRUjlFLXdjUzM1VHVpdVZWQnA5QjA3S3BZNllKS2N2WHZUc2Fkd3BkMlc?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-08T09:14:24Z",
-      "likes": 19
+      "publishedAt": "2026-12-08T13:20:10Z",
+      "likes": 4
     },
     {
-      "id": "p_animals_news_2377984713",
-      "title": "В Одессе провели благотворительный Парад собак, которые ждут новых хозяев - Культурометр",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Культурометр.",
+      "id": "p_animals_news_1367571938",
+      "title": "В Министерстве ЖКХ рассказали о предстоящих новациях по отлову безнадзорных животных - СБ. Беларусь…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: СБ. Беларусь сегодня.",
       "emoji": "🐾",
-      "sourceName": "Культурометр",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVGx6di1tTDd5SVJuUENTWlVkWmhMS2lib0pQRjY3bXJpaWhjV290UlZVVUN4T2Yxc29YTGZuMi1fU3F4ZE1aSXl1dElrcUdHUkVVMjBNN0tTRGtrWS1jZVdnaFkwWHllbFlNZndvUG1JZ2RfVkxkRUdYX2RVcjBwMTJ2eFQ0M2FXUFkzNWJXS01jbzdpaWVQS04zbDZrMGhtdVJjbHd4by1CRTd6aEMyQkdMbw?oc=5",
+      "sourceName": "СБ. Беларусь сегодня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTzRFZmU2NU5UbmpnNHBTRVU3dURySlhoQjJlQjQtMlRFSnVUNW9feXBqMXhCYWdmTGxuQUJDbHNvMk82cmpnbjJKUkE1WlI4N0U4WVFudjA0dzJwa2lqWXFfU0x4ME1CMFVRTGRXNTlMSW5SZ05OM2JxTTJuRW9jelVpMHhoWndmeEtCUDdIeS1TbVBIR21vVTF3aDFFVXc4ZXljaGFyd1c2Q2JRY042Nm9paUtjWGNJWnRRdTRqSVZxc1FFUzZyTU5zY0pya2FB0gHQAUFVX3lxTE1PNEVmZTY1TlRuamc0cFNFVTd1RHJKWGhCMmVCNC0yVEVKdVQ1b195cGoxeEJhZ2ZMbG5BQkNsc28yTzZyamduMkpSQTVaUjg3RThZUW52MDR3MnBraWpZcV9TTHgwTUIwVVFMZFc1OUxJblJnTk4zYnFNMm5Fb2N6VWkweGhad2Z4S0JQN0h5LVNtUEhHbW9VMXdoMUVVdzhleWNoYXJ3VzZDYlFjTjY2b2lpS2NYY0ladFF1NGpJVnFzUUVTNnJNTnNjSnJrYUE?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-08T09:05:30Z",
-      "likes": 82
+      "publishedAt": "2026-12-08T12:03:00Z",
+      "likes": 21
     },
     {
-      "id": "p_animals_news_2243200978",
-      "title": "В Даугавпилсе 39 животных из приюта Otrā Māja и общества Murrā мечтают встретить Рождество в любяще…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Gorod.lv: Новости Даугавпилса.",
+      "id": "p_animals_news_2566897127",
+      "title": "Ветеринар рассказал, как помочь питомцам пережить новогодние салюты - https://saomos.news/",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: https://saomos.news/.",
       "emoji": "🐾",
-      "sourceName": "Gorod.lv: Новости Даугавпилса",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNV21yaG5sYUxScmlfVmNhQmpLNWhLWUhpZDhwa0xDY1dJY3lEVkZFZVM4WGVTS3loZnptMjJRaHh5U2dwSi1mYVVqam1DMGd0NGxFdHdHcFp1TFo1VzJpRmR6SUVUNnlrNC16ZFpNcHV5Z2FzdUY2aUt5Z3d4clRMZ2UzWE9aeW1kVlVPWVR2LThUR1JLR3NtcnhBTnFUZzBUbEVlaUxib2FWTWNuT0x2NVltaWdreGpNQndINldBZU9XcjNyazd2Z3R2QXJLMzRDY0ZSNFdkSDExMkRU?oc=5",
+      "sourceName": "https://saomos.news/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTkYycUI4dmVTT3Q5ZUR3MEdBM3dOdnNYQkZQNDJaVi1ncjB4c194amdhc1R6R3FvX0Y2RDhqXzF3d0FFamljMEk2SWpYTnlyUWRITEFoS285SndENDZKcTlLOHgtdnRtSUlEbHRDQ3VXRjlVUVVHWmlZWHVnNnVQZjJSRmhlZ3l2RVdubWZjejBrS3JvOGFHSlBPNGNJQUV3TUVNNQ?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-08T09:00:00Z",
-      "likes": 90
+      "publishedAt": "2026-12-08T11:54:29Z",
+      "likes": 74
     },
     {
-      "id": "p_animals_news_2024612439",
-      "title": "От корма до площадки для выгула: волонтеры «Газпромнефть-СМ» поддержали омский приют - gorod55.ru",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: gorod55.ru.",
+      "id": "p_animals_news_775937807",
+      "title": "Поможем четвероногим друзьям: стартует сбор корма для животных в зоне СВО - Миус Инфо",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Миус Инфо.",
       "emoji": "🐾",
-      "sourceName": "gorod55.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORFhxZ2dwRmxyUDJHd3Q1R2RfNkdqbjlXVWFvdjhuUGtLTndNUmZTQ2haSXNiRTVsM0x6VVNGQVE2S21uSVJsZjlhcFZ3OTF2UFFmUFJfb1o0cjVrdFN6RUdQQXFPQmxScGU3TklVeDNKUHFIT0l4Tko0QmNTaHNjWU9Sb1VYUlJjc1NvT2lMOWU4bld4YUtHLS02TTE1RURXQkNNVmF5c2JPeWJSM2dZby1nbXB4ZHEtSEM3S2wwcXV1aFZ0SElF?oc=5",
+      "sourceName": "Миус Инфо",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNTRhX1RydFZIS0F5YVVlaDMwWDFhU0Y3WUdGbFhCTWU5YlZCemc3bmNYbUtYN2FGckVHYnowM2ZnVjAzQkNRZEZVeDU5UHloMjFvYURkV1hMbVVpWnpyeFhCN0hmb3BNR1pZbkdUY2NxVmVNOVlOSm5BVVZ1WHhiZHhiX0tGdUFiWUQxOFhEaVljVVJmR3RYSndaZS1sdnc?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-08T07:50:00Z",
-      "likes": 45
+      "publishedAt": "2026-12-08T11:47:20Z",
+      "likes": 78
     },
     {
-      "id": "p_animals_news_3840365044",
-      "title": "«Газпромнефть-СМ» создает комфортные условия для бездомных животных в Омске - Om1.ru",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Om1.ru.",
+      "id": "p_animals_news_878895076",
+      "title": "Почти 400 бездомных животных отловили в Нижнем Новгороде в 2026 году - НИА «Нижний Новгород",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: НИА «Нижний Новгород.",
       "emoji": "🐾",
-      "sourceName": "Om1.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUU5LdGc3d1E0TXZZOTUzbDYyaldCVjQtQWZkX1pxQmwxY1FmNUFNeEU1WkU5bzNjMDVXU2ZTVENIX0Roc2xkV29wOXVMYno1a1BQd29MeGV1aHR2VjVULU5wVHoybEdkbkRBNl9ndDdVWFZCX2tKMUhMZWZBZ3l3QkM3c09HQk5FT3hhbEJsb1oxbkFZcE1QWW43cnd4Wk90OWd3SHEyUFVoSGhOQ0JrWHhzQ2JpS1J0Y3c?oc=5",
+      "sourceName": "НИА «Нижний Новгород",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9wUlhjZUdWZ1pIME95ekg4a0pfM2ZpVTVQRHBaQUJOSEJmV1BCMXFURVNoVHowVnpnME5lX2gxTTI1UTkybnc?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-08T07:45:00Z",
-      "likes": 87
+      "publishedAt": "2026-12-08T11:01:00Z",
+      "likes": 34
     }
   ]
 }

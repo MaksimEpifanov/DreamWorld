@@ -1,63 +1,63 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-08T10:55:27.179164Z",
+  "updatedAt": "2026-12-08T15:32:11.114529Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_food_news_1719764538",
-      "title": "Оливье без картошки и мяса: как Любовь Успенская переделывает новогодний салат - Аргументы Недели",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Аргументы Недели.",
+      "id": "p_food_news_3657052796",
+      "title": "ГОСТ русской кухни расширят почти вдвое: перечень блюд вырастет со 132 до 270 позиций - Санкт-Петер…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Санкт-Петербургские ведомости.",
       "emoji": "🍜",
-      "sourceName": "Аргументы Недели",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2plNHh3V3hsVEE0bUVBdnJNQzR1QU5xemRqYy1XSktlLU95T2hMbzNTVDVxLTJVSEY4bkhITERfRHJBV2RRVi1rRWRzN1I5SFRUeFhwcDduRlNGbVFDUkM3NnJYSDhzZllpV2VFR1NkSWlXTUxHSEVKSFJZbUROZEVSTEJRb21UenNlMHduYXlKVTkzYWIwQjlpSXRrWUNlY29kbUI5NTIteEdWYTlDR0NUS05rQjQ?oc=5",
+      "sourceName": "Санкт-Петербургские ведомости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdmNNRXhoa0ttRVhFUkJzeVJ2bUowRG8xSHBhd1NEZ3dZOWRDUldDMTBVX1pua3UzakI5X2NQcG1mU3hZaU4xNHd1SEt0d2JNRWwwWXpFbl9SMXJyV09uYjJ1d2NrbVZ4VEtlWnlla1JRVGl0SHRuOVFBUDBaOG5YRXBjd1VONXVhX0tQMlNYNHNyTjJjRk1YVGVRU3R3LXZGRFVfQXhTLTNFdWQyOURwbzBsV2NhTW9LS0V4U3JDNWU5dzM3M1FWRTkwRFVBdmRhSmJ5dg?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-08T10:24:00Z",
-      "likes": 75
+      "publishedAt": "2026-12-08T15:26:01Z",
+      "likes": 23
     },
     {
-      "id": "p_food_news_307625097",
-      "title": "«Кормить – значит любить»: в Магнитогорске прошел четвертый кулинарный конкурс «Уральский рецепт» -…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Магнитогорский рабочий.",
+      "id": "p_food_news_449477122",
+      "title": "В Курске на первом Кубке губернатора по реновации кухни приготовили 15 блюд - РИА Курск",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: РИА Курск.",
       "emoji": "🍜",
-      "sourceName": "Магнитогорский рабочий",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRmRLeGFzZE0zWFE3UW9OUVlBZVRiNTkwWExQSFd4ak9UOGJjLTM2N1VJemdKVzFENWdmUUkza2tlWjhtLWxMUEc4WlFGeHQweHMwRVZBYkhDSmc5OEpqTk9Ea21xZnVXZlRScEJZNm5NeHhkRmxjNE13c20tdHE5YW4xSDJXd1liQnhKYVJ2ZWZVYmpmUHI4MXZOQnZRQjlydTBqR2FfdmRRano4d3U0WXh4bFp0cGdGMHZsWlA2blc?oc=5",
+      "sourceName": "РИА Курск",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHRkVjN2R2JiNjRKMHFSclBGTGczbWNEVFlkXzVKYzJad0lNNWM4SUpxZkdoNjNwQ0dkUFZNSzZSYVJSUXF4cl9yMjV0ajI4M2RRZkN6X1BsQjhRVlN2UFVPS1ZfQ3JiczVyXzVwT1MwZHM2Q3dGRFRaNG9yODhRemhpVDN6bGV3ZXZGMzYwVDZsNE9fa3luZ2M1NUhBR0J6?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-08T08:18:54Z",
-      "likes": 8
+      "publishedAt": "2026-12-08T15:04:00Z",
+      "likes": 71
     },
     {
-      "id": "p_food_news_3826641346",
-      "title": "Биолог назвал новогодние блюда, в которых быстрее всего размножаются бактерии - Новый Калининград",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Новый Калининград.",
+      "id": "p_food_news_1180581000",
+      "title": "Как приготовить ароматный узвар на Святвечер: повар поделился классическим рецептом - Главред",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Главред.",
       "emoji": "🍜",
-      "sourceName": "Новый Калининград",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMV9rSGE0Tjh1QTIzeWRuVXRZQjU4UlpYRjR6enFvbnA1eVpuVGNmajRXbmlLa093UXRUWGFQd0s4VmlmV3RBMEo5aV9hS3c0b0FDeENOS3Y2QWZGTnk5cFhoa2M2UFgzQzhLZ2oxOGFjemVLNVdRVnplcV9WdS1fNG9MNlVMZFppVGRQenR0MzBRSFExYkl1TGJEb0VodC1STmNNX05ob3JtQ3BoemRVU2l6OGpvNEJVaTVHNHhxMHNsQW41N1dhbEtsSGpHVUEwbEE5WDYzaDZucFJscEdTQtIB6wFBVV95cUxQd21PZjY5ZGtvVVpLUDdGa0xMampZa3Q3akIxeEJmQmJCUlI3dEVuVkVEdW1SRjI1Y3hfVHdKN2ZFdU5FSW5paVFseWJ5cWtqSU9yNXp1R1l1bUQtTW4zT0cyT1o0ZjZYUTNSdDR3M21BS3E2b01KeTAzMXRnWlo0aFp2UFRJMlk5RU9DZUxmczNMaVEtejhwcFl1SkZvQkJ5RzVCMmhrNVhLMmxHdVJGVGpPZlpjdTN5V20tYmxQdDNhSE1IX2t6eTFKY1Q1cUJSSHZqMTR0ajhFMEd1elE0TUJ0bWRxZVNJeERj?oc=5",
+      "sourceName": "Главред",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZTY5cmNlQ0puOWlIWTYzcUdRWEVqUXFGWkUwbXVuZ2w3aUR3bzFsZzRkRWVEVHdsTDgwT0tqa19sU0hUOVcyUE56WGtDbnhjS0d3SDRlYTFBV3lXTVVRNG1WS1k0em9uRzFTR215bmRlclhiMzQ0TXZJdjlVbW1UaWt2Z2NWdUVxTzNGNFJ5QnhsSERuTUN2UHZ4RWJ6WkRSeUkzYmdjME5YUVl3YjhmWnc4V0EtaHc5X3VFQlNWcGg3b0poTkhr0gHMAUFVX3lxTE5NZlhxSVlKRzVXVkstRXhTbHZJSnQtZGd6SlNDRWhHUkNVSnlyNHgwUnRCV1Q0NlpfczBwTUdIb2lqdlAxVTJtWkV6RmJRVHJDdGhleHVKc2xPV21yOElPUUpPN0dSRTFKMU9vV2xmQ3BTd0wxSHVzTHZPT1hFYmdjMXBMVmxkRHFwMUFSRjBZTl9qcWZIbW1sUjhidFNoTDczZTgxVzkzZFNHY1pOSzRPOV9ON01DUUxiUXhUSGs2cDNMbDJlOHVJQkNnOQ?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-08T07:54:00Z",
-      "likes": 42
+      "publishedAt": "2026-12-08T14:57:00Z",
+      "likes": 45
     },
     {
-      "id": "p_food_news_3363455119",
-      "title": "Латгальские кулинарные традиции представили на международной конференции в Огре - Gorod.lv: Новости…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Gorod.lv: Новости Даугавпилса.",
+      "id": "p_food_news_945587214",
+      "title": "Нишевое меню к Новому году: чем заменить традиционные блюда в 2026 году - REGIONS.ru",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: REGIONS.ru.",
       "emoji": "🍜",
-      "sourceName": "Gorod.lv: Новости Даугавпилса",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcE11U2pPV0F0eTloTU5MRXNRbzc4cF92Q2lUT2xoNXZxTW9rTWFvQ2dLLVMwX3VOUGdTckFGLUtTZXhGcllhbVFkU3N4UDRJUmVpRFVRVHpiU0tQMHVpb0hQU3NFRGY1dk5oenU3MmprQ0h2Q2VLVHlrWHBDNVlISUY4LTE3el8tYm9zYllhRWUtcndFZlo5Nmd0OUFaTkFNdlpLQkVOano0enpySXltalM4dw?oc=5",
+      "sourceName": "REGIONS.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN0tRMF9UbUN6YS13MjEzZWM3RUpNNTI0MDkzZjZ3emw2azNWU3FadEgtd2NiQ2luR2tTN2xiZ2t2b05Sd2pYTzd4cERDa0gwa0FYVy1yRTFsak5fanl1UTdIVlp6RHI0VkdZOXdfZWZST1hzM3k0d2E2NXlKbVVFTjl4SVpzNE9JRWtUVjYwSkEwcWVuUVZSaldEY1FiZGEtUlV2YlcxTQ?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-08T06:40:00Z",
-      "likes": 52
+      "publishedAt": "2026-12-08T14:53:00Z",
+      "likes": 41
     },
     {
-      "id": "p_food_news_415270530",
-      "title": "Конкурс рождественских рецептов в Могилеве: семейные традиции Поднепровья ждут своих хранителей - N…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: NPR.BY.",
+      "id": "p_food_news_2239565070",
+      "title": "Главный по тарелочкам: назван чемпион Кубка по реновации курской кухни - 46 ТВ",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: 46 ТВ.",
       "emoji": "🍜",
-      "sourceName": "NPR.BY",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMVVLd3JTZWEwTHVWYmhEWnRvR2tHalBWVE1yR0s0em1hMlJITVNsMEV1bzJxdmc3VVBOcjdBZjNWMEl4bU0wc1hNRGtHVmlHUW1YZ0NSSW9DSi1KOXVSbVZKc3VwUGpaNHlqT1FpSDZNVnlFWVozdjFCY2dKREJfMk15UmYxdExEY0tpc2VRM3hUTkpOQV9yQkVwei1WZk1BS0FORGdwejJ4d0xUZ0E?oc=5",
+      "sourceName": "46 ТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOekpfeUlXX2pNUjJQbnp1RkdzUVhoNmJMV1hKUFd2NnhZZE1PVTVqTzVWOFJHQ094bUI0NkVfYVhuUEtKd2x5bEdKdWFTZ2dERDcyekdVamFDRDhsMG5Yb2hjZEQtZWdlZG8tNHE5eVJIWXd2WUpsY1duU1prZGVxWDl1cXFOR2RmOXp1TkFBckdYX2Z5REFnckwzLW0ycGdOemNNWW1JZzV2V3FPUHVRcWR3QlU0WUtMbWNZM3JYYnpESEk?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-08T06:20:06Z",
-      "likes": 55
+      "publishedAt": "2026-12-08T14:30:59Z",
+      "likes": 3
     }
   ]
 }

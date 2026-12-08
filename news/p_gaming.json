@@ -1,63 +1,63 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-12-08T10:55:27.179164Z",
+  "updatedAt": "2026-12-08T15:32:11.114529Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gaming_news_1722261030",
-      "title": "Резидент Московского кластера видеоигр выпустил игру об атомной отрасли совместно с «Росатомом - Иг…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Игромания.",
-      "emoji": "🎮",
-      "sourceName": "Игромания",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTk9IYS1yQldTWURxaUNDR2RVY3BPYmtqVExLMUVSM2RQQlM3LXcwRWF6Yk9CZHN1TlFFVV82bnFPNmJXTzBDZnViSE42MkZ5Z25NVlFZTThUUjBKSGxKQnhaYkMzNmF5NFBIRU5Gb1JqLVVIYWZwSTB1d3B0T2lONjhMSVl3aEYta01QS2FMbm84NDhwWV9QZ09aZjlYeDlNb1lmZXc5OHU5YlJKU1hTeUtncS04TFpPb1J3WVEzLXZnU2pFdVFwVkFiXzg?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-08T10:25:00Z",
-      "likes": 16
-    },
-    {
-      "id": "p_gaming_news_156292033",
-      "title": "Вышла финальная версия мода Oblivion Remastered Performance Fix 2.0.0 для ПК и Steam Deck - GameGPU",
+      "id": "p_gaming_news_426382928",
+      "title": "Сразу три крупные ролевые игры и возвращение культовых серий что ждет игроков Xbox в 2027 году - Ga…",
       "summary": "Кооп, рейды и вечерние катки. Источник: GameGPU.",
       "emoji": "🎮",
       "sourceName": "GameGPU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN1NtUzlGNU11SF9vMUJndXdBc0tMNjV4R0RsZzdWd2tralpfVHdsODlJNlFWdi16dkhJNUo0SEZQUVRWOVBKSW5HdkIwSjBpaTV6eVQ0Vl9iYzRlSGFWRG41MUEzd21KQ3hkRE9HNW1zNzcxWUZIUkx5R0RqUmNyeEhTTlJ6c19QODVhRHpOMWpSZHVEUWIwRm1ZZlJHdm0wMTh0QWdOSjVfWVpmbG9rMXBLZ082OTl2YXdqMTRuRQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSHh6dWtfR1R0MENHU2FDYk8tV1ZqMmppclc2YUctRzJFT0ZpclRxbTJCcGx1VWZNYTItMFFOXzV3Y2Fla0VYWHUwV09MSWYyYTZQSlYtQVhydzFyZnNPOWdBemFuQl84SDRTYk5uYWkzaXluR3pPZVpJaHNLbmV1VnRCeFVHTExwTGJIYVhRRzZxdmhzZ0d2Ung3QnlvcFMxOTE0elItM0xsTHFKWlVxSUlqREVXV1ZQeXYtZGE4SVB0YV91dVg3Zw?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-08T10:20:00Z",
-      "likes": 66
+      "publishedAt": "2026-12-08T15:21:57Z",
+      "likes": 41
     },
     {
-      "id": "p_gaming_news_675664063",
-      "title": "Игру «Тропа спорта» для школьников презентовали в Барнауле - Катунь 24",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Катунь 24.",
+      "id": "p_gaming_news_2137527491",
+      "title": "«МЮ» — «РБ Лейпциг»: прогноз Константина Генича на игру общего этапа Лиги чемпионов - https://www.c…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: https://www.championat.ru/.",
       "emoji": "🎮",
-      "sourceName": "Катунь 24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9NUnVKc0FSZWZESUlmbFNvaUUydnh2QTh0MHdzMk04QzNXc2IxeUVhd3Z1OER1SkRlOW5LTGs0WXJUM3ZV?oc=5",
+      "sourceName": "https://www.championat.ru/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVJ1UE1Xb0piVXVlSzdYWUZ5YTZJQVV3cEo1Tk9CUGpSOE9DWGJON3pLRmFZZEY1dThlemd0U25EMXZLT1Jjd3FUbG9GTHczTjBUb1AzcjRyWWxjdzAxa3pVSVhSYy1iR2syV0lyOHpxVHdINjk0TlQ2MW5qVV9KUDhvQ3RKRUxjS1hUeVBiN1hxdFhLTm5mMmtJR1R1cmxzRXh0MUlsME05a0pXa0k5Q1VPLVJKcWNpQk1DdF9OOW0zOVg5VG5uanlR?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-08T10:12:00Z",
-      "likes": 67
+      "publishedAt": "2026-12-08T15:00:05Z",
+      "likes": 74
     },
     {
-      "id": "p_gaming_news_2372829341",
-      "title": "В релизную версию Path of Exile 2 добавят два акта, два класса и новую лигу - Shazoo",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
+      "id": "p_gaming_news_3472070036",
+      "title": "Petit Planet: использование ИИ для общения с персонажами вызвало споры среди игроков - GoHa.Ru",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
       "emoji": "🎮",
-      "sourceName": "Shazoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb2FiYldwY3l2d2xmdkdoVVRqYS1tS1ljX3lQTUhxdW1pT1Z4QUtUZnMwRFI1cjNnbVE1bXN6X1lHMUVOQmpCRTcwcGljajVpa1pTVTZBVkhOTEZ1dzJZSFJSdXlvUGJscTlTbzJQZWgwcm9nUDFRbGRrN2xfVmhxbFhPNlVxS1pBSTZ4NWZNb0pHdWZvSE5xUy14QlRWaG9GcC1FOVB3WkN5a3d2Z1E?oc=5",
+      "sourceName": "GoHa.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS0tHVFlNZXIwdlloR284bV85QkpIZVBfWnpkdmYtUWY4cGphN21BZnZJaUx0WU9DdWhJT0s4MkJTaWNMT18wVlozWDB2UW11QWRkUDFnY25CNWpIUDBIeUN5M0xrX2NiRFRpQXpyUnBLUlRTaDcxb3dkZkxuVGNJUGFiMnhkS21rYlYzU0xDX3NXbTFkdG5DaFhVSWZ3ampFWmQwUjJIaFl6S29PVllmcndFMFc?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-08T10:00:00Z",
-      "likes": 49
+      "publishedAt": "2026-12-08T14:50:00Z",
+      "likes": 52
     },
     {
-      "id": "p_gaming_news_1924661403",
-      "title": "«Боролся как лев». Орлов оценил игру Соболева в матче с «Балтикой» - www.championat.ru",
-      "summary": "Кооп, рейды и вечерние катки. Источник: www.championat.ru.",
+      "id": "p_gaming_news_1898444026",
+      "title": "Roblox начинает запуск Build в США — своего инструмента на базе ИИ для создания игр - Unite.AI",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Unite.AI.",
       "emoji": "🎮",
-      "sourceName": "www.championat.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQTNpXzBwZE9kc2h1eFpYaUsxNkZLeEMwOEVoa3VDZS1NMWdJWGZVdF8tRDFVUEE5M2t1OWRqQ0hBbVphRDV3ek1PaV9Ncmd0MFd6aXhORGtwbG9UMWlLRk5EOW9mc0VXLUlGUjQtd3NSeFd4emFWbld5TWJXd18ySFA1VnZXckJETTEwc2xRdk1PeVI3ZTFtYV9OczlwSXdFSTZpZUR5TzBzcUZabkZvSkZGYWNpeU0?oc=5",
+      "sourceName": "Unite.AI",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUVNtcEx3VWZvdUN1T01LREZxNEtOVnZ5amU3ZFJqTy1lS1JKeVdnaFZ4Q3VTd1l0NTBabnlUeGFYOXZKLXd0bnlvNmc3S29QOEVuVXZKdEdVdkV0OVdVeG81LUh4MlB6SEZrdDRwb2dVRHVwa2JJb2lxUUNRVEZ3LXlGNnhvdTFYMTBEUA?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-08T09:58:13Z",
-      "likes": 48
+      "publishedAt": "2026-12-08T14:48:02Z",
+      "likes": 90
+    },
+    {
+      "id": "p_gaming_news_573182625",
+      "title": "Петербургская команда разработчиков делает свою версию GTA - Piter.tv",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Piter.tv.",
+      "emoji": "🎮",
+      "sourceName": "Piter.tv",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13YlZ4WjB1VkVxeGVzbHVoYm00M25nYi1rd3N3N3VaZU9jVGo0cWw2ZVAtWWMyMEtVTUhhblVJV3ZFdGMtWExHVzUtaWdVb3NE?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-08T14:44:01Z",
+      "likes": 73
     }
   ]
 }

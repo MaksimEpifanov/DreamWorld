@@ -1,63 +1,63 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-08T10:55:27.179164Z",
+  "updatedAt": "2026-12-08T15:32:11.114529Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_travel_news_2169202494",
-      "title": "Зимний отдых в Оренбуржье семье из четырех человек обойдётся в 25 тыс рублей - yuzh-ural.ru",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: yuzh-ural.ru.",
+      "id": "p_travel_news_786834903",
+      "title": "Семь точек, где время течёт иначе: маршрут по следам великих писателей - irbis.spb.ru",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: irbis.spb.ru.",
       "emoji": "✈️",
-      "sourceName": "yuzh-ural.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUU4yMlNhZmRISFoyYzRKaV9Ka3BpUk5fMVVSM1Ffb1ZTZUVxbU15djM5Z2gwLUZxdHV6WktGaldyc0xwTTVVNUh2N1BncTMxQ3FmRW5aNVJSYlF5V3NSOURaanZvNzh0Skp2WDNFcU1BWGMzVHRMckJPNkYzdHVtNmNpcUdseVNlZ09MS01icEJCVGhKcURKN1FiYlhWMVlRcU56U19xcnBPNGdodHNKZnp3?oc=5",
+      "sourceName": "irbis.spb.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWmhYREwtcHM1Ym01QWdINlNwWE1EcWVSNW5pWlBLak10VEVzUy0tQUpITl9vcDNuWVY0M3k3UXk5d2lLNkpaQ2owU3lSOXotajFDazVCOFNPTFFfWjZSaHA2MG9lYThQLXMzY1ZhUW5VcjIzdUJkbVJ0WTNkaVV2Ulk0RWdQRkJvYW0xS2ZyZS1CVGRBUWlaX09zeTdMU1ZNd0tMUEpwTFhnREJ3QkRUVA?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-08T10:44:51Z",
-      "likes": 72
+      "publishedAt": "2026-12-08T13:41:57Z",
+      "likes": 86
     },
     {
-      "id": "p_travel_news_3372755479",
-      "title": "Россияне массово выбирают Петербург для свадебных путешествий - Neva.Today",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Neva.Today.",
-      "emoji": "✈️",
-      "sourceName": "Neva.Today",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfWG9ia2x0WjBqWi1VWkYxNGE5Wnp4Qk0tSE5KdXJnS3REMkp6ZVJOWGpwMkFqclVodHg2alo0Wm9xVDZpSVpNYjdBVEd1SzNnYUE?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-08T10:31:12Z",
-      "likes": 45
-    },
-    {
-      "id": "p_travel_news_3476307892",
-      "title": "Донесение туристической информации о городе Хюэ до нужного рынка. - Vietnam.vn",
+      "id": "p_travel_news_1124344001",
+      "title": "Город Хошимин хочет использовать свой бюджет для поддержки развития ночных экономических зон и маршрутов. - Vietnam.vn",
       "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
       "emoji": "✈️",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02OHhoZno5YUlUalBGUUQ5VW1yblk4SGFoX2Jwa1JMSTVnZFNzSXJHb21BNXE0Rk93dDF1RDFfVmRJU19CQ0JsdVdYNXc5VUlvbExJM21fT3NFNVU2bm5HYUNBc3dZcDRFVVFDWE01azhCYmlMTDUzaTR4UQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMkVydjZyU3pid1hUY2lnakJjU2lVSTAyVWtPZWNJR25heUVIU19FLVBOYlRIZ0UyTG5Va1hzWEE5bk0xUFZfOFFzLUs1TENMbzNfYmpNSVJPbG1TRmp1ZXRRSDI5aDEwSnVYODNMMklsTkd1UC1PenA1Y25XRDA0STFVWW4wMGZQbGJOc2REZ2EyM3NrZUExUm1DelU?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-08T09:38:23Z",
-      "likes": 7
+      "publishedAt": "2026-12-08T13:28:44Z",
+      "likes": 44
     },
     {
-      "id": "p_travel_news_1805404427",
-      "title": "Татарстан ожидает 200 тысяч туристов и загрузку гостиниц на 80% на новогодние каникулы - БИЗНЕС Onl…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: БИЗНЕС Online — Новости Казани.",
+      "id": "p_travel_news_4020551550",
+      "title": "Пробки отпугивают туристов: какие города Европы наиболее удобны для путешествий, а где путешественн…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Мінфін.",
       "emoji": "✈️",
-      "sourceName": "БИЗНЕС Online — Новости Казани",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FWmh3Sl9Ba0tWN1lTZzJJWEtOSnJWbnF3MXhqd3NtWGRtVXM2c3lFd01yZDJXM1lTTWpXOGJNZEhCNm5ERk1fVEtDNnEycVlDN09xQ9IBU0FVX3lxTE5FcW1lX3JidS1vT29JdDZUQjA2dmtGUWRpUnBWQ0RqNTlGODdvc0tRWVNaa3hrcXZqQUNBUFE1ZDU0QW9UNGRUUEpvaUlCM1h6aFhR?oc=5",
+      "sourceName": "Мінфін",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05WmFta2ZvZWQtSkRvcVdGQk5OVXl3Vks4UW1WUlpaaGFJWV82V3VUdmxzX1E0bktwRlpFLW5JMWhaS05qY0N3cVhLZVFJX045cU92bWphMWN5alnSAVtBVV95cUxNOVphbWtmb2VkLUpEb3FXRkJOTlV5d1ZLOFFtVlJaWmhhSVlfNld1VHZsc19RNG5LcEZaRS1uSTFoWktOamNDd3FYS2VRSV9OOXFPdm1qYTFjeWpZ?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-08T09:32:00Z",
-      "likes": 53
+      "publishedAt": "2026-12-08T13:02:00Z",
+      "likes": 12
     },
     {
-      "id": "p_travel_news_3116363666",
-      "title": "Десять регионов Сибири создадут единый турмаршрут - Национальные проекты России",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Национальные проекты России.",
+      "id": "p_travel_news_107173416",
+      "title": "Ханой переводит 31 автобусный маршрут на автовокзал Йен Со; как люди будут передвигаться по городу?…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
       "emoji": "✈️",
-      "sourceName": "Национальные проекты России",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQTktSVBCWU1UY19LTUgzWmRrS1htRk5rMko0X3FWd0gxVnZUNXh6Smk0REpESU0ydk5sOG1ranM1amhDZW82N2FlYktIaDdpbkxWZUl5VXpkOG9MU0VLWTF1ei1aRG0tMVgxeXdXSkJ2SlE1UGhETWhCVVhWczRXVXkzbVpfZUdBeWU4b2VGX00ybVVLdWFjbnJiMmNYd2lBSG1kMg?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbTd1VlFYYktlS1hYWUtMd0lmSThTU1ZaOHE4cWVhUjVqUGp5V0lmd1dSMDFmV091T2J5WEFRMl9jbnphbEs5SUNkdE9zQmhvZ0ZrYlRsWW94OWNmb0Fjb0VUdGtkaHZCckhQQmpnOGVjdDdJMmRleklKM0lOSVFFN0dDa2xraWZ2djV1QnVpbENvSjZGeDczb082Z3g?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-08T08:38:16Z",
-      "likes": 53
+      "publishedAt": "2026-12-08T12:46:10Z",
+      "likes": 63
+    },
+    {
+      "id": "p_travel_news_3234041177",
+      "title": "В Хошимине планируется создать 60 ночных экономических зон и маршрутов, на что выделен бюджет в раз…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
+      "emoji": "✈️",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeUdWSmN4WWdlQzhtUnRpNlItMlJQdjh4dlJ6aGozZ2puY0Y0NDlnUUFFd3dUZE9qTkY0UXA5TDBxSGhmMUphQUFtX090V1Z1M1l6UHdITGRlX183djdXdWkydE9JTm9OaWVPYVVSYUdHMUxRLVZCOE5vRFZnQVliZWFTUmZfTlZyMG1pTU5HQzlNMW9lQWZoaVZIMDZ4aUZV?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-08T12:16:19Z",
+      "likes": 78
     }
   ]
 }

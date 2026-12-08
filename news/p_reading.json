@@ -1,63 +1,63 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-08T10:55:27.179164Z",
+  "updatedAt": "2026-12-08T15:32:11.114529Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_2081855101",
-      "title": "«Тамбов в прикосновениях»: в библиотеке для слепых создали тактильную книгу о городе - https://novo…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: https://novostitambova.ru/.",
+      "id": "p_reading_news_2398938349",
+      "title": "«Литрес» запустил премию для цифровых книг с участием читателей - ПроГород Ульяновск",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: ПроГород Ульяновск.",
       "emoji": "📖",
-      "sourceName": "https://novostitambova.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SVVNvUnBRQi1NTm0wMmdHcWxqRUk0RkNtZVl4Y1ZUMjZyVTFlWlBfaW5DMURfc2NNMnNOc1NLSXBHajFWaFhVTGtvS2lGNUdXcjl0U2I4Ukg?oc=5",
+      "sourceName": "ПроГород Ульяновск",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR0VjaVhYVkxTYmZ5bS01Qm1lV1RWZXNwMlJ0and6aGczdVhDTllXRFpYRnBNZHdpQ2JCVWJ5RU5Yb3pKTDBfT0V4SVV6UFlKZ2ozVmMySi04alVtSmI5ZEo5TVVLczZEZ1BlZFFnNExMbEEteXlIenBrcVFqVG5SMmg4SjlFdVdaRnJhN1lfTjVfUGpNenBkS05VV09rem8?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-08T10:01:21Z",
-      "likes": 66
+      "publishedAt": "2026-12-08T15:17:17Z",
+      "likes": 13
     },
     {
-      "id": "p_reading_news_918318470",
-      "title": "В Губкине при поддержке фонда «Поколение» Андрея Скоча выпустили книгу местного краеведа - Губкин С…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Губкин Сити.",
+      "id": "p_reading_news_54668729",
+      "title": "«Эхо северных сопок»: в Заполярном поэт Владимир Шишков собрал земляков на презентацию своей книги…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: ИА Nord-News.",
       "emoji": "📖",
-      "sourceName": "Губкин Сити",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSFNFY3d5TlUzcnZaZ2NDQWNIdDc5N1ZfdmpGMUJpeGg1Q1hFbFU5SGFPWmhKWmFsZ0ViYktGS243b2RoQy1wNDlPZVdyRTlwcUdxRlR6amNUX2ZFZ0t6Y0M0M1dwMkZra2c0b0ZfMWl2NGt5VjNYVFZpcVNzWW9wSU1GWUJLbUtrZHdGZ2lCU1d2aWtZU05PaTR2bXIyUmlLRVZpakpuOGk0R09IeUJBMDI4enBqcWV1OVE?oc=5",
+      "sourceName": "ИА Nord-News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HbFRPU2VxZm1fSVpwb0Yzd01rSFI1UGRXc2lwTUpEcXEwVjBhYkxuV0Y4WFltQUhxTm11MkNXQ3lnLVl1SE1Fbi1zR1NNb3R1Z0QxLWJBNFR2UEhIbldSLQ?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-08T09:18:49Z",
-      "likes": 3
-    },
-    {
-      "id": "p_reading_news_4173027215",
-      "title": "Кто на самом деле написал эту книгу: как ИИ создает новые риски для издательского бизнеса - Delo.ua",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Delo.ua.",
-      "emoji": "📖",
-      "sourceName": "Delo.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRXpCeFM0LWtDallLN012TEZvNmxFTHZUUXlfVDRhWkxOVlphYzUyTGRDLTl4Y0NoQ09SRVRGWG5seDdFTUcwUmloUVVqMUctQnhrV1gzWUl0Q3QxS0JfSHA1MUlmWE90VjJmZTA2YnNQX2FvWDF5cHNOZUhubVRlUThPVE5SSm14Wm5XcjB2Y2d0WHo3eC1faVgzM3U5YlZ3OUMyVDE5ZnZUV2M0S1pyNnFKQTAzNUJmU19zcmx0WkNveVRrZUdjbG51dUc?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-08T08:58:31Z",
-      "likes": 60
-    },
-    {
-      "id": "p_reading_news_564234363",
-      "title": "Депутаты Екатеринбурга помогли школам и библиотеке ремонтом и книгами - Newsroom24",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Newsroom24.",
-      "emoji": "📖",
-      "sourceName": "Newsroom24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tbnViS3o1Mk5oeTdQeUE4TnR5OEYydmM4eUp2aTZNRTlaMXVkNmluT2JzMmoxbU1GSUVTeGpZWVJXTzlwV28wdFUzcUozUkthUVlhTHRPRnhoMjk1R0d0ZDBDT1cweEJhVzlSblVzcWw?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-08T08:17:21Z",
+      "publishedAt": "2026-12-08T15:14:00Z",
       "likes": 80
     },
     {
-      "id": "p_reading_news_2945656858",
-      "title": "Книга о кошках снова на первом месте: что чаще всего читали в 2026 году - REGIONS.ru",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: REGIONS.ru.",
+      "id": "p_reading_news_76461687",
+      "title": "В Алматы презентовали 20 книг молодых казахстанских авторов - Optimism.kz",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Optimism.kz.",
       "emoji": "📖",
-      "sourceName": "REGIONS.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZUI1MlZtYkhEd3lvRjNNRTk0WmNLbDF2OWlUQldZck14bS1oS0hSaWUxMm9xaTAtUTRGUVJkWmVRT2JzQ2xnell0U0RfSEN6MWFESENXb1ktLVhlSWR5Vk56YWh3T3E2UmtIZWxQXzl0ZkphWHUzeHJ2aXJBSk51WV84clNMSmIyS1RmUkFfaWdUaGxuX3dDbnhweW0yRjRlNGVTUmloN1YxZw?oc=5",
+      "sourceName": "Optimism.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObUdocWl6ZkpIOVAxR2VZSnFXTjU4aUJuY2lIX3hqUkdhVmIwem1rUl85YkdzQWdPZ3ZRZ0ZydUs5am1pQkVfV3c0REpzbHZlNWxwMzRUTll2OTlyOHJyVGxid1FXalJzM1lCRHozRjdsU3dRNU9kcTVuSDNETmFHVk04MDFKWmxCcl91SW5ZWllESVFRX0E?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-08T08:01:00Z",
-      "likes": 51
+      "publishedAt": "2026-12-08T15:13:30Z",
+      "likes": 21
+    },
+    {
+      "id": "p_reading_news_730338923",
+      "title": "В число книг, которые лучше «Гарри Поттера», вошла повесть Толкина - Горящая изба",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Горящая изба.",
+      "emoji": "📖",
+      "sourceName": "Горящая изба",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSzI0SjdFbmowQWtOdTR4RENHU3F6UURvR1hvWHJueHJvSTBfOVV1SXdzWDNIMXVSbDhkMk1hM0hTYmhFdWM0TnN5ZVVSdGZWTloyUzdiOVp0VmMyTXRDWVVkOHN5T3FsQ3JXY1FOWnQxQVByUWllY0JleWpVRGtwX3Y0b1BKMGNSTWJURTRKakZGd9IBlwFBVV95cUxPN0dGd3dhbmR2eVhfZWI5MjNGSkJVVUlFSFM3cmcwby0yWUlxaUg2NFNsZks1TnotM05aczZOU2xvTHNKUVZRNFZFZmQ5c3FLVk9WU056c0tDQ2R0OGpWVGZheUdSOGV6LVBUeUc0cmJ6dF81b1BoTGNfeWVoVkc3QUVqM1lCQU5EZ3puNW1CWTA4NVhnUTM0?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-08T14:47:38Z",
+      "likes": 89
+    },
+    {
+      "id": "p_reading_news_3997023700",
+      "title": "Поэт Сахиб Мамедов: Я читаю произведения Низами, как поэтическое осмысление коранической мудрости -…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Azərtac.",
+      "emoji": "📖",
+      "sourceName": "Azərtac",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUERIZzNneTBHRGNMX1Bab2lCcEVhYUpYQnhEdlZtLW8xMUhnS1VLblI5YWxqQ19SYVQ5enJUUG8tNEF1a2pZTkg5djFDTGExWThDMTFMOElnRUo5ZEZTUlVFWWlMdVBzNlRUTVVxQThOOWFRUFI1WVY5U2ZiS3RpeTV5UmtNdlp3UURla3N0VVIzVXdkSEhwZTVaeFZRdXRqaG1QUUtZNUp2ZWNJT1RWdTU3N1ltdmk2WExqd0ZJU1Bld2FWOUdwT3JsZlREcndYRnh0QUJCQVg5WVpQUHh5amp3?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-08T14:41:00Z",
+      "likes": 72
     }
   ]
 }

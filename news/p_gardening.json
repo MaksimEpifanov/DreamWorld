@@ -1,9 +1,42 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-08T10:55:27.179164Z",
+  "updatedAt": "2026-12-08T15:32:11.114529Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_90343757",
+      "title": "Урожай на подоконнике: можно ли вырастить свой лимон и мандарин - Сибкрай",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Сибкрай.",
+      "emoji": "🌱",
+      "sourceName": "Сибкрай",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sUWJIS183eHhoYVkyT2pIcldDd2djNEFBbzU0bUtNc2ZvSDZOVWJ1bjV4MGdCQkVjSjg1N3l3THJsbkF5b1ZEVHY4M042XzZvbjl4d9IBVEFVX3lxTE1sUWJIS183eHhoYVkyT2pIcldDd2djNEFBbzU0bUtNc2ZvSDZOVWJ1bjV4MGdCQkVjSjg1N3l3THJsbkF5b1ZEVHY4M042XzZvbjl4dw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-08T10:34:52Z",
+      "likes": 86
+    },
+    {
+      "id": "p_gardening_news_2590491011",
+      "title": "В городе Донг Най женщина наняла кран для перемещения грунта с целью создания на крыше огорода для…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Vietnam.vn.",
+      "emoji": "🌱",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUVpDVXpRUUp5cEpKNUlNbjZzaDVCbl95aWtsekh4NmMxeEt3WWZGa0RoZHktNXhGa095Q3pORXlTV1AtQzk3aVB2TUhmNURBOUkzaG1FdWtJdHRhcllSU3ZtdzVMRWRPMlp2Wk03UzhBczhfelhLS0MzaUtBeUoxYmVxLUpIUmYwdEFaNjhIZzRyN2ZfaERWVnFUemFlUkRy?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-08T10:29:32Z",
+      "likes": 79
+    },
+    {
+      "id": "p_gardening_news_672027919",
+      "title": "Вместо крупных помидоров — красная мелюзга: 1 ошибка с лейкой губит урожай — вот как правильно поли…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Usolie.Info.",
+      "emoji": "🌱",
+      "sourceName": "Usolie.Info",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9Xa2s0UG9RRmFZbUxCZGwxbjZHdlh5YlVhVjJ1OWFPTlk1YXZJaWV4dHRPQ2pJd0JGN3lEV3hEX2lyNVc3UHc?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-08T09:14:00Z",
+      "likes": 11
+    },
     {
       "id": "p_gardening_news_81952386",
       "title": "Пышные зеленые огороды в образцовом жилом районе коммуны Тхач Кхе. - Vietnam.vn",
@@ -25,39 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-08T03:36:00Z",
       "likes": 49
-    },
-    {
-      "id": "p_gardening_news_1345823824",
-      "title": "Обычной клубнике на грядке больше не место: в 2027 году посажу 3 сорта-«великана» — ягоды размером…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Usolie.Info.",
-      "emoji": "🌱",
-      "sourceName": "Usolie.Info",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9YTkplVmJMb3U0S2laSzI3QXJnMW5fZU5kN3JzMFZUN04xQ3NxaWt5QVYzd1d6VWNTNkdlcTdiLW42M2xzRFE?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-08T03:14:04Z",
-      "likes": 66
-    },
-    {
-      "id": "p_gardening_news_4015091179",
-      "title": "Помидоры висят на кустах гирляндами до заморозков: не сорт, а томатный комбинат – мясистые, сладкие…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Vluki.ru.",
-      "emoji": "🌱",
-      "sourceName": "Vluki.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9jYjRWc084OEJSTmV6dW42VnN3bmhMQl9GNGtYU0lucUkxd1ZLaWktd2JyT3NibGhaOFdFSlZmZVZlZw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-08T01:45:28Z",
-      "likes": 68
-    },
-    {
-      "id": "p_gardening_news_2811127212",
-      "title": "Когда сеять огурцы, перцы и помидоры на рассаду в 2027 году: удобная таблица для дачников - Usolie.…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Usolie.Info.",
-      "emoji": "🌱",
-      "sourceName": "Usolie.Info",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1mY3BINUFMSDgwaEY2Y096OFQydzFWZS0teU4xWWR3OHVqbi1TNTVBZXNHOGpoLTl0OTNoVWF5d2lINHppZVE?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-08T01:31:46Z",
-      "likes": 44
     }
   ]
 }

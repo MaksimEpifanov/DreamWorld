@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-08T10:55:27.179164Z",
+  "updatedAt": "2026-12-08T15:32:11.114529Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_34943118",
-      "title": "Smart Eco Bin — интеллектуальная система мусорных контейнеров, использующая технологию Edge AI. - V…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
-      "emoji": "💻",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLWZtMnp5TVd0UnhOSGp0cnpIZ1QtSHYzdGRtZFBzd0o3RWt2c2ExVzliajdKbjlRMUl2alYyeVR6MXNuTk5UUUtySXc1b3ZUaHVlY1g0c09HTV80Ny0zUFB3SDN1WnlaTTZ6LU1DemQ1MWR6a2gxcklYUkxHYlJLWTROSVFtb3FDV21mRXBWOWxELWtRX0VHT3FCaE4?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-08T10:32:22Z",
-      "likes": 88
-    },
-    {
-      "id": "p_tech_news_251040951",
-      "title": "Без преследования цели: дрон с ИИ впервые сбил \"Герань-5\" на встречном курсе - 24 Канал",
+      "id": "p_tech_news_4245877847",
+      "title": "Как Китай строит цифровую диктатуру и почему Украина стала главным полигоном Пекина в преддверии 20…",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: 24 Канал.",
       "emoji": "💻",
       "sourceName": "24 Канал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVXRpTHY4bVFuYnRQZ0hRWTlkSE9rOUNXYnI3b2pmcFFIbUozZnAyTXJaYnNpU1BSLUJIQnlRUWg4enUxazRtSE84YjFaWEUxRmVYT3NEYk9Vc0pSR1JOdlhkVUdQbk91WWdQeFdCSnRacVFFMzFBSHIwZ1FOSlhjdkRjX2EzNUw0dlFCYk11ak5fOXQ1eE5Lcjk1aHBQVTI50gGmAUFVX3lxTE80Uy1iQlFDLWdHcDJqaUFpMVd1UXVRSnpJeEQ1OWlmdzNXNDZ5U2FfSVJ6RHRESXh5SW13aXk2cnJTWTUxUzlvM0xDUjMtb3R5SldBRE1nX0FleExpQkkwdlJJQlJYcVFJQ1dWUEhLcDhpSUV2VGFndXZzaTlBMlNBTTZtWmc4OTJFRkV0enJSSG9JSFFZU2c1NUJWdFo5d3l2WGw5dHc?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcG9kS2FpS09TcWhtWEdwcE5OLUlXQnZub1NwVVBMV0VvMlJoV0J0TTZQTjhpSE1rZy1MWkoyckx2Nl9hQXRJekNGdkJ3RjliMEJMWTBXYnZYSjNJNkstajVRWGJMZUZhSmxBaVo4TFZ1RjFNamQ2Y1k5UFBBM3lQTXF6NXJUWG04X3pQR0ZYZzB3NnlPQWFjNFlKWDNtZUI0TUpmTWRpVXVLcDVUQ3JMaXdJZUNCdU56VHVQa25TQkVGWk5pYzAxLTNZdXY4MGI0ZmI0M2Z1TXBCQdIB3wFBVV95cUxObFlfdlBfdWtDOENqVnMwR0NEZ0MzTTZxNGhBYkxEclFCSV9LaTNHWTEtQjV6Zy1OVFVGVkdUd29vaFFSY2d5QUZmSUs2di1YNXE0NUZWaW8zTkQxbVp4MmdrT3JJMTdVMTBNaUktSllIeFFkdFJxVUh3N0dON0ZLZDUwUENzRmhoR1B1MVNSVzRHU2dMZE1DU1ZBWDBDN2pXdkxqQTVZQkNXdkVpYnZ1amN6NmFieW9hN1l1UExDWDVkWG9pWkhOd25Gc3I1ZTZicWY1eDNJREJBWVBJZXZz?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-08T10:27:54Z",
-      "likes": 63
+      "publishedAt": "2026-12-08T15:01:37Z",
+      "likes": 68
     },
     {
-      "id": "p_tech_news_3228076364",
-      "title": "Alibaba представила ИИ, который создает видео до 45 секунд за один запрос - Телеканал «Наука",
+      "id": "p_tech_news_3056522512",
+      "title": "Школьник из Обнинска подменил электронный дневник, чтобы скрыть двойки - Главный Региональный",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Главный Региональный.",
+      "emoji": "💻",
+      "sourceName": "Главный Региональный",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRUVtbmkzVjJsbXJxVWFYZWdIU3psbFlDMk1IRHRJWnRvaHM4NTRIM2RFbXJVZHFpMVQ1LW9yVDVOSEI5NTEwWlNwUmF3VHZyOVVITlFUREl2d3l3bWZoUC16RWhzc01UYk04ellQLWNlR2lfaHBSWnlORGxUU01GWEl1Q2U1V3FsNGU4NTlqYUdBTmkxcGVYS1NMZEtMVDN4VGU0SkRyaVFNMkZSMk5uVw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-08T15:01:04Z",
+      "likes": 56
+    },
+    {
+      "id": "p_tech_news_2123174103",
+      "title": "WhatsApp научится освобождать память Android-смартфона с помощью нейросети - Anti-Malware.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Anti-Malware.ru.",
+      "emoji": "💻",
+      "sourceName": "Anti-Malware.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NeUJ1T0EwZUQ5Qkx6MDRVRUNjbGNhbVZGdkRSYlZhUkt0a0RKU05PSU1WMzBmSjlFZDFEdVkyaTl0TnRiYmpvaG5WTEVSQnJzMEN3R0hQVFB2TWEtQmxRMWlOX1FObmfSAWxBVV95cUxNUFlRZWVuOHlKR2VLcUx4RGlnem4tT0YtSDRwbjUxUmJMRm5OQlVPRGlPRmdVbEh1SDlVcldfUjMwQjJRMExOblRidlp4Y2lBUHNSUjFGYVVRTlNudXNaT0g0TWhFSnlyLWNDcWM?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-08T14:28:42Z",
+      "likes": 79
+    },
+    {
+      "id": "p_tech_news_1036252877",
+      "title": "Fleet 5 добавляет создание конфигураций устройств с помощью ИИ - Unite.AI",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Unite.AI.",
+      "emoji": "💻",
+      "sourceName": "Unite.AI",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WbjM1QVphaTVOMGpzeFAyQzE3UEoxV2NpdTVQWWdSSzIzcTZ5Q0w0RUgxTms0d2d1VktCdVBnc3F5cTNCM0xIS0FGQU91NzNkRGpDaFI0Um5nV2w1anhleEJPMDRHQmc?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-08T14:00:00Z",
+      "likes": 69
+    },
+    {
+      "id": "p_tech_news_3853529780",
+      "title": "ИИ провалил проверку на способность самостоятельно проводить научные эксперименты - Телеканал «Наука",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Телеканал «Наука.",
       "emoji": "💻",
       "sourceName": "Телеканал «Наука",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNUYxaDFKeW5qR2t6dmpWb3NwLXdfVDh2V3N2ZTNLNENZQmtPMC13TGwzVGlnQllkekgxUlZLQVdLM0lHYjBTWHkxNU5ScnEtQmxRcnZoc3dGZEhuOTY1Wm5QR0lPbWZsVnFoRUJHV0hxRDViS0xFNWFrcndvcnQ1ZG5OQ2FvaGJlYjBUdV9jNE8xajFSQ2k4Y2daeTJDRjlyT3lmNUtn?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNelRBTVBHa2g3NElVOVN1WFdkZi1MWE1JYUM5a0trcW5CbWg1Y3Rsd01YSDRqVjBJN3NjYWtrUkJSdDBONDRFYXFtbHRfc3NVQmxJVmtyUTREc1FSS1UtbVRpZDVoYkFfR3ZPc0RJdDQ4ZlJNOEZFRlJFZ0tWTklnLTVyOUlTUFdGRWQ5ZzFTeFdfVi02VFhfZVpraE9MR29Od1B5ZDMzbw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-08T10:12:55Z",
-      "likes": 28
-    },
-    {
-      "id": "p_tech_news_2128601235",
-      "title": "Выявление «серых зон», когда искусственный интеллект глубоко проникает в повседневную жизнь. - Viet…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
-      "emoji": "💻",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS3pIWFVNQjVKaE5SWnBydVZVMmdVYUpVeTM3dHY2WGhmZDdoeXpZNE5rTXQ2NVEtNFJFMnRXdTdOeFc2V0lkQUpuWXpXY3ViVko4S0RrenZSWDA3OTc3V1FjcWNUazlocUQtbjJqdVNFRnFrS2dKOUdTa3NndERxRjJselBlVG9QS1E?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-08T10:03:16Z",
-      "likes": 6
-    },
-    {
-      "id": "p_tech_news_1702758237",
-      "title": "LG расширит Sound Suite новыми саундбаром и сабвуфером, а телевизоры 2027 года получат новые ИИ-воз…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
-      "emoji": "💻",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZUxtbUQ4RHRIYlpVQzVHS1F5Q2wyckxlbW1ZMjZaSTdldHhmajcyTmZmQVB3WXBUYUFLWFh3ZlIzdzBHR0luaGl2c1Y2dUQ5YWc0U0N3MmxoTXc0OHlvRVFnZ055cDBOdUFBdnN3YlFaNVNmWWFjdnU4czA5bkJBOU9nX2QzTzBaakJkRzNjNHdSY3BUSndibmFKWE9rdEk4b1JucS1iQWlWUXdTVXgtM1U0OVItc3RkM0IxZ3k0RDA5cTFrQ3pmeU1QQmJ3djk5eHFOandQQWxYb2FqeU9GdkN6Y9IB4wFBVV95cUxNZUxtbUQ4RHRIYlpVQzVHS1F5Q2wyckxlbW1ZMjZaSTdldHhmajcyTmZmQVB3WXBUYUFLWFh3ZlIzdzBHR0luaGl2c1Y2dUQ5YWc0U0N3MmxoTXc0OHlvRVFnZ055cDBOdUFBdnN3YlFaNVNmWWFjdnU4czA5bkJBOU9nX2QzTzBaakJkRzNjNHdSY3BUSndibmFKWE9rdEk4b1JucS1iQWlWUXdTVXgtM1U0OVItc3RkM0IxZ3k0RDA5cTFrQ3pmeU1QQmJ3djk5eHFOandQQWxYb2FqeU9GdkN6Yw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-08T09:36:04Z",
-      "likes": 86
+      "publishedAt": "2026-12-08T13:41:17Z",
+      "likes": 72
     }
   ]
 }

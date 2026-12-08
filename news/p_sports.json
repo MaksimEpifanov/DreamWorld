@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-08T10:55:27.179164Z",
+  "updatedAt": "2026-12-08T15:32:11.114529Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_4135013303",
-      "title": "В КХЛ сейчас больше тактического разнообразия, чем в НХЛ. Почему? - https://www.championat.ru/",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
+      "id": "p_sports_news_2211674321",
+      "title": "Комтуа будет зарабатывать 45 миллионов рублей за сезон без учета бонусов по новому контракту со «Спартаком» - Матч ТВ",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
       "emoji": "⚽",
-      "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQzZKQm5LaHZxWEFCb2pqMXlHRDU1RWxlc2VfWnd6VjJIbi15X21tWTNETFhhX1hJYUNFY0c4aWxsVEpDamprU192bzhoaFVJWUtuMkFoZlo2Ynh3eDJ0NW4ydTZmOW1oSzk4bnFBal9BMXZDQU9PN05WNEJOcXo1aDhNbEotZmdkMzhpM3BlWDNZSGpCbDRBdk0zLU9HYTFSYXRhRlVaNmowcjhQTXFqM2NoN1JnZGY4cXlnc09mcG9zQQ?oc=5",
+      "sourceName": "Матч ТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSGQ3UW5uOHRWaW5DR193eTJobWtQOHktWWluUHl2bzM3UDdBNUVUR0RkbE5rV1l4c1llMkU5UE5kemE1LUQxQTRaSExabkFSalNmR25ITTRrcFpjTDU5c2YwS2t4Zzh2TWUzYXhvM01jOHJxY291dEVEeUdGOV9pTmtkSWt3V2xRdk0zem1JMlNMV2xyZnVEUHA2TnJJWTN4aW5uUW9aZ0NTcWY3b3MySU12MlF2S2l0c0tOeV8yN2Q5b2ZWQ2tDWnB4MGRNLVFOSWZJYWtDV1NXOFdWX1lnYWJqQk9QVjR6?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-08T10:30:04Z",
-      "likes": 78
+      "publishedAt": "2026-12-08T15:13:02Z",
+      "likes": 43
     },
     {
-      "id": "p_sports_news_2197457618",
-      "title": "Игроки НХЛ хотят, чтобы \"Виннипег\" переехал или был исключен из лиги - Allhockey.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Allhockey.ru.",
+      "id": "p_sports_news_2466063373",
+      "title": "Гостевой «Вашингтон» обыграл «Ванкувер» в матче НХЛ со счётом 4:2 - Newsroom24",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Newsroom24.",
       "emoji": "⚽",
-      "sourceName": "Allhockey.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ1lUTGtwaEE2YU5kWVFJam9FU09maVFJX2dyckNXamJ1aUdmUjh0Zk1kMWZkdE9yREtaeW1YVDN3cGVnakRDUzRZTWptQUkzQ3J4amtJQmk2VkFuaVJ0MUZXanNHcnhSV1liMHMzb0JBdXkwY0ZLUk90aTExN2JSLVNhdHl5cmxfZl9PMXItTFc2ZWVXdWRyd2ZFY1o5QUU1YW5fQWhpb0tVUlnSAaoBQVVfeXFMTS1NVE5yVmtWbW1yVWhyVjI1MnlwZWUwTTlpSDlrNDZLMUU2VERKRzRkeHp6R0RSc3ZpWmI2MUhCZDIzMloyY3ExMFRKdUIzZWI5MkZ3NjdWMjY5WVpCeEU2VVI2eHZob2ZuaUM5Z0pRdDhTN0dJZGZzbE1ZajZ3RWxsWmd1Wi1UcUlidG5hSVh2dUk2RGdGSXpFMFVSb3B5cnBLUkN1di1zcGc?oc=5",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZbzF4bWt4OW40WWFvMDBIVzFhUlJWbWNDajMybmhlTHhMZkRfWnlyVDE3QVQ3UjB2VUpxdWM4V1I1S0RwY29ldW1SelRMbG94ZjRxQUM5dFMyODVHSVAwM1FrVGFNSDVBdWc?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-08T10:28:00Z",
-      "likes": 79
+      "publishedAt": "2026-12-08T14:09:31Z",
+      "likes": 22
     },
     {
-      "id": "p_sports_news_3850676075",
-      "title": "КХЛ создала Медиарейтинг хоккеистов: рассказали о всех деталях - Sport5.by",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport5.by.",
+      "id": "p_sports_news_1374968227",
+      "title": "Дочь тренера «Авангарда» Буше подписала контракт в женской НХЛ - omskinform.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: omskinform.ru.",
       "emoji": "⚽",
-      "sourceName": "Sport5.by",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOVZxX0hIN2Y0VFZLeWt5clUyRUhVRnMwS0xNaVZKMi1WU25vRWlRYnZKRk5DT2ZNaDFMd3hiQURHWHI1eEtfV2lOdHB0ZWF2eHJTSXFMaUZjY2VPaGNzMUtlN2JpczFaTTNSREM2c3hST3M5Uk5ONmt4d1BNakhPcGZ0bThSQ1lNRmltLUxVZlRBUEd6WU40VUdqRXpoZlhfMnhuMlg3WU56djZIbWNIWVJ0TFM4SmwxdHM0MUR3cmRxVmc?oc=5",
+      "sourceName": "omskinform.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1DdEM4WnhvaGt4REo2S2JRRHV3UHU3cm5Oa2wtRDkySmVCUVlCZVZwUGJfakVGY2ZXTjh6RkRNZ240QVhNVkVGTg?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-08T10:24:51Z",
-      "likes": 86
+      "publishedAt": "2026-12-08T13:44:00Z",
+      "likes": 45
     },
     {
-      "id": "p_sports_news_3478722892",
-      "title": "Михеев прервал безголевую серию дублем, но «Тампа» проиграла «Коламбусу». Кучеров пропустил третий…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
+      "id": "p_sports_news_4162298262",
+      "title": "\"Спартак\" вернул экс-вратаря НХЛ спустя полгода после расторжения контракта - Sport.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport.ru.",
       "emoji": "⚽",
-      "sourceName": "sport-express.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNN3pLaUl4X3QybUhBdThtbFdxN05TdVcxd1lNQXdJVnZWVnc0QnhNMVhoY3hHUDhxQjN3QV9naHd4YXJZc2ptU2M1cHo4bUxOR2Q0RnlQYS1QUnhlTFlBa0Jia2dNQTdoblUyM19tMVlQa3dMdF9IamN3dGI2ZkpEUmNwS2x0V1VSa2tFSUhXeVhua0F1RGdjdUtQYlkxQmNwVXZ4NUZrbnRhMjllbURXc3NJSFlnRmlORHVRQTExUXJFSkdTN1RYUXM1X3JCWlVzY01QQkhfdXVoVk5IYWhzUUJlYXFGWGNobVdkcl9IZVE0QQ?oc=5",
+      "sourceName": "Sport.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaWV6d01Tc3VaQTVKN0haUzh3c0Vsd18tV3JTMjBUcDBCdDRPd0pkZWpOMklVRzVTWVJ3djBXLXlhYTJ2TFVZV3RGUDVMemtoOW9mS2hSbXJ5cWktNjNMUlJWaWV3S2hYLXp5YVAxcGNZdTI1OERqR0Mzcnp3LTN5SmpLRC1TdmNaWG45UUVNYWNEOW1SSDFYMWU1RHB2aW9lRmZ2VXBsZ09Zb3FjOHhyWXhLOXNRcTRqXzRz?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-08T10:00:04Z",
-      "likes": 40
+      "publishedAt": "2026-12-08T13:16:08Z",
+      "likes": 27
     },
     {
-      "id": "p_sports_news_2291650842",
-      "title": "Рябыкин: в ЦСКА есть излишний консерватизм, более агрессивный хоккей был бы эффективнее - www.champ…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: www.championat.ru.",
+      "id": "p_sports_news_2903193312",
+      "title": "Георгиев заработает 35 млн рублей без учета бонусов в «Спартаке» и летом попробует вернуться в НХЛ…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
       "emoji": "⚽",
-      "sourceName": "www.championat.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNjlFVGxFZkxPTUNnTVhJNEZic21HdW5WV2FnR0U5UkxlbDJ6cnZLbXdaZ0pkQmIwUHhGNkV0V1lEVEJ2VDVwaXJfVC1EWDhscEgyUG5mblE5U1JaZEp5c1JFRkhLLWU0aU15bmVla1lnclV2eWRZcGltbjN1WU1QcFFHSHlSRHAxYVJwNU4wd2E1cTVQQWJZaWV5TFdZSDRmM3VNUVFLOVFJdlRCeVNzNUFSTWdKXzVDdjZwUlp1R1Y1T1VVbHNVckJNR3cwYlM1ZXZ3?oc=5",
+      "sourceName": "Матч ТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMU9YU0ZVOUNDSTNjUWc1X2NlTnB5RFhpZVdzMDVRMkF5RzFEcmV3MmVSanVZM3pzbFdOTkFWNHdtT2htSndUZEpmNGlHcWVfVHZPWXg1VzhaelZaMEtyQW8yQ2l3XzZkTTZHYWpRbmd4bVJoSWs2VDZ2TUhTMm1TY3dta2pwZk5lX25feHJQN2VubmF1dmF0OFBsYnc4UENFTGg1SjdqY2NCUjR2SVp6UjBVS1hJNUhkZHk4Z2d3bkZTUkVxMXFNTDJtbEtxR0lSeHFEd2J0N2lDRUY1TFQ0Qjd3?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-08T09:51:04Z",
-      "likes": 4
+      "publishedAt": "2026-12-08T13:14:28Z",
+      "likes": 82
     }
   ]
 }

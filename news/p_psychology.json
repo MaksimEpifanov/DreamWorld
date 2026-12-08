@@ -1,9 +1,20 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-08T10:55:27.179164Z",
+  "updatedAt": "2026-12-08T15:32:11.114529Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_psychology_news_3632523862",
+      "title": "Психолог Бузынникова рассказала, чего не следует делать партнерам при серьезной ссоре - Новости Сар…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Новости Саратова сегодня | Саратов 24.",
+      "emoji": "🧠",
+      "sourceName": "Новости Саратова сегодня | Саратов 24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTXJIdFFQTWk2QkJrU0JnTVNJdjZyMGZ3Vy11OHBTVGE4QmNDV21kZGlBZXktTmtVZ2phLU9GQXBlY1FsbEl4bXI5dkJPTWpJWU5MeDNWX2k1elotU0lmT09iLUMyRlNZQ2dFTG5NQWN5WktweUdoZ2NCdHlNeDI5eV9kN3Y5YkJnVWZrWm1TSm1jMi1IcmtaQnR1bnBUNF9KMkk5UXNtWDFvTkg2Z2VRc9IBtgFBVV95cUxONFVuNGF1ZENldHV6UE9aUzV1ZkVfNDZwR3RhWVNsT3RSckpBNFdXWm1GM0lNZkkzZ1NCakZodU1OX2pqR3FOMkUtanZBY3F4S1VBTjB0Rlg5aWlKa1hfR283ZHdwNjVsN3R1MGFnZkxWWHE4QjhXYVFxSXlxb3k3N051WnJucEdveFpMZ0o1bmFpRkQwbVpCWUlTTDJwMC1lZU5oZGdTX0hzNVpuMWpWRVdLZ0tHdw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-08T12:15:00Z",
+      "likes": 39
+    },
     {
       "id": "p_psychology_news_1965480396",
       "title": "От любви до ненависти не один шаг: психолог объяснил разницу между чувствами и эмоциями - Новости К…",
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-07T18:00:25Z",
       "likes": 27
-    },
-    {
-      "id": "p_psychology_news_345163620",
-      "title": "Психологи отметили влияние свободы выбора на психическое здоровье и отношения молодежи - Вятка-на-С…",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Вятка-на-Сети.",
-      "emoji": "🧠",
-      "sourceName": "Вятка-на-Сети",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU1Y0ZlktQWtpUldXcDVQZjltVThHb0d3aDhiRGprNXBvbG03di1ZRzdpeW5sUDU2dVpma2o1eVU2ZF81Qnprd2hEUzl1R2RwQlpESXNRdW5UdHZxZmRLOGEzMks1bXlhVXowcWxTNjJrVnNVVl9iMWVRQ2lJZnJlRVN0c0cwVzhfR21zTVUtRkhSZHJRZXhVLUhZYng0Ymlha2QxWXBjZ0VLRm1YZWZjQ3czX1JBR1czYlZjaE14V21UejZ3NVJ0d1dxdHM?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-07T17:44:04Z",
-      "likes": 18
     }
   ]
 }

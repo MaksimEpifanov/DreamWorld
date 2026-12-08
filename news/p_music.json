@@ -1,63 +1,63 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-08T10:55:27.179164Z",
+  "updatedAt": "2026-12-08T15:32:11.114529Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_music_news_2008064019",
-      "title": "«Фирма Мелодия» выпустила новый альбом Настасьи Хрущёвой - Музыкальная жизнь",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Музыкальная жизнь.",
+      "id": "p_music_news_592245596",
+      "title": "Гитарист Radiohead Джонни Гринвуд и израильский певец Дуду Тасса выпустили альбом Jalsa - NEWSmuz.c…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: NEWSmuz.com.",
       "emoji": "🎵",
-      "sourceName": "Музыкальная жизнь",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE96cV9iLXpZOWhrTzdMa2NvNWpaZl94am9tTWdFNlp3a0NhbWgxSXZNU3ZWX3Y2bDZUS25pMVBVQmhIMUp5bV9WWXp0WnozSV9FMVhQLVpIZU80eXZPcjhNclVQblRpTGY0VE1kWjhiYnZIUQ?oc=5",
+      "sourceName": "NEWSmuz.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ3EweG5VajRfUjl3Z1hMQ003R0JSeDNCSlh3WEFSQTZGdkE2VDctYmxTQUpsYkdMZHhGZlZoSmFYZGhOdFJpdnBNamstTXRZM2hjMFdaVkhuQzNJTkctUU5pWExfRDZTWVVna21nUVNydTlWTTFuRVFlU2hpelJXbk5sc0s4Vkk1dGpaOFFkQ3BORDZwei13QzFZUk5zY296QWtLZFpaZ2JiZWt2MUdJc0c1TG52dw?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-08T10:41:41Z",
+      "publishedAt": "2026-12-08T13:52:39Z",
       "likes": 16
     },
     {
-      "id": "p_music_news_3024609123",
-      "title": "Локо, релиз нового альбома «Лёгкие мысли»… Большинство текстов песен написано хангылем - 스타뉴스",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: 스타뉴스.",
+      "id": "p_music_news_3727268176",
+      "title": "Miyagi представил клип на композицию Zatoichi с нового альбома SUSPENSE - Осетия ТВ",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Осетия ТВ.",
       "emoji": "🎵",
-      "sourceName": "스타뉴스",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vYk15WWFhVW5mUDdORmpxb0NXNXpZLWhENmpvaEhwMFVUU29iUlFROTcwQ2ZlZ2FYZDRrbzA4djdoaHI3YzBCb0ZJTmQ5QzFZQjY0TGdjZzJpS0c1NFY1ZlRoTzFoajUzWDk5S3ZrNTRKcU9nS0M4Tw?oc=5",
+      "sourceName": "Осетия ТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ09YSkl6V0dpTEdWZVc4SEt1bmJTb0pnRTlMdjB4ZUt4eWtkeTBGY3ZXcjRqcnV2eXVSRFJLbWF3MVltTE5zeGRyZnZQbGx2cGU5Z3pzUnpJRC15Zk9kRGFzS1ZWUzFYNnZVZmxFMl92aGNETW9uSFBtVmlmajhOeC1DbVJSR01Fc2xaanZ0aWpFdmtXazJwNjcyVVE4V0VVdzVpUWNVM0s?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-08T07:13:39Z",
-      "likes": 47
+      "publishedAt": "2026-12-08T13:28:51Z",
+      "likes": 39
     },
     {
-      "id": "p_music_news_3880782683",
-      "title": "Tangerine Dream выпустит в январе новый студийный альбом Level - Hi-Fi.ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Hi-Fi.ru.",
+      "id": "p_music_news_1259687717",
+      "title": "JANE AIR показали исполнение песни «Нелюбимая» с оркестром — НАШЕ Радио - НАШЕ Радио",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: НАШЕ Радио.",
       "emoji": "🎵",
-      "sourceName": "Hi-Fi.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5oc3BJcjVQZ0JSUWhVa2ZocmNzaktLNkdHTmRyNE9lSDc5ZE50VzNwSERzZGMtSVJMVlZtV2NJTGl0T1JKX1BR?oc=5",
+      "sourceName": "НАШЕ Радио",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSzctTnMtSkU5VS1kMFY2WG8zS084MzdWYkdmWUNYWGw5Y01HU2wzUldsMVR2dFRGYWw5dF9DWHZpQzY3bllZcFVxSFNaRFEzbmpZandtMlQxVjNBRy00MEFlR19IZ1J1N3hmZXMtYl93dlkxU0RySEdYaGNYaVRNQjdKSlN0ZThBNVNKa9IBkgFBVV95cUxPb3Q4QXhLTjAtWHB4bXBUX24tTllYMm9zLVpqN0dWalNtN0F5WXZGY2lzVVViRjdBenZ3eWNLbEktZVV5SlEwSkgyYW1OSTNMZG1ITmtuVTZDQnpldzFNY003cDROUGlncGZ0UGNhRHR5QVlOQkI3T3lBQU1qTlRqYXpuQWVKRHpxYUg3UmN4OXhCdw?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-07T16:00:06Z",
-      "likes": 30
+      "publishedAt": "2026-12-08T12:46:18Z",
+      "likes": 43
     },
     {
-      "id": "p_music_news_840929064",
-      "title": "Slayyyter, Mujuice и потерянный альбом Morphine: что послушать на этой неделе - Собака.ru — Журнал…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Собака.ru — Журнал о людях в Петербурге.",
+      "id": "p_music_news_1722431503",
+      "title": "Вышел в 1973 году, но до сих пор входит в топ-чарты: какой рекорд побил культовый альбом Pink Floyd…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: ФОКУС.",
       "emoji": "🎵",
-      "sourceName": "Собака.ru — Журнал о людях в Петербурге",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1STkRndjRiVnBYbjlkSUJoVGlhaWJwM1BsRU9ScnhZMHRsMWJyanlFTzJ0V3VxdVAxbHNjZlBZeW9sdE9uRmt5cVJmNzBqWWZvMEFhdXJPNER2QQ?oc=5",
+      "sourceName": "ФОКУС",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLV9nRlprdFJMWkJ5OWs2SlIwaThjVEFSNTRoNXpFNDNBbWNFWXF3bWFjN0Faa25LNmc4SW93TVFaSlRUNXhXWW5tOXB6SDlqbkRzLURZX0pHV1dFWnZ5NjVzQXowaXBnbjEyX3hXSkRzRmNQcHpzd19VcGJrR2llUXM0Z1FJcWl5a2NHd0VuZmtCYWNlX2p6UTgzbVRJSHh5ZW1QdDVGY3dIc1UzSFlyYTQ5RGZZaTVFNE56Y2Jpc1V6Z9IBxwFBVV95cUxNSXdlNzM2R19qdU53Q2ZHQU80d3dyeDY0Q0pNSGdTcmNVdFB1RjRRNXEyVGh3T282Vi00Yk15ekRjZEt3TEVwWExmVHNuZFFtMnQ4MW4xd0ppcDJkdnBrWF9QQnZ3Rmo4U3NZZFZXeWlTakhiM21kOUJiNHh1elJra2JwV0hOSjctOHBJRTAxREQ4dWE5QkI0N1paU3BnZ1lPdnpOalI1ZVB3WWVsVEwwNmRSVWZQV1FQMm81MFhUb1I4aVVkWU9j?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-07T15:14:00Z",
-      "likes": 21
+      "publishedAt": "2026-12-08T11:54:00Z",
+      "likes": 88
     },
     {
-      "id": "p_music_news_377942655",
-      "title": "Певица, родившаяся в 2003 году, оказалась в центре внимания. - Vietnam.vn",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Vietnam.vn.",
+      "id": "p_music_news_2794423355",
+      "title": "Карди Би работает над третьим альбомом и готовится к туру в 2027 году - Soyuz.Ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Soyuz.Ru.",
       "emoji": "🎵",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mdkp4aHppQTg2djhlN1dpU2hHY2R1NFBwMWFrMGUwNXM2Mmx5R295eTZrOFFsd3ZEengwWHFSQUQ5UnR2eVVHaEpFYWM5UUVmcUppTWdzeHFvNnItWmhqbHBJSHZuMHpXZ0FlM19peFY?oc=5",
+      "sourceName": "Soyuz.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZGU4UzNCY3NsVjFxMEFBYkkxaXJ3N3dEM1pLOFowc2NTV1JfMWFqZHNyZDhHRXFkT0Y0QkJsbF93ck9zTnlZR1M1dTd0cDAwN19UOWQtbWRvUUI4b0ZuSHBmU2ZPcDUxOUxwNTRoQTQxZ09Lb2RfeFJrQjhMSWZnREx1VHQzY0EtQUNhX0lOVXlRaHhmNnV0UGVn?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-07T14:34:20Z",
-      "likes": 26
+      "publishedAt": "2026-12-08T11:28:37Z",
+      "likes": 79
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-08T10:55:27.179164Z",
+  "updatedAt": "2026-12-08T15:32:11.114529Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_finance_news_3818042204",
-      "title": "В Минфине РФ назвали приоритетные направления бюджетных вложений - РИА «ТОП68",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: РИА «ТОП68.",
+      "id": "p_finance_news_909800933",
+      "title": "В Тамбове обсудили проект нового бюджета: социальная направленность и поддержка инвестиций - https:…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: https://novostitambova.ru/.",
       "emoji": "💰",
-      "sourceName": "РИА «ТОП68",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWFd2Q1IwVzBiWkY2ekpmZVBwYlhYOW53Mndoam9vbE5pT0swTWVJMENnTmJ6dUJQNG8zZHpzNG9IUVgySUxyanlneDI0RVNhR3FPdkkyQWh3eGVrZVpSR2lfRzFocXRNM1U1QU5LM19tRE5pNDI5WkJjMDZTYjJqVDB2cVNnN3JxY1c3ZDAzUi1WcXdDWUNnaUhYX3RsYTd3bVR2WXAyVHZ3MnVsU2Z1ZXpSLVlFWU0?oc=5",
+      "sourceName": "https://novostitambova.ru/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tb1RxZkl4eU5QTTV4ODJ6OFJDZmVldE0tbTE2UkpvTTYzMDdscHE2REcwSDE5TmZ0a2lrRTZ2UXh3YXpRRDFiN2FvbUNkZ1c5djNmUUVVVjk?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-08T08:32:00Z",
+      "publishedAt": "2026-12-08T14:01:21Z",
+      "likes": 51
+    },
+    {
+      "id": "p_finance_news_1299897172",
+      "title": "Путин заявил о возможном превышении ненефтегазовых доходов бюджета на 2,5 трлн рублей - Электронная…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Электронная газета «Век.",
+      "emoji": "💰",
+      "sourceName": "Электронная газета «Век",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWXdUY2pZUXctM0sxY2VGTUVJOG1FY2VGTDA1ZzRhRjk3TFNZck5UOVZaNXJJejdzOEJVSU5HNmpnZklrMmk0Vk5zaFpTUktwZ25vNU1qWEVMV2NDVUltUkl6aDBvYnNjOUJndUhDSWJzbDZjQUl2anNqMTJWbVQ0YUFzSWhxRVJTcURtYnBORFl3V2hNVGpCN2wwUkR4TzhfSnB1RTV3SQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-08T14:00:00Z",
       "likes": 42
     },
     {
-      "id": "p_finance_news_1963894612",
-      "title": "Хошимин предлагает добавить к бюджету компании Becamex почти 1 383 миллиарда донгов государственных…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
+      "id": "p_finance_news_821009777",
+      "title": "Путин: доходы бюджета превысили план, а ВВП продолжил рост - Клерк.ру",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Клерк.ру.",
       "emoji": "💰",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMzk2VkhCUFdMSHIydUlrZHgzdWN5SlhtWUVabFRvTElFZnpRU1dhNTVVMTdHczN2bTk0RFRvOTA4NEpSNnl6eFVKY1doNkp1UDQ3ZnNYMllOWlEwREd3VV9ycEZhb290ejA0OTlTalZSQzd6a2VTWWRtSE9CSGxCc2dpTEFZcTlybzUzTjdOVldFdTJraGc?oc=5",
+      "sourceName": "Клерк.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5iejhkSV9jVEk0TVY4OHRYVTJTRnEtQ1BJT1ZPZm9MVkFDV1dqSTBPS1ZsMDBWR2dvdUZqWXpzczhSQnJMaGh3bGx6emU0Zw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-08T08:26:15Z",
-      "likes": 43
+      "publishedAt": "2026-12-08T13:53:23Z",
+      "likes": 56
     },
     {
-      "id": "p_finance_news_1614187724",
-      "title": "Сбор доходов от внутренних продаж в провинции Бакнинь превысил годовой целевой показатель на 13,9%.…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
+      "id": "p_finance_news_123625311",
+      "title": "Что рассказал Путин о состоянии российской экономики к концу года - Ведомости",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Ведомости.",
       "emoji": "💰",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa0VoUFNoY1FYWmM2ZVhnRlAxUFIzZk1RVDNSRjNYcFl6MXJHaWhBQWVab1ZsV3J2U0NDUXRJYjFlbG11S2pGOWxrY3dCY2Y4M1RkRGNtVkN0RmJrMzFXX21Ock9Wd0VrVjJ5ZXY2QUh4enNJcG1ES3RGbjQwblFmTXQtSmE?oc=5",
+      "sourceName": "Ведомости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTVUyTVRGV0g2WXdCT0F2T1lPNWJpelpDeEZzdW5icTNwY0FDU0FDT0ZmTFRINXFVc2JHQVU3dXhHS1RXWHBLQ1pIZjBXSHVTbHZuWjB4Y2ZFek84OFp4VDdvdGtuQ20tYjA5Y1JLYlAwMkdJZ1hYTnREZnBVYlVuOU91QUx0TWlqTW16UDl3VXRkdzg?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-08T05:59:10Z",
-      "likes": 72
+      "publishedAt": "2026-12-08T12:53:01Z",
+      "likes": 50
     },
     {
-      "id": "p_finance_news_1144099409",
-      "title": "Как ускорить накопление чистых активов до Нового года: 5 принципов управления денежными потоками от…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
+      "id": "p_finance_news_3285894965",
+      "title": "Финмульт «Смешарики: праздник по плану» в Москве 11 декабря 2026 - Мои Финансы",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Мои Финансы.",
       "emoji": "💰",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNenZGTS1sY2l0dDQ3SDVoUHh2TnE2cEV5Z190UmlBYy1KZE1TV1pHU0FWejRDUlRqeG1talN0N0k4TjNzc3VNM3FJbzkyeXBEdHRYc29QbUhqdW5DY0dGdG83bUhrODlETXpxMk4wcnpFUThBM0d1QnVaN2hNdnB4Unl2aUREMlhTMHg1OUhySURiemVXeHZ3RWJaQXRsM3d3Ty0yZ1ZGUFN1QTloenNIV1BCX2p1MzlRUjR6U0hLblZSbG04?oc=5",
+      "sourceName": "Мои Финансы",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNE5LdFhESW1DMFFLZGN2aXhfdF92M2E0TGpXN1VNM0lsVmczZXI3Y2RQZFVyNGhOV2gydFgwam5naGV2NTZhdmRTNGNJc1VlaVhiTll2QTJaRGp0bUxHTGRFR0IzX25HNGpGeXR0QlN3S0w3VWdiNHhISG9IS0JXZThNcXI1dDkwcWxHeFlmWVgwY0MtMDhrQWwtQ3lPeVNfOVBqamdrZw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-08T03:23:28Z",
-      "likes": 65
-    },
-    {
-      "id": "p_finance_news_1009630775",
-      "title": "Министерство науки и технологий утвердило 19 стратегических технологических проектов с бюджетом бол…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
-      "emoji": "💰",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQa2otUmtCaEJxWk9Ya3dWRnlxUW1CSlhENjQzck16YWhsMmJGWVFJZUpmcUhMaV8wVTYxNnZ0cks2WjBXQ1RmWkZmSkhISVlZNUFrV3RZTUR6X2IxbWdIYWRURllEWVhmaW0wZXMxa3RfNU9lRE9VQi14cTZzck5CSUh0SlBGUjhpSXlmUFZhMEFQNEJmbjgxdkV0czludWJoeWZpOWpSVQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-07T14:04:52Z",
-      "likes": 39
+      "publishedAt": "2026-12-08T12:00:08Z",
+      "likes": 91
     }
   ]
 }

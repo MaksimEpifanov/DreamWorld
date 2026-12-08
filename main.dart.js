@@ -77414,9 +77414,9 @@ q.push(new A.c4(new A.aPJ(a,c),"\u0427\u0430\u0442 \u0441\u043e\u043e\u0431\u044
 q.push(B.M)
 q.push(A.bI4(!1,c))
 q.push(B.M)
-q.push(A.bF8(!1,c))
-q.push(B.M)
 q.push(A.bI6(!1,c))
+q.push(B.M)
+q.push(A.bF8(!1,c))
 q.push(B.M)
 q.push(A.bHG(!1,c))
 q.push(B.M)
@@ -77696,35 +77696,38 @@ A.MS.prototype={
 X(){var s=null,r=t.A
 return new A.afs(A.ap(["home",new A.bm(s,r),"genres",new A.bm(s,r),"news",new A.bm(s,r),"events",new A.bm(s,r),"discussions",new A.bm(s,r),"people",new A.bm(s,r)],t.N,t.yi))}}
 A.afs.prototype={
-A(a){var s,r,q,p,o,n,m,l,k=null,j="discussions",i=this.a,h=i.c,g=i.d,f=this.d,e=A.ag(k,new A.a36(h,g,i.e,i.f,i.r,i.w,i.x,k),B.o,k,k,k,k,k,f.h(0,"home"),k,k,k,k,k)
-i=f.h(0,"home")
-i.toString
+A(a){var s,r,q,p,o,n,m,l,k,j,i,h=null,g="discussions",f=this.a,e=f.c,d=f.d,c=this.d,b=A.ag(h,new A.a36(e,d,f.e,f.f,f.r,f.w,f.x,h),B.o,h,h,h,h,h,c.h(0,"home"),h,h,h,h,h)
+f=c.h(0,"home")
+f.toString
 s=this.a.d
-r=f.h(0,"genres")
+r=c.h(0,"genres")
 r.toString
-q=f.h(0,"news")
+q=c.h(0,"news")
 q.toString
-p=f.h(0,"people")
+p=c.h(0,"people")
 p.toString
-o=f.h(0,"events")
+o=c.h(0,"events")
 o.toString
-n=f.h(0,j)
+n=c.h(0,g)
 n.toString
-n=A.ap(["\u0413\u043b\u0430\u0432\u043d\u0430\u044f",i,s.a,r,"\u041d\u043e\u0432\u043e\u0441\u0442\u0438",q,"\u041b\u044e\u0434\u0438",p,"\u0421\u043e\u0431\u044b\u0442\u0438\u044f",o,"\u041e\u0431\u0441\u0443\u0436\u0434\u0435\u043d\u0438\u044f",n],t.N,t.yi)
-m=A.ag(k,new A.a38(h,g,k),B.o,k,k,k,k,k,f.h(0,"genres"),k,k,k,k,k)
-l=A.bI5(!0,h,!1,g.c)
-return A.ek(new A.b6d(e,new A.MR(h,g,n,k),new A.a37(h,g,k),m,A.ag(k,A.bHG(!0,h),B.o,k,k,k,k,k,f.h(0,"news"),k,k,k,k,k),h.a==="p_fishing",l,A.ag(k,A.bI4(!0,h),B.o,k,k,k,k,k,f.h(0,"events"),k,k,k,k,k),A.ag(k,A.bF8(!0,h),B.o,k,k,k,k,k,f.h(0,j),k,k,k,k,k),A.bI6(!0,h),A.ag(k,new A.a39(h,k),B.o,k,k,k,k,k,f.h(0,"people"),k,k,k,k,k),h,g))}}
+n=A.ap(["\u0413\u043b\u0430\u0432\u043d\u0430\u044f",f,s.a,r,"\u041d\u043e\u0432\u043e\u0441\u0442\u0438",q,"\u041b\u044e\u0434\u0438",p,"\u0421\u043e\u0431\u044b\u0442\u0438\u044f",o,"\u041e\u0431\u0441\u0443\u0436\u0434\u0435\u043d\u0438\u044f",n],t.N,t.yi)
+m=A.ag(h,new A.a38(e,d,h),B.o,h,h,h,h,h,c.h(0,"genres"),h,h,h,h,h)
+l=A.bI5(!0,e,!1,d.c)
+k=A.ag(h,A.bHG(!0,e),B.o,h,h,h,h,h,c.h(0,"news"),h,h,h,h,h)
+j=A.ag(h,A.bI4(!0,e),B.o,h,h,h,h,h,c.h(0,"events"),h,h,h,h,h)
+i=A.ag(h,A.bF8(!0,e),B.o,h,h,h,h,h,c.h(0,g),h,h,h,h,h)
+return A.ek(new A.b6d(b,new A.MR(e,d,n,h),new A.a37(e,d,h),m,k,A.bI6(!0,e),e.a==="p_fishing",l,j,i,A.ag(h,new A.a39(e,h),B.o,h,h,h,h,h,c.h(0,"people"),h,h,h,h,h),e,d))}}
 A.b6d.prototype={
-$2(a,b){var s=this,r=null,q=t.p,p=A.a([],q),o=s.a,n=s.b,m=s.c,l=s.d,k=s.e
-if(b.b>=1100){o=A.aj(A.Q(A.a([o,B.A,n,B.A,m,B.A,l,B.A,k],q),B.p,r,B.f,B.h),1,r)
-n=s.f
+$2(a,b){var s=this,r=null,q=t.p,p=A.a([],q),o=s.a,n=s.b,m=s.c,l=s.d,k=s.e,j=s.f
+if(b.b>=1100){o=A.aj(A.Q(A.a([o,B.A,n,B.A,m,B.A,l,B.A,k,B.A,j],q),B.p,r,B.f,B.h),1,r)
+n=s.r
 m=A.b2(r,r,n?24:8)
 n=n?320:180
-p.push(A.Y(A.a([o,m,A.b2(A.Q(A.a([s.r,B.A,s.w,B.A,s.x,B.A,s.y,B.A,s.z],q),B.p,r,B.f,B.h),r,n)],q),B.p,B.f,B.h,0,r))}else p.push(A.Q(A.a([o,B.aq,n,B.aq,m,B.aq,l,B.aq,s.r,B.aq,k,B.aq,s.w,B.aq,s.x,B.aq,s.y,B.aq,s.z],q),B.p,r,B.f,B.h))
+p.push(A.Y(A.a([o,m,A.b2(A.Q(A.a([s.w,B.A,s.x,B.A,s.y,B.A,s.z],q),B.p,r,B.f,B.h),r,n)],q),B.p,B.f,B.h,0,r))}else p.push(A.Q(A.a([o,B.aq,n,B.aq,m,B.aq,l,B.aq,s.w,B.aq,k,B.aq,j,B.aq,s.x,B.aq,s.y,B.aq,s.z],q),B.p,r,B.f,B.h))
 p.push(B.aq)
 p.push(new A.a35(s.Q,s.as,r))
 p.push(B.aq)
-q=s.f?1280:1600
+q=s.r?1280:1600
 return new A.e6(q,B.aE,A.eo(A.Q(p,B.p,r,B.f,B.h),r,B.cP,B.a7),r)},
 $S:435}
 A.RC.prototype={

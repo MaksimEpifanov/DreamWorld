@@ -1,9 +1,31 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-08T10:55:27.179164Z",
+  "updatedAt": "2026-12-08T15:32:11.114529Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_selfdev_news_1804846985",
+      "title": "Контрастный душ, продуктивность и доска позора. Акценты зрителя на играх 15-го тура УПЛ - UA-Footba…",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: UA-Football.",
+      "emoji": "🚀",
+      "sourceName": "UA-Football",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUjNOY2tvTDI0ekNJVTM5SnBOYWozVjV2Tmd5LS1CQ1RUWHF4QVZOVlBxRU95V2ZIR3Q2SE5qVHJpTkNzLVoyMnZIYzVPaUIzcndlS09fYWZXaUVXTFZPeWdhald2X1VESlV4Sk1yVTdvb2Fqa3lROEZxQUFUbzhKQlVaN3NoRWdyTlNrc2tnR0RnMDlIUllyQUhxeHp6RGJnQXV6MlBtVVdVQ1pONmZTTWk5Q3dzYzJvZlJWVzVEaU9JR3o5dHhXSTVjYVFiUk9GSnpucDB4aHZ2emlPTkE?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-08T13:15:18Z",
+      "likes": 43
+    },
+    {
+      "id": "p_selfdev_news_3654750232",
+      "title": "Двоеглазова — о соревнованиях в Венгрии: «Участие в таких турнирах дает новую мотивацию» - irbis.sp…",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: irbis.spb.ru.",
+      "emoji": "🚀",
+      "sourceName": "irbis.spb.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeVdHdzFpN2VUalBJbnNjYVk4WmgtVHQ2NG5GZ1hBTWlidS14QkhtUzdGR1FPMW9GZkhfcHVQLWlQWmhUcFhFaHdWbnFjY24wMEpWQUxYQS1DbThQMHRYc2hWaFpsa0pnRV91NHQ1NlUzeHFURnVBczFNMG5UWEgzeGNqVnd1aVdWM2o3ZVZJMnI3dm1rMGZZcTd5RlFBLU5wdWt5MUpMTm85UWpNeGdlcFpXcmYyUkx3Q0JYdWdZWFpyMEhBRWc?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-08T12:35:39Z",
+      "likes": 74
+    },
     {
       "id": "p_selfdev_news_1487818433",
       "title": "Вторник оказался самым продуктивным днем для работающих костромичей - K1NEWS",
@@ -27,17 +49,6 @@
       "likes": 66
     },
     {
-      "id": "p_selfdev_news_3654750232",
-      "title": "Двоеглазова — о соревнованиях в Венгрии: «Участие в таких турнирах дает новую мотивацию» - irbis.sp…",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: irbis.spb.ru.",
-      "emoji": "🚀",
-      "sourceName": "irbis.spb.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeVdHdzFpN2VUalBJbnNjYVk4WmgtVHQ2NG5GZ1hBTWlidS14QkhtUzdGR1FPMW9GZkhfcHVQLWlQWmhUcFhFaHdWbnFjY24wMEpWQUxYQS1DbThQMHRYc2hWaFpsa0pnRV91NHQ1NlUzeHFURnVBczFNMG5UWEgzeGNqVnd1aVdWM2o3ZVZJMnI3dm1rMGZZcTd5RlFBLU5wdWt5MUpMTm85UWpNeGdlcFpXcmYyUkx3Q0JYdWdZWFpyMEhBRWc?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-08T08:05:16Z",
-      "likes": 74
-    },
-    {
       "id": "p_selfdev_news_538599819",
       "title": "Как ставить цели и отличать свои желания от навязанных: ответ эксперта - VladNews",
       "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: VladNews.",
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-08T00:21:00Z",
       "likes": 82
-    },
-    {
-      "id": "p_selfdev_news_3003431676",
-      "title": "Рынок кормов мгновенной сушки до 2035 года: рост за счет продуктивности животноводства и эффективно…",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: IndexBox.",
-      "emoji": "🚀",
-      "sourceName": "IndexBox",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdmlJSkw0d3BLZmRyN0R3SHZHY2hGWFhYTUR0V05OaVFsLVMxYmhBQ0cyUldKOGtrUzNVT2g1Nmp4cUVWRmpZMVZQN05ueUJHVS11cDdZdlBpelNDcnFueEZiNEZucUVESl9qRTBfN294Yl8tNnN3UGx1czBFWkx2YWhZeEdjM2d2QThwOTdlMUNxSDVRRzBzc1NoTklxbzJxTzlRTWFmWlhkRHZDTXNIc0tSVmlGSk1pS2dRcWY3b2hjWG8?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-07T23:46:12Z",
-      "likes": 59
     }
   ]
 }

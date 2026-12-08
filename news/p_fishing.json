@@ -1,9 +1,31 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-08T10:55:27.179164Z",
+  "updatedAt": "2026-12-08T15:32:11.114529Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_fishing_news_1169897925",
+      "title": "Под Гродно открылся «Клёвый пруд»: здесь можно поймать форель, приготовить и забрать домой - Hrodna…",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Hrodna.life - новости Гродно | Ваш источник городских историй.",
+      "emoji": "🎣",
+      "sourceName": "Hrodna.life - новости Гродно | Ваш источник городских истор…",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6ZTdZTFBzMjdoeE15bDN0eU52WjMxQVNzM3FYZ3N0M1FkWllCQ3Z6T0xWUWd2LU5QeTlUZHNvUHVWOVEyNUJxMXlrTGVuaWRoaWl4cHJwTEdZN3lYTEotRA?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-08T15:07:43Z",
+      "likes": 30
+    },
+    {
+      "id": "p_fishing_news_470231667",
+      "title": "Не более пяти крючков и ночной запрет на снасти: правила зимнего лова напомнили рыбакам - komkur.in…",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: komkur.info.",
+      "emoji": "🎣",
+      "sourceName": "komkur.info",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSHZ6OFYxd1NqTk56M0hnZWFzWjMySkhOaDZKdWxFNGxaX00xUksyNmpqTGdnNTBucTBUcnhOZTVQdmFRU3FrZ1ZvV0hwTGptZTNkT0gzNFZobHBKaGtlclU4R2U5VFZFSURLNEJjdjE5SXY2dC1KRUJVWFdxd1ZoMVE0bWQ2WmtlcXlZWFpmTThleHRIVzliVnBkTUJxWkRrSjRTYTJrS2VicFFiSGtYUEZONHhiaExSb21PZmgyTU5JZVh3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-08T13:00:00Z",
+      "likes": 38
+    },
     {
       "id": "p_fishing_news_3205452781",
       "title": "Рыбаков штрафуют даже без превышения нормы улова: какую рыбу нельзя забирать домой - GSMinfo",
@@ -14,28 +36,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-07T23:02:00Z",
       "likes": 11
-    },
-    {
-      "id": "p_fishing_news_3224738721",
-      "title": "Зимняя рыбалка в Беларуси: какие лимиты снастей и запреты действуют на водоемах - PinskMedia",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: PinskMedia.",
-      "emoji": "🎣",
-      "sourceName": "PinskMedia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wRnJmVk45QUtPT0hZMDMzbkJPelF0TVZ1OE1WSG55c0NORjNpSnRaZlJzS243dDYzbkI0R00wMFlVc2NUQjF6dm82a0dpSFNsclQwUTRuLXg3VDNjZkRJaGFnQjJCVVBGUkxUUXdBck9PN2RCNmc?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-07T12:36:34Z",
-      "likes": 46
-    },
-    {
-      "id": "p_fishing_news_2055510422",
-      "title": "Рыбакам грозит штраф до 680 грн даже за одну рыбу: какие размеры улова разрешены - Ukr.net",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Ukr.net.",
-      "emoji": "🎣",
-      "sourceName": "Ukr.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14N3VZVGI4dHlWNERvMWo3ZThsVWVGNFdnUTlSU04xSGx2UklUWXh6ekdsSVFpbXY2VUZVVHBfQW9LZUc0bldxUUVTYmxvYXpQclRiZGlQUHBwdFZtNmZhTjlWTllsTWR3cjQ1VA?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-07T11:07:58Z",
-      "likes": 12
     },
     {
       "id": "p_fishing_news_139244559",

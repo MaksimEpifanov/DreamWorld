@@ -1,9 +1,31 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-08T10:55:27.179164Z",
+  "updatedAt": "2026-12-08T15:32:11.114529Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_nature_news_488047248",
+      "title": "Итоги-2026: Обновление Красной книги, загрязнение Кель-Суу и природные парки. Интервью с директором…",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: АКИpress.",
+      "emoji": "🌲",
+      "sourceName": "АКИpress",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBoOGJWOFhlb0tTZTl6THBvaEFZNzM4TlhrRlBra1BvNHRKM2Z6eWJyd29DdzJTSnNvdnZiYlc1OUNEVVMwSWhWcHlUbml4QQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-08T10:59:40Z",
+      "likes": 57
+    },
+    {
+      "id": "p_nature_news_4255500648",
+      "title": "Милые мордашки попали в объектив фотоловушек Воронежского заповедника - Блокнот Воронеж",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Блокнот Воронеж.",
+      "emoji": "🌲",
+      "sourceName": "Блокнот Воронеж",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ1RrUUI0OFQ3SUUxMENheGpaNWNBZzZ1NHJXRWE5akk3N1oyTXBUd1JGMGZ3N1RfWlJoZDJaUzdEamt4UUhZYUxhbGdMbTBnT3NidlJYQmE5RzRuNTNZN1BvQjE3WmRhdVAwMEVWbU1iTF9Kckd4VW1MYnB1VWtKNE43QXJlaUREbHZzNk15ZHJEWVRua0E?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-08T10:54:06Z",
+      "likes": 25
+    },
     {
       "id": "p_nature_news_728194849",
       "title": "Для гостей «Золотой черепахи» прошли активности от Кроноцкого заповедника - Кроноцкий государственн…",
@@ -23,7 +45,7 @@
       "sourceName": "diapazon.kz",
       "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYUFIR0wzM1BheXFTZmN0UkUyR0NSTm5WQjNMQkcyQTAwTjZhaHQzd21CVF92TWdjd1lkWHp2WjN5eV9wV3ZqMllMN05PNURUSFJqNnpBY2Fpa2gtVFpzNWdmSVV1T2JKU0lVZHVsV2VTUlNRZkZKc0VCN19mRHROU3kyQUNkVEJ3SC10bmRQVjhMdk9ON21PZ25pZmpEc25tMENqd1U1MTdQNjRH?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-08T05:26:09Z",
+      "publishedAt": "2026-12-08T05:35:10Z",
       "likes": 65
     },
     {
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-08T04:22:00Z",
       "likes": 8
-    },
-    {
-      "id": "p_nature_news_265314463",
-      "title": "Дикий дальневосточный леопард вышел к гостевому дому в заповеднике Приморья — видео - PrimaMedia.ru",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: PrimaMedia.ru.",
-      "emoji": "🌲",
-      "sourceName": "PrimaMedia.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuR0QxUkk2TE1GRVhicDg2S1BZRk9EV3pxcmlMM1ZpZ01RYWZLeHpQbTEzVmlxQ2h3Z1lidXpDWFpxd2N2X1FOZWR0NA?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-08T01:40:00Z",
-      "likes": 45
-    },
-    {
-      "id": "p_nature_news_3424745885",
-      "title": "Олени устроились стричь газоны в заповеднике России - Lenta News",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Lenta News.",
-      "emoji": "🌲",
-      "sourceName": "Lenta News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUkg4Q05GeDF0M3ViaFhLRFBEYm1ZMy1HZThVa2U5SW16SWlmcTJERkwyOEowd2FCcTlkTlYyYnRYcUJmM0QtNUhqcTFWUXBtSE9KMFlROEdXTzlTT1pkZS1SbkNBYzd2Nkw4a242WG52NEU0c1VOemxKaFdQOUpHVHE3RTFwUWNVSHdFYVZ4MXF0eXh10gGUAUFVX3lxTE9SSDhDTkZ4MXQzdWJoWEtEUERibVkzLUdlOFVrZTlJbXpJaWZxMkRGTDI4SjB3YUJxOWROVjJidFhxQmYzRC01SGpxMVZRcG1IT0owWVE4R1dPOVNPWmRlLVJuQ0FjN3Y2TDhrbjZYbnY0RTRzVU56bEpoV1A5SkdUcTdFMXBRY1VId0VhVngxcXR5eHU?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-07T18:08:57Z",
-      "likes": 14
     }
   ]
 }
