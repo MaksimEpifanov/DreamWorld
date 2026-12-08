@@ -1,63 +1,63 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-07T15:27:36.706681Z",
+  "updatedAt": "2026-12-08T06:44:46.197085Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cinema_news_4095056705",
-      "title": "Сериал «Гарри Поттер» покажет невиданные ранее комнаты Хогвартса и расширит историю Дамблдора - VGT…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: VGTimes.",
+      "id": "p_cinema_news_3443668087",
+      "title": "HBO запустила препродакшн 3-го сезона сериала \"Гарри Поттер\" еще до премьеры первого - PlayGround.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: PlayGround.ru.",
       "emoji": "🎬",
-      "sourceName": "VGTimes",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPd3NhQUhvb1lxLU9mMEVwdk9Lc3QyY29pYXhKTDBBQVpsdXpUeWdZcUlOUWZjcm9aTWxXVFh3MWxBZ0JTUEtWZGVVTjFuMGxINTkwN25JN2NlZXl5M0ZuYUdKS21tOXVRQkxBWU5YLVBCRWU5ekRuRjRsYTZiRzZDWGZ2VkIxSktzYUIwZmRTWllVendwaGRUSmNTNE5TMG9kOGw2RlRjd3hHVGxLRm1kTW1seEJOdzc2cWhpVFRvMlQyT2RTaHJEd0FKS2hwNEVPY0xQQWZxMW9kZEdVT3lV?oc=5",
+      "sourceName": "PlayGround.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS2xzd1EwdXlxUG55OVAtZXUyQWx3X0Vnc2JuaGg2SDZ1bnNjNWtKd01FVzY3eUgwWGN5TkhfNE4wdzdRQzBqbG9fdHNHZXp2dWxfR2ZTamdCRVhhX2o1V0s4bE02bXJpb2gzZnZOeGFXWXFST2o3RlVVZ29jTEl6UVVhNEh2QmFWc3ktRW8tU3FJM29OVW1QVjBWT3BhSWhYdDE0aVo1VVhpZkg5ejdOM0ItaGsxQzhHX3ZRNUZfVUs0VzNMNVhZ?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-07T14:11:21Z",
-      "likes": 47
+      "publishedAt": "2026-12-08T05:24:38Z",
+      "likes": 14
     },
     {
-      "id": "p_cinema_news_1210642819",
-      "title": "«Папины дочки. Свадьбы не будет!» - Кино-Театр.Ру",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
+      "id": "p_cinema_news_872189930",
+      "title": "Чем закончился второй сезон сериала «Далекий город»: трагические события финала - Кино Mail",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино Mail.",
       "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zVklUQkJFSmMxWGsyTkthcUtBNWctdGl0SnlPd0YtcDFJYjZ6OFBuS25ZU0tlS21JZ2pWV29lV3QxRlFZVHlPRjN4V3BWN0U?oc=5",
+      "sourceName": "Кино Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZWRsSm1QS0V1OHowSDZaM3lfelYzT08zM0JJWEpCb3dYYXd5TURtREpnNWtnei02bUNMUUJiOHRDbHJ6dXdVc285V2JsVVpXUG5zelJKVWxlcWpuSHhIRjdEZUpQZDhWOE0zcEZWclVzeTFwTmstcGlCZWRha0ZScW9SWTdHSHJm?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-07T14:10:44Z",
-      "likes": 26
+      "publishedAt": "2026-12-08T01:24:49Z",
+      "likes": 16
     },
     {
-      "id": "p_cinema_news_2911156",
-      "title": "Романтика, супергерои и рождественское настроение: 10 фильмов, возглавивших украинский рейтинг Netf…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: 24 Канал.",
+      "id": "p_cinema_news_2833063355",
+      "title": "Режиссёр из Забайкалья Баяр Барадиев снял фильмы о земляках — Героях СВО - Забайкальский рабочий",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Забайкальский рабочий.",
       "emoji": "🎬",
-      "sourceName": "24 Канал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXJhNEFaNG9UQzRRbFFzTlMwMWN0V0lqNDkyemVIRXZnRGFxM2xwdm9PWkpveXRDV3lMZHhxcTVCd3hVZ2p4U2p0c2Q2TWIxeEwyOGpIaUNtOWlYWWFPNW1UQzFJSTUxOWdrcVVHSHBlMXRjWnVkQjB6U0FHdWRDaF96U0FUNXdFRWtrMU41Z2t4RVJKLW9PQVNDeFZzQdIBowFBVV95cUxQbldlV0dsOGhLMXB1Y2UwOTJydkRBdlNpOWdnbHlPejZTY3UzUTZkSzNEeFpDY1BfSE1heV9aQTVQN0tLcFk4NGNsaGN5Y3U2R1F5ejdqVzNxOXBZSU15amtuTDZxWmdpSVpNeW11bVA1Z1pTbGdvNU9VdUxwMkJyNExWZWJEVVhYdU1sTUZPaExQdGY4QlhBZDRCaWJJcE9KazVN?oc=5",
+      "sourceName": "Забайкальский рабочий",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMGZpU3NtVGp3ODEyZlpsUGU3VlBJaGU3dFFaVUh4SjlXSzBDNHh2UFI4UER2ZlAxRjRuM0RSTDlJVUN6ZlhZNWhKbmF2eldEODZXZkZJOFVCb2ltblFVZ2pHX3FXYnNpQ1ZZeXdnNEo5UXJfblZfMl9vN0R6UFZ5WjhJV0IzNjdvN1FsVEswZWJEc08tcE9FNHVBcUJoMDFFN04zN3I0YU9iRHktRWIxNVZB?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-07T14:00:00Z",
-      "likes": 3
+      "publishedAt": "2026-12-08T00:27:26Z",
+      "likes": 8
     },
     {
-      "id": "p_cinema_news_3888412881",
-      "title": "«Прайм-тайм» с Робертом Паттинсоном выйдет в росссийский прокат 21 января - Кино-Театр.Ру",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
+      "id": "p_cinema_news_2760027575",
+      "title": "Забайкальский режиссер Баяр Барадиев снял фильмы о земляках – Героях СВО - Официальный портал Забай…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Официальный портал Забайкальского края.",
       "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UUzEzMFN2NkREMG04aFNSc0x6QldCdk9xbWx2SklmUl8tcWdsSk1HbzRwSDV5aTZNbndPQmUzOEVvc3dyRHN1V3NaQkljZlFHMEtEN3pOX3NBTVZPZTZKdjZRMA?oc=5",
+      "sourceName": "Официальный портал Забайкальского края",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE1BVk1saHNDbVJ5eXlBZTBkTERsck4yWWNaSFNsNEVtbURPMUd2N0EtcW9MZlh1ZVVwZjNoLWRn?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-07T13:11:46Z",
-      "likes": 63
+      "publishedAt": "2026-12-08T00:05:37Z",
+      "likes": 92
     },
     {
-      "id": "p_cinema_news_3993374306",
-      "title": "Сарик и беспощадные 90-е, совершенно не красивые - Кино-Театр.Ру",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
+      "id": "p_cinema_news_2155436791",
+      "title": "Новые сцены и новые характеры героев: сравниваем книгу, фильм и сериал «Гарри Поттер» и делимся спо…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Счастливые родители.",
       "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzbU44enNyVUpLUEZsSzdPT0hmaXVybE53czZjOUlKQ1JST2xXMG5NbERFYml6RkVHRmdxTXU3T2g3RHRieHVBXzgzelNsZjR0YnFyMC1WTQ?oc=5",
+      "sourceName": "Счастливые родители",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUnROV3FoYnk3cnhjS2tCcUlBclgxa3NvdG1rTlgtclNXNnJvek1CZ3JsNzBJVFBnTU1QTzlzZ0pXd1pPbWhudE1ZdVh4MlU5MGp0T1RKRWZmd2xHZ0ZfMnk4ZGl3VC1QZnQ3Qi1kZmFFSFZYaW9UMWN6YzdOa1hRQWZLTlFJd1pxSEU2QTBYYzFOQXl0MXpWb2JWUkZmaG5EcFBKalJYRmpLVmhrODF0R1gyS05OdjZ3NTREaFUwOGFQSEg5dVpWOVlBUGpvcU93ZHByU1hDSTNpS2JLQjNTeEk2aEc?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-07T12:58:51Z",
-      "likes": 31
+      "publishedAt": "2026-12-07T21:41:42Z",
+      "likes": 66
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-07T15:27:36.706681Z",
+  "updatedAt": "2026-12-08T06:44:46.197085Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_travel_news_1558943998",
-      "title": "Узнавай Крым с «Макс»: топ-20 каналов о путешествиях и туризме - Туристический портал Республики Кр…",
+      "id": "p_travel_news_4034194005",
+      "title": "Бесплатные декабрьские походы с инструктором по Крыму: где и когда пройдут - Туристический портал Р…",
       "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Туристический портал Республики Крым.",
       "emoji": "✈️",
       "sourceName": "Туристический портал Республики Крым",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtNkZPWDl4QVJIMjFtWHlKY1NQczB4YUh2NzlwYTNHTkZQZnBUTWZLcXZ2WEdMU2F4ZDdDcjZIY0xiLTZCc3BlZ04zcENqYnpudWR3Qmxfa2JheV9obElobFc3dGY?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pTWd2RjZ1OV8yejQ1OWtITU50SHhIQnB2NlNzZ01fcjdJdVp0LVhyV1dXSW8xYzNEMngzbW5WT3BuRmtmUDNaN19MMmlyNW13TG5HRndPR0Nmd2Y5RHg3cHF3RUs?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-07T14:32:00Z",
-      "likes": 86
+      "publishedAt": "2026-12-08T06:30:00Z",
+      "likes": 19
     },
     {
-      "id": "p_travel_news_253117581",
-      "title": "Власти впервые вручили туристические премии «Лев гостеприимства» - Зебра ТВ",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Зебра ТВ.",
+      "id": "p_travel_news_1689566173",
+      "title": "Укрепление коммуникационной стратегии для позиционирования туристического продукта «Кханьхоа — путе…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
       "emoji": "✈️",
-      "sourceName": "Зебра ТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1hUdjU3X3RRM0dJb3dxNGJpSWpTTE1DY2FIVmZBM0tvRC1UZFB2b0t5MjJwdzUtNTdGMGwwdDhEU2FkdWZyOVhmS2Uxblg4UXRhSG5HUVJGaG53RkRUaFBabHh1Y2ViWnE4aXFVRXdhRVdKa1lWRXJPTEdtQTNYdzdZSjhaOXI1TkI5emJpdk91R2JkNEhhX21IMnRLZ0JuSXZnN1lxaDU3ZGlqLUVZa2lHZw?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOU5HQU9OckJ3a09lWG9tc1U2NWVfVkdpR0JqMlRHcnFNTlFwN2RyNXRhRzFGOGRialhMLV9WaFA4YWJmSGhWLU4wTTBrMXROTXJZVlR6VElQbmI5YzduQXVla1BfNnNpZ09JS09DUXpaaUp1b3RtLVBkOHNTZm1hdmJScGxCN2luS2t2eExKQXpENXA5TGVmaVpFUTRuRk55OEE?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-07T13:40:00Z",
-      "likes": 64
+      "publishedAt": "2026-12-08T06:25:58Z",
+      "likes": 23
     },
     {
-      "id": "p_travel_news_8540699",
-      "title": "Камбоджа ближе, но не проще: почему новый рейс требует от путешественника особой внимательности - П…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Правда.Ру.",
+      "id": "p_travel_news_120156596",
+      "title": "Термы за шесть дней с января 2027 года: РЖД запускает новый туристический поезд — куда можно поехат…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: KONKURENT.RU.",
       "emoji": "✈️",
-      "sourceName": "Правда.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjJ6RHROc2VFZFpNa2VmODFwT2syR0xmbVdyS09uckdaUWVfb2Myam5GU2ZwSUowMlBEcHppbUdjSk1zeVdzMXNKaGdtY29QTnJhVlNEVWxoRmMxcEllQjBmYWhoRW1NcC02MFNwM2drYXZzaExqbTZabXAyMTNLb0NwYW13SWVEbWhlX2tn?oc=5",
+      "sourceName": "KONKURENT.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBfX21SVVFkSXNNZkU4dnA0QVNVaElkMDcwTWJzZ0FYMjY5bzE0bWxrSzliUFg3UnpWbW16OFFab0NVTW5KRmJkT0dB?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-07T13:21:00Z",
-      "likes": 18
+      "publishedAt": "2026-12-08T04:47:10Z",
+      "likes": 21
     },
     {
-      "id": "p_travel_news_3503620248",
-      "title": "«Путь с героем» идет на Дальний Восток: ветераны СВО будут проводить экскурсии по Якутии - Агентств…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Агентство стратегических инициатив.",
+      "id": "p_travel_news_4179844884",
+      "title": "Вьетнам и Таиланд поделятся туристами - Ассоциация Туроператоров",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Ассоциация Туроператоров.",
       "emoji": "✈️",
-      "sourceName": "Агентство стратегических инициатив",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9TWk9TcTgtd1U1c2xjeHI2dmFvSDJ5Y3JOVnluS3ljX3h1aHVWRnV1akthaGp2Vjc5dWkxRmpzQQ?oc=5",
+      "sourceName": "Ассоциация Туроператоров",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QMU0wUldsQk92bjZ5WjBoaW1WbVR6Zm1aWWR5Qm1sTEE5eGRSTTVTeUxZN3lwWFNSWnA3djBpbjJSeXZyNWNrQzVkbnYwTjRoaGpkNlRqMHBQam9lNHdIUVVUSTU2dlFNRG5Lci1VcFVSRTVPaVNjTTU0QkcwV3PSAYQBQVVfeXFMT3dkeEFob3RHUWVXbGdsTS15RDlmWDl2RUt0U18zTEEtTjRzRDhpRWxwRnNJNHNoZkd0cmFockR6NWlqeENYVjA4dW8wTW1iSG9SbENNcXZHQXVPOTYtdWdKbHZxRnZvVGFzLXJmOTdfazQzTThOQ1Y5dHA4UHREWTAyUG1R?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-07T12:54:01Z",
-      "likes": 75
+      "publishedAt": "2026-12-08T04:45:00Z",
+      "likes": 91
     },
     {
-      "id": "p_travel_news_3170218198",
-      "title": "Экскурсионный тур «По следам великих цивилизаций»: опубликован график туров на весну – осень 2027 г…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Республиканский союз туристических организаций.",
+      "id": "p_travel_news_2121367949",
+      "title": "Первую скульптуру туристического маршрута Ичи Нучи откроют в аэропорту Хабаровска - AmurMedia",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: AmurMedia.",
       "emoji": "✈️",
-      "sourceName": "Республиканский союз туристических организаций",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU013VjF6R21pTWZCQ3FMdU93NzFFc2tLb0V3VkxMU1dtZVFIeUZoRXRGY2hBSHVNYlhCVlFiYVI2UVNwamUtSXZvVHhKOXJaQWlVZERTdzd4WG4zWG5TMV9KNlNKbTdNWWc2dWFvYTdsS2RiTEt5Q0x3bkxkZjM1ckVYTGZwbE1xN2ZObmNnMmRPUFJvNDVYRFk4c2hWaDBGdUc2WWp4RGlmcmZqQkFaTXN6QTlGUWtObl9adzdPbjdWWW50dTJYcGZSM1BBQ2k2?oc=5",
+      "sourceName": "AmurMedia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9NNnNBOVVFN08wS3hGNEpCV0lrVnZqM2hiSW9waFRZSVdLWkUyUXhsRVk2RjAtME1pTWUwRjB6SkdickZ5d2cyTHNn?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-07T12:52:32Z",
-      "likes": 7
+      "publishedAt": "2026-12-08T02:30:00Z",
+      "likes": 80
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-07T15:27:36.706681Z",
+  "updatedAt": "2026-12-08T06:44:46.197085Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_food_news_3598179349",
-      "title": "В Кургане провели гастрономический ужин в рамках фестиваля «Поваренная книга декабристов - Медиахол…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Медиахолдинг Новый мир.",
+      "id": "p_food_news_3363455119",
+      "title": "Латгальские кулинарные традиции представили на международной конференции в Огре - Gorod.lv: Новости…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Gorod.lv: Новости Даугавпилса.",
       "emoji": "🍜",
-      "sourceName": "Медиахолдинг Новый мир",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV2p2MFprTndlZ00zdzd3UzRJbGctNnJ5bUZZWll4QjdjMjFtdFNXOEV5dnM1OXE5cUZ2MmZjQ1VvNGhSWjllVUEyYnhIVlJJZmRabXhqY2V0RWFWaWlBMmpjZXJ5Z20yU2c1RFRMY05FaTBYUGkxd1hUcjdUMG8tUlN0MTZWNVo4YVV0SDhhTExNSlJWNVl4SHNuNjdEMXlIUXI1d0NBWGNIazdN?oc=5",
+      "sourceName": "Gorod.lv: Новости Даугавпилса",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcE11U2pPV0F0eTloTU5MRXNRbzc4cF92Q2lUT2xoNXZxTW9rTWFvQ2dLLVMwX3VOUGdTckFGLUtTZXhGcllhbVFkU3N4UDRJUmVpRFVRVHpiU0tQMHVpb0hQU3NFRGY1dk5oenU3MmprQ0h2Q2VLVHlrWHBDNVlISUY4LTE3el8tYm9zYllhRWUtcndFZlo5Nmd0OUFaTkFNdlpLQkVOano0enpySXltalM4dw?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-07T14:41:41Z",
-      "likes": 91
+      "publishedAt": "2026-12-08T06:40:00Z",
+      "likes": 52
     },
     {
-      "id": "p_food_news_953355786",
-      "title": "Любовь Успенская назвала эксклюзивные блюда на своем новогоднем столе - Газета",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Газета.",
+      "id": "p_food_news_415270530",
+      "title": "Конкурс рождественских рецептов в Могилеве: семейные традиции Поднепровья ждут своих хранителей - N…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: NPR.BY.",
       "emoji": "🍜",
-      "sourceName": "Газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jVGVZOURiY3FMYmxHTXZXYWZiYVlDT2RNOGh6WDRMeWQxUjFmaXlXbUlvVkJyZjgxLXZRMGZ4LWtwSGtfVWtueUVDN1JtMm5LUGFoUkVPQWRFMVBJUDhGMDdnZC16cDNRMEhsdUdpcG_SAXZBVV95cUxNb3QwUTZiS18xYlF3NzdOU1ZZdnh5ajZuSS12eUg2MmFlb0hmYmNPU3FaTWYtTnNxb3FKa2kyV3FERHB6V1BSSGREOWowdFJnWloyRVZ3WFhZSG1JMU1reFpVVWRFQUx3aXc0SlR6a25JRlZNeXRB?oc=5",
+      "sourceName": "NPR.BY",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMVVLd3JTZWEwTHVWYmhEWnRvR2tHalBWVE1yR0s0em1hMlJITVNsMEV1bzJxdmc3VVBOcjdBZjNWMEl4bU0wc1hNRGtHVmlHUW1YZ0NSSW9DSi1KOXVSbVZKc3VwUGpaNHlqT1FpSDZNVnlFWVozdjFCY2dKREJfMk15UmYxdExEY0tpc2VRM3hUTkpOQV9yQkVwei1WZk1BS0FORGdwejJ4d0xUZ0E?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-07T13:52:27Z",
-      "likes": 33
+      "publishedAt": "2026-12-08T05:55:23Z",
+      "likes": 55
     },
     {
-      "id": "p_food_news_452652629",
-      "title": "Политик-кулинар из Югры рассказал, как приготовить вкуснейшее рагу из филе щуки - 86.ру",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: 86.ру.",
+      "id": "p_food_news_873053636",
+      "title": "Почти 90 кафе и ресторанов Вологодчины присоединились к гастрономическому проекту «Гастрокод» - Onl…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Onlinevologda.ru.",
       "emoji": "🍜",
-      "sourceName": "86.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03OHVxRWdxU0g4Qk0wT2FIa1o3dHRBdGo4Vnpsb0JNNmMzX1ZDd0J5TWdiQ3R5MWI4cWlnN1JrSXR4YWRxcFluMTY3WnMxZ3JNcE5VN1F5dw?oc=5",
+      "sourceName": "Onlinevologda.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa0FsVk9nZGZZUktVcDlhRERmaUZ4SUJKNlludG5Gb2twZlVaOXdDUGtObjhzX2JuTEs5WlFJalczb3lTeTNld2ROMWR5VjZZcnY0QVZYMktLVkQzdDJhN0NGNk5ZWGFBVU5seEZqa0Q5OE1ONlVULXNJTEpmNnpGUjc0NUFkeWZxN01CRkp2U3ZiSkM5YkxFMnhkWVVNbUN6VVNoaWxOX2g1Uk9MaFlQX2dJSXdQUlhtOWt2S2twWWRvTlZCQVV0T2xDQmU?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-07T13:39:00Z",
-      "likes": 73
+      "publishedAt": "2026-12-08T05:21:53Z",
+      "likes": 57
     },
     {
-      "id": "p_food_news_1656547307",
-      "title": "Успенская поделилась своим эксклюзивным рецептом оливье на Новый год - Общественная служба новостей",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Общественная служба новостей.",
+      "id": "p_food_news_3511981362",
+      "title": "Что приготовить на Новый год 2027: лучшие идеи для уютного семейного вечера - Факти ICTV",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Факти ICTV.",
       "emoji": "🍜",
-      "sourceName": "Общественная служба новостей",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTlZsbHdkMlE3TFNHYlRYS0VINWVqVTJsMmt1dTlramJESVNQbFlyamtBVFZBMWdmSGFUSXB4YTZDbFNubTRqMklRWk0tdWppbEQ1MmpCc2p5NkxkSDJlY2o3aVQ3d3RqYWVjSW1MZGZPQVFtdU9hazBpWHZwOThzeENPUXNQVUdxNXNKdTlSdFpLTEROSS1WQnp1Ung0LVUzRWczOURBaE9ldw?oc=5",
+      "sourceName": "Факти ICTV",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ3VvNE1lYmp6REwwNE5FYjlYam9Va2RXSFUxUlB1SC1NUjJ1VlVtbjIxUF9CV25wV0ZKQ3BTRkxRbFJfdldiX3UtV1dCZVFZSlRiNUJmcWdUbVF6cWo3Tml2UzBhSDdISk9kVVVZeTBkWjdTLWt3d1RadWNwOVBqMTJJT2tvNG91UnE4MkM3c3l1ZHJxemg5V0JvM29LTk1id216cEdVYzlRV3Y2YlF6RXhnNFR6eXhCTm04eERKRnBOa1dPRHIyZ1BxajNrSE1Bc1pFRUtn0gHbAUFVX3lxTE9UWnBNZlUxX0hyQ0hJc21OS3hsMHdJX1dRSU16ZEpMeVdQX2lueG1TcklPSHVIZ09FaGltNG83TjFld3RUc25SbUVXQ3J0N2dXM2lvdTZoSksxNkp1ajQ5dzlCUEw0WlRTTGJqOG01eURJWU1mSzFmMkZnclVfNWZnWGxiRUpmZ2lueEpPM1YxYXpGREpZajN0OXB4RFZDSGM2a25ybjRaSDZuNFBqSkNhUXAwV0VkdVhhUkZnMkVtYi1YWWU4Zm16MDRzWXJEd182OUNYTFh6TmpKNA?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-07T13:26:20Z",
-      "likes": 88
+      "publishedAt": "2026-12-08T05:16:00Z",
+      "likes": 27
     },
     {
-      "id": "p_food_news_4204571375",
-      "title": "В Дудинке создали уникальную гастрономическую карту Таймыра — Новости Красноярска на телеканале Ени…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Телеканал Енисей.",
+      "id": "p_food_news_2656011157",
+      "title": "Моя детская любовь и непреодолимая тяга к фо стали движущей силой создания супа фо из говядины поро…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Vietnam.vn.",
       "emoji": "🍜",
-      "sourceName": "Телеканал Енисей",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lVEEzMkROaW9LRE0ydnJ3WHdnN2hJQzJWdEtHaFpIaUZhLUtNQkJyMVowTzk4YWZpcDVSVTN5d2QtaWtMcmh4MHJWNm1kbTA?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTmRyYnVmVjN3c2p2OUxRQnJHdVV2VG9hU2puRHU5V2RwRnFHanM5MU9OemtpX2xVTE5LZExXSUJnUE9VdEtyWFE5Y3JZRmlFMm1IaWdzNlV1dGNJNWg5aWZ1di1wWkdjTjU5YnhYVjlmSW1OTlRrYXBTTGI0em5SWmVhY29qWUhzSHBOVlNEdUExUExNT0hUaGdHcw?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-07T12:32:56Z",
-      "likes": 65
+      "publishedAt": "2026-12-08T03:03:39Z",
+      "likes": 35
     }
   ]
 }

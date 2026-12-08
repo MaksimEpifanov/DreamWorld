@@ -1,63 +1,63 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-07T15:27:36.706681Z",
+  "updatedAt": "2026-12-08T06:44:46.197085Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_nature_news_1585906210",
-      "title": "В Кроноцком заповеднике на Камчатке фотоловушки помогают изучать жизнь лис - KamchatkaMedia",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: KamchatkaMedia.",
+      "id": "p_nature_news_728194849",
+      "title": "Для гостей «Золотой черепахи» прошли активности от Кроноцкого заповедника - Кроноцкий государственн…",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Кроноцкий государственный природный биосферный заповедник.",
       "emoji": "🌲",
-      "sourceName": "KamchatkaMedia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmSmVrTFFWR0tVZkFLdjlpR3g2RjVqTERCNVZRUHJtUVFnN2QtVTlUY2RCY1FGVmJaX3BMaElNT3RhZkt3REF1M0RTMXZuS2V6?oc=5",
+      "sourceName": "Кроноцкий государственный природный биосферный заповедник",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9manFSWGNoUUNoU2lDSFpUU1lSOTA3bzJtSElZWGlZZnV0VGxGSmwzeWJhdVg2R1lyQVpaTmJwbl9lOVJpUEMyazlmS2IxdXJoLW0xdnE2eVk?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-07T13:03:55Z",
-      "likes": 80
+      "publishedAt": "2026-12-08T05:37:23Z",
+      "likes": 26
     },
     {
-      "id": "p_nature_news_3115508004",
-      "title": "Окский заповедник показал свежие кадры диких животных под Рязанью · EIA - eia.media",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: eia.media.",
+      "id": "p_nature_news_1541795418",
+      "title": "Амурский тигр ушёл за пределы заповедника: казахстанцев просят не паниковать - diapazon.kz",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: diapazon.kz.",
       "emoji": "🌲",
-      "sourceName": "eia.media",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdUEzbU9ReF9rM0tnbXdCUXFGNWhZUnRmbWNSeElxaTlLODZiTVRHamdaZEtYNmdoOEljT1hEazdFTXhSSzdaZzRGNUduZm1SMEVzbnJ6WlZ2aTY2bDluM2RPYlBzYWFpZExoc1ROd0pSYXB2OUlLRkpzR0lwQ1VSMEw1cnRYaEJuSmJQYzdGUEg5THdMU2J2VTI1NC1jWWlKT3drTkUxVQ?oc=5",
+      "sourceName": "diapazon.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYUFIR0wzM1BheXFTZmN0UkUyR0NSTm5WQjNMQkcyQTAwTjZhaHQzd21CVF92TWdjd1lkWHp2WjN5eV9wV3ZqMllMN05PNURUSFJqNnpBY2Fpa2gtVFpzNWdmSVV1T2JKU0lVZHVsV2VTUlNRZkZKc0VCN19mRHROU3kyQUNkVEJ3SC10bmRQVjhMdk9ON21PZ25pZmpEc25tMENqd1U1MTdQNjRH?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-07T08:29:34Z",
-      "likes": 82
+      "publishedAt": "2026-12-08T05:26:09Z",
+      "likes": 65
     },
     {
-      "id": "p_nature_news_1661807323",
-      "title": "Красноярский фотограф шёл 14 лет к созданию уникального снимка снежного барса - НИА «Экология",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: НИА «Экология.",
+      "id": "p_nature_news_2154467253",
+      "title": "Редким зеленым черепахам понравилась искусственная лагуна. Теперь это часть морского заповедника -…",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: TechInsider.",
       "emoji": "🌲",
-      "sourceName": "НИА «Экология",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9oNGQxWEt0bzk3Ukp0aThlaWd0SEo1NEhTcWNyTWRXTnJMaDFIcEJJcXgzMzhLYTFaRWg4TEtTT21BMGpBN1ZzTWV3?oc=5",
+      "sourceName": "TechInsider",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZXdveGltMVlrMF9FamlvME9VWkZlZlFESU5wbDZYOXNIbFZQU1Z3TFhENFgxQUhlWHQxLTNXMUlNNHJTNWV5VkctcGYtV0c2YkVYNWFVdS1Nd3d4YWx1WmJHQ0MtbWpCZWxfS3VVZmVBRkhYYWgzNFZNcnl5YUxlSWp0cFRacjl6REZmTHdJRUFXMGpNRWlfZ0JlbXRySHdlZjlxaHF3ekhCNmg3UzU1bEMzTmdTcnRWUGpMMlR3b2h5VGJuemVsT01RUko1YklVY3ljaVlB?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-07T06:01:55Z",
-      "likes": 82
+      "publishedAt": "2026-12-08T04:22:00Z",
+      "likes": 8
     },
     {
-      "id": "p_nature_news_486444284",
-      "title": "Кроноцкий заповедник открыл набор волонтёров на 2027 год - Камчатский край — Единая Камчатка",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Камчатский край — Единая Камчатка.",
+      "id": "p_nature_news_265314463",
+      "title": "Дикий дальневосточный леопард вышел к гостевому дому в заповеднике Приморья — видео - PrimaMedia.ru",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: PrimaMedia.ru.",
       "emoji": "🌲",
-      "sourceName": "Камчатский край — Единая Камчатка",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN3FXNVBMd0U5UWI4eGtmc0NsMUJDWlY4X1BvRXZGeTdkWjVyaE54OXFYUm5UOEtwNG1JUkxHLV81bmI2b0tNUXdLRkRhU190eUpfUHFuQ0tBODRJZVU3MHEzWUhvNUQzODh3S0hubDQ4NVMyYVZNbjcyRkkySkhhMm9Xc3A2ZVZXUERRR1IyMEl0WXJMajBWRA?oc=5",
+      "sourceName": "PrimaMedia.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuR0QxUkk2TE1GRVhicDg2S1BZRk9EV3pxcmlMM1ZpZ01RYWZLeHpQbTEzVmlxQ2h3Z1lidXpDWFpxd2N2X1FOZWR0NA?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-07T00:00:00Z",
-      "likes": 13
+      "publishedAt": "2026-12-08T01:40:00Z",
+      "likes": 45
     },
     {
-      "id": "p_nature_news_2944149580",
-      "title": "Кроноцкий заповедник и Южно-Камчатский заказник ищут волонтеров - Камчатка Сегодня",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Камчатка Сегодня.",
+      "id": "p_nature_news_3424745885",
+      "title": "Олени устроились стричь газоны в заповеднике России - Lenta News",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Lenta News.",
       "emoji": "🌲",
-      "sourceName": "Камчатка Сегодня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVElFRTdRNW5XaGhqQm15bE9kQ3o1THB4UGVrc0dmbEhMb3EtOEk0c3RkSVZCWFRCLUFMRnA1eUVUbWdUS0pCdUN4R0p4SDl3Q1B2d1J6cDVPQWFGNU5BZ1JDZGJUUVhlQkFRTGRnMFM3VWRxY2VlRGZiUnRmS2lKZmJtOXU3QzlrcFpobWJpc2Y5T3NZV1BNdGJXVHV5ek1oajI0alNxdXIwWjA?oc=5",
+      "sourceName": "Lenta News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUkg4Q05GeDF0M3ViaFhLRFBEYm1ZMy1HZThVa2U5SW16SWlmcTJERkwyOEowd2FCcTlkTlYyYnRYcUJmM0QtNUhqcTFWUXBtSE9KMFlROEdXTzlTT1pkZS1SbkNBYzd2Nkw4a242WG52NEU0c1VOemxKaFdQOUpHVHE3RTFwUWNVSHdFYVZ4MXF0eXh10gGUAUFVX3lxTE9SSDhDTkZ4MXQzdWJoWEtEUERibVkzLUdlOFVrZTlJbXpJaWZxMkRGTDI4SjB3YUJxOWROVjJidFhxQmYzRC01SGpxMVZRcG1IT0owWVE4R1dPOVNPWmRlLVJuQ0FjN3Y2TDhrbjZYbnY0RTRzVU56bEpoV1A5SkdUcTdFMXBRY1VId0VhVngxcXR5eHU?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-06T22:30:26Z",
-      "likes": 6
+      "publishedAt": "2026-12-07T18:08:57Z",
+      "likes": 14
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-07T15:27:36.706681Z",
+  "updatedAt": "2026-12-08T06:44:46.197085Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_music_news_840929064",
-      "title": "Slayyyter, Mujuice и потерянный альбом Morphine: что послушать на этой неделе - Собака.ru — Журнал…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Собака.ru — Журнал о людях в Петербурге.",
+      "id": "p_music_news_1246045271",
+      "title": "Московитский певец Лазарев остановил концерт из-за налета дронов / Мой BY - Moyby.Com",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Moyby.Com.",
       "emoji": "🎵",
-      "sourceName": "Собака.ru — Журнал о людях в Петербурге",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1STkRndjRiVnBYbjlkSUJoVGlhaWJwM1BsRU9ScnhZMHRsMWJyanlFTzJ0V3VxdVAxbHNjZlBZeW9sdE9uRmt5cVJmNzBqWWZvMEFhdXJPNER2QQ?oc=5",
+      "sourceName": "Moyby.Com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9YaUQ5N0xrQWQ4RGd3Ti1uNUFxNGMxcklNRzRIcmsyM2w3UmJCYnhtSHBQV1h0ZkdsdVdLblcxSDR1MFVR?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-07T15:14:00Z",
-      "likes": 21
+      "publishedAt": "2026-12-08T05:17:45Z",
+      "likes": 11
     },
     {
-      "id": "p_music_news_377942655",
-      "title": "Певица, родившаяся в 2003 году, оказалась в центре внимания. - Vietnam.vn",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Vietnam.vn.",
+      "id": "p_music_news_296006259",
+      "title": "В Балаково второй раз отменяют концерт чувашских артистов из-за их болезни - Газета Балаково",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Газета Балаково.",
       "emoji": "🎵",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mdkp4aHppQTg2djhlN1dpU2hHY2R1NFBwMWFrMGUwNXM2Mmx5R295eTZrOFFsd3ZEengwWHFSQUQ5UnR2eVVHaEpFYWM5UUVmcUppTWdzeHFvNnItWmhqbHBJSHZuMHpXZ0FlM19peFY?oc=5",
+      "sourceName": "Газета Балаково",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CQXowZk9PdUJrQzkwR29keWtOM1RBUEVfVi1ISVRNUmRwcFBucGxiWEhUckdLMTNSWVlwVXNnQ3dJazlKTnYtSUFqTUhZdU84ck1CU0NpS3ozcVZpWFdHVHdVNHdfUEg2SHg3cHhUWS1iTEE?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-07T14:34:20Z",
-      "likes": 26
+      "publishedAt": "2026-12-08T03:34:04Z",
+      "likes": 83
     },
     {
-      "id": "p_music_news_2368339887",
-      "title": "Дженни помогает группе Tame Impala достичь нового рубежа с альбомом Dracula. - Vietnam.vn",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Vietnam.vn.",
+      "id": "p_music_news_1346334430",
+      "title": "Джухён из MONSTA X: «Gwang» → «STING», подавляющее выступление в Гаосюне… Награда «Лучший музыкант»…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: 스타뉴스.",
       "emoji": "🎵",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcDViRWtpbmpZZVItUXNxanpGYkpSdl8tYzhiTGNqMzA2UGtJQm5feVJHaVEzLW9hbTlkaDBnYVhxMmFPSGVyMEd5cjVvZEV2bkZnQ1ZjTGlreFVxVjNwajQ4aWR6N0RSUHRuT3Ezc2xuUl9RMGR1U2wxcUcwcjc3Rm9Haw?oc=5",
+      "sourceName": "스타뉴스",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBweVBWLTB1NGk2clR1ZFE4Rk93cW1TUkRnNTJuc0R2OVhHTGo0YlFiSFgzaFVrU29rcmVQSWVWVEhzdmdCaDY2SW5PLWlXeGJoM2s4YWRESnpKWExUeVNmd3VaQ1RUQXVtZ1dRZUI0VTZRVjE5dWpXcQ?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-07T00:36:48Z",
-      "likes": 37
+      "publishedAt": "2026-12-08T01:42:39Z",
+      "likes": 36
     },
     {
-      "id": "p_music_news_30735779",
-      "title": "Стивен Пейдж о новом праздничном альбоме «Steven’s Greetings» и отношении к Рождеству - Torontovka",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Torontovka.",
+      "id": "p_music_news_1531890467",
+      "title": "В омском СКК имени Блинова на концерте замерзли зрители и музыканты - Омск-информ",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Омск-информ.",
       "emoji": "🎵",
-      "sourceName": "Torontovka",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMmw5Yk5sWkVXcjJkWU9namVNb3VFMG9WZ3ZHVF92amJYMTBrMF9OaHIxR0cwc2J1YVRiQ3NzS0dNaXZTS2VOWE50RTkxd183MkNtclFPdnExQjRmaHJQSVM1a2kyQmthZ3BSbFdaMFJjY3NZTlhMdUJWdU90Wnl1R0h5cW9BRUdrZENDN3dkcTl3MUJCcFlEUTAycTdBWi1JYnRoVGpuZ1BjcVZwZkhZcDRlMXBJaHA0d2Rib0FPNkhlZ2s?oc=5",
+      "sourceName": "Омск-информ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1MQzFqNVFYSDI4TGhUdkM2RXF2THllcGNjdHpXcGZNQ1lWNVZIQmNOOHhHVFR3Y0dtTE1VVFJpMFR5LUFaM2Exdg?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-06T23:04:32Z",
-      "likes": 44
+      "publishedAt": "2026-12-08T01:24:00Z",
+      "likes": 83
     },
     {
-      "id": "p_music_news_1141984729",
-      "title": "Розэ из BLACKPINK выпустила лирик-видео на «two years» через 2 года после релиза - в честь второй годовщины альбома \"ro…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: YesAsia.ru.",
+      "id": "p_music_news_3827938760",
+      "title": "Сергей Лазарев перенес концерт в Омске из-за угрозы БПЛА - prospect.com.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: prospect.com.ru.",
       "emoji": "🎵",
-      "sourceName": "YesAsia.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIYmtLbmdCZXRvRGEtTGs1RnhDT3ZYRUpfMVppTUJsZ1hyQTl4MkJJeEtBOUVIclRZYjktMUtRTWVpSEZ1VnFRUDhIWnp0bG8?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM2ppdDBiT3ZVckhscXA5Q3FjcUMxaUNYRzRrcXhZYng0T1h5ZXJEQlpCQVFRWUluVGs3R1ZBaXNYbHRFS3dURWllVnFzaEU4UWdHUV83d20tU2Y3TklINS04bjdVR2k0NVdxdXNNUUdEWFVPZ2I1WGxBaENDU2dyR3MtNkxYVkZYZUNxNFlfTXdMRGd1THNEMWhLb292OWs?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-06T18:20:29Z",
-      "likes": 57
+      "publishedAt": "2026-12-07T20:13:36Z",
+      "likes": 85
     }
   ]
 }

@@ -1,9 +1,20 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-07T15:27:36.706681Z",
+  "updatedAt": "2026-12-08T06:44:46.197085Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_fishing_news_3205452781",
+      "title": "Рыбаков штрафуют даже без превышения нормы улова: какую рыбу нельзя забирать домой - GSMinfo",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: GSMinfo.",
+      "emoji": "🎣",
+      "sourceName": "GSMinfo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS3hpNEk0STAycktJXzlzV1ItZVhnWDUtZ3BmYTh5UXpKMTUxd3VLUU1BVWJQQzFyTF9YZkdmaXg0THhZUUNDUFUtcC04eEVXTkxHNy1WVWUwenYtS1A5UHdmRE5Uamx6Z3g5cl94MzJvTXV3Mk10c01PMXNZYldwTkp1NEnSAYoBQVVfeXFMT3Z4VHBhRVRkSVNLNHZUSG4tc0gtb19YYVlaa2loblB4eVNoOTdkNmhZSk5VOWhra2hMZEIxS2cwLWkzUG02aktJb0E4N1NqNjl2NVRUY1lVLVlnU3ZkZ1RmcDhESTJ0TGNrNmhKOVhDTHFPaW5fUmN3WlVja1E2RlNScVZpUnJzZEpR?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-07T23:02:00Z",
+      "likes": 11
+    },
     {
       "id": "p_fishing_news_3224738721",
       "title": "Зимняя рыбалка в Беларуси: какие лимиты снастей и запреты действуют на водоемах - PinskMedia",
@@ -16,37 +27,15 @@
       "likes": 46
     },
     {
-      "id": "p_fishing_news_2948345644",
-      "title": "Рыбакам грозит штраф до 680 грн даже за одну рыбу: какие размеры улова разрешены - Today.ua",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Today.ua.",
+      "id": "p_fishing_news_3734155006",
+      "title": "Рыбакам грозит штраф до 680 грн даже за одну рыбу: какие размеры улова разрешены - Ukr.net",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Ukr.net.",
       "emoji": "🎣",
-      "sourceName": "Today.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZkxmXzVjdHZyVTBrQVlCM3BnbFh5QWxmckgyMUhRdllZT3dDMWxmZzZ2ZEhja0JkOXdqZmJJVFk1LXJTYjBNSWNaWkhZQ2g3amN2T21MRkRmUzJkTGhITExXV2loYWtVVVVCcHhjdlFRLXd4X3ozWGR3VHM5UHhoR1BYLUlXTkxVMkFkdWdxa1JONzF1MENNclZ0dzQtLWt0blhSeTd3X09xMDh1LTZxbmEtZ2FWZw?oc=5",
+      "sourceName": "Ukr.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SZ1l3eVlMcXh3d1kyYmpka3dtTHVSUlZ6M1c0RU5od3NiakVVQmZVNmNEWUdzTEpYZ1B6Y3hrSW0yYi1MTFFGRFJzeFZHNHRZX2hKTWFiMzEybHRvaEFNTlpEYWRoLWQ3SnJjUw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-07T11:07:00Z",
-      "likes": 84
-    },
-    {
-      "id": "p_fishing_news_688780465",
-      "title": "Ярославским рыбакам-любителям напомнили о правилах и штрафах- Яррег - новости Ярославской области -…",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Ярославский регион.",
-      "emoji": "🎣",
-      "sourceName": "Ярославский регион",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZHdXeUdiWGpoandyWjJNd3VuQUh0dzllaFhPZ2RMZ0ZUUlBSb3l4OGpHNFNucWVncHljems4SnZNMnBKWjhwby1YcUxkMHByV2FIbFVvNEN3bWd6ekN0TDBoWFYyc2FlUWxUUDR5M0JPUlRVYXI1eGdiRjlickpXT2p2OU81bjlUYWRybDZiU1pHWDNKUkFB?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-06T23:00:05Z",
-      "likes": 70
-    },
-    {
-      "id": "p_fishing_news_4044026014",
-      "title": "Штраф за рыбалку в Украине: какую рыбу запрещено забирать домой в 2026 году - OBOZ.UA",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: OBOZ.UA.",
-      "emoji": "🎣",
-      "sourceName": "OBOZ.UA",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQY3o3UURpMGVFMGpqaVJHbHJHM1p3a1cyWkwxWWhmNjIxcExVejlNdWpnZ1BmZDdVZklFLXlKaktoTUgyWXQwZHZMbkZQUU9mTEJCaF9CWHg4ckxsYzl2dDg1ZzdfTHMydU14QzhZcWJtNXlnSVg0NHVEQU0ycEk3RXc1cWhaTmNzam5Gbk9nd2huVWxxZ3FZY2N1cDNIeEE1MDFBeVNmNEMtX1o4OWpsY0Qyc2pmRktSNDhnRXEzTUt4bU1FWnUtRkQ1Y0hhUnpyaW91SHpFQjVRczc3OXBfUE9uM1gxRDhXV1hKcm13Rm1FQTTSAfcBQVVfeXFMTVFXUDZOa3dYSmhyaDlOOE5iVFUtbEZvMDNsdEw5Sm5xVEphN3RxRFg3U2dvTnhibnd5Yjg1SzN6ZXBQdXhnZXpSV2dodHhOM05TQVNPOV9YQ0RZam9KUkNDcWdaYjNGOEwxMmk4QmZ3NHNmb255bi1kTUlfMDNKN1gxc2JybjBCMllLVXA2Wl9YQkV0ZjJSSDRYWjdPWGdlYk5zM0t6OGZEZ3BHY19PQXNMaUVPUnN1NGc3QndxaG11SzV4eUQ5b092cU9WSl9tQ1lja3I1dmFzLWNQZVV6QUdPUmtpbm1BSkRtWjRrOTN3bE8xTXRTTQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-06T15:59:00Z",
-      "likes": 16
+      "publishedAt": "2026-12-07T11:07:58Z",
+      "likes": 66
     },
     {
       "id": "p_fishing_news_139244559",
@@ -58,6 +47,17 @@
       "tag": "Природа",
       "publishedAt": "2026-12-05T01:16:00Z",
       "likes": 53
+    },
+    {
+      "id": "p_fishing_news_3152479653",
+      "title": "Зимняя рыбалка в Беларуси: какую рыбу ловить, снасти, водоемы и правила на льду",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: kopyl.",
+      "emoji": "🎣",
+      "sourceName": "kopyl",
+      "sourceUrl": "https://kopyl.by/svezhie-novosti/item/45572-zimnyaya-rybalka-v-belarusi-kakuyu-rybu-lovit-snasti-vodoemy-i-pravila-na-ldu",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T21:10:00Z",
+      "likes": 21
     }
   ]
 }

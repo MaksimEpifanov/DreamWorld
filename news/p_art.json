@@ -1,63 +1,63 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-07T15:27:36.706681Z",
+  "updatedAt": "2026-12-08T06:44:46.197085Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_art_news_2258610187",
-      "title": "Картина М. В. Дхурандхара - похищенное произведение вернули в музей - Дзеркало тижня",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Дзеркало тижня.",
+      "id": "p_art_news_885331610",
+      "title": "Обещание 20 лет спустя: художник Александр Потехин открыл выставку, посвященную коллеге - Губерния…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Губерния Онлайн.",
       "emoji": "🎨",
-      "sourceName": "Дзеркало тижня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTHhlUndnaC1sOU9mVXpVMVNkbF83WkM1ZmhWZktOc3BmNUJ2bFlPcnlKR19LQWpFa2RyeFVLYzF4ME9jbjhUb042U2NsTkRiQU1jbFpYeS1IZEpseVdfMkRwYklPVlVSZmxYa0ctdThrazgzdm1HQnYxdjViZ3ZHUjVtemp5WmhNRVBaSkpOYkR3V3hkNms5SGpoNk5RVHhldVFaVUNVMUZpNWRMNUdkUWFrZF9fV2ZGb3JfeWFvd0NUS2t6VWRNYVZmdTFJZkxKc0dlNlNTSXRJVVhyYVVrVWFDRFo2R2taVjViX3RibEE?oc=5",
+      "sourceName": "Губерния Онлайн",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRzNDZDhjZEVMeTgtbThLQWJrbXpPVFdQQXV1c3h3LWdlaE5yNjNOMTVTaUtPVUdxdHBVc0FxV05hNHpzMExWeXpWMng5Y0t3OVZ4akZvaXFiZjYzQVVJRTh0Zk9RWG9DNU5NMUpFazNYQ1ctMDVNSnJQaENvTXkwTlBOdXZZRGhlNlFEdldOc2p2UGs2SG9XODg2MjBNSFYtczFGR3ZoU0VzNlVrRG00eFVFSTNJUQ?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-07T15:20:00Z",
-      "likes": 29
+      "publishedAt": "2026-12-08T06:30:39Z",
+      "likes": 15
     },
     {
-      "id": "p_art_news_2616877180",
-      "title": "Музей Машкова порадовал волгоградцев новой виртуальной выставкой о театре - МТВ.онлайн",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: МТВ.онлайн.",
+      "id": "p_art_news_3777643756",
+      "title": "В Южно-Сахалинске завершают строительство художественной галереи \"Современник\" - SakhalinMedia",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: SakhalinMedia.",
       "emoji": "🎨",
-      "sourceName": "МТВ.онлайн",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNY2V6R0dKb3g0UFE3aENZTUhXV3BvYU1SVGt4TWdBMW5wWk1STjQyODVUT0pCN0ZiN2hlVUFseFptOE1YMEprUHdJUTVxQTBoSG1Sd3ZZVml2ZTJRVUUtd09tRmFpcV9sWWJzZ1ZiM0ZYa21lemJldmVrRVk3ajV0YnFRUWVZMjVkbjlxVWhGSkFWazdiNjk4VnQ1ZjdBOUlIS2k0RjhjZE81OU15TGpzdVdqTU0xVktrd1NEQ2NHU0JaU1F1V2Q2RmxlMWhsVzg?oc=5",
+      "sourceName": "SakhalinMedia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GbEtCeDRzLVp2OXEyQkZIRVVEQ1EyNWpRWmJGcFIwUWFuUUZUNzNVMV9FWVNJcjlGOVBXRVlZNkhfS0RXcHJmb1k5ZWJWbkE?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-07T15:11:44Z",
-      "likes": 6
+      "publishedAt": "2026-12-08T06:21:00Z",
+      "likes": 23
     },
     {
-      "id": "p_art_news_819097220",
-      "title": "Выставка «Картины Жанны»: Жанна Марсель пишет о своих путешествиях в галерее Libre est l'Art - Sort…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Sortir à Paris.",
+      "id": "p_art_news_2314473452",
+      "title": "Во Владивостоке открылась выставка необычных художников - Lenta News",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Lenta News.",
       "emoji": "🎨",
-      "sourceName": "Sortir à Paris",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQTWRiSThZSUtsU0pQWjRKSmtyNnZGWWxoSmVLbHdsUnJJbGVPSmp3VkdMVjRrWjBQdVdzc1p5dE95bi15cG9BaGp5QUo5cURzUmVVcmlYRnVBV2VINVY5d2VVMGh3Ukh6Z0Y5ZXZzNWVkMmtzb1BjM25weEtuZ3FMWXFVUzZQUTBUWVN0TnczUkliY0E5dV9NeDhhMHFURk1nVmE0dzVWZmlfeTJ3RWtHZEx3ZlVRbjltd0pRY1dHal9RTUxHdVZuWGdnRFR6WHhMLVlua2xQaFR5eWZBYmtUXzFBX082aVl2eExXdmhOa0dEVUt0NzkydUJyN1VtQjkwMDh3?oc=5",
+      "sourceName": "Lenta News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHFZR2RsLUlrVlMtT1lXRTNVV0ZUU25YcEZqQ2xuZHhWcU5CUEJ1dE1Pc0w2b1JBOXNVbjBCeU5KRXNCWFlCclkxcmE5T2JIYTloQ3JZcU96d0xqNHQtUzEyVzFPRUhrckdwaGRTRXRVVXV5akpSWmFRRk02ajlEaElIc0k4QjVsZ25ZQk9uWmRoRGRRT3RB0gGcAUFVX3lxTE1uSENubmxjUjNmWVRJOHBScF9wQVlTckllQ3JKTGlldnNVUFVoTldfS1lPOFpUc2YzQnJYcXhjQ1NyRXU0RVdhNi1XUEdIZzBPZ1VOeHNsbjViS2pVVkcxdV9ZNW83UXZaU0tRay1ZSVFRY21VelBjc3RUN29saVhVX0xmenZwdktYMTZVcmtXMk9oVV9ZNGNuWTBuQQ?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-07T15:05:24Z",
-      "likes": 4
-    },
-    {
-      "id": "p_art_news_1113294098",
-      "title": "В Выставочном зале Тулы показали работы московского художника Олега Нефедкина - ТулаСМИ",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: ТулаСМИ.",
-      "emoji": "🎨",
-      "sourceName": "ТулаСМИ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBienBVVmRpMVZKOTI3X0I4MG9QOTduSW1xOEtHeVJDVzFTVXpGQ2ZsdHQ0eHlSMnAyTW1ld0k2VzBkZGVo?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-07T14:51:16Z",
+      "publishedAt": "2026-12-08T06:13:28Z",
       "likes": 37
     },
     {
-      "id": "p_art_news_1904498747",
-      "title": "На «Фабрике Алафузова» откроется галерея ресайклинг-арта «ХрамХлама» - Enter",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Enter.",
+      "id": "p_art_news_1544053332",
+      "title": "Волгоградский Музей Машкова открыл виртуальную выставку к 150-летию СТД РФ - РИАЦ",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: РИАЦ.",
       "emoji": "🎨",
-      "sourceName": "Enter",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTjJROXAtWk1mdzBTOUg5eDBDVXp5U3A3UDJVTVRnandlQ1BYVmJOM1ZSMlA3Rmx6Q0xDdmxkemkwWXg5ZzZwdHpmRjVRUjlCbmlEWDZsWS0yOUVhbE02bnBjdmZnWnRsZVczNkwzYzJnbVdCVFpHMlB4YjRleVRCb3l6TVd3RWwtdkZjMGxnQXNBYVZmUzNOS2lB0gGiAUFVX3lxTE5tMDg0dlRjVThGamZSLURUUFFScy1vUUNlbnItMVAwdTVuN3lMNjBHVFBkNUZXendjbFFDTnhqRFNVY18yM1kxMkd5NF80VzBXS2c3dDMzTDJkMUUwUGZZTG5Rei1QVktSRHYzbnhIX2djd2hkdWhLRHZGdG5VUjdmbl8wbXE2SzlKSDlTZXFPRE14a3ZXUjB0SjNxZWVkeDEzQQ?oc=5",
+      "sourceName": "РИАЦ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE02NmVsSU5Femp1U2t3V2x5XzhNc3JnRk54MDgtMWdXeGhwTEhVbWlwVGQySWFkM2VhLUN3MGxQWWlvZUU4?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-07T14:46:00Z",
-      "likes": 82
+      "publishedAt": "2026-12-08T05:44:00Z",
+      "likes": 63
+    },
+    {
+      "id": "p_art_news_3487725328",
+      "title": "В Челябинске покажут современное искусство из коллекции Андрея Малахова - 1obl.",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: 1obl..",
+      "emoji": "🎨",
+      "sourceName": "1obl.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGdxUDNfRDBnUDJtNUpleFpLNDlXUGdQOXNsSUhoaTVVM0dTekdzX0FMVnM0YnRveUxhc29ScWN1X3VQY0s2Qzc2OHdfbzNXT0plTnZaVzh0LU9oWjdPQzllbEpzS0RvWUlBSnQ0UlpXTzFfaWljSFdwdTRxamNTQlNrMDc4S0l5dGdDcXhaTU5PWnE2Z1hLNGpEdnI4VVcwclRWbE5TWmxJSG12RFdIWA?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-08T04:59:00Z",
+      "likes": 79
     }
   ]
 }

@@ -1,9 +1,42 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-07T15:27:36.706681Z",
+  "updatedAt": "2026-12-08T06:44:46.197085Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_3709705907",
+      "title": "Путешествия в начале 2027 года: секреты поиска лучших предложений и оптимизации бюджета с ACB ONE -…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
+      "emoji": "💰",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNanNncEJFZThIUWk3Uk14VUp5dnRTWlFWRGlMSjg4RHpSejBqbG9oemlDTkdqUzRyMzduOGxrVEV3OFR2NVp3ZGxvUHMtZHNPRDZlckJlU0hCX1FEbGlMYXp3dzgtdjlxQ1UtdEFITjRPNVpNN0dqWlhrWGpRU0ZkX2dPb3V3Q0RJUVYyV1dMQ3dVZkJUTEhIMy1JcFQ5M0FUSWltMg?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-08T04:27:34Z",
+      "likes": 83
+    },
+    {
+      "id": "p_finance_news_1144099409",
+      "title": "Как ускорить накопление чистых активов до Нового года: 5 принципов управления денежными потоками от…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
+      "emoji": "💰",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNenZGTS1sY2l0dDQ3SDVoUHh2TnE2cEV5Z190UmlBYy1KZE1TV1pHU0FWejRDUlRqeG1talN0N0k4TjNzc3VNM3FJbzkyeXBEdHRYc29QbUhqdW5DY0dGdG83bUhrODlETXpxMk4wcnpFUThBM0d1QnVaN2hNdnB4Unl2aUREMlhTMHg1OUhySURiemVXeHZ3RWJaQXRsM3d3Ty0yZ1ZGUFN1QTloenNIV1BCX2p1MzlRUjR6U0hLblZSbG04?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-08T03:23:28Z",
+      "likes": 65
+    },
+    {
+      "id": "p_finance_news_1009630775",
+      "title": "Министерство науки и технологий утвердило 19 стратегических технологических проектов с бюджетом бол…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
+      "emoji": "💰",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQa2otUmtCaEJxWk9Ya3dWRnlxUW1CSlhENjQzck16YWhsMmJGWVFJZUpmcUhMaV8wVTYxNnZ0cks2WjBXQ1RmWkZmSkhISVlZNUFrV3RZTUR6X2IxbWdIYWRURllEWVhmaW0wZXMxa3RfNU9lRE9VQi14cTZzck5CSUh0SlBGUjhpSXlmUFZhMEFQNEJmbjgxdkV0czludWJoeWZpOWpSVQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-07T14:04:52Z",
+      "likes": 39
+    },
     {
       "id": "p_finance_news_2501123880",
       "title": "Иран рискует потерять все свои доходы от нефти к концу года. - Vietnam.vn",
@@ -16,48 +49,15 @@
       "likes": 5
     },
     {
-      "id": "p_finance_news_2668310673",
-      "title": "ЕС планирует увеличить финансирование Украины в следующем семилетнем бюджете - InvestFuture",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: InvestFuture.",
+      "id": "p_finance_news_3429173351",
+      "title": "Росимущество выбрало структуру ВТБ организатором продажи акций «Совкомфлота» - Frank Media",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Frank Media.",
       "emoji": "💰",
-      "sourceName": "InvestFuture",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdW9QSnRQM0lXVUtRZm1JRVVjMU42ZzV6MmRCckZoUEwySWxHWUNSamVZc0JOeTZEWmhMUElGM0hfdDZZdUcwY1J1NjJMaXkzMXdManBScnpzRURYNWVxOTJ3cHNNOEpudklSSUY4VTNSTGFiT0hrUnhRbzItRG1CNXpjbXczb2UyRXBzYTk5aGZqWjJHVVNtcFI1M0NQNlloOHdCSk9nYXBBeTRZQTFhTjRseVBDd0FyWlZmSm5QNE12X05HQnZLY2pkR2c?oc=5",
+      "sourceName": "Frank Media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE41M1dORTVPSXBXV3VxVzBua2dIZVdwMGl0dm5YaDRjYV9ZOVREclRoRjQ4X284MUplYXM5Uy1rQjZiQQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-07T08:27:45Z",
-      "likes": 91
-    },
-    {
-      "id": "p_finance_news_417244473",
-      "title": "Откладывайте 25% своего дохода на сбережения и инвестиции: 5 принципов накопления богатства от амер…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
-      "emoji": "💰",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSmZHY1ctSXJyZ1ptbG1EYVg5X0d3dTl2OHZWWWk4R19sR0hfZTN0WDNjOTBqSWxjelBLZ1k4WGt5bEF6emlWTDlUN3RSVWRxS1JQVUJEeHE5bWZ1cDRQSDE1SzJhWV84TkNISi16YlV6M2hrNlRuRTQ1OGZqTDEwLUJxa3lWaTdjTHBueV9MaGxqdDMtTFlzRmdPN2YzQlUxZE8wc2p5RVZaQ0xPZ0E3Sno1bk5paHhUalVCYUg3Sk1pX3E1Y0FMNEdn?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-07T00:30:42Z",
-      "likes": 72
-    },
-    {
-      "id": "p_finance_news_1668388166",
-      "title": "Боролись с инфляцией, а получили тяжелый бюджетный кризис / Экономика - Независимая газета",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Независимая газета.",
-      "emoji": "💰",
-      "sourceName": "Независимая газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RUFFFbl9ETHI3d0ZzbGhwSXBiVmNTaVhFcVZLUVJEc2lOSml1SWsxdDNzVi0wdVc5TW9Mb09rblpQcmZuZDZjczU4Q2FEeFFaa3VMUlRzYXhQb3NMZFBRMWhtdEJuamJw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-06T16:52:02Z",
-      "likes": 88
-    },
-    {
-      "id": "p_finance_news_2158920760",
-      "title": "Район Дунхай превзошел целевые показатели по сбору доходов и распределению государственных инвестиц…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
-      "emoji": "💰",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMHZ5MHRlWWZEY0V3UW9hSndQVTVwTkhBTDdJYTZobHh4cTcxb0s1TnhoazJwa3N2bGlJYW51SUdRUnpMMW5MX3hGSUhsYlNCQUdEWHd0ZTQzRUloMlkxcklVQXE5UXV0RS1VMnNLMFhGRWJLSGduV2JRaDdMbkxjSWstd3BIQ2tDZkozeA?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-06T16:44:56Z",
-      "likes": 36
+      "publishedAt": "2026-12-07T09:45:34Z",
+      "likes": 7
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-07T15:27:36.706681Z",
+  "updatedAt": "2026-12-08T06:44:46.197085Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_2181929730",
-      "title": "Xiaomi представит флагманский смартфон Xiaomi 18 с двумя камерами на 200 Мп - prospect.com.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "id": "p_tech_news_3391364803",
+      "title": "Сергей Собянин: В Москве создают передовые технологии для промышленности России - mos.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: mos.ru.",
       "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZmhKUDhoVzZvZWM5V1dmdDcwcXRBY01aQ1lfdmU4UmdRNkc1RHJBMDJlZjBFMTF4dE5DeXRZNGg5MkJGc0RyVEplZ29FRkthcWNLb1p6Y0dNYVYxWVgyb2FsdVZLS2pNU0FLbzVWdERxcEtWV2IxVzZJa1p3RW5wNTV0eHhPMmJueDdKbVN6R0t4MnNKMlFrZkxwNURZc1BqUTZzZ1JSbUpPc2FzYm1hSmlRY2VZVWlycVE?oc=5",
+      "sourceName": "mos.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0tRUpIT2lfUXRwS2o5SFBvWmxtbVBGbmpjbDZuSjFLdUZxNF9meE1Ydm02bmhEbFNvaVNnY3h4cWlFeFZFa3N5MlNsMGg1MlNMcy1B?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-07T12:01:44Z",
-      "likes": 67
+      "publishedAt": "2026-12-08T06:12:01Z",
+      "likes": 84
     },
     {
-      "id": "p_tech_news_3466685959",
-      "title": "ИИ в смартфоне перестаёт быть бесплатным: за какие функции придётся доплачивать - Знай.ua",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Знай.ua.",
+      "id": "p_tech_news_185320873",
+      "title": "Академик назвал основную опасность развития искусственного интеллекта - Lenta News",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Lenta News.",
       "emoji": "💻",
-      "sourceName": "Знай.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdGpYd1NKZFhTWGhxcG5NSHdzb2t4T2NUY0hDNHp5SHhPcDMwMkFGZnBuV3dEZ19ZR1JzMExkUEFSY3Rxb3ZUeWZsbkxGMXVZd1lIUExEN3pxd1B6MG5mQnVLaTBabzVLeTNjR2hYWFhyU3p3b0lRMkZ4akQxTHdFcm13ZlJITmJCemo5RzVDZ0NzVFg1bnFzTHIzclUyQ0V2aDVpVlZWOVIzdVFfTURrTWF1UkF0OFZyZXlBeUZwa9IBvwFBVV95cUxOdGpYd1NKZFhTWGhxcG5NSHdzb2t4T2NUY0hDNHp5SHhPcDMwMkFGZnBuV3dEZ19ZR1JzMExkUEFSY3Rxb3ZUeWZsbkxGMXVZd1lIUExEN3pxd1B6MG5mQnVLaTBabzVLeTNjR2hYWFhyU3p3b0lRMkZ4akQxTHdFcm13ZlJITmJCemo5RzVDZ0NzVFg1bnFzTHIzclUyQ0V2aDVpVlZWOVIzdVFfTURrTWF1UkF0OFZyZXlBeUZwaw?oc=5",
+      "sourceName": "Lenta News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYnh2TVBCdzVQcUtaRUpNaEZwS3JPSnRFM2JjcHpoM0JwaXJnU0FoU2pkTFBBZGE0clZESzc3ZHdzU3VGVG9MQ3dfX3dVOGk1OUpmclpISUliSDllcFc3N2g4RnhoMEdMdnNsdmhwSEFvR0JwR0dWa0x5bTl1NmNTc0g0bF8xWWVXZ2h5YXhzMzVHOUtaNjZLN0FrZC1MQm15UXdNWFpaZ001QdIBrwFBVV95cUxPNlc0TkFDOEFwNTBBNVA2N2NTVHFHekhfa0M2UlVvSy0xdGxOUkFrc2NLZFZzVHQyX2pvTWlxaGxoMVJJdS1SaF9VeHR2SGJpdl8yVVFlaUJQZTNiRTloLTZsNFdxOVJMc3FHMGZ4MWgzci1McWdpZVkwOFZOSTNuSy1Zc0FBTWd2TGZLZm5iX3BBdGRYMll5SWtRVVJHZnhfbi1zME4xRTMzZjZMX1Vj?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-07T10:50:00Z",
-      "likes": 41
+      "publishedAt": "2026-12-08T05:47:34Z",
+      "likes": 11
     },
     {
-      "id": "p_tech_news_505821791",
-      "title": "Xiaomi 18 получил дату презентации и новые фото - Root-Nation.com",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Root-Nation.com.",
+      "id": "p_tech_news_1969379876",
+      "title": "Национальная стратегия Японии в области данных: уроки, извлеченные из институционального подхода к…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
       "emoji": "💻",
-      "sourceName": "Root-Nation.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jV21lY2Q0M3hZMnRNUHRNWW5pLXRKMlhLSjlfWVNKQlAtQzduWE4xNFVTMlJaMEJsNHQ2SmMwMjBaLThxYnF1N0xiamdmU0pjQXZHMmVaeDdfYW1BVU0xWW9relFwM0U1XzlOSTNFQ290U2xoYURBYm9Nb2Jvdw?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYTdWQktfYWFnWFkzWmktMTU1eTZHa0V0NjBEYXo3SDlPZjJLTXBhTkhJdVVKc2IwZ18zQlh3bmJWOHJEeWxQWGt5NUpqSGdUT0lsVzkwYW5MTF8xSnVhNTNuMGdKazRWVHpEcVI2RUpaRl9TVDlacDE3VS05UVJwM1VpeTZUbzA1Y1JldXZaRVRTTXRPSUpnSTNmdU1qUlZELTlR?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-07T10:01:00Z",
-      "likes": 52
+      "publishedAt": "2026-12-08T04:15:55Z",
+      "likes": 26
     },
     {
-      "id": "p_tech_news_2243728723",
-      "title": "Xiaomi 18 уже засветился в Geekbench: Xiaomi назвала дату премьеры смартфона, часов Watch 6 и умных…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
+      "id": "p_tech_news_2477588999",
+      "title": "ИИ научился отслеживать активность мозга во время наркоза - Cursorinfo",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Cursorinfo.",
       "emoji": "💻",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOU14dkUwejgtbWVFVUVaMV9VVG9WUG9VSHhNYnN0aEQ0QlNIZXZWdFdKcnNWWjV6ZFJ2TWNwSVRyRjV5MmRsYjBySjF6NG9WUVpGV05NRWIxbzJjb2N3akNkNnhaNnhZNzZ5bU1rTnh0bjNkcEhJMWhUcW9RcGVncjBIYU5lUFZBZWE4UEcycmE1NVk3MVVSRzhGTWdSUWt3U2JXSldHN2Rmclk5UHJscVdUQlFwNHFDakxIQWZIY2o1ZE1NRzZxaGUzRGZfYnpTZFEwVEhTbHI1VFZBOW0zdTZMZnFDZjdGeTk2b2VFWndHQ0d3YnfSAfYBQVVfeXFMTjlNeHZFMHo4LW1lRVVFWjFfVVRvVlBvVUh4TWJzdGhENEJTSGV2VnRXSnJzVlo1emRSdk1jcElUckY1eTJkbGIwckoxejRvVlFaRldOTUViMW8yY29jd2pDZDZ4WjZ4WTc2eW1Na054dG4zZHBISTFoVHFvUXBlZ3IwSGFOZVBWQWVhOFBHMnJhNTVZNzFVUkc4Rk1nUlFrd1NiV0pXRzdkZnJZOVBybHFXVEJRcDRxQ2pMSEFmSGNqNWRNTUc2cWhlM0RmX2J6U2RRMFRIU2xyNVRWQTltM3U2TGZxQ2Y3Rnk5Nm9lRVp3R0NHd2J3?oc=5",
+      "sourceName": "Cursorinfo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQREQ3Y3BaWHVXN1hnMmQzRlZRVERPa1FFZGtsVDV3VDBhUXFxQUtub3ZQaVRaRmhUV1dhZEpjS1E0QU1ETjZGTWp3ZU4tRHVZOEtTb3JfRjB1WkUtRFFaTThhaS1WMk9iWHZIYVFENlFuSlBCbzFMSUpRZUk1R05ITHBZT0UyaVcxMFd3WS0zUkR5VHFody1oVE5BVjF4dzDSAZ8BQVVfeXFMUEREN2NwWlh1VzdYZzJkM0ZWUVRET2tRRWRrbFQ1d1QwYVFxcUFLbm92UGlUWkZoVFdXYWRKY0tRNEFNRE42Rk1qd2VOLUR1WThLU29yX0YwdVpFLURRWk04YWktVjJPYlh2SGFRRDZRbkpQQm8xTElKUWVJNUdOSExwWU9FMmlXMTBXd1ktM1JEeVRxaHctaFROQVYxeHcw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-07T09:52:22Z",
-      "likes": 64
+      "publishedAt": "2026-12-08T03:04:57Z",
+      "likes": 14
     },
     {
-      "id": "p_tech_news_4162367726",
-      "title": "Apple перевернула график премьер: iPhone 18 выйдет раньше нового iPhone Air - iXBT.com",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
+      "id": "p_tech_news_3004073963",
+      "title": "В НГУ разрабатывают портативный дефектоскоп с ИИ для контроля стройконструкций - Самара онлайн 24",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Самара онлайн 24.",
       "emoji": "💻",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdEVEekp4ZHNnSmVTOVV4bXBHUG51TjQ2TnRiTExPbU1Vb0hralYtXzhMX3Y2akFmQUNjSUhzNEVZSS05eTdBeFdHeTI0VHdzQWtqM2xHbVFNWU14QURwTHFNSml0SVp2WmY0aU9sZXdnWGxTY1BrZi1pRlJWM1RDWHNOUTBKWEpwcFUwNFFCUGxoVzZZdmJhdC04S1E5Yzlrb0lnMHlhWEh3Rzc2cDlGVWtzNmQ4d9IBtgFBVV95cUxNdEVEekp4ZHNnSmVTOVV4bXBHUG51TjQ2TnRiTExPbU1Vb0hralYtXzhMX3Y2akFmQUNjSUhzNEVZSS05eTdBeFdHeTI0VHdzQWtqM2xHbVFNWU14QURwTHFNSml0SVp2WmY0aU9sZXdnWGxTY1BrZi1pRlJWM1RDWHNOUTBKWEpwcFUwNFFCUGxoVzZZdmJhdC04S1E5Yzlrb0lnMHlhWEh3Rzc2cDlGVWtzNmQ4dw?oc=5",
+      "sourceName": "Самара онлайн 24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOGRsbnJWTHltV1M2R3ltSUtJempVVWtRdnJZTGM1Z0otWFFRTHE5OFZQYWh0MEJ0cVREX1E1T0pzUFhkcGtJRmwwMmZsTG91aVZCUmZHV2F1eFZKR3h4QThQUGFyTnhYU3BzYW10RXlGNG5WWEdGOGhiRlhlQU5MUXZaUFh1WVFZMDJQQVBnQ0VxdzE3R0k5ekN2LW9VTld6V1pJMWtqTnNIbnk1WlRIU1VjSFlJUHhBOU5nbXNjcw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-07T09:51:10Z",
-      "likes": 56
+      "publishedAt": "2026-12-08T01:53:13Z",
+      "likes": 55
     }
   ]
 }

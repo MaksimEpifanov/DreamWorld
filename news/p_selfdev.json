@@ -1,9 +1,53 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-07T15:27:36.706681Z",
+  "updatedAt": "2026-12-08T06:44:46.197085Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_selfdev_news_538599819",
+      "title": "Как ставить цели и отличать свои желания от навязанных: ответ эксперта - VladNews",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: VladNews.",
+      "emoji": "🚀",
+      "sourceName": "VladNews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PMmExODBCYUp4Z2tuTGtBWTNjeHVfUDIzVVltaEQzeHUzQUJSbnJXZnZUU01UZTVuOXVuSS1tRFVXUTRuVHRtT21aeERsalpfZGQ2cTU4NW9CaW9PQlHSAWNBVV95cUxQMHZPaFZCQkZ1TjFPMjZLSk9XYndJVHN3SFhOZ0FNUlZ4enc5WXdlcmhjV1pMU0J4aDg2ejAya3doUnZXOEVCMEFoRDIwcXh5OUxWdkVtT3hFMl80c29sWWdWT0k?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-08T00:21:00Z",
+      "likes": 82
+    },
+    {
+      "id": "p_selfdev_news_3003431676",
+      "title": "Рынок кормов мгновенной сушки до 2035 года: рост за счет продуктивности животноводства и эффективно…",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: IndexBox.",
+      "emoji": "🚀",
+      "sourceName": "IndexBox",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdmlJSkw0d3BLZmRyN0R3SHZHY2hGWFhYTUR0V05OaVFsLVMxYmhBQ0cyUldKOGtrUzNVT2g1Nmp4cUVWRmpZMVZQN05ueUJHVS11cDdZdlBpelNDcnFueEZiNEZucUVESl9qRTBfN294Yl8tNnN3UGx1czBFWkx2YWhZeEdjM2d2QThwOTdlMUNxSDVRRzBzc1NoTklxbzJxTzlRTWFmWlhkRHZDTXNIc0tSVmlGSk1pS2dRcWY3b2hjWG8?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-07T23:46:12Z",
+      "likes": 59
+    },
+    {
+      "id": "p_selfdev_news_2916135901",
+      "title": "Агент Головина: «Саша – один из лидеров «Монако», ему отведена большая роль в раздевалке и на поле. У команды переходны…",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: irbis.spb.ru.",
+      "emoji": "🚀",
+      "sourceName": "irbis.spb.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcEN1bW14eER1TS1xUXdyUVotR0I5M0tLMDJYV3A2eHJEQzhLaW5rRnBKZzRZUG9PRlJaTFZUU05WeWp1RjdVOUtNeW1pXzRTWkdxck9FM0ZBd1p2R1dYVlU2UzNJWGNMZUxlQ2xGSll1OGhZTHE4SHNLdUZzcTBRWF9NNjBsLU4tQk82eHQya0JxVWZoQ3VxOXI5YVI4ZlRkSFFOaWwwNGhlaFhteXpXeUxuZ2ZIUXY3UjFjSVNyVFQyVUlQVXFhZjBfUmduWTFzN05mMElB?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-07T19:34:21Z",
+      "likes": 59
+    },
+    {
+      "id": "p_selfdev_news_1510466145",
+      "title": "Рублев о том, что рано начал предсезонку: «Почувствовал мотивацию заложить мини-фундамент на 2027-й…",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: irbis.spb.ru.",
+      "emoji": "🚀",
+      "sourceName": "irbis.spb.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMGdSZlNfUVhqWlJhbTVEMGR2TmppNTFkZVVMUEJ2LTlzOWN0a3ZadWhkOWdwaUhLeUYwbnZXbng1ejRXSzM5eF9BcVlQTDg0NkZxVXBJNVhnNmlfZS1hbXMwZktheDkxWm0zRXROTmFjOG5lY1ZLTWp5QmpsZEd1bm1vY2ZrbWZWaHh1c2RlM1E2ckJ3emhqT2k4SkFtSFEzMWtNR0s4Q0UxVmJ5LS11RnJ3YnVMMDREWFl6ZGRTRFE5ODRkN1pqUXd3UERsUG1vWkJr?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-07T18:04:09Z",
+      "likes": 91
+    },
     {
       "id": "p_selfdev_news_2645191674",
       "title": "«Формально на выходных, фактически — работает»: россиянам объяснили, почему январская продуктивност…",
@@ -14,50 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-07T12:15:00Z",
       "likes": 45
-    },
-    {
-      "id": "p_selfdev_news_3076182107",
-      "title": "Оксана Маркова: автоматизация и системное обучение — залог роста продуктивности полевой команды - P…",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Pharmvestnik.",
-      "emoji": "🚀",
-      "sourceName": "Pharmvestnik",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRXFlTy1WRlBDd2ZnOHJMWVRsX1JQM0tWX3B2Vk05Mlozc3l0S0RmWWlSbktxNWRhUTZvYmhwbXBMS1NIVUJVY3pRUEhsZV9DTFNSQy1TU21haTBKa1c2SVlhN1gtT2lDcV9JSm1KM1NXMW1vRFRlblJwdFFZV1RUTmdiRUJJRHVNcVlpdHJoNWdtbEtmRmllVzlTTFlXZG9kc1EyRmpQUXdlOXBYalh4T2J2WVdISTczbVljWHVGdWk3a3R4d1hib0VfSDFGbHR0R1E?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-07T09:46:01Z",
-      "likes": 72
-    },
-    {
-      "id": "p_selfdev_news_571952587",
-      "title": "Новый тип лошадей мясной продуктивности запатентован в Казахстане - Регистр ТВ Казахстан",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Регистр ТВ Казахстан.",
-      "emoji": "🚀",
-      "sourceName": "Регистр ТВ Казахстан",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRVR6ME5MZlJvTkpLRjhUNk5PeDU4MlkybFdFWmRNX2k1VjBSa2RvVUtMVkItUVV5ZjJvcWR0MGRFTkNKdTlMeTY0TG5EREYyYVhmS01wRzNLbXdFRm9vQ09HWENJeDVtSC01aFoySG0xbTRZSEtvZUJ1Yl9nZHFOUi1XWUtOQlphZFk1RVhjSTd1elpHazkyc3ZMZzBGNDRZc0tDdGdDNA?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-07T05:56:25Z",
-      "likes": 48
-    },
-    {
-      "id": "p_selfdev_news_1561540167",
-      "title": "В Казахстане запатентовали новый заводской тип лошадей «Ақжайық» с высокой мясной продуктивностью -…",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: GOV.KZ.",
-      "emoji": "🚀",
-      "sourceName": "GOV.KZ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiMXAybnBzcHBKdFJ0SnZ6WjFnTkJHd0JXZ1FpZDFYVlhETTcwRDRVYTlsTTJpRU13Z2RrZnFDX2tMTUdKenpoZXdKRzFjem50YW9QNkE0WnVQTlFHSDlnNm5maWI3bFdqeWlyblJ3?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-07T05:22:38Z",
-      "likes": 24
-    },
-    {
-      "id": "p_selfdev_news_2622836490",
-      "title": "Чубак Темиров: За успехами IT-компаний стоят люди - Вечерний Бишкек",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Вечерний Бишкек.",
-      "emoji": "🚀",
-      "sourceName": "Вечерний Бишкек",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONEtjQ3B3S1F0bmozYUtiVFlKbVRpWGdYdWNVZjB5NF9QbmFvaVI1bFZVckRVU29UZGllTlBSOEY0Z1NyWGc1azR3d3Q0UGJhcFBQcjZPb040emoyU2l2cXVPS3N2Z2F5d0hGWDdwdEF1Q2tyOEV2bExzUEJCWXpIaFBsQ0xqVUsweTEyQkVR?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-07T05:00:39Z",
-      "likes": 37
     }
   ]
 }
