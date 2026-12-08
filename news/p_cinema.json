@@ -1,63 +1,63 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-08T06:44:46.197085Z",
+  "updatedAt": "2026-12-08T10:55:27.179164Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cinema_news_3443668087",
-      "title": "HBO запустила препродакшн 3-го сезона сериала \"Гарри Поттер\" еще до премьеры первого - PlayGround.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: PlayGround.ru.",
+      "id": "p_cinema_news_518762947",
+      "title": "Шоураннер сериала «Гарри Поттер» не может обещать выпускать по новому сезону ежегодно - irbis.spb.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: irbis.spb.ru.",
       "emoji": "🎬",
-      "sourceName": "PlayGround.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS2xzd1EwdXlxUG55OVAtZXUyQWx3X0Vnc2JuaGg2SDZ1bnNjNWtKd01FVzY3eUgwWGN5TkhfNE4wdzdRQzBqbG9fdHNHZXp2dWxfR2ZTamdCRVhhX2o1V0s4bE02bXJpb2gzZnZOeGFXWXFST2o3RlVVZ29jTEl6UVVhNEh2QmFWc3ktRW8tU3FJM29OVW1QVjBWT3BhSWhYdDE0aVo1VVhpZkg5ejdOM0ItaGsxQzhHX3ZRNUZfVUs0VzNMNVhZ?oc=5",
+      "sourceName": "irbis.spb.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMjM4Y3JUQldRNlJ1U2ZXS0xtWlg4T08wdGlNVElwdmZ3SVp0S2E1c1VzLVhVMkJVd3BLaU00VmFBamtzQm1BV3lHOHlia0FhX3NGLVpmRmhnYTFHbHlKVW1hYXlkR1A1eDROVlRjdC10bXJfZ2t6aGh2WWNjY3RmRjZxVzJYd3czNUx4TVg1c3c0akloclc5ZjJrZ1c0M1pDb2EwNWxNTkhOYnYxa0J3S3NWZXN3OEpubjJDMnJ0Y3Q?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-08T05:24:38Z",
-      "likes": 14
+      "publishedAt": "2026-12-08T10:15:38Z",
+      "likes": 73
     },
     {
-      "id": "p_cinema_news_872189930",
-      "title": "Чем закончился второй сезон сериала «Далекий город»: трагические события финала - Кино Mail",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино Mail.",
+      "id": "p_cinema_news_2354102528",
+      "title": "Владислав Тирон и Аян Отепберген приступили к обороне Москвы - Кино-Театр.Ру",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
       "emoji": "🎬",
-      "sourceName": "Кино Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZWRsSm1QS0V1OHowSDZaM3lfelYzT08zM0JJWEpCb3dYYXd5TURtREpnNWtnei02bUNMUUJiOHRDbHJ6dXdVc285V2JsVVpXUG5zelJKVWxlcWpuSHhIRjdEZUpQZDhWOE0zcEZWclVzeTFwTmstcGlCZWRha0ZScW9SWTdHSHJm?oc=5",
+      "sourceName": "Кино-Театр.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KYWpqQnFSTjhPdmp6YlZ2cHpEZnR1cHdYQ1AtdlBLTF9TVVlDYmkxaUwycXVBek5sV01iRFBNeFdGOFQ0VWJ1T3VqY2tJalNueEZSVERZbGRqZzFWMDcxSXViRQ?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-08T01:24:49Z",
-      "likes": 16
+      "publishedAt": "2026-12-08T10:15:13Z",
+      "likes": 40
     },
     {
-      "id": "p_cinema_news_2833063355",
-      "title": "Режиссёр из Забайкалья Баяр Барадиев снял фильмы о земляках — Героях СВО - Забайкальский рабочий",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Забайкальский рабочий.",
+      "id": "p_cinema_news_184904247",
+      "title": "ТНТ перенес премьеру нового сезона популярного сериала. Это ситком с 7,9 на «Кинопоиске» - click-or…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: click-or-die.ru.",
       "emoji": "🎬",
-      "sourceName": "Забайкальский рабочий",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMGZpU3NtVGp3ODEyZlpsUGU3VlBJaGU3dFFaVUh4SjlXSzBDNHh2UFI4UER2ZlAxRjRuM0RSTDlJVUN6ZlhZNWhKbmF2eldEODZXZkZJOFVCb2ltblFVZ2pHX3FXYnNpQ1ZZeXdnNEo5UXJfblZfMl9vN0R6UFZ5WjhJV0IzNjdvN1FsVEswZWJEc08tcE9FNHVBcUJoMDFFN04zN3I0YU9iRHktRWIxNVZB?oc=5",
+      "sourceName": "click-or-die.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaEw2dTRUNzA0NFEyamhhdjhtd0ZVZjZ5T2VXdTYtdGQ5U1E3SGVPN1ZTaHU0c3RKYnAwMWxwMHJZdjBDOThLTmNKcmh5bWcwZG9zOGk3OEhISG1MS3M3SGFvYnZ0VzliaGY2QWFwRHVnaEtFNDF5VTFUdXZNcTdVT3djYUQ0bXpHNmxFdFA1SHNXNll1UWx5bV90QkJ0QVl0ZzFOajBFSWMzU21uWnVqc0J6cENEcmpp?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-08T00:27:26Z",
-      "likes": 8
+      "publishedAt": "2026-12-08T09:52:21Z",
+      "likes": 27
     },
     {
-      "id": "p_cinema_news_2760027575",
-      "title": "Забайкальский режиссер Баяр Барадиев снял фильмы о земляках – Героях СВО - Официальный портал Забай…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Официальный портал Забайкальского края.",
+      "id": "p_cinema_news_1897873935",
+      "title": "«Капитан. Летом 1941» - Кино-Театр.Ру",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
       "emoji": "🎬",
-      "sourceName": "Официальный портал Забайкальского края",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE1BVk1saHNDbVJ5eXlBZTBkTERsck4yWWNaSFNsNEVtbURPMUd2N0EtcW9MZlh1ZVVwZjNoLWRn?oc=5",
+      "sourceName": "Кино-Театр.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzZzZoRFpmN1E2aE1hYm4wdVBrSEhVQVVzd3lyX0JZSzhHVnVFQzREOG1JZ2JZMUVtdG52VXU2ZFJSODE4QnRmMklBdjZrSnM?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-08T00:05:37Z",
-      "likes": 92
+      "publishedAt": "2026-12-08T09:52:14Z",
+      "likes": 42
     },
     {
-      "id": "p_cinema_news_2155436791",
-      "title": "Новые сцены и новые характеры героев: сравниваем книгу, фильм и сериал «Гарри Поттер» и делимся спо…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Счастливые родители.",
+      "id": "p_cinema_news_3068499251",
+      "title": "«Грехи Отцов. Сигнал» - Кино-Театр.Ру",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
       "emoji": "🎬",
-      "sourceName": "Счастливые родители",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUnROV3FoYnk3cnhjS2tCcUlBclgxa3NvdG1rTlgtclNXNnJvek1CZ3JsNzBJVFBnTU1QTzlzZ0pXd1pPbWhudE1ZdVh4MlU5MGp0T1RKRWZmd2xHZ0ZfMnk4ZGl3VC1QZnQ3Qi1kZmFFSFZYaW9UMWN6YzdOa1hRQWZLTlFJd1pxSEU2QTBYYzFOQXl0MXpWb2JWUkZmaG5EcFBKalJYRmpLVmhrODF0R1gyS05OdjZ3NTREaFUwOGFQSEg5dVpWOVlBUGpvcU93ZHByU1hDSTNpS2JLQjNTeEk2aEc?oc=5",
+      "sourceName": "Кино-Театр.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jQm92Q3hvZTFLeW1IdU4zM2NER0NZdnc4ZmREUjB6eDVmakJ4OGNKMXU1bmFURGt0TmR5NEhhdHVkQ3FjU29UWldnZmtVMjg?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-07T21:41:42Z",
-      "likes": 66
+      "publishedAt": "2026-12-08T09:51:34Z",
+      "likes": 52
     }
   ]
 }

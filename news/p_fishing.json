@@ -1,6 +1,6 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-08T06:44:46.197085Z",
+  "updatedAt": "2026-12-08T10:55:27.179164Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
@@ -27,15 +27,15 @@
       "likes": 46
     },
     {
-      "id": "p_fishing_news_3734155006",
+      "id": "p_fishing_news_2055510422",
       "title": "Рыбакам грозит штраф до 680 грн даже за одну рыбу: какие размеры улова разрешены - Ukr.net",
       "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Ukr.net.",
       "emoji": "🎣",
       "sourceName": "Ukr.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SZ1l3eVlMcXh3d1kyYmpka3dtTHVSUlZ6M1c0RU5od3NiakVVQmZVNmNEWUdzTEpYZ1B6Y3hrSW0yYi1MTFFGRFJzeFZHNHRZX2hKTWFiMzEybHRvaEFNTlpEYWRoLWQ3SnJjUw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14N3VZVGI4dHlWNERvMWo3ZThsVWVGNFdnUTlSU04xSGx2UklUWXh6ekdsSVFpbXY2VUZVVHBfQW9LZUc0bldxUUVTYmxvYXpQclRiZGlQUHBwdFZtNmZhTjlWTllsTWR3cjQ1VA?oc=5",
       "tag": "Природа",
       "publishedAt": "2026-12-07T11:07:58Z",
-      "likes": 66
+      "likes": 12
     },
     {
       "id": "p_fishing_news_139244559",

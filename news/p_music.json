@@ -1,63 +1,63 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-08T06:44:46.197085Z",
+  "updatedAt": "2026-12-08T10:55:27.179164Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_music_news_1246045271",
-      "title": "Московитский певец Лазарев остановил концерт из-за налета дронов / Мой BY - Moyby.Com",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Moyby.Com.",
+      "id": "p_music_news_2008064019",
+      "title": "«Фирма Мелодия» выпустила новый альбом Настасьи Хрущёвой - Музыкальная жизнь",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Музыкальная жизнь.",
       "emoji": "🎵",
-      "sourceName": "Moyby.Com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9YaUQ5N0xrQWQ4RGd3Ti1uNUFxNGMxcklNRzRIcmsyM2w3UmJCYnhtSHBQV1h0ZkdsdVdLblcxSDR1MFVR?oc=5",
+      "sourceName": "Музыкальная жизнь",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE96cV9iLXpZOWhrTzdMa2NvNWpaZl94am9tTWdFNlp3a0NhbWgxSXZNU3ZWX3Y2bDZUS25pMVBVQmhIMUp5bV9WWXp0WnozSV9FMVhQLVpIZU80eXZPcjhNclVQblRpTGY0VE1kWjhiYnZIUQ?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-08T05:17:45Z",
-      "likes": 11
+      "publishedAt": "2026-12-08T10:41:41Z",
+      "likes": 16
     },
     {
-      "id": "p_music_news_296006259",
-      "title": "В Балаково второй раз отменяют концерт чувашских артистов из-за их болезни - Газета Балаково",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Газета Балаково.",
-      "emoji": "🎵",
-      "sourceName": "Газета Балаково",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CQXowZk9PdUJrQzkwR29keWtOM1RBUEVfVi1ISVRNUmRwcFBucGxiWEhUckdLMTNSWVlwVXNnQ3dJazlKTnYtSUFqTUhZdU84ck1CU0NpS3ozcVZpWFdHVHdVNHdfUEg2SHg3cHhUWS1iTEE?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-08T03:34:04Z",
-      "likes": 83
-    },
-    {
-      "id": "p_music_news_1346334430",
-      "title": "Джухён из MONSTA X: «Gwang» → «STING», подавляющее выступление в Гаосюне… Награда «Лучший музыкант»…",
+      "id": "p_music_news_3024609123",
+      "title": "Локо, релиз нового альбома «Лёгкие мысли»… Большинство текстов песен написано хангылем - 스타뉴스",
       "summary": "Плейлисты, концерты и разговоры о звуке. Источник: 스타뉴스.",
       "emoji": "🎵",
       "sourceName": "스타뉴스",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBweVBWLTB1NGk2clR1ZFE4Rk93cW1TUkRnNTJuc0R2OVhHTGo0YlFiSFgzaFVrU29rcmVQSWVWVEhzdmdCaDY2SW5PLWlXeGJoM2s4YWRESnpKWExUeVNmd3VaQ1RUQXVtZ1dRZUI0VTZRVjE5dWpXcQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vYk15WWFhVW5mUDdORmpxb0NXNXpZLWhENmpvaEhwMFVUU29iUlFROTcwQ2ZlZ2FYZDRrbzA4djdoaHI3YzBCb0ZJTmQ5QzFZQjY0TGdjZzJpS0c1NFY1ZlRoTzFoajUzWDk5S3ZrNTRKcU9nS0M4Tw?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-08T01:42:39Z",
-      "likes": 36
+      "publishedAt": "2026-12-08T07:13:39Z",
+      "likes": 47
     },
     {
-      "id": "p_music_news_1531890467",
-      "title": "В омском СКК имени Блинова на концерте замерзли зрители и музыканты - Омск-информ",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Омск-информ.",
+      "id": "p_music_news_3880782683",
+      "title": "Tangerine Dream выпустит в январе новый студийный альбом Level - Hi-Fi.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Hi-Fi.ru.",
       "emoji": "🎵",
-      "sourceName": "Омск-информ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1MQzFqNVFYSDI4TGhUdkM2RXF2THllcGNjdHpXcGZNQ1lWNVZIQmNOOHhHVFR3Y0dtTE1VVFJpMFR5LUFaM2Exdg?oc=5",
+      "sourceName": "Hi-Fi.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5oc3BJcjVQZ0JSUWhVa2ZocmNzaktLNkdHTmRyNE9lSDc5ZE50VzNwSERzZGMtSVJMVlZtV2NJTGl0T1JKX1BR?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-08T01:24:00Z",
-      "likes": 83
+      "publishedAt": "2026-12-07T16:00:06Z",
+      "likes": 30
     },
     {
-      "id": "p_music_news_3827938760",
-      "title": "Сергей Лазарев перенес концерт в Омске из-за угрозы БПЛА - prospect.com.ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: prospect.com.ru.",
+      "id": "p_music_news_840929064",
+      "title": "Slayyyter, Mujuice и потерянный альбом Morphine: что послушать на этой неделе - Собака.ru — Журнал…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Собака.ru — Журнал о людях в Петербурге.",
       "emoji": "🎵",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM2ppdDBiT3ZVckhscXA5Q3FjcUMxaUNYRzRrcXhZYng0T1h5ZXJEQlpCQVFRWUluVGs3R1ZBaXNYbHRFS3dURWllVnFzaEU4UWdHUV83d20tU2Y3TklINS04bjdVR2k0NVdxdXNNUUdEWFVPZ2I1WGxBaENDU2dyR3MtNkxYVkZYZUNxNFlfTXdMRGd1THNEMWhLb292OWs?oc=5",
+      "sourceName": "Собака.ru — Журнал о людях в Петербурге",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1STkRndjRiVnBYbjlkSUJoVGlhaWJwM1BsRU9ScnhZMHRsMWJyanlFTzJ0V3VxdVAxbHNjZlBZeW9sdE9uRmt5cVJmNzBqWWZvMEFhdXJPNER2QQ?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-07T20:13:36Z",
-      "likes": 85
+      "publishedAt": "2026-12-07T15:14:00Z",
+      "likes": 21
+    },
+    {
+      "id": "p_music_news_377942655",
+      "title": "Певица, родившаяся в 2003 году, оказалась в центре внимания. - Vietnam.vn",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Vietnam.vn.",
+      "emoji": "🎵",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mdkp4aHppQTg2djhlN1dpU2hHY2R1NFBwMWFrMGUwNXM2Mmx5R295eTZrOFFsd3ZEengwWHFSQUQ5UnR2eVVHaEpFYWM5UUVmcUppTWdzeHFvNnItWmhqbHBJSHZuMHpXZ0FlM19peFY?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-07T14:34:20Z",
+      "likes": 26
     }
   ]
 }

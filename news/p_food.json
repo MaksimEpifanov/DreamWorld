@@ -1,9 +1,42 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-08T06:44:46.197085Z",
+  "updatedAt": "2026-12-08T10:55:27.179164Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_1719764538",
+      "title": "Оливье без картошки и мяса: как Любовь Успенская переделывает новогодний салат - Аргументы Недели",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Аргументы Недели.",
+      "emoji": "🍜",
+      "sourceName": "Аргументы Недели",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2plNHh3V3hsVEE0bUVBdnJNQzR1QU5xemRqYy1XSktlLU95T2hMbzNTVDVxLTJVSEY4bkhITERfRHJBV2RRVi1rRWRzN1I5SFRUeFhwcDduRlNGbVFDUkM3NnJYSDhzZllpV2VFR1NkSWlXTUxHSEVKSFJZbUROZEVSTEJRb21UenNlMHduYXlKVTkzYWIwQjlpSXRrWUNlY29kbUI5NTIteEdWYTlDR0NUS05rQjQ?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-08T10:24:00Z",
+      "likes": 75
+    },
+    {
+      "id": "p_food_news_307625097",
+      "title": "«Кормить – значит любить»: в Магнитогорске прошел четвертый кулинарный конкурс «Уральский рецепт» -…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Магнитогорский рабочий.",
+      "emoji": "🍜",
+      "sourceName": "Магнитогорский рабочий",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRmRLeGFzZE0zWFE3UW9OUVlBZVRiNTkwWExQSFd4ak9UOGJjLTM2N1VJemdKVzFENWdmUUkza2tlWjhtLWxMUEc4WlFGeHQweHMwRVZBYkhDSmc5OEpqTk9Ea21xZnVXZlRScEJZNm5NeHhkRmxjNE13c20tdHE5YW4xSDJXd1liQnhKYVJ2ZWZVYmpmUHI4MXZOQnZRQjlydTBqR2FfdmRRano4d3U0WXh4bFp0cGdGMHZsWlA2blc?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-08T08:18:54Z",
+      "likes": 8
+    },
+    {
+      "id": "p_food_news_3826641346",
+      "title": "Биолог назвал новогодние блюда, в которых быстрее всего размножаются бактерии - Новый Калининград",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Новый Калининград.",
+      "emoji": "🍜",
+      "sourceName": "Новый Калининград",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMV9rSGE0Tjh1QTIzeWRuVXRZQjU4UlpYRjR6enFvbnA1eVpuVGNmajRXbmlLa093UXRUWGFQd0s4VmlmV3RBMEo5aV9hS3c0b0FDeENOS3Y2QWZGTnk5cFhoa2M2UFgzQzhLZ2oxOGFjemVLNVdRVnplcV9WdS1fNG9MNlVMZFppVGRQenR0MzBRSFExYkl1TGJEb0VodC1STmNNX05ob3JtQ3BoemRVU2l6OGpvNEJVaTVHNHhxMHNsQW41N1dhbEtsSGpHVUEwbEE5WDYzaDZucFJscEdTQtIB6wFBVV95cUxQd21PZjY5ZGtvVVpLUDdGa0xMampZa3Q3akIxeEJmQmJCUlI3dEVuVkVEdW1SRjI1Y3hfVHdKN2ZFdU5FSW5paVFseWJ5cWtqSU9yNXp1R1l1bUQtTW4zT0cyT1o0ZjZYUTNSdDR3M21BS3E2b01KeTAzMXRnWlo0aFp2UFRJMlk5RU9DZUxmczNMaVEtejhwcFl1SkZvQkJ5RzVCMmhrNVhLMmxHdVJGVGpPZlpjdTN5V20tYmxQdDNhSE1IX2t6eTFKY1Q1cUJSSHZqMTR0ajhFMEd1elE0TUJ0bWRxZVNJeERj?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-08T07:54:00Z",
+      "likes": 42
+    },
     {
       "id": "p_food_news_3363455119",
       "title": "Латгальские кулинарные традиции представили на международной конференции в Огре - Gorod.lv: Новости…",
@@ -23,41 +56,8 @@
       "sourceName": "NPR.BY",
       "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMVVLd3JTZWEwTHVWYmhEWnRvR2tHalBWVE1yR0s0em1hMlJITVNsMEV1bzJxdmc3VVBOcjdBZjNWMEl4bU0wc1hNRGtHVmlHUW1YZ0NSSW9DSi1KOXVSbVZKc3VwUGpaNHlqT1FpSDZNVnlFWVozdjFCY2dKREJfMk15UmYxdExEY0tpc2VRM3hUTkpOQV9yQkVwei1WZk1BS0FORGdwejJ4d0xUZ0E?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-08T05:55:23Z",
+      "publishedAt": "2026-12-08T06:20:06Z",
       "likes": 55
-    },
-    {
-      "id": "p_food_news_873053636",
-      "title": "Почти 90 кафе и ресторанов Вологодчины присоединились к гастрономическому проекту «Гастрокод» - Onl…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Onlinevologda.ru.",
-      "emoji": "🍜",
-      "sourceName": "Onlinevologda.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa0FsVk9nZGZZUktVcDlhRERmaUZ4SUJKNlludG5Gb2twZlVaOXdDUGtObjhzX2JuTEs5WlFJalczb3lTeTNld2ROMWR5VjZZcnY0QVZYMktLVkQzdDJhN0NGNk5ZWGFBVU5seEZqa0Q5OE1ONlVULXNJTEpmNnpGUjc0NUFkeWZxN01CRkp2U3ZiSkM5YkxFMnhkWVVNbUN6VVNoaWxOX2g1Uk9MaFlQX2dJSXdQUlhtOWt2S2twWWRvTlZCQVV0T2xDQmU?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-08T05:21:53Z",
-      "likes": 57
-    },
-    {
-      "id": "p_food_news_3511981362",
-      "title": "Что приготовить на Новый год 2027: лучшие идеи для уютного семейного вечера - Факти ICTV",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Факти ICTV.",
-      "emoji": "🍜",
-      "sourceName": "Факти ICTV",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ3VvNE1lYmp6REwwNE5FYjlYam9Va2RXSFUxUlB1SC1NUjJ1VlVtbjIxUF9CV25wV0ZKQ3BTRkxRbFJfdldiX3UtV1dCZVFZSlRiNUJmcWdUbVF6cWo3Tml2UzBhSDdISk9kVVVZeTBkWjdTLWt3d1RadWNwOVBqMTJJT2tvNG91UnE4MkM3c3l1ZHJxemg5V0JvM29LTk1id216cEdVYzlRV3Y2YlF6RXhnNFR6eXhCTm04eERKRnBOa1dPRHIyZ1BxajNrSE1Bc1pFRUtn0gHbAUFVX3lxTE9UWnBNZlUxX0hyQ0hJc21OS3hsMHdJX1dRSU16ZEpMeVdQX2lueG1TcklPSHVIZ09FaGltNG83TjFld3RUc25SbUVXQ3J0N2dXM2lvdTZoSksxNkp1ajQ5dzlCUEw0WlRTTGJqOG01eURJWU1mSzFmMkZnclVfNWZnWGxiRUpmZ2lueEpPM1YxYXpGREpZajN0OXB4RFZDSGM2a25ybjRaSDZuNFBqSkNhUXAwV0VkdVhhUkZnMkVtYi1YWWU4Zm16MDRzWXJEd182OUNYTFh6TmpKNA?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-08T05:16:00Z",
-      "likes": 27
-    },
-    {
-      "id": "p_food_news_2656011157",
-      "title": "Моя детская любовь и непреодолимая тяга к фо стали движущей силой создания супа фо из говядины поро…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Vietnam.vn.",
-      "emoji": "🍜",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTmRyYnVmVjN3c2p2OUxRQnJHdVV2VG9hU2puRHU5V2RwRnFHanM5MU9OemtpX2xVTE5LZExXSUJnUE9VdEtyWFE5Y3JZRmlFMm1IaWdzNlV1dGNJNWg5aWZ1di1wWkdjTjU5YnhYVjlmSW1OTlRrYXBTTGI0em5SWmVhY29qWUhzSHBOVlNEdUExUExNT0hUaGdHcw?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-08T03:03:39Z",
-      "likes": 35
     }
   ]
 }

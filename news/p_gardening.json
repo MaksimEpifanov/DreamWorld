@@ -1,9 +1,20 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-08T06:44:46.197085Z",
+  "updatedAt": "2026-12-08T10:55:27.179164Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_81952386",
+      "title": "Пышные зеленые огороды в образцовом жилом районе коммуны Тхач Кхе. - Vietnam.vn",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Vietnam.vn.",
+      "emoji": "🌱",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSmQxTWFiVm96TEg2cGFrUmZsSFNmd1dNNHRTZHY1czEzcDZPc1B3TU5aSGN3d3phR2QwZWl4UG9MV3dIMVhBbl9iSGwxZUFNUm5DRVRkQkFaN1E2dTFTV3BibzdpQmtfWTlHaHEtRzd3M2tfYUdEdGtXZGJjckhJdjZ6SFpaTXdvV3FhUGZ3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-08T07:09:14Z",
+      "likes": 90
+    },
     {
       "id": "p_gardening_news_1862868138",
       "title": "Пасынки долой, подвязки в сторону: 5 низкорослых томатов растут почти сами и заваливают урожаем - П…",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-08T01:31:46Z",
       "likes": 44
-    },
-    {
-      "id": "p_gardening_news_1579489240",
-      "title": "Пока за окном дубак, на подоконнике свой урожай: список растений для зимней грядки - SakhalinMedia",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: SakhalinMedia.",
-      "emoji": "🌱",
-      "sourceName": "SakhalinMedia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwUDhFXzJ3bS0xVGUyTFFxYy1wc0tGQzV5b2dYM0JfWHN6czRwQjJ1N2JoeE5zd1duTnB5MWlkMWJCM1d0LXF3OW9PWkpkZHM?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-07T17:23:00Z",
-      "likes": 32
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-08T06:44:46.197085Z",
+  "updatedAt": "2026-12-08T10:55:27.179164Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_animals_news_2808172891",
-      "title": "«Газпромнефть-СМ» создает инфраструктуру для поддержки бездомных животных - Омск-информ",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Омск-информ.",
+      "id": "p_animals_news_737155948",
+      "title": "Украинка разработала приложение для поиска потерявшихся животных - Rubryka",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Rubryka.",
       "emoji": "🐾",
-      "sourceName": "Омск-информ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE13UUxYWi1nVlBuMVZQRHZ6bUd0RmJDUzNZcVdKQlduN3k3MGpZRkFnaE1BWW1XT2JlRjdFNXdzYkRtMWZiV2JMQw?oc=5",
+      "sourceName": "Rubryka",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUEltZjNMM0tweVJnOVZUSVRDb0F4djNGNjBxQTUxU1ZlX0ZPV3ZpMVA5bm9TeFNCLW5XUGZkSmNOTzdRT2tLY2RPUXVXbTZGTmxvQjhqZUxwNVoxaXFzUnpUdjNmQ2ZZbDJSWnlqSUNYemdVUWhFMVNvRG43MTZzT2RkMXZTNm13STRLOWVQTXlaT0QzUzEtblAwcUs?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-08T06:35:00Z",
-      "likes": 50
+      "publishedAt": "2026-12-08T09:14:24Z",
+      "likes": 19
     },
     {
-      "id": "p_animals_news_3915640649",
-      "title": "В государственном Центре реабилитации диких животных поселился тигрёнок - AmurMedia",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: AmurMedia.",
+      "id": "p_animals_news_2377984713",
+      "title": "В Одессе провели благотворительный Парад собак, которые ждут новых хозяев - Культурометр",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Культурометр.",
       "emoji": "🐾",
-      "sourceName": "AmurMedia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1rc0dCN2lpQWwzR0lVOGRNZHNsUW13ejFRd2o4ZzM1SU5YdkMzN3ZJZmpWZWI5SGhTYUZucU9ITlNibHlMcklqUDZR?oc=5",
+      "sourceName": "Культурометр",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVGx6di1tTDd5SVJuUENTWlVkWmhMS2lib0pQRjY3bXJpaWhjV290UlZVVUN4T2Yxc29YTGZuMi1fU3F4ZE1aSXl1dElrcUdHUkVVMjBNN0tTRGtrWS1jZVdnaFkwWHllbFlNZndvUG1JZ2RfVkxkRUdYX2RVcjBwMTJ2eFQ0M2FXUFkzNWJXS01jbzdpaWVQS04zbDZrMGhtdVJjbHd4by1CRTd6aEMyQkdMbw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-08T06:00:00Z",
-      "likes": 74
-    },
-    {
-      "id": "p_animals_news_2869861836",
-      "title": "В Польше хотят, чтобы питомцы могли навещать хозяев в хосписах - Европульс",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Европульс.",
-      "emoji": "🐾",
-      "sourceName": "Европульс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZHRqbnlVN25zc3doVU5zRHd4eVZaQng4RVMxLTFCcm9kTm5IVmdGYUhyQUI5Vmd0WTlDMnlPaENGd1UwbDV5U2ZXdENZcGxRUm1JbXNkZ2M2ZXB0SmUwZXdONjV3RmJzSU54MmFlYk9GUzJGcEJSRVg5ZzlYN21VQzZJLXhHQWN3eTFzYmxwMjNCQ0h4M1F0Wko1c29zQUNvQnNjSS1SdUxRdms?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-08T05:03:45Z",
-      "likes": 57
-    },
-    {
-      "id": "p_animals_news_3432437378",
-      "title": "Своя площадка и шанс на дом: волонтеры «Газпромнефть-СМ» помогли омскому приюту - yamal1.ru",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: yamal1.ru.",
-      "emoji": "🐾",
-      "sourceName": "yamal1.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNk1nSWRKdEI5Q3FDOVprQjNoODlzLVlYdW5sQzBHT0JPd3p3MFBsY3VnZ0lMYkc0cm9YYUx5emc0aThUZFBKSTBCZmV1VEdFSHhDenE1YzRUMnY1Z184SEtrSEozRmxxRkxKblRvZFgweUR2NmF4ZHI3UlZGYkhpQUhiSmVSYlZjUXZLbldaTVJYdnlPMUE2OXRDemtqUjg3MGN6c3RqTFlqSjhSSmRoNHRUaU1WOWcxSFpz?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-08T05:01:29Z",
-      "likes": 91
-    },
-    {
-      "id": "p_animals_news_1851208834",
-      "title": "«Мы верили в чудо, и оно произошло»: блогер спасла сбор приюта из ХМАО - muksun.fm",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: muksun.fm.",
-      "emoji": "🐾",
-      "sourceName": "muksun.fm",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYkl2SkNocnJRYzRQdXZ2ZnVnTnFMT2NWaWJ2cEJWNVBsSG9iOUltbnd5SGdvTl9lSGlZMGx0LXg4V21laEZ1NVZtZWJQekNIMEg5Q1lOdC1WZ2w2SWtkMnRsTWI4VUNkRVhjaDU0MVlCa003UURFVzZXbnBkUmZmLWdma2dOV2tnOHJhSTQ0OWd6d0h4cll5NEtkeW9fWFdiMzVzV0pZNUJSZFFsMFhZcA?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-08T04:51:17Z",
+      "publishedAt": "2026-12-08T09:05:30Z",
       "likes": 82
+    },
+    {
+      "id": "p_animals_news_2243200978",
+      "title": "В Даугавпилсе 39 животных из приюта Otrā Māja и общества Murrā мечтают встретить Рождество в любяще…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Gorod.lv: Новости Даугавпилса.",
+      "emoji": "🐾",
+      "sourceName": "Gorod.lv: Новости Даугавпилса",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNV21yaG5sYUxScmlfVmNhQmpLNWhLWUhpZDhwa0xDY1dJY3lEVkZFZVM4WGVTS3loZnptMjJRaHh5U2dwSi1mYVVqam1DMGd0NGxFdHdHcFp1TFo1VzJpRmR6SUVUNnlrNC16ZFpNcHV5Z2FzdUY2aUt5Z3d4clRMZ2UzWE9aeW1kVlVPWVR2LThUR1JLR3NtcnhBTnFUZzBUbEVlaUxib2FWTWNuT0x2NVltaWdreGpNQndINldBZU9XcjNyazd2Z3R2QXJLMzRDY0ZSNFdkSDExMkRU?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-08T09:00:00Z",
+      "likes": 90
+    },
+    {
+      "id": "p_animals_news_2024612439",
+      "title": "От корма до площадки для выгула: волонтеры «Газпромнефть-СМ» поддержали омский приют - gorod55.ru",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: gorod55.ru.",
+      "emoji": "🐾",
+      "sourceName": "gorod55.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORFhxZ2dwRmxyUDJHd3Q1R2RfNkdqbjlXVWFvdjhuUGtLTndNUmZTQ2haSXNiRTVsM0x6VVNGQVE2S21uSVJsZjlhcFZ3OTF2UFFmUFJfb1o0cjVrdFN6RUdQQXFPQmxScGU3TklVeDNKUHFIT0l4Tko0QmNTaHNjWU9Sb1VYUlJjc1NvT2lMOWU4bld4YUtHLS02TTE1RURXQkNNVmF5c2JPeWJSM2dZby1nbXB4ZHEtSEM3S2wwcXV1aFZ0SElF?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-08T07:50:00Z",
+      "likes": 45
+    },
+    {
+      "id": "p_animals_news_3840365044",
+      "title": "«Газпромнефть-СМ» создает комфортные условия для бездомных животных в Омске - Om1.ru",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Om1.ru.",
+      "emoji": "🐾",
+      "sourceName": "Om1.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUU5LdGc3d1E0TXZZOTUzbDYyaldCVjQtQWZkX1pxQmwxY1FmNUFNeEU1WkU5bzNjMDVXU2ZTVENIX0Roc2xkV29wOXVMYno1a1BQd29MeGV1aHR2VjVULU5wVHoybEdkbkRBNl9ndDdVWFZCX2tKMUhMZWZBZ3l3QkM3c09HQk5FT3hhbEJsb1oxbkFZcE1QWW43cnd4Wk90OWd3SHEyUFVoSGhOQ0JrWHhzQ2JpS1J0Y3c?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-08T07:45:00Z",
+      "likes": 87
     }
   ]
 }

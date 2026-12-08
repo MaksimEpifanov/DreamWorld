@@ -1,63 +1,63 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-08T06:44:46.197085Z",
+  "updatedAt": "2026-12-08T10:55:27.179164Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_art_news_885331610",
-      "title": "Обещание 20 лет спустя: художник Александр Потехин открыл выставку, посвященную коллеге - Губерния…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Губерния Онлайн.",
+      "id": "p_art_news_2078912517",
+      "title": "В Ставропольском крае составили рейтинг самых популярных художественных галерей и музеев - 26.ру",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: 26.ру.",
       "emoji": "🎨",
-      "sourceName": "Губерния Онлайн",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRzNDZDhjZEVMeTgtbThLQWJrbXpPVFdQQXV1c3h3LWdlaE5yNjNOMTVTaUtPVUdxdHBVc0FxV05hNHpzMExWeXpWMng5Y0t3OVZ4akZvaXFiZjYzQVVJRTh0Zk9RWG9DNU5NMUpFazNYQ1ctMDVNSnJQaENvTXkwTlBOdXZZRGhlNlFEdldOc2p2UGs2SG9XODg2MjBNSFYtczFGR3ZoU0VzNlVrRG00eFVFSTNJUQ?oc=5",
+      "sourceName": "26.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jcU0tQWpPZExXT2Jvd1ZCN0NKOG9kMjMzOEhRTzI5ckF6RWg2Ums4R29UZk1WZ0pwMTFfdklNU195YWllRlNCUWJFMzQxbHl1ZTdlajFVYlc?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-08T06:30:39Z",
-      "likes": 15
+      "publishedAt": "2026-12-08T10:31:00Z",
+      "likes": 40
     },
     {
-      "id": "p_art_news_3777643756",
-      "title": "В Южно-Сахалинске завершают строительство художественной галереи \"Современник\" - SakhalinMedia",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: SakhalinMedia.",
+      "id": "p_art_news_1494772463",
+      "title": "Где искусство встречается с цифрой: оператор связи составил рейтинг качающих художественных галерей…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Stavropol.Media.",
       "emoji": "🎨",
-      "sourceName": "SakhalinMedia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GbEtCeDRzLVp2OXEyQkZIRVVEQ1EyNWpRWmJGcFIwUWFuUUZUNzNVMV9FWVNJcjlGOVBXRVlZNkhfS0RXcHJmb1k5ZWJWbkE?oc=5",
+      "sourceName": "Stavropol.Media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nbDllekN4R2FnY2JNaEl2RXRIZDhsX2tGWlNZYktJMUt5aDc2U2RQOXN4WWRTTmJwcUJKeEZmTHVrckRybTR5RjhxUjdsdw?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-08T06:21:00Z",
-      "likes": 23
+      "publishedAt": "2026-12-08T10:12:00Z",
+      "likes": 71
     },
     {
-      "id": "p_art_news_2314473452",
-      "title": "Во Владивостоке открылась выставка необычных художников - Lenta News",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Lenta News.",
+      "id": "p_art_news_2457502038",
+      "title": "Выставка иркутской художницы Натальи Довнич открывается в Иркутске - Ogirk.ru",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Ogirk.ru.",
       "emoji": "🎨",
-      "sourceName": "Lenta News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHFZR2RsLUlrVlMtT1lXRTNVV0ZUU25YcEZqQ2xuZHhWcU5CUEJ1dE1Pc0w2b1JBOXNVbjBCeU5KRXNCWFlCclkxcmE5T2JIYTloQ3JZcU96d0xqNHQtUzEyVzFPRUhrckdwaGRTRXRVVXV5akpSWmFRRk02ajlEaElIc0k4QjVsZ25ZQk9uWmRoRGRRT3RB0gGcAUFVX3lxTE1uSENubmxjUjNmWVRJOHBScF9wQVlTckllQ3JKTGlldnNVUFVoTldfS1lPOFpUc2YzQnJYcXhjQ1NyRXU0RVdhNi1XUEdIZzBPZ1VOeHNsbjViS2pVVkcxdV9ZNW83UXZaU0tRay1ZSVFRY21VelBjc3RUN29saVhVX0xmenZwdktYMTZVcmtXMk9oVV9ZNGNuWTBuQQ?oc=5",
+      "sourceName": "Ogirk.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTmQ2T1k2OFdBVTJDeDlvN3l6b3JsNG1sZUZqN0E3ZkwzcS12VmpfSXlIb1ZFNG1nX3J1bm5WUVhrOElneGRMUHU2V05uQlRBY2otVEEzQzdxbjhqZW56T05xeUNkcWRCcVFUaURRUW1hN3BVMXptdWEzLWlSSnozenpWaFBJSmg1YVA4QVJneGZzSEtBRk0yWkVOZE1EdnluTUdV?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-08T06:13:28Z",
-      "likes": 37
+      "publishedAt": "2026-12-08T09:57:41Z",
+      "likes": 64
     },
     {
-      "id": "p_art_news_1544053332",
-      "title": "Волгоградский Музей Машкова открыл виртуальную выставку к 150-летию СТД РФ - РИАЦ",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: РИАЦ.",
+      "id": "p_art_news_740279776",
+      "title": "Выставка работ из фондовой коллекции музея Павла Масленикова открылась в Могилеве - Magilev.by",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Magilev.by.",
       "emoji": "🎨",
-      "sourceName": "РИАЦ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE02NmVsSU5Femp1U2t3V2x5XzhNc3JnRk54MDgtMWdXeGhwTEhVbWlwVGQySWFkM2VhLUN3MGxQWWlvZUU4?oc=5",
+      "sourceName": "Magilev.by",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdFpPcnZlZmx3TU5DU2ZDVjhWZmtOZTJjZk5RaUZRMkM4RXMtUzFvMWIzWUY0Zm1ocXBvQXpPRG5oWnpkU3BWZ0xBX1l5dzZ4WXlnalpvclhXc3VGcEtIdnlLc2I5QlJOLUNGTkVMckJRM3RkSnA3VGxmX0d1M1NxbmlxQ0hJWUI1dTRCWXNhMTRySFV1RENqd3BfOUEyUC1nVXctT1ZZeDFPajRrM2c?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-08T05:44:00Z",
-      "likes": 63
+      "publishedAt": "2026-12-08T09:56:00Z",
+      "likes": 74
     },
     {
-      "id": "p_art_news_3487725328",
-      "title": "В Челябинске покажут современное искусство из коллекции Андрея Малахова - 1obl.",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: 1obl..",
+      "id": "p_art_news_429950440",
+      "title": "От Хокусая до Волошина: В Пушкинском музее открылась выставка о японизме - Life.ru",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Life.ru.",
       "emoji": "🎨",
-      "sourceName": "1obl.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGdxUDNfRDBnUDJtNUpleFpLNDlXUGdQOXNsSUhoaTVVM0dTekdzX0FMVnM0YnRveUxhc29ScWN1X3VQY0s2Qzc2OHdfbzNXT0plTnZaVzh0LU9oWjdPQzllbEpzS0RvWUlBSnQ0UlpXTzFfaWljSFdwdTRxamNTQlNrMDc4S0l5dGdDcXhaTU5PWnE2Z1hLNGpEdnI4VVcwclRWbE5TWmxJSG12RFdIWA?oc=5",
+      "sourceName": "Life.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVXRiQXlHN2pialJwTlplS3g2TFk1MWZaNXZkc1Y0SndQWFRReTBmMUNMV3pWX2dCMWtlU294UkNZQXNyMEpCWGg2bTl0eGlXWDhrZXpSZXJOTzkyQ1FsekczQzZ5RWROSHh2SlBHOFpKQzFpYWFqamtNVDV0ci1DSUNCeVNhUmItSTNzREpUdmFpSDA1OEdr?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-08T04:59:00Z",
-      "likes": 79
+      "publishedAt": "2026-12-08T09:38:31Z",
+      "likes": 62
     }
   ]
 }

@@ -1,9 +1,42 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-08T06:44:46.197085Z",
+  "updatedAt": "2026-12-08T10:55:27.179164Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_selfdev_news_1487818433",
+      "title": "Вторник оказался самым продуктивным днем для работающих костромичей - K1NEWS",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: K1NEWS.",
+      "emoji": "🚀",
+      "sourceName": "K1NEWS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXNqUUV6X09PZWhsV3dwRXNyVk5DcWpNc3BwNEE1YTFhQ0FmOFBPR2NxRGRKQi1zNjYwQ1d1T3FPS3E5czY3eTZld3BiMmFKSGJZbm1kbURkZzRjeUxWTmFDUnpfeWZCaV80aGVWMlRCTmhqZ3VNSHRPM1V4dC1SazlOZDlvamtmZVlnUk9EOTA0TGcteWNBY05PeWZtLWdXS2RlenlmZEM?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-08T11:00:00Z",
+      "likes": 61
+    },
+    {
+      "id": "p_selfdev_news_976314740",
+      "title": "Поддержка женщин провинции Лак-Дао в целях экономического развития. - Vietnam.vn",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Vietnam.vn.",
+      "emoji": "🚀",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sczdORnFCdk45Snlwa0VFZmktdWk1dnV3Yk5FdkJiTnZkRl9pY2FPX2dDSUJITDQ2QUpmbUxXNmllRTdLVUFhN3g1dGpTU0F2TmVTVE1vSFZ3LWdNR3plM0tUUEJwMWVmZmVCSk9IZkpkSXZZdFpjeVlpeEdZbWc?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-08T10:22:32Z",
+      "likes": 66
+    },
+    {
+      "id": "p_selfdev_news_3654750232",
+      "title": "Двоеглазова — о соревнованиях в Венгрии: «Участие в таких турнирах дает новую мотивацию» - irbis.sp…",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: irbis.spb.ru.",
+      "emoji": "🚀",
+      "sourceName": "irbis.spb.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeVdHdzFpN2VUalBJbnNjYVk4WmgtVHQ2NG5GZ1hBTWlidS14QkhtUzdGR1FPMW9GZkhfcHVQLWlQWmhUcFhFaHdWbnFjY24wMEpWQUxYQS1DbThQMHRYc2hWaFpsa0pnRV91NHQ1NlUzeHFURnVBczFNMG5UWEgzeGNqVnd1aVdWM2o3ZVZJMnI3dm1rMGZZcTd5RlFBLU5wdWt5MUpMTm85UWpNeGdlcFpXcmYyUkx3Q0JYdWdZWFpyMEhBRWc?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-08T08:05:16Z",
+      "likes": 74
+    },
     {
       "id": "p_selfdev_news_538599819",
       "title": "Как ставить цели и отличать свои желания от навязанных: ответ эксперта - VladNews",
@@ -25,39 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-07T23:46:12Z",
       "likes": 59
-    },
-    {
-      "id": "p_selfdev_news_2916135901",
-      "title": "Агент Головина: «Саша – один из лидеров «Монако», ему отведена большая роль в раздевалке и на поле. У команды переходны…",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: irbis.spb.ru.",
-      "emoji": "🚀",
-      "sourceName": "irbis.spb.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcEN1bW14eER1TS1xUXdyUVotR0I5M0tLMDJYV3A2eHJEQzhLaW5rRnBKZzRZUG9PRlJaTFZUU05WeWp1RjdVOUtNeW1pXzRTWkdxck9FM0ZBd1p2R1dYVlU2UzNJWGNMZUxlQ2xGSll1OGhZTHE4SHNLdUZzcTBRWF9NNjBsLU4tQk82eHQya0JxVWZoQ3VxOXI5YVI4ZlRkSFFOaWwwNGhlaFhteXpXeUxuZ2ZIUXY3UjFjSVNyVFQyVUlQVXFhZjBfUmduWTFzN05mMElB?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-07T19:34:21Z",
-      "likes": 59
-    },
-    {
-      "id": "p_selfdev_news_1510466145",
-      "title": "Рублев о том, что рано начал предсезонку: «Почувствовал мотивацию заложить мини-фундамент на 2027-й…",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: irbis.spb.ru.",
-      "emoji": "🚀",
-      "sourceName": "irbis.spb.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMGdSZlNfUVhqWlJhbTVEMGR2TmppNTFkZVVMUEJ2LTlzOWN0a3ZadWhkOWdwaUhLeUYwbnZXbng1ejRXSzM5eF9BcVlQTDg0NkZxVXBJNVhnNmlfZS1hbXMwZktheDkxWm0zRXROTmFjOG5lY1ZLTWp5QmpsZEd1bm1vY2ZrbWZWaHh1c2RlM1E2ckJ3emhqT2k4SkFtSFEzMWtNR0s4Q0UxVmJ5LS11RnJ3YnVMMDREWFl6ZGRTRFE5ODRkN1pqUXd3UERsUG1vWkJr?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-07T18:04:09Z",
-      "likes": 91
-    },
-    {
-      "id": "p_selfdev_news_2645191674",
-      "title": "«Формально на выходных, фактически — работает»: россиянам объяснили, почему январская продуктивност…",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: RuNews24.",
-      "emoji": "🚀",
-      "sourceName": "RuNews24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMTFSckVHWHM3bEtZX3p1emtPb1p5QlltOWpKOFQtYjFWVEZHeEdxYWR3SlNycjhJVjhTeGxUS0dKcjRUUV9FUUc2WHhwNTAxazZ2OGRsZzZHeThRVEg0TXdkQXRJSW5NRmVjamgwN1VHWk8ta0tOWjljU1U1Z1FWZ3h4Mnl6Q2tTRUtkbVcwN3ZNQ2hvekViaV9QQXh2cTUwLU5MQ3NsM3J0dnlqYTdlX05LMXVheXJtSHZDSFZER3hKdlRMLU1FZDNEdWJidWE5dl9rVXNQbl84SDZqQk40QQ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-07T12:15:00Z",
-      "likes": 45
     }
   ]
 }

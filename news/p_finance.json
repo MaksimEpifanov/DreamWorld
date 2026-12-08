@@ -1,19 +1,41 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-08T06:44:46.197085Z",
+  "updatedAt": "2026-12-08T10:55:27.179164Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_finance_news_3709705907",
-      "title": "Путешествия в начале 2027 года: секреты поиска лучших предложений и оптимизации бюджета с ACB ONE -…",
+      "id": "p_finance_news_3818042204",
+      "title": "В Минфине РФ назвали приоритетные направления бюджетных вложений - РИА «ТОП68",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: РИА «ТОП68.",
+      "emoji": "💰",
+      "sourceName": "РИА «ТОП68",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWFd2Q1IwVzBiWkY2ekpmZVBwYlhYOW53Mndoam9vbE5pT0swTWVJMENnTmJ6dUJQNG8zZHpzNG9IUVgySUxyanlneDI0RVNhR3FPdkkyQWh3eGVrZVpSR2lfRzFocXRNM1U1QU5LM19tRE5pNDI5WkJjMDZTYjJqVDB2cVNnN3JxY1c3ZDAzUi1WcXdDWUNnaUhYX3RsYTd3bVR2WXAyVHZ3MnVsU2Z1ZXpSLVlFWU0?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-08T08:32:00Z",
+      "likes": 42
+    },
+    {
+      "id": "p_finance_news_1963894612",
+      "title": "Хошимин предлагает добавить к бюджету компании Becamex почти 1 383 миллиарда донгов государственных…",
       "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
       "emoji": "💰",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNanNncEJFZThIUWk3Uk14VUp5dnRTWlFWRGlMSjg4RHpSejBqbG9oemlDTkdqUzRyMzduOGxrVEV3OFR2NVp3ZGxvUHMtZHNPRDZlckJlU0hCX1FEbGlMYXp3dzgtdjlxQ1UtdEFITjRPNVpNN0dqWlhrWGpRU0ZkX2dPb3V3Q0RJUVYyV1dMQ3dVZkJUTEhIMy1JcFQ5M0FUSWltMg?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMzk2VkhCUFdMSHIydUlrZHgzdWN5SlhtWUVabFRvTElFZnpRU1dhNTVVMTdHczN2bTk0RFRvOTA4NEpSNnl6eFVKY1doNkp1UDQ3ZnNYMllOWlEwREd3VV9ycEZhb290ejA0OTlTalZSQzd6a2VTWWRtSE9CSGxCc2dpTEFZcTlybzUzTjdOVldFdTJraGc?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-08T04:27:34Z",
-      "likes": 83
+      "publishedAt": "2026-12-08T08:26:15Z",
+      "likes": 43
+    },
+    {
+      "id": "p_finance_news_1614187724",
+      "title": "Сбор доходов от внутренних продаж в провинции Бакнинь превысил годовой целевой показатель на 13,9%.…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
+      "emoji": "💰",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa0VoUFNoY1FYWmM2ZVhnRlAxUFIzZk1RVDNSRjNYcFl6MXJHaWhBQWVab1ZsV3J2U0NDUXRJYjFlbG11S2pGOWxrY3dCY2Y4M1RkRGNtVkN0RmJrMzFXX21Ock9Wd0VrVjJ5ZXY2QUh4enNJcG1ES3RGbjQwblFmTXQtSmE?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-08T05:59:10Z",
+      "likes": 72
     },
     {
       "id": "p_finance_news_1144099409",
@@ -36,28 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-07T14:04:52Z",
       "likes": 39
-    },
-    {
-      "id": "p_finance_news_2501123880",
-      "title": "Иран рискует потерять все свои доходы от нефти к концу года. - Vietnam.vn",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
-      "emoji": "💰",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZGl3SXRuQ09GeVFjTEVCejlSYUwzUnZJQlNmS3IwVnRaY0MyajlNdHpaYUZJYU5oU3NqckxiZmZLREg0dzB6bVMwdHZGS0g1Q2FqR1BQaEtqUGdjUFB4bGdVVjZjaUJ3UW9aNlBhU1VqeHR6QWgzSjNORDI4YzdiQ0FTOERTbERwQ3V2T2Zwek5nUQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-07T13:13:53Z",
-      "likes": 5
-    },
-    {
-      "id": "p_finance_news_3429173351",
-      "title": "Росимущество выбрало структуру ВТБ организатором продажи акций «Совкомфлота» - Frank Media",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Frank Media.",
-      "emoji": "💰",
-      "sourceName": "Frank Media",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE41M1dORTVPSXBXV3VxVzBua2dIZVdwMGl0dm5YaDRjYV9ZOVREclRoRjQ4X284MUplYXM5Uy1rQjZiQQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-07T09:45:34Z",
-      "likes": 7
     }
   ]
 }

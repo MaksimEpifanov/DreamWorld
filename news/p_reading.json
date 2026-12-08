@@ -1,63 +1,63 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-08T06:44:46.197085Z",
+  "updatedAt": "2026-12-08T10:55:27.179164Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_1343377901",
-      "title": "Городская библиотека Актау — открытое духовное пространство для читателей - Tumba.kz",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Tumba.kz.",
+      "id": "p_reading_news_2081855101",
+      "title": "«Тамбов в прикосновениях»: в библиотеке для слепых создали тактильную книгу о городе - https://novo…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: https://novostitambova.ru/.",
       "emoji": "📖",
-      "sourceName": "Tumba.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTW5FUzQ3dmZ4aGRrTGZUTi1iSjFvYXE0aUVpbC10aDBoQWtpcm9UbWRNd2dkTzRCOTBwT0Z1WjFMS2RDVXhRaC1UdTV3cDhnTmRYZy16Q3N6aWNfM1B6RGwxU1VtZEo4TUU3MFItQXprQktQdTlWQ0JCNlJFb0VWRGZveGNzX2hQQm1CSzlQOUdrNHlrX0Q0V2N3WHFKaVMxUHc?oc=5",
+      "sourceName": "https://novostitambova.ru/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SVVNvUnBRQi1NTm0wMmdHcWxqRUk0RkNtZVl4Y1ZUMjZyVTFlWlBfaW5DMURfc2NNMnNOc1NLSXBHajFWaFhVTGtvS2lGNUdXcjl0U2I4Ukg?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-08T05:34:00Z",
-      "likes": 22
-    },
-    {
-      "id": "p_reading_news_2543237152",
-      "title": "Маргарита Симоньян написала правду о себе и времени - Литературная газета",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Литературная газета.",
-      "emoji": "📖",
-      "sourceName": "Литературная газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWWx5X25hY2dORHZyRkpNekQ3Q3libmVTYy12T0xwQTZib0psbVhwd1VYTzBLdDVINUo5ejJEeGxDS2JzQXJyS1pYTEQ0eTlSdHFNWXdpR3pnVExFM2FEZ2pydUxfQUlIN1FTMmEyVnF0NDZ5c0F5M3VDTmR0d1FKSQ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-08T05:00:13Z",
-      "likes": 57
-    },
-    {
-      "id": "p_reading_news_633848116",
-      "title": "Что почитать для предновогоднего ощущения чуда — подборка от библиотекаря - Новосибирские новости",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Новосибирские новости.",
-      "emoji": "📖",
-      "sourceName": "Новосибирские новости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ0dRMFp3aWlCT01tWnFJOF9lMTlra0c5dXRQcVdsV29Tb1FFZG5EdlgzQnZMNGR1Q1NQV1VLRWNlMW83a3RGS0I2eXFBVVY5X1BESUZWMXVQY1BubHNLbThrRXR4Y1JZWUxrQll5cE9CeWR1WjFhd3FQNDRtUHhpMG9GZkZTaVctbHBCRFJMdlByR2Y5NlE?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-08T00:30:33Z",
+      "publishedAt": "2026-12-08T10:01:21Z",
       "likes": 66
     },
     {
-      "id": "p_reading_news_4018115076",
-      "title": "Патриотизм - центральная идея: шестая модельная библиотека открылась в Приамурье - телепорт.рф",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: телепорт.рф.",
+      "id": "p_reading_news_918318470",
+      "title": "В Губкине при поддержке фонда «Поколение» Андрея Скоча выпустили книгу местного краеведа - Губкин С…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Губкин Сити.",
       "emoji": "📖",
-      "sourceName": "телепорт.рф",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOWZJUERBZVBQaHZzcFprNGw4LUlZZFZnUzNfT3p5VWh0eWphd3dVZXVnRXQyUlFrS0Npc19EUE54WWFFOVd3WklVcHRsUXNxRGtpWHpNc1RtdVdkVHkyaUpPNjktVmRRdTc0a2dRaU5ZRHBpcUh6d3JSNW5xTzlSeF82TzBkWnJtRXdHUU00b3ppMGxWNGZiQTR6Vm5RdUJ2RURNTUh4OW1vUEoydXhwTG5OVnlEZFpvU1ZCc1NMTHZ3OW5QcHVfcmM2M2o2OXVxN0ZDOHpIM2xjZWlSRmhJ?oc=5",
+      "sourceName": "Губкин Сити",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSFNFY3d5TlUzcnZaZ2NDQWNIdDc5N1ZfdmpGMUJpeGg1Q1hFbFU5SGFPWmhKWmFsZ0ViYktGS243b2RoQy1wNDlPZVdyRTlwcUdxRlR6amNUX2ZFZ0t6Y0M0M1dwMkZra2c0b0ZfMWl2NGt5VjNYVFZpcVNzWW9wSU1GWUJLbUtrZHdGZ2lCU1d2aWtZU05PaTR2bXIyUmlLRVZpakpuOGk0R09IeUJBMDI4enBqcWV1OVE?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-07T22:57:14Z",
-      "likes": 41
+      "publishedAt": "2026-12-08T09:18:49Z",
+      "likes": 3
     },
     {
-      "id": "p_reading_news_523452657",
-      "title": "Рецидивистка осуждена за попытку ограбить \"Дом книги\" - prospect.com.ru",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: prospect.com.ru.",
+      "id": "p_reading_news_4173027215",
+      "title": "Кто на самом деле написал эту книгу: как ИИ создает новые риски для издательского бизнеса - Delo.ua",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Delo.ua.",
       "emoji": "📖",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZzVPU0xlbTczQWo2RXRNbmhkWnJoVzlEZW56MmFBQWI4ckNISVVVMnFGaEd5aXVWME9LVldjdXlhUktsbndvNVJzWXkzTlNnSmNkbGx3VTBEaVpqaEFPWkwtUllWS2JWTEtqaGMzanRsdnppZXNjTFBHY3NRcUtZMENJUkdmZWxIN0dyX0UzNUFRTzVkYlZFbg?oc=5",
+      "sourceName": "Delo.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRXpCeFM0LWtDallLN012TEZvNmxFTHZUUXlfVDRhWkxOVlphYzUyTGRDLTl4Y0NoQ09SRVRGWG5seDdFTUcwUmloUVVqMUctQnhrV1gzWUl0Q3QxS0JfSHA1MUlmWE90VjJmZTA2YnNQX2FvWDF5cHNOZUhubVRlUThPVE5SSm14Wm5XcjB2Y2d0WHo3eC1faVgzM3U5YlZ3OUMyVDE5ZnZUV2M0S1pyNnFKQTAzNUJmU19zcmx0WkNveVRrZUdjbG51dUc?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-07T19:03:36Z",
-      "likes": 87
+      "publishedAt": "2026-12-08T08:58:31Z",
+      "likes": 60
+    },
+    {
+      "id": "p_reading_news_564234363",
+      "title": "Депутаты Екатеринбурга помогли школам и библиотеке ремонтом и книгами - Newsroom24",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Newsroom24.",
+      "emoji": "📖",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tbnViS3o1Mk5oeTdQeUE4TnR5OEYydmM4eUp2aTZNRTlaMXVkNmluT2JzMmoxbU1GSUVTeGpZWVJXTzlwV28wdFUzcUozUkthUVlhTHRPRnhoMjk1R0d0ZDBDT1cweEJhVzlSblVzcWw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-08T08:17:21Z",
+      "likes": 80
+    },
+    {
+      "id": "p_reading_news_2945656858",
+      "title": "Книга о кошках снова на первом месте: что чаще всего читали в 2026 году - REGIONS.ru",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: REGIONS.ru.",
+      "emoji": "📖",
+      "sourceName": "REGIONS.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZUI1MlZtYkhEd3lvRjNNRTk0WmNLbDF2OWlUQldZck14bS1oS0hSaWUxMm9xaTAtUTRGUVJkWmVRT2JzQ2xnell0U0RfSEN6MWFESENXb1ktLVhlSWR5Vk56YWh3T3E2UmtIZWxQXzl0ZkphWHUzeHJ2aXJBSk51WV84clNMSmIyS1RmUkFfaWdUaGxuX3dDbnhweW0yRjRlNGVTUmloN1YxZw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-08T08:01:00Z",
+      "likes": 51
     }
   ]
 }

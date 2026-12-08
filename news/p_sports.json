@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-08T06:44:46.197085Z",
+  "updatedAt": "2026-12-08T10:55:27.179164Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_1642338874",
-      "title": "«Вашингтон» победил без гола Овечкина. Но в Ванкувере русскому снайперу устроили овацию - sport-exp…",
+      "id": "p_sports_news_4135013303",
+      "title": "В КХЛ сейчас больше тактического разнообразия, чем в НХЛ. Почему? - https://www.championat.ru/",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
+      "emoji": "⚽",
+      "sourceName": "https://www.championat.ru/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQzZKQm5LaHZxWEFCb2pqMXlHRDU1RWxlc2VfWnd6VjJIbi15X21tWTNETFhhX1hJYUNFY0c4aWxsVEpDamprU192bzhoaFVJWUtuMkFoZlo2Ynh3eDJ0NW4ydTZmOW1oSzk4bnFBal9BMXZDQU9PN05WNEJOcXo1aDhNbEotZmdkMzhpM3BlWDNZSGpCbDRBdk0zLU9HYTFSYXRhRlVaNmowcjhQTXFqM2NoN1JnZGY4cXlnc09mcG9zQQ?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-08T10:30:04Z",
+      "likes": 78
+    },
+    {
+      "id": "p_sports_news_2197457618",
+      "title": "Игроки НХЛ хотят, чтобы \"Виннипег\" переехал или был исключен из лиги - Allhockey.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Allhockey.ru.",
+      "emoji": "⚽",
+      "sourceName": "Allhockey.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ1lUTGtwaEE2YU5kWVFJam9FU09maVFJX2dyckNXamJ1aUdmUjh0Zk1kMWZkdE9yREtaeW1YVDN3cGVnakRDUzRZTWptQUkzQ3J4amtJQmk2VkFuaVJ0MUZXanNHcnhSV1liMHMzb0JBdXkwY0ZLUk90aTExN2JSLVNhdHl5cmxfZl9PMXItTFc2ZWVXdWRyd2ZFY1o5QUU1YW5fQWhpb0tVUlnSAaoBQVVfeXFMTS1NVE5yVmtWbW1yVWhyVjI1MnlwZWUwTTlpSDlrNDZLMUU2VERKRzRkeHp6R0RSc3ZpWmI2MUhCZDIzMloyY3ExMFRKdUIzZWI5MkZ3NjdWMjY5WVpCeEU2VVI2eHZob2ZuaUM5Z0pRdDhTN0dJZGZzbE1ZajZ3RWxsWmd1Wi1UcUlidG5hSVh2dUk2RGdGSXpFMFVSb3B5cnBLUkN1di1zcGc?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-08T10:28:00Z",
+      "likes": 79
+    },
+    {
+      "id": "p_sports_news_3850676075",
+      "title": "КХЛ создала Медиарейтинг хоккеистов: рассказали о всех деталях - Sport5.by",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport5.by.",
+      "emoji": "⚽",
+      "sourceName": "Sport5.by",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOVZxX0hIN2Y0VFZLeWt5clUyRUhVRnMwS0xNaVZKMi1WU25vRWlRYnZKRk5DT2ZNaDFMd3hiQURHWHI1eEtfV2lOdHB0ZWF2eHJTSXFMaUZjY2VPaGNzMUtlN2JpczFaTTNSREM2c3hST3M5Uk5ONmt4d1BNakhPcGZ0bThSQ1lNRmltLUxVZlRBUEd6WU40VUdqRXpoZlhfMnhuMlg3WU56djZIbWNIWVJ0TFM4SmwxdHM0MUR3cmRxVmc?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-08T10:24:51Z",
+      "likes": 86
+    },
+    {
+      "id": "p_sports_news_3478722892",
+      "title": "Михеев прервал безголевую серию дублем, но «Тампа» проиграла «Коламбусу». Кучеров пропустил третий…",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
       "emoji": "⚽",
       "sourceName": "sport-express.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNUzdvMkJSbHljemhjM1VtTEJ2MnNnVWNMNGZyZGdGREJ0TVVtVkctdm9rZEp2cmJXNkRPTjJZZ0xUeVEyYWNWUzJPempsQTh6dTZmNlh2amxzcWJTakRKWmZDSFlzVFFPWkJzSzM4elFOMGcydVR4ZG1PWkU0M3VaQkYwUFpwTXpzTnE0NkR6NllPSHBiZVdJM2J2Nnowb0ZJcEFLamprODFFcEUtbmFHcjg0TkFaOVZkZlYzZC03X0JXSkpCc2gyc0tLOC1PTS0xeU1iSWVuRTZkXzVpRmdKSW9UVmVVcGlrZzhIODRZT19BRnJBYVRiQTdB?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNN3pLaUl4X3QybUhBdThtbFdxN05TdVcxd1lNQXdJVnZWVnc0QnhNMVhoY3hHUDhxQjN3QV9naHd4YXJZc2ptU2M1cHo4bUxOR2Q0RnlQYS1QUnhlTFlBa0Jia2dNQTdoblUyM19tMVlQa3dMdF9IamN3dGI2ZkpEUmNwS2x0V1VSa2tFSUhXeVhua0F1RGdjdUtQYlkxQmNwVXZ4NUZrbnRhMjllbURXc3NJSFlnRmlORHVRQTExUXJFSkdTN1RYUXM1X3JCWlVzY01QQkhfdXVoVk5IYWhzUUJlYXFGWGNobVdkcl9IZVE0QQ?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-08T06:30:00Z",
-      "likes": 18
+      "publishedAt": "2026-12-08T10:00:04Z",
+      "likes": 40
     },
     {
-      "id": "p_sports_news_3589031527",
-      "title": "Набоков стал второй звездой дня в НХЛ после дебюта за «Колорадо» - Советский спорт",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Советский спорт.",
+      "id": "p_sports_news_2291650842",
+      "title": "Рябыкин: в ЦСКА есть излишний консерватизм, более агрессивный хоккей был бы эффективнее - www.champ…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: www.championat.ru.",
       "emoji": "⚽",
-      "sourceName": "Советский спорт",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMkd3aVZaXzdaNEx1V3p2aGp0YUN1MzFscWY1V3dOVWthbXoyNUVqZ3RrMHllSTJudVhfUmN5R21VUkluV3d4RUQtVTdpMzdMVHZ2ZHZIbDRGNnJ5cUFBc3pmbXB4dFBHSW9XampOY2dTY0VhVkg5WFpoa3ptN05LdG1UT0xrNFMxc2syS2l3OGxySGlrN1RRU0JkYnlGMHZQb2c?oc=5",
+      "sourceName": "www.championat.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNjlFVGxFZkxPTUNnTVhJNEZic21HdW5WV2FnR0U5UkxlbDJ6cnZLbXdaZ0pkQmIwUHhGNkV0V1lEVEJ2VDVwaXJfVC1EWDhscEgyUG5mblE5U1JaZEp5c1JFRkhLLWU0aU15bmVla1lnclV2eWRZcGltbjN1WU1QcFFHSHlSRHAxYVJwNU4wd2E1cTVQQWJZaWV5TFdZSDRmM3VNUVFLOVFJdlRCeVNzNUFSTWdKXzVDdjZwUlp1R1Y1T1VVbHNVckJNR3cwYlM1ZXZ3?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-08T06:25:00Z",
-      "likes": 18
-    },
-    {
-      "id": "p_sports_news_1528084067",
-      "title": "Тренер СКА Разин: «Набоков может стать звездой НХЛ, но ему нужно сосредоточиться только на хоккее»…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
-      "emoji": "⚽",
-      "sourceName": "Матч ТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQ2VjTUE3YkNIOEhYekFMMWN3S19wUnVhZks1eFFMMU5RZUlKM25OS2Vybm94OWQxSkhPYnFBcjN2MWVIUEVkb0lIYzZSZ1plRlB5RUZreEh3MXRPd2JlTjhxc0Jpc3NpWVhpU25zZ25CRlY1U19pSnQ2ZnJ5R0txSHc3N3RaZGRGRjdTMm5KU1RZTURjcl9SX290VnlFN2xWYzFMcVU5QlZWRGpmQU5zNkpTSXIyRVdJMUp1Qm84d1FieHMxaDFhNkNEaXJYRFJMVElKSjZfXzhoenpPWWFZ?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-08T06:16:27Z",
-      "likes": 32
-    },
-    {
-      "id": "p_sports_news_2862133471",
-      "title": "«Нью‑Джерси» разгромил «Рейнджерс» в матче НХЛ, Тарасенко провел первый матч в сезоне - Матч ТВ",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
-      "emoji": "⚽",
-      "sourceName": "Матч ТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRXJXVUFFN3hPY2FJTllOcmMzRkY2alMtVzZQRTNockxpUU5JTF9qaFRZRTlndUJvUF9yYlIzd215Z2pjVEZEZlFPbklRYnpJMXoyM3gtMk1RNDcxY2RnNlc2YXpwZXZxWFBDbWlMMjRUSDZlYzJPWTlBd2kxWU5PQ3NqMHZOdkktWUxmMEJSYnJDLWNtcXpXV0d3aGZXYjlMMmFnam1SbkFvSnd2MThBQWhrZjIzeVpvQWJnOE55UUJZc25pdEVyLUFqZ0c?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-08T06:15:16Z",
-      "likes": 68
-    },
-    {
-      "id": "p_sports_news_1910561204",
-      "title": "Набоков признан второй звездой дня в НХЛ после дебютного матча - Sportbox",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sportbox.",
-      "emoji": "⚽",
-      "sourceName": "Sportbox",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ3g2NV9TV0FDcjlpai1HZDF1amsteDBmUnpTVGVudk1tLTMxTFR1OFlkVTFROXA2RUY1dVJjSEVPSDdyaXpnWE1MN1R1Vi10NS1aeERpb2dwODB2c2lCRGdjVmNqUG9xWV94OEdzSWR1TzVvMXNpVkNmaXliSUFjbTVCcWs2UTRGTW9UREVwTVV6alZNbmlMNzhVR0JTSlZuZzBxX2pBU3FUb0lGRF94US1EWkpwLWJHc1JLSGJpR25Wd1VSd3JudzJB?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-08T06:14:37Z",
-      "likes": 67
+      "publishedAt": "2026-12-08T09:51:04Z",
+      "likes": 4
     }
   ]
 }

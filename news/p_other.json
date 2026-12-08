@@ -1,6 +1,6 @@
 {
   "planetId": "p_other",
-  "updatedAt": "2026-12-08T06:44:46.197085Z",
+  "updatedAt": "2026-12-08T10:55:27.179164Z",
   "source": "bing-rss",
   "mode": "template",
   "news": [
@@ -49,15 +49,15 @@
       "likes": 49
     },
     {
-      "id": "p_other_news_2154849220",
-      "title": "Необычные увлечения детей Волковой, Безрукова, Пересильд и Лазарева: не все хотят быть похожими ...",
-      "summary": "Необычные увлечения и темы вне списка. Источник: Komsomolskaya Pravda.",
+      "id": "p_other_news_1588390584",
+      "title": "«Хочу, чтобы хобби делали меня загадочной»: как зумеры выбирают себе увлечения",
+      "summary": "Необычные увлечения и темы вне списка. Источник: daily.afisha.ru.",
       "emoji": "✨",
-      "sourceName": "Komsomolskaya Pravda",
-      "sourceUrl": "https://www.kp.ru/daily/27643/4994413/",
+      "sourceName": "daily.afisha.ru",
+      "sourceUrl": "https://daily.afisha.ru/infoporn/28098-hochu-chtoby-hobbi-delali-menya-zagadochnoy-kak-zumery-vybirayut-sebe-uvlecheniya/",
       "tag": "Игры",
-      "publishedAt": "2024-10-06T23:32:00Z",
-      "likes": 73
+      "publishedAt": "2024-10-11T09:30:00Z",
+      "likes": 57
     }
   ]
 }

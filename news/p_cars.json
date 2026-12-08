@@ -1,9 +1,53 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-08T06:44:46.197085Z",
+  "updatedAt": "2026-12-08T10:55:27.179164Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cars_news_4085689",
+      "title": "МВД разрешило оформлять задержание автомобилей без отдельного протокола - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "emoji": "🚗",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNnBLZUJTVU5uWEdyRGhTMVdVaThUcElaX3h4am02UGNQU2FDdGI2bVVaV0NkUGVhN3lJZGtjMkRQTFE2Ym9MQ2dHNXhCQTBYTlNaYlF1NUdPdWtCVmJXbW8tNDAxZTVweVJIc2dqaF9aZ0xLOXJMVFYzQWhXWEhqQ2R4Nkdrc2s3SHFCb1lZbjFFNXFoYl9xQ2dodnV5MFowSldwT0FVLTFlOW95anlHbNIBsAFBVV95cUxNNnBLZUJTVU5uWEdyRGhTMVdVaThUcElaX3h4am02UGNQU2FDdGI2bVVaV0NkUGVhN3lJZGtjMkRQTFE2Ym9MQ2dHNXhCQTBYTlNaYlF1NUdPdWtCVmJXbW8tNDAxZTVweVJIc2dqaF9aZ0xLOXJMVFYzQWhXWEhqQ2R4Nkdrc2s3SHFCb1lZbjFFNXFoYl9xQ2dodnV5MFowSldwT0FVLTFlOW95anlHbA?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-08T07:47:00Z",
+      "likes": 68
+    },
+    {
+      "id": "p_cars_news_1069611232",
+      "title": "Audi обошла BMW и Mercedes-Benz по продажам в России в ноябре - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "emoji": "🚗",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONXVVcVlPUUdBU3ZKN2JZM29zYk5XMDVrODM2YTFVMlNNVVlpbS0zaGx2ZFVlWVhNcjlDSXBqRWV6NTJOcEJQOUdDRzJqYjNsZUcycElqZDFRa2hWaXByN1N6T3k5Y3k3YXZlcUxSMTlYMFVtZjN3bFU2SndWTHZWeGpNZ3ROWFgwdGVpcjU1b2RJUnUwNExobGNzR1k3Tm9Rc1dmZDln0gGmAUFVX3lxTE41dVVxWU9RR0FTdko3Ylkzb3NiTlcwNWs4MzZhMVUyU01VWWltLTNobHZkVWVZWE1yOUNJcGpFZXo1Mk5wQlA5R0NHMmpiM2xlRzJwSWpkMVFraFZpcHI3U3pPeTljeTdhdmVxTFIxOVgwVW1mM3dsVTZKd1ZMdlZ4ak1ndE5YWDB0ZWlyNTVvZElSdTA0TGhsY3NHWTdOb1FzV2ZkOWc?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-08T07:39:45Z",
+      "likes": 45
+    },
+    {
+      "id": "p_cars_news_1038909440",
+      "title": "LADA Azimut может подорожать на 100 тысяч рублей в январе 2027 года - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "emoji": "🚗",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUXRCTFlkZC1zT1ctam1xQlJSSF9GNC1paFdHa1RnSE15cE9qWWY3Q1dqM2dRM2RfWDBNWUpLeDlUMHRILTVJSTc5MVVLQ3NnX0lza2o3Y043OF9DUUJ0NGdINFUxbHpSMkFVUFRiM0YxZFR4YU5GMkRoVDB2T0dDM2x3Q1MzZmlZZ0xFVmVmLVd5U1JhMTRQZ1lIc2JwV1JuN3lfSmJVRTdKREFCVVpJ0gGvAUFVX3lxTFBRdEJMWWRkLXNPVy1qbXFCUlJIX0Y0LWloV0drVGdITXlwT2pZZjdDV2ozZ1EzZF9YME1ZSkt4OVQwdEgtNUlJNzkxVUtDc2dfSXNrajdjTjc4X0NRQnQ0Z0g0VTFselIyQVVQVGIzRjFkVHhhTkYyRGhUMHZPR0MzbHdDUzNmaVlnTEVWZWYtV3lTUmExNFBnWUhzYnBXUm43eV9KYlVFN0pEQUJVWkk?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-08T06:29:42Z",
+      "likes": 81
+    },
+    {
+      "id": "p_cars_news_1368760916",
+      "title": "Целиков: Продажи новых автомобилей в Москве в ноябре сократились на 20% - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "emoji": "🚗",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVmQxMVh4a2dIQktkakd0SzJJaWdGQ3l1WE1YRy12bHFHb1Vpc3ducHpVN1YtSzBHUGtNSzRCRlVYWWJzcWNybDIxVW52QkhIZHdnaWVqLUdiQkJaM2pZbHBWbURURmlGcmJYb2FHLUxCeFZ5V21hSkNHUGdVQ25qSGlwSDdvdnJMVmJBb2pkcFlMZFptcVBTUV9lcGpVYWJyOHBYRFpIT0hwZExjOGI00gGvAUFVX3lxTFBWZDExWHhrZ0hCS2RqR3RLMklpZ0ZDeXVYTVhHLXZscUdvVWlzd25welU3Vi1LMEdQa01LNEJGVVhZYnNxY3JsMjFVbnZCSEhkd2dpZWotR2JCQlozallscFZtRFRGaUZyYlhvYUctTEJ4VnlXbWFKQ0dQZ1VDbmpIaXBIN292ckxWYkFvamRwWUxkWm1xUFNRX2VwalVhYnI4cFhEWkhPSHBkTGM4YjQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-08T05:28:57Z",
+      "likes": 15
+    },
     {
       "id": "p_cars_news_160484708",
       "title": "Обновлённый Hyundai Santa Fe прошёл сертификацию в Южной Корее - Тарантас Ньюс",
@@ -14,50 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-07T21:22:00Z",
       "likes": 61
-    },
-    {
-      "id": "p_cars_news_3283541700",
-      "title": "Audi согласовала проект американского завода на 200 тыс. автомобилей в год - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
-      "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNekd5UzQweGFCMEVVMlBhQmpCcU9idVRMTXRONnpmQ3lLRk9ibGd2eExmWWNjNWZuRFlOdVdMelFud19uTVNPOXlncURRVFdyVGdQUXJ0TUZBclZiM2V3WE9pNk9TUVBONWo3MlJXam1XYXhJXzJEeThFU3VscG1YYWVMWDlRVzJfV0lpQkFkVVJiRUNtdElsU0labkpweU02bW1oa2kxaE1ucG5Ta0E?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-07T19:16:38Z",
-      "likes": 55
-    },
-    {
-      "id": "p_cars_news_2867394454",
-      "title": "Ford отзывает 56 384 автомобиля из-за риска разрушения двигателя - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
-      "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYW40Y0xrQ2N4UlE5akZMY3NJbHc4WHlxLXVvYTBOdHdZN1VGU0dVRmhPMEE1a0R3d2lKOXY2UXdwZU5DNGpVUGU5dDluMWhyTmd2aGVaLThEYjFOUkpBY2FzdE15eklRVmFMb3ZrVGd5eWpUWDNhTGN2czd2WmRCSVhfdl9Ba2pPQjZwMTNTVS1nazNobkVLZUxBMlNFc3AtUWpmS1ViWdIBqwFBVV95cUxOTlliZV9yTzUyQkNYNHpwVlQ4T0wxcWgtdlZaN05ZWVVOMGt1Z1pESU5LcHNiTmQ4ZFZ5T2d4clBkb2lGd19uOEFNMVlwY2lPckFubXRGa29weEw1ZzFkbFBEVXNHYVd0ZVZZOUZQLWc0LUFIdlZTTy0xb3A4M3FDeGFLZERSb1pZRTFWRVR6aUJUMkFqd196VlczanJCOHJJTmo3WkRTQWd1ZWc?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-07T13:46:54Z",
-      "likes": 89
-    },
-    {
-      "id": "p_cars_news_4213980496",
-      "title": "Azimut или Vesta: как новый кроссовер может изменить структуру продаж АВТОВАЗа - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
-      "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPakNqTVRDa1NOWWhEVF83RmoybEx2OTNYMHVoNklyUl9WVTh3WXA0eERieENPN2lNdVEtRzFJNk1JZEk1WDl0WTQ3Z3FMX29BSWRrZTNFaWNpQWdXb2cwRXRVZExKbUxuTENVR0NnUDQzNHRTajd5SHdKUUtNV2hJN2R5UjNXNW9OQVpvRzFXWmJoaG93RmFYTm9JREZFNEVGNUk0enljWUtrLWJhanlLc3J0aU_SAbgBQVVfeXFMTldocHZ4TEdreHN2TFdlenkydXZXUXBWRGZrcWRQTEZ0MEtBNmx1U25KR1VLYmFRVVpxNFY3OUktMk1ZdlRoRlBOd29HdnVJM3hfbUw0MzNITVFZLThLQThGbFpCeHBMdmRvVWJ6U2tKOUthS2R5VTVPQlo0b21lZlNPQk94cjNxOEh3bE1hWGVUb3BiV1M4LUNMQ1pxZmx6cERPRFZja0FrVWFEMXduWUEtU0twV01NYg?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-07T13:30:40Z",
-      "likes": 68
-    },
-    {
-      "id": "p_cars_news_3265735183",
-      "title": "Партнёр АВТОВАЗа представил реанимобиль и бронированную версию SKM M11 - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
-      "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1JpRnVSRWZnN19NeWtHTk0yTHJUMmQ4YTl3Zlp3YjJXTzhpRmVqUi16YzZ2blZBWjVmS3lleURHRGdxdDdYQmw5WFdCNHEwS1Uyc1hmMlUyRWtGYklIelViMjVvSDVkdURxUnRDamRBZjVUWlRSc0g2cmZSdkdGZjAxUmk3Q2d0bGt1bUhKN3lIbXloQXlGQ2R2Z012Qjdxd0tQYTZxTzZXWWPSAa8BQVVfeXFMTTJfMUV2X3JhMHkxdENMeldmUU9kSzFIaUhXeU1RM3N6dzNZNEdkZEQ2dnBKMHRveUQwOGwycXh6YjNFLUMtME8xeEtkY1c2OG5nem1zUmdHUmNTVVlPNEdHMHV1X0NaVE95eGMzU2pLRHBZOC1QYzJBT3RQZTN0UGwyT2N6a1I3Y2ltaDU0V1NUVTdaX3VxOThtUXViYXIxT1p0aUFEcnJEQTRuOUpzSQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-07T13:15:23Z",
-      "likes": 67
     }
   ]
 }

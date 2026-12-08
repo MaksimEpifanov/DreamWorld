@@ -1,9 +1,42 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-08T06:44:46.197085Z",
+  "updatedAt": "2026-12-08T10:55:27.179164Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_volunteering_news_2024612439",
+      "title": "От корма до площадки для выгула: волонтеры «Газпромнефть-СМ» поддержали омский приют - gorod55.ru",
+      "summary": "Помощь людям, приютам и природе. Источник: gorod55.ru.",
+      "emoji": "🤝",
+      "sourceName": "gorod55.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORFhxZ2dwRmxyUDJHd3Q1R2RfNkdqbjlXVWFvdjhuUGtLTndNUmZTQ2haSXNiRTVsM0x6VVNGQVE2S21uSVJsZjlhcFZ3OTF2UFFmUFJfb1o0cjVrdFN6RUdQQXFPQmxScGU3TklVeDNKUHFIT0l4Tko0QmNTaHNjWU9Sb1VYUlJjc1NvT2lMOWU4bld4YUtHLS02TTE1RURXQkNNVmF5c2JPeWJSM2dZby1nbXB4ZHEtSEM3S2wwcXV1aFZ0SElF?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-08T07:50:00Z",
+      "likes": 47
+    },
+    {
+      "id": "p_volunteering_news_4197050780",
+      "title": "«Газпромнефть-СМ» обустроила площадку для выгула собак в омском приюте - Агентство нефтегазовой инф…",
+      "summary": "Помощь людям, приютам и природе. Источник: Агентство нефтегазовой информации.",
+      "emoji": "🤝",
+      "sourceName": "Агентство нефтегазовой информации",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizARBVV95cUxOTW56SWxkNFRTRzF2N190cjd0VWJZd3ByNTh0bWZRc1Y4aDRzNFdraENPXzRjbGJXdm1TbTMtT01hQkllVHNMX2pEQ0haemhsc3Fydy13NGxGVXlwTnlydHZjbmVZUllIS0tHdHRPNTlUZHJpT1ZiWENHcW5kRVVqXzFpTUstdVJiMjgyRU8zT09TZER3dGl1cldSRzg4WmlXOTdfSkdjeF8wWnl1RVRuUmQ4dllYWXRsemYtUXYwLVQwTGI5SlMzWDRpVmhKa0YtWUFEeHZBeWdnVmNacHFoeGQ3c2ZtMzZudXJLeDJCYWo3MEhoZHlZODlwQ3MzaElLem5sMkZQd1ZDM1FlZ1hueWpuRDZRS3dLd3BzNWRqd0I2M1phc0dhSE9aTUhCQTdvXy1PdkRrVnNzbUhKVjJGTHRMMEFHVkxsdkRPTGhEU2M1SGVORkphQ1ZzeGs4dnA4Zi1DUVBPTHB3WkNXdExNMUd3TVN0UzB3dTJZVElGcXU4NkMtMzgtVDVuUHowbkFVUGdndmJQODllbHF0MUJSZEtIcnUyZWF0Q1JQS3lhTjJhQTNFbkpQdFdjZDA5bnBBc1p3OFVGUlFvYmJkSnpYN1d3b0VIZVJDVGx3Tnl6X0FvUGM0bDVXVjU5bWxhM3NnaVVXTE5fYlhpTWx1aFZzaUNWN2NkdGRXX2FYLW1oX3IxTFQ5aXBFaUdPb3NMNU5OcHUwaGZrM1VzdWFzRTVGVXdPWkVNSUhaQ0ZvTmd0WlA4OHNlTjA1cnh2blQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-08T07:19:56Z",
+      "likes": 56
+    },
+    {
+      "id": "p_volunteering_news_392291822",
+      "title": "Диалог неравнодушных людей: о чём корпоративные волонтёры говорили с генеральным директором Металло…",
+      "summary": "Помощь людям, приютам и природе. Источник: Оскол Сити.",
+      "emoji": "🤝",
+      "sourceName": "Оскол Сити",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM1JKSDFfREdjanJKbXhBazNJbVJTd1dPc1NWQkQ5YTBOQzJDMEtuNDlKeDd3QTg1ejRSZ0pKWi0xU2R0SmVpN1JRekU3aTBXdHI5ZHpvdnZ3T0hhVlVTdVZ1X3dTT3R4Tkt0V0g1TFhJN1pkLXhTZjRubDIydXlpLW5HYnUwX05HUnBCWVdFVmdmZmY5R0ZsdHVWLUxKM2syT2dvc2pPMVdqNlkzQlVlRlVzSEVmcGRXRGpVdV80TV9UMWdKbzhETXgxYUJ4UW9BdjIwYnp3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-08T07:12:03Z",
+      "likes": 89
+    },
     {
       "id": "p_volunteering_news_3432437378",
       "title": "Своя площадка и шанс на дом: волонтеры «Газпромнефть-СМ» помогли омскому приюту - yamal1.ru",
@@ -16,17 +49,6 @@
       "likes": 38
     },
     {
-      "id": "p_volunteering_news_3664187461",
-      "title": "В учреждениях образования Барнаула прошли мероприятия, посвященные Дню волонтера - Толк – новости Б…",
-      "summary": "Помощь людям, приютам и природе. Источник: Толк – новости Барнаула, Алтая и Алтайского края.",
-      "emoji": "🤝",
-      "sourceName": "Толк – новости Барнаула, Алтая и Алтайского края",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUXZnbjQyeU5nMUIwQTN0cGwzVVNJNlA1OXE5WjJDMHhYd0Z6VG5sOV9rcDF0SzdSNl9vR2kzXzJ0c3BMV0VQdGZjYVFhamhzcFFwQkJ3RXhrQnBVM0Vsdl81dWRkaG1QRWNmS2x0TUlqZjJfSU9Hc29vM29mUWpJRm94SnR1WmNfMmlWU3pENzdQbVZrXzNFMG0ycTk1dDVsOW02cDRBNjVncEV3RE1Kb1cxamwySlJoaXBZSmpHaWNLb3JodnfSAcsBQVVfeXFMUEpQQzV5alZma1FVQXBaR0lKbW1GQldsUG1OcE5NQmdBV3RuLWJtR2t2b2tZTGlvN2VqalhlLXE5b0xHU25tRnhONDZfTDFPZXBkM3l2QldfNnhJbXZQZjU3U0tRZG5zYjJIQWlwZW1VUWV2OGNUMFkxVFpZX1Qtb3M4UEdadjB0ZThaRTRoZ2ZpTHhUcXY3N0VNS0FEYlhGX0dsZk1mX0pMZDdqS3owQ3lGOWM4WUtOTC1OZUF4dnBTQ1A3bXNYOGI5c28?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-08T04:01:00Z",
-      "likes": 61
-    },
-    {
       "id": "p_volunteering_news_134035233",
       "title": "Волонтеры Рузского округа отметили День добровольца викторинами и встречами в школах - REGIONS.ru",
       "summary": "Помощь людям, приютам и природе. Источник: REGIONS.ru.",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-08T03:18:00Z",
       "likes": 3
-    },
-    {
-      "id": "p_volunteering_news_3412523363",
-      "title": "Проекты, гранты и помощь тем, кто ждёт поддержки: итоги Республиканской школы волонтёров в Сыктывка…",
-      "summary": "Помощь людям, приютам и природе. Источник: Газета Республика.",
-      "emoji": "🤝",
-      "sourceName": "Газета Республика",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1aQlQwa05qeElKRTRoUkJRQVF4cVNaRV9FcXN3TjVOek1MSlpxb3hiSGNTbnVwdnhmaWNfTHVxX0wtSWNVcTRJ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-07T16:33:21Z",
-      "likes": 53
-    },
-    {
-      "id": "p_volunteering_news_225813660",
-      "title": "Как волонтёры «Росатома» помогают приютам в регионах - МИРМОЛ",
-      "summary": "Помощь людям, приютам и природе. Источник: МИРМОЛ.",
-      "emoji": "🤝",
-      "sourceName": "МИРМОЛ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLUE1dGVsWG9KdERIVExfNThWR0VqRjhXTDhkNkM2cGozZXNSbS1qd3gzZlVITUlvWnpNeXhaMXZpRUxzd09INFJibWhuU2RvVmNINGRVM1NQZXd4a3QwMmhXSFFZQmU5VmFxQjNpZVlqWDV3R0hVY2t4ZzVmNVdyVU5salo?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-07T15:23:00Z",
-      "likes": 11
     }
   ]
 }
