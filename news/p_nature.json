@@ -1,9 +1,31 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-09T04:45:42.642638Z",
+  "updatedAt": "2026-12-09T11:17:25.147835Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_nature_news_626322239",
+      "title": "На нарушенных лесных участках северным оленям может требоваться в 2–3 раза больше пространства - НИ…",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: НИА «Экология.",
+      "emoji": "🌲",
+      "sourceName": "НИА «Экология",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE84anUzQW5yYkZ6eUhodU1VSmJZWmRnNXgwQjBfQWxfY0Vsemhic05rTFhjSXhXSks4ekdfMUxaQUtxWmFPaHl0d3dB?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-09T09:58:54Z",
+      "likes": 50
+    },
+    {
+      "id": "p_nature_news_2480004311",
+      "title": "Индекс бабочек: для восстановления природы Латвии требуются летучие мыши, хищные клещи и навоз - BB…",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: BB.LV.",
+      "emoji": "🌲",
+      "sourceName": "BB.LV",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWnM0dnZLUEI4cWRIUXJPVml2X0JudzYtaG1mY0FXYkNmRTNuelo2ZHNvWGhzVmVIdnBzUHRsMkVTMmlSRUh0UV96OFhFNWt0NzVkV252NXpXVzc5WFRxQTJRM25wLWpKTUJYVjdBRXByVDNJVF9nakdmaGxUVzVxMEdwRDlRUW5rTXFIRVRRZTFoZjFRa0tGUG9vbWJ1YU92VHkzeXBjNmRKRTA5b0RSVkVHOXc3ZmFMV0VOTDhid2UxaGRFQ3h1UmZuQkFXaFNJNUNyTDY5OXFac2pLREtUamo0dEvSAeQBQVVfeXFMT1pzNHZ2S1BCOHFkSFFyT1Zpdl9Cbnc2LWhtZmNBV2JDZkUzbnpaNmRzb1hoc1ZlSHZwc1B0bDJFUzJpUkVIdFFfejhYRTVrdDc1ZFdudjV6V1c3OVhUcUEyUTNucC1qSk1CWFY3QUVwclQzSVRfZ2pHZmhsVFc1cTBHcEQ5UVFua01xSEVUUWUxaGYxUWtLRlBvb21idWFPdlR5M3lwYzZkSkUwOW9EUlZFRzl3N2ZhTFdFTkw4YndlMWhkRUN4dVJmbkJBV2hTSTVDckw2OTlxWnNqS0RLVGpqNHRL?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-09T05:14:25Z",
+      "likes": 36
+    },
     {
       "id": "p_nature_news_1090175313",
       "title": "Молодая тигрица научится охотиться в приморском Центре реабилитации диких животных - Губерния Онлайн",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-08T21:53:03Z",
       "likes": 13
-    },
-    {
-      "id": "p_nature_news_1519659169",
-      "title": "В Чернобыльском заповеднике фотоловушка зафиксировала редкую рысь - Kyiv1",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Kyiv1.",
-      "emoji": "🌲",
-      "sourceName": "Kyiv1",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOFI4VUUwUi1rdzBVb2NFR25CcG1MbkhYeFhHS0NGVUdXZ1lJYWN3NS12eUxETlVZcVJqZzNHNWFDWHdXSWMyRmE5THpHdFhnU0FsWTVMUnZEMFBxQWdnbUthQnhZOEdSOTktN2dDOTVUdWZGT3BRZGRKcXdva0pYbGh4N0l4V1l2T0MwNGloZw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-08T18:30:08Z",
-      "likes": 81
-    },
-    {
-      "id": "p_nature_news_4255500648",
-      "title": "Милые мордашки попали в объектив фотоловушек Воронежского заповедника - Блокнот Воронеж",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Блокнот Воронеж.",
-      "emoji": "🌲",
-      "sourceName": "Блокнот Воронеж",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ1RrUUI0OFQ3SUUxMENheGpaNWNBZzZ1NHJXRWE5akk3N1oyTXBUd1JGMGZ3N1RfWlJoZDJaUzdEamt4UUhZYUxhbGdMbTBnT3NidlJYQmE5RzRuNTNZN1BvQjE3WmRhdVAwMEVWbU1iTF9Kckd4VW1MYnB1VWtKNE43QXJlaUREbHZzNk15ZHJEWVRua0E?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-08T16:59:50Z",
-      "likes": 25
     }
   ]
 }

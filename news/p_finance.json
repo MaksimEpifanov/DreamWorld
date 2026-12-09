@@ -1,63 +1,63 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-09T04:45:42.642638Z",
+  "updatedAt": "2026-12-09T11:17:25.147835Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_finance_news_3438962813",
-      "title": "В парках столицы открылась выставка «Финансовая грамотность сквозь призму искусства» - mos.ru",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: mos.ru.",
+      "id": "p_finance_news_3522544674",
+      "title": "Госдума приняла в первом чтении законопроект о зачислении доходов в бюджеты регионов и муниципалите…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: InvestFuture.",
       "emoji": "💰",
-      "sourceName": "mos.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hQXZYYlVMaWk3QTY0U3ZtSlVRdTMwcG83MkMtT3V2MEhpOUNvUG9MRzVoMC14WjYzWE1sWHkyN3RGWXFEcVcxNE5KaW9JTktr?oc=5",
+      "sourceName": "InvestFuture",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcDVINEJXM0NGYmxhdjA5eUhvSDUzdGZhY0RKV05kQmpaU0FxN0dYbmZjR1VyWjNFb1ljT1JUUVpMZU5QY0VPN3hMT3NsZkVzQWIxM3RrSHlvcG5uS09wNVRGVmxqRzQxcHl2M09saEtZVkhoanhsdElmMVpCam1YbDlpOWhNTU1MZEtxNDF6bFktZWh6c3pvYW9IYlJvMkU2NzFNbFBNejlkNUIzUzZDaEd3UDFiTzNKS01kaEtVNTNwVTlXNXVibXc5bjB2M29MN1lDVTA5OGJjNGh4MDBxYnZnSERjX0paa3VF?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-09T04:01:02Z",
-      "likes": 16
+      "publishedAt": "2026-12-09T11:14:34Z",
+      "likes": 74
     },
     {
-      "id": "p_finance_news_696354161",
-      "title": "ЕС ищет, как защитить деньги для Украины от Ле Пен: обсуждают фонд на 395 млрд - РБК-Україна",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: РБК-Україна.",
+      "id": "p_finance_news_2815870219",
+      "title": "Подготовка к финалу олимпиады «Высшая проба» по финансовой грамотности 27 января 2027 - Мои Финансы",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Мои Финансы.",
       "emoji": "💰",
-      "sourceName": "РБК-Україна",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONmVJbkhXdFhsSkZKV0VYcHB5TXJ2eGFZZ0tQa2R1bXB4R2hjMWszc0phemNsOHBfWDJkbnR1ZThpUEhfdWgyUk9Jd0RhWU8wX1FFWlA1MkJJcHR0UEFtUTZhTXB0RnlUTW1QM0JWdzl2dTBLNDJ0QnVabFB3NlphdDFGRk10QkY0dWFRRXR30gGTAUFVX3lxTFBQeFZQQURDWWpub0szVFpPR2xrN29vSWc4dm5XNTZZMU5mbzF2RU5ab3Jib0lWV0NPWkZKZFBpdEJIYS1WbDVOWHo3VUtWM3lYVUJPOWpFOWhPQVJmSGFJR2hnWElWYkxmc2NkRVd4QW9JaWFWcFRweDJpZGdRR2REaUZmYzhTci1aUkZOYWpNWWtJTQ?oc=5",
+      "sourceName": "Мои Финансы",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbmo5Qnl5cTFBSUhoU1JRRHZxZGJHQ0FMR19CM3JlVld0OW0zYWx3VHB2aTZ5LTRPUndlSjlHaGY0MDJNTWdPajNnQ0NDRTJrakU0Y05EQjBMc3dJRkFhbmNVX2RHLXlNczFiSWFBcnI1d1pkcUt3aFZEZTgtWERPWXpyRVIyZThvRm9SM0kxS3lyOExSY1FHYXlGb1h0YlhMRjBVVTU1eVpIVk1VNmVfUWVTZ3AxZ0Noek1kdk95N0s3T2ZEWTgwcw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-09T03:31:04Z",
-      "likes": 76
+      "publishedAt": "2026-12-09T11:01:57Z",
+      "likes": 57
     },
     {
-      "id": "p_finance_news_2394967133",
-      "title": "Инвестиции сжались на 8,5%: экономика растёт, но живёт прошлым накопленным - Правда.Ру",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Правда.Ру.",
+      "id": "p_finance_news_2620570917",
+      "title": "Военная помощь Украине за счет союзников: что меняет новый оборонный бюджет США - Мінфін",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Мінфін.",
       "emoji": "💰",
-      "sourceName": "Правда.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84cV94ZE44R3JBUUFJUjd2bEllSDdDRDBkMGcyVWU4cW1pREh2YjNnSl9tN1YtT3BtMGtqVUF3dzRpRzRCQ2hCa1VSTGl4NUxqSVRGb19Rb3czZWJpMVZPeng0TmFXOGptQ1lLRExibWpFNWR0TV91SlFnbXAxZVU?oc=5",
+      "sourceName": "Мінфін",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43VDlEQ25ham1zRjJYUnVrUkpLRTVlVlFzY3diYlE2VlVQYkZQZXVEeDZrMHRodWloNUhsNlRsc25QVXBwRWlzYUo1dGZjUmlOMndXdHNB0gFbQVVfeXFMTkR0MGpTNFVWSmV0ZUVQMUxDdTQ4bVA5ME4xdEdzekhVTDhfUUxuTTBfa0xNSFJhQmVPejhfdDdJNEZiMWhvUWRCdlc2eVh0U0FtVmRXS1VsRVlscw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-09T03:12:00Z",
-      "likes": 21
+      "publishedAt": "2026-12-09T10:38:00Z",
+      "likes": 46
     },
     {
-      "id": "p_finance_news_3401493309",
-      "title": "В 2026 году доходы государственного бюджета города Дананг составят почти 91 000 миллиардов донгов.…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
+      "id": "p_finance_news_2636579745",
+      "title": "Как расходы на красоту могут превратиться в инвестиционный капитал - Freedom Broker",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Freedom Broker.",
       "emoji": "💰",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSjQxdXVMSzRTaU56Sm1DTEx5ZlJYX1pwSVJSR0xqZVRBRFByOHhTUEhFbmtVOGo5WG5FcDBueUVvdXhjVE53a2R2eVdWaGFNVW5nZml0NW9Ybll0R2pydENEQjh3cF9JNnU0UENVTWJtNDhybVZFT0hpcmdkZmNtTUtreEF6RlktN2c0Q3huVURubXpC?oc=5",
+      "sourceName": "Freedom Broker",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd3I0OXRQeVdsSTlfdlJpbVNqdy1FUkZGd3hpYnZNUll3MUNrc2g5Sml2YzVhVHhPbHFSWVRDc2dqbXdZZGFBb1I1UF9xX0RSTVBQNVRiSXpQWmRSSVAwZy1NZm4wcEt4cDlBQWk0U3pKT3ZnQWpHWGVqT1Z4QkZaY3V4QWhxdTUzOVJJSkwyUFJNemJjU2hHcFhwSTFnQTAyV1M5UktkLXJqa2l0U2lLVTFUYTgwSU1DRnc?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-08T16:13:35Z",
-      "likes": 49
+      "publishedAt": "2026-12-09T10:22:17Z",
+      "likes": 29
     },
     {
-      "id": "p_finance_news_333615708",
-      "title": "Стратегия защиты личных финансов в условиях неопределённости 2027 года - IDNFinancials",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: IDNFinancials.",
+      "id": "p_finance_news_1273570281",
+      "title": "Событие. Банк ПСБ проведет онлайн-форум по финансовой грамотности «Просто капитал» 11 декабря - Выб…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Выберу.ру.",
       "emoji": "💰",
-      "sourceName": "IDNFinancials",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwRBVV95cUxOemc1VmhxQmdoQV9HeXdvYjBsTG94UHgwcS1XX2RELXozbVk5aW1NR1JLZlZVYXZfM3dZeXpVRUxUYVdNZm8zWWVEVHFfbHBuOHQxX3Z3OGFSek9NTEFScFZaZzB5d2hFVnk0ckw5V25oazZCWFNycVRCOGhfWkFlX0I0WU9OQk1GNFVqZWZTRW1Uc3JhMlprNGVxTzk2WGlRb2lURURNTEFGVXVyQ3ZPdEJkdVdsZ01iYXN3TW1Hd0FvU3JGakw3QVRDRGU0eUVpaDdJaEc0NXNlbkdBV21mR1FiRGRVbDQ5bjZZUTdqeVUyelFyU0VEVUNhclJuTk1mYWFKU0lEZ3JDMHc2bGRmMmVEZzVOT1ZTS1F6OEJTbmpJWG1kaGhjWDZxcldfM2NqeVFfX2x4Qk43TmhyQy1GTHhCVHJfWERDWHR4MmVBZHl5NUJadW8zZ3hocDZOdE1icFlUemdJeWZ3ODZWUTFrOEVTdE55MmtNdW5uLWJTT2RHNERyT2NEa2xyd2FZSlc1djZhN0NkYTBWX1JlY2hOdHlOOG5hVjA4ME05SUlTYjE1b1VBbTFtMk9GVXBuN1QxZFRLdW1wTGdINVZ3b3R1NW5TZFZZNkhHZnFTYWZrOF82Sm8xeVhyaGdIV21neDlpejM1QTA1TzdjZkhQTW1ocVF0LVJKeE9aZUVFbUFadEJqQ1M5bHJVS1VQVmc2ZjRMV0ZhbllCVEU2TU1qUnd3MEZlS05XUnM?oc=5",
+      "sourceName": "Выберу.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYXdYQ0FZS25tR2FMc21oTnZBOU9Yb0gtcHoxQWlGLWl3RlZWTTRSbVdIakxWSFA5WHZpQlJIaWtRb241NlNxcExjZmh4eWlKcnB4TFEtbjY4NHlVYVdoUlIwd2FtVjNEZ2xOaG5ndmhXWF85ZTZSc2xKOHlYcVBON183LU55Wi1DSEtyakFZdWFLZmhlVkZXeDZBNUluX0hEMV9aVFdkQzFjUEhMVFd1ZnFCbXdHV1RyTWp5ekpWVHFMQQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-08T16:00:00Z",
-      "likes": 47
+      "publishedAt": "2026-12-09T09:50:43Z",
+      "likes": 6
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-09T04:45:42.642638Z",
+  "updatedAt": "2026-12-09T11:17:25.147835Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_art_news_741493395",
-      "title": "«Крошка, я не Лихтенштейн»: Андрей Малахов привезет коллекцию современного искусства в Челябинск -…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: МГОРСК.ру.",
+      "id": "p_art_news_3455003371",
+      "title": "В Клину откроют выставку «Пиковая дама» к 135-летию оперы - 360.ru",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: 360.ru.",
       "emoji": "🎨",
-      "sourceName": "МГОРСК.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BeDlrOE5mLTNjV29iY2szU1hPeU1aM0NOQ3Z2TXByS2JzRGxOVE1XR0lSN0xBT1Ric0VMbkp0MmFzb19TNHZzNHQwUFE0d240SWhlTWZCQ0VwV213RHpDbA?oc=5",
+      "sourceName": "360.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVFVTa0dZWGVfeE5KOHE0WnZHLXZkYWVuTHBWbmlwdm9EWXFJdUY4d190TllDMTdQSVJvOWlTaWJJR3Q4ODg4SzhlZ1ZsX1RFRkpIQWZkcG9sQWJFd25EY0FiUS1XSlh4UDhIWk9sclNsQWhVWjFDTVVnOTQ1VEc1VXF2NUoxclJKNmtpMWN1NA?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-09T04:30:00Z",
-      "likes": 28
+      "publishedAt": "2026-12-09T10:30:00Z",
+      "likes": 54
     },
     {
-      "id": "p_art_news_2534103319",
-      "title": "Картины Левитана, Репина и Саврасова выставят на торги в Москве - The World Inform",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: The World Inform.",
+      "id": "p_art_news_3794144038",
+      "title": "Выставка \"Портрет Героя\" в четвёртый раз вернулась во Владивосток - PrimaMedia.ru",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: PrimaMedia.ru.",
       "emoji": "🎨",
-      "sourceName": "The World Inform",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRE9QQTk0a2pxWEpLSXB0WVFlQXlxTVc5TjhlQlJYd1F6QXFmQlU2ZHFTVWIza1ZES0ltbVBvNDdKVmpnOWZnU20zNlc2dUhNdW1Qa1JhZDd6dnFGTGVsb1I5bUxiQnNGREhzNUhLc28zY3NvRHVwQXExT2dfc3FEZ2VsLTg4ZnVsd1BLZ0ZsOXp0MHJiQzNoT3lSQzl3dDdSbnNiN3Fn?oc=5",
+      "sourceName": "PrimaMedia.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE55WlVFSGNaU0Y0dndwRE0tNkJ2dTM2WXBmblAzSTE4clNCWWFVbHBqR3BLUnVpSU9mcDBwdnd2S2ZiWkhkeVM2cFVSNA?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-09T04:05:50Z",
-      "likes": 21
+      "publishedAt": "2026-12-09T10:06:00Z",
+      "likes": 13
     },
     {
-      "id": "p_art_news_3438962813",
-      "title": "В парках столицы открылась выставка «Финансовая грамотность сквозь призму искусства» - mos.ru",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: mos.ru.",
+      "id": "p_art_news_671902461",
+      "title": "Улай: от кражи картины до боди-арта на грани возможного - DW.com",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: DW.com.",
       "emoji": "🎨",
-      "sourceName": "mos.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hQXZYYlVMaWk3QTY0U3ZtSlVRdTMwcG83MkMtT3V2MEhpOUNvUG9MRzVoMC14WjYzWE1sWHkyN3RGWXFEcVcxNE5KaW9JTktr?oc=5",
+      "sourceName": "DW.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdHVNWDI5dWNZcVZFaE1WN0Y2VXNpeU40RnZaczNTM1ZCa2FzZXBYbVZpNWZ2aW5MYnZ0X0FGNzFzMGZKSVcwRTNfT3A5MUlMV0ZzTlRlWlVhbkJhX005T0t2ck9MdnR5X3V4S21jbktoZXJ2M2VjZ3JRQXpoaWhiczFUQ1BuMi00UnA5czE4SdIBjwFBVV95cUxOV1pTYU1fZHlUdFVsWFhWemh2Nnp4XzF5TkhTZGdrRUgtZDlBZmFacUNDRE1ZNUxUSkczazJhVGZUVmVpUFlkWV9Yb2JEZkRmdVV4c3hTZWl2bE5kSnJBY1ZJQnduWXF3QWJORUZaM2ZRczJ2OExRS0hrVDNEQTVqQWRVOV9jVkhTOXBRYVJVbw?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-09T04:01:02Z",
+      "publishedAt": "2026-12-09T10:05:12Z",
       "likes": 45
     },
     {
-      "id": "p_art_news_172485283",
-      "title": "В Лесосибирском краеведческом музее открылись две выставки христианского искусства - НИА-Красноярск",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: НИА-Красноярск.",
+      "id": "p_art_news_3032262290",
+      "title": "[Фото] Председатель Национального собрания Тран Тхань Ман посещает Национальный музей Казахстана -…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Vietnam.vn.",
       "emoji": "🎨",
-      "sourceName": "НИА-Красноярск",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaN0JNZnJac3F2UWJ0dVkxbkpPaXNia3ZidVFZcXd6ZTM0T1NPV1hJVFJuOUQ0Qzh1dWJFNE9oNzdTbENKVkhTbXc5dzNkR0czTU1F?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOHBHQXNtZzB0WXBzRGhKOFNzR2JCekV3V2htNlFTNzhQYzJLRlcxR1QzUjdlOGFpSUZpeVdrNU9obmxGSExVS3RIVEkyZGhyQTBUTGF5bDlRaXEyUkoyQnRPbF9hUHdJQ3JXWVRrX2JtTnNCcTR0MnU0ZTNfb25zLTQtdVVQeVA5Y0JYZGhLc2kzR2M0OEZ0ODlKYXhVZXlxRmxB?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-09T01:29:15Z",
-      "likes": 17
+      "publishedAt": "2026-12-09T09:52:13Z",
+      "likes": 20
     },
     {
-      "id": "p_art_news_224616744",
-      "title": "Выставка «Сначала был город» - KUDA-SPB",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: KUDA-SPB.",
+      "id": "p_art_news_3393964829",
+      "title": "В главном здании МВД Карелии открылась выставка «Мой любимый край – Карелия!» - Сампо ТВ 360",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Сампо ТВ 360.",
       "emoji": "🎨",
-      "sourceName": "KUDA-SPB",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QZUNKaHNyb0p2al9ZcC1nTW1TeFk5NU9sQnhZNk1xaTMzT3VwbUdRZFg5dmtGNWZFajd0Wm1KM0Iyc29jUVBsSlRlend6QmNRdDJwd3NGU3JiYkFIaDJOVWZ5YzQ?oc=5",
+      "sourceName": "Сампо ТВ 360",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdkVMejdpQTNqV0J0eFlnUVNINWQ5cmNIa0JQU1FyYW40ZzN3ZVpvSmZYamNEM1B0b2FDOG95OWVncjJ4UXUyNkIxMmZDcF80OTVWWF9iOXZOQUotTnFJZkZDZ1BiY3NyWmEwdkY0RG9IeGFsYjBQVHlKTWdkWHR0SlVxVzBjWUl0Tk1sekZlenFKYVFrblcyUnMtSHVtZlFwMExDRS1pU2VGYU0?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-08T22:14:06Z",
-      "likes": 43
+      "publishedAt": "2026-12-09T09:34:26Z",
+      "likes": 53
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-12-09T04:45:42.642638Z",
+  "updatedAt": "2026-12-09T11:17:25.147835Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gaming_news_1672783538",
-      "title": "Stardew Valley, Cyberpunk 2077 и Left 4 Dead 2 наконец-то достигли миллиона отзывов в Steam - Shazoo",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
+      "id": "p_gaming_news_2723218753",
+      "title": "После 1 декабря 2027 года новые игры для PlayStation перестанут выходить на дисках - GameGPU",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GameGPU.",
       "emoji": "🎮",
-      "sourceName": "Shazoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOXBzbnR6OHEzRkhwR1ZjYnEtb2hWOXBjMVl5UlRDTEg5Qngyd0tsenh2RUtYQ0ctQ2xCMmg0cVgzT0s0Z1I0bjhKSWpnclpwWGxWMnE3aGZaTFpjMUZMOWRrVUY3aXp3V1lNRVFJS3ZlOFJZVlVMS3VMUXloM212emVuNGhyTVMzeUlZckVzaVIxQ1ZCeS1TN3dmc3hZR1gwb1F0NmJNWkFoRzlObGZDd1M3eTlkRGVHdjlUWm5COWI0Nmc1?oc=5",
+      "sourceName": "GameGPU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQnpaektjWWFtZmp1Z01HTFZMVE55bWlNTy1fVEJCYWhKNlJBSjhwS2c1cTNYYThCQThQcTJGMjlsS1VnOXBzOXJOcUdsRmlldzJnODZrZ0RxcFJ6cUdmTWFYQVliVHdyeWZPSHh1OWxPaXgyUDB3UnU0NTNYLUNEekpIM2dRcXRuMjRjLUJXQmc1d2taeVppOExNRVE1S0dxLVgwbFMxUFNZbWNLOGZjZGRXTTBNX3VyLWc?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-09T04:00:00Z",
+      "publishedAt": "2026-12-09T11:21:17Z",
       "likes": 56
     },
     {
-      "id": "p_gaming_news_3240955048",
-      "title": "Первое DLC для The Outer Worlds 2 разочаровало игроков. Дополнение получило смешанные отзывы - iXBT…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
+      "id": "p_gaming_news_2157663964",
+      "title": "В Ираке запретили GTA VI - Газета",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Газета.",
       "emoji": "🎮",
-      "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUlI2Ym9wYy1sZVF1TEdwTFF1Y3pnZFpRdHNwLTVpNENQTXdrWk4xX1ljRGdVYjBHU2RTVktmSGRiUDBSeS1LcVF2QnVLeXFwSG9aQk9CbVFhMVVWZnBlTi1BbVdvTnE3Y09ieUxOMnNoYk5odW5XbGhfdE5Wd1RsajVKcHBIV1pOMEQ2UnNYSXdYZmViWjl5ZnRNcnBmcFluaFc4MUZCWnRHV2NuWk9BdzRfblJEOFdTWWNUY3ViSHVxNF9WazRQSW5kbjfSAdIBQVVfeXFMUGJidG4zSVJxMjFva0VNLUJFazBPd3hfT29ubmUtVHhJVG9nY2VkUk5PaW03NFhYZDhyRVhVZEtNdjZpNl9ZWXFDX1lENEQ3R213UzNDdHJtSmFjZjBHRWtYajFneWxlQVJPTFBxd2Q4dXJlMVBOX25IWkZzdWZNZkItakZBeVdBU0ZhX2p3QkVjVDZIc0ZXOXRjM05CRmpZNzU2ODNOdnF6LW5ucWNjX3RIbGdvWlBTSGVCcjFRYU9TNE01NWtIbl9rcnRrVnlyWERn?oc=5",
+      "sourceName": "Газета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjMWVudWpqR1ZzbENrc1R6eGpYMDlnZDdLZnpMcTRVbmNaNTFXbGlwbnoySHF3dGhraURIZlIxUGpGak04M0Q2XzJIbWVjeXNicHJJeHJjWTVjeUpjd2JldGNVOVgyNGpSM2d5btIBckFVX3lxTFBjcnBTS0J4T0xQdGtudkRLRkNPSC0tcEpFOHdKbDNWN180ejA2dEx5cTZSWERwT2RRNXkzZUJIQm94eThQWG95dVdXcjBKYVlISHI5U2hzdFhhZEx5MkdEZTBSVHk2bXlnNVZuVDVTTlZUUQ?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-09T03:53:00Z",
-      "likes": 82
+      "publishedAt": "2026-12-09T11:16:15Z",
+      "likes": 14
     },
     {
-      "id": "p_gaming_news_2886389972",
-      "title": "“PlayStation engineers are to blame”: repair techs comment on the cause of PS5 overheating after th…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
+      "id": "p_gaming_news_3964750735",
+      "title": "Суд присяжных над Valve из-за \"монополизации ПК-рынка\" стартует в США 17 мая 2027 года - Shazoo",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
       "emoji": "🎮",
-      "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTkQ3SDY3OHNUWUczMlZPSWJhc1ZKb25RcUlFbmZfZVBiVWNMOTZaMTJpYUtHemZ5VnVBOWJZZVh3bzMtcDZTbXFUeF94X0lLMTZsYktsYklNWGhobTd0MUpEWnlNRGV4Yk1zN2Z5bG8ycDFNUENmWUpxWl80T0x4ZVd0dEx5bHloVWc1cENrQmQ3VmN0YWs4MzJNX2tUUzBFWE1nZ2g2OTQwRGZ6WWxTNDVLbUx2eXNlQ0xiRzFQWUN5NXc0MVYxYkFfYlNwOGZXeU1mX3JaeFBvM3YtdEx4WmVlaTdBdEhoQkFjdGloWdIB9AFBVV95cUxOSGdMTHN0dDVzZXgzeTR0Qmh1UUpMTUlUbmF0ZGVDdFI2TmZLakMzZXdzU0lPamd6RDR4SzAxWG5GenpqOFFOVHg0MDdHai10UllQWVRrQ0tVbDBINFVpcklubnc0VDBQdjRkMDFGTlhqejRKc2ZwOWRfY2U4RWVTQWhLVFJBXzdpTUtiVGU1RnZBR2xrNkJUbEJ3N3lnNkczLXBQczlFZEFaZ2tSZEphMzVmUGpBeHpWemtHNHNNN2pFTTBVVWdLeUdPd2ZmY29hMThjS3JJa1prWFZyU1JXQm81MTB1a1FMaDVzZFA2R3UtSG5f?oc=5",
+      "sourceName": "Shazoo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWEZxU0pndGcybVRNNnFweHh0X29TdmlsMjUzckloRmtIMkVlOVpkcmI3Z0ZaQldkQ2NQMzV0ckttalItRTNKSHZYOVJqeUtSOERVVlpJd3d5QXNSVWdVNW1RTWg5dzloMExwYkF3SDJvTGZITU1jQzJlemZvVkZONzBqU3RQeEhxeW03WUhjM0dPWGZoRDhqRk8xd25zUGdMVGtkOHYtWlNGQzBzM2lKRHBqV0tOM1czOGQ3TWw4Yw?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-09T03:40:00Z",
-      "likes": 70
+      "publishedAt": "2026-12-09T11:00:00Z",
+      "likes": 72
     },
     {
-      "id": "p_gaming_news_1092045813",
-      "title": "Microsoft добавила в Xbox Game Pass две игры. Одна из них заслужила любовь игроков - iXBT.games",
-      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
+      "id": "p_gaming_news_2305779071",
+      "title": "Состоялся азиатский релиз MMORPG Cheon Sang Bi M2 от Sesisoft и G&I Soft: визуально какое-то старье…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
       "emoji": "🎮",
-      "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWnkzdEFWNEJheFF0Ym94eEVyR1h2TkRjVzV3SUxUdDdoT3I3dUQxUXBHcTZDM0hYVUQ4RDRNMnBTWjFiMDlucG9EZ3l3YjFId3lzLWZ0bFdSVUY5TXZobXA2V2FLOVRZLWlJWm5QejQwWTVZRHBnZUdEdDIwdUlSSEVwUWF3NXFpS0NCMkFKNEdVYmY4V28zeXg4bk01ZXJTTHNOTlNpVU54b0VmMUwyNWRPVG9kUlhxTTFLSzNB0gHDAUFVX3lxTE5qYlpWbDZnQW1KNDh4YTgzY0x3dWp5MGI3S204RzVsLW9mT0tCVHJvQVJ2aFVQbzdNaDdCUklYRGY4NjB0Z2hOQXpiMU43Vm5QcVJac0NOaGVrVERSdDJnbzJ4c0RkNl9MeFBqSXoydkpJTUZ4enBDT3pKOUZFQlVWU0tYWWpoMS15bVZtLWpYNk15WlpHRGtxMXlKM0NNQTg3NFlMTjRJcHczYmpsN1lOSU90QVczend2WGttVU5iN2pWaw?oc=5",
+      "sourceName": "GoHa.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd3YzREdzU2I4VnYwUFZ3ZDg3cXJad0x0UTdXdUdoa3MzbWRnNWN6M29BUHhIRG9YWDVZTVBxTEx1amRBNlVPNTdrcmJVbERXOEJCd0Z6TVVmdF9pdU0xWHkzejdGMVMyR3JmT05RMHRYR1FvX1Y1MkhRNFVURGlnV3h4cGt2elhxODJ1bkwyODdDbWppRjRCUFdkbzhpOGhTc3NBVTgtS2o4NV9nLWt2MUZFeDcweEhrQU5rN2VlZXNuSkNMQ2Z2ekpLSVM5ZHRNM0hER2R1Z01DQk5EY1p1OTBB?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-09T03:27:00Z",
-      "likes": 47
+      "publishedAt": "2026-12-09T11:00:00Z",
+      "likes": 92
     },
     {
-      "id": "p_gaming_news_2980128405",
-      "title": "Microsoft has added two games to Xbox Game Pass. One of them earned players’ love - iXBT.games",
-      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
+      "id": "p_gaming_news_3613594085",
+      "title": "\"Всё, чего я хотел, либо уже есть в игре, либо планируется\" – наигравший полтора часа в The Elder S…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
       "emoji": "🎮",
-      "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ3FIYUhfQWJoNEZQVEp2Y2prOVZIYVNjSEQxNFBjY1lITjBvYTBtbi1mYW1Ja0pyRlI5aDNZUllyR1BqSjZpcWQ5VVhXTklFR2FPZHlaUEFneVdsN0Fzbld2aWFpZWNmTi01WF9GM1lXSElQNVpPU0FIQi1UdlUtSWRVQklLVjlHYldLLS1vbWhvaVl4TjFONzZYNExNdFhIQWdmSkdfZGpqZjJTeS1FNWw1VzNfaDBXRUVBX1FRSdIBxAFBVV95cUxOVWp2aWNDbVAwM1pEQjFXdUIyQkUtMzRvQUU5a2h6RGhMRVdLcFJFTDZxcWJJS1V3N3BTLUdfUUZXOE1WcjY0YWstNk9nTXA3RE1VekhBRFRockdHU29vcUdndlF4bzlQTWh4cmVzR2FQUW5JejdWSlc3czJaSlVONWh0ZUJEVjVuMEtJNlg2Y3Jhc0QxSmtwZUdTb0RLSkRXcG5pbDhEOTVNYWlneWVfVVg0MDkzZzlDNGNHQ29NOHhGS0s0?oc=5",
+      "sourceName": "Shazoo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdzZyOTNpeGlFSU9GSXZSdjVMTk1UUlZNUTZNVXdKU21pUHlaTGg4NlU1cVhiM04xYVpkSVVIeUdmdUhDYng3dUJHYWw1N2FlNGJUUGZKOGhGWGpPakYwbEpNa3RHVjdVQ0ZhQjJWTXRJZVBGOGpSeVdkNjNYcXNRYnZUbVNuNUlFNmZKNmwyamVqRGw0RWVVNGI5dk52amR6QkhiUldaMjNLazZOT3E0RkdiUF9XdXYxaWd4dGx1ZGdxc0RFZzR0VTZXUUdad3dZRjBYUFp1eFZCQUJVMWVmdVpKdjN5RzdCQXhhQmpUQS1YZ2Q2VnhOeU1PSklucUtXdVdKeE5xWQ?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-09T03:27:00Z",
-      "likes": 74
+      "publishedAt": "2026-12-09T10:30:00Z",
+      "likes": 68
     }
   ]
 }

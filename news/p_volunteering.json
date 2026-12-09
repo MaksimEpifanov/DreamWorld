@@ -1,63 +1,63 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-09T04:45:42.642638Z",
+  "updatedAt": "2026-12-09T11:17:25.147835Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_volunteering_news_2024612439",
-      "title": "От корма до площадки для выгула: волонтеры «Газпромнефть-СМ» поддержали омский приют - gorod55.ru",
-      "summary": "Помощь людям, приютам и природе. Источник: gorod55.ru.",
+      "id": "p_volunteering_news_1990796821",
+      "title": "Волонтеры Сургутского района приняли участие в Международном форуме #МЫВМЕСТЕ - UGRA-NEWS.RU",
+      "summary": "Помощь людям, приютам и природе. Источник: UGRA-NEWS.RU.",
       "emoji": "🤝",
-      "sourceName": "gorod55.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORFhxZ2dwRmxyUDJHd3Q1R2RfNkdqbjlXVWFvdjhuUGtLTndNUmZTQ2haSXNiRTVsM0x6VVNGQVE2S21uSVJsZjlhcFZ3OTF2UFFmUFJfb1o0cjVrdFN6RUdQQXFPQmxScGU3TklVeDNKUHFIT0l4Tko0QmNTaHNjWU9Sb1VYUlJjc1NvT2lMOWU4bld4YUtHLS02TTE1RURXQkNNVmF5c2JPeWJSM2dZby1nbXB4ZHEtSEM3S2wwcXV1aFZ0SElF?oc=5",
+      "sourceName": "UGRA-NEWS.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb18wRGxMeHFMWjJ0bDdKU19CUThTR0l2VXYwN1gzQXRuV2ZyY0pZSURfYUhJSmZ5aW1xd3BwY0pKeHlBMklrbnFpT1BNelN6S0I0ZEhrQ1BneVRVWkFFLTVsOXhHVGd2OGZVVFlxR3d2Um5uaU9qa3VvZlp2RjR4U1VpUUs4eWZ2bU1sVWxhMnFhTXpBYVBrRWpqSUFjZWNCYjR1dzJ0YUQ4SGFIZlE?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-08T07:50:00Z",
-      "likes": 47
+      "publishedAt": "2026-12-09T09:56:08Z",
+      "likes": 74
     },
     {
-      "id": "p_volunteering_news_3282272186",
-      "title": "«Газпромнефть-СМ» обустроила площадку для выгула собак в омском приюте - Агентство нефтегазовой инф…",
-      "summary": "Помощь людям, приютам и природе. Источник: Агентство нефтегазовой информации.",
+      "id": "p_volunteering_news_44523746",
+      "title": "Волонтёры «Газпром нефть шельфа» получили дипломы на форуме в Петербурге - yamal1.ru",
+      "summary": "Помощь людям, приютам и природе. Источник: yamal1.ru.",
       "emoji": "🤝",
-      "sourceName": "Агентство нефтегазовой информации",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgRBVV95cUxOb2ZRNnZGMFF3cjktVmlMS2k3SEI4SFVDZzc4R3REdEZUSDEyNTJjWDg4bXRCUzZkNjhleWFJM0ZfemFXUTlmd3dCdlBXNUlaVDN4cjMxZDVpbTgxeWpVck9xZUwtdUVBT1NNR3JGNXdGeXNuRHpfbTBfbVRJZF9NYXhWMk5JeGZXd0g3dHRGZXQ2bmtWdTF5ZUREZDM3MGF2Znk0RUtHUDlDcGJUNU1IYWZlLWYxNE42SFk1d3d1bndqWmJ0b3JNV2lGRXNOTDFqUDcyR1I0RE9CYmhNVFlHZEpsQlVNeVhpZldXc2dSdUp4UVhHY05ITHpMY0RoMVdYekctM2QtRFc2a1NCQnpreW9obE5rZjJ2M0NkU1ppVnRTZURoZzJSNmJiaGVsdmlObTdJMkpYMEw2aGZjRHBwbFNVVFBOYnpBWGN0VzFwTTQ2OFpNYmtlMTdqSnY2SDd4alBld29FVUh1U2UzOFc1M0pjeEVEVE1MOHpLZnZWRTdsRGozckllUTJTengxeFJMVG9vRmFHWmZFbS1FUXNLSnl5RUNFQkZSV09DNEQxcFh2Q1ZjMWpBNkZ1LWttRkc0MVJfTGNaMzMzVnVkMDFhbW4xUzJUOU1zQi1ULUt4X0F3NEdnbFBFcXFROHNISHVLb1NfM2dnWEFDVVVsaEVwUkt5VTdkU3ZxSmdBR3liRXAwYVV1YzFfUmJMX2pCbUswckUzVWg3Vnd6Q1NISHl3cmI2S3ZGYkVlWFRQTlBlVC1LUFRzWkNBTTF0TnlKZw?oc=5",
+      "sourceName": "yamal1.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORzRNUFNNcDBGZG0zdlFCRF9OcVVjZmt0QldITGtINlltOGduVDdoMkFsQmdRYzdMN210cV9xN29xV0w3UnAxdmdnd1NQLVZnVTU1N0ZMSmdFQ3JsZjNmMG15eTVZT2NjeHpqRmRueFFIM012WGFNT09xUWJjeG8xTHdCLXpGSURkQTc3VUZsM0s0ZlNiRnRRUWl4R0lIQnJOdUZaUjZjRUJGYXh3?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-08T07:19:56Z",
-      "likes": 58
+      "publishedAt": "2026-12-09T09:33:23Z",
+      "likes": 74
     },
     {
-      "id": "p_volunteering_news_1015575758",
-      "title": "«Газпромнефть-СМ» помогла обустроить площадку для собак в омском приюте - 12 Канал",
-      "summary": "Помощь людям, приютам и природе. Источник: 12 Канал.",
+      "id": "p_volunteering_news_301845730",
+      "title": "Как самим стать Дедом Морозом: тюменцы могут поучаствовать в благотворительности в канун Нового год…",
+      "summary": "Помощь людям, приютам и природе. Источник: Вслух.ru.",
       "emoji": "🤝",
-      "sourceName": "12 Канал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5QMmFNRnF5MkVqQmV3bzBhcnBnWG9XUDlBTXFPa1hGa0lpZGhvaFJ3U1kyeUl0czhNNUZZampHOEVKSlFiMC00?oc=5",
+      "sourceName": "Вслух.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQamJMTVhjbklYaWRUX3hWNTlrZHVVbVYxUDEzam1aXzhhVzVCbjJKQ0lNZGdJVHpQSmM2VFBadTlYUlVRS3pTZHRBekl6TXFrd2YxMTZMRDRsT242U2lUN1Y0RjhlMXM3NGVVdnUwNjJEc3ozMHZ2MmwwbUxLMWhnWTZYb1RhQ3Y3MzRORTl4ZUVqUm5qYlNPdk91RmFZV09BZTJydWFybmJoZkd1ZVdEcW1jMjNiMENMV1p2elBTS2xRUjFlLXVFN2ZuY0J2Z19MdzkzekNfZkl5ZjhPckE?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-08T07:14:46Z",
-      "likes": 26
+      "publishedAt": "2026-12-09T08:41:17Z",
+      "likes": 31
     },
     {
-      "id": "p_volunteering_news_392291822",
-      "title": "Диалог неравнодушных людей: о чём корпоративные волонтёры говорили с генеральным директором Металло…",
-      "summary": "Помощь людям, приютам и природе. Источник: Оскол Сити.",
+      "id": "p_volunteering_news_301906774",
+      "title": "Форум руководителей студенческих волонтерских центров пройдет в Москве - Агентство социальной инфор…",
+      "summary": "Помощь людям, приютам и природе. Источник: Агентство социальной информации.",
       "emoji": "🤝",
-      "sourceName": "Оскол Сити",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM1JKSDFfREdjanJKbXhBazNJbVJTd1dPc1NWQkQ5YTBOQzJDMEtuNDlKeDd3QTg1ejRSZ0pKWi0xU2R0SmVpN1JRekU3aTBXdHI5ZHpvdnZ3T0hhVlVTdVZ1X3dTT3R4Tkt0V0g1TFhJN1pkLXhTZjRubDIydXlpLW5HYnUwX05HUnBCWVdFVmdmZmY5R0ZsdHVWLUxKM2syT2dvc2pPMVdqNlkzQlVlRlVzSEVmcGRXRGpVdV80TV9UMWdKbzhETXgxYUJ4UW9BdjIwYnp3?oc=5",
+      "sourceName": "Агентство социальной информации",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNjYyeEdraXMwbDcwWmxaVVdPWTZqd0FDTWRXZ0t3NW1mQm5lcjZGakJXOW1RU1hCY19vZzVpMlJDZEZESlFYTlJyc2FqOGdyQ252Uk5yNUpFN0FRMmgxSzZleDE2Q2FMZkhVTk1jc015dGNsOExGUlR6Y0RaS0QzTVhMekZZZ2JjcHhvN2duTWY2eWNlcnE4REgyMi1yOXozMFhKcXhsSURrZUdp?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-08T07:12:03Z",
-      "likes": 89
+      "publishedAt": "2026-12-09T08:16:58Z",
+      "likes": 62
     },
     {
-      "id": "p_volunteering_news_3397772743",
-      "title": "«Волонтерству все возрасты покорны»: москвичи разных поколений стали героями фотовыставки на Никитс…",
-      "summary": "Помощь людям, приютам и природе. Источник: The World Inform.",
+      "id": "p_volunteering_news_1897161746",
+      "title": "Эксперты Татарстана оценили учреждение премии «Добрый Татарстан» - elabuga-rt.ru",
+      "summary": "Помощь людям, приютам и природе. Источник: elabuga-rt.ru.",
       "emoji": "🤝",
-      "sourceName": "The World Inform",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOWYwTFRUS3AwS1k2YUE2Y05TQ1NtRUZMRzJOX2k4Rnczd25PUWxXekRnUU1oeW5rcS16emVnaXU1NTNnNTh3YWxyTXAtSzZSdTBkQnIzb09PYThFSjRoaWFZSklqUFJYT3hMLUpnNkRGalV0MHA1SVlPRHJLYXJNUkJYN0VFM0RQTEprcjh2M01pT1ZrdEdoaDJONDRPVS0yUWIzYnRkWjBncVFzRnBRSkI3RFZZX0J3NjFNNlhmWXZJcURyVzRpYm9OeF9MUk56YVVV?oc=5",
+      "sourceName": "elabuga-rt.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeTVBMGgxc1VHYWI2OVNPV3o5YVhqVVlQd0V1YkxCN0VldWNxMVJpbkdTd2RUbGN1UmpnbEhkTTFWLUN0WHdxYmVrZkRTTTJZM2NadmU4ZVJMQUYyV3E0LS1malp6MUE1SF9aelRZZjNNTld2ei1tRHA5cUZfVE13S21xRGgzVXViQ3FBTU5hX1p3Um1HRWJuZEJNVlI2S2hsOTNWbkY4UGhlTTFP?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-08T07:05:54Z",
-      "likes": 34
+      "publishedAt": "2026-12-09T07:15:16Z",
+      "likes": 18
     }
   ]
 }

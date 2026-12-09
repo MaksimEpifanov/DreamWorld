@@ -1,63 +1,63 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-09T04:45:42.642638Z",
+  "updatedAt": "2026-12-09T11:17:25.147835Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_food_news_1126038360",
-      "title": "Оливье из года в год? Хватит! Вот самые необычные салаты на Новый год 2027 - prospect.com.ru",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: prospect.com.ru.",
+      "id": "p_food_news_2812069775",
+      "title": "Индекс пельменей: насколько подорожало любимое блюдо для тюменцев? - Вслух.ru",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Вслух.ru.",
       "emoji": "🍜",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdVhWNjlyZ0FYNXN6VDBoMG1oLXFLQnZNOTB0cDBncEFGY1FxR1NsQkVnR0lKQTd0eXRIZTVycEZvX2pnSk41TlZfbmJUbU12MmY2UTBUcGRaOUdGYXFtYmlWLXRuc3IwZm5ZelhXTXYwd3RxWjFiMjdZamltNVBMcDRjQ1BNMngtOFdwalFwWk9CSnNSM0dpa1Vsa0JzTndEWXN2OVRFLUtjTF9Bc05ZUVpqbkM?oc=5",
+      "sourceName": "Вслух.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNejcyMV8zMnhRalIwRXRyQmRjTVR0ZkthTi0tamxwMHlqZy1uZkdmT1VuSkNWQXVsQVQyVUZJSnlHcF9KS3FMMGdMeUY4eEZ6bXFfTEl2TXQ4TkJUR2F1QjBDQzhYYm9oUm1ENlZoaC0wYkhJQkV3cmJVZVNkMjA3V3VGY1hDZXBrYlRCMElvVkJwSWhOOEcxekQzRzhhM3RrX3prTnJ4eEdIejBBT2RRNFhyOA?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-09T01:02:53Z",
+      "publishedAt": "2026-12-09T10:02:47Z",
+      "likes": 62
+    },
+    {
+      "id": "p_food_news_3387101548",
+      "title": "Что волгоградцы ставят на новогодний стол — 5 необычных семейных блюд - Блокнот Волгоград",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Блокнот Волгоград.",
+      "emoji": "🍜",
+      "sourceName": "Блокнот Волгоград",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaWZiSkVMbm1aRmxMeUhZWEdiSXRMT19wWF9NckRINTlpdHBlcm1FTENVbUxGS3dlTEZHTURzUmt3M0lCenRqSWhFMi1WekRVLUJnX0lIX2pOTkhSRHJwREVyb3QzUVgwXzhzTkFSek50anZxczh5ZWdkQ09XVUwyaXF4WG5fNlhZTGsxM3hpTG1PTExjNWdv?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-09T09:41:18Z",
+      "likes": 61
+    },
+    {
+      "id": "p_food_news_1220846957",
+      "title": "Gigi Rigolatto Dubai представляет Il Giardino di Gigi — новое гастрономическое предложение для обед…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Aviamost.",
+      "emoji": "🍜",
+      "sourceName": "Aviamost",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQblF3Q0hYX0xpcnJLOTVGdXZ4S0JjLUNXclJlT1p3WGp2eXFEU0RsXzRuM1NkM25zT1lqam5ra2ZjQUstUUs3SDBpQ1plNEtfeTVJMy1uWmRZNVV5TGVJM3VtQ2FHbEtzM1hDb2xydnpxQjhYekV6ZFVQYmIweWRNZzZBTy1DV2I5aC1CQUtxNng4bEJmV1B0YXVSZFpOM0RtT0dlcWI4RWM?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-09T09:26:04Z",
       "likes": 32
     },
     {
-      "id": "p_food_news_1950026227",
-      "title": "Салат «Хризантема» на новогодний стол с домашним майонезом — рецепт от кулинарного блогера - СБ. Бе…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: СБ. Беларусь сегодня.",
+      "id": "p_food_news_366510711",
+      "title": "В Курске прошёл первый Кубок губернатора по реновации курской кухни - Курские Известия",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Курские Известия.",
       "emoji": "🍜",
-      "sourceName": "СБ. Беларусь сегодня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNTBOdnVvUUlSdmgxVDdESTVEaWdMTHFvd1lOVTdhUTJCSmdINzlkS1FrWTZ6S3hjc3Z4Y0FPY1QzWnIyd0kxVVBEUEpJMUN1U21wZTliTkl5emZSMUd6MTh4Z0FOOVVfenB3R0xlZjByRDR3TFdhT29tbnJhNU9LVTRqMXdJaWhUOXJjNl9NLWxMbHgtRTM0dHNnUG9BNlVoV1VCU2VDdVRQeXE0TVNQQjVqLU91NVIzU1pORm5fNNIBvwFBVV95cUxNNTBOdnVvUUlSdmgxVDdESTVEaWdMTHFvd1lOVTdhUTJCSmdINzlkS1FrWTZ6S3hjc3Z4Y0FPY1QzWnIyd0kxVVBEUEpJMUN1U21wZTliTkl5emZSMUd6MTh4Z0FOOVVfenB3R0xlZjByRDR3TFdhT29tbnJhNU9LVTRqMXdJaWhUOXJjNl9NLWxMbHgtRTM0dHNnUG9BNlVoV1VCU2VDdVRQeXE0TVNQQjVqLU91NVIzU1pORm5fNA?oc=5",
+      "sourceName": "Курские Известия",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyRENmeTIwaUo4dE1Uck9PeThGX2psTzA2anoyUFlaSml1Y2dlcnE0ZkxkbkllWHZqR2Z2V3lsblBwZGhILS1ZbllHWEw5LVBV?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-08T18:38:40Z",
-      "likes": 24
+      "publishedAt": "2026-12-09T09:10:00Z",
+      "likes": 28
     },
     {
-      "id": "p_food_news_103100873",
-      "title": "Активистов соседского центра научили делать заготовки из капусты в кулинарном клубе «Нескучная кухн…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Время Н.",
+      "id": "p_food_news_1966022959",
+      "title": "Гастрономический туризм: откройте новые вкусы с книгой - mstlife.by",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: mstlife.by.",
       "emoji": "🍜",
-      "sourceName": "Время Н",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBHTm4tVjJoZnJyNmJmc1Z5aFR1ZmplMFZ2bTN3ZHNVLVlTTjFTaTBlV0s2UTNINF9qNDdXa0RCVUZYODFDTE9DMXV3?oc=5",
+      "sourceName": "mstlife.by",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUEFla0NLNms1WkVrU2ZXMXZpRUtHQ2lwVHJfTGhkT3JiNlN0QXhHNUJzV0lGMl9uNmc2V0psRkNrVGJLX0xJdVZ5RVYzTkZfdGZKUzlUNjJvUnZybmFlX0prSUxoaXBMeDlBLWw3WkxCN0l0ZktMWEFXME5OR2E3SFc1MjI?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-08T18:05:00Z",
-      "likes": 50
-    },
-    {
-      "id": "p_food_news_316903693",
-      "title": "И мясо не нужно. 10 постных блюд на Сочельник, которые рекомендует Евгений Клопотенко - NV",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: NV.",
-      "emoji": "🍜",
-      "sourceName": "NV",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTHNjdjA4Um5SSS03RkFyWUFTSjdHZ1czWlBFVG1FLWQ4VmJ4RDBKckFPLXhfYkJxdEYyZGNXY21icVpfRWVGdktQOHhmSFduX3oxaUVjUUoyM2NmUldSWmpuMHpqQjFyTEM1NGQ1ZkZUVmh1RTFDaXVhRmhDUktVYVgtelRLRVdCaU9WS1RpR1c5WXZtdUN6MFdCaFY0WVlzVHJ2UzFoMVVuNlhoLWhFbzlIaHDSAa4BQVVfeXFMTmVOaEhIMkNQM2pyMnFYM3hHQkpxakc0cU91eXlpV2hHUFFZMDBNajFrZy03a1dsRlY4SXJMa1ZtQkF4dV9fME85SUUzV0tGejViXy11aERZUHhZTEVYRm5fNXhTU1ZFYkU2b0J2WDFXX1RsTEpfaU5uTXFLekx6MnctRjlNY1JpQ0djRG9lYTNteTdjMElGNWJpS3NNeW8yOGhHaGtIempjaGxoX0Nn?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-08T17:04:00Z",
-      "likes": 37
-    },
-    {
-      "id": "p_food_news_4263986749",
-      "title": "Александр Хинштейн: Из архивов — на профессиональную кухню. Продолжаем возрождать наши традиционные…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: ВКонтакте.",
-      "emoji": "🍜",
-      "sourceName": "ВКонтакте",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE40MFhnc2wyQnVHNnZlRjZGMHBUM2tQNTRCQzg3ano4OHhBVzZrV2RxNVhEMlFRUk9rQlJvbUxhSDhwWkJEWkhBa2x3?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-08T16:48:14Z",
-      "likes": 38
+      "publishedAt": "2026-12-09T09:00:58Z",
+      "likes": 51
     }
   ]
 }

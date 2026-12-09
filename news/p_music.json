@@ -1,9 +1,31 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-09T04:45:42.642638Z",
+  "updatedAt": "2026-12-09T11:17:25.147835Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_music_news_2863654971",
+      "title": "Ансамбль донских казаков впервые выпустил альбом на цифровых площадках - rostovgazeta.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: rostovgazeta.ru.",
+      "emoji": "🎵",
+      "sourceName": "rostovgazeta.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ2g1bWZ4dEtkTDd5Z29PX1hhc0djYnQtRmZtUXlnMkJseGdoc2dEWEptN0FQWEZzWnYyeGFublVmOVRaMGhlQ1ptMDJoTGdqYnRuTDBUOWxIV3JtdkN3N2hyWWtteFQzbTlpaVQ3YjhFUnZjdHRlMXJudXhlRERUWElfTFZTMDAxZmkwRUZFR0plUjhvdnU3R1NhcTgzbUZjVHY4S0M4UDhmNzJCSktFcjV1MHMtTndQUEFV?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-09T09:58:04Z",
+      "likes": 31
+    },
+    {
+      "id": "p_music_news_884257666",
+      "title": "78% музыкальных релизов оказались работой нейросетей: итоги года от «Кион Музыки» - iXBT.com",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: iXBT.com.",
+      "emoji": "🎵",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRndlU1VnNjFkaVBkdXl4WC1HdUx6T1FlTFphb1hFR1V0Tnh0OGlObE9nS3pKRk9RTE1oS1kzSUZFWWJXQWZwZkE3WFBKZ2hraUN6NjIyMm90Zy1CbDNDSURaVUNVQUt2aFpfWnMzQ243MGE2ZzFSOFZfaTY5ZEFaRWJ3N1U2V2p4Y015YmdTa2xHUkZKNFNnb2d4N0JCOEUxdUd4TkJxNkNtZ0pOaWp1OXQtc1VNZEdD0gG-AUFVX3lxTE5uYlRmYXpYdVpaUXlzLU1EUVFKTDBYZ1pJc1JLeFFvT3JISEZvY2hQd1V5YXpDMTNiM3dRSTR0OHpQWklJYlNVSnBTQWpEWHZ6NTlqZXh0NVp3TUNjeV8zdm5hVklldDZ4bHMzdXZKd3dUZ3Fyb0F1NU14VFdwMF9IajBQS1NIOTRyNHNzRnpURUk2bjhURWxRZ2loRlg1dlFtUnNVUEI4Ym5HaFA1ZEdPS2tzMU52elNCaE51cXc?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-09T06:00:00Z",
+      "likes": 78
+    },
     {
       "id": "p_music_news_3854782870",
       "title": "Альбом «Wildwood» выходит в цифровом формате, также объявлен релиз на диске (новый закулисный ролик…",
@@ -36,28 +58,6 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-08T14:29:07Z",
       "likes": 29
-    },
-    {
-      "id": "p_music_news_592245596",
-      "title": "Гитарист Radiohead Джонни Гринвуд и израильский певец Дуду Тасса выпустили альбом Jalsa - NEWSmuz.c…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: NEWSmuz.com.",
-      "emoji": "🎵",
-      "sourceName": "NEWSmuz.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ3EweG5VajRfUjl3Z1hMQ003R0JSeDNCSlh3WEFSQTZGdkE2VDctYmxTQUpsYkdMZHhGZlZoSmFYZGhOdFJpdnBNamstTXRZM2hjMFdaVkhuQzNJTkctUU5pWExfRDZTWVVna21nUVNydTlWTTFuRVFlU2hpelJXbk5sc0s4Vkk1dGpaOFFkQ3BORDZwei13QzFZUk5zY296QWtLZFpaZ2JiZWt2MUdJc0c1TG52dw?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-08T13:52:39Z",
-      "likes": 16
-    },
-    {
-      "id": "p_music_news_2794423355",
-      "title": "Карди Би работает над третьим альбомом и готовится к туру в 2027 году - Soyuz.Ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Soyuz.Ru.",
-      "emoji": "🎵",
-      "sourceName": "Soyuz.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZGU4UzNCY3NsVjFxMEFBYkkxaXJ3N3dEM1pLOFowc2NTV1JfMWFqZHNyZDhHRXFkT0Y0QkJsbF93ck9zTnlZR1M1dTd0cDAwN19UOWQtbWRvUUI4b0ZuSHBmU2ZPcDUxOUxwNTRoQTQxZ09Lb2RfeFJrQjhMSWZnREx1VHQzY0EtQUNhX0lOVXlRaHhmNnV0UGVn?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-08T11:28:37Z",
-      "likes": 79
     }
   ]
 }

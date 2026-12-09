@@ -1,63 +1,63 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-09T04:45:42.642638Z",
+  "updatedAt": "2026-12-09T11:17:25.147835Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_1949285693",
-      "title": "Данилкин и Шаргунов стали лауреатами «Большой книги» - Общественная служба новостей",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Общественная служба новостей.",
+      "id": "p_reading_news_1633238377",
+      "title": "Ученые из Университета социальных и гуманитарных наук выпустили переведенную книгу под названием «С…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
       "emoji": "📖",
-      "sourceName": "Общественная служба новостей",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOXBPNWVEWGNORXlmbUNSelNnMnpxQjlRODN2aGZYb1N4QlF4Rm40b0ZTT1JDcjlILUdPOHNQS3hHUmxpeXVMSXluRHpOUjBuRV9iZFlHemtBRF9MMGtGczYyVGt5M2FORnRoVHpnVGYzbl96ZkVuTkRBMlYtbTR4amlTUV9IdHBhMHdBdw?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYVNUdFJPYV92YTFnN19XNlRtNXVsS3lPcmhBbTJMQmlIdEt2VmNhN0N1cjUyLXhndTFJYzNyZEN0OVlmMHJITmpfc3l1V3ZHWktVdklqeDl5eG5hbF95RWI1NjBLelhXMGt5b1gzQmQ4SmpIY1hUZXNuZDVmV0w4S3NBSy1HbWM2Nzh4QTN1QktaWnh5Wk1PR1laa3RVQ1U1TjBnSWV2QnpWNk0yRUl1TzVn?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-08T20:00:24Z",
-      "likes": 60
+      "publishedAt": "2026-12-09T11:12:20Z",
+      "likes": 34
     },
     {
-      "id": "p_reading_news_4233193213",
-      "title": "Библиотека им. Н. А. Некрасова открыла новое пространство на Рижской - «Русская Теленеделя»",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: «Русская Теленеделя».",
+      "id": "p_reading_news_4112034818",
+      "title": "Новая детская книга на казахском языке вышла при грантовой поддержке - Вечерняя Астана",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Вечерняя Астана.",
       "emoji": "📖",
-      "sourceName": "«Русская Теленеделя»",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeVdCckc3MVlnU1lXVUxYYlJ4Z1d4c0toN0ltWE0zWWZzNC1TZ29jY0txeXlCX1Z1RXAwSmNISkNsOTI0OFFnRFIwMW1zMVc3ZDVHa1JickVRRkJPN2FYQmlzYjQ2aGtkVEtiSmdoVzdJMXAtLUJXWXlaWnl6UDBJS3JpTjBvX3JlTGllRU1DZDVIb3R1aXE1bWlDbDJseml6RFV30gGoAUFVX3lxTE9yU2lNaHRCWHQxTktiZzlWWnZDNnJmQU5GVmE0eC15RnhBcGN1OVFGNHBiMFB0cTN1dW52ZzNqSi0xMnhsdEJBTHVoWEd4bUhNZVAwU3M3V2c3UzdTNDVSQ2NCeGQ0bWxia2tzOWQwYkp1QnFLSTdoUHpqWE5lU29wbU1OeUZ5WDhNaEVNOFRLNXdfZHNBQkhscUg0VDhhMjRmRmdrVG9yMQ?oc=5",
+      "sourceName": "Вечерняя Астана",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeTUyX1Rjc3Y4WUJ2RVJ4U3c2MGdOTHBfNnhHVzVCNnpRTmxETzM0V09KMlZuZWd2SFVjRkdRRVpwMnVSdl9XVk9KaUR0QUJJbmVZRzRNRUl1OUd4S2l3ckt0dEZrZW04TFhXTDRHWVBGTHpWcVI1ZG52ZjBWR3NLOWhsYURaYUtEaGdhaDlicUc3ekZWMVZkeFpUOUR4NC0yc1FLNQ?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-08T19:18:10Z",
-      "likes": 91
+      "publishedAt": "2026-12-09T10:30:00Z",
+      "likes": 18
     },
     {
-      "id": "p_reading_news_3022162709",
-      "title": "Димаш вдохновил бразильскую художницу на создание книги - Казахстанская правда",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Казахстанская правда.",
+      "id": "p_reading_news_3569924410",
+      "title": "В Карабудахкентском районе появилась 21-я модельная библиотека Дагестана - Этномедиахолдинг \"Дагест…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Этномедиахолдинг \"Дагестан\".",
       "emoji": "📖",
-      "sourceName": "Казахстанская правда",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSUdDRm8wUk4wUlFKUmxOSG5FOGQ0ZWg1R00xdWdzUThvazhVNE9xN0FwM0VYZ1g0SmJzR0c2a05KZjk1T3BpR1dTeTYzR0wxRjJpdjk1MmpYZ3lVMldCTnFLd2FoYmlrYV9qcG5Kb29EVE9JTTVaeFZhQk1naXFhc21abHVKS2hFVVE?oc=5",
+      "sourceName": "Этномедиахолдинг \"Дагестан\"",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPclRmT2NfXzVpV0pRdGlvWkNSQ0tQQnJpZHlLRl9DdDJ3TWtRUzR0N3hLeEdUN19BMkNKNXZRdnhkdlktdTZtd1NPTksyTlhRUExvNVU0T0w2WVJPaGNNSUNBUmRkd2haNzdqUUNwRXZ6Q2ppcmk1T2plREdPTVZWaktVdnlJbnNmbm1vOU93cGRfSmFrQTFBc2JkcUw3S0U?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-08T18:44:08Z",
-      "likes": 41
+      "publishedAt": "2026-12-09T10:22:00Z",
+      "likes": 70
     },
     {
-      "id": "p_reading_news_349814053",
-      "title": "Названы лауреаты литературной премии «Большая книга» - NEWS.ru",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: NEWS.ru.",
+      "id": "p_reading_news_852937601",
+      "title": "Фонды публичных библиотек Даугавпилса пополнились новыми книгами - Gorod.lv: Новости Даугавпилса",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Gorod.lv: Новости Даугавпилса.",
       "emoji": "📖",
-      "sourceName": "NEWS.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIOUVwUkJkdVdVZ2xMMzlBX1JlVzNqMjE2Slh6NlpxMXJPQkRzb2REYzdQNXNWWHdwZ1NFbjM4Vm9qYkFBcnhaQ09QMkFCc08zaVJYSHpDdFdmbFJLUHZhR1BpakFIYm9HZTM2YkZiQWtKNG96TnVGRlV6RF82QdIBgwFBVV95cUxQLXR3b2NYMV81V2hCUVVsUkpYOXJuV3g4X0hZdGowQWUxNVZfS1pwNFgyTDc5OEVxdndrb3hXelcyZHhhRTlJcmFPc005T2NqYUZlTmVXOGs5Q0g1QWR3RmJnUXNZcUhlLXlLX1NNRWpfV2k5NGgxTmIxT1Z5OWdqR3REZw?oc=5",
+      "sourceName": "Gorod.lv: Новости Даугавпилса",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHpxNG02d3VmVHIzaUR0czFmc3dUV1hhZzItQWFpUWlibVpqV3NKUFdmYk02TzM2cHBrTFVsdXZXOXB1QnM2bU40TV9ncHlJdUhaTUJSQXlHcjJHUjNPVUg3SmxNNTMtdGQ2eVFOeHl0UVByU3pJZ2xZT1loVm9fb0trQXM0NUN5Y1AxdzhGLUFyUEowRVh0ajA5UWU?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-08T18:44:00Z",
-      "likes": 13
+      "publishedAt": "2026-12-09T10:00:00Z",
+      "likes": 58
     },
     {
-      "id": "p_reading_news_1069025362",
-      "title": "Книга профессора Назифе Гюнгюр «Введение в коммуникацию» вышла на азербайджанском и русском языках…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Üsküdar Üniversitesi.",
+      "id": "p_reading_news_252001237",
+      "title": "Библиотека Октябрьска развивает разнообразные форматы работы - Самара 450",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Самара 450.",
       "emoji": "📖",
-      "sourceName": "Üsküdar Üniversitesi",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTHZOdU9pT3Nidnl2RTJ5N1hMUGZoSGlYSkRKSEtlWC1ZYmlfMTBQT3BUTHNRWE15UVg3dFhPdFQwOTdYcFpBODJGMzhNdGhGelh6VXVMNkdEWnpURDZxRDNmeWpmS2wwOFlmcFdabzVBY1N5RDZ1M0dkaDlmQ0FfblV6STlhTFJGblE0amJQQ1l0andpMVdnN2RFckRaRk1yekZWVzI0d3d2dlpnSUN5TlpVY0xWT0xFdEozM0VxUUFIb0JYRk95aEtBbE02UERaMVRhSklBYlM?oc=5",
+      "sourceName": "Самара 450",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdlV6clFLR0J3M1dtaFNDSFVvaXZnbm5hVTEwMVpzTHlVTmtac0hEVEpCbUpCcGNpQXI3aTNIQ1dCZTlxMHZCTHhabFJkZVRYUHlucTM0ay1LNTllSkJYcFZRT3dNTGNrZDRhbTB3d25yUnpEZWZQaS1OdmN2cENHTzhDQ21EUGRPRWdacE90NG9mNlJhV0F1S01zT1RRNy1KM1E?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-08T18:28:53Z",
-      "likes": 92
+      "publishedAt": "2026-12-09T09:50:11Z",
+      "likes": 28
     }
   ]
 }

@@ -1,9 +1,31 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-09T04:45:42.642638Z",
+  "updatedAt": "2026-12-09T11:17:25.147835Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_2561998782",
+      "title": "В коммуне Тьен Хунг царит оживленная атмосфера во время сезона посадки цветов в честь праздника Тет…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Vietnam.vn.",
+      "emoji": "🌱",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80MWw0ZFpwNEZadUltR3dyZ2hLUzdySk1SSDVmazlONFdySllLWmhFT0lpaEVxWU1seFhXT2RUNl8xNnAxOFFwSWQxNDFnblZwa3ZXU2xtcktGdTdnQkVWSzNPVG1GR1ZjSmRHd2lWVWpLTl94?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-09T05:09:32Z",
+      "likes": 92
+    },
+    {
+      "id": "p_gardening_news_1695846280",
+      "title": "Рассада в декабре: что сажают домодедовцы для раннего урожая и пышных клумб - REGIONS.ru",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: REGIONS.ru.",
+      "emoji": "🌱",
+      "sourceName": "REGIONS.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ1N1Q2dXcHRFbkFoTVBPV3YzMmJMT3VrLWRwT28xaWpCckNSNVhXbVN3azU2X3RvV1F3MUlOU2lHQU9RNXg0a3lnYkVwVEJQQVpJTk9hSGRyX2xneDhOV2NTQUt2M0JKeWtjQ2ZQS0hueWNsbUhuQzdOSEdaWnBVWFdrM0NvWmstdnpWUF95TEcyc2c5aHFnam1SaVZVOFdaSXVXZFRIWU9QM3ZhQ21qNzYwejFHWmhObjFpZlVlWUU?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-09T04:06:00Z",
+      "likes": 32
+    },
     {
       "id": "p_gardening_news_1225506932",
       "title": "Баклажаны собираем ведрами, а кабачки храним до весны: какие сорта овощей стоит посадить в 2027 год…",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-08T17:42:43Z",
       "likes": 20
-    },
-    {
-      "id": "p_gardening_news_90343757",
-      "title": "Урожай на подоконнике: можно ли вырастить свой лимон и мандарин - Сибкрай",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Сибкрай.",
-      "emoji": "🌱",
-      "sourceName": "Сибкрай",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sUWJIS183eHhoYVkyT2pIcldDd2djNEFBbzU0bUtNc2ZvSDZOVWJ1bjV4MGdCQkVjSjg1N3l3THJsbkF5b1ZEVHY4M042XzZvbjl4d9IBVEFVX3lxTE1sUWJIS183eHhoYVkyT2pIcldDd2djNEFBbzU0bUtNc2ZvSDZOVWJ1bjV4MGdCQkVjSjg1N3l3THJsbkF5b1ZEVHY4M042XzZvbjl4dw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-08T10:34:52Z",
-      "likes": 86
-    },
-    {
-      "id": "p_gardening_news_2590491011",
-      "title": "В городе Донг Най женщина наняла кран для перемещения грунта с целью создания на крыше огорода для…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Vietnam.vn.",
-      "emoji": "🌱",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUVpDVXpRUUp5cEpKNUlNbjZzaDVCbl95aWtsekh4NmMxeEt3WWZGa0RoZHktNXhGa095Q3pORXlTV1AtQzk3aVB2TUhmNURBOUkzaG1FdWtJdHRhcllSU3ZtdzVMRWRPMlp2Wk03UzhBczhfelhLS0MzaUtBeUoxYmVxLUpIUmYwdEFaNjhIZzRyN2ZfaERWVnFUemFlUkRy?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-08T10:29:32Z",
-      "likes": 79
     }
   ]
 }

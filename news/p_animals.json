@@ -1,9 +1,31 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-09T04:45:42.642638Z",
+  "updatedAt": "2026-12-09T11:17:25.147835Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_1064442702",
+      "title": "В агрохолдинге собрали гуманитарную помощью для животных - Усть-Лабинск Инфо",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Усть-Лабинск Инфо.",
+      "emoji": "🐾",
+      "sourceName": "Усть-Лабинск Инфо",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM2tKTUFLbUVXaWZmdlVST2RMY3F1Q0l2TXhJWjNUQzFGUTZhZkhBN0xESzhsQUUzcHlQbUxsRkZtclZ0OFRxYWdDXzkyZW5vTkVuNTBXSHM1QTdWVnRCcjNIaXFkb1E4bW0weUJFc1c3TXE3TTREel93RURoVUNyYUdqNG1zUkFjaTZlTm02ajdyb1k?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-09T06:34:46Z",
+      "likes": 54
+    },
+    {
+      "id": "p_animals_news_2522947747",
+      "title": "Маленький жест для большой помощи: как жители Можайска спасают животных - REGIONS.ru",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: REGIONS.ru.",
+      "emoji": "🐾",
+      "sourceName": "REGIONS.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaGlCUjNaSzdMdnNPUTlBaHZQODZMc1ZicXlyWE1ydU1DVEw2UEpmOTF5LUdzWGZTbzR3dXJHemdmQTlCMUZTZ1UwZ3ZPVGREUTZUUWJGYnhlZEVBSjAtdHdYeUlCMG9CVk5aTWF5VmNWajIzNVN2UG5LMUZfTks2UXJWaHRlMzZzaktCaDdFUVo2aU5qdVpsYmtiSzVRRC1ueXhNbzdpOHZ4RFpqN25rNDhvdG9aSms?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-09T05:23:00Z",
+      "likes": 71
+    },
     {
       "id": "p_animals_news_1342658738",
       "title": "На цепи, в поле или у мусорных баков: где оказываются животные, подаренные на Рождество - DELFI",
@@ -16,48 +38,26 @@
       "likes": 8
     },
     {
-      "id": "p_animals_news_877051058",
-      "title": "Жителей Даугавпилса призывают стать волонтерами и помочь бездомным кошкам - Gorod.lv: Новости Дауга…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Gorod.lv: Новости Даугавпилса.",
+      "id": "p_animals_news_567248110",
+      "title": "Приюты для животных: почему одни выживают, а другие стабильны? / Статья - LSM",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: LSM.",
       "emoji": "🐾",
-      "sourceName": "Gorod.lv: Новости Даугавпилса",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUWU5aFB2SnRKVTZQTmRPZzVISlUtajAtYWRyRUswX3ZEU0hLS1hQR3RNTTZleG5pR296azRnMUZfUXZtcUJCNzZRQU05emlYUGdxNkNWeU9YYlJMM1ZEYVlmUFFKaTRxTW56M1puR2s1RGNVV1J0eXA2U194S1MyOC04WkFSTDRsby15Z2RuZ0VhNVNxM1M1OFk5STBicWJKYmFkb1RveXhYZw?oc=5",
+      "sourceName": "LSM",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZnF4YlRyN0VuRXlvTWVXcjUwWUxUUDZzSVRIVTNNOS1qNWQ3Y3BXcFBSWWYxeEdGQXhhV2ZBNkNVNXc1ZVk0aFZWSGF4d0p4dGQ4MzBpNXdWZGtfVkZJMWl5SkFTRkRzR1NlQmNYR08yMmR4ckFjbjFib2lXbkRDUWZXaGg5S3RVbzZrNWRwNENNS1hGOUhCTmc5anVmcDU4VTM5WGFhSElfQ2JrNWlqbXpMNURSY1ZJMGdzWEpRbHpmejFr?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-09T03:00:00Z",
-      "likes": 52
-    },
-    {
-      "id": "p_animals_news_797818375",
-      "title": "Ветеринары ищут животных с помощью дронов в Хабаровском крае (ФОТО) - Новости Хабаровска",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Новости Хабаровска.",
-      "emoji": "🐾",
-      "sourceName": "Новости Хабаровска",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FcUFpX3BYWmVBMkd0bWdaa0pyaFE5WU9sa056b01LUE9DQnhvaWpCOW1seXBDNnFZbDNzT2lVd1V0V1FBRzVDVUlVa0RfMnNZUmR3SnI5OFV3U1Ni?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-08T23:14:00Z",
-      "likes": 22
-    },
-    {
-      "id": "p_animals_news_2330485580",
-      "title": "Благодарны ли уличные кошки, когда их забирают домой: 5 признаков - PrimaMedia.ru",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: PrimaMedia.ru.",
-      "emoji": "🐾",
-      "sourceName": "PrimaMedia.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xbmNaSi1IZlA0MlNReFlMNGtTWWgwYXFra2NuTFRpSDJ6dFlNTVZTZXlaaXhpeEF0cDNqaGJKRjlNcTlHbGpYSXpmOA?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-08T22:15:00Z",
-      "likes": 17
-    },
-    {
-      "id": "p_animals_news_3964354585",
-      "title": "В Польше зубры увязли в болоте, на помощь им пришли спасатели - Виртуальный Брест",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Виртуальный Брест.",
-      "emoji": "🐾",
-      "sourceName": "Виртуальный Брест",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82X0tKeHU3V1RzVEVwZ2RBRTBkMUEwaG94U1B2b3Rkajl0czhUTTlZRGdnMzN2eXQzNXpfNUI4TDRDbHRwQVJqeU5CU0Mxc1o1RW9XbUpqZkhWZ0RxS1JDX3BWOHZSUEtXUHNr?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-08T20:48:52Z",
+      "publishedAt": "2026-12-08T20:23:33Z",
       "likes": 33
+    },
+    {
+      "id": "p_animals_news_1056943787",
+      "title": "Вот так будет выглядеть будущий Центр заботы о животных, который построят в Зеленограде - Москвич M…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Москвич Mag.",
+      "emoji": "🐾",
+      "sourceName": "Москвич Mag",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUzJidWJQWWRhRnNuNWE3TFBiZ1h4RVN2cGxCWFI0VE1uRnRuY19ZSDA5c0tCNEhJWTdHcWU2YW03X3pCN25vci1sX2VzMnVHWmF4U0RuWXhSbkRKbG5EQmMxM0tQX0lPdGY1X19OSzFQSkJkVEctNU1Wc0dHNl9jaWRtWXRrd2VOQ1pEcEh6ZXkzWE5nV1hDckdWaHlfaE1abWg0aUlNMnVYNC1Tc1UtR3c0SGRiQmVnT3lfYlN3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-08T17:19:34Z",
+      "likes": 52
     }
   ]
 }

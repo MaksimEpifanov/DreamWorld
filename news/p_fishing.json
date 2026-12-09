@@ -1,9 +1,20 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-09T04:45:42.642638Z",
+  "updatedAt": "2026-12-09T11:17:25.147835Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_fishing_news_1143143741",
+      "title": "Не более пяти крючков и ночной запрет на снасти: правила зимнего лова напомнили рыбакам - Magilev.by",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Magilev.by.",
+      "emoji": "🎣",
+      "sourceName": "Magilev.by",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSmI2Y0lxeHNzXzkyZWFmNW1IT0FUbnJMdXdGM0lLc1RhVzQwSk96YmxwNERsNkY5Zmt4QmR3V0QyYk1pZmNBTjlROTZKTnloOHZmVEZSRE9UdGVPZHZuZnVWWTQ5UERnQ3U0Z01vLXI5a3RkMDB6U0QwaV9PZFBxaEFDVURKRlFlNExiN1pxZHJlUzJCM1BEVUdFaHE3ZXVsZ1E1aXlmMHFjaHVmZlRPY2ZqTG9Gc2luU2xuZl9LRnVVNGM?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-09T05:00:00Z",
+      "likes": 56
+    },
     {
       "id": "p_fishing_news_1584048318",
       "title": "Новые правила рыболовства в Хабаровском крае: запрет сетей на Амуре и нормы для любителей - https:/…",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-08T19:57:20Z",
       "likes": 8
-    },
-    {
-      "id": "p_fishing_news_1169897925",
-      "title": "Под Гродно открылся «Клёвый пруд»: здесь можно поймать форель, приготовить и забрать домой - Hrodna…",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Hrodna.life - новости Гродно | Ваш источник городских историй.",
-      "emoji": "🎣",
-      "sourceName": "Hrodna.life - новости Гродно | Ваш источник городских истор…",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6ZTdZTFBzMjdoeE15bDN0eU52WjMxQVNzM3FYZ3N0M1FkWllCQ3Z6T0xWUWd2LU5QeTlUZHNvUHVWOVEyNUJxMXlrTGVuaWRoaWl4cHJwTEdZN3lYTEotRA?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-08T15:07:43Z",
-      "likes": 30
     }
   ]
 }

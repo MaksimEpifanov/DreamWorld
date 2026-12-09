@@ -1,9 +1,31 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-09T04:45:42.642638Z",
+  "updatedAt": "2026-12-09T11:17:25.147835Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_psychology_news_3267667772",
+      "title": "Психологи связали удовольствие от музыки с реакцией на чужую доброту - Naked Science",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Naked Science.",
+      "emoji": "🧠",
+      "sourceName": "Naked Science",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xY0kxUTRGcnFXc1RmM0JtSGt3X2x1WEhRR21LYlE5VFZ4MWZmbnVIU2JEQkFXaTlpbUNBbTNWY2xJQ0JUSEo1U1ZlYnVTXzFJNUtrUm00dVlYTVVtRlFDRQ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-09T07:28:15Z",
+      "likes": 50
+    },
+    {
+      "id": "p_psychology_news_326090023",
+      "title": "Изоляция как триггер для деменции: чем вредит одиночество и почему отношения без любви еще опаснее…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Европейско-Азиатские Новости.",
+      "emoji": "🧠",
+      "sourceName": "Европейско-Азиатские Новости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQkp3WHhqTDgxMVJ4V1BLdUFVUHZtNEFBVXNoTlRmc0RlVVd2QnllMUduUm03cVBzWEJ6ekdGQTRDX29jNFVXWVV2Y3JXRFRGWlp4Zk5wVWV4TF8wZk1HUjVrcEhDZHV5bzVHLTJvZzV1a00yNFFQbnhtVzVUXzBhdXllMXRlZlRVWW1QUTlwWFc2TnpZLUFRMkctdEMwLUlnY285Wld5ak9WZ2VRNnV2ZUNjdjlyejNiMm5QMUxuMGxCY2IyRjRraHBHZUs2MmRGbE5nM0gzdHQ5ejcwU01PNGRGQnM3eVp6TjFBMQ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-09T05:52:42Z",
+      "likes": 51
+    },
     {
       "id": "p_psychology_news_42914561",
       "title": "Праздники закончились, а работать не хочется: психолог раскрыла секрет мягкого возвращения к будням…",
@@ -16,48 +38,26 @@
       "likes": 36
     },
     {
-      "id": "p_psychology_news_931627360",
-      "title": "Психолог объяснила, почему запах мандаринов напоминает о детстве - Газета",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Газета.",
+      "id": "p_psychology_news_3677212556",
+      "title": "Психологи рассказали об особенностях людей, которые часто отправляют мемы | ОТВ - Новости - obltv.ru",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: obltv.ru.",
       "emoji": "🧠",
-      "sourceName": "Газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LRENMNXp3NjhKc05oLVlIQ3pJOG1pX3dnYlZWcEQ4cTc0T0ZheE9oRTh4QVNzbkROdWRjandZYTFWRHNPNHFCeGdYcU5ld19wVFBodEpqZk9hVV81VVU1UFU4dmpWdEdBbFZyRWM5VHrSAXZBVV95cUxOQnV5a2w3ZlhMamEtVHFhYzVvaURXbndURENWNC1GaFJCNkdxek5sdUZxLUlBODBORGFLNFhsc2NYRkVRZjBMZ3RuMFJVU3J3dHVqdGhtclhVNDV1c05pSnpjSFlQaVJRRFR3dFM0ZkFmam4xMUJB?oc=5",
+      "sourceName": "obltv.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRzA4V252ckRnT1RuNFB2VTdhcHp3OVExUjFNSFNKOUZyWEhDOUVuUjFGbjY0RW9lYVFDQ3dtSU9SbThPV18ySVZaTFFWTy0yaE8xb1BvM2xZX3BuXy1IWlJlRE1vc1hDUElEdVhHa20xSWgyNkQwckdQNkxEbnhWZ0RBeGM3NG5OOV9PbzVlaGIyVkF4aWl3UVNlWC10QVBnVDNoS2pfTzU?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-09T00:00:13Z",
-      "likes": 88
+      "publishedAt": "2026-12-09T02:00:00Z",
+      "likes": 26
     },
     {
-      "id": "p_psychology_news_4026934897",
-      "title": "Как прошел ретрит PSYCHOLOGIES «Вес эмоций»: о питании, эмоциях и заботе о себе - www.marieclaire.ru",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: www.marieclaire.ru.",
+      "id": "p_psychology_news_207947562",
+      "title": "Психолог Балашов назвал сценарии, ведущие к разрыву отношений - ВФокусе Mail",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: ВФокусе Mail.",
       "emoji": "🧠",
-      "sourceName": "www.marieclaire.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbDlfNWR4bEhUdTNDbzgxMUc2TFJBRHJyNE1mUVI3aURIdmVobmhOYVFzN0hZS0xMVDdSdW9hSFU3WmFfT2hMM1J3OFVMaUdpTXlsNmJzX0hXRW1SRGoxdnl5YXEzMFY4ckRFWExjVTZxRHZEVWdTbWpEeWFtTlZfVnZuMFZGTHBiMndKVTdRUFc0UkdOTXNxRkpqcFd2YnEyUmowdkhMT2VSLWRuWjR3WDFpX1g?oc=5",
+      "sourceName": "ВФокусе Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObW5ud1pUV25oY1ZscXlKVHYtUjJ0bVpmY1htMkRQeFc3OU1lMXJiMy1qdmVDSGNlamNpYzR6YS1SLXRCY01uU05LQ0dlb2pmWXhhZEFpTkgzYmJGeWFwMjUtRkV1RUVOWFhtUjBCNWhBajk5akphNXdrWU95Q0tGQ0p6UDZ5Z1MyV2pxU3F1bklLb0FlQ2tRMjdIdUFmYVV6elpSamZWbUU?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-08T21:16:29Z",
-      "likes": 47
-    },
-    {
-      "id": "p_psychology_news_1023741209",
-      "title": "Психолог предупредила о вреде привычки проверять рабочие чаты вечером - Здоровье Mail",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Здоровье Mail.",
-      "emoji": "🧠",
-      "sourceName": "Здоровье Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdWVkWHlWaGRidlRJTEctTXEweGJuTEE4SDFIUHJVU3pmX1d2ZEhsQWNRS1dMTV9qWU5uUUUzdGFqZmFVZE1aYmFRT1RRTW5VQXJ6RFhjU3J5T0VSdGNVYkJHd0ZsZzE3NEJfSWQyejlrNDhMN2xfZG4yWnEyRnZaOHFSZ3lwbzJnUDdpbjVzTHRkQjRrREE0Nm9fNTY1M1F2b202QnBEeXVoWTBFWlBn?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-08T20:11:09Z",
-      "likes": 4
-    },
-    {
-      "id": "p_psychology_news_2326624787",
-      "title": "Психолог рассказала о неочевидных признаках стресса в повседневных привычках - Здоровье Mail",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Здоровье Mail.",
-      "emoji": "🧠",
-      "sourceName": "Здоровье Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbXRDRWRKSzl1a3NwZnVKOGVFajF0OXZ6bkduZ0FNcUxaYjJWRy1WSEVBbkhBTk1DeGg2enRSRHNGQlplcEZZelhJUUY0RTFuY1haM201eWJsRXVkaEx0RTR3ZXZERnlMak5NUEdTaTd0WDBlYWMtb1ZIRWxQMTB5empZc0RITnJKRF9MR1hqQnpfQmt4V1hacGJVR2pIT2Y5eHZzbVhEajhlWXVOVi0tcEFtbWdaUQ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-08T19:40:01Z",
-      "likes": 25
+      "publishedAt": "2026-12-08T18:09:40Z",
+      "likes": 62
     }
   ]
 }
