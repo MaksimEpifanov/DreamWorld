@@ -1,63 +1,63 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-08T15:32:11.114529Z",
+  "updatedAt": "2026-12-09T04:45:42.642638Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_animals_news_2729643144",
-      "title": "«Пожалуйста, не забудьте про нас!»: в Калининграде собирают деньги на доставку 15 тонн корма для бездомных животных - К…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Клопс - новости Калининград.",
+      "id": "p_animals_news_1342658738",
+      "title": "На цепи, в поле или у мусорных баков: где оказываются животные, подаренные на Рождество - DELFI",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: DELFI.",
       "emoji": "🐾",
-      "sourceName": "Клопс - новости Калининград",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWHNYc09lZVBEM0k5WncybHRFM1VPNlctaHlpZ0tONks4ZnZCZTFENXFpSDNKX09URFRpM1JfdF9fMDF6QzlRSUFLSXVucVo3b040eVp1aC1vREY5bHlWMll1SXROdlBwVk5RZWg3Wm5YaFo0ckpNM1djRW4yZHcxT0hWN1JuNmc1NXlDZzBEZVBTVFRHWGJwWXBsY0V0Q2pUZ2hYWEItdnFTam5HaUVzeDlnSWwwSVhCcEtCTlVmV19xQ2RxZkRRUjlFLXdjUzM1VHVpdVZWQnA5QjA3S3BZNllKS2N2WHZUc2Fkd3BkMlc?oc=5",
+      "sourceName": "DELFI",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMVFSNkZsNlB6ak9ZMjB3UWRSdlhycEJRd2ZXaEktX1RyY0I1Q1FCWXJOcFNFbUZUQmtUZFd2aEItSXRXUUlxcjMxWldSUmM3eFVOTVlsN29sWUZDTVhNc0pBckRTOW94OUZYeDQwdGI3ckZNRUstX0JrYnlvenZoak5INW1xNEROdU5vbFVsWEVMRzdtOGVzekRIUHZCNEhFc0ltbDBuZzYyOUhsby1SN1liNlo3by1qN2E5WjlzZmNvV3dibkJVeGhUdXhfb29XNDViczdn?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-08T13:20:10Z",
-      "likes": 4
+      "publishedAt": "2026-12-09T04:02:26Z",
+      "likes": 8
     },
     {
-      "id": "p_animals_news_1367571938",
-      "title": "В Министерстве ЖКХ рассказали о предстоящих новациях по отлову безнадзорных животных - СБ. Беларусь…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: СБ. Беларусь сегодня.",
+      "id": "p_animals_news_877051058",
+      "title": "Жителей Даугавпилса призывают стать волонтерами и помочь бездомным кошкам - Gorod.lv: Новости Дауга…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Gorod.lv: Новости Даугавпилса.",
       "emoji": "🐾",
-      "sourceName": "СБ. Беларусь сегодня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTzRFZmU2NU5UbmpnNHBTRVU3dURySlhoQjJlQjQtMlRFSnVUNW9feXBqMXhCYWdmTGxuQUJDbHNvMk82cmpnbjJKUkE1WlI4N0U4WVFudjA0dzJwa2lqWXFfU0x4ME1CMFVRTGRXNTlMSW5SZ05OM2JxTTJuRW9jelVpMHhoWndmeEtCUDdIeS1TbVBIR21vVTF3aDFFVXc4ZXljaGFyd1c2Q2JRY042Nm9paUtjWGNJWnRRdTRqSVZxc1FFUzZyTU5zY0pya2FB0gHQAUFVX3lxTE1PNEVmZTY1TlRuamc0cFNFVTd1RHJKWGhCMmVCNC0yVEVKdVQ1b195cGoxeEJhZ2ZMbG5BQkNsc28yTzZyamduMkpSQTVaUjg3RThZUW52MDR3MnBraWpZcV9TTHgwTUIwVVFMZFc1OUxJblJnTk4zYnFNMm5Fb2N6VWkweGhad2Z4S0JQN0h5LVNtUEhHbW9VMXdoMUVVdzhleWNoYXJ3VzZDYlFjTjY2b2lpS2NYY0ladFF1NGpJVnFzUUVTNnJNTnNjSnJrYUE?oc=5",
+      "sourceName": "Gorod.lv: Новости Даугавпилса",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUWU5aFB2SnRKVTZQTmRPZzVISlUtajAtYWRyRUswX3ZEU0hLS1hQR3RNTTZleG5pR296azRnMUZfUXZtcUJCNzZRQU05emlYUGdxNkNWeU9YYlJMM1ZEYVlmUFFKaTRxTW56M1puR2s1RGNVV1J0eXA2U194S1MyOC04WkFSTDRsby15Z2RuZ0VhNVNxM1M1OFk5STBicWJKYmFkb1RveXhYZw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-08T12:03:00Z",
-      "likes": 21
+      "publishedAt": "2026-12-09T03:00:00Z",
+      "likes": 52
     },
     {
-      "id": "p_animals_news_2566897127",
-      "title": "Ветеринар рассказал, как помочь питомцам пережить новогодние салюты - https://saomos.news/",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: https://saomos.news/.",
+      "id": "p_animals_news_797818375",
+      "title": "Ветеринары ищут животных с помощью дронов в Хабаровском крае (ФОТО) - Новости Хабаровска",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Новости Хабаровска.",
       "emoji": "🐾",
-      "sourceName": "https://saomos.news/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTkYycUI4dmVTT3Q5ZUR3MEdBM3dOdnNYQkZQNDJaVi1ncjB4c194amdhc1R6R3FvX0Y2RDhqXzF3d0FFamljMEk2SWpYTnlyUWRITEFoS285SndENDZKcTlLOHgtdnRtSUlEbHRDQ3VXRjlVUVVHWmlZWHVnNnVQZjJSRmhlZ3l2RVdubWZjejBrS3JvOGFHSlBPNGNJQUV3TUVNNQ?oc=5",
+      "sourceName": "Новости Хабаровска",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FcUFpX3BYWmVBMkd0bWdaa0pyaFE5WU9sa056b01LUE9DQnhvaWpCOW1seXBDNnFZbDNzT2lVd1V0V1FBRzVDVUlVa0RfMnNZUmR3SnI5OFV3U1Ni?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-08T11:54:29Z",
-      "likes": 74
+      "publishedAt": "2026-12-08T23:14:00Z",
+      "likes": 22
     },
     {
-      "id": "p_animals_news_775937807",
-      "title": "Поможем четвероногим друзьям: стартует сбор корма для животных в зоне СВО - Миус Инфо",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Миус Инфо.",
+      "id": "p_animals_news_2330485580",
+      "title": "Благодарны ли уличные кошки, когда их забирают домой: 5 признаков - PrimaMedia.ru",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: PrimaMedia.ru.",
       "emoji": "🐾",
-      "sourceName": "Миус Инфо",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNTRhX1RydFZIS0F5YVVlaDMwWDFhU0Y3WUdGbFhCTWU5YlZCemc3bmNYbUtYN2FGckVHYnowM2ZnVjAzQkNRZEZVeDU5UHloMjFvYURkV1hMbVVpWnpyeFhCN0hmb3BNR1pZbkdUY2NxVmVNOVlOSm5BVVZ1WHhiZHhiX0tGdUFiWUQxOFhEaVljVVJmR3RYSndaZS1sdnc?oc=5",
+      "sourceName": "PrimaMedia.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xbmNaSi1IZlA0MlNReFlMNGtTWWgwYXFra2NuTFRpSDJ6dFlNTVZTZXlaaXhpeEF0cDNqaGJKRjlNcTlHbGpYSXpmOA?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-08T11:47:20Z",
-      "likes": 78
+      "publishedAt": "2026-12-08T22:15:00Z",
+      "likes": 17
     },
     {
-      "id": "p_animals_news_878895076",
-      "title": "Почти 400 бездомных животных отловили в Нижнем Новгороде в 2026 году - НИА «Нижний Новгород",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: НИА «Нижний Новгород.",
+      "id": "p_animals_news_3964354585",
+      "title": "В Польше зубры увязли в болоте, на помощь им пришли спасатели - Виртуальный Брест",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Виртуальный Брест.",
       "emoji": "🐾",
-      "sourceName": "НИА «Нижний Новгород",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9wUlhjZUdWZ1pIME95ekg4a0pfM2ZpVTVQRHBaQUJOSEJmV1BCMXFURVNoVHowVnpnME5lX2gxTTI1UTkybnc?oc=5",
+      "sourceName": "Виртуальный Брест",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82X0tKeHU3V1RzVEVwZ2RBRTBkMUEwaG94U1B2b3Rkajl0czhUTTlZRGdnMzN2eXQzNXpfNUI4TDRDbHRwQVJqeU5CU0Mxc1o1RW9XbUpqZkhWZ0RxS1JDX3BWOHZSUEtXUHNr?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-08T11:01:00Z",
-      "likes": 34
+      "publishedAt": "2026-12-08T20:48:52Z",
+      "likes": 33
     }
   ]
 }

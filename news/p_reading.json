@@ -1,63 +1,63 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-08T15:32:11.114529Z",
+  "updatedAt": "2026-12-09T04:45:42.642638Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_2398938349",
-      "title": "«Литрес» запустил премию для цифровых книг с участием читателей - ПроГород Ульяновск",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: ПроГород Ульяновск.",
+      "id": "p_reading_news_1949285693",
+      "title": "Данилкин и Шаргунов стали лауреатами «Большой книги» - Общественная служба новостей",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Общественная служба новостей.",
       "emoji": "📖",
-      "sourceName": "ПроГород Ульяновск",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR0VjaVhYVkxTYmZ5bS01Qm1lV1RWZXNwMlJ0and6aGczdVhDTllXRFpYRnBNZHdpQ2JCVWJ5RU5Yb3pKTDBfT0V4SVV6UFlKZ2ozVmMySi04alVtSmI5ZEo5TVVLczZEZ1BlZFFnNExMbEEteXlIenBrcVFqVG5SMmg4SjlFdVdaRnJhN1lfTjVfUGpNenBkS05VV09rem8?oc=5",
+      "sourceName": "Общественная служба новостей",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOXBPNWVEWGNORXlmbUNSelNnMnpxQjlRODN2aGZYb1N4QlF4Rm40b0ZTT1JDcjlILUdPOHNQS3hHUmxpeXVMSXluRHpOUjBuRV9iZFlHemtBRF9MMGtGczYyVGt5M2FORnRoVHpnVGYzbl96ZkVuTkRBMlYtbTR4amlTUV9IdHBhMHdBdw?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-08T15:17:17Z",
+      "publishedAt": "2026-12-08T20:00:24Z",
+      "likes": 60
+    },
+    {
+      "id": "p_reading_news_4233193213",
+      "title": "Библиотека им. Н. А. Некрасова открыла новое пространство на Рижской - «Русская Теленеделя»",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: «Русская Теленеделя».",
+      "emoji": "📖",
+      "sourceName": "«Русская Теленеделя»",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeVdCckc3MVlnU1lXVUxYYlJ4Z1d4c0toN0ltWE0zWWZzNC1TZ29jY0txeXlCX1Z1RXAwSmNISkNsOTI0OFFnRFIwMW1zMVc3ZDVHa1JickVRRkJPN2FYQmlzYjQ2aGtkVEtiSmdoVzdJMXAtLUJXWXlaWnl6UDBJS3JpTjBvX3JlTGllRU1DZDVIb3R1aXE1bWlDbDJseml6RFV30gGoAUFVX3lxTE9yU2lNaHRCWHQxTktiZzlWWnZDNnJmQU5GVmE0eC15RnhBcGN1OVFGNHBiMFB0cTN1dW52ZzNqSi0xMnhsdEJBTHVoWEd4bUhNZVAwU3M3V2c3UzdTNDVSQ2NCeGQ0bWxia2tzOWQwYkp1QnFLSTdoUHpqWE5lU29wbU1OeUZ5WDhNaEVNOFRLNXdfZHNBQkhscUg0VDhhMjRmRmdrVG9yMQ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-08T19:18:10Z",
+      "likes": 91
+    },
+    {
+      "id": "p_reading_news_3022162709",
+      "title": "Димаш вдохновил бразильскую художницу на создание книги - Казахстанская правда",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Казахстанская правда.",
+      "emoji": "📖",
+      "sourceName": "Казахстанская правда",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSUdDRm8wUk4wUlFKUmxOSG5FOGQ0ZWg1R00xdWdzUThvazhVNE9xN0FwM0VYZ1g0SmJzR0c2a05KZjk1T3BpR1dTeTYzR0wxRjJpdjk1MmpYZ3lVMldCTnFLd2FoYmlrYV9qcG5Kb29EVE9JTTVaeFZhQk1naXFhc21abHVKS2hFVVE?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-08T18:44:08Z",
+      "likes": 41
+    },
+    {
+      "id": "p_reading_news_349814053",
+      "title": "Названы лауреаты литературной премии «Большая книга» - NEWS.ru",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: NEWS.ru.",
+      "emoji": "📖",
+      "sourceName": "NEWS.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIOUVwUkJkdVdVZ2xMMzlBX1JlVzNqMjE2Slh6NlpxMXJPQkRzb2REYzdQNXNWWHdwZ1NFbjM4Vm9qYkFBcnhaQ09QMkFCc08zaVJYSHpDdFdmbFJLUHZhR1BpakFIYm9HZTM2YkZiQWtKNG96TnVGRlV6RF82QdIBgwFBVV95cUxQLXR3b2NYMV81V2hCUVVsUkpYOXJuV3g4X0hZdGowQWUxNVZfS1pwNFgyTDc5OEVxdndrb3hXelcyZHhhRTlJcmFPc005T2NqYUZlTmVXOGs5Q0g1QWR3RmJnUXNZcUhlLXlLX1NNRWpfV2k5NGgxTmIxT1Z5OWdqR3REZw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-08T18:44:00Z",
       "likes": 13
     },
     {
-      "id": "p_reading_news_54668729",
-      "title": "«Эхо северных сопок»: в Заполярном поэт Владимир Шишков собрал земляков на презентацию своей книги…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: ИА Nord-News.",
+      "id": "p_reading_news_1069025362",
+      "title": "Книга профессора Назифе Гюнгюр «Введение в коммуникацию» вышла на азербайджанском и русском языках…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Üsküdar Üniversitesi.",
       "emoji": "📖",
-      "sourceName": "ИА Nord-News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HbFRPU2VxZm1fSVpwb0Yzd01rSFI1UGRXc2lwTUpEcXEwVjBhYkxuV0Y4WFltQUhxTm11MkNXQ3lnLVl1SE1Fbi1zR1NNb3R1Z0QxLWJBNFR2UEhIbldSLQ?oc=5",
+      "sourceName": "Üsküdar Üniversitesi",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTHZOdU9pT3Nidnl2RTJ5N1hMUGZoSGlYSkRKSEtlWC1ZYmlfMTBQT3BUTHNRWE15UVg3dFhPdFQwOTdYcFpBODJGMzhNdGhGelh6VXVMNkdEWnpURDZxRDNmeWpmS2wwOFlmcFdabzVBY1N5RDZ1M0dkaDlmQ0FfblV6STlhTFJGblE0amJQQ1l0andpMVdnN2RFckRaRk1yekZWVzI0d3d2dlpnSUN5TlpVY0xWT0xFdEozM0VxUUFIb0JYRk95aEtBbE02UERaMVRhSklBYlM?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-08T15:14:00Z",
-      "likes": 80
-    },
-    {
-      "id": "p_reading_news_76461687",
-      "title": "В Алматы презентовали 20 книг молодых казахстанских авторов - Optimism.kz",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Optimism.kz.",
-      "emoji": "📖",
-      "sourceName": "Optimism.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObUdocWl6ZkpIOVAxR2VZSnFXTjU4aUJuY2lIX3hqUkdhVmIwem1rUl85YkdzQWdPZ3ZRZ0ZydUs5am1pQkVfV3c0REpzbHZlNWxwMzRUTll2OTlyOHJyVGxid1FXalJzM1lCRHozRjdsU3dRNU9kcTVuSDNETmFHVk04MDFKWmxCcl91SW5ZWllESVFRX0E?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-08T15:13:30Z",
-      "likes": 21
-    },
-    {
-      "id": "p_reading_news_730338923",
-      "title": "В число книг, которые лучше «Гарри Поттера», вошла повесть Толкина - Горящая изба",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Горящая изба.",
-      "emoji": "📖",
-      "sourceName": "Горящая изба",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSzI0SjdFbmowQWtOdTR4RENHU3F6UURvR1hvWHJueHJvSTBfOVV1SXdzWDNIMXVSbDhkMk1hM0hTYmhFdWM0TnN5ZVVSdGZWTloyUzdiOVp0VmMyTXRDWVVkOHN5T3FsQ3JXY1FOWnQxQVByUWllY0JleWpVRGtwX3Y0b1BKMGNSTWJURTRKakZGd9IBlwFBVV95cUxPN0dGd3dhbmR2eVhfZWI5MjNGSkJVVUlFSFM3cmcwby0yWUlxaUg2NFNsZks1TnotM05aczZOU2xvTHNKUVZRNFZFZmQ5c3FLVk9WU056c0tDQ2R0OGpWVGZheUdSOGV6LVBUeUc0cmJ6dF81b1BoTGNfeWVoVkc3QUVqM1lCQU5EZ3puNW1CWTA4NVhnUTM0?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-08T14:47:38Z",
-      "likes": 89
-    },
-    {
-      "id": "p_reading_news_3997023700",
-      "title": "Поэт Сахиб Мамедов: Я читаю произведения Низами, как поэтическое осмысление коранической мудрости -…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Azərtac.",
-      "emoji": "📖",
-      "sourceName": "Azərtac",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUERIZzNneTBHRGNMX1Bab2lCcEVhYUpYQnhEdlZtLW8xMUhnS1VLblI5YWxqQ19SYVQ5enJUUG8tNEF1a2pZTkg5djFDTGExWThDMTFMOElnRUo5ZEZTUlVFWWlMdVBzNlRUTVVxQThOOWFRUFI1WVY5U2ZiS3RpeTV5UmtNdlp3UURla3N0VVIzVXdkSEhwZTVaeFZRdXRqaG1QUUtZNUp2ZWNJT1RWdTU3N1ltdmk2WExqd0ZJU1Bld2FWOUdwT3JsZlREcndYRnh0QUJCQVg5WVpQUHh5amp3?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-08T14:41:00Z",
-      "likes": 72
+      "publishedAt": "2026-12-08T18:28:53Z",
+      "likes": 92
     }
   ]
 }

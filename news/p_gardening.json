@@ -1,9 +1,42 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-08T15:32:11.114529Z",
+  "updatedAt": "2026-12-09T04:45:42.642638Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_1225506932",
+      "title": "Баклажаны собираем ведрами, а кабачки храним до весны: какие сорта овощей стоит посадить в 2027 год…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Новости Краснодара и Краснодарского края.",
+      "emoji": "🌱",
+      "sourceName": "Новости Краснодара и Краснодарского края",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbHBsdE5Bc0ZjNWxaUFRDdnRJeGVMMUxOdENsSDZ2OWJXaGVIRnFBU1FVRFUtRGZTcEZLbnFMTWxteDg5UWl2UFZCYUFaNERNTmZ1NDdYd05SZ2dYdGh5c0tQbkFMaDhTTU5xbkRIUTdZdWtFT2M5Szl6Yk5Ccy11eHk5akFPTXdQVFRpOXZwZzRyMnh6bk1sRGMwN3B5ZnFINVM5YlNTdklVZ2VoZXNXbFl1LVYzYlZTZldFVm85SWNhaWd4RmhuQ1BJZUZYY0k2dExvQVZ2UQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-09T03:35:00Z",
+      "likes": 54
+    },
+    {
+      "id": "p_gardening_news_1333831581",
+      "title": "Лунный календарь садовода и огородника на 9 декабря 2026 года - Погода Mail",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Погода Mail.",
+      "emoji": "🌱",
+      "sourceName": "Погода Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4WTNfeXhfZXpZSDdkbFRhMFlZUjE0Zm0zQzRlSlpfbl9NQWR2REh0YlpTRDB5cVNRZ05oN0pXVjFFMU1BMFFYU1V2TU9qQQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-09T03:00:04Z",
+      "likes": 7
+    },
+    {
+      "id": "p_gardening_news_1591784015",
+      "title": "Зимняя обрезка сада в декабре: какие растения подойдут и чего лучше не делать в мороз - Дніпровська…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Дніпровська порадниця.",
+      "emoji": "🌱",
+      "sourceName": "Дніпровська порадниця",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLTluYkp1RXR2RHJFekRfaXlwU2VRcnBGZWlIVjItTW00RUFkRHpnSk5FVlEwbTZYSlNZd1htaGtlX0J6SXduRTJ2czFva1hLSk4tQVlnQ2duSDJSQVRoZEx3bDdoYTNuSGltUm1iZGpWd3lVVGxKMFRqY01DQWFrTnJuMlZvaTF2LUVNdWROMUYzTF94N21jUE1zeURoNzJaOE5WYkJqNXdHRUQwUkxCamxOcEtZQzlh0gG-AUFVX3lxTFB5b3V0a3V0NTd0VFBGMnE4VjdIMEd6TVdaVUJiVWR5bkdhMy1JWndkS2ludjNPeDM3TGthTWc3aXFBNDVxdHdwc3NrdEVqMVN3dnJYWjlXMUczQXhwWlRFOHVITkEwV3ZvMmM1c252am5OMHFfRklWQlFfVVctQTZMNm5VWk5yV0QzNi1CTWV4RGV1RXo2VEFxQjBKWFBqLTFZSTFEaWxKdWlSM0xVNV9GQ1hXWTd3MUhUV1BGbFE?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-08T17:42:43Z",
+      "likes": 20
+    },
     {
       "id": "p_gardening_news_90343757",
       "title": "Урожай на подоконнике: можно ли вырастить свой лимон и мандарин - Сибкрай",
@@ -25,39 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-08T10:29:32Z",
       "likes": 79
-    },
-    {
-      "id": "p_gardening_news_672027919",
-      "title": "Вместо крупных помидоров — красная мелюзга: 1 ошибка с лейкой губит урожай — вот как правильно поли…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Usolie.Info.",
-      "emoji": "🌱",
-      "sourceName": "Usolie.Info",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9Xa2s0UG9RRmFZbUxCZGwxbjZHdlh5YlVhVjJ1OWFPTlk1YXZJaWV4dHRPQ2pJd0JGN3lEV3hEX2lyNVc3UHc?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-08T09:14:00Z",
-      "likes": 11
-    },
-    {
-      "id": "p_gardening_news_81952386",
-      "title": "Пышные зеленые огороды в образцовом жилом районе коммуны Тхач Кхе. - Vietnam.vn",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Vietnam.vn.",
-      "emoji": "🌱",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSmQxTWFiVm96TEg2cGFrUmZsSFNmd1dNNHRTZHY1czEzcDZPc1B3TU5aSGN3d3phR2QwZWl4UG9MV3dIMVhBbl9iSGwxZUFNUm5DRVRkQkFaN1E2dTFTV3BibzdpQmtfWTlHaHEtRzd3M2tfYUdEdGtXZGJjckhJdjZ6SFpaTXdvV3FhUGZ3?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-08T07:09:14Z",
-      "likes": 90
-    },
-    {
-      "id": "p_gardening_news_1862868138",
-      "title": "Пасынки долой, подвязки в сторону: 5 низкорослых томатов растут почти сами и заваливают урожаем - П…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Правда.Ру.",
-      "emoji": "🌱",
-      "sourceName": "Правда.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGQ2MxR0FVOUE3MGRJZXFvYm5GVzNGLXk2TzE3VEx2MmNXdFNVZ25GckVvczlxSlRGeXJqRXd3MjJqb1pqU3kyYlR5X1g4MzhNaXd1cmR2WERfYnh5RDI5Z0NlemNiLUFabUVidVdnczZ1RUZHNmVUOXZfNTdXdw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-08T03:36:00Z",
-      "likes": 49
     }
   ]
 }

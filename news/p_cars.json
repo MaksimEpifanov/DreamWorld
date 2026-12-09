@@ -1,63 +1,63 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-08T15:32:11.114529Z",
+  "updatedAt": "2026-12-09T04:45:42.642638Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cars_news_4085689",
-      "title": "МВД разрешило оформлять задержание автомобилей без отдельного протокола - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "id": "p_cars_news_762609772",
+      "title": "Мировой рынок автомобильных шатунов двигателя: объём, тенденции и прогноз до 2035 года - IndexBox",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: IndexBox.",
       "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNnBLZUJTVU5uWEdyRGhTMVdVaThUcElaX3h4am02UGNQU2FDdGI2bVVaV0NkUGVhN3lJZGtjMkRQTFE2Ym9MQ2dHNXhCQTBYTlNaYlF1NUdPdWtCVmJXbW8tNDAxZTVweVJIc2dqaF9aZ0xLOXJMVFYzQWhXWEhqQ2R4Nkdrc2s3SHFCb1lZbjFFNXFoYl9xQ2dodnV5MFowSldwT0FVLTFlOW95anlHbNIBsAFBVV95cUxNNnBLZUJTVU5uWEdyRGhTMVdVaThUcElaX3h4am02UGNQU2FDdGI2bVVaV0NkUGVhN3lJZGtjMkRQTFE2Ym9MQ2dHNXhCQTBYTlNaYlF1NUdPdWtCVmJXbW8tNDAxZTVweVJIc2dqaF9aZ0xLOXJMVFYzQWhXWEhqQ2R4Nkdrc2s3SHFCb1lZbjFFNXFoYl9xQ2dodnV5MFowSldwT0FVLTFlOW95anlHbA?oc=5",
+      "sourceName": "IndexBox",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVDFzM0xpMmxWV0F0SF9EcXZhT1ZaUHRaaGt6d3c4UHlwdVhIQ0x5UzVGclFSNHd6MmtaU190NUdHWEhhbktyS19TdG54U3pVSVo4X1NrS2xJTUdFN0pZMHZ5RUx1enpmNkJ5d1ZDM181Zk9keDdyMFdSZnBzcVhMd2cwQkVHSFlDdy1jR2oybHEwY25sSVJyN3JpODVXekw5ekpzMGc5V0hTdWl3Q3E4bVJRWmVPY2t1MFlpTWFRemNXZ2VuN01xbFB0XzdwRVRWYzBWTWR2Y2JKSlhOcTh5djlwVHV0djF5aHczNko3cHQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-08T07:47:00Z",
-      "likes": 68
+      "publishedAt": "2026-12-08T15:06:12Z",
+      "likes": 91
     },
     {
-      "id": "p_cars_news_1069611232",
-      "title": "Audi обошла BMW и Mercedes-Benz по продажам в России в ноябре - Тарантас Ньюс",
+      "id": "p_cars_news_2039254061",
+      "title": "SWM раскрыла стоимость нового кроссовера G01 Pro в России - Тарантас Ньюс",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
       "emoji": "🚗",
       "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONXVVcVlPUUdBU3ZKN2JZM29zYk5XMDVrODM2YTFVMlNNVVlpbS0zaGx2ZFVlWVhNcjlDSXBqRWV6NTJOcEJQOUdDRzJqYjNsZUcycElqZDFRa2hWaXByN1N6T3k5Y3k3YXZlcUxSMTlYMFVtZjN3bFU2SndWTHZWeGpNZ3ROWFgwdGVpcjU1b2RJUnUwNExobGNzR1k3Tm9Rc1dmZDln0gGmAUFVX3lxTE41dVVxWU9RR0FTdko3Ylkzb3NiTlcwNWs4MzZhMVUyU01VWWltLTNobHZkVWVZWE1yOUNJcGpFZXo1Mk5wQlA5R0NHMmpiM2xlRzJwSWpkMVFraFZpcHI3U3pPeTljeTdhdmVxTFIxOVgwVW1mM3dsVTZKd1ZMdlZ4ak1ndE5YWDB0ZWlyNTVvZElSdTA0TGhsY3NHWTdOb1FzV2ZkOWc?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQnlScHluVU40bTItNEJScDB4V25FRy1RcUJIZnFSU3dKYXhpY3BVUVRsTTRmeUE0YzBsMzlZYTc2QWJkQ2tOV2ZwY0hGVmtaZ3p1RWJHcUpGQmdVdDhRcm9OMEhScGVtWUkwX3JMdG5EbGVqX3FZWUtNNGpiXzBjUnVzbUFiR0g5Q2N0SzAxdW5wZVdndndB0gGbAUFVX3lxTE1XbVhOQXpvN0dzNmpoUXlaUlNmTVRFMFFNUlJlOHJ3bUhWTlhEdmNmUHZncmxaQWFMa2VYZnBGNGFWUFhZRUltaHZjV3pYcTdMVFBUVkZGaWNPZlRIbm03SVVzSUJOd3FGc2RWckVWanJRT1pKTllqN1Fzd1M3OWlmLTlST2J2Z3FWOFNtc1AyZVRrX2dqODZYbTZR?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-08T07:39:45Z",
-      "likes": 45
+      "publishedAt": "2026-12-08T13:58:30Z",
+      "likes": 48
     },
     {
-      "id": "p_cars_news_1038909440",
-      "title": "LADA Azimut может подорожать на 100 тысяч рублей в январе 2027 года - Тарантас Ньюс",
+      "id": "p_cars_news_3860363730",
+      "title": "Автостат назвал федеральные округа с наибольшим количеством автодилеров - Тарантас Ньюс",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
       "emoji": "🚗",
       "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUXRCTFlkZC1zT1ctam1xQlJSSF9GNC1paFdHa1RnSE15cE9qWWY3Q1dqM2dRM2RfWDBNWUpLeDlUMHRILTVJSTc5MVVLQ3NnX0lza2o3Y043OF9DUUJ0NGdINFUxbHpSMkFVUFRiM0YxZFR4YU5GMkRoVDB2T0dDM2x3Q1MzZmlZZ0xFVmVmLVd5U1JhMTRQZ1lIc2JwV1JuN3lfSmJVRTdKREFCVVpJ0gGvAUFVX3lxTFBRdEJMWWRkLXNPVy1qbXFCUlJIX0Y0LWloV0drVGdITXlwT2pZZjdDV2ozZ1EzZF9YME1ZSkt4OVQwdEgtNUlJNzkxVUtDc2dfSXNrajdjTjc4X0NRQnQ0Z0g0VTFselIyQVVQVGIzRjFkVHhhTkYyRGhUMHZPR0MzbHdDUzNmaVlnTEVWZWYtV3lTUmExNFBnWUhzYnBXUm43eV9KYlVFN0pEQUJVWkk?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR3pNNmg0RW5mWVJOUjU2ZEVfeUtzeFZFUkVNSDM5X014NDVxdHdVUlcxNnRzMVJMV1VpamdDQWREbkxzMkJ1ek1GWU5kSGxYNThkTHgySzltdlAzMmk4RWYtUlpqbWFoYkMzbmVlMVJ3ZmY4bmc1cG80cXRoUnZZOG4xMXd5Z1E4X0RDRmU2Tl9nV3dkNWViSF9OaVgzT2s0Nnlsb3BBVkk1QldSNnFB0gGvAUFVX3lxTE1Hek02aDRFbmZZUk5SNTZkRV95S3N4VkVSRU1IMzlfTXg0NXF0d1VSVzE2dHMxUkxXVWlqZ0NBZERuTHMyQnV6TUZZTmRIbFg1OGRMeDJLOW12UDMyaThFZi1SWmptYWhiQzNuZWUxUndmZjhuZzVwbzRxdGhSdlk4bjExd3lnUThfRENGZTZOX2dXd2Q1ZWJIX05pWDNPazQ2eWxvcEFWSTVCV1I2cUE?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-08T06:29:42Z",
-      "likes": 81
-    },
-    {
-      "id": "p_cars_news_1368760916",
-      "title": "Целиков: Продажи новых автомобилей в Москве в ноябре сократились на 20% - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
-      "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVmQxMVh4a2dIQktkakd0SzJJaWdGQ3l1WE1YRy12bHFHb1Vpc3ducHpVN1YtSzBHUGtNSzRCRlVYWWJzcWNybDIxVW52QkhIZHdnaWVqLUdiQkJaM2pZbHBWbURURmlGcmJYb2FHLUxCeFZ5V21hSkNHUGdVQ25qSGlwSDdvdnJMVmJBb2pkcFlMZFptcVBTUV9lcGpVYWJyOHBYRFpIT0hwZExjOGI00gGvAUFVX3lxTFBWZDExWHhrZ0hCS2RqR3RLMklpZ0ZDeXVYTVhHLXZscUdvVWlzd25welU3Vi1LMEdQa01LNEJGVVhZYnNxY3JsMjFVbnZCSEhkd2dpZWotR2JCQlozallscFZtRFRGaUZyYlhvYUctTEJ4VnlXbWFKQ0dQZ1VDbmpIaXBIN292ckxWYkFvamRwWUxkWm1xUFNRX2VwalVhYnI4cFhEWkhPSHBkTGM4YjQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-08T05:28:57Z",
+      "publishedAt": "2026-12-08T12:03:08Z",
       "likes": 15
     },
     {
-      "id": "p_cars_news_160484708",
-      "title": "Обновлённый Hyundai Santa Fe прошёл сертификацию в Южной Корее - Тарантас Ньюс",
+      "id": "p_cars_news_2364142724",
+      "title": "«Я не говорил, что построил машину». Хэмилтон ответил на жесткие слова Вассера - Autosport.com.ru",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Autosport.com.ru.",
+      "emoji": "🚗",
+      "sourceName": "Autosport.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZHp0SzlWTG1JaU14T3RSeDBYc0d5MWpwM2NJTmFDNUNlcXMxX0wtWW94b1hHTTY1LU81VDEzX29wdi04OVZxV3BUbVZJaDhsdG9MQWRIRnRkMzd3Q2NmUUN0M3FicXJZU0JvQVAxRjdfeHNKcmNlTklFVVNxWmt6aE5IRGx4dlEzaTd3MGV3LWQtbEtIWlpLU1dZSFF0VVlDQ21sUFRyTQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-08T11:31:30Z",
+      "likes": 92
+    },
+    {
+      "id": "p_cars_news_1713647287",
+      "title": "АВТОВАЗ выпустил 32-миллионный автомобиль: им стала LADA Niva Legend - Тарантас Ньюс",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
       "emoji": "🚗",
       "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM19uX2JfakFkTzVWaXExRXFRd1RTX2lSaHM2azFCQzRuM1R3MVVGUk9pV0lBNW05djlrWGhJQjBXTldKbGNoalJnUHlFQjJpLU93Z2NDaEtMQklKcGp6NnRPaE1xRlZNTXhtb2RpR2FuSGsxaUlCN0RiMmJZdG82S0ZrNDN0TEhVc0Y5bWdBWWxqMDgwTUY1ampDM0cxNHBHMkF4MW9jVmM0QdIBqgFBVV95cUxQM19uX2JfakFkTzVWaXExRXFRd1RTX2lSaHM2azFCQzRuM1R3MVVGUk9pV0lBNW05djlrWGhJQjBXTldKbGNoalJnUHlFQjJpLU93Z2NDaEtMQklKcGp6NnRPaE1xRlZNTXhtb2RpR2FuSGsxaUlCN0RiMmJZdG82S0ZrNDN0TEhVc0Y5bWdBWWxqMDgwTUY1ampDM0cxNHBHMkF4MW9jVmM0QQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYjJmdmgzYWpWeEFER0U3RXc3NjJvREhJYWl0XzRPaFhpeld3d1dzWVBsM2JXc25nZnA3N1g0RGNfT1Y2elNOdHpheG1zbWZtQkRRM09fS2hiMkw0ajBoT003NVg4MWdvVXRYNWNCelN1UklkRExSTllLZGtEQTBHek14WWVHYTI2aFVJdmpTRU9kRDZqc0U3VW1EYktBcGN4bWNvMzdzUlXSAagBQVVfeXFMTmIyZnZoM2FqVnhBREdFN0V3NzYyb0RISWFpdF80T2hYaXpXd3dXc1lQbDNiV3NuZ2ZwNzdYNERjX09WNnpTTnR6YXhtc21mbUJEUTNPX0toYjJMNGowaE9NNzVYODFnb1V0WDVjQnpTdVJJZERMUk5ZS2RrREEwR3pNeFllR2EyNmhVSXZqU0VPZEQ2anNFN1VtRGJLQXBjeG1jbzM3c1JV?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-07T21:22:00Z",
-      "likes": 61
+      "publishedAt": "2026-12-08T11:11:04Z",
+      "likes": 28
     }
   ]
 }

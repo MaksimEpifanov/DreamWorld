@@ -1,19 +1,52 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-08T15:32:11.114529Z",
+  "updatedAt": "2026-12-09T04:45:42.642638Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_nature_news_488047248",
-      "title": "Итоги-2026: Обновление Красной книги, загрязнение Кель-Суу и природные парки. Интервью с директором…",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: АКИpress.",
+      "id": "p_nature_news_1090175313",
+      "title": "Молодая тигрица научится охотиться в приморском Центре реабилитации диких животных - Губерния Онлайн",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Губерния Онлайн.",
       "emoji": "🌲",
-      "sourceName": "АКИpress",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBoOGJWOFhlb0tTZTl6THBvaEFZNzM4TlhrRlBra1BvNHRKM2Z6eWJyd29DdzJTSnNvdnZiYlc1OUNEVVMwSWhWcHlUbml4QQ?oc=5",
+      "sourceName": "Губерния Онлайн",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWgzUEVkSGV4RWRERVFyLW5Sel8xQmFSbkdMUS1iN0FxcENkZEhKXzFyMWdEUWc3V3Z4QV9MRFhHUE5oaXNKSFZNVm4wM3laeF9MUUlWeUNrZUFZdGVhR1I3MmVpbjBGR2lXbnRucEJ1eUdCZ292dHpSVkp5OFRPbGNNQ1pvTmEwZ0sxN1NHUFozWlZNZ25pSXpjVEVXZw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-08T10:59:40Z",
-      "likes": 57
+      "publishedAt": "2026-12-09T02:36:56Z",
+      "likes": 45
+    },
+    {
+      "id": "p_nature_news_2564887843",
+      "title": "«Крыша над головой и еда рядом»: воронежский заповедник показал летне-осенние кадры с фотоловушек -…",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: В курсе Воронеж!.",
+      "emoji": "🌲",
+      "sourceName": "В курсе Воронеж!",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sOW1HSW1aVmVHcERZNnpocmZiNElHU0Y3RHJpUDROXzV2Q0dDbThzVnZJRWl1dTk3QXg4VlZXSFJpN3Zxc05CMXRxeFRvTDZJaHRwa1Q5UThQZw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-08T23:56:40Z",
+      "likes": 22
+    },
+    {
+      "id": "p_nature_news_473458417",
+      "title": "Зеленый коридор над 10-полосной трассой: в США открыли гигантский переход для диких животных - ТСН",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: ТСН.",
+      "emoji": "🌲",
+      "sourceName": "ТСН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY0szWHBBZEkteHgwQUhCWHBtamNBUlc3RHp2LXFpaElCRkVhSy1yc3FSblNBZmRpenFVVE0zR3NQbEVteTZySEhlbjZHRmhmZWg0bHlScVg5WkthaXBTQjZWQmVpQ2VNbHZXNlpZbUcwdEVueV9JVWlLRks3TGs5a1NqeGgyellwYXo1NEtnbHk1Z2tyNnFSR2VtZmNRdU5fTTBPU2pVV0N5VWVxLTNWTkhEVWNXVnFMczZQejlncnhuemsxQTRGY2l30gHPAUFVX3lxTE1BQm0yVlZjVjg0RHFUV0RJX1pEMU5QSGxsMTNMZnF1Y3N6OXZTT2o5aEZ4NC1NNC15T29RV1g1RHVNQTd1T0lLR3NfRXZPZTk0UlBBQ3ZQY20tcl9mVTVfNDkyeHIwM21ZcFBPMkJqRzdrWTEtLVZ6T1gwQm9VbmFUZDlkMXljV211NHhMUGxCOGlDWnlsUS1iMmR2b1hBOU1JVFp0a25JV3o3OU9iVXduaWJHdWhiV2Z5MW9yWTM4RFd5Z2tNV0VJcjJBR1RBNA?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-08T21:53:03Z",
+      "likes": 13
+    },
+    {
+      "id": "p_nature_news_1519659169",
+      "title": "В Чернобыльском заповеднике фотоловушка зафиксировала редкую рысь - Kyiv1",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Kyiv1.",
+      "emoji": "🌲",
+      "sourceName": "Kyiv1",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOFI4VUUwUi1rdzBVb2NFR25CcG1MbkhYeFhHS0NGVUdXZ1lJYWN3NS12eUxETlVZcVJqZzNHNWFDWHdXSWMyRmE5THpHdFhnU0FsWTVMUnZEMFBxQWdnbUthQnhZOEdSOTktN2dDOTVUdWZGT3BRZGRKcXdva0pYbGh4N0l4V1l2T0MwNGloZw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-08T18:30:08Z",
+      "likes": 81
     },
     {
       "id": "p_nature_news_4255500648",
@@ -23,41 +56,8 @@
       "sourceName": "Блокнот Воронеж",
       "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ1RrUUI0OFQ3SUUxMENheGpaNWNBZzZ1NHJXRWE5akk3N1oyTXBUd1JGMGZ3N1RfWlJoZDJaUzdEamt4UUhZYUxhbGdMbTBnT3NidlJYQmE5RzRuNTNZN1BvQjE3WmRhdVAwMEVWbU1iTF9Kckd4VW1MYnB1VWtKNE43QXJlaUREbHZzNk15ZHJEWVRua0E?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-08T10:54:06Z",
+      "publishedAt": "2026-12-08T16:59:50Z",
       "likes": 25
-    },
-    {
-      "id": "p_nature_news_728194849",
-      "title": "Для гостей «Золотой черепахи» прошли активности от Кроноцкого заповедника - Кроноцкий государственн…",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Кроноцкий государственный природный биосферный заповедник.",
-      "emoji": "🌲",
-      "sourceName": "Кроноцкий государственный природный биосферный заповедник",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9manFSWGNoUUNoU2lDSFpUU1lSOTA3bzJtSElZWGlZZnV0VGxGSmwzeWJhdVg2R1lyQVpaTmJwbl9lOVJpUEMyazlmS2IxdXJoLW0xdnE2eVk?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-08T05:37:23Z",
-      "likes": 26
-    },
-    {
-      "id": "p_nature_news_1541795418",
-      "title": "Амурский тигр ушёл за пределы заповедника: казахстанцев просят не паниковать - diapazon.kz",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: diapazon.kz.",
-      "emoji": "🌲",
-      "sourceName": "diapazon.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYUFIR0wzM1BheXFTZmN0UkUyR0NSTm5WQjNMQkcyQTAwTjZhaHQzd21CVF92TWdjd1lkWHp2WjN5eV9wV3ZqMllMN05PNURUSFJqNnpBY2Fpa2gtVFpzNWdmSVV1T2JKU0lVZHVsV2VTUlNRZkZKc0VCN19mRHROU3kyQUNkVEJ3SC10bmRQVjhMdk9ON21PZ25pZmpEc25tMENqd1U1MTdQNjRH?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-08T05:35:10Z",
-      "likes": 65
-    },
-    {
-      "id": "p_nature_news_2154467253",
-      "title": "Редким зеленым черепахам понравилась искусственная лагуна. Теперь это часть морского заповедника -…",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: TechInsider.",
-      "emoji": "🌲",
-      "sourceName": "TechInsider",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZXdveGltMVlrMF9FamlvME9VWkZlZlFESU5wbDZYOXNIbFZQU1Z3TFhENFgxQUhlWHQxLTNXMUlNNHJTNWV5VkctcGYtV0c2YkVYNWFVdS1Nd3d4YWx1WmJHQ0MtbWpCZWxfS3VVZmVBRkhYYWgzNFZNcnl5YUxlSWp0cFRacjl6REZmTHdJRUFXMGpNRWlfZ0JlbXRySHdlZjlxaHF3ekhCNmg3UzU1bEMzTmdTcnRWUGpMMlR3b2h5VGJuemVsT01RUko1YklVY3ljaVlB?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-08T04:22:00Z",
-      "likes": 8
     }
   ]
 }

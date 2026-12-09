@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-08T15:32:11.114529Z",
+  "updatedAt": "2026-12-09T04:45:42.642638Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_2211674321",
-      "title": "Комтуа будет зарабатывать 45 миллионов рублей за сезон без учета бонусов по новому контракту со «Спартаком» - Матч ТВ",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
-      "emoji": "⚽",
-      "sourceName": "Матч ТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSGQ3UW5uOHRWaW5DR193eTJobWtQOHktWWluUHl2bzM3UDdBNUVUR0RkbE5rV1l4c1llMkU5UE5kemE1LUQxQTRaSExabkFSalNmR25ITTRrcFpjTDU5c2YwS2t4Zzh2TWUzYXhvM01jOHJxY291dEVEeUdGOV9pTmtkSWt3V2xRdk0zem1JMlNMV2xyZnVEUHA2TnJJWTN4aW5uUW9aZ0NTcWY3b3MySU12MlF2S2l0c0tOeV8yN2Q5b2ZWQ2tDWnB4MGRNLVFOSWZJYWtDV1NXOFdWX1lnYWJqQk9QVjR6?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-08T15:13:02Z",
-      "likes": 43
-    },
-    {
-      "id": "p_sports_news_2466063373",
-      "title": "Гостевой «Вашингтон» обыграл «Ванкувер» в матче НХЛ со счётом 4:2 - Newsroom24",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Newsroom24.",
-      "emoji": "⚽",
-      "sourceName": "Newsroom24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZbzF4bWt4OW40WWFvMDBIVzFhUlJWbWNDajMybmhlTHhMZkRfWnlyVDE3QVQ3UjB2VUpxdWM4V1I1S0RwY29ldW1SelRMbG94ZjRxQUM5dFMyODVHSVAwM1FrVGFNSDVBdWc?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-08T14:09:31Z",
-      "likes": 22
-    },
-    {
-      "id": "p_sports_news_1374968227",
-      "title": "Дочь тренера «Авангарда» Буше подписала контракт в женской НХЛ - omskinform.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: omskinform.ru.",
-      "emoji": "⚽",
-      "sourceName": "omskinform.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1DdEM4WnhvaGt4REo2S2JRRHV3UHU3cm5Oa2wtRDkySmVCUVlCZVZwUGJfakVGY2ZXTjh6RkRNZ240QVhNVkVGTg?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-08T13:44:00Z",
-      "likes": 45
-    },
-    {
-      "id": "p_sports_news_4162298262",
-      "title": "\"Спартак\" вернул экс-вратаря НХЛ спустя полгода после расторжения контракта - Sport.ru",
+      "id": "p_sports_news_441335561",
+      "title": "Гол Барбашёва помог \"Вегасу\" обыграть \"Монреаль\" в матче НХЛ - Sport.ru",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport.ru.",
       "emoji": "⚽",
       "sourceName": "Sport.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaWV6d01Tc3VaQTVKN0haUzh3c0Vsd18tV3JTMjBUcDBCdDRPd0pkZWpOMklVRzVTWVJ3djBXLXlhYTJ2TFVZV3RGUDVMemtoOW9mS2hSbXJ5cWktNjNMUlJWaWV3S2hYLXp5YVAxcGNZdTI1OERqR0Mzcnp3LTN5SmpLRC1TdmNaWG45UUVNYWNEOW1SSDFYMWU1RHB2aW9lRmZ2VXBsZ09Zb3FjOHhyWXhLOXNRcTRqXzRz?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTXRsaWpMTS1KbDd2dkh2ZHZNcUJ4UUoyVXBPaWhNSTVXbVYwM0dRemQyeEVjZkttRGFNejBWenBhQ0tDU2hUUjFXd1V6VWtnM180VVJyYkhhdXJHNUlpb1l2RnctdGNjMU5rMFZEaEZQT0hFNE03Z3NxQUpOckgzNXRsLVpwRjUxTjZkRktrcElzT1lPdXBpLU1jeTIwWlR1?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-08T13:16:08Z",
-      "likes": 27
+      "publishedAt": "2026-12-09T04:41:51Z",
+      "likes": 46
     },
     {
-      "id": "p_sports_news_2903193312",
-      "title": "Георгиев заработает 35 млн рублей без учета бонусов в «Спартаке» и летом попробует вернуться в НХЛ…",
+      "id": "p_sports_news_431838430",
+      "title": "«Флорида» — «Бостон»: видеообзор матча - sport-express.net",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
+      "emoji": "⚽",
+      "sourceName": "sport-express.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSzR4MTN4Z1QzQlRkMUxfTTh6SUhvQlhZaW1rdE1IdVV0WnF5NW1aSWdNSTg0b1NEVG9YTFpyTGVsSklTUzhwM1ZPeGkxVDV4elhZMWdONzVaQjEzQjljQnNJZWEyd0NSWjcxaldCZXBLeWNRcG9ZMC1Hd1NHVVYzaEdvUTJjMkpQRlFUb0lValVDc2pFZHYzZzBMel9hQ2NmY01YVUdSYmxwYlExdjU3TXNLRjY0UTIyZ2JHWVBCWnVaNXBXMUF2eFpMRQ?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-09T04:36:00Z",
+      "likes": 51
+    },
+    {
+      "id": "p_sports_news_2016768897",
+      "title": "Гол Малкина помог \"Питтсбургу\" обыграть \"Чикаго\" в матче НХЛ - Sport.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport.ru.",
+      "emoji": "⚽",
+      "sourceName": "Sport.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbFJMcTZCcjNqa0RxVE43MDVYZXRDa2M5ZXBpb2NKZ3FNMzVtZ2U5SmR6SE9maTduRHk0Slp3RFJiMm5mR1hvYnd3SW51WUpQRG1WQzNnM014ak5PQ1hhbng4LUtTcGlmMFJzVVhyZUJiZV9YX0dzLU9ieVBPSFZkSVF4bTJpMFhXNThlRks0TVZqUjBSV1NZLXYzX3dvc1JFX0E?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-09T04:32:43Z",
+      "likes": 30
+    },
+    {
+      "id": "p_sports_news_249171085",
+      "title": "Гол Барбашева помог «Вегасу» обыграть «Монреаль» в матче НХЛ - Матч ТВ",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
       "emoji": "⚽",
       "sourceName": "Матч ТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMU9YU0ZVOUNDSTNjUWc1X2NlTnB5RFhpZVdzMDVRMkF5RzFEcmV3MmVSanVZM3pzbFdOTkFWNHdtT2htSndUZEpmNGlHcWVfVHZPWXg1VzhaelZaMEtyQW8yQ2l3XzZkTTZHYWpRbmd4bVJoSWs2VDZ2TUhTMm1TY3dta2pwZk5lX25feHJQN2VubmF1dmF0OFBsYnc4UENFTGg1SjdqY2NCUjR2SVp6UjBVS1hJNUhkZHk4Z2d3bkZTUkVxMXFNTDJtbEtxR0lSeHFEd2J0N2lDRUY1TFQ0Qjd3?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQams0NDhROGJlXzllS0ZWeWlXTk5xa2w1Vkk2a2lDVGxJVEhtbjRBWEtndXBUcVpTZnVGMDNTOUVvWTJUdFFsWVRTWFVyT3JGOWFCam5famxobVRpTG5Ha2lYUVVFRjg1TktKLVBpdWpKaHVKOFdtMFR4c2J3Rm90OGxNeUhTQklZOXBFQzE0ZlZzQXhKRmhnbmQxZUh6dlR6WEtJeWUyRDk?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-08T13:14:28Z",
-      "likes": 82
+      "publishedAt": "2026-12-09T04:19:30Z",
+      "likes": 58
+    },
+    {
+      "id": "p_sports_news_1747800944",
+      "title": "Каролина Харрикейнз — Нью-Йорк Рейнджерз | Сезон НХЛ 2026/27 | 09.12.2026 - Rusbiathlon.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Rusbiathlon.ru.",
+      "emoji": "⚽",
+      "sourceName": "Rusbiathlon.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqcldidGEtTkx6OXdNYWgtaUtwekdnZjZERmd3RW9qYndidEZMdWdQRFhpZHViMWhmWEhESnE1TEo3X0EzVlZ3RkhsbkE2YldHeEJtX2RLdXg?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-09T04:11:03Z",
+      "likes": 19
     }
   ]
 }

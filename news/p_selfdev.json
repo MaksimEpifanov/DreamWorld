@@ -1,9 +1,20 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-08T15:32:11.114529Z",
-  "source": "google-rss",
+  "updatedAt": "2026-12-09T04:45:42.642638Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_selfdev_news_3850385942",
+      "title": "Это послужит дополнительной мотивацией для всех, кто работает на этом объекте. - Vietnam.vn",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Vietnam.vn.",
+      "emoji": "🚀",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYkxzQzdBc3c4OVh0eE42amFoTHl2X0ZJRTZjeWNnaWxlWWg4RFozMzBRSVlMcmhVRnZ0d0E4TEFQWmdoSEhYczJsazdISGhUU1E0OUtPZG9tWERKakhiWk9BSjNyMFFqZmh2aG5SbXNqMVJfbzdISHFEOVZlVy0zOEVUQQ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-09T04:25:31Z",
+      "likes": 15
+    },
     {
       "id": "p_selfdev_news_1804846985",
       "title": "Контрастный душ, продуктивность и доска позора. Акценты зрителя на играх 15-го тура УПЛ - UA-Footba…",
@@ -38,26 +49,15 @@
       "likes": 61
     },
     {
-      "id": "p_selfdev_news_976314740",
-      "title": "Поддержка женщин провинции Лак-Дао в целях экономического развития. - Vietnam.vn",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Vietnam.vn.",
+      "id": "p_selfdev_news_4034042400",
+      "title": "5 признаков того, что ваше саморазвитие стало побегом от реальности",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: vfokuse.mail.",
       "emoji": "🚀",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sczdORnFCdk45Snlwa0VFZmktdWk1dnV3Yk5FdkJiTnZkRl9pY2FPX2dDSUJITDQ2QUpmbUxXNmllRTdLVUFhN3g1dGpTU0F2TmVTVE1vSFZ3LWdNR3plM0tUUEJwMWVmZmVCSk9IZkpkSXZZdFpjeVlpeEdZbWc?oc=5",
+      "sourceName": "vfokuse.mail",
+      "sourceUrl": "https://vfokuse.mail.ru/news/69653773-5-priznakov-togo-chto-vashe-samorazvitie-stalo-pobegom-ot-realnosti/",
       "tag": "Книги",
-      "publishedAt": "2026-12-08T10:22:32Z",
-      "likes": 66
-    },
-    {
-      "id": "p_selfdev_news_538599819",
-      "title": "Как ставить цели и отличать свои желания от навязанных: ответ эксперта - VladNews",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: VladNews.",
-      "emoji": "🚀",
-      "sourceName": "VladNews",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PMmExODBCYUp4Z2tuTGtBWTNjeHVfUDIzVVltaEQzeHUzQUJSbnJXZnZUU01UZTVuOXVuSS1tRFVXUTRuVHRtT21aeERsalpfZGQ2cTU4NW9CaW9PQlHSAWNBVV95cUxQMHZPaFZCQkZ1TjFPMjZLSk9XYndJVHN3SFhOZ0FNUlZ4enc5WXdlcmhjV1pMU0J4aDg2ejAya3doUnZXOEVCMEFoRDIwcXh5OUxWdkVtT3hFMl80c29sWWdWT0k?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-08T00:21:00Z",
-      "likes": 82
+      "publishedAt": "2026-12-01T05:13:00Z",
+      "likes": 46
     }
   ]
 }

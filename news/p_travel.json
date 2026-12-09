@@ -1,63 +1,63 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-08T15:32:11.114529Z",
+  "updatedAt": "2026-12-09T04:45:42.642638Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_travel_news_786834903",
-      "title": "Семь точек, где время течёт иначе: маршрут по следам великих писателей - irbis.spb.ru",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: irbis.spb.ru.",
-      "emoji": "✈️",
-      "sourceName": "irbis.spb.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWmhYREwtcHM1Ym01QWdINlNwWE1EcWVSNW5pWlBLak10VEVzUy0tQUpITl9vcDNuWVY0M3k3UXk5d2lLNkpaQ2owU3lSOXotajFDazVCOFNPTFFfWjZSaHA2MG9lYThQLXMzY1ZhUW5VcjIzdUJkbVJ0WTNkaVV2Ulk0RWdQRkJvYW0xS2ZyZS1CVGRBUWlaX09zeTdMU1ZNd0tMUEpwTFhnREJ3QkRUVA?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-08T13:41:57Z",
-      "likes": 86
-    },
-    {
-      "id": "p_travel_news_1124344001",
-      "title": "Город Хошимин хочет использовать свой бюджет для поддержки развития ночных экономических зон и маршрутов. - Vietnam.vn",
+      "id": "p_travel_news_4095119386",
+      "title": "Тенденции в сфере путешествий в 2027 году: путешественники отдают приоритет определенным маршрутам,…",
       "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
       "emoji": "✈️",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMkVydjZyU3pid1hUY2lnakJjU2lVSTAyVWtPZWNJR25heUVIU19FLVBOYlRIZ0UyTG5Va1hzWEE5bk0xUFZfOFFzLUs1TENMbzNfYmpNSVJPbG1TRmp1ZXRRSDI5aDEwSnVYODNMMklsTkd1UC1PenA1Y25XRDA0STFVWW4wMGZQbGJOc2REZ2EyM3NrZUExUm1DelU?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUjZ6dFJyLUo4V2hMS2YtYUVyWkNjNXBreTVnZERZTlZDV1hMX3lmRXlIeERxUVJFOFFVTHVFY1ZQYzBianIzdFl6QW04RVBXVWRuRFJzdDhmOTZscU9xVFg1aG5EeEZiTllQZExrLWN5TXI0SWNPeTdZUVlLd3o1emZuYzJmWVNWNDhCY3FSUVc4Y3BKRFVBSklLWQ?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-08T13:28:44Z",
-      "likes": 44
-    },
-    {
-      "id": "p_travel_news_4020551550",
-      "title": "Пробки отпугивают туристов: какие города Европы наиболее удобны для путешествий, а где путешественн…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Мінфін.",
-      "emoji": "✈️",
-      "sourceName": "Мінфін",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05WmFta2ZvZWQtSkRvcVdGQk5OVXl3Vks4UW1WUlpaaGFJWV82V3VUdmxzX1E0bktwRlpFLW5JMWhaS05qY0N3cVhLZVFJX045cU92bWphMWN5alnSAVtBVV95cUxNOVphbWtmb2VkLUpEb3FXRkJOTlV5d1ZLOFFtVlJaWmhhSVlfNld1VHZsc19RNG5LcEZaRS1uSTFoWktOamNDd3FYS2VRSV9OOXFPdm1qYTFjeWpZ?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-08T13:02:00Z",
+      "publishedAt": "2026-12-09T03:37:55Z",
       "likes": 12
     },
     {
-      "id": "p_travel_news_107173416",
-      "title": "Ханой переводит 31 автобусный маршрут на автовокзал Йен Со; как люди будут передвигаться по городу?…",
+      "id": "p_travel_news_3692125631",
+      "title": "Кханьхоа: Создание уникального туристического бренда на основе круиза по четырем заливам. - Vietnam…",
       "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
       "emoji": "✈️",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbTd1VlFYYktlS1hYWUtMd0lmSThTU1ZaOHE4cWVhUjVqUGp5V0lmd1dSMDFmV091T2J5WEFRMl9jbnphbEs5SUNkdE9zQmhvZ0ZrYlRsWW94OWNmb0Fjb0VUdGtkaHZCckhQQmpnOGVjdDdJMmRleklKM0lOSVFFN0dDa2xraWZ2djV1QnVpbENvSjZGeDczb082Z3g?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdUlPeTdmSXhyRWdfSmNTX3VVWnRSN0NJMC0xc3hYV2FPaDZ0cjBtWVpYVnd1Z2stcDdHLXV4WUlwLTFSOUZmUndlMU00UENlVHZ5ZW1Dck5nQk9rUEhUQVJUY21NeU55dEJXLUhrT3gtZklvM1RYbE5VOXVGUzVLNnprdi1yOEhHN3FJdjQwUU8?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-08T12:46:10Z",
-      "likes": 63
+      "publishedAt": "2026-12-09T03:26:36Z",
+      "likes": 36
     },
     {
-      "id": "p_travel_news_3234041177",
-      "title": "В Хошимине планируется создать 60 ночных экономических зон и маршрутов, на что выделен бюджет в раз…",
+      "id": "p_travel_news_3306729501",
+      "title": "Куда съездить в Челябинской области зимой: самые красивые места и маршруты для отдыха - kursdela.biz",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: kursdela.biz.",
+      "emoji": "✈️",
+      "sourceName": "kursdela.biz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVEU2TFBjenZCSi1KdTdnbFNOUlhWVm9RUFRNRGJjMl9GZjBBcGVLTU45ZTZWcUdyN3pwSnktZjJfcjRDRUJCR3RldDVGaklLUkZuXzJuckZYclg5cVR0ZlRROTcxZG9WbkNVdEhTWHlNOUZYSDFYU3Eza2c5QzBhYUlqVVhrR0o5UzFaQ29GQ3BHSXdEeFM0SVdLM09TZXU0WVludU51V28wb1lhUW1JNkxDc2xpNmoyVVFuZjgxdTJsVTZ0d1l5RmxTSVM?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-09T03:01:00Z",
+      "likes": 24
+    },
+    {
+      "id": "p_travel_news_3835339844",
+      "title": "Распутать клубок проблем, чтобы вернуть туристов в Хюэ. - Vietnam.vn",
       "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
       "emoji": "✈️",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeUdWSmN4WWdlQzhtUnRpNlItMlJQdjh4dlJ6aGozZ2puY0Y0NDlnUUFFd3dUZE9qTkY0UXA5TDBxSGhmMUphQUFtX090V1Z1M1l6UHdITGRlX183djdXdWkydE9JTm9OaWVPYVVSYUdHMUxRLVZCOE5vRFZnQVliZWFTUmZfTlZyMG1pTU5HQzlNMW9lQWZoaVZIMDZ4aUZV?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oQlhteHhHLTB5Q053LVFtRU95Ulc1U19HaENiOWlUbW1QeEozbkxSb21pRi1SSTlMdTdFUFhVa04wODh2RDl1Vk5TN3paQ2ltSmZTMkxRelg2Rk9RSW8xSHZneEY?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-08T12:16:19Z",
-      "likes": 78
+      "publishedAt": "2026-12-09T00:09:45Z",
+      "likes": 88
+    },
+    {
+      "id": "p_travel_news_2229990906",
+      "title": "На Амур — в автотур: регион запустит автомобильные маршруты для российских и китайских туристов - А…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Амурская правда.",
+      "emoji": "✈️",
+      "sourceName": "Амурская правда",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ3k1RnRPY0JkZ1dPYWNBX1R0TVpHcW5DdmlnbWZOTElZank1UExpTXhDWDQweDNXcjNvZHdFV1lFU0I0d094amN1RjJHV01feEZscGlvcncwOWRNM1JDcU03SS1PYXkyWWtmaTVqX0huMzVPcDJwQ3M3TGFJdEpYd0Z6NF9fT3NGM1l6WTFXSmM4UzYtUEZJVDBwblZ2cWRncVZOSWpoZWloZTBFdVNDYk5WTV9BRDUyanNPbFdsYTM?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-09T00:05:00Z",
+      "likes": 48
     }
   ]
 }

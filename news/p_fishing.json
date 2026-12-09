@@ -1,9 +1,53 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-08T15:32:11.114529Z",
-  "source": "google-rss+bing-rss",
+  "updatedAt": "2026-12-09T04:45:42.642638Z",
+  "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_fishing_news_1584048318",
+      "title": "Новые правила рыболовства в Хабаровском крае: запрет сетей на Амуре и нормы для любителей - https:/…",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: https://jurisora.ru/.",
+      "emoji": "🎣",
+      "sourceName": "https://jurisora.ru/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX0RhYjhwcW9hbjduWWp4Rlo1ekt3VGV0SjZ0NlViTTVSZlBBQXNaTk9pblBaLXF0VDMydUphWE1XZGlmZ1B4S083TFZmZ0xESVNrT2ZhdzRlWHlzXzJCT1ZKS0xnY1FSWkdPYVQ2U1hnQV8teVVSZU8wdG1nRF9GWkhtdXp5Z3Vr?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-09T02:06:11Z",
+      "likes": 89
+    },
+    {
+      "id": "p_fishing_news_808931867",
+      "title": "Сезон малоротой корюшки открыли на Буссе: правила рыбалки - Citysakh",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Citysakh.",
+      "emoji": "🎣",
+      "sourceName": "Citysakh",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9CSVVKVEtDTmp5VGt4b21KRFVSdldNdVA0WWVjMlFiWTY3blRhdTdyc1hocmdGNnZqLVlaeWV0UlhaTmJFa3c?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-08T22:32:02Z",
+      "likes": 28
+    },
+    {
+      "id": "p_fishing_news_945431641",
+      "title": "Правила национальной рыбалки поменяли для коренных народов Хабаровского края - Transsibinfo",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Transsibinfo.",
+      "emoji": "🎣",
+      "sourceName": "Transsibinfo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRnY2OWhIVndTS0tlYk8wYkotMWU2SjdySTViQWExWWNucHBoNmdZUW5xb21yZG1PQzNENVczYmlMbjhIRnczT0Ixb2ZGTTN4LUpuakhhZDN0eWxWTUVfaFZvNl9ZRVZGdTBZalBBVjhCNTFxaGdacjhWVElyUGRpQVdib1hmLWEtR01wN3pYYmpKMXZZb25vZ3lVNXEzeGY3eTNhQ0tfa3pUNV9CS0g5ZWpPQ1FacGRUTEVwYnZHVzhqRkdiQ2s4?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-08T21:40:00Z",
+      "likes": 88
+    },
+    {
+      "id": "p_fishing_news_4130824606",
+      "title": "Рыбак отпустил запрещённого осетра, испугавшись уголовной ответственности - https://jurisora.ru/",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: https://jurisora.ru/.",
+      "emoji": "🎣",
+      "sourceName": "https://jurisora.ru/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMzZhSllXQ1VkNVpSVjZoRmRxcmlZS1hrVUhTUk12by14SWotWGFJb1ZwYVZJZWhfdW5XSzdzdVpZc2xaMlRqSnRQbXhZZkkwN3FvMzZqTmZmQzlaWkNCTzA1YXpWeXNtUWZKR3MzYnNHcUpwVzczOHh0M3hfbjd4NEhiQWw2dVNreEd4X2xvUWkwZExPRTlfNmtOV3Y?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-08T19:57:20Z",
+      "likes": 8
+    },
     {
       "id": "p_fishing_news_1169897925",
       "title": "Под Гродно открылся «Клёвый пруд»: здесь можно поймать форель, приготовить и забрать домой - Hrodna…",
@@ -14,50 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-08T15:07:43Z",
       "likes": 30
-    },
-    {
-      "id": "p_fishing_news_470231667",
-      "title": "Не более пяти крючков и ночной запрет на снасти: правила зимнего лова напомнили рыбакам - komkur.in…",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: komkur.info.",
-      "emoji": "🎣",
-      "sourceName": "komkur.info",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSHZ6OFYxd1NqTk56M0hnZWFzWjMySkhOaDZKdWxFNGxaX00xUksyNmpqTGdnNTBucTBUcnhOZTVQdmFRU3FrZ1ZvV0hwTGptZTNkT0gzNFZobHBKaGtlclU4R2U5VFZFSURLNEJjdjE5SXY2dC1KRUJVWFdxd1ZoMVE0bWQ2WmtlcXlZWFpmTThleHRIVzliVnBkTUJxWkRrSjRTYTJrS2VicFFiSGtYUEZONHhiaExSb21PZmgyTU5JZVh3?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-08T13:00:00Z",
-      "likes": 38
-    },
-    {
-      "id": "p_fishing_news_3205452781",
-      "title": "Рыбаков штрафуют даже без превышения нормы улова: какую рыбу нельзя забирать домой - GSMinfo",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: GSMinfo.",
-      "emoji": "🎣",
-      "sourceName": "GSMinfo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS3hpNEk0STAycktJXzlzV1ItZVhnWDUtZ3BmYTh5UXpKMTUxd3VLUU1BVWJQQzFyTF9YZkdmaXg0THhZUUNDUFUtcC04eEVXTkxHNy1WVWUwenYtS1A5UHdmRE5Uamx6Z3g5cl94MzJvTXV3Mk10c01PMXNZYldwTkp1NEnSAYoBQVVfeXFMT3Z4VHBhRVRkSVNLNHZUSG4tc0gtb19YYVlaa2loblB4eVNoOTdkNmhZSk5VOWhra2hMZEIxS2cwLWkzUG02aktJb0E4N1NqNjl2NVRUY1lVLVlnU3ZkZ1RmcDhESTJ0TGNrNmhKOVhDTHFPaW5fUmN3WlVja1E2RlNScVZpUnJzZEpR?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-07T23:02:00Z",
-      "likes": 11
-    },
-    {
-      "id": "p_fishing_news_139244559",
-      "title": "Судак, окунь и налим: какая рыба клюет зимой в Новосибирской области и куда ехать за хорошим уловом",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: НГС.",
-      "emoji": "🎣",
-      "sourceName": "НГС",
-      "sourceUrl": "https://ngs.ru/text/winter/2026/12/05/76809475/",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T01:16:00Z",
-      "likes": 53
-    },
-    {
-      "id": "p_fishing_news_3152479653",
-      "title": "Зимняя рыбалка в Беларуси: какую рыбу ловить, снасти, водоемы и правила на льду",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: kopyl.",
-      "emoji": "🎣",
-      "sourceName": "kopyl",
-      "sourceUrl": "https://kopyl.by/svezhie-novosti/item/45572-zimnyaya-rybalka-v-belarusi-kakuyu-rybu-lovit-snasti-vodoemy-i-pravila-na-ldu",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T21:10:00Z",
-      "likes": 21
     }
   ]
 }

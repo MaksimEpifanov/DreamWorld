@@ -1,9 +1,20 @@
 {
   "planetId": "p_other",
-  "updatedAt": "2026-12-08T15:32:11.114529Z",
-  "source": "bing-rss",
+  "updatedAt": "2026-12-09T04:45:42.642638Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_other_news_3711855903",
+      "title": "24-летний итальянец стал рекордсменом Гиннесса, собрав самую большую в мире коллекцию пакетиков с с…",
+      "summary": "Необычные увлечения и темы вне списка. Источник: NV.",
+      "emoji": "✨",
+      "sourceName": "NV",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWjRUUzJ1T09icmZ6bVg3QkJwMFdlTG1EYjZNVDI2MGhDdkhMdXpkS0pkSTNPY24wME91UThhV2JMdGdoTy03RjRHYU4tY0I0anYxd3htTnZjTFh2bHJpbG9fb01uZWNldUNEcGY5UzBJVDdPVm9ETE92VWFjekt2VHdQVGdlQlRITmxOSFNycTB4TFZUZEtVRURJUDlwYldWMVFJanNjbTBxQk1FUVM0eTAzLXE2di1rSG1XUWpuV2thZ0ZI0gG8AUFVX3lxTE1WZ0hkODZRUHE4RVBYVmpjWS1CQ250QzBGdGxtZnBSRlZuSDczQ3JoQ29meFY1cEhlTDd4UmFhSnd0RHBoMUtXc0tsUi0xY1lOZG5fLUk5Zm1hdkF4bjdENE5tSXYtLTlCRGQ5ZFg0X25OeFNNTkFHVUhPOHM5cG9FWWlqYThVeXY2WTY3Z2lIMk1EcmJuWGV6NGVJOXFNZHRNMG45dVQxeFZudEFON2ljZXBaejhOTHR2Y19V?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-08T16:55:00Z",
+      "likes": 21
+    },
     {
       "id": "p_other_news_1240198456",
       "title": "«Хобби — это социальный лифт»: почему бизнес выбирает падел и триатлон",
@@ -47,17 +58,6 @@
       "tag": "Игры",
       "publishedAt": "2024-11-25T21:55:00Z",
       "likes": 49
-    },
-    {
-      "id": "p_other_news_2154849220",
-      "title": "Необычные увлечения детей Волковой, Безрукова, Пересильд и Лазарева: не все хотят быть похожими ...",
-      "summary": "Необычные увлечения и темы вне списка. Источник: Komsomolskaya Pravda.",
-      "emoji": "✨",
-      "sourceName": "Komsomolskaya Pravda",
-      "sourceUrl": "https://www.kp.ru/daily/27643/4994413/",
-      "tag": "Игры",
-      "publishedAt": "2024-10-06T23:32:00Z",
-      "likes": 73
     }
   ]
 }

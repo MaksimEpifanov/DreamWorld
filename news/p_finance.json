@@ -1,63 +1,63 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-08T15:32:11.114529Z",
+  "updatedAt": "2026-12-09T04:45:42.642638Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_finance_news_909800933",
-      "title": "В Тамбове обсудили проект нового бюджета: социальная направленность и поддержка инвестиций - https:…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: https://novostitambova.ru/.",
+      "id": "p_finance_news_3438962813",
+      "title": "В парках столицы открылась выставка «Финансовая грамотность сквозь призму искусства» - mos.ru",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: mos.ru.",
       "emoji": "💰",
-      "sourceName": "https://novostitambova.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tb1RxZkl4eU5QTTV4ODJ6OFJDZmVldE0tbTE2UkpvTTYzMDdscHE2REcwSDE5TmZ0a2lrRTZ2UXh3YXpRRDFiN2FvbUNkZ1c5djNmUUVVVjk?oc=5",
+      "sourceName": "mos.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hQXZYYlVMaWk3QTY0U3ZtSlVRdTMwcG83MkMtT3V2MEhpOUNvUG9MRzVoMC14WjYzWE1sWHkyN3RGWXFEcVcxNE5KaW9JTktr?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-08T14:01:21Z",
-      "likes": 51
+      "publishedAt": "2026-12-09T04:01:02Z",
+      "likes": 16
     },
     {
-      "id": "p_finance_news_1299897172",
-      "title": "Путин заявил о возможном превышении ненефтегазовых доходов бюджета на 2,5 трлн рублей - Электронная…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Электронная газета «Век.",
+      "id": "p_finance_news_696354161",
+      "title": "ЕС ищет, как защитить деньги для Украины от Ле Пен: обсуждают фонд на 395 млрд - РБК-Україна",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: РБК-Україна.",
       "emoji": "💰",
-      "sourceName": "Электронная газета «Век",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWXdUY2pZUXctM0sxY2VGTUVJOG1FY2VGTDA1ZzRhRjk3TFNZck5UOVZaNXJJejdzOEJVSU5HNmpnZklrMmk0Vk5zaFpTUktwZ25vNU1qWEVMV2NDVUltUkl6aDBvYnNjOUJndUhDSWJzbDZjQUl2anNqMTJWbVQ0YUFzSWhxRVJTcURtYnBORFl3V2hNVGpCN2wwUkR4TzhfSnB1RTV3SQ?oc=5",
+      "sourceName": "РБК-Україна",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONmVJbkhXdFhsSkZKV0VYcHB5TXJ2eGFZZ0tQa2R1bXB4R2hjMWszc0phemNsOHBfWDJkbnR1ZThpUEhfdWgyUk9Jd0RhWU8wX1FFWlA1MkJJcHR0UEFtUTZhTXB0RnlUTW1QM0JWdzl2dTBLNDJ0QnVabFB3NlphdDFGRk10QkY0dWFRRXR30gGTAUFVX3lxTFBQeFZQQURDWWpub0szVFpPR2xrN29vSWc4dm5XNTZZMU5mbzF2RU5ab3Jib0lWV0NPWkZKZFBpdEJIYS1WbDVOWHo3VUtWM3lYVUJPOWpFOWhPQVJmSGFJR2hnWElWYkxmc2NkRVd4QW9JaWFWcFRweDJpZGdRR2REaUZmYzhTci1aUkZOYWpNWWtJTQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-08T14:00:00Z",
-      "likes": 42
+      "publishedAt": "2026-12-09T03:31:04Z",
+      "likes": 76
     },
     {
-      "id": "p_finance_news_821009777",
-      "title": "Путин: доходы бюджета превысили план, а ВВП продолжил рост - Клерк.ру",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Клерк.ру.",
+      "id": "p_finance_news_2394967133",
+      "title": "Инвестиции сжались на 8,5%: экономика растёт, но живёт прошлым накопленным - Правда.Ру",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Правда.Ру.",
       "emoji": "💰",
-      "sourceName": "Клерк.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5iejhkSV9jVEk0TVY4OHRYVTJTRnEtQ1BJT1ZPZm9MVkFDV1dqSTBPS1ZsMDBWR2dvdUZqWXpzczhSQnJMaGh3bGx6emU0Zw?oc=5",
+      "sourceName": "Правда.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84cV94ZE44R3JBUUFJUjd2bEllSDdDRDBkMGcyVWU4cW1pREh2YjNnSl9tN1YtT3BtMGtqVUF3dzRpRzRCQ2hCa1VSTGl4NUxqSVRGb19Rb3czZWJpMVZPeng0TmFXOGptQ1lLRExibWpFNWR0TV91SlFnbXAxZVU?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-08T13:53:23Z",
-      "likes": 56
+      "publishedAt": "2026-12-09T03:12:00Z",
+      "likes": 21
     },
     {
-      "id": "p_finance_news_123625311",
-      "title": "Что рассказал Путин о состоянии российской экономики к концу года - Ведомости",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Ведомости.",
+      "id": "p_finance_news_3401493309",
+      "title": "В 2026 году доходы государственного бюджета города Дананг составят почти 91 000 миллиардов донгов.…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
       "emoji": "💰",
-      "sourceName": "Ведомости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTVUyTVRGV0g2WXdCT0F2T1lPNWJpelpDeEZzdW5icTNwY0FDU0FDT0ZmTFRINXFVc2JHQVU3dXhHS1RXWHBLQ1pIZjBXSHVTbHZuWjB4Y2ZFek84OFp4VDdvdGtuQ20tYjA5Y1JLYlAwMkdJZ1hYTnREZnBVYlVuOU91QUx0TWlqTW16UDl3VXRkdzg?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSjQxdXVMSzRTaU56Sm1DTEx5ZlJYX1pwSVJSR0xqZVRBRFByOHhTUEhFbmtVOGo5WG5FcDBueUVvdXhjVE53a2R2eVdWaGFNVW5nZml0NW9Ybll0R2pydENEQjh3cF9JNnU0UENVTWJtNDhybVZFT0hpcmdkZmNtTUtreEF6RlktN2c0Q3huVURubXpC?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-08T12:53:01Z",
-      "likes": 50
+      "publishedAt": "2026-12-08T16:13:35Z",
+      "likes": 49
     },
     {
-      "id": "p_finance_news_3285894965",
-      "title": "Финмульт «Смешарики: праздник по плану» в Москве 11 декабря 2026 - Мои Финансы",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Мои Финансы.",
+      "id": "p_finance_news_333615708",
+      "title": "Стратегия защиты личных финансов в условиях неопределённости 2027 года - IDNFinancials",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: IDNFinancials.",
       "emoji": "💰",
-      "sourceName": "Мои Финансы",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNE5LdFhESW1DMFFLZGN2aXhfdF92M2E0TGpXN1VNM0lsVmczZXI3Y2RQZFVyNGhOV2gydFgwam5naGV2NTZhdmRTNGNJc1VlaVhiTll2QTJaRGp0bUxHTGRFR0IzX25HNGpGeXR0QlN3S0w3VWdiNHhISG9IS0JXZThNcXI1dDkwcWxHeFlmWVgwY0MtMDhrQWwtQ3lPeVNfOVBqamdrZw?oc=5",
+      "sourceName": "IDNFinancials",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwRBVV95cUxOemc1VmhxQmdoQV9HeXdvYjBsTG94UHgwcS1XX2RELXozbVk5aW1NR1JLZlZVYXZfM3dZeXpVRUxUYVdNZm8zWWVEVHFfbHBuOHQxX3Z3OGFSek9NTEFScFZaZzB5d2hFVnk0ckw5V25oazZCWFNycVRCOGhfWkFlX0I0WU9OQk1GNFVqZWZTRW1Uc3JhMlprNGVxTzk2WGlRb2lURURNTEFGVXVyQ3ZPdEJkdVdsZ01iYXN3TW1Hd0FvU3JGakw3QVRDRGU0eUVpaDdJaEc0NXNlbkdBV21mR1FiRGRVbDQ5bjZZUTdqeVUyelFyU0VEVUNhclJuTk1mYWFKU0lEZ3JDMHc2bGRmMmVEZzVOT1ZTS1F6OEJTbmpJWG1kaGhjWDZxcldfM2NqeVFfX2x4Qk43TmhyQy1GTHhCVHJfWERDWHR4MmVBZHl5NUJadW8zZ3hocDZOdE1icFlUemdJeWZ3ODZWUTFrOEVTdE55MmtNdW5uLWJTT2RHNERyT2NEa2xyd2FZSlc1djZhN0NkYTBWX1JlY2hOdHlOOG5hVjA4ME05SUlTYjE1b1VBbTFtMk9GVXBuN1QxZFRLdW1wTGdINVZ3b3R1NW5TZFZZNkhHZnFTYWZrOF82Sm8xeVhyaGdIV21neDlpejM1QTA1TzdjZkhQTW1ocVF0LVJKeE9aZUVFbUFadEJqQ1M5bHJVS1VQVmc2ZjRMV0ZhbllCVEU2TU1qUnd3MEZlS05XUnM?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-08T12:00:08Z",
-      "likes": 91
+      "publishedAt": "2026-12-08T16:00:00Z",
+      "likes": 47
     }
   ]
 }

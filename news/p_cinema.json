@@ -1,63 +1,63 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-08T15:32:11.114529Z",
+  "updatedAt": "2026-12-09T04:45:42.642638Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cinema_news_2249148851",
-      "title": "\"Увидешь все\", \"Дебют\" и \"Мангуст\": главные кинопремьеры недели - УНИАН",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: УНИАН.",
+      "id": "p_cinema_news_2662152300",
+      "title": "Впечатления от проекта: есть над чем посмеяться! - Кино-Театр.Ру",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
       "emoji": "🎬",
-      "sourceName": "УНИАН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVEJLZzNTeDA3U1ExMVpzUDA1dFlITFZfYVptSXNOemJwV1VPMjQ4cUx1ZmxUQ1U3X3dqUEZhemJMak5aZ0xxTUIyWnVySlpkanUtSjZsTHRWTlVqZkRIdVhSVDJiY1RmMjQ1OF9yX2lxamxtek52ZnVYZlV4cU5QQ0M2c0cybnhkeWxhLWtCbm1leGVPdkJHNktLUnhtdWlZQmdxXzFENENiWHZyMjhKa2hPeTRaMUZKVnM5M2lQakdwTHdBTnlPbE1IY3RQaHlaTFZXQ3JXNWhhZ9IB3wFBVV95cUxNR3plZGVsRVhkWVNWbE9uMHVxN1AtVzFpOUFLeUJyd0c0aTV2T1Z2S3FvbDBnNDZTa1QxeE5xWmtYbVpKbUdybGhkcXp3bXhVYjZpdUJDUFVKSVJUNUwyZTNkeW8wVnlVWmhTMS1qUDQxX3ZfSFZaYmtPWGNJVEozSC1faWxuOC03RTZ2YkV0anJiV0dmNWIxSnJ3VDBWaTBuMGg2QUd2Q2ZuTkcybXd5TWJUWFVzWDBvTDhxSlpfMzVjajZza2dvSkZ2N0I3ajB1SEF4UEpkN2lzY0pJV0hB?oc=5",
+      "sourceName": "Кино-Театр.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tbzZQYXY5aEJkeWhwOXNtcXFYcVJGLVBwR1VZaHNTanJvTHVtYllDemtnenB5ZmhxQnFQRThTVm44UTNMSFVfNjRnTlBmR1Z1WnE1TDVwTQ?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-08T15:08:00Z",
-      "likes": 88
+      "publishedAt": "2026-12-09T03:38:06Z",
+      "likes": 39
     },
     {
-      "id": "p_cinema_news_31766386",
-      "title": "Кинопоиск подвел итоги 2026 года - Kinobusiness.com",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Kinobusiness.com.",
+      "id": "p_cinema_news_1370931091",
+      "title": "Кандидат на роль Джеймса Бонда снялся в «Гордости и предубеждении» с Оливией Колман - Кино Mail",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино Mail.",
       "emoji": "🎬",
-      "sourceName": "Kinobusiness.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6emtEV0l0b3pqdUlseWVpWHNMZzBaYThtYng1ajY1VkdHaHdqZHVBOF91YXNnU19IYUZiSFhRQXNIb1VpSm9OMnl1QXpJSk9KQmRqdGRHRHpQbGJhcnhWbW9nNGk5eERhX21PM1E0UEZvYmszS2c?oc=5",
+      "sourceName": "Кино Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUXNNUF9yNmtTN1VQQThkUTdIeWQ5QkxfODZzUm5Qc181dlh3ODh2bGp3OWduZzNNdmdyOGZaTTNQQlBBMFk1MTNZQ2dHOEFiN1RSZXgwOUxQSWFTeDRvZ3ZvaDNBd2VRTTJIMHhaRWhaZklrUDM4ckdxLWZPbTZqNGZmM193NkpIZ1BQamxFbEIyVG5jNEYwZFVNT0FxQkxCNTJ5aTJ2akkyWHZoM3RJNWRndHlWdjh4NkE?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-08T14:45:40Z",
-      "likes": 34
+      "publishedAt": "2026-12-09T02:14:44Z",
+      "likes": 53
     },
     {
-      "id": "p_cinema_news_1776179260",
-      "title": "«Тайный знак»: ТВ-3 покажет премьеру мистического детектива - tvmag.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: tvmag.ru.",
+      "id": "p_cinema_news_3484762367",
+      "title": "Вышел финальный трейлер нового сериала о Гарри Поттере - prospect.com.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: prospect.com.ru.",
       "emoji": "🎬",
-      "sourceName": "tvmag.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSUlCcTVVaFVkTDRPaEF6Sllhb1J6Tk00OWVEZFhoTkxWb1FmM3Z0UENBV3Z1UTdFbUFLV0d1MXZkcFpGWHlTcWVRNUZheS01N1ZEaklyY2ktUUNrLU1YNURWTDhBei00RG9fNVRlajRTbjFXYWtOX3lUOENVS1lUVjM0dm5MR1JSQ0ozOUd3VVRWbHNZVm14c1FjQVpfRmI1Y3Rpaw?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYTNmV0NoSi1ud0ZmNF8talZtaDdpSTBvTm51Ylg5Y1VzQUltRTlRMURWdUJ1OHZEcDdFT2RMNlpaZHZCYm44Ml9CSDZlbXo4TUJWaU1KQ2NKbWJ6ME5XOFJzQVp2aUFZd185LTA4TnVYVFdrVFZ5eEtvN1RXTXJGOEE5QmZsRktuWXhqN1JZY1l3MzFad3lSeG5VTVU?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-08T14:40:37Z",
-      "likes": 72
+      "publishedAt": "2026-12-08T23:23:44Z",
+      "likes": 53
     },
     {
-      "id": "p_cinema_news_2542981057",
-      "title": "Смотрим продолжение: ТВЦ покажет новые эпизоды культового сериала «За день до» - tvmag.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: tvmag.ru.",
+      "id": "p_cinema_news_2942184559",
+      "title": "Телепремьеру сериала \"Сталин\" на РЕН ТВ посмотрели 18,5 млн зрителей - prospect.com.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: prospect.com.ru.",
       "emoji": "🎬",
-      "sourceName": "tvmag.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPODlkOU10WThlbjhCVVZnZkVHWGRkWC1qUW0wVlFreVloQzNLQktQMlp4NkFrWkg2LUlIb2RLR3BUV1RrQWVVNlVtbmJBeERDd3ZvT0pwZ2Riek1pMXAzTEJVNHpSVnNPcEtaVDc0SU94NjlneHo2bmF6Mlh4dV9aRUtaemNmU0Jrc0xOLWpwaXVfSHVIVVF3Z3VDaWpGOGl2?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbTNJY0huaEdYVmZYOUQ0cEp6ZW8taGpkQnpwSTJmXzlpMDFzUGtPUGhtelJlUnNIXy16S3FvYkgwSGJaUXdmVjdhU1dfVnRHMGJhWGFsS1dLWlUwdnlfZkdCYWlIU1VGV3AwTUEzTDhPUEp1VlRBTTh6b0piS2RHYWVLeTJfYUt2RGRmY3hHUDk0NmdVWWVCOWdDUmg5c0FQOG1kSWR4UTNmdw?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-08T14:39:56Z",
-      "likes": 74
+      "publishedAt": "2026-12-08T23:16:24Z",
+      "likes": 50
     },
     {
-      "id": "p_cinema_news_709680986",
-      "title": "В Москве пройдёт 11-й Московский еврейский кинофестиваль - Сноб",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Сноб.",
+      "id": "p_cinema_news_2732699124",
+      "title": "Кинопоиск назвал 20 самых популярных фильмов и сериалов года - TechInsider",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: TechInsider.",
       "emoji": "🎬",
-      "sourceName": "Сноб",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN3E0bVNOanNWdFBMYW96aXloeWlyNGpWTEZXLU9hRDZQVmk0WUxPYjBOc2RqVGRoZEFIempnSllhdnNXSWFxRC1QXzRkRl85WjhsQ2FFVURVX19vSXRDdHRkU2xhV1NrOXhHd1pqRHhuUTlpVDBWQ2pnVEZFUTBQeFBYZ9IBQkFVX3lxTE9VdjJoekdCRDdWUXJTUk92QUdCSGx1SS1xS0czQjcxMGhueTg0dTNnRVVidW9WaWVXQ3Q0dS1BNzVMUQ?oc=5",
+      "sourceName": "TechInsider",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVWhTNzNkUzJpNlRUMVl4eHRGTFVocXhIN0JEYnFac2xCYklxQzZzU1JmODE5N1pUV0RZc0paWGJTWndKWjc1SVBMVWVlcGEteHdzZDRlYURHenhSZW5mdmQ0eDdCLXNOXzh1M1FoSWpMbmxYVi1nT0EyMnJLSWxSd1FtVlA5MG44aF9NVDV1RHIySmFsWDR3TktrZnVqQkFBSnVWdWMyVldnZw?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-08T14:08:38Z",
-      "likes": 12
+      "publishedAt": "2026-12-08T21:34:00Z",
+      "likes": 47
     }
   ]
 }

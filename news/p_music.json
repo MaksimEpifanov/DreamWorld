@@ -1,9 +1,42 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-08T15:32:11.114529Z",
+  "updatedAt": "2026-12-09T04:45:42.642638Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_music_news_3854782870",
+      "title": "Альбом «Wildwood» выходит в цифровом формате, также объявлен релиз на диске (новый закулисный ролик…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Animation Magazine.",
+      "emoji": "🎵",
+      "sourceName": "Animation Magazine",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTUt0Y1NtTlpWRTVkZmlLZkt2QUJRMmpydDlaZjdCUlNsUWgzWWN4T2V5TVQ4MTlhRW5GMVpJU0JzTjJrYWEzYzkxVWJKdWZXMVI5T21mY3FReUU4WFlZNGY4QVMzX0RURkFTVUw4VUxJUm9RUVV4SlVNRzJuQ1czMlVMZVlIRVU4al9QNUpMS0VZWDd2M1J0c0Y5VFFrZWhHLWFHY0RnTQ?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-08T23:07:00Z",
+      "likes": 20
+    },
+    {
+      "id": "p_music_news_3727268176",
+      "title": "Miyagi представил клип на композицию Zatoichi с нового альбома SUSPENSE - Осетия ТВ",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Осетия ТВ.",
+      "emoji": "🎵",
+      "sourceName": "Осетия ТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ09YSkl6V0dpTEdWZVc4SEt1bmJTb0pnRTlMdjB4ZUt4eWtkeTBGY3ZXcjRqcnV2eXVSRFJLbWF3MVltTE5zeGRyZnZQbGx2cGU5Z3pzUnpJRC15Zk9kRGFzS1ZWUzFYNnZVZmxFMl92aGNETW9uSFBtVmlmajhOeC1DbVJSR01Fc2xaanZ0aWpFdmtXazJwNjcyVVE4V0VVdzVpUWNVM0s?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-08T20:22:48Z",
+      "likes": 39
+    },
+    {
+      "id": "p_music_news_1809336854",
+      "title": "Макс Барских презентовал десятый студийный альбом Не говори никому - Апостроф",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Апостроф.",
+      "emoji": "🎵",
+      "sourceName": "Апостроф",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcDJhczdETkhlNXdMaXFPUEQyUGpwQUcyb09GODR4Y3BiMk5RWVg5RjRWZmVQaWhSeHlXeGlRa25fRVJObDhxM0ZvLUw1TXc4bUFWNlJGUXFQX3VkMWEyOXB5ZFFXMVdyNXRCcEVqZWp2czNiOXdYNDR2QmFlMWRoOVVTNVJuRmNxS2RYdkpXS1lIenBPWXFpeml4LW14V3BJQ2tQbzctandTLWt6aG11c3ZOOWZqck9IaGh3NdIBvAFBVV95cUxOcDJhczdETkhlNXdMaXFPUEQyUGpwQUcyb09GODR4Y3BiMk5RWVg5RjRWZmVQaWhSeHlXeGlRa25fRVJObDhxM0ZvLUw1TXc4bUFWNlJGUXFQX3VkMWEyOXB5ZFFXMVdyNXRCcEVqZWp2czNiOXdYNDR2QmFlMWRoOVVTNVJuRmNxS2RYdkpXS1lIenBPWXFpeml4LW14V3BJQ2tQbzctandTLWt6aG11c3ZOOWZqck9IaGh3NQ?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-08T14:29:07Z",
+      "likes": 29
+    },
     {
       "id": "p_music_news_592245596",
       "title": "Гитарист Radiohead Джонни Гринвуд и израильский певец Дуду Тасса выпустили альбом Jalsa - NEWSmuz.c…",
@@ -14,39 +47,6 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-08T13:52:39Z",
       "likes": 16
-    },
-    {
-      "id": "p_music_news_3727268176",
-      "title": "Miyagi представил клип на композицию Zatoichi с нового альбома SUSPENSE - Осетия ТВ",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Осетия ТВ.",
-      "emoji": "🎵",
-      "sourceName": "Осетия ТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ09YSkl6V0dpTEdWZVc4SEt1bmJTb0pnRTlMdjB4ZUt4eWtkeTBGY3ZXcjRqcnV2eXVSRFJLbWF3MVltTE5zeGRyZnZQbGx2cGU5Z3pzUnpJRC15Zk9kRGFzS1ZWUzFYNnZVZmxFMl92aGNETW9uSFBtVmlmajhOeC1DbVJSR01Fc2xaanZ0aWpFdmtXazJwNjcyVVE4V0VVdzVpUWNVM0s?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-08T13:28:51Z",
-      "likes": 39
-    },
-    {
-      "id": "p_music_news_1259687717",
-      "title": "JANE AIR показали исполнение песни «Нелюбимая» с оркестром — НАШЕ Радио - НАШЕ Радио",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: НАШЕ Радио.",
-      "emoji": "🎵",
-      "sourceName": "НАШЕ Радио",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSzctTnMtSkU5VS1kMFY2WG8zS084MzdWYkdmWUNYWGw5Y01HU2wzUldsMVR2dFRGYWw5dF9DWHZpQzY3bllZcFVxSFNaRFEzbmpZandtMlQxVjNBRy00MEFlR19IZ1J1N3hmZXMtYl93dlkxU0RySEdYaGNYaVRNQjdKSlN0ZThBNVNKa9IBkgFBVV95cUxPb3Q4QXhLTjAtWHB4bXBUX24tTllYMm9zLVpqN0dWalNtN0F5WXZGY2lzVVViRjdBenZ3eWNLbEktZVV5SlEwSkgyYW1OSTNMZG1ITmtuVTZDQnpldzFNY003cDROUGlncGZ0UGNhRHR5QVlOQkI3T3lBQU1qTlRqYXpuQWVKRHpxYUg3UmN4OXhCdw?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-08T12:46:18Z",
-      "likes": 43
-    },
-    {
-      "id": "p_music_news_1722431503",
-      "title": "Вышел в 1973 году, но до сих пор входит в топ-чарты: какой рекорд побил культовый альбом Pink Floyd…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: ФОКУС.",
-      "emoji": "🎵",
-      "sourceName": "ФОКУС",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLV9nRlprdFJMWkJ5OWs2SlIwaThjVEFSNTRoNXpFNDNBbWNFWXF3bWFjN0Faa25LNmc4SW93TVFaSlRUNXhXWW5tOXB6SDlqbkRzLURZX0pHV1dFWnZ5NjVzQXowaXBnbjEyX3hXSkRzRmNQcHpzd19VcGJrR2llUXM0Z1FJcWl5a2NHd0VuZmtCYWNlX2p6UTgzbVRJSHh5ZW1QdDVGY3dIc1UzSFlyYTQ5RGZZaTVFNE56Y2Jpc1V6Z9IBxwFBVV95cUxNSXdlNzM2R19qdU53Q2ZHQU80d3dyeDY0Q0pNSGdTcmNVdFB1RjRRNXEyVGh3T282Vi00Yk15ekRjZEt3TEVwWExmVHNuZFFtMnQ4MW4xd0ppcDJkdnBrWF9QQnZ3Rmo4U3NZZFZXeWlTakhiM21kOUJiNHh1elJra2JwV0hOSjctOHBJRTAxREQ4dWE5QkI0N1paU3BnZ1lPdnpOalI1ZVB3WWVsVEwwNmRSVWZQV1FQMm81MFhUb1I4aVVkWU9j?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-08T11:54:00Z",
-      "likes": 88
     },
     {
       "id": "p_music_news_2794423355",
