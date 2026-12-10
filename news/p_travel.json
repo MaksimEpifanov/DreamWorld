@@ -1,63 +1,63 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-09T11:17:25.147835Z",
+  "updatedAt": "2026-12-10T14:27:45.124373Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_travel_news_1050254386",
-      "title": "Более 60% россиян, планирующих новогоднюю поездку по стране, готовы доверить ИИ выбор маршрута - ve…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: vedom.ru.",
+      "id": "p_travel_news_4016801132",
+      "title": "Новый автомаршрут, конные прогулки и гастротуры появились на Ставрополье - Stavropol.Media",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Stavropol.Media.",
       "emoji": "✈️",
-      "sourceName": "vedom.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeVdvR3N5VWJZbXNld05VelRDOUR2SlBNc3Q2S20tTFRCUHVyOURUeEF1TzVPczZpNTNlelliSE8xa1NqMzZaclNORjRDRXQ2eFNJUVBKTE9iOW9WbmNJT0Z1MTNXVjhkS2xCVEZSd3Nob0N3NDlsajhUbUVjZFlOak5HMUd5YWYyRW5BR0dnM3k4el83SUFPdA?oc=5",
+      "sourceName": "Stavropol.Media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44TGxSejZLNlBLSDRuZzNZODlOOFh3dVV1eDNtSF9fVUJxdDBIVGhaMVNiZHR2eWVuY0d0eHMwU3NUQWpZRmJNVlBUWTFLdw?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-09T11:17:21Z",
+      "publishedAt": "2026-12-10T14:12:00Z",
+      "likes": 91
+    },
+    {
+      "id": "p_travel_news_2195489749",
+      "title": "Подольск стал лидером загородного отдыха в Московской области в уходящем году - radio1.ru",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: radio1.ru.",
+      "emoji": "✈️",
+      "sourceName": "radio1.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRTlQbnYxUnlsdWNDVUZ3Njd2N0NRNUtDWjVVblVlajRGNi1DMkF0MjZfRkJBUGgxODRzQmRQWk5JaWZhY1ZpWVU4ZDA2RGhCWi02aVJrQnVVRlhWUm5hRl9HakY3OHI5VWlVQUcxbURfZHNhRmx2RFVMdFF6THVIcDQ5TEFBQkxlVU9YZDhZV0VBcjN0bUVqYTBKQmZRZndGeDJKUV9SNDRHcGx0NjRfSDB2YnU?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-10T13:52:20Z",
+      "likes": 40
+    },
+    {
+      "id": "p_travel_news_272151295",
+      "title": "Цифра для гостей города. В Петербурге открылся Международный туристский форум 2026 - spbIT",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: spbIT.",
+      "emoji": "✈️",
+      "sourceName": "spbIT",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTHVBQnNzdnRxWE9ZQlJsa2VfaUVmQXpIbjZoRm13OExFQmJRZGpMbWVyWGdqaVNhZVNVWEFPbTZsLVU2R2xIZ2VIN0ZFRmhmakE4SFhYaEJzUlloMXlVYW5RcE9XX3BWVHVoNkxtanNTMlN2Zm1GYmh2TXZ1cmVWXzBpbjItbTdfekhsalNTVXlWRTlNeUI4ekp6MENLY2ZkdGpReVJXcEtncHgzc3RQdmlVU1JkZw?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-10T13:27:21Z",
       "likes": 35
     },
     {
-      "id": "p_travel_news_1423966938",
-      "title": "Опрос: 60% россиян готовы поручить ИИ выбор маршрута новогоднего отдыха - Толк – новости Барнаула,…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Толк – новости Барнаула, Алтая и Алтайского края.",
+      "id": "p_travel_news_1478663689",
+      "title": "Уровень удовлетворенности туристов в Петербурге вырос на 10% - radio1.ru",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: radio1.ru.",
       "emoji": "✈️",
-      "sourceName": "Толк – новости Барнаула, Алтая и Алтайского края",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQms4NXhmRlBvRmJlREhPcjFMcGxzb3ZPRURWVlc0MFNBdTNKSHZHdzE5SHVDaXRWb2paS1N0Vk82bm5meWJ4WGdFMXI2Zmd0UWlBLVhmY3hrUllIVVVyRmhfaXpCaTRLNXZ6UFl6SlZzWEJJYlhRYzNoZHk1TTRZWk5ZbHZDQVo3UklCRGNFdklBRGR1YzdYRG5nRmZxVXNZdWw5cEg1QdIBrAFBVV95cUxNNklHb002cVYwaU9TcE9IYlJVV1JoZ1Y3MXRSb1J0eGIxQjJlMkMybnMyVzVZaTgxekh3eVBUSVRoNTFRa19sQW9SZ2xoVW9VazhfZTZ5ZjdneUFnV2YzaG1ueVQ3SXFJdnF0UldUODNfcWdWYko3SEJ6cXZGb2pQcEEzb1BrS05ZZ1IwYlBRcjNUZkpXVlBtVDAtUUZSQzF2a1YzdGl2NVEtMVZw?oc=5",
+      "sourceName": "radio1.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb2QxbUhXUktJRWtHbVpQc25ON3ljMG1Pc1BmbHVNbHdJTXpOeFhHVUd0SW80bkNQNU9IbW10Nm5yemRrMjgwYmJ1Nl9aa0xfbGtVekVEeUFJdy1udk1UNm0tSm91UDg4WTJhU0NWVGFGWDEyYjhpRE1PcFl1M2JjTnd6YnlaMFU5b3YzaG1vbzdlcGVyTEpFbQ?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-09T11:00:45Z",
-      "likes": 79
+      "publishedAt": "2026-12-10T12:20:29Z",
+      "likes": 92
     },
     {
-      "id": "p_travel_news_764317599",
-      "title": "Более 60% россиян готовы доверить выбор новогоднего маршрута нейросети - vsluh.ru",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: vsluh.ru.",
+      "id": "p_travel_news_1412350637",
+      "title": "В Мурманской области утвердят турмаршруты со специальным сопровождением - Национальные проекты Росс…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Национальные проекты России.",
       "emoji": "✈️",
-      "sourceName": "vsluh.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTjYwTkZIQXo2UnJiNzJXU1NKejNlYTVJbFJwODdVZFE5UDcxN084T0JIcnVodVF4Wk02Ql9UU0o3aVM4cHIzdnE5SF9JX2VtMThlSkV5eHVtcVJfSFFFcWVHdDZ5SWJFVVRFVHE3U3U3MzJabWFPQVJmZFZYNU1LNG5lMW5OcHE1dl9ESDRLWG1NaEgxYlNUa2NxNDZmLWNHMzNOaWZROFpmcXNVZU5F?oc=5",
+      "sourceName": "Национальные проекты России",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa2JHVXMtQnFsNEc5cVZHbnp6cnhobE5YZWwydC02ODVLdEdUZzRxeHhkSzFKdTVTR2NmLVBjMnVoN1ZQcHlDOXByQzdpUmJndkFua3oyU292cGE3cHAwdmJMN2RBY3hWSkllbHNiZWtiMFBoaVpMZjhQdVE3M191S3RVb05HV25VR1BfSHFTZkE5SkJCcU1kUVRDd2FIWDJ3WC1NYlJCMkI1VWJpa042eXhlTkd3TGNPWUlHazk1aklWam01?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-09T10:30:11Z",
-      "likes": 69
-    },
-    {
-      "id": "p_travel_news_1589247730",
-      "title": "В Волгоградской области продумали новые железнодорожные маршруты для туристов - Родной город - Волг…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Родной город - Волгоград.",
-      "emoji": "✈️",
-      "sourceName": "Родной город - Волгоград",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcUg3Nkt5RHBIQzJoR0pXTDIyNFhfSU5ZNkM3ZTZVRlQyenlldmtqaUFESXBzOWtfQTFmbS1wUFFRdnpVel96UTJGalF2Zmx6a3dlckxmY2ZEUGltczNPSGFIYXRrcmVLbHFNbUVzMzI0cktURmt0cDJMWm1FbjNERnloSk40QzA2MENJcVRKWHNhcTNHLXVzU04xUlgxeGo4N3R0cTZ0eVJGdjdy?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-09T10:29:18Z",
-      "likes": 28
-    },
-    {
-      "id": "p_travel_news_4191544579",
-      "title": "Музей обороны Севастополя представил экскурсию по Центральному холму - Туристический портал Республ…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Туристический портал Республики Крым.",
-      "emoji": "✈️",
-      "sourceName": "Туристический портал Республики Крым",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBteGJZaW1LLWUwVHAwTldyMlU2YURUMWxjdFREQzhQVGVGMk1NOWdYUHR5Q3dHMjQ4WlJLWUwyUHRhVl80d2p5ZzRHUUhZU1p2U0ZBa29mTU5BVUdLMVhLMUEyeTA?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-09T09:55:00Z",
-      "likes": 45
+      "publishedAt": "2026-12-10T11:20:06Z",
+      "likes": 81
     }
   ]
 }

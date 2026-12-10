@@ -1,63 +1,63 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-09T11:17:25.147835Z",
+  "updatedAt": "2026-12-10T14:27:45.124373Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_finance_news_3522544674",
-      "title": "Госдума приняла в первом чтении законопроект о зачислении доходов в бюджеты регионов и муниципалите…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: InvestFuture.",
+      "id": "p_finance_news_1043759132",
+      "title": "Инвестиции в экономику Вологодской области превысили 162 миллиарда - prospect.com.ru",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: prospect.com.ru.",
       "emoji": "💰",
-      "sourceName": "InvestFuture",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcDVINEJXM0NGYmxhdjA5eUhvSDUzdGZhY0RKV05kQmpaU0FxN0dYbmZjR1VyWjNFb1ljT1JUUVpMZU5QY0VPN3hMT3NsZkVzQWIxM3RrSHlvcG5uS09wNVRGVmxqRzQxcHl2M09saEtZVkhoanhsdElmMVpCam1YbDlpOWhNTU1MZEtxNDF6bFktZWh6c3pvYW9IYlJvMkU2NzFNbFBNejlkNUIzUzZDaEd3UDFiTzNKS01kaEtVNTNwVTlXNXVibXc5bjB2M29MN1lDVTA5OGJjNGh4MDBxYnZnSERjX0paa3VF?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTndwdmIxVEJmYUxLZkxGQjQwZGlSTXozNXdsVGdwTjFoMXNITnFhbVVKbUxyUG1WMmRKT00zT3BpSURUSm1LMl9mNGswS3JqRWk5bHNhZ3I5MmVLMzNBeFEtMGYzSm03cWNVYW53VlcyNzl6YkhLRjF1Ym5NSXVnRDU2YlVSR2hXQVZNTno2SjlUVVVCUjJua2s1T01pWHRQLVJ3WTcyTy1KakoyZEE?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-09T11:14:34Z",
-      "likes": 74
+      "publishedAt": "2026-12-10T13:41:31Z",
+      "likes": 27
     },
     {
-      "id": "p_finance_news_2815870219",
-      "title": "Подготовка к финалу олимпиады «Высшая проба» по финансовой грамотности 27 января 2027 - Мои Финансы",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Мои Финансы.",
+      "id": "p_finance_news_2550768415",
+      "title": "Экономика Кубани показала устойчивость: бюджет края превысил 506 миллиардов - Краснодар .BZ независ…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Краснодар .BZ независимое СМИ Кубани.",
       "emoji": "💰",
-      "sourceName": "Мои Финансы",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbmo5Qnl5cTFBSUhoU1JRRHZxZGJHQ0FMR19CM3JlVld0OW0zYWx3VHB2aTZ5LTRPUndlSjlHaGY0MDJNTWdPajNnQ0NDRTJrakU0Y05EQjBMc3dJRkFhbmNVX2RHLXlNczFiSWFBcnI1d1pkcUt3aFZEZTgtWERPWXpyRVIyZThvRm9SM0kxS3lyOExSY1FHYXlGb1h0YlhMRjBVVTU1eVpIVk1VNmVfUWVTZ3AxZ0Noek1kdk95N0s3T2ZEWTgwcw?oc=5",
+      "sourceName": "Краснодар .BZ независимое СМИ Кубани",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWWU4Q3R2S05Fai1zYUNNVzNGc2tqUHA3N01oSHExc2VyN0cybGVrNkRqRUk1RjUxZUoweHR5ZXBHSXVJRzNNSk1XX3d1UGJITFZhV3Eza0dwckI2dEN2WDdwNTJSVkQ1SkhuQUduTWotZW9qRDZlMzRsSmZPTWVRSEJicVhJenFXQlo2MmZSNG9YSnRQWkVDOXJ3TV9yd0JvOXZqWUtiazNUUWozeURDLUVEMGg?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-09T11:01:57Z",
-      "likes": 57
+      "publishedAt": "2026-12-10T13:27:41Z",
+      "likes": 33
     },
     {
-      "id": "p_finance_news_2620570917",
-      "title": "Военная помощь Украине за счет союзников: что меняет новый оборонный бюджет США - Мінфін",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Мінфін.",
+      "id": "p_finance_news_4004823085",
+      "title": "Экономика Москвы переходит от фазы адаптации к кризисам к экспансии - Выбор народа",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Выбор народа.",
       "emoji": "💰",
-      "sourceName": "Мінфін",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43VDlEQ25ham1zRjJYUnVrUkpLRTVlVlFzY3diYlE2VlVQYkZQZXVEeDZrMHRodWloNUhsNlRsc25QVXBwRWlzYUo1dGZjUmlOMndXdHNB0gFbQVVfeXFMTkR0MGpTNFVWSmV0ZUVQMUxDdTQ4bVA5ME4xdEdzekhVTDhfUUxuTTBfa0xNSFJhQmVPejhfdDdJNEZiMWhvUWRCdlc2eVh0U0FtVmRXS1VsRVlscw?oc=5",
+      "sourceName": "Выбор народа",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPclh0dElBTXRMRVdIeDZ2Y2pkNmNXRVJFQzZsZGtxV253blJJNE4xRG1neHB4WmNidnpiZzB2Wk80aWtqVk54MmpUSXczMEhOanh0YlhVTzMteGw0dVJsVDVPc1R4Q2lnT0FxdEhtTlh6ZzUyNy1HU3FEcHY3ZmdRUVBhUS0zNVpfelg4NndWa2pyQ21rQW9acTkwT3ExNWlkcTV0NzRpSk15ZmlHSmpMeW94UjBOel9ONmNfTmxhUWpBMWpicUtYbg?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-09T10:38:00Z",
+      "publishedAt": "2026-12-10T13:02:52Z",
+      "likes": 33
+    },
+    {
+      "id": "p_finance_news_751925504",
+      "title": "Путин назвал МСП частью экономики, которая стабилизирует её работу - Реальное время",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Реальное время.",
+      "emoji": "💰",
+      "sourceName": "Реальное время",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN21rc2NVRXRlTThsVHN3aXg0bUY3Y0tQV1QzU1NMcVpRTGJqMWRDc25Td0ZiaFZHOWRNNVhQVU5ZNF9MRzNJYnEwTC0tem5sc2FPTUZheVViQi1FZGk4RmhHWE5OT1o2X2xOYTdwb1ZBNlRfYk5EWHVkVUVKTUVpcDdPQ2p3Z3Rsa1JVcU9FUVJVbkF0dW02Q3h4YUFBeVpadDk3R2pB?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-10T11:12:00Z",
       "likes": 46
     },
     {
-      "id": "p_finance_news_2636579745",
-      "title": "Как расходы на красоту могут превратиться в инвестиционный капитал - Freedom Broker",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Freedom Broker.",
+      "id": "p_finance_news_1861391149",
+      "title": "На зарплаты, лекарства и не только: на что в Мурманской области потратят бюджет в 2027 году - Хибин…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Хибины.ру.",
       "emoji": "💰",
-      "sourceName": "Freedom Broker",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd3I0OXRQeVdsSTlfdlJpbVNqdy1FUkZGd3hpYnZNUll3MUNrc2g5Sml2YzVhVHhPbHFSWVRDc2dqbXdZZGFBb1I1UF9xX0RSTVBQNVRiSXpQWmRSSVAwZy1NZm4wcEt4cDlBQWk0U3pKT3ZnQWpHWGVqT1Z4QkZaY3V4QWhxdTUzOVJJSkwyUFJNemJjU2hHcFhwSTFnQTAyV1M5UktkLXJqa2l0U2lLVTFUYTgwSU1DRnc?oc=5",
+      "sourceName": "Хибины.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOS1J1ZGVSM01Ra21IbWlBMGJZOEpJYkptaHBtMEZoRDFuUnU5QzMwTS1iRl8xaWt1ZkVfSEx2b0tEeWNPb2pZMlp5YUh0VnVSUk1Ha1d4dlpqUWdhTlByVXhXMjZjcU50U0JmQVFfQkJmaFpvZHlKUTg2RnI5VUdJemZINlRKcGtHcnhGdVdVSGpwd3lkNFVjZWp0cjFKal8wMndfNHdPdmlabFVMUElxT3JUOHlRRzd0aGx3eExObkYydDNRWWUxY3d6NUVIdTJuSElscnNJSXZ5Si1QanhiSg?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-09T10:22:17Z",
-      "likes": 29
-    },
-    {
-      "id": "p_finance_news_1273570281",
-      "title": "Событие. Банк ПСБ проведет онлайн-форум по финансовой грамотности «Просто капитал» 11 декабря - Выб…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Выберу.ру.",
-      "emoji": "💰",
-      "sourceName": "Выберу.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYXdYQ0FZS25tR2FMc21oTnZBOU9Yb0gtcHoxQWlGLWl3RlZWTTRSbVdIakxWSFA5WHZpQlJIaWtRb241NlNxcExjZmh4eWlKcnB4TFEtbjY4NHlVYVdoUlIwd2FtVjNEZ2xOaG5ndmhXWF85ZTZSc2xKOHlYcVBON183LU55Wi1DSEtyakFZdWFLZmhlVkZXeDZBNUluX0hEMV9aVFdkQzFjUEhMVFd1ZnFCbXdHV1RyTWp5ekpWVHFMQQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-09T09:50:43Z",
-      "likes": 6
+      "publishedAt": "2026-12-10T11:11:00Z",
+      "likes": 64
     }
   ]
 }

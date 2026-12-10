@@ -1,19 +1,30 @@
 {
   "planetId": "p_other",
-  "updatedAt": "2026-12-09T11:17:25.147835Z",
+  "updatedAt": "2026-12-10T14:27:45.124373Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_other_news_3711855903",
-      "title": "24-летний итальянец стал рекордсменом Гиннесса, собрав самую большую в мире коллекцию пакетиков с с…",
-      "summary": "Необычные увлечения и темы вне списка. Источник: NV.",
+      "id": "p_other_news_2881750546",
+      "title": "Тысячи редкостей: житель СКО собрал коллекцию раритетных экземпляров — Первый канал «Евразия» - «Еу…",
+      "summary": "Необычные увлечения и темы вне списка. Источник: «Еуразия» Бірінші арнасы.",
       "emoji": "✨",
-      "sourceName": "NV",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWjRUUzJ1T09icmZ6bVg3QkJwMFdlTG1EYjZNVDI2MGhDdkhMdXpkS0pkSTNPY24wME91UThhV2JMdGdoTy03RjRHYU4tY0I0anYxd3htTnZjTFh2bHJpbG9fb01uZWNldUNEcGY5UzBJVDdPVm9ETE92VWFjekt2VHdQVGdlQlRITmxOSFNycTB4TFZUZEtVRURJUDlwYldWMVFJanNjbTBxQk1FUVM0eTAzLXE2di1rSG1XUWpuV2thZ0ZI0gG8AUFVX3lxTE1WZ0hkODZRUHE4RVBYVmpjWS1CQ250QzBGdGxtZnBSRlZuSDczQ3JoQ29meFY1cEhlTDd4UmFhSnd0RHBoMUtXc0tsUi0xY1lOZG5fLUk5Zm1hdkF4bjdENE5tSXYtLTlCRGQ5ZFg0X25OeFNNTkFHVUhPOHM5cG9FWWlqYThVeXY2WTY3Z2lIMk1EcmJuWGV6NGVJOXFNZHRNMG45dVQxeFZudEFON2ljZXBaejhOTHR2Y19V?oc=5",
+      "sourceName": "«Еуразия» Бірінші арнасы",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE82LVNPclBCRVNWRE51WlVLZHp4STlaWVVCVGtiV3FkaGRkV1g2Vk83YmJjczF3Z3JIQUNFNmNvT1V6SjQ?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-08T16:55:00Z",
-      "likes": 21
+      "publishedAt": "2026-12-09T16:09:55Z",
+      "likes": 19
+    },
+    {
+      "id": "p_other_news_533308097",
+      "title": "Забота о кирпичах. Какие необычные хобби появляются у молодежи в мире",
+      "summary": "Необычные увлечения и темы вне списка. Источник: RBC.",
+      "emoji": "✨",
+      "sourceName": "RBC",
+      "sourceUrl": "https://www.rbc.ru/society/01/11/2026/6ae31bca2fd1a98b116df377",
+      "tag": "Игры",
+      "publishedAt": "2026-10-31T18:19:00Z",
+      "likes": 77
     },
     {
       "id": "p_other_news_1240198456",
@@ -27,6 +38,17 @@
       "likes": 65
     },
     {
+      "id": "p_other_news_1253303677",
+      "title": "Будем скалы покорять: какие необычные хобби станут популярны в 2026 году",
+      "summary": "Необычные увлечения и темы вне списка. Источник: vm.",
+      "emoji": "✨",
+      "sourceName": "vm",
+      "sourceUrl": "https://vm.ru/society/1297107-budem-skaly-pokoryat-kakie-neobychnye-hobbi-stanut-populyarny-2026-godu",
+      "tag": "Игры",
+      "publishedAt": "2026-01-26T03:00:00Z",
+      "likes": 81
+    },
+    {
       "id": "p_other_news_1886400431",
       "title": "Чем заняться в свободное время? Хобби в домашних условиях",
       "summary": "Необычные увлечения и темы вне списка. Источник: myJane.",
@@ -36,28 +58,6 @@
       "tag": "Игры",
       "publishedAt": "2025-09-22T01:00:00Z",
       "likes": 17
-    },
-    {
-      "id": "p_other_news_2063185312",
-      "title": "Лера Кудрявцева показала необычное увлечение 6-летней дочери",
-      "summary": "Необычные увлечения и темы вне списка. Источник: muz-tv.",
-      "emoji": "✨",
-      "sourceName": "muz-tv",
-      "sourceUrl": "https://muz-tv.ru/news/lera-kudryavceva-pokazala-neobychnoe-uvlechenie-6-letney-docheri/",
-      "tag": "Игры",
-      "publishedAt": "2025-07-18T23:49:00Z",
-      "likes": 11
-    },
-    {
-      "id": "p_other_news_2598521672",
-      "title": "Марафон «Комсомолки» о самых необычных хобби россиян стартует в «Одноклассниках»",
-      "summary": "Необычные увлечения и темы вне списка. Источник: Komsomolskaya Pravda.",
-      "emoji": "✨",
-      "sourceName": "Komsomolskaya Pravda",
-      "sourceUrl": "https://www.kp.ru/daily/27665/5016372/",
-      "tag": "Игры",
-      "publishedAt": "2024-11-25T21:55:00Z",
-      "likes": 49
     }
   ]
 }

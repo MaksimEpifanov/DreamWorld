@@ -1,63 +1,63 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-09T11:17:25.147835Z",
+  "updatedAt": "2026-12-10T14:27:45.124373Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_animals_news_1064442702",
-      "title": "В агрохолдинге собрали гуманитарную помощью для животных - Усть-Лабинск Инфо",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Усть-Лабинск Инфо.",
+      "id": "p_animals_news_851695011",
+      "title": "«Сбитые израненные животные могут неделями лежать на обочине». Как зоозащитница спасает собак и кош…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: 56.ру.",
       "emoji": "🐾",
-      "sourceName": "Усть-Лабинск Инфо",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM2tKTUFLbUVXaWZmdlVST2RMY3F1Q0l2TXhJWjNUQzFGUTZhZkhBN0xESzhsQUUzcHlQbUxsRkZtclZ0OFRxYWdDXzkyZW5vTkVuNTBXSHM1QTdWVnRCcjNIaXFkb1E4bW0weUJFc1c3TXE3TTREel93RURoVUNyYUdqNG1zUkFjaTZlTm02ajdyb1k?oc=5",
+      "sourceName": "56.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NeU5sb0pxOS1CRWVUaGswcGx6QzNmNVNjcjFHY0xicklTbmxlZnBJY3hId295SUZKcXZCSzBTdVI3NkVvRzdySEY2NDBhLXJWM2UxejFKdVRydDg?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-09T06:34:46Z",
-      "likes": 54
+      "publishedAt": "2026-12-10T14:00:00Z",
+      "likes": 6
     },
     {
-      "id": "p_animals_news_2522947747",
-      "title": "Маленький жест для большой помощи: как жители Можайска спасают животных - REGIONS.ru",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: REGIONS.ru.",
+      "id": "p_animals_news_3633166097",
+      "title": "Как помочь питомцам переждать салюты без стресса: ответ ветеринара - Новости Нижнего Новгорода сего…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Новости Нижнего Новгорода сегодня — В городе N.",
       "emoji": "🐾",
-      "sourceName": "REGIONS.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaGlCUjNaSzdMdnNPUTlBaHZQODZMc1ZicXlyWE1ydU1DVEw2UEpmOTF5LUdzWGZTbzR3dXJHemdmQTlCMUZTZ1UwZ3ZPVGREUTZUUWJGYnhlZEVBSjAtdHdYeUlCMG9CVk5aTWF5VmNWajIzNVN2UG5LMUZfTks2UXJWaHRlMzZzaktCaDdFUVo2aU5qdVpsYmtiSzVRRC1ueXhNbzdpOHZ4RFpqN25rNDhvdG9aSms?oc=5",
+      "sourceName": "Новости Нижнего Новгорода сегодня — В городе N",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcGtHLUV2bU4zOFhNc3RWTll5NEFtWk1xamFaR0ZhRjRlRkJSWnpzNU1WWDBxc3p3bUI2ZTNLMkxURHl1TnFaamdwdHNtLWlfeUhpQ1Npekc0VWN3cjJRTXJyWVZsSHFjNjhQTG5RZnVRUmpGLU1iczBKUEwzWmZwdzdUUzBPTDN4TWdvcWFxZFQ5c1g0NFNCSDYyMnFUWmM?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-09T05:23:00Z",
-      "likes": 71
+      "publishedAt": "2026-12-10T13:53:00Z",
+      "likes": 40
     },
     {
-      "id": "p_animals_news_1342658738",
-      "title": "На цепи, в поле или у мусорных баков: где оказываются животные, подаренные на Рождество - DELFI",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: DELFI.",
+      "id": "p_animals_news_1856396660",
+      "title": "В Кривом Роге на мороз выбросили краснокнижных летучих мышей: 10 животных погибли - Ukr.net",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Ukr.net.",
       "emoji": "🐾",
-      "sourceName": "DELFI",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMVFSNkZsNlB6ak9ZMjB3UWRSdlhycEJRd2ZXaEktX1RyY0I1Q1FCWXJOcFNFbUZUQmtUZFd2aEItSXRXUUlxcjMxWldSUmM3eFVOTVlsN29sWUZDTVhNc0pBckRTOW94OUZYeDQwdGI3ckZNRUstX0JrYnlvenZoak5INW1xNEROdU5vbFVsWEVMRzdtOGVzekRIUHZCNEhFc0ltbDBuZzYyOUhsby1SN1liNlo3by1qN2E5WjlzZmNvV3dibkJVeGhUdXhfb29XNDViczdn?oc=5",
+      "sourceName": "Ukr.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVQ203blhPVTlscDNJWUR2QURldjBZZFUtMkx1OUJhU1Z1aHZrNFpHU0lCdHRkUFNSZm1lLTI3emVYdnRjMmxNR3RpWUdOUkY2OTdabl9sUS11UzJEaVljbzNIajZyVXBW?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-09T04:02:26Z",
-      "likes": 8
+      "publishedAt": "2026-12-10T13:51:00Z",
+      "likes": 14
     },
     {
-      "id": "p_animals_news_567248110",
-      "title": "Приюты для животных: почему одни выживают, а другие стабильны? / Статья - LSM",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: LSM.",
+      "id": "p_animals_news_4110875317",
+      "title": "Сотрудники Госавтоинспекции и дети из Дно помогли бездомным животным - prospect.com.ru",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: prospect.com.ru.",
       "emoji": "🐾",
-      "sourceName": "LSM",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZnF4YlRyN0VuRXlvTWVXcjUwWUxUUDZzSVRIVTNNOS1qNWQ3Y3BXcFBSWWYxeEdGQXhhV2ZBNkNVNXc1ZVk0aFZWSGF4d0p4dGQ4MzBpNXdWZGtfVkZJMWl5SkFTRkRzR1NlQmNYR08yMmR4ckFjbjFib2lXbkRDUWZXaGg5S3RVbzZrNWRwNENNS1hGOUhCTmc5anVmcDU4VTM5WGFhSElfQ2JrNWlqbXpMNURSY1ZJMGdzWEpRbHpmejFr?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPekxjSjV3QVRaS3kxSEVRZ29mcktuRVc0VnV3X2hBanFCNkNVZGZ5QVJ5c1pNRXBiRlJrejFxMm0zb2N3bi15TlNoYUlpVksxRHV2YVBOWk9OZ3o3R1RnajNwUFhRWEdBZ1BYZXd1UTJIcmZHWllmT3ktdHFJb2NzUEpPR0ZZakNiTGtOTGprRDhTcVVIMS1mTWhZTmJuZjMzQ0hva0MxbE9LcmVmNFJ0Yg?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-08T20:23:33Z",
-      "likes": 33
+      "publishedAt": "2026-12-10T13:11:50Z",
+      "likes": 85
     },
     {
-      "id": "p_animals_news_1056943787",
-      "title": "Вот так будет выглядеть будущий Центр заботы о животных, который построят в Зеленограде - Москвич M…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Москвич Mag.",
+      "id": "p_animals_news_2974059536",
+      "title": "950 кошек и 50 собак: как живет крупнейший кошачий приют России - Толк – новости Барнаула, Алтая и…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Толк – новости Барнаула, Алтая и Алтайского края.",
       "emoji": "🐾",
-      "sourceName": "Москвич Mag",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUzJidWJQWWRhRnNuNWE3TFBiZ1h4RVN2cGxCWFI0VE1uRnRuY19ZSDA5c0tCNEhJWTdHcWU2YW03X3pCN25vci1sX2VzMnVHWmF4U0RuWXhSbkRKbG5EQmMxM0tQX0lPdGY1X19OSzFQSkJkVEctNU1Wc0dHNl9jaWRtWXRrd2VOQ1pEcEh6ZXkzWE5nV1hDckdWaHlfaE1abWg0aUlNMnVYNC1Tc1UtR3c0SGRiQmVnT3lfYlN3?oc=5",
+      "sourceName": "Толк – новости Барнаула, Алтая и Алтайского края",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa3J5cFBuV3RpbGFzalVqV2c0VHdiVWE1MnNHUXNjdkxPejR5X2JJck94V1hCWVlERUxVbWxtQWJjbUU5VUlGdkVtcnhjYUdxeklTNVBna1lJM2M2M0ZTYlNaQm5nQUFIZWtvcER2VEJVWGs1VUlnUjBxckhBU2FTWGM3VjFPNmtjd1FjMGJEN3JCbEFZTDdFVS1HQTYzR1nSAaQBQVVfeXFMTW90N3lMMWRFTTdMbk5pUnBmT0YyT2FUeDJOZUhNdFFvU0oyTlQ3andyajQyaG5Jamo5Q0U4R3ZUd2RYYU5pTExHV2JFcTVnUjZ4enRrWG1ZX0F5YnYxVlpUQ0JnQU4yTVVLa1JQSTk4TGt4a2dPNWZZaVNqQnNUSEM1QUNQMS1PRzJXT01MVFYzZmVZdlVGaTg5S1FPZ2VZNjlta0w?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-08T17:19:34Z",
-      "likes": 52
+      "publishedAt": "2026-12-10T13:11:00Z",
+      "likes": 61
     }
   ]
 }

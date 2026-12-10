@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-09T11:17:25.147835Z",
+  "updatedAt": "2026-12-10T14:27:45.124373Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_1815827838",
-      "title": "«Дай сюда, я сам». Microsoft научила ИИ управлять смартфоном - SecurityLab.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: SecurityLab.ru.",
+      "id": "p_tech_news_2853314724",
+      "title": "Xiaomi 18 и Xiaomi 18 Pro: параметры, различия глобальной версии и дата выхода - Свободный взгляд",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Свободный взгляд.",
       "emoji": "💻",
-      "sourceName": "SecurityLab.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zeHhMOWdVaW8wdzhYa2VCQmZGR0laRlNTYkptOFlVNEJoTkRhdDVBZ0xOcWYyNHROOG1kM1l1aGlvcERTN1llZ2FVNUo1eUpkam9Ybw?oc=5",
+      "sourceName": "Свободный взгляд",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb0EyU0RDOTNic1dMMG5BRk5lNm5hRzFGc2lmVUtaVk9Jd3RrTE94a19NMTE0TXJUZ09ZNDNVdkZDOFRzejJPN3Q2eEVGRlR3NkdXWUtMb1lxRGZYNWhUbWV2OEFDQlVjaGwzRmdIR3lkejNaMm9GdXVxYW5IVkJUQkVJTkxWS05SWUtlX053UEp4UGNWbDU2Q0IxQUg5YVZ2V09sU1NLeVVrNnY1QkZ4dXJKUVUtQUU?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-09T11:07:36Z",
-      "likes": 87
+      "publishedAt": "2026-12-10T14:21:22Z",
+      "likes": 53
     },
     {
-      "id": "p_tech_news_2353561686",
-      "title": "Microsoft выпустила ИИ-модели Sico-GUI для управления Android-смартфонами - prospect.com.ru",
+      "id": "p_tech_news_3353887913",
+      "title": "В Стамбуле прошла презентация новинок электроники: складного смартфона, ультратонких часов и наушни…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Правила жизни.",
+      "emoji": "💻",
+      "sourceName": "Правила жизни",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPbkkyU2dCcVpKSTNNQlZZRjBQZ3k4ZVBWcmNOc1hlQko0eUlTYmF1ek56ZmQtMlQtdWk0dnJMMXo5bVh4ZnpXOUJNVXl1aUMxeTJEMEgyTmdVTDdMVC1oNzF2Q19WYmlscndkYjF2eDBQT0REanZSU2ZQdUFYaGZIVWNPNDFyR1RUNV9SMkhlcGtaRDVlRW9lYjdGcnlwQ3RjS2RBQS1mV3VMX1NKa2FrcjZaX1F1NEdUTm1OR1dKM05lSk81akJmQjFZUVdVb1ctZnpvZEJNSDR6YzRYWTl2d3lQdFRjX3dZSFJ6MGhQNTNacEN5NmFVSjg3U1Bfek9sc2RPeGJFaw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-10T14:00:00Z",
+      "likes": 44
+    },
+    {
+      "id": "p_tech_news_2901015013",
+      "title": "Два бюджетных смартфона Samsung Galaxy получили интеграцию в экосистему Apple. Вот как включить - p…",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
       "emoji": "💻",
       "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNm05V2lBVDEzR00wVnVDMkc2U0hhdHJRc2pTT3BmWFBTWTdfYktKYlJNckE2UU80bE8yRmRrWG03NVFTb1B6VGduNFBvWGEyQUJLNUNZYm4xSEhKcmUyMUJtRjl6c3RJTVNYRzV2UWFRX1lTeDNnMEFnZ0pfTDhISjZSY1ZuQk9Rc3h1aUdQWER1R2w3YzI3VkpXckVRRVpXQVgyNWJtcmpTX1NDTjZ5bzlYeGQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSkZQNjVST3U3QWR0Y3RVNmUtN0FpZXJsMmRHZXlYdDhXMUtsUE92VEhZT1kxZ050bXdOVUtaaHlLemF1TWFINTRKamdQRmI2bHZMbEtoNDFSQXhjSzV5OGg3azAyMjN4MHNzUXNJSjZPTmxCZFJMcXF0bEF1S2lhS3BaZXhEekl3RllRd1AtbXJCQzdzY2czS0w3a2t5U29lSUlUNjZsMW4yclVkcF9Gc0FLd0NrUGhud1NVODhfaXlwbTV5TFY5cWtzR3QwckU5dTBVUEphQVQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-09T10:53:44Z",
+      "publishedAt": "2026-12-10T13:51:42Z",
+      "likes": 74
+    },
+    {
+      "id": "p_tech_news_2467467933",
+      "title": "Раскройте масштаб впечатлений: Huawei представила складной смартфон Huawei Pura X Max с широкоформа…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: BOBR.BY.",
+      "emoji": "💻",
+      "sourceName": "BOBR.BY",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1yUWZqNm5sdFFLcm1vVlpuMDFIQVhrQ2xGX2p4Tk1DTzhmQ2oxY2dyRnA5Tk15bXExdUkwMk0xaWI?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-10T13:23:05Z",
+      "likes": 37
+    },
+    {
+      "id": "p_tech_news_2681058344",
+      "title": "Раскладушки возвращаются: HUAWEI представила новое поколение гаджетов в Стамбуле - Peopletalk",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Peopletalk.",
+      "emoji": "💻",
+      "sourceName": "Peopletalk",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY2FWOXFNdkNINVlyeVRTNmRiaUFycTBVSzYtbC1wSFBuRC1rckVHV3hvd2x5MldkRGFYcFhhTThDSmc1a0dUblM4N1pyM3oyMkVUM1FMMHBScC0xMUkwSm1JN3JGWUVlNml6OTdZa0N5dndzRTNjNkp2MFBfN1hwQkdYVzlfekJ4bmpjV0dmQTFhZlZheHVveHVfWnNJYkhIa3g4MjYzb2ZDZDM4Mm1jUWtvdnlUUnfSAbwBQVVfeXFMUDdTcE5wTTNxMGpGUjNPRkRtQkRZSFg5NDZWVmx1YnlZdW9aUDgtX1h5SjNUSExsZ0t3UlA4RmtqUllWRF92bWZmM0lmdFhOWEtzY0RKeGlYeWZxRjhpSVJka2xqcXVfODc1RjNLWnFOTzBsQWNMYW9GdnhMQUw4ekNVeWpRSFItbGl6MUttUlNWdWdaeldZcm9qT1Zyc2xtb1Y5M3EycHRBX2FUd0g4emwxamZpbmhVRU42aFg?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-10T13:14:58Z",
       "likes": 10
-    },
-    {
-      "id": "p_tech_news_2649333279",
-      "title": "Искусственный интеллект заговорил на собственном языке: насколько реальна угроза для человечества -…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Правда.Ру.",
-      "emoji": "💻",
-      "sourceName": "Правда.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT3RRMzN5TTl6MGVuN2w3UkRSX19feFpUVzF0aVpCQ0RXTDZJcnlNWU9FUFFmTlM3YmwwdTdrU1Y4NGFHWFBHaW5VVnJFWl9hMjlLRUwtQWFJbDItZW5aYnY0UmUwOEJwbXlVOTM0VmREUEx1TGFsR3V3SkRNRkw2cVB4TTJlbjBr?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-09T10:29:00Z",
-      "likes": 4
-    },
-    {
-      "id": "p_tech_news_3882500397",
-      "title": "Компания realme наращивает инвестиции в технологии мобильных игр. - Vietnam.vn",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
-      "emoji": "💻",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNVhRaC03Yms5QnBGZXdVUi0xMXJ1RlBOakVRT05YcW9iU2pxbE1DUHNpR1VFNTI0TEJYS0Q3alluaDdvUV95NmloV1ZVcE83VkZFRmRLdHFncWcyRDFISTVvX2NYNktHRGpxN3ZSdWJmeXo2dFVjMGpPdUlwNGJJRTRxWHlGTEZ4N2VobWZR?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-09T09:18:13Z",
-      "likes": 23
-    },
-    {
-      "id": "p_tech_news_4084682540",
-      "title": "iQOO: о новой линейке смартфонов - TelecomDaily",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: TelecomDaily.",
-      "emoji": "💻",
-      "sourceName": "TelecomDaily",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVdUpmTTJvU3hJLWhYNXozd2dLZnEyUHo2OEF5VUpPYUVqcHpQNkQ0U2RLMnBpeWh1MDV0alRwZzNRVlR4YlZTb0NHLW1paDFIblc3b2JMRTBwMTFIWFhqOTNEeDJxR2dETFJPdUhCY0pZQjVjMXZYbDVBNA?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-09T08:16:02Z",
-      "likes": 56
     }
   ]
 }

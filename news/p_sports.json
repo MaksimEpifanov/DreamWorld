@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-09T11:17:25.147835Z",
+  "updatedAt": "2026-12-10T14:27:45.124373Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_1383339507",
-      "title": "Коньков рассказал, какой клуб считает открытием чемпионата КХЛ - Рейтинг Букмекеров",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
+      "id": "p_sports_news_136498753",
+      "title": "В США отреагировали на новость о возвращении Кузнецова в НХЛ - Sports.kz",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sports.kz.",
       "emoji": "⚽",
-      "sourceName": "Рейтинг Букмекеров",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLWIzMFdGWXB6aENab0p4OHVleENCNzA4WXFhcV9ReU9Pc01jcXF3eS10VGRuaElhWjdrRXlWckJ2YVFxMG9JNV9iZlBHeVlEa1BRSkdwdTVtX3RwNWpmcVowV0dWdEExMDFjSjZFVDFuR3lxQnlXUVoyN0VHNnNtUXg0ek90ZWN1R2ljQWZEczhxOW9FZm8zQU5hTjBoZw?oc=5",
+      "sourceName": "Sports.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNDU1eXBkaWtySDI0eW1wUTIwTWJlQndxOWJwMGtMNDV3TWpaeDUyc0dVTEY1dEljbzllbURJTWdqRUI3R1h1aWRQeVZGV3JOOUF5ZjUzWWFyX05GVjZnMHJMekRkWS1Cd0dQWENZSU1jd3FLX3RtWlBVdFg1cUU2VE9Jd2ZnMUVmTkxfNUVVZw?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-09T10:51:25Z",
-      "likes": 21
+      "publishedAt": "2026-12-10T14:27:55Z",
+      "likes": 48
     },
     {
-      "id": "p_sports_news_312779541",
-      "title": "Симон Эдвинссон может сыграть за «Детройт» уже в ближайшем матче с «Нью-Джерси» - https://www.champ…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
+      "id": "p_sports_news_1880824965",
+      "title": "Агент Кузнецова высказался о возможном возвращении хоккеиста в НХЛ - Metaratings",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Metaratings.",
       "emoji": "⚽",
-      "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWmtZUmRfQXAwbVNLY3dGU1RxWVZTTS1jMUZuWlI2Q2trSDY4MnhMTmE3T2VHY2R6RjlGX3BEQnBjRTVGSnFaXzM3MkI1REJZaUhvdC1CeHVWRDBUT3lvbjF6Vmt6aUFKUnFpcTJ4dFdiOHRMS0w3TTVpZ2xPSEtfd3FTMDBpU2pFVHhvbkRZNmdzZERQTnBKdWUxQjRsMjRPWFpkeGUxWl9yRFVTekZ0X2xsNmZfVUFSUXplaXVURjAyNmRRMU1TY1NrRQ?oc=5",
+      "sourceName": "Metaratings",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMjFpMkVPNUhLd1RjRF90Y2RtZXd2bVpTdFFDNERQN0pzMHdRZ1BzZE5senhRQ2M3aXZlT01IaU1LaW9ZZmhpTldjNGREOGdxMXd5Rm9ZNFNXSnVaSHpSVFI2dEh6ekExc2ZmSlBYNGcxY2tOMWhQSVhJeEpBRVBPY3p3c2ZqcThBYjBxeUVxVkc0YkswUzBpOWVfajVoYVdyYjdGM1dHdEpxYjQ?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-09T10:10:04Z",
-      "likes": 34
+      "publishedAt": "2026-12-10T13:18:00Z",
+      "likes": 71
     },
     {
-      "id": "p_sports_news_1764378859",
-      "title": "«Питтсбург» обыграл «Чикаго», Малкин догнал Ришара по числу голов в НХЛ - БО Спорт",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: БО Спорт.",
+      "id": "p_sports_news_2763163869",
+      "title": "Кузнецов прокомментировал возможность возвращения в НХЛ после ухода из Сибири - StavkiPrognozy.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
       "emoji": "⚽",
-      "sourceName": "БО Спорт",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1uOGpyeXJEbnN3ZUI4OTBsTHA3Y1dtNmF6V09Ca01mMnJQUDFOak82dGpDZDJSU3ZQNk5wdHNuTlRZN0VTRWdkY2k0cUJUdC0wX3FkUDRvOA?oc=5",
+      "sourceName": "StavkiPrognozy.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNXRKeklQaVU5MVpSWFFWN1UwczhUYnYxRURVOWMyekN5TUdmU1RGZG9vNXBFa2lzZ0hIS0o0ak1tSU1PVGx2OUR4dW1faEpnSW82TE9rRWFscGd6TWRSVU5HSzg3VVVxNGxrMW8xb2pKbnZxdF8xUnNiZUhnT0V3M241WEQ0WFhqdUNNSzZ2bGE4Z0J0ZEZhaWtiR01RcU5LRkpvYzFaX0VyMmlTakZoS0JTdnYxUFNuckp6ZV8wdlVVUDg?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-09T09:33:45Z",
-      "likes": 82
+      "publishedAt": "2026-12-10T13:11:40Z",
+      "likes": 42
     },
     {
-      "id": "p_sports_news_3739590761",
-      "title": "Коннор Макдэвид признан лучшим спортсменом Канады 2026 года - https://www.championat.ru/",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
+      "id": "p_sports_news_2676423962",
+      "title": "Агент Кузнецова отреагировал на информацию о желании игрока вернуться в НХЛ - Allhockey.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Allhockey.ru.",
       "emoji": "⚽",
-      "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU0JCbjZPRHJPakpUMldNSWFRXzF1NW1MWldfZy1CV0c0bUlSSV9UTHpnWFdDOXBDT1Azbl9mTVJRMmxaWVNNWFpQQkFwSXlRX20yUHdieHp2MlI0SmV2NDdWMWRqdmNUbkhrWEJuTmVBelJJcWFZd2hCZlFCWVVEMTBFWVJWMTFOREFiZWJKTGtaelgwdTFYVTFVOXhjODBmQWtYSzdzem1CRF9tNDBtZmNB?oc=5",
+      "sourceName": "Allhockey.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdWNubmpPYnJaWGRhUjJ0MWFQVUFhT256UDE1QzUwc2pOeW5zb1dIbTZpTjR4Ri1kV2tzcnl5dlloOFFTRkFzSEJfdmpkQkZDM1Jsa3lSN2VkdWhiNzZJTGNPU0JCOFg5NXIwRGJnbXY5OER1RTRDMWFDVFdaOXgtOF9EOHp1VUVETUlvT3ZUTzBuazJXQ1UxNGJpUk1yR1VCNmlZNW5MckpiR29qMHJadjMzUFlGQdIBtgFBVV95cUxPdWNubmpPYnJaWGRhUjJ0MWFQVUFhT256UDE1QzUwc2pOeW5zb1dIbTZpTjR4Ri1kV2tzcnl5dlloOFFTRkFzSEJfdmpkQkZDM1Jsa3lSN2VkdWhiNzZJTGNPU0JCOFg5NXIwRGJnbXY5OER1RTRDMWFDVFdaOXgtOF9EOHp1VUVETUlvT3ZUTzBuazJXQ1UxNGJpUk1yR1VCNmlZNW5MckpiR29qMHJadjMzUFlGQQ?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-09T09:30:05Z",
-      "likes": 4
+      "publishedAt": "2026-12-10T12:55:00Z",
+      "likes": 20
     },
     {
-      "id": "p_sports_news_617849566",
-      "title": "Расписание матчей НХЛ в ночь на 10 декабря 2026 года - https://www.championat.ru/",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
+      "id": "p_sports_news_2261515654",
+      "title": "Клуб НХЛ подписал исторический контракт с 18-летним хоккеистом - Sports.kz",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sports.kz.",
       "emoji": "⚽",
-      "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcVppM2ZKcEtCTjFDNE02U2ZjdjAzNHUzMmtueTFWNjVxRHB4dEFTNEQ0a3ZDNXQtVVN3QTZKZVJzckxkMVI0QTJPSHRQTTB0c1BPSEM2TW85UXBZalZuZngxd2NURkxqNGpsbGkxbkdsNFVzMFhlajJjQlZaMjRuVXR0dzlYMm9Pa2p5b1FrQkJsUGl1RE5iMVNTM21hemJHQmRQdmNET3M?oc=5",
+      "sourceName": "Sports.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPek5MZFd2TUduUUp4MTNvTHkwNVhId09MZGFCVTFtQVF3cTlpeDluTjk1eTVoTGdJQ19adFpsWVZ4Tmg3cXZXcGxJTFhyRWtPc29sZDJRZ2RPOE8zZjdUbzBaN2lwMUVQMkYwVGRnSzJHSVY2bUdLT040eWNWakdtLVBaVHM1M0Vvamw2bENDWXNUZnBS?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-09T09:00:06Z",
-      "likes": 11
+      "publishedAt": "2026-12-10T12:50:00Z",
+      "likes": 86
     }
   ]
 }

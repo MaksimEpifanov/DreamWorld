@@ -1,63 +1,63 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-09T11:17:25.147835Z",
+  "updatedAt": "2026-12-10T14:27:45.124373Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_1633238377",
-      "title": "Ученые из Университета социальных и гуманитарных наук выпустили переведенную книгу под названием «С…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
+      "id": "p_reading_news_1734833459",
+      "title": "Поэтесса Саида Субхи: Спустя столетия Низами остается нравственным и творческим ориентиром для поэт…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Azərtac.",
       "emoji": "📖",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYVNUdFJPYV92YTFnN19XNlRtNXVsS3lPcmhBbTJMQmlIdEt2VmNhN0N1cjUyLXhndTFJYzNyZEN0OVlmMHJITmpfc3l1V3ZHWktVdklqeDl5eG5hbF95RWI1NjBLelhXMGt5b1gzQmQ4SmpIY1hUZXNuZDVmV0w4S3NBSy1HbWM2Nzh4QTN1QktaWnh5Wk1PR1laa3RVQ1U1TjBnSWV2QnpWNk0yRUl1TzVn?oc=5",
+      "sourceName": "Azərtac",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTUZwenBCWVMyOU43WnZyb3RwTFg1TFdZV205YU1kZFJmQzlteVd5MXYtLXpocVBER3RHV0NDZkJwUTJqRW5zN1M2Vmt6aGVhMG1Id1d4SUhURlUxRnd3TzRyczZScVZFRzlyZUYyTXBtZ2JkMkJBVDJBaFlPaGVib0RuUEtPbkQzU1I5MmdScnpYWjV6d3ptOWpBUWJQM3B4dUNNWnZfaG1VeVZieDExblpJc25nNjVZQ05ITThkMUxlT2ZhUUR1UEtaUjNvVVVnZXNQUlczT0w?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-09T11:12:20Z",
-      "likes": 34
+      "publishedAt": "2026-12-10T13:36:00Z",
+      "likes": 63
     },
     {
-      "id": "p_reading_news_4112034818",
-      "title": "Новая детская книга на казахском языке вышла при грантовой поддержке - Вечерняя Астана",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Вечерняя Астана.",
+      "id": "p_reading_news_3497083780",
+      "title": "Кармакшинский район вошел в число победителей конкурса «Лучший читатель – 2026» - GOV.KZ",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: GOV.KZ.",
       "emoji": "📖",
-      "sourceName": "Вечерняя Астана",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeTUyX1Rjc3Y4WUJ2RVJ4U3c2MGdOTHBfNnhHVzVCNnpRTmxETzM0V09KMlZuZWd2SFVjRkdRRVpwMnVSdl9XVk9KaUR0QUJJbmVZRzRNRUl1OUd4S2l3ckt0dEZrZW04TFhXTDRHWVBGTHpWcVI1ZG52ZjBWR3NLOWhsYURaYUtEaGdhaDlicUc3ekZWMVZkeFpUOUR4NC0yc1FLNQ?oc=5",
+      "sourceName": "GOV.KZ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY1lGVzFGd3FFNzM1TW9fNXpwNzhMbmRaLTR5RWprbFgwVDZYY2lJdUxBUU1XZ04xN0Y2eU4tcW5pQ19pblQyQ24tU3FMV1JFWHJ4enVWOE9XSHppaUNGN0x6RjdhQTBZSHFsbmZsbkdBSlU0aGFBWTRkejkyMVBZZ3MxYw?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-09T10:30:00Z",
-      "likes": 18
+      "publishedAt": "2026-12-10T12:54:22Z",
+      "likes": 71
     },
     {
-      "id": "p_reading_news_3569924410",
-      "title": "В Карабудахкентском районе появилась 21-я модельная библиотека Дагестана - Этномедиахолдинг \"Дагест…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Этномедиахолдинг \"Дагестан\".",
+      "id": "p_reading_news_1815722347",
+      "title": "«Фараб» стала первой в стране областной библиотекой с круглосуточным режимом работы - Әдебиет порта…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Әдебиет порталы.",
       "emoji": "📖",
-      "sourceName": "Этномедиахолдинг \"Дагестан\"",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPclRmT2NfXzVpV0pRdGlvWkNSQ0tQQnJpZHlLRl9DdDJ3TWtRUzR0N3hLeEdUN19BMkNKNXZRdnhkdlktdTZtd1NPTksyTlhRUExvNVU0T0w2WVJPaGNNSUNBUmRkd2haNzdqUUNwRXZ6Q2ppcmk1T2plREdPTVZWaktVdnlJbnNmbm1vOU93cGRfSmFrQTFBc2JkcUw3S0U?oc=5",
+      "sourceName": "Әдебиет порталы",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaER4S0ZzdTBWQVZUdTlZdGtvSExucHYyTXpKRG9KbXZ6T0hhQVRiYkdleTBDQi1YLXE3Ymt0TjRabldRcHJmQUg0ODI3UE8zSmNQVXZLQUxQZDFzREh2eWlPZUpjaWlkdm9ROTlyVWFtY2VpVG5YUHJQNWk3UkdRRDBzVVBDUzRvbndRcjhhajdOLUhYZlZ6bkgwLUNSMExlWF9jXzZLWG84eF96VEZEcmRYVklQZGhwUDUzdElSTnBZcU93TlE?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-09T10:22:00Z",
-      "likes": 70
+      "publishedAt": "2026-12-10T11:54:49Z",
+      "likes": 71
     },
     {
-      "id": "p_reading_news_852937601",
-      "title": "Фонды публичных библиотек Даугавпилса пополнились новыми книгами - Gorod.lv: Новости Даугавпилса",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Gorod.lv: Новости Даугавпилса.",
+      "id": "p_reading_news_10173960",
+      "title": "Узбекская писательница получила литературную премию в Великобритании за книгу о Шелковом пути - Pod…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Podrobno.uz.",
       "emoji": "📖",
-      "sourceName": "Gorod.lv: Новости Даугавпилса",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHpxNG02d3VmVHIzaUR0czFmc3dUV1hhZzItQWFpUWlibVpqV3NKUFdmYk02TzM2cHBrTFVsdXZXOXB1QnM2bU40TV9ncHlJdUhaTUJSQXlHcjJHUjNPVUg3SmxNNTMtdGQ2eVFOeHl0UVByU3pJZ2xZT1loVm9fb0trQXM0NUN5Y1AxdzhGLUFyUEowRVh0ajA5UWU?oc=5",
+      "sourceName": "Podrobno.uz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQ21BZXoxZzY0UlZHb2JFLUY4WHA2RTlVTGNuMS1SY1BIejBTdkRvekwtTHFHeTBHTlNPdFJ2eEYzZkhmTE9RNHI3dG9EYi05a1hWZll3TTVaXzBibk9sRkdtYUVxY2JuX2xPbGxNU0xkMjEtM0pYa1kzSXBfMzhkSC1zcW4yZTVpUExOVTk4bjVkTkhFU1FKMXV3T1VtR0NKYU1NTDRMYVF2ZkhuTk42WUE5WExSUEt2VUxNc3dnRGhHaUk2M1dMMGpB?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-09T10:00:00Z",
-      "likes": 58
+      "publishedAt": "2026-12-10T11:45:59Z",
+      "likes": 80
     },
     {
-      "id": "p_reading_news_252001237",
-      "title": "Библиотека Октябрьска развивает разнообразные форматы работы - Самара 450",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Самара 450.",
+      "id": "p_reading_news_3314939399",
+      "title": "В Пскове состоялась презентация книги, посвящённой Псковской земле и её защитникам - Российское ист…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Российское историческое общество.",
       "emoji": "📖",
-      "sourceName": "Самара 450",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdlV6clFLR0J3M1dtaFNDSFVvaXZnbm5hVTEwMVpzTHlVTmtac0hEVEpCbUpCcGNpQXI3aTNIQ1dCZTlxMHZCTHhabFJkZVRYUHlucTM0ay1LNTllSkJYcFZRT3dNTGNrZDRhbTB3d25yUnpEZWZQaS1OdmN2cENHTzhDQ21EUGRPRWdacE90NG9mNlJhV0F1S01zT1RRNy1KM1E?oc=5",
+      "sourceName": "Российское историческое общество",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdEo3bVNoU1FmYktleFBBcTVhRExCNVBzb1BQTGlCYkVHMWU1SHNobmVMQXRtN3NLeFJpajROVkZpd3J2bVRRbFdPV2Vha2tjd2ZvdUNEZjlfa1Q5R0dCWEZ2QU1TcWNPZ1NXd3lKVWg5cjRBcnItdWpFdURSZGVHVGNlUFdPUkxDTW1vUTRvZ3FnTGpPcEZtZkoyRHhwVmRyN0pwRG9lU0tHM0s4SUxuZlRzbjJRU05OOEtKakV1TkZSa1NZU0xUT0JiX0w?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-09T09:50:11Z",
-      "likes": 28
+      "publishedAt": "2026-12-10T10:10:10Z",
+      "likes": 44
     }
   ]
 }

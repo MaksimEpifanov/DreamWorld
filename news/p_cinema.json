@@ -1,63 +1,63 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-09T11:17:25.147835Z",
+  "updatedAt": "2026-12-10T14:27:45.124373Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cinema_news_4178415712",
-      "title": "Вышел трейлер психологического триллера \"Бункер\" с Хавьером Бардемом и Пенелопой Крус (видео) - УНИ…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: УНИАН.",
-      "emoji": "🎬",
-      "sourceName": "УНИАН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRHhGbnZ5VTBaUDZVdzE4V0p1Z014ZkUwTG1FdVRGeVFfQmswc0k4QlhVakRsZ0p4YVNJZ2VnZHVvZjlod05BTHZDb21SS1hueDY0aFBHMl93TS15dGZQZmMybnhpWjlhc1E3alpfOWNyZFh2TzVKeVFxNzhoYTRuT2Y5WnhJSzlvU1p0R0x3ak56dm5VVlBiYjlYX0d2S0FXTUJuRV9EYWJPcVNocnZrSWZHWHB6MF9UZS1uOWVVbTNSVXFvcGVVOFRFb1phMWhLUHJGMER1eHdMLTBFUTkw0gHkAUFVX3lxTE9OZWtkVEhnV3k1cFdfOTFVYnA2Y01yMkNoY2d0X1hnQ0JyNDhyUm52WThkdzN2OHpzYjQtZGR2anFsQ0dCdG01d2dhWWk2czl0R2UtVDdMZmNvemM1cFJOaXdpYlhwZk8tZ1hwSHpEUkFuNmNjX0IzYTFYVHpST0hfalhacDRNN0JOTkJFS3RvVzRvV2NaeVd2M0ZZNV9Ea3NpbWtlLVdHZnhKMC14X0prVmx5NUQ4VzNubFN0UG56WUtXMmRNTkhDa0szSV9nd0FIeGNBb2FFNkJpX2xOTFY4dm9xYQ?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-09T11:05:00Z",
-      "likes": 64
-    },
-    {
-      "id": "p_cinema_news_3719498123",
-      "title": "Google назвал самые популярные фильмы и сериалы среди украинцев в 2026 году - NV",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: NV.",
-      "emoji": "🎬",
-      "sourceName": "NV",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOakZEUEJQT2VHb2MtSlJyXzY5ZkdzRkZZM0hETjdfUjN1S2t2SjYxcGJCS3JNcjQ1MVRwMmgtN0p0LVhITEltanpkZXRFeElkNVNwdm8wdWczOTZaRmFjY3F3RTZZVWlhQ3QzYkZkTC1wWF9URDZRRDlLUTJ0VE9XVkhxN2k5aGIwVWFjWTE2MWpPMTZxM1NOaE1Lb1p4WUNaSXZ0RVlGbGvSAaMBQVVfeXFMTWVELV9wbHJRV1JmSlZwdzZvVjI0bDJtN3JGLU9QVkdlaUluZHRsZGlxemJvWlFYUFhha24xYnZSTDlfV0hMdDZfdEI5NDg2YVlqZ2pLakRlZzFEdy1mZDRlSjllcWZRZVo2SEMtQzU0Vk5Jdmh0QVFvbGFFMnhnd1hnaHZnOVhqYmxLOTlDYW9TQzYzbmxKZnVVVVBkRUI3YU1JMA?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-09T10:38:00Z",
-      "likes": 41
-    },
-    {
-      "id": "p_cinema_news_2897939756",
-      "title": "Психолог Марина Коняшкина занялась «Станичной терапией» - новости кино - 9 декабря 2026 - Кино-Теат…",
+      "id": "p_cinema_news_2229561937",
+      "title": "Юрия Стоянова объявили в розыск во втором сезоне комедии «Артист с большой дороги» - Кино-Театр.Ру",
       "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
       "emoji": "🎬",
       "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81MnlvRWlyM1pBblpldWFsYVZ5dXdvNW8ybXFHZFBTUC1XYnV6WV9VR2VJWFN3VS1zVE1meGZOeHZ6OGs1eWg0djVlVWQ0RktUS2R6WEwzZUJ6R1RTaU5JeVZxZw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0a0FjOVZsLVhPVEtyYU14LWNxOU0wYkdjSFJPaDVPS1hmTUd3NUctT2IwVVUwa0ZqUDBsVVNvS0NLYm92SXN0Y3cwa3h4bTdSdUpfa19fWEQzOXJhb0gxSzFCLTA?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-09T10:15:14Z",
-      "likes": 50
+      "publishedAt": "2026-12-10T13:37:44Z",
+      "likes": 46
     },
     {
-      "id": "p_cinema_news_2901977233",
-      "title": "Завершены съемки сериала «Чужая мама моей дочери» для канала «Dомашний»: подробности, сюжет, актеры…",
+      "id": "p_cinema_news_1513369287",
+      "title": "«Лиля»: премьера сериала на площадке START - tvmag.ru",
       "summary": "Киновечер, громкие премьеры и споры о классике. Источник: tvmag.ru.",
       "emoji": "🎬",
       "sourceName": "tvmag.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd0M0YW5fajh4Nk1aTGc2T2hrVXhoWlE0YURGb2kyN1RTRUpOTU01bTQwWVViTWpRU1lGcl9GaWwyb2VrVHY0MUktTElFSjhlVUxkdlRNVVdCZXYtNjJ3OWhvYzF3TVhncUMzV3pMLVJUSnlfQjlpVlphY2d6OW1PNURRUlp4QWlNamt5Ynk1SkxyN2QyY3BCZ2ZvVEdPOGN2REZtWTVPTks3eGxBemFOSldoXzlqbHV2VUE?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSmNzOWNUUFh4Yy1wVXlseERyNWpPbUJDWkZ0dHptNm1Ka2l3UkpSMW94a3I2T05NNUlnX2VQN2x6RERDREpEMEkybVQya2ZoUkFGNzV1M3ltQXBoQzY5QTJ1VF93cGdJUnU4NUlIX0lGLXJydFJxaW91NEQzQ19aazdhcEs5Ull1TjBabnk4Z3ZlS2FES2M0UGZGVXR0MWpuOGlqR2lieXFCU2p6RUFCQkFNRk0?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-09T10:15:14Z",
-      "likes": 9
+      "publishedAt": "2026-12-10T13:28:16Z",
+      "likes": 18
     },
     {
-      "id": "p_cinema_news_3473973223",
-      "title": "Хотел порекомендовать фильмы, а получил критику: Барак Обама поделился лучшими фильмами года - 24 К…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: 24 Канал.",
+      "id": "p_cinema_news_3149986584",
+      "title": "Статьи - Сериал «Лиля» выйдет на START 24 декабря. Что покажут в девяти сериях - РЕВИЗОР.РУ",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: РЕВИЗОР.РУ.",
       "emoji": "🎬",
-      "sourceName": "24 Канал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTmpkc0lLMnlMVDB2OEFqN2VURTZnUGNtcFFxeWdJMUxuTGRibGxFYTgzVFZzLVJPd3ZrN1p6VzhlNThqYVJ2TnU3QWcwVXRmZ3VkMmVZVHVWTHJzdzhOSFA5V3FtdGNrZGdUTkRHQzhjV1MwT2JzU3FoMi05MlQzRzRn0gGHAUFVX3lxTE9reW10eFB1NlZ5YVZpVlR3aGtRLWF0SUU4UTh2WVpsVkRJTmxaNUJhbUpfbmNoYnQ1NGFiOGZOMzl0WGNXSWhlUE9uZnk4Q1BEZ2dTQURtTEpnUTRlYzN0SENTaXZNTHlfUDRyeHFhS3BtaGQ2eUZERFFsUHhZdU1NVFNZdTB0dw?oc=5",
+      "sourceName": "РЕВИЗОР.РУ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM1puS3prR24yWmFqVVJiM1haUTg1am8xRTNmbXVLLU9EWml3dDRpNVdmY2Vodk8zQkRRdmlYUTEyVDF5VkNJQ1NZZDRlU0RFcjRGQ1Eta2FRUzRvbl90Y1Z2SlBfT1NBVExKXzByd0JTckpyYkpPcUtjQk5xRzl5XzlOWmZLTV94S0l6Wk4wZ3JrZw?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-09T10:02:00Z",
-      "likes": 66
+      "publishedAt": "2026-12-10T13:25:33Z",
+      "likes": 41
+    },
+    {
+      "id": "p_cinema_news_1493237368",
+      "title": "Завершились съемки четвертого сезона «Казановы» с Антоном Хабаровым в главной роли - Кино-Театр.Ру",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
+      "emoji": "🎬",
+      "sourceName": "Кино-Театр.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTWGJnWWw2VXJ3cHctZW5CUTJtQU01cGJKWTg0c3hNcnF5bUJid05laXNKZVBXLXpFWHVoV244dEdPbG9Nb19pTW9aME95TmFFOHFKRTJjUkl0Y0V0MkU1aVF0eU8?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-10T13:07:51Z",
+      "likes": 17
+    },
+    {
+      "id": "p_cinema_news_2774270136",
+      "title": "Сериал «Лиля» выйдет в декабре - prospect.com.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: prospect.com.ru.",
+      "emoji": "🎬",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPWF9WZEtaOG9fbVcwcGNMclcxekt1LXFNenY1ZXFQWExCLWdoUGc0MDlCOTB6SkdtTDFnRlpYLW9pVTA4VnlqLXd3VDY4UlJ3ZUZlbjNqUE03OXRjV3ZqN0ZFdTR4RnNPaXpDZ1Y0UkpTV08wLVFsNnRBYw?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-10T12:51:31Z",
+      "likes": 13
     }
   ]
 }

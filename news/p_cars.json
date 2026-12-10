@@ -1,63 +1,63 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-09T11:17:25.147835Z",
+  "updatedAt": "2026-12-10T14:27:45.124373Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cars_news_3426091611",
-      "title": "Honda не вернулась, но машины приехали: российский рынок заполнили модели для внутреннего рынка Япо…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: NewsInfo.Ru.",
+      "id": "p_cars_news_673800858",
+      "title": "FAWCAR официально вышел на рынок Узбекистана с электромобилями JOYEE - UzNews.uz",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: UzNews.uz.",
       "emoji": "🚗",
-      "sourceName": "NewsInfo.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55eFFnWGh2RVRQQVBGclRTazBCS0VRTzBMbGhxUF9OVzh4cFNqYTRNaXRuT0xMU0oyeFFWeEhmYnQ4c1FfelV0aWhFNTlmcTVLN0ZObndwOTB0T3Z0MlZpbmVYYklfY2RuWUF2Y9IBckFVX3lxTE1DRDBhMmVpbTM5YkI5X0dmRXpSU1YzcFV2SGIzdHhnZ2Y5MGNoYkxvZDNMRnJDeTJHQWl1S3BHVTRMWDdiMzV0cWN0WXF6OE81QkRCUkJxNUNyNDJ2YzctVkpRUmJCcVRYbFRxb2xMT05rdw?oc=5",
+      "sourceName": "UzNews.uz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1MRVRfcUkycjQtbTUweWJlRGxoVjFJb3YwbFRiVlVkWE1nT1EzYzdEa0F2OWFYRmgySHdwWHl2VkROdjBMd1BZ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-09T08:40:53Z",
-      "likes": 25
+      "publishedAt": "2026-12-10T14:15:49Z",
+      "likes": 70
     },
     {
-      "id": "p_cars_news_4119596217",
-      "title": "LADA Azimut: разбираем прайс — где переплата за вариатор минимальна - Новости Тольятти",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Новости Тольятти.",
-      "emoji": "🚗",
-      "sourceName": "Новости Тольятти",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZXV2U0lnSDQ5TG1vdWc4YkR2ODJtNDRkNjVhalQyVXFTeEkyZzQ3RHR4MEpVWk1hSDRWRTh6bzJlM1I1dVZxQUw5R1dkUE5vdnZyZVhpVzZhQVctNEUwWmRGdm1fQTJXUHJVRG15VWNvczJja0c2RFVCb1pqMVFOMkE5bnFyaW9SSVAwXzc1RQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-09T08:27:58Z",
-      "likes": 30
-    },
-    {
-      "id": "p_cars_news_1655465926",
-      "title": "Самый доступный «Лисян» обновился в России. Сколько стоит новый L6 с «Яндексом» и запасом хода до 1040 км - Автоновости…",
+      "id": "p_cars_news_2540254399",
+      "title": "Имя легендарной «Оки» еще живет: что сделал АвтоВАЗ с культовым товарным знаком - Автоновости дня",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
       "emoji": "🚗",
       "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jVktEbDFIMWxsVVB4NE80TlBuZzZxQ3JvUXJuLWJnd3VWR002U3QzNVdZWlhKUTNEWUxKSFBnUTVTcGNvOHN0MEh1MUxKVl91QnkxVnBEb1JUTGtWeGJaYUt4Y9IBY0FVX3lxTE1jVktEbDFIMWxsVVB4NE80TlBuZzZxQ3JvUXJuLWJnd3VWR002U3QzNVdZWlhKUTNEWUxKSFBnUTVTcGNvOHN0MEh1MUxKVl91QnkxVnBEb1JUTGtWeGJaYUt4Yw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIUEVHSzgyZUUwZDJhV1E4VUFMQXhPcHczc2hkaVYxVUdNdG10OW9LaXYwdV90T2QydkZCaUpOMUVqc3hndEFmYkY2d2RHdUpiZGs5ZmkxSXRoZ9IBX0FVX3lxTE0waU9FR2ZOTWx5SHVlUEJwTnlHZ2pUUEdQU09rSllBZ0hZSncyYm9uUGhQR0RHakJ1YmQxMGNobjVMQlJzamI2bjdsaTlIVk5FejhMaGJqQXhCMG1nZUFR?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-09T07:56:26Z",
-      "likes": 75
+      "publishedAt": "2026-12-10T14:13:58Z",
+      "likes": 31
     },
     {
-      "id": "p_cars_news_4215682824",
-      "title": "Lada Azimut от 1 899 000 ₽: что есть в базовой комплектации и за что стоит доплатить - Т—Ж",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Т—Ж.",
-      "emoji": "🚗",
-      "sourceName": "Т—Ж",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9DZk1xcGpSaGV3Yk52VVd3VERWVlVZaWhUSlQ5TkRiMVNMMEJTMlZDNEhKalhOUDI2dUVfbUJqT1lMWkliZnlV?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-09T07:32:50Z",
-      "likes": 88
-    },
-    {
-      "id": "p_cars_news_1220067196",
-      "title": "Geely представила в России новый шестиместный кроссовер с запасом хода до 900 километров - Автоново…",
+      "id": "p_cars_news_369832868",
+      "title": "Названы самые неликвидные автомобили в России. Их сложнее всего продать - Автоновости дня",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
       "emoji": "🚗",
       "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxU05ZY182dWdja1NrN0lZdC1QTllZTUIyd05ic0hiTWhhMlcwZ0ZUbXZScndBd2JWOHZsbUVQNkdXY1pQa3laRklTM1A0ODdmSWVTOWViOC1YWmvSAWBBVV95cUxQTTJUSFVITkdpMUhMQk8tVHAzY0JZdjNuSHdyOGNmV0U3bXVQblBSRnVPTnAySHd2ZnhnUmpkRXpkQXZQaUNHUzNqWmJiLTQ5ZHAzRGZkZmd5SzdudXVnN0w?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wd3JBZE44ODRfQ0c0ZGhnaFhEd3NHblY0RTQ5Y1lZWHR0dWdhdi1lZ0o3Yy03MDVMQnNBZmlHRWVfeGRuRV82TEpyTWVvaFnSAVRBVV95cUxQcE5NRkFqeDN0SGVkUWFGLXJPdUwzU2dacHhocHI5THNabDlJbDFrb3ZVM2Fxd2lydDlic3B6RFFyOUlLZVdfUmlrdmd5Y0JjaEt5WV8?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-09T07:10:58Z",
-      "likes": 58
+      "publishedAt": "2026-12-10T13:33:18Z",
+      "likes": 41
+    },
+    {
+      "id": "p_cars_news_3488676175",
+      "title": "Skoda Roomster I Рестайлинг, 2011 - Авто.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "emoji": "🚗",
+      "sourceName": "Авто.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9obUl2YjlpeEVadngwS1RlNmlsWG5PeXlWR2xPUjhEajFEWFpxbTYzUjNhWHJrRHZ3TmdSSTE4aE9mQmp5ZERTdjkxOFZWUTIzQkF1dVVvcERMMl9iUzJIbm5QX3NpX0ZfNFZPSC1nYTB5emxm?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-10T12:21:43Z",
+      "likes": 32
+    },
+    {
+      "id": "p_cars_news_64653964",
+      "title": "Кроссовер Xpeng GX установил рекорд Гиннесса, преодолев перепад высот более 6 км - autopilot.ru",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: autopilot.ru.",
+      "emoji": "🚗",
+      "sourceName": "autopilot.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jSzNGWlEtMm9hT2xrd0hZbFVvQXpfOVdzZ21nLXBhcXdxNlRnT1dpT25fYXktc1RubUpCMWQxNGQyRkZON0FQamgxcjk?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-10T12:07:31Z",
+      "likes": 16
     }
   ]
 }

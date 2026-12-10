@@ -1,63 +1,63 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-12-09T11:17:25.147835Z",
+  "updatedAt": "2026-12-10T14:27:45.124373Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gaming_news_2723218753",
-      "title": "После 1 декабря 2027 года новые игры для PlayStation перестанут выходить на дисках - GameGPU",
-      "summary": "Кооп, рейды и вечерние катки. Источник: GameGPU.",
+      "id": "p_gaming_news_2573289807",
+      "title": "У пары снежных барсов в нижегородском зоопарке начались брачные игры - НИА «Нижний Новгород",
+      "summary": "Кооп, рейды и вечерние катки. Источник: НИА «Нижний Новгород.",
       "emoji": "🎮",
-      "sourceName": "GameGPU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQnpaektjWWFtZmp1Z01HTFZMVE55bWlNTy1fVEJCYWhKNlJBSjhwS2c1cTNYYThCQThQcTJGMjlsS1VnOXBzOXJOcUdsRmlldzJnODZrZ0RxcFJ6cUdmTWFYQVliVHdyeWZPSHh1OWxPaXgyUDB3UnU0NTNYLUNEekpIM2dRcXRuMjRjLUJXQmc1d2taeVppOExNRVE1S0dxLVgwbFMxUFNZbWNLOGZjZGRXTTBNX3VyLWc?oc=5",
+      "sourceName": "НИА «Нижний Новгород",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5qS2ZZc3dsN2ZJMzhRZGpVOFpzSjR5WG0xcU5TYXVFcUpBRzg3R0tlYVJxdjZ2RW9WbE5sTTNBNjZjM1ZjV0E?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-09T11:21:17Z",
-      "likes": 56
+      "publishedAt": "2026-12-10T14:25:00Z",
+      "likes": 48
     },
     {
-      "id": "p_gaming_news_2157663964",
-      "title": "В Ираке запретили GTA VI - Газета",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Газета.",
-      "emoji": "🎮",
-      "sourceName": "Газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjMWVudWpqR1ZzbENrc1R6eGpYMDlnZDdLZnpMcTRVbmNaNTFXbGlwbnoySHF3dGhraURIZlIxUGpGak04M0Q2XzJIbWVjeXNicHJJeHJjWTVjeUpjd2JldGNVOVgyNGpSM2d5btIBckFVX3lxTFBjcnBTS0J4T0xQdGtudkRLRkNPSC0tcEpFOHdKbDNWN180ejA2dEx5cTZSWERwT2RRNXkzZUJIQm94eThQWG95dVdXcjBKYVlISHI5U2hzdFhhZEx5MkdEZTBSVHk2bXlnNVZuVDVTTlZUUQ?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-09T11:16:15Z",
-      "likes": 14
-    },
-    {
-      "id": "p_gaming_news_3964750735",
-      "title": "Суд присяжных над Valve из-за \"монополизации ПК-рынка\" стартует в США 17 мая 2027 года - Shazoo",
+      "id": "p_gaming_news_1983551544",
+      "title": "В Steam нашли 44 тестовые записи Rockstar, но к GTA 6 на ПК они вряд ли имеют отношение - Shazoo",
       "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
       "emoji": "🎮",
       "sourceName": "Shazoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWEZxU0pndGcybVRNNnFweHh0X29TdmlsMjUzckloRmtIMkVlOVpkcmI3Z0ZaQldkQ2NQMzV0ckttalItRTNKSHZYOVJqeUtSOERVVlpJd3d5QXNSVWdVNW1RTWg5dzloMExwYkF3SDJvTGZITU1jQzJlemZvVkZONzBqU3RQeEhxeW03WUhjM0dPWGZoRDhqRk8xd25zUGdMVGtkOHYtWlNGQzBzM2lKRHBqV0tOM1czOGQ3TWw4Yw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSDhKUjlxbzRKcmhYQmQtNGx1MDMweUpHS0FLSlRxWW9uOGFkR1R6azlPUlJpbmp2TmFCS3NHNnhiWEgxVHl6RUZSWXVIRFFzWHJpR09oWFdnV0REcnJVRE84Uzd6YWo4eHoyRmZoS28xTWpGdGRkWl9nWm5qV1B6YUpwLUZWY2NNbHpETXZlZTRhclExWEUxN1RDeGRoMTB4cEJpVHA2azJ6bkZiZm10NWs3bHBHOHNpUzk3SUNmTHc0QQ?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-09T11:00:00Z",
-      "likes": 72
+      "publishedAt": "2026-12-10T14:00:00Z",
+      "likes": 90
     },
     {
-      "id": "p_gaming_news_2305779071",
-      "title": "Состоялся азиатский релиз MMORPG Cheon Sang Bi M2 от Sesisoft и G&I Soft: визуально какое-то старье…",
+      "id": "p_gaming_news_50614336",
+      "title": "В The Seven Deadly Sins: Origin вышло праздничное обновление 2.5: в игру добавили героиню Серанокс…",
       "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
       "emoji": "🎮",
       "sourceName": "GoHa.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd3YzREdzU2I4VnYwUFZ3ZDg3cXJad0x0UTdXdUdoa3MzbWRnNWN6M29BUHhIRG9YWDVZTVBxTEx1amRBNlVPNTdrcmJVbERXOEJCd0Z6TVVmdF9pdU0xWHkzejdGMVMyR3JmT05RMHRYR1FvX1Y1MkhRNFVURGlnV3h4cGt2elhxODJ1bkwyODdDbWppRjRCUFdkbzhpOGhTc3NBVTgtS2o4NV9nLWt2MUZFeDcweEhrQU5rN2VlZXNuSkNMQ2Z2ekpLSVM5ZHRNM0hER2R1Z01DQk5EY1p1OTBB?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNa0d3ekJ1bk5OakFWVl9yX1hRb3dTN19rZHlRZFNnUkthdkJRX0pScWhDZVVqU0Fhbk80SVg3SzdxYUF3bEJzRDlyaXlNSHJqRWpSSDBBQ1JDRHhtRUtpdVRXNVBpZm10dVBTZGJfUE1LaXRIWnhRX2M0ajlCa19ha2tJd1VnbzNDRzZ5ZUJrREFOQnRRcVBJSWJ6MzZOUkxXX2UwbHd4THpzTFBLV254WlBKZVBvQ0xsYW9hMDhidlNWbHNIbnRKT203aTNfdWNZX19pY1RwSDBGMzhzX3VlOXBDbTNRaTEz?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-09T11:00:00Z",
-      "likes": 92
+      "publishedAt": "2026-12-10T14:00:00Z",
+      "likes": 38
     },
     {
-      "id": "p_gaming_news_3613594085",
-      "title": "\"Всё, чего я хотел, либо уже есть в игре, либо планируется\" – наигравший полтора часа в The Elder S…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
+      "id": "p_gaming_news_2836480043",
+      "title": "Стример Бустер высказался об ограничениях жестоких сцен в компьютерных играх | ОТВ - Новости - oblt…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: obltv.ru.",
       "emoji": "🎮",
-      "sourceName": "Shazoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdzZyOTNpeGlFSU9GSXZSdjVMTk1UUlZNUTZNVXdKU21pUHlaTGg4NlU1cVhiM04xYVpkSVVIeUdmdUhDYng3dUJHYWw1N2FlNGJUUGZKOGhGWGpPakYwbEpNa3RHVjdVQ0ZhQjJWTXRJZVBGOGpSeVdkNjNYcXNRYnZUbVNuNUlFNmZKNmwyamVqRGw0RWVVNGI5dk52amR6QkhiUldaMjNLazZOT3E0RkdiUF9XdXYxaWd4dGx1ZGdxc0RFZzR0VTZXUUdad3dZRjBYUFp1eFZCQUJVMWVmdVpKdjN5RzdCQXhhQmpUQS1YZ2Q2VnhOeU1PSklucUtXdVdKeE5xWQ?oc=5",
+      "sourceName": "obltv.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZHVKOFRYUUdkTG9RS1hOWWpGMXh0d1JyUjM2Y252d1c3YURfSFNkQm4tNHZvel9vOTJKeVpCZVRRTXJBWWVkMkJCSDVOQm53M0FzSnQycldaMXB1enk0bG1UNWhnYUw1VlRVVVZzZWNBeTVINXZfaGFCWFZGd2NiYkZyYlh5MGNCeEVSQUtnZlBhc3lVWU9PU2oxRkN6TkVTTDljaXhyUm1PM3Bv?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-09T10:30:00Z",
-      "likes": 68
+      "publishedAt": "2026-12-10T13:52:02Z",
+      "likes": 35
+    },
+    {
+      "id": "p_gaming_news_580591077",
+      "title": "Карпин прокомментировал игру Батракова за «Галатасарай» - Бомбардир",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Бомбардир.",
+      "emoji": "🎮",
+      "sourceName": "Бомбардир",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON3Fkd0FoM25JVWVyOE1ZZnl3WnFwWGxtTWRlVjgtS3JfZmtVeTI4VzdfM0tGQWlteHBESlhCZHFtWHZJRjlKbjhlUWg0c2ZhUVFjSWdBWm5HdUxDMnJJcURTYzM4S2s1M1d3R2prYlJZTDhaend0Rk9ackJYbW1CVV9XTnQxS2V1MktVVno0Y9IBTEFVX3lxTE16OFhtUmpYcm55R09Ndlg0R2dva0NLek55NGgzM0VYWHc4N1hOQzNkbFRIVTVYWGc3R1ZnbENLTWdINHFYd0xWS2c3QzU?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-10T12:52:34Z",
+      "likes": 5
     }
   ]
 }

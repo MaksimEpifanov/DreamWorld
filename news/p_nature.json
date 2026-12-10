@@ -1,63 +1,63 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-09T11:17:25.147835Z",
-  "source": "google-rss",
+  "updatedAt": "2026-12-10T14:27:45.124373Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_nature_news_626322239",
-      "title": "На нарушенных лесных участках северным оленям может требоваться в 2–3 раза больше пространства - НИ…",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: НИА «Экология.",
+      "id": "p_nature_news_1896219355",
+      "title": "В нацпарке \"Тузловские лиманы\" собралось много фазанов: ученый объяснил причину (видео) - УНИАН",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: УНИАН.",
       "emoji": "🌲",
-      "sourceName": "НИА «Экология",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE84anUzQW5yYkZ6eUhodU1VSmJZWmRnNXgwQjBfQWxfY0Vsemhic05rTFhjSXhXSks4ekdfMUxaQUtxWmFPaHl0d3dB?oc=5",
+      "sourceName": "УНИАН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWmNpbktOVlNsdDdyS2VIbVFXWWNGcGkxRlBQeFplTUJWdWJ4VHB3R1l2dmIzWmx3M2h3dDVnVFpYZldXTTJDWW1aaTV5VklMZHZIMWpIXzNOeXJBMWFyWVVtak16VDdTU2NHOEhkQkpPQjBvbE12TnJvMWI1RU53cWw2OGwtMmdhc0NVNnJJbkxNZWNzdE1YelhIakk2S1gzV3dmY2tTOWtyS3ZsUEN3WEIyTUY3Xy0yQ0VqSzFZZEtOZmxuMGg5OExwM2hGclBycVkxbVBuS2hxYlRrQ0tSRjVUOWE3QXBWQVHSAeoBQVVfeXFMTVpjaW5LTlZTbHQ3cktlSG1RV1ljRnBpMUZQUHhaZU1CVnVieFRwd0dZdnZiM1psdzNod3Q1Z1RaWGZXV00yQ1ltWmk1eVZJTGR2SDFqSF8zTnlyQTFhcllVbWpNelQ3U1NjRzhIZEJKT0Iwb2xNdk5ybzFiNUVOd3FsNjhsLTJnYXNDVTZySW5MTWVjc3RNWHpYSGpJNktYM1d3ZmNrUzlrckt2bFBDd1hCMk1GN18tMkNFaksxWWRLTmZsbjBoOThMcDNoRnJQcnFZMW1QbktocWJUa0NLUkY1VDlhN0FwVkFR?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-09T09:58:54Z",
-      "likes": 50
+      "publishedAt": "2026-12-10T09:28:53Z",
+      "likes": 58
     },
     {
-      "id": "p_nature_news_2480004311",
-      "title": "Индекс бабочек: для восстановления природы Латвии требуются летучие мыши, хищные клещи и навоз - BB…",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: BB.LV.",
+      "id": "p_nature_news_1664515791",
+      "title": "Раскрытие «золотых ресурсов» местной экологии и культуры. - Vietnam.vn",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Vietnam.vn.",
       "emoji": "🌲",
-      "sourceName": "BB.LV",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWnM0dnZLUEI4cWRIUXJPVml2X0JudzYtaG1mY0FXYkNmRTNuelo2ZHNvWGhzVmVIdnBzUHRsMkVTMmlSRUh0UV96OFhFNWt0NzVkV252NXpXVzc5WFRxQTJRM25wLWpKTUJYVjdBRXByVDNJVF9nakdmaGxUVzVxMEdwRDlRUW5rTXFIRVRRZTFoZjFRa0tGUG9vbWJ1YU92VHkzeXBjNmRKRTA5b0RSVkVHOXc3ZmFMV0VOTDhid2UxaGRFQ3h1UmZuQkFXaFNJNUNyTDY5OXFac2pLREtUamo0dEvSAeQBQVVfeXFMT1pzNHZ2S1BCOHFkSFFyT1Zpdl9Cbnc2LWhtZmNBV2JDZkUzbnpaNmRzb1hoc1ZlSHZwc1B0bDJFUzJpUkVIdFFfejhYRTVrdDc1ZFdudjV6V1c3OVhUcUEyUTNucC1qSk1CWFY3QUVwclQzSVRfZ2pHZmhsVFc1cTBHcEQ5UVFua01xSEVUUWUxaGYxUWtLRlBvb21idWFPdlR5M3lwYzZkSkUwOW9EUlZFRzl3N2ZhTFdFTkw4YndlMWhkRUN4dVJmbkJBV2hTSTVDckw2OTlxWnNqS0RLVGpqNHRL?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVRaMGprRmNrb053ajVHNk8zaVF6V3oxUGd4RGZwVkJwMi1ZLXVaekprWDBvVXpyLU02dVY0OGtXWGRxNlFSQ05WX1hZd3hqSTR6RF94NVFjWjNNUUlVeHpFT2x1VE9NaURRSjJfeVdUZnpScUhWQ21YNFo4OWRLcFkzWDVwUWRfZUE?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-09T05:14:25Z",
-      "likes": 36
+      "publishedAt": "2026-12-10T07:15:51Z",
+      "likes": 12
     },
     {
-      "id": "p_nature_news_1090175313",
-      "title": "Молодая тигрица научится охотиться в приморском Центре реабилитации диких животных - Губерния Онлайн",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Губерния Онлайн.",
+      "id": "p_nature_news_3684618371",
+      "title": "Фотогеничные пушистики попали в объектив Воронежского заповедника - Блокнот Воронеж",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Блокнот Воронеж.",
       "emoji": "🌲",
-      "sourceName": "Губерния Онлайн",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWgzUEVkSGV4RWRERVFyLW5Sel8xQmFSbkdMUS1iN0FxcENkZEhKXzFyMWdEUWc3V3Z4QV9MRFhHUE5oaXNKSFZNVm4wM3laeF9MUUlWeUNrZUFZdGVhR1I3MmVpbjBGR2lXbnRucEJ1eUdCZ292dHpSVkp5OFRPbGNNQ1pvTmEwZ0sxN1NHUFozWlZNZ25pSXpjVEVXZw?oc=5",
+      "sourceName": "Блокнот Воронеж",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS3VHcWRxd1hiTnEydlFmZ3dGZi1ldkItUHY4MzJfMlpTODZnM2VDdkdCT1hfbVZ3ZlJZeXB6dmt0NlN2RzhiZDVveTRGbGE3WTFnZ1RDU29xUGVfdVRxVnpHT1VaS0NLVGg1SVM0UXRyYjRZVGhsWVRmMHFoSGJzdlFXOWZ5eGNYcjVLUnJvZzJhaEc1M3c?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-09T02:36:56Z",
-      "likes": 45
+      "publishedAt": "2026-12-10T03:12:40Z",
+      "likes": 42
     },
     {
-      "id": "p_nature_news_2564887843",
-      "title": "«Крыша над головой и еда рядом»: воронежский заповедник показал летне-осенние кадры с фотоловушек -…",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: В курсе Воронеж!.",
+      "id": "p_nature_news_2458358340",
+      "title": "Степи Одесской области стали научным полигоном для заповедника «Аскания-Нова» - Інтент",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Інтент.",
       "emoji": "🌲",
-      "sourceName": "В курсе Воронеж!",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sOW1HSW1aVmVHcERZNnpocmZiNElHU0Y3RHJpUDROXzV2Q0dDbThzVnZJRWl1dTk3QXg4VlZXSFJpN3Zxc05CMXRxeFRvTDZJaHRwa1Q5UThQZw?oc=5",
+      "sourceName": "Інтент",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV2wxcmJ2a2hWVFRKbWNuRDB1eXlpd3RKSWJGNzBSYjNHSUg0QktKaVVTMWZzSDNTV2wzeV9uN1V3UmlJUnBJSVVaU2JvdnhGb2ZPQzlFRE5CU2hQQ2RkUzFQU2lEMW0yTmRxV0QyR2twalg0Wm9nRHYxM0xaSFR5SmppYkh0MHM0UTQxSWFQZFEzSWFTRmlXeVQyR1BGazN1SGxEM2UzQkNRX3Bod3M0VXgtTlI2bUhCNTVNazlwZDU?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-08T23:56:40Z",
-      "likes": 22
+      "publishedAt": "2026-12-09T19:41:53Z",
+      "likes": 44
     },
     {
-      "id": "p_nature_news_473458417",
-      "title": "Зеленый коридор над 10-полосной трассой: в США открыли гигантский переход для диких животных - ТСН",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: ТСН.",
+      "id": "p_nature_news_2432185389",
+      "title": "На страже природы: как экологические добровольцы помогают сохранять окружающую среду",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: nia.",
       "emoji": "🌲",
-      "sourceName": "ТСН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY0szWHBBZEkteHgwQUhCWHBtamNBUlc3RHp2LXFpaElCRkVhSy1yc3FSblNBZmRpenFVVE0zR3NQbEVteTZySEhlbjZHRmhmZWg0bHlScVg5WkthaXBTQjZWQmVpQ2VNbHZXNlpZbUcwdEVueV9JVWlLRks3TGs5a1NqeGgyellwYXo1NEtnbHk1Z2tyNnFSR2VtZmNRdU5fTTBPU2pVV0N5VWVxLTNWTkhEVWNXVnFMczZQejlncnhuemsxQTRGY2l30gHPAUFVX3lxTE1BQm0yVlZjVjg0RHFUV0RJX1pEMU5QSGxsMTNMZnF1Y3N6OXZTT2o5aEZ4NC1NNC15T29RV1g1RHVNQTd1T0lLR3NfRXZPZTk0UlBBQ3ZQY20tcl9mVTVfNDkyeHIwM21ZcFBPMkJqRzdrWTEtLVZ6T1gwQm9VbmFUZDlkMXljV211NHhMUGxCOGlDWnlsUS1iMmR2b1hBOU1JVFp0a25JV3o3OU9iVXduaWJHdWhiV2Z5MW9yWTM4RFd5Z2tNV0VJcjJBR1RBNA?oc=5",
+      "sourceName": "nia",
+      "sourceUrl": "https://nia.eco/2026/12/05/154670/",
       "tag": "Природа",
-      "publishedAt": "2026-12-08T21:53:03Z",
-      "likes": 13
+      "publishedAt": "2026-12-05T02:43:00Z",
+      "likes": 84
     }
   ]
 }

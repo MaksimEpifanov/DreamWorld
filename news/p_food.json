@@ -1,63 +1,63 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-09T11:17:25.147835Z",
+  "updatedAt": "2026-12-10T14:27:45.124373Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_food_news_2812069775",
-      "title": "Индекс пельменей: насколько подорожало любимое блюдо для тюменцев? - Вслух.ru",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Вслух.ru.",
+      "id": "p_food_news_1312798424",
+      "title": "Какие блюда добавить на новогодний стол, чтобы он стал более полезным - Толк – новости Барнаула, Ал…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Толк – новости Барнаула, Алтая и Алтайского края.",
       "emoji": "🍜",
-      "sourceName": "Вслух.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNejcyMV8zMnhRalIwRXRyQmRjTVR0ZkthTi0tamxwMHlqZy1uZkdmT1VuSkNWQXVsQVQyVUZJSnlHcF9KS3FMMGdMeUY4eEZ6bXFfTEl2TXQ4TkJUR2F1QjBDQzhYYm9oUm1ENlZoaC0wYkhJQkV3cmJVZVNkMjA3V3VGY1hDZXBrYlRCMElvVkJwSWhOOEcxekQzRzhhM3RrX3prTnJ4eEdIejBBT2RRNFhyOA?oc=5",
+      "sourceName": "Толк – новости Барнаула, Алтая и Алтайского края",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdjJaRENuS2dNWTE4YnFTV2JrN0FlMk5wYXZHdzhBZU1JUTJQZDRmOGdrNlNKbllaZVF1Nmp4WHNyNG41TlRRX3VxV1BsQkt5ZS12aVExdDNZVjE0TzhuUFJMdUREbmszMW5Nb2dLakdoUVhQOWVrVWJrYWlkSEI1NHNMS3o0WmR2ampXYnZ6VDVDQm1QdjNweFhLZUwxd0xzeTNsbDdFQUvSAa4BQVVfeXFMTWdxcjlQQUdVeUJfME5Dd0ctQUtYU2JfMUlNN1VseW0tVzdFbGJBWkxJLVBYX19VeWoxOUZyclhPZ1UyZUYyeWx0SU1ZWG9iLUVKcUxWM2FtbXJNdUVLNGpGd0I2QmF0aFg3WThnS1c4VmhaTW5PaVFMNklUUFhlUlFJNnJsN1otUG9WVHIyd1BoVTRKNFpwcDNlT3VhalREYjNhRmtKZkx1clA3Umdn?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-09T10:02:47Z",
-      "likes": 62
+      "publishedAt": "2026-12-10T14:19:13Z",
+      "likes": 37
     },
     {
-      "id": "p_food_news_3387101548",
-      "title": "Что волгоградцы ставят на новогодний стол — 5 необычных семейных блюд - Блокнот Волгоград",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Блокнот Волгоград.",
+      "id": "p_food_news_170436520",
+      "title": "Не только оливье: 3 зимних салата, которые стоит приготовить в холодный сезон - newizv.ru",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: newizv.ru.",
       "emoji": "🍜",
-      "sourceName": "Блокнот Волгоград",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaWZiSkVMbm1aRmxMeUhZWEdiSXRMT19wWF9NckRINTlpdHBlcm1FTENVbUxGS3dlTEZHTURzUmt3M0lCenRqSWhFMi1WekRVLUJnX0lIX2pOTkhSRHJwREVyb3QzUVgwXzhzTkFSek50anZxczh5ZWdkQ09XVUwyaXF4WG5fNlhZTGsxM3hpTG1PTExjNWdv?oc=5",
+      "sourceName": "newizv.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQjF4d2stRjZzNzNIN3l0MUZkeFNEOTB2MDRIZFFYRndyTEFIMDdxb29KQVZpQnNTdjhjX0lNSUJkY21kdWxaYmJYVjRfY3FGVU9OV3p2ZlhiM1JTU3pBdVdMM2MtcFpHRWJRNjhMcFY4MGl2SHl5dS1SSDd2RVZRNDc1YjY0TlpEVDE1MFZwNndydnZvc2M5UWxyZHNXT00xYXczZV8tUHpIV1NONmZJOHlFSjA?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-09T09:41:18Z",
-      "likes": 61
+      "publishedAt": "2026-12-10T13:47:21Z",
+      "likes": 36
     },
     {
-      "id": "p_food_news_1220846957",
-      "title": "Gigi Rigolatto Dubai представляет Il Giardino di Gigi — новое гастрономическое предложение для обед…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Aviamost.",
+      "id": "p_food_news_3368991833",
+      "title": "«А почему лук не съел?» В Германии открыли ресторан, где бабушки готовят по старинным семейным рецептам - Вокруг света",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Вокруг света.",
       "emoji": "🍜",
-      "sourceName": "Aviamost",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQblF3Q0hYX0xpcnJLOTVGdXZ4S0JjLUNXclJlT1p3WGp2eXFEU0RsXzRuM1NkM25zT1lqam5ra2ZjQUstUUs3SDBpQ1plNEtfeTVJMy1uWmRZNVV5TGVJM3VtQ2FHbEtzM1hDb2xydnpxQjhYekV6ZFVQYmIweWRNZzZBTy1DV2I5aC1CQUtxNng4bEJmV1B0YXVSZFpOM0RtT0dlcWI4RWM?oc=5",
+      "sourceName": "Вокруг света",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmFvY3VRWGJHVUU5SzRqQnJ6UnVWQlZ5RXEtWmM1Ti10UnRncloxUWwwejhhUTJSQTZ5OVAtQ21femF2UUNPYzFCMkttZzB3a3A2UVBJLW9sOW45aTRGM01QV1BCbXFWWVpYakhSNG5uWlpUQWVHSlFmMjR1T3FSNGxGZ3cwaWljWUprY3RuQlZ2QkhZM1kzSVg4czVDVVlsWXg0ejdDZlkxdElQYThXcnZoeWl5WVRHZWpxcm1IY01vdHdYUWptcEpsdjBCUWEwRnJNcG5WeGVlZlc3aUE?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-09T09:26:04Z",
-      "likes": 32
+      "publishedAt": "2026-12-10T12:26:49Z",
+      "likes": 30
     },
     {
-      "id": "p_food_news_366510711",
-      "title": "В Курске прошёл первый Кубок губернатора по реновации курской кухни - Курские Известия",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Курские Известия.",
+      "id": "p_food_news_1680275395",
+      "title": "Ужин на аутсорсинге. Горожане передают магазинам часть домашних обязанностей - Мойка78.ру",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Мойка78.ру.",
       "emoji": "🍜",
-      "sourceName": "Курские Известия",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyRENmeTIwaUo4dE1Uck9PeThGX2psTzA2anoyUFlaSml1Y2dlcnE0ZkxkbkllWHZqR2Z2V3lsblBwZGhILS1ZbllHWEw5LVBV?oc=5",
+      "sourceName": "Мойка78.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZUFVZzRLNEFMTG5qSU1qZ0sxM1RnUldlZ2l1SkJDNHNkN0JQUGJOT3VVRlk0d21kOXF2NGxpWUxLalhVdUYzX1hnZWNHaUg0T2VKUmx4OXJuQWpadVRzTTJkRXBpVTZFOVF5cENUZi1vZ193c3pkeW1CZGVIUXNjWk1hc0hHajF1Z2J1elMyUmhodXdYWFNNWHozcmgwSlBCWVdKb2lCZVV3emJfblo3YnlIM3BOUmloZWN2bEFadVFjUQ?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-09T09:10:00Z",
-      "likes": 28
+      "publishedAt": "2026-12-10T12:25:31Z",
+      "likes": 13
     },
     {
-      "id": "p_food_news_1966022959",
-      "title": "Гастрономический туризм: откройте новые вкусы с книгой - mstlife.by",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: mstlife.by.",
+      "id": "p_food_news_253813649",
+      "title": "Что готовит Мария Маковецкая на Новый год: любимый рецепт салата «Леший» - Леди Mail",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Леди Mail.",
       "emoji": "🍜",
-      "sourceName": "mstlife.by",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUEFla0NLNms1WkVrU2ZXMXZpRUtHQ2lwVHJfTGhkT3JiNlN0QXhHNUJzV0lGMl9uNmc2V0psRkNrVGJLX0xJdVZ5RVYzTkZfdGZKUzlUNjJvUnZybmFlX0prSUxoaXBMeDlBLWw3WkxCN0l0ZktMWEFXME5OR2E3SFc1MjI?oc=5",
+      "sourceName": "Леди Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUGNVNW83QVhKSU43QjZHT0g3SEdaR25Ya2lGV2IzREppOW41Vm9PMzhVS2pGSDdWZXhuWlFVZFVQUFNrZElrNThib3RFcDdhTy1Gdkh6NUlmYWZuU3luTFNyQUdLUGo2UWZuVmF4V3dhMWZTVzJKQUhfUExhYy1FWlowM2EzdUR4ZFRJUDVqc2hXQl8yT244?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-09T09:00:58Z",
-      "likes": 51
+      "publishedAt": "2026-12-10T11:56:36Z",
+      "likes": 20
     }
   ]
 }
