@@ -1,9 +1,20 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-10T14:27:45.124373Z",
+  "updatedAt": "2026-12-10T19:44:13.188458Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_3937957774",
+      "title": "Лекция «Методы социальной инженерии на службе у финансовых мошенников» в Москве - Мои Финансы",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Мои Финансы.",
+      "emoji": "💰",
+      "sourceName": "Мои Финансы",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMmU4UHJGMHY3V3NicnpTbXZQYlZXWnQyYm1TUFlQc1NYaHEySEdmSVM4al9hSzVnRFZVQklqZEpzaUh0UmR5OGJZaDdrZE5vaEd1ODBLeHR5Q0l1M2FCV2YxSDNvUENnWE40M1FJVnR4b21Ua2RqRmxhdG10UGFIdGtVQVgwUzhJWXhLTXlWZEF3bDRCU1lyaG1QaXpzSk1aZFBGQ3VvZGJKSDVxNk93TG05SEJibE1fbTBxYUwtNDdjYUVfSXJiZUI0UVpKVlRWbGtv?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-10T15:35:06Z",
+      "likes": 29
+    },
     {
       "id": "p_finance_news_1043759132",
       "title": "Инвестиции в экономику Вологодской области превысили 162 миллиарда - prospect.com.ru",
@@ -12,8 +23,19 @@
       "sourceName": "prospect.com.ru",
       "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTndwdmIxVEJmYUxLZkxGQjQwZGlSTXozNXdsVGdwTjFoMXNITnFhbVVKbUxyUG1WMmRKT00zT3BpSURUSm1LMl9mNGswS3JqRWk5bHNhZ3I5MmVLMzNBeFEtMGYzSm03cWNVYW53VlcyNzl6YkhLRjF1Ym5NSXVnRDU2YlVSR2hXQVZNTno2SjlUVVVCUjJua2s1T01pWHRQLVJ3WTcyTy1KakoyZEE?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-10T13:41:31Z",
+      "publishedAt": "2026-12-10T15:19:04Z",
       "likes": 27
+    },
+    {
+      "id": "p_finance_news_835952432",
+      "title": "«Европейская Солидарность» отвергает бюджет-2027 из-за недостаточного финансирования армии и поддер…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Inkorr.",
+      "emoji": "💰",
+      "sourceName": "Inkorr",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNXFiNFFpR2JEdWh1WDdZSUVtN0xVSVZ6Q2tKbGRZa1ZUNFo3QW5lVU5PSTJ6YTlpSzc4LVR0OXB4YlItSUdVZDNSc3lLV180cEp4VmhNV1ZZTnJvNExTZWhZdXdzWTVqRnBrdXI0QWhJVlQtYVUwUDY0Zi1xVHdaZWFIVjRKTlMwUUhHWnhwT0E3NnlJdzB3YV9WQ19YVWh3cXJZcnZwa2s4TVo2ODJJMW1OYUU5NXYtSHRyelVRZjlQV2l1dlZJTFdhbFhOLVRveFoxajhIOUd1RWs5X2hJ0gHfAUFVX3lxTE01cWI0UWlHYkR1aHVYN1lJRW03TFVJVnpDa0psZFlrVlQ0WjdBbmVVTk9JMnphOWlLNzgtVHQ5cHhiUi1JR1VkM1JzeUtXXzRwSnhWaE1XVllOcm80TFNlaFl1d3NZNWpGcGt1cjRBaElWVC1hVTBQNjRmLXFUd1plYUhWNEpOUzBRSEdaeHBPQTc2eUl3MHdhX1ZDX1hVaHdxcllydnBrazhNWjY4MkkxbU5hRTk1di1IdHJ6VVFmOVBXaXV2VklMV2FsWE4tVG94WjFqOEg5R3VFazlfaEk?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-10T13:53:05Z",
+      "likes": 49
     },
     {
       "id": "p_finance_news_2550768415",
@@ -36,28 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-10T13:02:52Z",
       "likes": 33
-    },
-    {
-      "id": "p_finance_news_751925504",
-      "title": "Путин назвал МСП частью экономики, которая стабилизирует её работу - Реальное время",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Реальное время.",
-      "emoji": "💰",
-      "sourceName": "Реальное время",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN21rc2NVRXRlTThsVHN3aXg0bUY3Y0tQV1QzU1NMcVpRTGJqMWRDc25Td0ZiaFZHOWRNNVhQVU5ZNF9MRzNJYnEwTC0tem5sc2FPTUZheVViQi1FZGk4RmhHWE5OT1o2X2xOYTdwb1ZBNlRfYk5EWHVkVUVKTUVpcDdPQ2p3Z3Rsa1JVcU9FUVJVbkF0dW02Q3h4YUFBeVpadDk3R2pB?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-10T11:12:00Z",
-      "likes": 46
-    },
-    {
-      "id": "p_finance_news_1861391149",
-      "title": "На зарплаты, лекарства и не только: на что в Мурманской области потратят бюджет в 2027 году - Хибин…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Хибины.ру.",
-      "emoji": "💰",
-      "sourceName": "Хибины.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOS1J1ZGVSM01Ra21IbWlBMGJZOEpJYkptaHBtMEZoRDFuUnU5QzMwTS1iRl8xaWt1ZkVfSEx2b0tEeWNPb2pZMlp5YUh0VnVSUk1Ha1d4dlpqUWdhTlByVXhXMjZjcU50U0JmQVFfQkJmaFpvZHlKUTg2RnI5VUdJemZINlRKcGtHcnhGdVdVSGpwd3lkNFVjZWp0cjFKal8wMndfNHdPdmlabFVMUElxT3JUOHlRRzd0aGx3eExObkYydDNRWWUxY3d6NUVIdTJuSElscnNJSXZ5Si1QanhiSg?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-10T11:11:00Z",
-      "likes": 64
     }
   ]
 }

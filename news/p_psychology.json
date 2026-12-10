@@ -1,63 +1,63 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-10T14:27:45.124373Z",
+  "updatedAt": "2026-12-10T19:44:13.188458Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_psychology_news_2359413603",
-      "title": "Россиянам объяснили, почему одиночество и отношения без любви бьют по здоровью - Газета",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Газета.",
+      "id": "p_psychology_news_1701680038",
+      "title": "Разрыв с самим собой. Психолог — о том, чем люди заполняют внутреннюю пустоту и почему это не работ…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: СБ. Беларусь сегодня.",
       "emoji": "🧠",
-      "sourceName": "Газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03bkNyVGR2ZjFKWENSbFIyOUoyaE1vdEVtRUFmdTZueGk2bVFrdmhQRHd3NTZnTlZUaWVXMnQ5WklGc1N2UnFLVTVRS1lMZnRhRzh0NVBmdGF2TnMzT0o4aVRCTnJ0NXdob2V3SlFxTdIBdEFVX3lxTFBnMjJ1ZUdHT2o1MGtzdkIxVVd4NExPenNwWVE1TFFBUUJBX0hhYUk2MWtEQjY1Si14RElEd1BnSnJyZGJ3bnlhdkdxVTJHRXM2LWt1MUVsUDU0dTNBVlVkc2Fxc1YzZjN6aFNXN0hRd2lnZExL?oc=5",
+      "sourceName": "СБ. Беларусь сегодня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOazBzYWZzZXBUc1F0MGFSRFlnSDE5b3VsV2RHTGFaQ0RUNnpqdTRLR1M5SlNFZ0hlSVI0U1dfMFdFVTB2SHJnX3NjcklLQ0lZM1B6cmRsMUdBQmdDNllhVkhxOW1XY09GVTd4UTRmUTRseGhIUmJObTJjTHVHN2RKM3h3RnVPN2NaeWZvR21zVkdScFFMMllzOXlDSHktVEZmbVRiUHhEaTZJcVo1d01Pb2M1ZlZMTjBmN2hHaXJyZVdXR3FVdS0wOFgzdlE5UXFjR1dYVNIB1AFBVV95cUxOazBzYWZzZXBUc1F0MGFSRFlnSDE5b3VsV2RHTGFaQ0RUNnpqdTRLR1M5SlNFZ0hlSVI0U1dfMFdFVTB2SHJnX3NjcklLQ0lZM1B6cmRsMUdBQmdDNllhVkhxOW1XY09GVTd4UTRmUTRseGhIUmJObTJjTHVHN2RKM3h3RnVPN2NaeWZvR21zVkdScFFMMllzOXlDSHktVEZmbVRiUHhEaTZJcVo1d01Pb2M1ZlZMTjBmN2hHaXJyZVdXR3FVdS0wOFgzdlE5UXFjR1dYVA?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-10T14:26:53Z",
-      "likes": 11
+      "publishedAt": "2026-12-10T18:03:15Z",
+      "likes": 66
     },
     {
-      "id": "p_psychology_news_4123476466",
-      "title": "Психологи назвали привычку бабушек и дедушек, которую внуки запоминают на всю жизнь - Главред",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Главред.",
+      "id": "p_psychology_news_2360145271",
+      "title": "Путин отметил значимость психологической помощи бойцам СВО - Психологическая газета",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Психологическая газета.",
       "emoji": "🧠",
-      "sourceName": "Главред",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZy1EZmR2VVk3dmNkOTc5M09KRmZJZmdIek12dngyRHdiWk9zMm1UUTVLMUhoVWVPbEFkODlnSEhiN0dGM3lNNV9TM2pIdkR0a0dybDNfQ29lM0xzbjZ0YjlaNmd0aGVJMEhxQU9ieWtrWUpkNkJmNW0tei1FT0NDSm5tRUw4c3JUZFRVbTIwV1BDcDNtWmZMUklzZFZXLTRBU2N2SUcwMlRqRzRtaDFJY2ViQ2VsOTYwQ2FmSGN3a0plbDB1TW9WOGh30gHPAUFVX3lxTE8tT0pOMkhGN2pKdS1VZW5waVJYMG1tdUNrZjBLSTV1ZUE0Rkp4WTU4ci04bmZTQWtFNWhKRDdpUGxxMEM0Q2dVYWVwUGVwZEZlb0dpaFI3c2pNQ0NEWkZoZTRNUHFET21EbzVoNVNsajVYSHZ6RlR2bmt5Ym5sbnVWbzNTdDdBXzA0NU1fNmRKU2NlZzB0NGxQOV9tdG9kVUJVUUtWbHZZWl9ELXdtR05SNmd0bV9lSnFvYUFNS2plcGk0NDhwelpkWEswdm9KYw?oc=5",
+      "sourceName": "Психологическая газета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBLYkxwNDBjNVN0RjJFNGpGYlJSMWJMT3dpVl9TUzFJWGV4X2lPQTUxV091OEIxMUhBNUhkanJuZw?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-10T14:20:00Z",
-      "likes": 44
+      "publishedAt": "2026-12-10T15:39:52Z",
+      "likes": 85
     },
     {
-      "id": "p_psychology_news_460283569",
-      "title": "Психолог опровергла миф о существовании «гена измен» - INFOX.ru",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: INFOX.ru.",
+      "id": "p_psychology_news_1138216083",
+      "title": "Не целуй без разрешения. В Китае готовят правила интимных отношений человека и роботов - Новости Се…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Новости Севастополя.",
       "emoji": "🧠",
-      "sourceName": "INFOX.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUHQyNWxwS3JQUlhCUmlrMkR2Y0E0Nnp1UE9sVHlvU0NXNHliZHhKUEVfWE9wWGxfcE5vbWtNWEY2ZXppZkVOMkZsY0ZUM0tfV0hjXzJ6MTNPSVM4OWRSSUZTbGx1SUdxYVNiMHFJRjJoc2VvdXdyTTdvUnRLclhuM1haLXR0d1NqQWUzT2trTznSAZYBQVVfeXFMTjFZZUVlWEZDVnVGTG1RSE9oLWJ3TmZfNy1KVXFZdDFOX0loSnVlQWRfOFZqMXlWcjROZGh0azZlbGZMd3NOS2x5UENYMjM5MEh1WDdpWFgxN0VmeFItNkE4T1l2b20zZWxQMGJPc0luNm9UbXB5bEtYQ09kMW0wcFVQT2dmNUJNck5qMVlpUW1DcXZWZkdR?oc=5",
+      "sourceName": "Новости Севастополя",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWU1uYnE5ZUJwZXlBanpEaDR0bjdmTWx1VjdBTEVJSjhhclhFX3JvdFVQaF9HS19BT2hybkNVTXd0SnVzQUV4MS1KUXRyTTdZZHhwcEVfNzNRby1QS1lBYjY0YlJQOExzd3FTWnd5M0I0MEZZUUtZZ29QOUVFV1VJWC04NGNaUEJsZnZpbU9JREpQeE5ncUtCRVRXUl9oOVprSllMOTJpeVlwcHA1Q2xBbVJVQnBtRzVpaFE?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-10T08:01:10Z",
-      "likes": 13
+      "publishedAt": "2026-12-10T15:27:43Z",
+      "likes": 8
     },
     {
-      "id": "p_psychology_news_1213645981",
-      "title": "«Курение — это ритуал, а не физиология»: медицинский психолог Никита Романов о том, как разорвать к…",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Качканарский рабочий.",
+      "id": "p_psychology_news_3267667772",
+      "title": "Психологи связали удовольствие от музыки с реакцией на чужую доброту - Naked Science",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Naked Science.",
       "emoji": "🧠",
-      "sourceName": "Качканарский рабочий",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTGRKOHZPeG5URTN4NVdPUllnb2FVYnpNZWxINUlMdkkxVm5WRlQ1S01TZFd0Y3M0V0tLaFB2WDlnSkpWUTlfYjZtWXlpNHRqSW1jMUZBZHhBc2FIeHFmSTd5Z29uOVNuOEpIRG5xOEM5RF9nanYwQmU2VjRtSUJnMVZoemdrdlhEalQ3YTVlWFpHcXBETlNfa3U3UG5wNlVBTVZxQjR2VnhKc3QxOWhaNmk2VWdXb3h0c2JOZHdMd2tJOHQza1g1U3VBMHRERUR2dzhNdTdlVXoyckVwZ3A0bVF2Y2VEUTNuaHFPQVpIeDgtTlk0WTlYYTFDMVoxSzg?oc=5",
+      "sourceName": "Naked Science",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xY0kxUTRGcnFXc1RmM0JtSGt3X2x1WEhRR21LYlE5VFZ4MWZmbnVIU2JEQkFXaTlpbUNBbTNWY2xJQ0JUSEo1U1ZlYnVTXzFJNUtrUm00dVlYTVVtRlFDRQ?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-10T05:38:15Z",
-      "likes": 76
+      "publishedAt": "2026-12-10T04:37:10Z",
+      "likes": 50
     },
     {
-      "id": "p_psychology_news_4275125186",
-      "title": "Психолог высказалась о существовании «гена измен» - Lenta News",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Lenta News.",
+      "id": "p_psychology_news_2424848269",
+      "title": "Мастер-классы по психологии с Дианой Курпяковой в Санкт-Петербурге - kudago.com",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: kudago.com.",
       "emoji": "🧠",
-      "sourceName": "Lenta News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZm1BWThOTmhDcC02alhvXzlZRE9ZYVVIeWZzT3FBd3gyTHdxYk1lS09NTlZyUExGZi12UnlVNlJHaFdVSV92Z0JYYkVWWHA1cXRSYTl4WXlzTFUwaFlTNlluOEVnaHl5b21WSFl6Z0tUSEkxbTE4X3Zyb1ZmWmhmZHFrNWhlWGR3dXNXQ9IBkgFBVV95cUxNLWdxTmxlMmstekFCNDNxQ1M4SzltWlFvbjMwRmk1ZFV5MjZlM3FUdFdOVHhxNWJPLUlUXzBIdTdUU3lpZ2RiUUNVY2NxSWI5bS1CVGFfWl9aUWgxcVdtZW43aFMxZEVaUVdaRmNxdWJmUEdOS2o4dFFTYWxubGZHZ0N2QjZaa29GZE44TzRIcFhndw?oc=5",
+      "sourceName": "kudago.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQzJDbXpyQmEyTGtFZGdsS1Y1VzJSZGtSZnJ3SG9waWYxMzZveFc0R2VBOWVpX3BldjFfb3hQVThhVl9BdDcyOFp5dU9UbnJaTjdKTTdCUURQczlRZVdodFRlV25vVDBrRVRSS0hqMGlSRDBLV01KQmFfQUhFZHozZk9COEFQdw?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-10T05:30:33Z",
-      "likes": 26
+      "publishedAt": "2026-12-09T23:31:11Z",
+      "likes": 30
     }
   ]
 }

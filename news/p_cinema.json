@@ -1,63 +1,63 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-10T14:27:45.124373Z",
+  "updatedAt": "2026-12-10T19:44:13.188458Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cinema_news_2229561937",
-      "title": "Юрия Стоянова объявили в розыск во втором сезоне комедии «Артист с большой дороги» - Кино-Театр.Ру",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
+      "id": "p_cinema_news_507991814",
+      "title": "Дублированный трейлер сериала «Гарри Поттер» обещает премьеру в СНГ вместе с остальным миром - КГ-П…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: КГ-Портал.",
       "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0a0FjOVZsLVhPVEtyYU14LWNxOU0wYkdjSFJPaDVPS1hmTUd3NUctT2IwVVUwa0ZqUDBsVVNvS0NLYm92SXN0Y3cwa3h4bTdSdUpfa19fWEQzOXJhb0gxSzFCLTA?oc=5",
+      "sourceName": "КГ-Портал",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdmsyZmpTRTZGNEMwTFZoMXNPRVdLVjBMaWRFSUVTb3JmSkNjd0hTNHEzWFZlZUlPRDdCclIyQ0lPdTFLYWZ2b2d2VFVnNkhkZGQ0ZzExQ0pKR3VWZGZyemRyT0ViSDVRUEE0Y0x4azlDM2EwSjZhODZDcXJJRWRtZjMzajNkUzd0SUplT0ktcTJBYUNib2ItU2oxVDR0THlZbjhGYjlueUlERVp2eWFCT01HTF9EUEZ6WV9rQXNDblJ3TUNJNGI0?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-10T13:37:44Z",
-      "likes": 46
+      "publishedAt": "2026-12-10T19:27:00Z",
+      "likes": 5
     },
     {
-      "id": "p_cinema_news_1513369287",
-      "title": "«Лиля»: премьера сериала на площадке START - tvmag.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: tvmag.ru.",
+      "id": "p_cinema_news_3506784200",
+      "title": "Вышел тизер 2 сезона «Рыцаря Семи королевств» с датой премьеры - Soyuz.Ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Soyuz.Ru.",
       "emoji": "🎬",
-      "sourceName": "tvmag.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSmNzOWNUUFh4Yy1wVXlseERyNWpPbUJDWkZ0dHptNm1Ka2l3UkpSMW94a3I2T05NNUlnX2VQN2x6RERDREpEMEkybVQya2ZoUkFGNzV1M3ltQXBoQzY5QTJ1VF93cGdJUnU4NUlIX0lGLXJydFJxaW91NEQzQ19aazdhcEs5Ull1TjBabnk4Z3ZlS2FES2M0UGZGVXR0MWpuOGlqR2lieXFCU2p6RUFCQkFNRk0?oc=5",
+      "sourceName": "Soyuz.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcnlOdzh1TzNDS013QlFGb0ZoSWI0bDhaXzdpd0NoVlFzNU1wSUxVY1Y3WER2NjJDbU9GTmpBUXlyeDd6cURhUjZXYzlGb1UzVXpiNU9FSW1kaE1lWkpHVmNlLWF6TnRRV21CTzRZS2lWOS1zYXdRcENzRGZmTmlUUVJSajVsc0pqVVhHN1dRWWlhQQ?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-10T13:28:16Z",
-      "likes": 18
+      "publishedAt": "2026-12-10T16:49:32Z",
+      "likes": 63
     },
     {
-      "id": "p_cinema_news_3149986584",
-      "title": "Статьи - Сериал «Лиля» выйдет на START 24 декабря. Что покажут в девяти сериях - РЕВИЗОР.РУ",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: РЕВИЗОР.РУ.",
+      "id": "p_cinema_news_2406982418",
+      "title": "HBO показал тизер 2-го сезона \"Рыцаря семи королевств\": когда премьера (видео) - УНИАН",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: УНИАН.",
       "emoji": "🎬",
-      "sourceName": "РЕВИЗОР.РУ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM1puS3prR24yWmFqVVJiM1haUTg1am8xRTNmbXVLLU9EWml3dDRpNVdmY2Vodk8zQkRRdmlYUTEyVDF5VkNJQ1NZZDRlU0RFcjRGQ1Eta2FRUzRvbl90Y1Z2SlBfT1NBVExKXzByd0JTckpyYkpPcUtjQk5xRzl5XzlOWmZLTV94S0l6Wk4wZ3JrZw?oc=5",
+      "sourceName": "УНИАН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWWl1OG5GSzVZVHRPSW9fUzhQeklWTUhBc2hRNXRBUGhjZ3hteGx1d1dpc1dFY3FrTWVKV0tQS2k5NVR3VXJjMXBYaTdkOVREQ3NXbWtEVDB1MDE2cUhLWE16VGxWR2RublhVaFNlSmJibHBzODBMVnZNdjJBNC1YT0ROUWYtSTlLemtlSWp4NzlSbGhMVUpuRm42WFhTSEtHOU5WVEZ0WWJaQlNhODNscllETVJwWWRBVktINUVLVlpCU0RNbjhjaGl1VdIBywFBVV95cUxOWWl1OG5GSzVZVHRPSW9fUzhQeklWTUhBc2hRNXRBUGhjZ3hteGx1d1dpc1dFY3FrTWVKV0tQS2k5NVR3VXJjMXBYaTdkOVREQ3NXbWtEVDB1MDE2cUhLWE16VGxWR2RublhVaFNlSmJibHBzODBMVnZNdjJBNC1YT0ROUWYtSTlLemtlSWp4NzlSbGhMVUpuRm42WFhTSEtHOU5WVEZ0WWJaQlNhODNscllETVJwWWRBVktINUVLVlpCU0RNbjhjaGl1VQ?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-10T13:25:33Z",
-      "likes": 41
+      "publishedAt": "2026-12-10T16:40:00Z",
+      "likes": 69
     },
     {
-      "id": "p_cinema_news_1493237368",
-      "title": "Завершились съемки четвертого сезона «Казановы» с Антоном Хабаровым в главной роли - Кино-Театр.Ру",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
+      "id": "p_cinema_news_2076056084",
+      "title": "Лёгкие фильмы на вечер — необременительное кино, чтобы расслабиться - www.kinoafisha.info",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: www.kinoafisha.info.",
       "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTWGJnWWw2VXJ3cHctZW5CUTJtQU01cGJKWTg0c3hNcnF5bUJid05laXNKZVBXLXpFWHVoV244dEdPbG9Nb19pTW9aME95TmFFOHFKRTJjUkl0Y0V0MkU1aVF0eU8?oc=5",
+      "sourceName": "www.kinoafisha.info",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMkhiUnZmMm9QVkZzWHIxUG1MSHphWlh1SlljeURnSEVHcVlIdU1QbUMtRDNQRFF2SHdwSGppTHRKU20wVl82X20wUHBhN1BWOWE3Y1FmcTY2Z283VlM5Y0FERXhQQ2VXbnhiTDJCYmhwdVN2UGNDV2ZZa2lFeVljQnNwQ0NCdWFLN1VMckZuNHR5UF92dUx1T2dVZWFPX3ZkcTkyRm5fMGQ5OU1FdXZyUi1n?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-10T13:07:51Z",
-      "likes": 17
+      "publishedAt": "2026-12-10T15:55:29Z",
+      "likes": 45
     },
     {
-      "id": "p_cinema_news_2774270136",
-      "title": "Сериал «Лиля» выйдет в декабре - prospect.com.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: prospect.com.ru.",
+      "id": "p_cinema_news_3312022351",
+      "title": "Самые ожидаемые сериалы 2027 года — обновляемый список - Т—Ж",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Т—Ж.",
       "emoji": "🎬",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPWF9WZEtaOG9fbVcwcGNMclcxekt1LXFNenY1ZXFQWExCLWdoUGc0MDlCOTB6SkdtTDFnRlpYLW9pVTA4VnlqLXd3VDY4UlJ3ZUZlbjNqUE03OXRjV3ZqN0ZFdTR4RnNPaXpDZ1Y0UkpTV08wLVFsNnRBYw?oc=5",
+      "sourceName": "Т—Ж",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByRXNySTE5eFhhTHZGcTI3TGszZnN6bDlhbkFuZVFkazRQVTI1SVI5bjMwX05DN0RFSExUbmgydTh2Wmo3Nk83bnpobUZ1NmVoVFE?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-10T12:51:31Z",
-      "likes": 13
+      "publishedAt": "2026-12-10T15:44:55Z",
+      "likes": 35
     }
   ]
 }

@@ -1,20 +1,9 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-10T14:27:45.124373Z",
+  "updatedAt": "2026-12-10T19:44:13.188458Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
-    {
-      "id": "p_selfdev_news_859546684",
-      "title": "Удостоенный награды CSI два года подряд, продукт Maca Dai Viet подпитывает стремление к дальнейшему развитию бренда Ong…",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Vietnam.vn.",
-      "emoji": "🚀",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNl8xQ0NpQ3VUeXRnclJSR1JlUktzbkpiY1l4WV9rOHFxSXItZDN4YVlORk14SEJuOXhvYlVMT3RlelUyVjNaa2FaeUFHVVR1cmRpOXliWHZyYmtQSktoSXU0am9aOXFhTWtnQzZ0V1E2WmtYNFNieG4xT0RVSk0wcDVSbm1sb1pIdnVENEFhVmJsS3liYzZhcmJfMEpheGZJcVA3Q0x3S1N6OWJoTnoxeWlrbndscHFrclpoMFpUWXhvc08wSkpHSlhIZGJjWmR2b0ptdC0tYw?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-10T07:42:38Z",
-      "likes": 45
-    },
     {
       "id": "p_selfdev_news_59103045",
       "title": "Как сохранить юный дух и интерес к жизни после 70: 4 удивительные привычки, которые работают - Своб…",
@@ -27,15 +16,15 @@
       "likes": 65
     },
     {
-      "id": "p_selfdev_news_4290225271",
-      "title": "Молодежная сборная Вьетнама до 16 лет получила дополнительный заряд мотивации перед двумя матчами п…",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Vietnam.vn.",
+      "id": "p_selfdev_news_1187833231",
+      "title": "Андрей Галкин | Врач-остеопат | Невролог | Коучинг здоровья - MAX",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: MAX.",
       "emoji": "🚀",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSmxpOVlNMjdxM3h4UVA3YjJWOU5OSTI5cGd4N0RYb0t3N1dRWXh3RXlPNzc2Rko2NkdZa2otSnJqOGN3UGJxeGJCclZEN1lacXc4T3hZR3d3OUNudDRUMEREOVNvcmZCWmhvd3l5YjlOdHVYVnFlNTdKN1A3SzBUVTF6aUtxWDFSTVdoWnVySEwtdnp4bk5zUnhINDFCZEk?oc=5",
+      "sourceName": "MAX",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9YeXA2UW92UHY3VnIxbzI3Nl92NUdfZUNTWU94LW1XR0hvQ3phdVhzOWVDT0Q0bHZ5SVVQdC1McElnT1ZoR1NlbFNPTkk?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-10T06:52:00Z",
-      "likes": 92
+      "publishedAt": "2026-12-10T06:30:15Z",
+      "likes": 8
     },
     {
       "id": "p_selfdev_news_666547555",
@@ -49,15 +38,26 @@
       "likes": 51
     },
     {
-      "id": "p_selfdev_news_3840081002",
-      "title": "Как правильно ставить ЗОЖ-цели на Новый год, рассказал профессор медицины - Kursiv Media",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Kursiv Media.",
+      "id": "p_selfdev_news_4159210912",
+      "title": "Итоги развития сельского хозяйства подвели в Северо-Казахстанской области - Новости Zakon.kz",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Новости Zakon.kz.",
       "emoji": "🚀",
-      "sourceName": "Kursiv Media",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTlBjUGwtZHdadDFZbGFLMkxWbl94ZnFmd3N6allPTjlSUjY5YmJzVTBNd3Z5R2tjcGMtTWZMUHN2cFZPZ0JLT29DRmxfSkJrMUVqQXBjMDE5cllfeEE1a0NaV2xJYXphQWRPQjZhRnpBRHVwWERUV0premhtT0RXNmNmVnZyYzg1R0hqeVhMaFBmbW1qVVMyWWJNUHdfeTUtWkhkbFRwSU1adE1UN0dTazdHX2U?oc=5",
+      "sourceName": "Новости Zakon.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaUtfRnVxMXY2YTFMVUdQWnZ6NDVZUVFnYW9OQWZWbUZEX0R0ay1JbXQyVTk5R0lHQVd6SnhLSmdsWkducjBNTVRmZE9ESXZXTkozaEJWdURSOXBjUHEzME94bEYwTGROOWsxMVZoS0Q2NjlRQ0RvRDI3MDNlb0JSbWlvbjlZVkhaOWZ4LVFkczlEZU93eXFCUTFWZWJlQlduMmg0WDMxTHFuVHRQdGdSNTRWaDBTTFhpSGpv0gHAAUFVX3lxTE1rRHdoMW02LVZ2TnlGdmtyNWpqRFhteVlXbXp0bmwtMklaanNYR04tS3NSeGhRQ0ZrcUtNOXFLLXZBTHEtbFJCQko0YkppaWFkdGFyWE50dDdsUHJ0bXV1ZnRCR1AyU0o2UlB2aEVKQ0FROW1mZENLTGwxRVFpaWlKNTZPaHMxMDBlVW1GbFZOcnNzVW1xWVJodzJCRTc3eU1OaWN5eExONF9NYVpNbzRxcXY2blVBMHpzczJrUzRiVw?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-10T04:36:08Z",
-      "likes": 32
+      "publishedAt": "2026-12-10T04:21:00Z",
+      "likes": 37
+    },
+    {
+      "id": "p_selfdev_news_793997030",
+      "title": "Рабочие чаты и уведомления крадут продуктивность: эксперт объяснил причину - Liter.kz",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Liter.kz.",
+      "emoji": "🚀",
+      "sourceName": "Liter.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPamRCYmZQZXh2UVNVZEx5SXEzUFNGRFM4YlFyekxwb1hlZ1IyODE5NDNSaXBFSmxzazhUZng4SElnYTV5M05WTUUwS1BPbktfcXgwbmV2MjJnWTZzVGd3Z19Ddzc0dzh0V3ZyQXhRV3BjeEYyTV9DSDJja3JoREdMWks0SV9fdzRKQlM0bGZ5bnViRDUtMGtLSzIwU2tLQWI3WmhYSjNZWWXSAa4BQVVfeXFMTnlwVS1VTTlRUF9hLTNnUEt6d0dOb3dIbDh4amRpbjZuN05BcW1EYmRXcG1adjhGemYyVDVramIwTVIxRGxkOHpOTkpQR1pENW9LdlhXRFJLc2ZwdWo3RmNZbVpVcDRYV2ZqdndWSWpNSDhFZzNFS2xackkxaEg5U0Fzc1NaMTlDNWlpX3RId29PQTN3MlRkZUhoazUyZ2VPa1RyTHRPSUw4Z0pKZWR3?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-10T00:25:35Z",
+      "likes": 42
     }
   ]
 }

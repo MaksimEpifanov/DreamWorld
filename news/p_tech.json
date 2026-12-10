@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-10T14:27:45.124373Z",
+  "updatedAt": "2026-12-10T19:44:13.188458Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_2853314724",
-      "title": "Xiaomi 18 и Xiaomi 18 Pro: параметры, различия глобальной версии и дата выхода - Свободный взгляд",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Свободный взгляд.",
+      "id": "p_tech_news_318137027",
+      "title": "Кризис в сфере компьютерного оборудования может положить начало новой эре оптимизации программ - 24…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: 24 Канал.",
       "emoji": "💻",
-      "sourceName": "Свободный взгляд",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb0EyU0RDOTNic1dMMG5BRk5lNm5hRzFGc2lmVUtaVk9Jd3RrTE94a19NMTE0TXJUZ09ZNDNVdkZDOFRzejJPN3Q2eEVGRlR3NkdXWUtMb1lxRGZYNWhUbWV2OEFDQlVjaGwzRmdIR3lkejNaMm9GdXVxYW5IVkJUQkVJTkxWS05SWUtlX053UEp4UGNWbDU2Q0IxQUg5YVZ2V09sU1NLeVVrNnY1QkZ4dXJKUVUtQUU?oc=5",
+      "sourceName": "24 Канал",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcFFmbkdiYVQ0NTVQRmxFTnVhaG5XcFdqdWVBNzgtWXg3T0tRelcyV1pyYnhoVDJOX25Ebl9CSVBidjk5TVc5dnpoOTFnbXRKVVhVazBQdUpKelZyT3AtdG1OWHBucWEyVC1UZDEtYXRyWTFNOElxVFB5VWdnUmxZM2cwYzBuN0lCZUxlYlpGY0Z0OVBqcWJhRjJNcXNuNU1zNDBBRlBYTdIBpwFBVV95cUxNcFFmbkdiYVQ0NTVQRmxFTnVhaG5XcFdqdWVBNzgtWXg3T0tRelcyV1pyYnhoVDJOX25Ebl9CSVBidjk5TVc5dnpoOTFnbXRKVVhVazBQdUpKelZyT3AtdG1OWHBucWEyVC1UZDEtYXRyWTFNOElxVFB5VWdnUmxZM2cwYzBuN0lCZUxlYlpGY0Z0OVBqcWJhRjJNcXNuNU1zNDBBRlBYTQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-10T14:21:22Z",
-      "likes": 53
+      "publishedAt": "2026-12-10T19:00:00Z",
+      "likes": 40
     },
     {
-      "id": "p_tech_news_3353887913",
-      "title": "В Стамбуле прошла презентация новинок электроники: складного смартфона, ультратонких часов и наушни…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Правила жизни.",
+      "id": "p_tech_news_1215393020",
+      "title": "Глава Anthropic стал “Человеком года” по версии журнала TIME - Gagadget.com",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Gagadget.com.",
       "emoji": "💻",
-      "sourceName": "Правила жизни",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPbkkyU2dCcVpKSTNNQlZZRjBQZ3k4ZVBWcmNOc1hlQko0eUlTYmF1ek56ZmQtMlQtdWk0dnJMMXo5bVh4ZnpXOUJNVXl1aUMxeTJEMEgyTmdVTDdMVC1oNzF2Q19WYmlscndkYjF2eDBQT0REanZSU2ZQdUFYaGZIVWNPNDFyR1RUNV9SMkhlcGtaRDVlRW9lYjdGcnlwQ3RjS2RBQS1mV3VMX1NKa2FrcjZaX1F1NEdUTm1OR1dKM05lSk81akJmQjFZUVdVb1ctZnpvZEJNSDR6YzRYWTl2d3lQdFRjX3dZSFJ6MGhQNTNacEN5NmFVSjg3U1Bfek9sc2RPeGJFaw?oc=5",
+      "sourceName": "Gagadget.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLUo0eE5rengydFFIVEZ6NWlPcGhRWjV1YTdaZGVFUkRJbmVtdE1BX3dFVWlsdmFSMjRtb2pnMllGSlFYb3dOSVF4eFZwNkhMSmVtTFNubWwwektKLUV6cDFCZE5uVmE0Ym53TmZfWEkwZXhxMlhwUGZQbWk2dVN4TmxTYmFRcGNCWm8wRzlQbUNGYmY3OXBV0gGcAUFVX3lxTE1FUGI2OWM5cFdxZzVDN3NILWZnUVMtUmQ5UG5RemhuOU94eVJiV2VRdVFpeGh5dzdsM2RLRi03dzAwQlNpb3c3Q0RYdl9aSy1Qa2E5Zkk4NmtiVzlrNEVTT0pZRVV1eHhaOHRDU3k2TGsyb0JKVnBWQUJxYjBlYXFwTGNWOGpCcFJmdjZzY3pyMTNvRl9wcXB4c3J1Mg?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-10T14:00:00Z",
+      "publishedAt": "2026-12-10T16:45:18Z",
+      "likes": 41
+    },
+    {
+      "id": "p_tech_news_415498816",
+      "title": "В КазНУ открылась мастерская гуманоидных роботов - Qaz365.kz",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Qaz365.kz.",
+      "emoji": "💻",
+      "sourceName": "Qaz365.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ1dDcm9oUUNqUGFIRDdBV1NKd1hXNVp2ZjFub00wS1R3LVozc1pGSjF1THNtOWdMVXJFT0ttRjZRZ1F3UjIyXzY1WE5FalBuQlZpOHBPcktPLXpxbWNWNW9YNW05NHpYSUxfUE11UTZOUDdKNWt0b0x6eF9lbnZ5OW9FRjc2WXdndUN4dVJFRUvSAZYBQVVfeXFMTktMRDNfenZvV2RsS1l3OUZEc0hEdk1NZnFrWEw2ZV9GaFFPeS1wMTBfTmx4bGVQRjZONGJoSXVCUkNoSXVhQzZicGMtakNoTmJiWHU1R095aWZKaEpnaVBiMk8xcE5HSm1pRmZJTE92WmFVYlZSakVhcnZuZVBsdWR5aWtvZXVJbjFHTkI3ZVVaNThNUDFR?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-10T16:18:00Z",
+      "likes": 55
+    },
+    {
+      "id": "p_tech_news_2263597771",
+      "title": "Под знаком ИИ: в Украине нашли новый способ уничтожения вражеских дронов - Слово и Дело",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Слово и Дело.",
+      "emoji": "💻",
+      "sourceName": "Слово и Дело",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMktpS0FFZ0hRZ1dHaGw5WlJTQ3BacGFXem5MN09wSFZaYVNfY3hFLUxOdTFTMi1UTHUwOEdvVkFrdEtfbGZad0g4RlRncUU1SFc0U1ZYVElYNVdjNWNtNzR2SlpjU2ZVUG9SYkswVGZhb01Ga0JVSjhCbHFBMVA3S0tSVWsyMUFkN1I2TTBndEVEQ0xHM09STF93TzZ0ZTdqWkYxVlkxaHdIR3pKdEl3UlUxel9ZOHduQVhaczNpcEt5OURMUlZzU2d0Sm1pVWYtRkItb1dLRU3SAd4BQVVfeXFMT29XODFrMjJMdnJwalNaWE5oSE9fX3FhaDRfcGVyN1JDa2RUOFpDenN2bXg5WW1YbmtucFItb2JMUkRPZ0FvRUU3NW1SVXRaeVBrZE5meDFBdm42VGY3bEg1TUVFWV9yQ3lBaTMtemE5ZUc1bHc1ZlE4RGVmWHlhQWV3UmpqSUZWSTJ5NGZJY0tWVmRmZVVPd3NlX2lGN1IzUVJHa2xHb2RlNURCQ0pUUjM5TWxsVlptWlZJdS1WSmM3WE5HaEEtajNnSW9halBSc0FUUGEwNzgyV2dSN2pn?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-10T15:40:00Z",
+      "likes": 33
+    },
+    {
+      "id": "p_tech_news_2409900640",
+      "title": "Китайские роботы станцевали под музыку робота-диджея: видео - Телеканал «Наука",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Телеканал «Наука.",
+      "emoji": "💻",
+      "sourceName": "Телеканал «Наука",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORUlZaDc5Yl95ZXVhVHJUVEw1dGtGRG5nVm9OMlpSMWxseF8xcnE4WENYTFJRUW0yM2tzTVpFLVJNeWRmYk9uODFNTlJPa3RSM2lPN3VHYkw4UGVSZ0RkRUliOFNPRDRZWFk0Q1ZCeTYyWTBLYm9YZExMdXFFcEJGbk5KZE5jS1hja1p5NQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-10T14:48:20Z",
       "likes": 44
-    },
-    {
-      "id": "p_tech_news_2901015013",
-      "title": "Два бюджетных смартфона Samsung Galaxy получили интеграцию в экосистему Apple. Вот как включить - p…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
-      "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSkZQNjVST3U3QWR0Y3RVNmUtN0FpZXJsMmRHZXlYdDhXMUtsUE92VEhZT1kxZ050bXdOVUtaaHlLemF1TWFINTRKamdQRmI2bHZMbEtoNDFSQXhjSzV5OGg3azAyMjN4MHNzUXNJSjZPTmxCZFJMcXF0bEF1S2lhS3BaZXhEekl3RllRd1AtbXJCQzdzY2czS0w3a2t5U29lSUlUNjZsMW4yclVkcF9Gc0FLd0NrUGhud1NVODhfaXlwbTV5TFY5cWtzR3QwckU5dTBVUEphQVQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-10T13:51:42Z",
-      "likes": 74
-    },
-    {
-      "id": "p_tech_news_2467467933",
-      "title": "Раскройте масштаб впечатлений: Huawei представила складной смартфон Huawei Pura X Max с широкоформа…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: BOBR.BY.",
-      "emoji": "💻",
-      "sourceName": "BOBR.BY",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1yUWZqNm5sdFFLcm1vVlpuMDFIQVhrQ2xGX2p4Tk1DTzhmQ2oxY2dyRnA5Tk15bXExdUkwMk0xaWI?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-10T13:23:05Z",
-      "likes": 37
-    },
-    {
-      "id": "p_tech_news_2681058344",
-      "title": "Раскладушки возвращаются: HUAWEI представила новое поколение гаджетов в Стамбуле - Peopletalk",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Peopletalk.",
-      "emoji": "💻",
-      "sourceName": "Peopletalk",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY2FWOXFNdkNINVlyeVRTNmRiaUFycTBVSzYtbC1wSFBuRC1rckVHV3hvd2x5MldkRGFYcFhhTThDSmc1a0dUblM4N1pyM3oyMkVUM1FMMHBScC0xMUkwSm1JN3JGWUVlNml6OTdZa0N5dndzRTNjNkp2MFBfN1hwQkdYVzlfekJ4bmpjV0dmQTFhZlZheHVveHVfWnNJYkhIa3g4MjYzb2ZDZDM4Mm1jUWtvdnlUUnfSAbwBQVVfeXFMUDdTcE5wTTNxMGpGUjNPRkRtQkRZSFg5NDZWVmx1YnlZdW9aUDgtX1h5SjNUSExsZ0t3UlA4RmtqUllWRF92bWZmM0lmdFhOWEtzY0RKeGlYeWZxRjhpSVJka2xqcXVfODc1RjNLWnFOTzBsQWNMYW9GdnhMQUw4ekNVeWpRSFItbGl6MUttUlNWdWdaeldZcm9qT1Zyc2xtb1Y5M3EycHRBX2FUd0g4emwxamZpbmhVRU42aFg?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-10T13:14:58Z",
-      "likes": 10
     }
   ]
 }

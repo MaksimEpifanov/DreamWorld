@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-10T14:27:45.124373Z",
+  "updatedAt": "2026-12-10T19:44:13.188458Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_136498753",
-      "title": "В США отреагировали на новость о возвращении Кузнецова в НХЛ - Sports.kz",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sports.kz.",
-      "emoji": "⚽",
-      "sourceName": "Sports.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNDU1eXBkaWtySDI0eW1wUTIwTWJlQndxOWJwMGtMNDV3TWpaeDUyc0dVTEY1dEljbzllbURJTWdqRUI3R1h1aWRQeVZGV3JOOUF5ZjUzWWFyX05GVjZnMHJMekRkWS1Cd0dQWENZSU1jd3FLX3RtWlBVdFg1cUU2VE9Jd2ZnMUVmTkxfNUVVZw?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-10T14:27:55Z",
-      "likes": 48
-    },
-    {
-      "id": "p_sports_news_1880824965",
-      "title": "Агент Кузнецова высказался о возможном возвращении хоккеиста в НХЛ - Metaratings",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Metaratings.",
-      "emoji": "⚽",
-      "sourceName": "Metaratings",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMjFpMkVPNUhLd1RjRF90Y2RtZXd2bVpTdFFDNERQN0pzMHdRZ1BzZE5senhRQ2M3aXZlT01IaU1LaW9ZZmhpTldjNGREOGdxMXd5Rm9ZNFNXSnVaSHpSVFI2dEh6ekExc2ZmSlBYNGcxY2tOMWhQSVhJeEpBRVBPY3p3c2ZqcThBYjBxeUVxVkc0YkswUzBpOWVfajVoYVdyYjdGM1dHdEpxYjQ?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-10T13:18:00Z",
-      "likes": 71
-    },
-    {
-      "id": "p_sports_news_2763163869",
-      "title": "Кузнецов прокомментировал возможность возвращения в НХЛ после ухода из Сибири - StavkiPrognozy.ru",
+      "id": "p_sports_news_416645730",
+      "title": "Сидни Кросби назвал потрясающей результативность Евгения Малкина в НХЛ - StavkiPrognozy.ru",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
       "emoji": "⚽",
       "sourceName": "StavkiPrognozy.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNXRKeklQaVU5MVpSWFFWN1UwczhUYnYxRURVOWMyekN5TUdmU1RGZG9vNXBFa2lzZ0hIS0o0ak1tSU1PVGx2OUR4dW1faEpnSW82TE9rRWFscGd6TWRSVU5HSzg3VVVxNGxrMW8xb2pKbnZxdF8xUnNiZUhnT0V3M241WEQ0WFhqdUNNSzZ2bGE4Z0J0ZEZhaWtiR01RcU5LRkpvYzFaX0VyMmlTakZoS0JTdnYxUFNuckp6ZV8wdlVVUDg?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdDNEZ0pNbHlYV3g3ZVNhRlhGZDNJYjE2RzlHOGM2RUktc3d5RTBDbGRESlc3SE1xSlZYeE5WcWpBandVUFFNcVFISUsxZlBkR29EbUwxRkJacm9lLWluUWhHc1B6T2o2dTZXTTFYR1JTMjhiaEJFVXNQdmVYa1pjT1JuaGlpZHVER3dRdVVWSG5FZmwtWHQzQmZ0VGVyLUotM0U4aUFwV2dTSVFfYUk5Y0xwYW9pTG8?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-10T13:11:40Z",
-      "likes": 42
+      "publishedAt": "2026-12-10T18:36:32Z",
+      "likes": 61
     },
     {
-      "id": "p_sports_news_2676423962",
-      "title": "Агент Кузнецова отреагировал на информацию о желании игрока вернуться в НХЛ - Allhockey.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Allhockey.ru.",
+      "id": "p_sports_news_1438639231",
+      "title": "Летанг назвал Малкина будущим членом Зала хоккейной славы - sport-express.net",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
       "emoji": "⚽",
-      "sourceName": "Allhockey.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdWNubmpPYnJaWGRhUjJ0MWFQVUFhT256UDE1QzUwc2pOeW5zb1dIbTZpTjR4Ri1kV2tzcnl5dlloOFFTRkFzSEJfdmpkQkZDM1Jsa3lSN2VkdWhiNzZJTGNPU0JCOFg5NXIwRGJnbXY5OER1RTRDMWFDVFdaOXgtOF9EOHp1VUVETUlvT3ZUTzBuazJXQ1UxNGJpUk1yR1VCNmlZNW5MckpiR29qMHJadjMzUFlGQdIBtgFBVV95cUxPdWNubmpPYnJaWGRhUjJ0MWFQVUFhT256UDE1QzUwc2pOeW5zb1dIbTZpTjR4Ri1kV2tzcnl5dlloOFFTRkFzSEJfdmpkQkZDM1Jsa3lSN2VkdWhiNzZJTGNPU0JCOFg5NXIwRGJnbXY5OER1RTRDMWFDVFdaOXgtOF9EOHp1VUVETUlvT3ZUTzBuazJXQ1UxNGJpUk1yR1VCNmlZNW5MckpiR29qMHJadjMzUFlGQQ?oc=5",
+      "sourceName": "sport-express.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX25HNkprU3p1ZXY0RHFlZklUWWlBU2hVM1BFRVdINHEySTNDZGE4WmRQTklVOW92QTA3eWRpYVVfb0VDbEc4UVAzRzJWWVRieDlHajVnelQwd1FrRkVnYnhJaUVLT2NwNFJ5U0NuTXVfbGd0VlRFUUR0d250ZFFBUGo2ellxX0h3MUF2S2lGOFF1MXBvUzZJTUwyNF9Pd2xxX0x2M2k4ZVhoemw5UExCZUgyakdnUQ?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-10T12:55:00Z",
-      "likes": 20
+      "publishedAt": "2026-12-10T18:04:00Z",
+      "likes": 69
     },
     {
-      "id": "p_sports_news_2261515654",
-      "title": "Клуб НХЛ подписал исторический контракт с 18-летним хоккеистом - Sports.kz",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sports.kz.",
+      "id": "p_sports_news_3143537279",
+      "title": "Топ-события пятницы: финал Гран-при ISU, Овечкин в НХЛ, футбол, НБА и биатлон - https://www.champio…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
       "emoji": "⚽",
-      "sourceName": "Sports.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPek5MZFd2TUduUUp4MTNvTHkwNVhId09MZGFCVTFtQVF3cTlpeDluTjk1eTVoTGdJQ19adFpsWVZ4Tmg3cXZXcGxJTFhyRWtPc29sZDJRZ2RPOE8zZjdUbzBaN2lwMUVQMkYwVGRnSzJHSVY2bUdLT040eWNWakdtLVBaVHM1M0Vvamw2bENDWXNUZnBS?oc=5",
+      "sourceName": "https://www.championat.ru/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOcHN1STNrWUY4a1B0eFlpeU83OURFYmpXZkxoMWpKWUZUOUVsZ001RTNVU2NiYWtOR1VrTUlzNG91alpTSnJEam5WajIyNHNaVFczOGdKVk9oQThnSlZCRF8wejBZTEp5NzlMTFJNM09NM1B4Y1VNendOUkZSXzYtN19kMmRudXNkclFKOWhVMDhWTGljeWcyaVpRV0RBc1lJdV9LOEh6NHlTYWh1QUIwNi1vOU94aHlmOHlLOTZXZEk0VHdwMzJ4VmxIV21KQUpUNEZNaHdnU3FTOGZQOEdhaEk0TFpfeE9TRFBncmNGeTdQZzBtUlliZ3NR?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-10T12:50:00Z",
-      "likes": 86
+      "publishedAt": "2026-12-10T18:00:05Z",
+      "likes": 45
+    },
+    {
+      "id": "p_sports_news_1957953655",
+      "title": "Сборная Швейцарии по хоккею будет бойкотировать матчи против России на чемпионате мира - Sportbox",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sportbox.",
+      "emoji": "⚽",
+      "sourceName": "Sportbox",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQy1ZSjRTc1YtS252WDlzV0pOTXQ4LWljWEQ1SGFueXVmYnM1T3k0YzQyUDBydmdyU0dzbkdFX0V3WERsN085NjFONUp6YzNDcUt6emFmMU9fRjlHUk9JZHliNHMyMUlKakZ1TnhwTUZuSnY3Zl9LckhXRXFJMzc0SEVGdUJLdXlVLUZmeTA5X3dVaDd5UGVWU2ZBRjMzeGY1OGN4ejJjbHFibUw0aXloQVdWd3o5Rnd1ZFYzUFFuMzVSMWJVeWxTeTlfTVlyMDJuVXk1Q0xabVVYU0xIdWtWMGZXbGMzWFpR?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-10T17:46:15Z",
+      "likes": 29
+    },
+    {
+      "id": "p_sports_news_1151229727",
+      "title": "Психи из Эдмонтона захватили НХЛ 10.12.2026 - legalbet.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: legalbet.ru.",
+      "emoji": "⚽",
+      "sourceName": "legalbet.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9kaDdhVURPYm94dEd6M1dRWGxFQ0NOMEctTFZST0duWDJaME45amQxcDNlZ3RhWGFHNF9tNWFnOVRPbno4NHdn?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-10T17:30:48Z",
+      "likes": 36
     }
   ]
 }

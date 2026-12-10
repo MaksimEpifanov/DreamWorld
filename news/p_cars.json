@@ -1,63 +1,63 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-10T14:27:45.124373Z",
+  "updatedAt": "2026-12-10T19:44:13.188458Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cars_news_673800858",
-      "title": "FAWCAR официально вышел на рынок Узбекистана с электромобилями JOYEE - UzNews.uz",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: UzNews.uz.",
+      "id": "p_cars_news_1245322791",
+      "title": "Бу Андерссон оценил шансы LADA Azimut потеснить китайские кроссоверы и назвал главное условие успех…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Новости Тольятти.",
       "emoji": "🚗",
-      "sourceName": "UzNews.uz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1MRVRfcUkycjQtbTUweWJlRGxoVjFJb3YwbFRiVlVkWE1nT1EzYzdEa0F2OWFYRmgySHdwWHl2VkROdjBMd1BZ?oc=5",
+      "sourceName": "Новости Тольятти",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMTN6cWZBbVNxbkdhRkcwa0VmTjQwb0l1LWk0UU44aHFnRDZNcmxxbEpRRVhwRTdJY0ZnMUlhaTFiZ3FHZWhHMHFtbkJabnZiR1plbU01a1ZZbnFYSEViYWJCUl96S2tqa2FHTzZaYVlaV3V6NmdGOUY0LVRzNWpMYW5GWmtlMVYtRUoxRVl0N1h4c2F6bmF5OWxKLWkxWXVNQm9mSUF3SmFmRnIyVkFxMlhFWE5YR2JhUlZuZ2VZaVpJUQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-10T14:15:49Z",
-      "likes": 70
+      "publishedAt": "2026-12-10T18:12:56Z",
+      "likes": 47
     },
     {
-      "id": "p_cars_news_2540254399",
-      "title": "Имя легендарной «Оки» еще живет: что сделал АвтоВАЗ с культовым товарным знаком - Автоновости дня",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
-      "emoji": "🚗",
-      "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIUEVHSzgyZUUwZDJhV1E4VUFMQXhPcHczc2hkaVYxVUdNdG10OW9LaXYwdV90T2QydkZCaUpOMUVqc3hndEFmYkY2d2RHdUpiZGs5ZmkxSXRoZ9IBX0FVX3lxTE0waU9FR2ZOTWx5SHVlUEJwTnlHZ2pUUEdQU09rSllBZ0hZSncyYm9uUGhQR0RHakJ1YmQxMGNobjVMQlJzamI2bjdsaTlIVk5FejhMaGJqQXhCMG1nZUFR?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-10T14:13:58Z",
-      "likes": 31
-    },
-    {
-      "id": "p_cars_news_369832868",
-      "title": "Названы самые неликвидные автомобили в России. Их сложнее всего продать - Автоновости дня",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
-      "emoji": "🚗",
-      "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wd3JBZE44ODRfQ0c0ZGhnaFhEd3NHblY0RTQ5Y1lZWHR0dWdhdi1lZ0o3Yy03MDVMQnNBZmlHRWVfeGRuRV82TEpyTWVvaFnSAVRBVV95cUxQcE5NRkFqeDN0SGVkUWFGLXJPdUwzU2dacHhocHI5THNabDlJbDFrb3ZVM2Fxd2lydDlic3B6RFFyOUlLZVdfUmlrdmd5Y0JjaEt5WV8?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-10T13:33:18Z",
-      "likes": 41
-    },
-    {
-      "id": "p_cars_news_3488676175",
-      "title": "Skoda Roomster I Рестайлинг, 2011 - Авто.ру",
+      "id": "p_cars_news_2746685864",
+      "title": "Ford Focus II, 2006 - Авто.ру",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
       "emoji": "🚗",
       "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9obUl2YjlpeEVadngwS1RlNmlsWG5PeXlWR2xPUjhEajFEWFpxbTYzUjNhWHJrRHZ3TmdSSTE4aE9mQmp5ZERTdjkxOFZWUTIzQkF1dVVvcERMMl9iUzJIbm5QX3NpX0ZfNFZPSC1nYTB5emxm?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4aF85OGNDQURHSG11Wnh6VnBIb3RWeEFtRVg5ZmRxQmpyOVdGb1RTdTBJdGJvQjBoaTluUEJpaUxXcjhKSGhHVGZDb0FWZnNUeC1VSV9ickR5V21VYkNjQ0ZVRGI4OEx6YnRPWkJ0SQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-10T12:21:43Z",
-      "likes": 32
+      "publishedAt": "2026-12-10T17:35:29Z",
+      "likes": 44
     },
     {
-      "id": "p_cars_news_64653964",
-      "title": "Кроссовер Xpeng GX установил рекорд Гиннесса, преодолев перепад высот более 6 км - autopilot.ru",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: autopilot.ru.",
+      "id": "p_cars_news_1248465984",
+      "title": "Автомобили Changan в Белоруссии начали продавать намного дешевле, чем в России. Сколько они стоят -…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
       "emoji": "🚗",
-      "sourceName": "autopilot.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jSzNGWlEtMm9hT2xrd0hZbFVvQXpfOVdzZ21nLXBhcXdxNlRnT1dpT25fYXktc1RubUpCMWQxNGQyRkZON0FQamgxcjk?oc=5",
+      "sourceName": "Автоновости дня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZZFZxYTFFOHU5OEswOHcxWDR0SHdqQXBLMWVIMmhQR1JMc3dwbXdoaWhxSkZGekFYSF9PVHE1SWdiLW0wdlZISUdpNktlc29reTNJVjJVYWpGZWpmYTk00gFfQVVfeXFMTVlkVnFhMUU4dTk4SzA4dzFYNHRId2pBcEsxZUgyaFBHUkxzd3Btd2hpaHFKRkZ6QVhIX09UcTVJZ2ItbTB2VkhJR2k2S2Vzb2t5M0lWMlVhakZlamZhOTQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-10T12:07:31Z",
-      "likes": 16
+      "publishedAt": "2026-12-10T15:28:44Z",
+      "likes": 59
+    },
+    {
+      "id": "p_cars_news_2060877838",
+      "title": "Очередные патенты АвтоВАЗа: как выглядят новый логотип «Нивы» и шильдик гибридной «Лады» - Автоново…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
+      "emoji": "🚗",
+      "sourceName": "Автоновости дня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xY0RydW05aFFSX1p1N18yWGItbEdXQW5YTERMVWcxeHlNakcwRkk3a0FpSzdPYmI2cFAtRGxqazNXdmxlSFlPUERNanBfVklzOFBONl80aEl0cWJwM2xpYXpXXzAyUmtfbUVhTdIBbEFVX3lxTE1xY0RydW05aFFSX1p1N18yWGItbEdXQW5YTERMVWcxeHlNakcwRkk3a0FpSzdPYmI2cFAtRGxqazNXdmxlSFlPUERNanBfVklzOFBONl80aEl0cWJwM2xpYXpXXzAyUmtfbUVhTQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-10T14:38:47Z",
+      "likes": 39
+    },
+    {
+      "id": "p_cars_news_4064166083",
+      "title": "Смотрите, какая машина: Kia Sportage III 2012 года за 1 315 000 рублей на Авто.ру! - Авто.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "emoji": "🚗",
+      "sourceName": "Авто.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE45dzhGSmk2TXE0bVRuQ18ybDg0cEpaRzhVVnhfZUNsQzA2a094eVloVXEybDhuLTFpdE1XZ3NiRjM2cjBRQW9kMk13b0FqV2ZEbVhGc2JVN3A5Y0dUNU0wRG1Hck04Y2JRSk9GNnY3Y2cyQQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-10T14:26:41Z",
+      "likes": 51
     }
   ]
 }

@@ -1,9 +1,53 @@
 {
   "planetId": "p_esoteric",
-  "updatedAt": "2026-12-10T14:27:45.124373Z",
+  "updatedAt": "2026-12-10T19:44:13.188458Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_esoteric_news_1247812",
+      "title": "Признание, удача и неожиданные открытия: гороскоп Таро на 11 декабря - Правда.Ру",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Правда.Ру.",
+      "emoji": "🔮",
+      "sourceName": "Правда.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBWVUdqVGs0akFrVkdkcXdLUHVLRU5TY2VCbGVlVHlrcnZVYUlXTFMtTW10M3ZaSzJLbmllSnF1UHlMM3E2MGFDMWJiTHNPTlhQYmxqR1BRclM2UmtZVVcyYkpzYTVUcXVMSFVoNElwa3JoT1A3NDJsNGlpdG44QQ?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-10T18:11:00Z",
+      "likes": 61
+    },
+    {
+      "id": "p_esoteric_news_3400594951",
+      "title": "Три знака Зодиака вскоре оставят трудности позади - Cursorinfo",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Cursorinfo.",
+      "emoji": "🔮",
+      "sourceName": "Cursorinfo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa3dPSmpuam01cTc3Ui0tRGZHelJhMUw5dnRMTEY3TEtOWG9wNkhlNVJWeEJGZzMzcGxFQTRBeEt3OFNQcDg3Zk1aOTc4OTJHUnVKZ1JSREZ2NmhEa09ad3hPTWtobzBnUXlSX1g1OWM1cGx2MG9kZDV2RTRIYU9yd3ZYUUR2VlRTMVJTeDdxTXJOOFB20gGUAUFVX3lxTE9rd09Kam5qbTVxNzdSLS1EZkd6UmExTDl2dExMRjdMS05Yb3A2SGU1UlZ4QkZnMzNwbEVBNEF4S3c4U1BwODdmTVo5Nzg5MkdSdUpnUlJERnY2aERrT1p3eE9Na2hvMGdReVJfWDU5YzVwbHYwb2RkNXZFNEhhT3J3dlhRRHZWVFMxUlN4N3FNck44UHY?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-10T16:00:47Z",
+      "likes": 52
+    },
+    {
+      "id": "p_esoteric_news_558872400",
+      "title": "Гороскоп на 11 декабря по картам Таро: Близнецам - исправить ошибки, Девам - предложение - УНИАН",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: УНИАН.",
+      "emoji": "🔮",
+      "sourceName": "УНИАН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbXBabnEwTXpPSUZPc0F5WUxSd1I4RVJKaG1aeEZobXYzV04yeV9FY2RsV3RZUGE4R0VPdldRdHFiRnVaNEVFX09wQU1RUjl2T2Z6bUx6ZFRERHZJZVhnamNfZTUybWRjc0t5OEdhMUkzZWNKdjRGcFo5a3kwS1hocU11QTVCdThqSU5CNEE3cG9Ed1NxZllCcmJseU9aY3lmUl9PUjUxZExmaFk5Qmw2ZjZnU3BFQVFzdTllNjhn0gHDAUFVX3lxTFBPd1FEVlhRdVFmLXc2R0l6bU5fNFlqRFNSMjR6NXBWdTRsTTI3bWxOSS1Ubmd0a0hnYWpxTTlLTFktVDhaT3I0UnhoWmZsbXR2OEZMY0R4Wk8xamRfZWl4emtnOFZvZUJsMHk4dXRtOFVnSmhLaUprQzg4Q3RqUmYybG1hS3Mxc0FzQnE4QVhRY1NtUkc3dVVQN3N1QnRSTE1aaHAzTnhfYVRyREY0SU96UExSdWdRbGtwck0xakVIa2RYcw?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-10T16:00:00Z",
+      "likes": 19
+    },
+    {
+      "id": "p_esoteric_news_1466315331",
+      "title": "Гороскоп на 11 декабря 2026 г. Рыбам — сосредоточиться, Овнам — действовать решительно - Meta.ua",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Meta.ua.",
+      "emoji": "🔮",
+      "sourceName": "Meta.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeHhhMUdwZENYczdUSUhxZkpiRlBnSjlHNl91ckc5akkyd0h5MlRJSmdma0JwSWdRSkRlR2hqSWFiUWxXMFFycmFwV0JSNzJYcVJJcy1wTXA3REM5M3VLOUdUY1ZybkozN25wNndYczh6bzNNajc4MmdUSnBHYUZEZk9QR1d1VE9jNW85Z3hmaUNZTDVDU2poRXVRR2xQanB1MnNEc1JDM0FFZnJnNWtxR2lJRldGRkFrLUF2OEhHRUI?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-10T15:30:00Z",
+      "likes": 76
+    },
     {
       "id": "p_esoteric_news_3985673252",
       "title": "Знаки Зодиака 10 декабря выберутся из зоны аутсайдеров. Ракам пора искать друзей - Meta.ua",
@@ -14,50 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-10T13:34:00Z",
       "likes": 6
-    },
-    {
-      "id": "p_esoteric_news_793001667",
-      "title": "Гороскоп Таро на 10 декабря 2026 г. Овнам — победа, Козерогам — результат - Meta.ua",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Meta.ua.",
-      "emoji": "🔮",
-      "sourceName": "Meta.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcTluQmJRQ3Z1MjdLME5FekpBRWpMZ0MzVzBsS2R6TU9MRXNjMXdEWnBycWF0S2ctZXpZLW14U2pNN01FN3pxaURSeGs1RTMyWGpEOHhka3ExQXBRNUZuMXF4VWdjV09rcXhfVnY0eUNBZnh4eTkxRUN5NlZQbDZfWHc3V0pybmZZYm8zOGpsWFR3eDBJN0VKRkszc2JGbTk2RXZpRHNKcw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-10T07:39:00Z",
-      "likes": 36
-    },
-    {
-      "id": "p_esoteric_news_909254066",
-      "title": "Гороскоп на 10 декабря по картам Таро: Львам - проявить амбиции, Водолеям - счастье - УНИАН",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: УНИАН.",
-      "emoji": "🔮",
-      "sourceName": "УНИАН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdHhNXzlEdDkzUEhXQ3RmLWFWRUNrbTFMaWEtbHhfYW1KaDZ1NHVTYTFLRlVZOEFSalprRnprMnFDdWlQOXdtOHN3dVRyMzNvMXhWOXJGVkM4VW43eWRfVjVHOFp4Ym5rVmh3TEdGUXlYYVJXVnRKX0xVNklaSW9lanlqVW5Tcl9RdlRRd1ZIaTNQcEF1TC05V0ZwSjE0cV9EV21laTR5aTRVT01JbmFDSFp6MTVfbmt4aTN4RWRn0gHDAUFVX3lxTE1LbC1GZDZUU1dKcmU5V081cWxfVHY5S0czZmN6OVNQM3pkRmxWMFBxMFFiTzdlNm1KTmlCTTBxanFfdjhZeWhVeVpfa0Q4cm5RYUJUX1hIOUk2V2RFWjNEQjVwblVKVjBmV0RSTlZfSjdzZXNCUGszTnpFUk1kQnhHdmIzaXQ0SmhTTnlXeWw0M3hRZ2poY2IxYzl6SkNoTUVMRVJDUWRRZWxycGVSbzhTdW1taEs1YmY5RDhOQ0VOc1g5Zw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-10T05:20:00Z",
-      "likes": 45
-    },
-    {
-      "id": "p_esoteric_news_2711186020",
-      "title": "Гороскоп с 11 по 21 декабря: одним — смелые решения и рывок в карьере, а другим строгий денежный ра…",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: 7Дней.ру.",
-      "emoji": "🔮",
-      "sourceName": "7Дней.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPU1ctdTR0SzlURTlXVXd4STl3bWhDbnlwNk9TbG9oSnVOWlo1NUFNdDVTU0ZlN2NXN0gwNGhHSkNPM3pXaW9rbFZ1ODlJMmJUa1dVM2FIVWhiVkZHOWVrUTdYbTN5Ml9KZkdxNDZMM3lwbUdiM25MRXQxV19IUVp1eUg5MHlKNHRwZTlCa3ZhZldiTUpGeWRUazdWQ3c5UHpoMWo0SEd5MWt4YkJOMHYwdWh6U1FwRG5zbDdyaTlBbms2TWRsSlZabm44TUp4bERlbG9FYQ?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-10T02:38:54Z",
-      "likes": 87
-    },
-    {
-      "id": "p_esoteric_news_1114829281",
-      "title": "Гороскоп на 10 декабря 2026 по картам Таро: все знаки Зодиака - Cursorinfo",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Cursorinfo.",
-      "emoji": "🔮",
-      "sourceName": "Cursorinfo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOME5xbXc1SHo1M0tiZzZfY0dTUXNUNFh5V1hEcTZLWEtSajBLb1huYk92OUZ3MnZBUXBZWFNFR1B0bGItYTM2d3BtUFpwb2tjbEtzWXktVHNaYjh3enItOUNKWjBnUVZpRFB5RmlHTmtaMUFRUG5maEZkcWx0V2NvMmF3UVZNaDBuZTZMd05WQUdaVkxBa3l2ZFZfbWJ4b3hJYUtV0gGjAUFVX3lxTE4wTnFtdzVIejUzS2JnNl9jR1NRc1Q0WHlXWERxNktYS1JqMEtvWG5iT3Y5RncydkFRcFlYU0VHUHRsYi1hMzZ3cG1QWnBva2NsS3NZeS1Uc1piOHd6ci05Q0paMGdRVmlEUHlGaUdOa1oxQVFQbmZoRmRxbHRXY28yYXdRVk1oMG5lNkx3TlZBR1pWTEFreXZkVl9tYnhveElhS1U?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-09T22:10:16Z",
-      "likes": 70
     }
   ]
 }

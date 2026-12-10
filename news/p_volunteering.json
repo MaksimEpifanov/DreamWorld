@@ -1,9 +1,20 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-10T14:27:45.124373Z",
+  "updatedAt": "2026-12-10T19:44:13.188458Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_volunteering_news_748789530",
+      "title": "«Созвездие добрых дел» - Тихвин on-line",
+      "summary": "Помощь людям, приютам и природе. Источник: Тихвин on-line.",
+      "emoji": "🤝",
+      "sourceName": "Тихвин on-line",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1uYVA5UnZxMWVoRWRMQzlkbVk5dTZLWnlNaVJoZl9pTTc1Uzk4R0RneWI5RFJBd3JhajlYa2lqQUVESDJiTkVFQ09qOA?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-10T17:38:57Z",
+      "likes": 90
+    },
     {
       "id": "p_volunteering_news_1496931127",
       "title": "Благотворительная акция помощи животным объединила десятки сотрудников «РН-ГИР» - Агентство нефтега…",
@@ -14,17 +25,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-10T12:40:03Z",
       "likes": 82
-    },
-    {
-      "id": "p_volunteering_news_748789530",
-      "title": "«Созвездие добрых дел» - tikhvin.spb.ru",
-      "summary": "Помощь людям, приютам и природе. Источник: tikhvin.spb.ru.",
-      "emoji": "🤝",
-      "sourceName": "tikhvin.spb.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1uYVA5UnZxMWVoRWRMQzlkbVk5dTZLWnlNaVJoZl9pTTc1Uzk4R0RneWI5RFJBd3JhajlYa2lqQUVESDJiTkVFQ09qOA?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-10T12:24:02Z",
-      "likes": 90
     },
     {
       "id": "p_volunteering_news_3682729805",
@@ -38,6 +38,17 @@
       "likes": 11
     },
     {
+      "id": "p_volunteering_news_2037377186",
+      "title": "Новоуральцы — в числе лучших волонтеров Среднего Урала - Газета \"НЕЙВА\" - Новоуральск",
+      "summary": "Помощь людям, приютам и природе. Источник: Газета \"НЕЙВА\" - Новоуральск.",
+      "emoji": "🤝",
+      "sourceName": "Газета \"НЕЙВА\" - Новоуральск",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd3g4NUU2eGlnVXQ4bmtzd0tlaEIweUQtX25pRmo2blBGUFZ1NE9tU1Z3WXBRLWNNZTFXT19lajNHTHJnWHJsTzd6ZUNhSUJac0xTUjV2Zkhyd3RlMEJkd3NJOFEweEZtMWNWaFNkNmMxeFJNWVh3RXdEcmFVYm1SUU42THo0bWZmYW81MW9Uc2NZdw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-10T11:08:59Z",
+      "likes": 83
+    },
+    {
       "id": "p_volunteering_news_2376329077",
       "title": "Помогать по любви, а не по расписанию: чем живут молодые добровольцы - 29.ru",
       "summary": "Помощь людям, приютам и природе. Источник: 29.ru.",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-10T10:19:29Z",
       "likes": 25
-    },
-    {
-      "id": "p_volunteering_news_2940893666",
-      "title": "Заботятся о пожилых и детях, помогают животным. Познакомились с лучшими волонтерами БРСМ - СБ. Бела…",
-      "summary": "Помощь людям, приютам и природе. Источник: СБ. Беларусь сегодня.",
-      "emoji": "🤝",
-      "sourceName": "СБ. Беларусь сегодня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02eHdwek1uT2JmWmdVaGpMeE9jY0ozYXdxSlRDWTB2Qmdjd2wyOHR2Z2N3cGhnMjZMTXlUR3pFN0VaNXhUa0dJRHBoUTVGRlp0V1ZzRVFBUm5EUTE2NkF6QnQ1LUVKaDNnLVZpTHU0aVBwcEhPSmVj0gF3QVVfeXFMTTZ4d3B6TW5PYmZaZ1Voakx4T2NjSjNhd3FKVENZMHZCZ2N3bDI4dHZnY3dwaGcyNkxNeVRHekU3RVo1eFRrR0lEcGhRNUZGWnRXVnNFUUFSbkRRMTY2QXpCdDUtRUpoM2ctVmlMdTRpUHBwSE9KZWM?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-10T09:15:00Z",
-      "likes": 81
     }
   ]
 }

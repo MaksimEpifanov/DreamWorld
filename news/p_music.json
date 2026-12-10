@@ -1,9 +1,42 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-10T14:27:45.124373Z",
+  "updatedAt": "2026-12-10T19:44:13.188458Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_music_news_4284816080",
+      "title": "Концертный альбом DREAM THEATER готовится к релизу - castlerock.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: castlerock.ru.",
+      "emoji": "🎵",
+      "sourceName": "castlerock.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZXNaZHh1UDc1TzlNUzZyRWRNVWlibjZrWl9KOWN2X3BHTjFVb010TURnQVlGcnFwYzQ1aDJTM1dDSlFpUm9leV9POFdkcVZDTFcwcHJsYmFrd3FvZHplZDBVNzlvSGRtQ1BsUU1DbzIxRkpaNTgtV3dIdmEzelA2QVdzQXhMYTVrTkZvbUN5MDhPSVJOOXdqaWx2bmZWV0c4WWc?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-10T18:36:38Z",
+      "likes": 44
+    },
+    {
+      "id": "p_music_news_940649320",
+      "title": "Альбом The Dark Side of the Moon группы Pink Floyd провёл 1000 недель в чарте Billboard 200 - Hi-Fi…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Hi-Fi.ru.",
+      "emoji": "🎵",
+      "sourceName": "Hi-Fi.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5dl9aSE5Ddm1OemdTTzE1dXg4VlVFNU1JaDRRWnVFNVczSjY1UGdvNEdxWWZXYndIVGpzZ3VZZTRxR1hkMzc0a25mdXo5bXFrTVdrV2ZnaDdmWFVyNm10SnRRSzM0N2Z1R2FNOFJ5bzdMdXM?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-10T16:03:20Z",
+      "likes": 56
+    },
+    {
+      "id": "p_music_news_849536720",
+      "title": "Pink Floyd установили рекорд в чарте Billboard 200 с альбомом «The Dark Side of the Moon - Soyuz.Ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Soyuz.Ru.",
+      "emoji": "🎵",
+      "sourceName": "Soyuz.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORGN5cUhTYmxOUUVkZXQtekF5cEdZMWhNbWp6U0ZkeEhjQklnZGhOcnFYY3pMUE4zMlFlNTdCNDlIUE03alViMzZRZDN5WEp6SWVXbVBlelRTX0V3Znc2M2FMODNVVjU4NnJTWlR5Q1lGdmY3WVhyWU1Qczhtd2liTURpdkcyNjNDRTQwcHdQOHduWmtpcTRMSTBWbm9KTnJZZ3Z3YlYwYXA3QzNfbGFlRTVfbw?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-10T14:52:56Z",
+      "likes": 56
+    },
     {
       "id": "p_music_news_1610673033",
       "title": "Концерт Владимир Ждамиров в Казани — Максимилианс — 10.12.2026 18:00 - zur-kazan.ru",
@@ -16,17 +49,6 @@
       "likes": 31
     },
     {
-      "id": "p_music_news_849536720",
-      "title": "Pink Floyd установили рекорд в чарте Billboard 200 с альбомом «The Dark Side of the Moon - Soyuz.Ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Soyuz.Ru.",
-      "emoji": "🎵",
-      "sourceName": "Soyuz.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORGN5cUhTYmxOUUVkZXQtekF5cEdZMWhNbWp6U0ZkeEhjQklnZGhOcnFYY3pMUE4zMlFlNTdCNDlIUE03alViMzZRZDN5WEp6SWVXbVBlelRTX0V3Znc2M2FMODNVVjU4NnJTWlR5Q1lGdmY3WVhyWU1Qczhtd2liTURpdkcyNjNDRTQwcHdQOHduWmtpcTRMSTBWbm9KTnJZZ3Z3YlYwYXA3QzNfbGFlRTVfbw?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-10T13:55:04Z",
-      "likes": 56
-    },
-    {
       "id": "p_music_news_1233939312",
       "title": "NewJeans выпустят мини-альбом в 2027 году после работы над музыкой в Копенгагене, Лондоне и Лос-Анд…",
       "summary": "Плейлисты, концерты и разговоры о звуке. Источник: YesAsia.ru.",
@@ -36,28 +58,6 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-10T10:11:33Z",
       "likes": 76
-    },
-    {
-      "id": "p_music_news_294732953",
-      "title": "Метал стал самым быстрорастущим жанром года по итогам «Кион Музыки» - ЕвроСМИ",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: ЕвроСМИ.",
-      "emoji": "🎵",
-      "sourceName": "ЕвроСМИ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLTdUNnVIenNva1hocmtoUTc3Z3ZyRTdQU2pfRkpfMTFzNVpHaGdUX3JtM2p0bW81ZDQ5LTNVdmVudnF3UW9IZjFISXBOOEl4WnVHN3Zsckc2dXJzR3pnUUJrVTBYZThqTDFNRWY0RWxzMk1OSDhmVDNsQ1QwRUdOUTR0R3BtNFBIRV94NmdtMWJVMVc2MUFjaXZhSFZPd2s?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-10T10:00:00Z",
-      "likes": 80
-    },
-    {
-      "id": "p_music_news_1013134843",
-      "title": "Busta Rhymes снял клип в Баку - ВИДЕО - Caliber.Az",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Caliber.Az.",
-      "emoji": "🎵",
-      "sourceName": "Caliber.Az",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13M1pmTU5KTEtFcnhaOGpCalVsN2hQMnRhTHJUOF83Q2l0SXZRRkNNS2thY29aNnZoTmE4T0xINnJBZzgycl9iNkFqbEMzTFIwVVZ4QXF5QzR6eWY2X3JjbllOQlQ?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-10T07:31:40Z",
-      "likes": 33
     }
   ]
 }

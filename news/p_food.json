@@ -1,9 +1,31 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-10T14:27:45.124373Z",
+  "updatedAt": "2026-12-10T19:44:13.188458Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_3014360866",
+      "title": "Что нельзя ставить на новогодний стол 2027 года – пять блюд, которые советуют избегать - amp.fakty.…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: amp.fakty.ua.",
+      "emoji": "🍜",
+      "sourceName": "amp.fakty.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZy0tdmJCWE5rV29oNkJEZ1FsNnVFUlg0TW01aUpONkNBS24tLXVUOGhNNUVEMVF5cUJXdnk4ckxob1pUeElDak02NTFjS1kxbkRaS0N5VDlaVjNxNGdYUkxvX0hOODZWQ2t2RkpZMGRkZ0dzdFhzdGE0dXd6S09BaWFPX3pKYmM0R0I5b3QzLWd4blQwbjdtbnNydm5TTzJaNVk3ZlY3SG45VWQwb2dudkhnRQ?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-10T16:15:00Z",
+      "likes": 81
+    },
+    {
+      "id": "p_food_news_1649151888",
+      "title": "Кухню Горного Алтая планируют представить в меню местных ресторанов и гостиниц - RuNews24",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: RuNews24.",
+      "emoji": "🍜",
+      "sourceName": "RuNews24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVGRiU0lqVnNPSFhuZ2Y3ZlpZeXpDR2prS3d3eEtBRm5IUUNwU3M2S0FmWE5LUWQ5aDZyTUlZcTVIQ2VEaDBlbENWZ0lrMGpGNm1La3pZOVdadUR2ak1KdEhMakJocTdfY2liLVZlb0ZlelNBNEdfTWlDdHBsLUhnNy1Gcm1HZy1fUnFyNk5sd0NMeEM4b1lIaEhGbEZIbWlJc1FlMVBobjZXWG5MUGpieC1EaldBeVRiRHlTLWpvRUZpeWlJdFRv?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-10T14:52:00Z",
+      "likes": 82
+    },
     {
       "id": "p_food_news_1312798424",
       "title": "Какие блюда добавить на новогодний стол, чтобы он стал более полезным - Толк – новости Барнаула, Ал…",
@@ -36,28 +58,6 @@
       "tag": "Кулинария",
       "publishedAt": "2026-12-10T12:26:49Z",
       "likes": 30
-    },
-    {
-      "id": "p_food_news_1680275395",
-      "title": "Ужин на аутсорсинге. Горожане передают магазинам часть домашних обязанностей - Мойка78.ру",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Мойка78.ру.",
-      "emoji": "🍜",
-      "sourceName": "Мойка78.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZUFVZzRLNEFMTG5qSU1qZ0sxM1RnUldlZ2l1SkJDNHNkN0JQUGJOT3VVRlk0d21kOXF2NGxpWUxLalhVdUYzX1hnZWNHaUg0T2VKUmx4OXJuQWpadVRzTTJkRXBpVTZFOVF5cENUZi1vZ193c3pkeW1CZGVIUXNjWk1hc0hHajF1Z2J1elMyUmhodXdYWFNNWHozcmgwSlBCWVdKb2lCZVV3emJfblo3YnlIM3BOUmloZWN2bEFadVFjUQ?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-10T12:25:31Z",
-      "likes": 13
-    },
-    {
-      "id": "p_food_news_253813649",
-      "title": "Что готовит Мария Маковецкая на Новый год: любимый рецепт салата «Леший» - Леди Mail",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Леди Mail.",
-      "emoji": "🍜",
-      "sourceName": "Леди Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUGNVNW83QVhKSU43QjZHT0g3SEdaR25Ya2lGV2IzREppOW41Vm9PMzhVS2pGSDdWZXhuWlFVZFVQUFNrZElrNThib3RFcDdhTy1Gdkh6NUlmYWZuU3luTFNyQUdLUGo2UWZuVmF4V3dhMWZTVzJKQUhfUExhYy1FWlowM2EzdUR4ZFRJUDVqc2hXQl8yT244?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-10T11:56:36Z",
-      "likes": 20
     }
   ]
 }

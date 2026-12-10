@@ -1,41 +1,52 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-10T14:27:45.124373Z",
+  "updatedAt": "2026-12-10T19:44:13.188458Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_animals_news_851695011",
-      "title": "«Сбитые израненные животные могут неделями лежать на обочине». Как зоозащитница спасает собак и кош…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: 56.ру.",
+      "id": "p_animals_news_2813110342",
+      "title": "Вместо боеприпасов – два котенка: бойцы \"Хартии\" эвакуировали малышей с помощью боевого дрона Vampi…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Rubryka.",
       "emoji": "🐾",
-      "sourceName": "56.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NeU5sb0pxOS1CRWVUaGswcGx6QzNmNVNjcjFHY0xicklTbmxlZnBJY3hId295SUZKcXZCSzBTdVI3NkVvRzdySEY2NDBhLXJWM2UxejFKdVRydDg?oc=5",
+      "sourceName": "Rubryka",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZTXBrWDBlOUt0YUhJVExTNHA3cEJyaE9HdXBNcDJVeHBIb0ZlektfNGVxWVBUSWtNYzV5VUszdXQwdkpybVJhTHIzdHZHUjdYN2NWRGRRTGZBOFRsODlR?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-10T14:00:00Z",
-      "likes": 6
+      "publishedAt": "2026-12-10T17:25:52Z",
+      "likes": 55
     },
     {
-      "id": "p_animals_news_3633166097",
-      "title": "Как помочь питомцам переждать салюты без стресса: ответ ветеринара - Новости Нижнего Новгорода сего…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Новости Нижнего Новгорода сегодня — В городе N.",
+      "id": "p_animals_news_3339653919",
+      "title": "Bethesda объединила Fallout 76, Fallout Shelter и A Wasteland Full of Cats вокруг темы питомцев и б…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: GoHa.Ru.",
       "emoji": "🐾",
-      "sourceName": "Новости Нижнего Новгорода сегодня — В городе N",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcGtHLUV2bU4zOFhNc3RWTll5NEFtWk1xamFaR0ZhRjRlRkJSWnpzNU1WWDBxc3p3bUI2ZTNLMkxURHl1TnFaamdwdHNtLWlfeUhpQ1Npekc0VWN3cjJRTXJyWVZsSHFjNjhQTG5RZnVRUmpGLU1iczBKUEwzWmZwdzdUUzBPTDN4TWdvcWFxZFQ5c1g0NFNCSDYyMnFUWmM?oc=5",
+      "sourceName": "GoHa.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZlpvcGExQkszTTJfWGdEV291eml2c0lveFFlUmw4eHdTdUFsSXA3Q2Z5eERyazBHWHluNkNQQnlUdG1rd3oyZmRXTkNkbVBicl9lNEpvTnIzTEtpMkVrZklwd3VpQ0lVbkxqQ1ZUZTV5bi1sdm9wQ3ZDZWc2NEc0SmNsRmhWbW1sZEs1bEhZLVJyS0tVQmhmdXp1d0lrc1lWeG1jeldMZHVSdDljY3BVZHhjVkFGRjB4amRnSTZGZHlZWEFITklzMmFGUUo3Q29hSHFvVzZWb1Y2dHF0MHROMm1mZmJac1hneUJKOF9uRQ?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-10T13:53:00Z",
+      "publishedAt": "2026-12-10T16:00:00Z",
+      "likes": 11
+    },
+    {
+      "id": "p_animals_news_2510933806",
+      "title": "Международный день прав животных отмечают 10 декабря - Национальные проекты России",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Национальные проекты России.",
+      "emoji": "🐾",
+      "sourceName": "Национальные проекты России",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVl9idk52NjNROE5TR0d6WG9kZU1pd0FEWmtBaElTckt5S0NjSlRLdndvNmRxSk1GT3JJVWp0UGdqdDZIb0dHUkpxNGJwQklmRjFKMHVHTEItSXdzdHZqWVg4WGY1Q2R2SkVURG9HYXB3a3B2dEthbWI1TktzQjc1WHkzTDJlY2N5M25BVTBWTm82SllZWlY1b0VnZVlKTlNVWGlRM3QyMWFuTUczakE?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-10T15:58:21Z",
       "likes": 40
     },
     {
-      "id": "p_animals_news_1856396660",
-      "title": "В Кривом Роге на мороз выбросили краснокнижных летучих мышей: 10 животных погибли - Ukr.net",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Ukr.net.",
+      "id": "p_animals_news_355213227",
+      "title": "В Харькове ищут хозяев для четырех эвакуированных собачек - dumka.media",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: dumka.media.",
       "emoji": "🐾",
-      "sourceName": "Ukr.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVQ203blhPVTlscDNJWUR2QURldjBZZFUtMkx1OUJhU1Z1aHZrNFpHU0lCdHRkUFNSZm1lLTI3emVYdnRjMmxNR3RpWUdOUkY2OTdabl9sUS11UzJEaVljbzNIajZyVXBW?oc=5",
+      "sourceName": "dumka.media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWFliaUdlbWUxQjR6blV2UF80cGVJc0ZsYnFacFFBN3Rid0s1Y1JIUEsyVE9fM1RrNkRxVlVHQnl6VHQ1SVR1amdnUjB4Rkpkc2F0cXlkeTZtbm1uZnVZTFZ1ZHh3U3ZZTDk5enYxWjVKQkl0NmNYNUJ0OGJUaE5JVDE3UTctVkh4emI0YUZXbWRvcDhHdVMtdng3VlpjZ2piRUZ6UFRqZElHSnB0bXc?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-10T13:51:00Z",
-      "likes": 14
+      "publishedAt": "2026-12-10T15:23:29Z",
+      "likes": 27
     },
     {
       "id": "p_animals_news_4110875317",
@@ -45,19 +56,8 @@
       "sourceName": "prospect.com.ru",
       "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPekxjSjV3QVRaS3kxSEVRZ29mcktuRVc0VnV3X2hBanFCNkNVZGZ5QVJ5c1pNRXBiRlJrejFxMm0zb2N3bi15TlNoYUlpVksxRHV2YVBOWk9OZ3o3R1RnajNwUFhRWEdBZ1BYZXd1UTJIcmZHWllmT3ktdHFJb2NzUEpPR0ZZakNiTGtOTGprRDhTcVVIMS1mTWhZTmJuZjMzQ0hva0MxbE9LcmVmNFJ0Yg?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-10T13:11:50Z",
+      "publishedAt": "2026-12-10T15:01:32Z",
       "likes": 85
-    },
-    {
-      "id": "p_animals_news_2974059536",
-      "title": "950 кошек и 50 собак: как живет крупнейший кошачий приют России - Толк – новости Барнаула, Алтая и…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Толк – новости Барнаула, Алтая и Алтайского края.",
-      "emoji": "🐾",
-      "sourceName": "Толк – новости Барнаула, Алтая и Алтайского края",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa3J5cFBuV3RpbGFzalVqV2c0VHdiVWE1MnNHUXNjdkxPejR5X2JJck94V1hCWVlERUxVbWxtQWJjbUU5VUlGdkVtcnhjYUdxeklTNVBna1lJM2M2M0ZTYlNaQm5nQUFIZWtvcER2VEJVWGs1VUlnUjBxckhBU2FTWGM3VjFPNmtjd1FjMGJEN3JCbEFZTDdFVS1HQTYzR1nSAaQBQVVfeXFMTW90N3lMMWRFTTdMbk5pUnBmT0YyT2FUeDJOZUhNdFFvU0oyTlQ3andyajQyaG5Jamo5Q0U4R3ZUd2RYYU5pTExHV2JFcTVnUjZ4enRrWG1ZX0F5YnYxVlpUQ0JnQU4yTVVLa1JQSTk4TGt4a2dPNWZZaVNqQnNUSEM1QUNQMS1PRzJXT01MVFYzZmVZdlVGaTg5S1FPZ2VZNjlta0w?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-10T13:11:00Z",
-      "likes": 61
     }
   ]
 }

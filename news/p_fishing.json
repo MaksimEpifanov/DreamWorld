@@ -1,7 +1,7 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-10T14:27:45.124373Z",
-  "source": "google-rss",
+  "updatedAt": "2026-12-10T19:44:13.188458Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
     {
@@ -38,26 +38,26 @@
       "likes": 66
     },
     {
-      "id": "p_fishing_news_1827056238",
-      "title": "Могут ли оштрафовать рыбака в 2027 году, если на зимовальной яме нет предупреждающего знака - Наше…",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Наше Місто.",
+      "id": "p_fishing_news_139244559",
+      "title": "Судак, окунь и налим: какая рыба клюет зимой в Новосибирской области и куда ехать за хорошим уловом",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: НГС.",
       "emoji": "🎣",
-      "sourceName": "Наше Місто",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMmJIM2NEcWdiZENJWVprcGlSaWZNR1NGYmRiaDlLZ0pUQkx1WUx1bXJUWlFSX0JwZUx5NWN1Y1lQVV9XY3NjS2ZDWnk3NVR0ZnY4dDl2cG1KLWNYRnVNZ3BZYWVMSUJBcGR4TnhxUWN0ZlotTmFlWWpDSmVVTVlLTzlpNjZ4bVJzcVRncUs2UHV5TWgweXA4RUNIeWtpOEdvOUdRbVdza1BWZm9Tc210UGxGU2M5d0RpTHFZX3FBQzUwdHRzc0tUVDNWN3NaOU3SAdQBQVVfeXFMTkhrZVhpVm4zWVN6b09nMFRVNUZuV040MXg0aUZ5cUlUOEZFa2pPVjhhci1zbHNRbjl6R0pNaGVQZ2R5S3ZEczcxU0NGNzdFY2dYRkNwSHRLVGVtbGpNLUFmYmhQTzhYb1NsS0Zpa3hvWmNvcXpReTdpeGtpcUZBVHBINEt2c3ZjemQzRjgzTmExMlFnSDR3Ri1tWG9CRHFIREUxeDJqUTZrWUNZSVN3WFUwQks0NE9jSE1JQTIzVVVremhGamlMcTFsVy0wVC1GdnktRWM?oc=5",
+      "sourceName": "НГС",
+      "sourceUrl": "https://ngs.ru/text/winter/2026/12/05/76809475/",
       "tag": "Природа",
-      "publishedAt": "2026-12-09T18:30:00Z",
-      "likes": 84
+      "publishedAt": "2026-12-05T01:16:00Z",
+      "likes": 53
     },
     {
-      "id": "p_fishing_news_3144187557",
-      "title": "От вылова до конфискации: в Украине хотят обновить правила использования растений и животных - ЭкоП…",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: ЭкоПолитика.",
+      "id": "p_fishing_news_3152479653",
+      "title": "Зимняя рыбалка в Беларуси: какую рыбу ловить, снасти, водоемы и правила на льду",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: kopyl.",
       "emoji": "🎣",
-      "sourceName": "ЭкоПолитика",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQUJMMVM1cl9GaDllWUR0SEpMd2g0UGZGR3dHeWFzdlpXRWsyb3N3NGhnQU9Zb1lKcEY2M21wYUo0c3l3Q250dHg2bnJRd2ZKMHdBakh4SS1UMXU3SHFCT2RuYjNnQjV4VkVfOExVSTdNWDU1dUxxZDNaNDE0V3JKbUpOREZaWW1wSGtzb1hfbFlNRmRrend0d1RiTm95d2ZwVHE5bVAyQ1NxY2dreDhuZjNsUzZnd2w4NGRUbm92U0lxdw?oc=5",
+      "sourceName": "kopyl",
+      "sourceUrl": "https://kopyl.by/svezhie-novosti/item/45572-zimnyaya-rybalka-v-belarusi-kakuyu-rybu-lovit-snasti-vodoemy-i-pravila-na-ldu",
       "tag": "Природа",
-      "publishedAt": "2026-12-09T14:50:19Z",
-      "likes": 68
+      "publishedAt": "2026-12-03T21:10:00Z",
+      "likes": 21
     }
   ]
 }
