@@ -1,9 +1,31 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-11T01:31:03.560316Z",
+  "updatedAt": "2026-12-11T05:49:45.462693Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_travel_news_243738455",
+      "title": "Дананг входит в тройку самых популярных туристических запросов в Google по Вьетнаму. - Vietnam.vn",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
+      "emoji": "✈️",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVTNWbWN2M3NSYzd2QXhmVTI1SGZWV0JpWHhQQmFCRVlpa1RNOW1zY1VRdFpEN3J6dS1mNjh4Xy1nX2o5aFJ6dTFhTTNXeEk5dlFqMWNSbzd1Q1RnbjJoU0NTZllSYUYzcC1YTGRmSWZHZ1YxcFdDcEFYVkQ2U0phSWRZT2dsSDN4YzhYdG9pVzduc2dwLUUtNlpubjdMSk0?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-11T02:55:18Z",
+      "likes": 81
+    },
+    {
+      "id": "p_travel_news_3432486365",
+      "title": "Туристическая отрасль Приморья развивается по всем направлениям — участники рынка - PrimaMedia.ru",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: PrimaMedia.ru.",
+      "emoji": "✈️",
+      "sourceName": "PrimaMedia.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UbUIwdDkzXzFIbkIzNUZZSHgzUTRjQVZTSHVNSFFPUUY1X3FYdTkyZksyTWluaVpaMWpPNU5UOXBKMlVILVpZb1B1QQ?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-11T01:43:00Z",
+      "likes": 82
+    },
     {
       "id": "p_travel_news_1795159",
       "title": "Путешествие в науку: на Ставрополье разработан первый научный маршрут - prospect.com.ru",
@@ -27,37 +49,15 @@
       "likes": 26
     },
     {
-      "id": "p_travel_news_2765058500",
-      "title": "Шесть минут темноты посреди дня: редкое природное явление меняет планы туристов на 2027 год - NewsI…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: NewsInfo.Ru.",
+      "id": "p_travel_news_2424956686",
+      "title": "СКФУ презентовал первый на Ставрополье научный туристический маршрут - Вестник Кавказа",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Вестник Кавказа.",
       "emoji": "✈️",
-      "sourceName": "NewsInfo.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3ZjlYXzNxQ0RydzdCbEdwQTNhS3dyTm5iVmZSSzhvU1NQVkNrTDQtSl9KUUJKd2pHTkxvMEZiTzVPMXN0MXM1WEtoMUVYSmI2NC10M2hVRmhfaHZDVnFUdE1MQkM5ZS16X2FtU1ltQdIBdEFVX3lxTFBOMWJHRVp2dW55d1dlc0RiZ29Ja3BDQVFqX3VvMmpIWlRVcW94U1N6M3J4cWVPR244b0xheFRpcXd4ZnpaaDF5YmN2NzVxdjlNdnJEdGtONUxUUF9kTWM3WHdhR3BFVFJvWkJGV2tlZHl4S0pw?oc=5",
+      "sourceName": "Вестник Кавказа",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdDczcWh5bnFhT2dlQjdCZ3JhZGp5VTZOQkVaSTQ4WjAyX2pwYnJVNkpPUHVBaEgtUXdGX3I2a3JrdlNYcFFIWFFTUXprS2FXUWhxVGJUWnZJQUtFcGVfUlVaMFdKRWUwOTNVV0pxT2NmTFpDU0pfU1hXUm53Y0xCMkFfcGJZX3ZmSWxoYmtqbC1vYVFsUGJ5YlIxazZVcHByUU930gFKQVVfeXFMTmpTa3ZjRGZQYnhkdWRDZWRGWkVVZ3g2dHlmV1h5REdhVlYyaUoyM3N1cXZ2anUtaWdLOUhWdUtXeGxyZU5RNU84S2c?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-10T20:42:23Z",
-      "likes": 15
-    },
-    {
-      "id": "p_travel_news_3393952772",
-      "title": "Где увидеть невероятные места и не потратить целое состояние: топ 11 бюджетных направлений для путешествий - 24 Канал",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: 24 Канал.",
-      "emoji": "✈️",
-      "sourceName": "24 Канал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdktpZjZ1VTMzNXpORlpLZHladXRuUDd4enlIOE1LbWlyVFZDSm8yazc1T0F6X0tRTDVXTUFkVTBjWmpKckNMbzNsd204bnN3dTRfR25UN3pOZlRmaTM1UmNCcFJ4WER3NlR0bTRmQlMzV3pvSFVTWnktTG43ektDN3lMZ04tUEFhWjQ2Qlg5Z3llT3pCZGpaYnJhLUkwRUh4NGltbnd5TlRGVGxjODFtd2lpUXZsSmh1eGJ3U19vUWU4cmFh0gHKAUFVX3lxTE1RLXdIY3p6RDYzdVZwYWk0UHFmVm9UU250eXdyNnVHeFJLUF9MMUdlaHlsTmV4cW9WUmx0VGJzVzB6Mm04TjJueEhkekVsbk1raHBqRWFtTzU3blMyY2YxdFZ5N0xOalVhby1wLS1Ha2ZlS2dzTThuQzltN09QU1N6RG9wZmppYXBKYnR1cmhtSXJmWmFxNzBKajlJUTFDeE50eWNrRnhsYV9zcFFwOVpRdTJqX3k5MVV4Z2pCMjdqcVBTdU9ybVpaQ1E?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-10T20:11:00Z",
-      "likes": 18
-    },
-    {
-      "id": "p_travel_news_1485549743",
-      "title": "Туристы массово едут не туда — 6 российских городов, которые незаслуженно обходят стороной - Про Го…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Про Город Киров.",
-      "emoji": "✈️",
-      "sourceName": "Про Город Киров",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE12QkpfRmlEMU11R2NFbXJ4TGRCeXZhUGMxZkZvLWIxRnFYWm1KOG54YUxCb0F5S1Iybjhfamw4TnJpWGdZUjJxQw?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-10T20:00:00Z",
-      "likes": 86
+      "publishedAt": "2026-12-10T21:38:15Z",
+      "likes": 24
     }
   ]
 }

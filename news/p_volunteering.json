@@ -1,9 +1,31 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-11T01:31:03.560316Z",
+  "updatedAt": "2026-12-11T05:49:45.462693Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_volunteering_news_1923874617",
+      "title": "Около сотни волонтеров посетили приют для бездомных животных в Красноярске - Новости ТВК",
+      "summary": "Помощь людям, приютам и природе. Источник: Новости ТВК.",
+      "emoji": "🤝",
+      "sourceName": "Новости ТВК",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QOGI1UzZERF9MRkNyRVB6U3gyN2t1UURkQldlUm15ZUlvNmNQQWVmalgzR2tNckxBLV9mNUllckxzTWtfallmOVpoZDJzZ25ydGxXcjVB?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T04:47:00Z",
+      "likes": 44
+    },
+    {
+      "id": "p_volunteering_news_127124421",
+      "title": "Волонтёрство – благородное занятие - Белорецкий рабочий",
+      "summary": "Помощь людям, приютам и природе. Источник: Белорецкий рабочий.",
+      "emoji": "🤝",
+      "sourceName": "Белорецкий рабочий",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTFdzZlp0MTlra2dmMTRMM1ctblowTk1uMkJlUkVYSDFDaWJJVllXMHVWNkwxQ1A2ckMyS2ltbzJMSmZzZWVxa3lvWFkxeEhvdnNSazN6NldPNmNIWXVKVTgzSmRheGVBcHNnUXZVcFdqekY3UEp4MlBUUnVDYTY3YlVCNlRJUmtvZkd1UzRqT1huWEoxaHl6Y0d5NXkyZXZP?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T01:53:00Z",
+      "likes": 91
+    },
     {
       "id": "p_volunteering_news_748789530",
       "title": "«Созвездие добрых дел» - Тихвин on-line",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-10T12:11:03Z",
       "likes": 11
-    },
-    {
-      "id": "p_volunteering_news_2037377186",
-      "title": "Новоуральцы — в числе лучших волонтеров Среднего Урала - Газета \"НЕЙВА\" - Новоуральск",
-      "summary": "Помощь людям, приютам и природе. Источник: Газета \"НЕЙВА\" - Новоуральск.",
-      "emoji": "🤝",
-      "sourceName": "Газета \"НЕЙВА\" - Новоуральск",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd3g4NUU2eGlnVXQ4bmtzd0tlaEIweUQtX25pRmo2blBGUFZ1NE9tU1Z3WXBRLWNNZTFXT19lajNHTHJnWHJsTzd6ZUNhSUJac0xTUjV2Zkhyd3RlMEJkd3NJOFEweEZtMWNWaFNkNmMxeFJNWVh3RXdEcmFVYm1SUU42THo0bWZmYW81MW9Uc2NZdw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-10T11:08:59Z",
-      "likes": 83
-    },
-    {
-      "id": "p_volunteering_news_2376329077",
-      "title": "Помогать по любви, а не по расписанию: чем живут молодые добровольцы - 29.ru",
-      "summary": "Помощь людям, приютам и природе. Источник: 29.ru.",
-      "emoji": "🤝",
-      "sourceName": "29.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0ak96c193TVBuZWRoa0U2X1pUcTc0WVhVcFpfSmJnZlNKRU5ONmxEOGtRLXlCTlV3OXBSSEE0UDEyNFFoaWxUc0VZQmNjNVd6YVFkTGVTS2lvWllpQmc?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-10T10:19:29Z",
-      "likes": 25
     }
   ]
 }

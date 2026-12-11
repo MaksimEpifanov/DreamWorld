@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-11T01:31:03.560316Z",
+  "updatedAt": "2026-12-11T05:49:45.462693Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_147686328",
-      "title": "Amazon готовит россыпь мобильных ИИ-гаджетов — среди них могут оказаться умные очки - 3DNews",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: 3DNews.",
-      "emoji": "💻",
-      "sourceName": "3DNews",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE1IMW5WcGdIMEppQzdnZllGcXpKWGNwS2t5d1FtTUpLZEp1TXNFcWFtUzRqb3lOemxzYUtoY3h30gGuAUFVX3lxTE1JeGdJaGNLUWR3bTlaLXRxVmd4UUJPcnQ3NVNNLUVCNDlIaWVTVlZzU25WZ1lJUnlpc2d0REdQd3I2X1pHVzhGcWMyV0RJdG44UFZ2S1ZMbHZsZlR3MDZzR0xJSVdlcFJ5QTlWQV9VUXlwNWJPYkRCRDR4Y1NRM1VHSlRyeUpGcTQ1WV9QS1dnRFR0M3k5ODBkeFp4OVFLYmNfTnVDREMwcXNNb0wyZw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-10T21:47:00Z",
-      "likes": 47
-    },
-    {
-      "id": "p_tech_news_3039191498",
-      "title": "NVIDIA представила технологию Reflex 2 - prospect.com.ru",
+      "id": "p_tech_news_1885377580",
+      "title": "Продвижение мира агентов: Huawei демонстрирует новейшие инновации на выставке GITEX GLOBAL 2026 - p…",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
       "emoji": "💻",
       "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbVhEQXZEaTBZTXo4S1ItY25SUDgwZzdkemVMMWY4VEpiZWs4NlhYMEw2RjVfd3VZMEpjNGE1dHljM0JsZUhRZTF3ZkxYenFiZ3dqTEl1YlRFU0pSaDNIQ0NHeUM5WHp5akJONDhFN3A5UVNSRmdhTnc1aUFIQlQ3RjBEb1JHZUtr?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSjBvSVlQTm42SzRwSy10MDZGTEYzTTJWeUJwSEZuZGtsTGVOWi04Um43NmpPZy1DcHlhM25fT3k5Qm5qbjNOeXBGcHgtcW1yTkN1XzFoWjI0LWF3VlN1cHJvM0dmWHpXaUc4cklxa1pTazVzYUZBODQ1Sk5nRDJRN1lmcEhkSmpESkVUTTQwdkItR0w2SXZnZ2hfSF9SSWxpcVFCck9XOEtlU193ZWJtb2VzdWhIbnR1WElqclk3UnRTY2ZXNzU0NmdTc2NOQkwxS2djTg?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-10T21:32:54Z",
-      "likes": 15
+      "publishedAt": "2026-12-11T05:40:57Z",
+      "likes": 65
     },
     {
-      "id": "p_tech_news_2508360347",
-      "title": "Apple готовит по две версии iPhone 20 Pro и iPhone 20 Pro Max — с полностью безрамочным экраном и с…",
+      "id": "p_tech_news_719416947",
+      "title": "От ИИ до MIT: чему учатся онлайн в Университете «Мирас» - OTYRAR",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: OTYRAR.",
+      "emoji": "💻",
+      "sourceName": "OTYRAR",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV2djT0o5akV0dmI3dWR0ZzhzREI1ZkhCbHJqVVJTTXg4V2I3ZEpOandpSG4xUjVsWmJlQ2FLaVQ4NGxUeVdqbFVOcy1mV1JLNmZwSHJPWnZBMFJGVlgzRkdmVHhJMUlTV2YxS3BLYUpGOUxsSmprWjMyU2gwRUhzYnRJSTlPbnhiTmc?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-11T05:00:38Z",
+      "likes": 46
+    },
+    {
+      "id": "p_tech_news_3840932297",
+      "title": "Компания Lenovo завершает поставку в Вьетнам премиальной линейки ноутбуков AI Yoga с многочисленным…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
+      "emoji": "💻",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdEFQN2J1ZHN1WTJCUzZZWlBMN2haV2pndnpXeUNMUmIxMFprNG40aFFabHF6OGdFWUZzemlBajZYSGpaeUZndEdBU1Fsd2MyaEpELWs3elJKOVRIT0NCZ1ZKNFUtaVdtclBsR2MwbDhwcEdSWkpJdHJkQm1xdVdXOWZWaEVqeWlGSjladFM3RUlYWnRPamhNbTJ6TkxELWdwcHlLdkVidm0yajJJSnNyelFybmliX2I0XzVmeTBn?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-11T04:40:25Z",
+      "likes": 8
+    },
+    {
+      "id": "p_tech_news_942951994",
+      "title": "В Microsoft заявили о переходе ИИ на непонятный людям язык neuralese - iXBT.com",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
       "emoji": "💻",
       "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeVY1Q0o5UzFpUjVMLWE4QWNjbVMyT0UxQlo3OXUtT24yYkpCbHR0VWtJZ2pqM1NQV2xwUVRWQ3Z0bm93LUpPN1ZXUGQzdjRuWS1sb3RZUTF2REQ0am5BNnRtR2F3a3o1T05DUkVld1ZoNUpvSFJrV3YxUFV6bTM4M2YyU3VTVlhYcWNtYXVWR2U2b0l4NEwxNnZSMUFSNFJhTGxJRTJnOXJNa2NHbXI5NFFsSmxPOHB1MHpQVEdySUNrM0ZjRklMXzl2ZmZhOHFSWDE3a3pYVldKVjU0TzFEZdIB5gFBVV95cUxQZ1VfTmpiY0trM01USXBZZC1CdlVvYXJRSUZCdlVIQXVhZHRURkhnSlFVYl9FekpwaEx2d1g3bzZQTURJRmpDV1VvdVJNSWh0aWVwZVZnY2xUVl9Zc183S1Z3YVJfOGdLRkthYkRCUll3bGhoNmhhRFlEcHRHVlJ3WVRRVGZqQXJXWVE4OW4yR2MyNlhQbHJNQS1pSVdLYVhPSy0tVkZ2aWdub0VaUjBIMHNMVXZZbFRSUjhBUnhmUGViUW1STUlINHRhb0tRY2hRVzFSaGRZbk1aUjRWN19OZk9ta1BOZw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeUNxOHVFMTdaYjJBR0M0VFM1OFVuUTdGSFJYM0piX3FSWURZT2VROW05OGFLclhqMGk3X3l6d1pYX1E1MDNIMmlld0VnWk5XaTVMX2N5RVZIaTlILVBsQzQ2ZEpYY09ORTBDXzlRTmNpWEFQbEl6cHFES3VBOEpXRHR2UExpVEVSX25hUzdDYzNGWk9YTEVqejliRHFJMkExb1hHX2dvaENOaW9nNTFqbNIBsAFBVV95cUxQeUNxOHVFMTdaYjJBR0M0VFM1OFVuUTdGSFJYM0piX3FSWURZT2VROW05OGFLclhqMGk3X3l6d1pYX1E1MDNIMmlld0VnWk5XaTVMX2N5RVZIaTlILVBsQzQ2ZEpYY09ORTBDXzlRTmNpWEFQbEl6cHFES3VBOEpXRHR2UExpVEVSX25hUzdDYzNGWk9YTEVqejliRHFJMkExb1hHX2dvaENOaW9nNTFqbA?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-10T20:45:00Z",
-      "likes": 86
+      "publishedAt": "2026-12-11T04:09:17Z",
+      "likes": 50
     },
     {
-      "id": "p_tech_news_2782839229",
-      "title": "Кризис в сфере компьютерного оборудования может положить начало новой эре оптимизации программ - 24…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: 24 Канал.",
+      "id": "p_tech_news_3609486846",
+      "title": "Смартфон Galaxy S27: снижение характеристик - DGL.RU",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: DGL.RU.",
       "emoji": "💻",
-      "sourceName": "24 Канал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVDZpSmxVeEk2UVFFWnJLUEhMbVVZTlRObHVGT1h2X0huY01ESTZwLUZMTlVkb2t6S00zWWg3aW1ENDFtOVRWSkN6ZXhkLUtNdWRzV0dvMEZHNU9fd0J2aHZ3R1o0NnpQMWZ5cHJRZGV0QTVJbUlwUEtUQXpVRFpXLVFNellqT0REaDNsOEgwM2djTUJQdHZKblgzSHZTaXNFX0HSAacBQVVfeXFMTXBRZm5HYmFUNDU1UEZsRU51YWhuV3BXanVlQTc4LVl4N09LUXpXMldacmJ4aFQyTl9uRG5fQklQYnY5OU1XOXZ6aDkxZ210SlVYVWswUHVKSnpWck9wLXRtTlhwbnFhMlQtVGQxLWF0clkxTThJcVRQeVVnZ1JsWTNnMGMwbjdJQmVMZWJaRmNGdDlQanFiYUYyTXFzbjVNczQwQUZQWE0?oc=5",
+      "sourceName": "DGL.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81eUFBV0VubUQwY3NpZGZVcm5ZWXdhcEo0LVBnNWNkWnl3bjZyanNZNFJtdjRRQ2VaYzcwMXpCc2xrdW1Rd01KTW1VeF9DWTdJbzFuWmxhcUpWUjhNbHpNd0Q0bDZpMUh4MnJlWFExWGZJYllk?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-10T19:00:00Z",
-      "likes": 58
-    },
-    {
-      "id": "p_tech_news_1215393020",
-      "title": "Глава Anthropic стал “Человеком года” по версии журнала TIME - Gagadget.com",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Gagadget.com.",
-      "emoji": "💻",
-      "sourceName": "Gagadget.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLUo0eE5rengydFFIVEZ6NWlPcGhRWjV1YTdaZGVFUkRJbmVtdE1BX3dFVWlsdmFSMjRtb2pnMllGSlFYb3dOSVF4eFZwNkhMSmVtTFNubWwwektKLUV6cDFCZE5uVmE0Ym53TmZfWEkwZXhxMlhwUGZQbWk2dVN4TmxTYmFRcGNCWm8wRzlQbUNGYmY3OXBV0gGcAUFVX3lxTE1FUGI2OWM5cFdxZzVDN3NILWZnUVMtUmQ5UG5RemhuOU94eVJiV2VRdVFpeGh5dzdsM2RLRi03dzAwQlNpb3c3Q0RYdl9aSy1Qa2E5Zkk4NmtiVzlrNEVTT0pZRVV1eHhaOHRDU3k2TGsyb0JKVnBWQUJxYjBlYXFwTGNWOGpCcFJmdjZzY3pyMTNvRl9wcXB4c3J1Mg?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-10T16:45:18Z",
-      "likes": 41
+      "publishedAt": "2026-12-10T21:54:53Z",
+      "likes": 70
     }
   ]
 }

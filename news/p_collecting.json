@@ -1,9 +1,31 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-11T01:31:03.560316Z",
+  "updatedAt": "2026-12-11T05:49:45.462693Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_collecting_news_4230183424",
+      "title": "Проверьте старые кошельки: за редкие азербайджанские купюры коллекционеры платят сотни манатов - Ba…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Baku.ws.",
+      "emoji": "🧩",
+      "sourceName": "Baku.ws",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNT0pDLUJwdEhyUXJjQ1hGTFRhbUtvRXRLTU1RZl9fNmlfVDFLRnN3eTY5ZG5DZ1k2eDhnNG1kMXFQWG13YUNlWWtQNDV2elF0NnBMY2tnbzd1SDgtbGpVTEZVck9FUmdwTGxDRmZ4Vjl1aWx1ZTJQMjBoTVBYekk4MXpLY1VKZDdyVFlKQVRyTU9qbEVjSFBleGN0WlRzTmFEdTNQNWl1bEp0cWU1dHdiQU1RYWVhY3p5Z3pCUy1XVnpkeWc?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-11T05:53:21Z",
+      "likes": 53
+    },
+    {
+      "id": "p_collecting_news_2984545791",
+      "title": "За украинские 2 копейки заплатят 80 тысяч: какого года должна быть монета - OBOZ.UA",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: OBOZ.UA.",
+      "emoji": "🧩",
+      "sourceName": "OBOZ.UA",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZlViajBoU3JLLXM0NkhiZFBlTW1tcFJOYzl0U1c3akltd2UyMDZKSEtXX2p4eWZYODVvc0xPdzZNa3M1WHFXMjNmV0J0Mi1PbHNPdVRUTWRYUmdkNEhYYVJhMng1UV91ZFRvSEp1SV92dE41VWtGaXVkUGVoVkZYcjZJVjk2VG0yX1FuRG40STRHcFVuTlpOSzY1N2RTSUM3VGhCaUl2clpONklGMW1tMUxQOEJwc1JHV3Z5Mnp6NDlBa1Fjb05TbkJmZ3JxUjlyV3c0a3dkalV0NjQ1RHhXTXR4YnRxWEFIQ3fSAe4BQVVfeXFMTVRTcVpkZzQ2STdNRERROGY2TTl5bVZGNFl5RzFJZVRlX1Nhc2RmMUtnX21qSnc0YXFmOWJLVjA0aklqcXNXa0RnVkZic1NWUm51NXo3azNLd3FHYmEzcWdOM3pZbFVUWXBiODdtWkZaa1dyajVSQ2tEMEdRSDRteUs5VFR4SS10SHVVS0poczk3cGoybWpDVTJBN2JtUlBVOEZzMHhhUnl1ZmU4Y2Y4c0ZobzZ1UnRqcktTcS1TSU1TOXc3LWVReG5xck1QRnhlaDBaNDVqdTBiWEg3cHJGeHRjb3dBanJSUERCcG1tdw?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-11T03:22:00Z",
+      "likes": 5
+    },
     {
       "id": "p_collecting_news_3130111834",
       "title": "Переберите старые советские монеты: за эти 5 «юбилеек» СССР коллекционеры готовы отдать тысячи рубл…",
@@ -14,17 +36,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-10T22:12:45Z",
       "likes": 13
-    },
-    {
-      "id": "p_collecting_news_3211730754",
-      "title": "Проверьте старые кошельки: за редкие азербайджанские купюры коллекционеры платят сотни манатов - Ви…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Oxu.Az.",
-      "emoji": "🧩",
-      "sourceName": "Oxu.Az",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUVB4WkJnMVZ4SFlwcElwSWQtYm45VlFaWVhmaTZ2VmxJVzU1RGtuU0VHNnk2STloelA4TXUxZUxrZzdzQ29xWlFwOWdySnByWE1Sc01wWG80Mm1MTUNOMWJ4U3dhU0d2V0tQaEN5X1pUM3FkS2pkdlFjdENYODdBbEhRZ2xRT0xyLVJJR3gwSUxvS3RKT0ROUVF4U21KbjRFc2Q1amxIeTNpZ2hHaUZGNERwTGdPUTlJQlN6THB5TTk3X0M0NjFVWA?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-10T21:20:00Z",
-      "likes": 7
     },
     {
       "id": "p_collecting_news_122105337",
@@ -47,17 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-10T16:56:33Z",
       "likes": 56
-    },
-    {
-      "id": "p_collecting_news_3049907116",
-      "title": "Новости - Эрмитаж собрал картины Ван Гога, Гогена и Матисса из коллекции Гюстава Файе - РЕВИЗОР.РУ",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: РЕВИЗОР.РУ.",
-      "emoji": "🧩",
-      "sourceName": "РЕВИЗОР.РУ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQcnVzUVNIbmxqdUJabFhHdnBRVUdxTXhVVE9EZVdVRm1aLW1FX015ZjE0R2RETy14V3Q5SjFzdTBrQVEyNFRuTW1HR3NsZXNPQjl4Wl94RVpma01nRFlUa3dhbU0ybXdQQlI4OEJqaEJINkVYZ01ZaWFDU2FjMXFUUGViRGVUN0NzZ2J5LWd5SVczVjBObHphNlhWeVg1M0tYQ3NHa1V0VG1mVUxTcThzemh5VmY0VmFFQTlxcFc4WnFwRWZ3Qm1xb2FYM05sbUVmM0ZicWs2bUpra0lmTWFEQVNrQ0hkYTdoTE5BMEc0bVVTYzlGYUN5dzkzQjN5VUp0VHY0dWM3Z24?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-10T15:45:00Z",
-      "likes": 82
     }
   ]
 }

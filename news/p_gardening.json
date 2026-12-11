@@ -1,9 +1,31 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-11T01:31:03.560316Z",
+  "updatedAt": "2026-12-11T05:49:45.462693Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_1396978562",
+      "title": "Клубника в середине ноября: как укрыть кусты и не выпреть под укрытием зимой - Белновости",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Белновости.",
+      "emoji": "🌱",
+      "sourceName": "Белновости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMndKME4wRFpkM1RxcmhQM2Z1ZHF5TGVfYjg4dktDendXeXFLLUtaNFp5eXg3cUpYdERWSUNHZ0hjbjFGUm94XzZnN3h2aUFlWVFLNnNXZUhkVXZvQ1lLWE40R3J3bERkVFF6ZThWZmMzTjdrQWw0eTdCLXB5LVBXSGE1WG5zZGtwYlBJNkV2aEhkcHJzaTdZeUpkUlNxeXVoRW1sUVZXaGFralhpd2l0dVBBRlE?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T02:50:31Z",
+      "likes": 21
+    },
+    {
+      "id": "p_gardening_news_837499857",
+      "title": "Не сорт, а настоящий томатный комбинат: вяжет плоды целыми гирляндами – сладкие, мясистые и без еди…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Vluki.ru.",
+      "emoji": "🌱",
+      "sourceName": "Vluki.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4yUWdnTEcxdHFBSjVwVzNXSXhreFU4bXdzTWV3ajhudk10NkhkZ0oxeGRqNnhpdHVrb1dPN19BN3F5UQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T01:47:45Z",
+      "likes": 36
+    },
     {
       "id": "p_gardening_news_1063665514",
       "title": "В начале декабря дачники литрами скупают нашатырь в \"Светофоре\": всю зиму спят спокойно - урожай в…",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-10T17:16:00Z",
       "likes": 27
-    },
-    {
-      "id": "p_gardening_news_379679204",
-      "title": "Клубника зимой сама вылезает из земли: почему мороз способен вытолкнуть куст вместе с корнями - КУ66",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: КУ66.",
-      "emoji": "🌱",
-      "sourceName": "КУ66",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNWphaFhZckpTXzFnemRjbkoxOGM0WFdWZFlkWUdVVF93ckw3bmRYNXhpT3ZHS3laVXJSaERGaGUxS2lFd0NGem5aQWQ5ZF9iemZQRzR3N2NyRm1WN2t5OUlSbE9FZFJieTEyTEF3REo1ZVIyLXB4M3dsdnZ6azQzTEF5VWZ6cGdCbW5NOUdJTXZrN1VnSlhFdGFJeEhQTUhKcXlucFhzVURDZXFDR3lBRmxNSmI?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-10T15:31:33Z",
-      "likes": 51
-    },
-    {
-      "id": "p_gardening_news_2431763659",
-      "title": "С первым снегом — обязательно рассыпаю 1 горсть под смородину: летом ягоды висят гроздьями, как вин…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Progorod33.",
-      "emoji": "🌱",
-      "sourceName": "Progorod33",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAxamJQYVhBeDdYX3g3YUc0WkFOZWJsNUQtek9FQlpiaV95SGx5UnIwUFJPeE0tLVlXUzZ6S2d0OFRicEgxWmV0Qg?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-10T11:38:00Z",
-      "likes": 21
     }
   ]
 }

@@ -1,9 +1,20 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-11T01:31:03.560316Z",
+  "updatedAt": "2026-12-11T05:49:45.462693Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_fishing_news_158797938",
+      "title": "Для коренных малочисленных народов Красноярского края ввели ограничения на вылов рыбы » Запад24 - З…",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Запад24.",
+      "emoji": "🎣",
+      "sourceName": "Запад24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQm5idDVJOEx0RlkxRjhKZnlmODA2T2thZVRTVGlkdFFZcjgxWTBGMEd2TVg1TVJjNFB5WnRzZHJFNEFtaExHdUJNcXZQTWlEZ0c5ZVE2V29BMFBVQXlPVktUQlVSUDBmSTZLb2YwQmp4b3QwS0J1cEw3RUU4NVZEUWRBTUVPZksybzRWaDFVZFNwZG1BTmc5QzhzeG43RXRrelZsczdVdV9IQnFaV3FyMkNuRHR2WUZrakNxTlMzSWtLT2MtWnd3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T05:00:41Z",
+      "likes": 53
+    },
     {
       "id": "p_fishing_news_2222729208",
       "title": "В Бурятии браконьер осужден за вылов 302 рыбы на Байкале к 280 часам работ - jurisora.ru",

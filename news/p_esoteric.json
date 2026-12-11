@@ -1,9 +1,20 @@
 {
   "planetId": "p_esoteric",
-  "updatedAt": "2026-12-11T01:31:03.560316Z",
+  "updatedAt": "2026-12-11T05:49:45.462693Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_esoteric_news_622032962",
+      "title": "Три знака Зодиака, которым труднее всего довериться - Cursorinfo",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Cursorinfo.",
+      "emoji": "🔮",
+      "sourceName": "Cursorinfo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSFJWYkdCWVVYMU9HWDN6dnktUEIwVkJMZHZ3LVRvbnhkMFdpWTRCajF6eDBhYjJBNENTMWlLTkpzNlZUSUVZRWF0YkY0SWpvN18tS3lib1dUTmc0NlNyc2ZmWkh4VlM3Vm1EN2FrejdVY185WHNXM3MtbTBVdWRIdXMtc0xaUi01Vjg4SGpNYUtVdG410gGUAUFVX3lxTE1IUlZiR0JZVVgxT0dYM3p2eS1QQjBWQkxkdnctVG9ueGQwV2lZNEJqMXp4MGFiMkE0Q1MxaUtOSnM2VlRJRVlFYXRiRjRJam83Xy1LeWJvV1ROZzQ2U3JzZmZaSHhWUzdWbUQ3YWt6N1VjXzlYc1czcy1tMFV1ZEh1cy1zTFpSLTVWODhIak1hS1V0bjU?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-11T05:01:43Z",
+      "likes": 59
+    },
     {
       "id": "p_esoteric_news_3268597362",
       "title": "Какие знаки Зодиака спокойно воспринимают критику - Cursorinfo",
@@ -27,6 +38,17 @@
       "likes": 43
     },
     {
+      "id": "p_esoteric_news_1247812",
+      "title": "Признание, удача и неожиданные открытия: гороскоп Таро на 11 декабря - Правда.Ру",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Правда.Ру.",
+      "emoji": "🔮",
+      "sourceName": "Правда.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBWVUdqVGs0akFrVkdkcXdLUHVLRU5TY2VCbGVlVHlrcnZVYUlXTFMtTW10M3ZaSzJLbmllSnF1UHlMM3E2MGFDMWJiTHNPTlhQYmxqR1BRclM2UmtZVVcyYkpzYTVUcXVMSFVoNElwa3JoT1A3NDJsNGlpdG44QQ?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-10T18:11:00Z",
+      "likes": 61
+    },
+    {
       "id": "p_esoteric_news_3400594951",
       "title": "Три знака Зодиака вскоре оставят трудности позади - Cursorinfo",
       "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Cursorinfo.",
@@ -36,28 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-10T16:00:47Z",
       "likes": 52
-    },
-    {
-      "id": "p_esoteric_news_558872400",
-      "title": "Гороскоп на 11 декабря по картам Таро: Близнецам - исправить ошибки, Девам - предложение - УНИАН",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: УНИАН.",
-      "emoji": "🔮",
-      "sourceName": "УНИАН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbXBabnEwTXpPSUZPc0F5WUxSd1I4RVJKaG1aeEZobXYzV04yeV9FY2RsV3RZUGE4R0VPdldRdHFiRnVaNEVFX09wQU1RUjl2T2Z6bUx6ZFRERHZJZVhnamNfZTUybWRjc0t5OEdhMUkzZWNKdjRGcFo5a3kwS1hocU11QTVCdThqSU5CNEE3cG9Ed1NxZllCcmJseU9aY3lmUl9PUjUxZExmaFk5Qmw2ZjZnU3BFQVFzdTllNjhn0gHDAUFVX3lxTFBPd1FEVlhRdVFmLXc2R0l6bU5fNFlqRFNSMjR6NXBWdTRsTTI3bWxOSS1Ubmd0a0hnYWpxTTlLTFktVDhaT3I0UnhoWmZsbXR2OEZMY0R4Wk8xamRfZWl4emtnOFZvZUJsMHk4dXRtOFVnSmhLaUprQzg4Q3RqUmYybG1hS3Mxc0FzQnE4QVhRY1NtUkc3dVVQN3N1QnRSTE1aaHAzTnhfYVRyREY0SU96UExSdWdRbGtwck0xakVIa2RYcw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-10T16:00:00Z",
-      "likes": 19
-    },
-    {
-      "id": "p_esoteric_news_2117073387",
-      "title": "Гороскоп Таро на 11 декабря: Овны получат признание, а Тельцы найдут время для себя - Mixnews",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Mixnews.",
-      "emoji": "🔮",
-      "sourceName": "Mixnews",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYkxWWE1GdDVQbXRJR1Bnd2lPSzQtLXVYUGZCdmZzLW5HRzJGdkZKZzJiSDJFb2g4R3RUUEh2TkVJS18xN0Z2b1dfaTJ0ODEzTjZyWTZkMHIyeVJPM0NCSzNOMUZSck16cGJEYzlzUGpRMkYxOVltNkxrc29BSEtpTGEwanIxWEZuQUZVUi11Z2J0SmdmOTJNcWtEYnZGTGdkSzhEZExzMF9fMS0yR3hfRTVNRkE0WDVORERNUUJBSW1lOGxC?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-10T11:01:20Z",
-      "likes": 63
     }
   ]
 }

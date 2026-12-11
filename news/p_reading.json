@@ -1,9 +1,20 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-11T01:31:03.560316Z",
+  "updatedAt": "2026-12-11T05:49:45.462693Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_reading_news_613041485",
+      "title": "Драматическое произведение впервые победило на премии \"Книга года ВВС 2026\" - MY.UA",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: MY.UA.",
+      "emoji": "📖",
+      "sourceName": "MY.UA",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdWNuRHNoeXBERXkyOGUtTmNPS3Q0OU9GV2NfRkIzRlJCRnZrN0xKd1JXTlFJSjVKRDRZeE5yMkUzTmJNWmduUk1EaWhXajRObjFCc3FxdTVuaEhQWjN0b29tcFRTRVIwRnMwZEp3WlIxUWo1d3EwVmkxbnRpenBPSndmVFh5a3IzODhTLWFvbGxzT2s1ZDh6em9reDBxS1hvSU1NZElydGN6dkZRTkRkNWZGN3VraGPSAbcBQVVfeXFMTnVjbkRzaHlwREV5MjhlLU5jT0t0NDlPRldjX0ZCM0ZSQkZ2azdMSndSV05RSUo1SkQ0WXhOcjJFM05iTVpnblJNRGloV2o0Tm4xQnNxcXU1bmhIUFozdG9vbXBUU0VSMEZzMGRKd1pSMVFqNXdxMFZpMW50aXpwT0p3ZlRYeWtyMzg4Uy1hb2xsc09rNWQ4enpva3gwcUtYb0lNTWRJcnRjenZGUU5EZDVmRjd1a2hj?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-10T20:57:21Z",
+      "likes": 5
+    },
     {
       "id": "p_reading_news_1007850145",
       "title": "Литературное пространство не знает границ - Казахстанская правда",
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-10T14:51:56Z",
       "likes": 27
-    },
-    {
-      "id": "p_reading_news_9636569",
-      "title": "100-летний Дэвид Аттенборо напишет свою первую детскую книгу - Дети Mail",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Дети Mail.",
-      "emoji": "📖",
-      "sourceName": "Дети Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlX0FpSndEMGZmRTMyZ2pCQzA5TzFRZF9jaElmVEhuTy04SkxtY0lITk9qaXRYTzlLdDAwNFBxMm5ZZDByd1FuUlhrWFNITGY5cUpfMmJ1WXI4X2hSdWxDZHhIUVotUnhnVkNNS3hzUm44YURwZ3JfYmRLdXN5QVk?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-10T14:51:16Z",
-      "likes": 42
     }
   ]
 }

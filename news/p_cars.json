@@ -1,9 +1,20 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-11T01:31:03.560316Z",
+  "updatedAt": "2026-12-11T05:49:45.462693Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cars_news_1842243044",
+      "title": "Автоюрист Сухоруков объяснил, какие документы сохранить после гарантийного ремонта - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "emoji": "🚗",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONkhWaDg3WmdiVGJQSUhCUWItakx2bS14eG9LdXBpTGs3S25VbnRITG8tLUJ4bjJidml4YjdNb2ZuZlpRQ2hVdTN6MS1PeklEXzFORFRRdkFHVWZnS2pJa05QalI0LUo3R2EwWFJUV21NMFVPVzdmUEp6T05OVlJfcGdTYVdhZEFnVzlHaTE2VTVmMXNFWngteC1FdFNXUEZxVmE4LXBQQThVa29rOGdsYmRFMS05TEVD0gG8AUFVX3lxTE9NakRzRnVDQVBlcDF3ZXRJajBpMzlMNWYyYkNYQVR2VWhYdlM0Ymw4dkJ0UkJTSHo1SHQwbTNtd0tSMlR2cmU2RDFzdFoyM0VLQWd5SDYyWkhwaVo1N0pTbFJuNURUVmVqczBicGVSLXJ0VmVhcHp0NmR6WE5XSDl3QkpVUkZzUjZmTEVhYWMtMENwbWRscXpCSnktTVdwUm5fREZubjFJV1k5alZQeHdKSVBNNTEyenM1RERs?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-10T14:05:46Z",
+      "likes": 69
+    },
     {
       "id": "p_cars_news_546725736",
       "title": "В России могут сократить льготы на проезд электромобилей по платным трассам - Тарантас Ньюс",
@@ -27,6 +38,17 @@
       "likes": 37
     },
     {
+      "id": "p_cars_news_3566299181",
+      "title": "BMW iX3 признали лидером среди автомобилей с водительскими ассистентами - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "emoji": "🚗",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV0JwOW5XN0F5c3ZDN3Vkbl92QXNkdDlSS05IQXFhc2NPRnFRV3ZmOGNoNDRNNnYtUkM5R3JneVJzMWo2QzdsWENiNjloN3NIa3NVdEc4WDZsTzRXcVo0NWlDWGhYbFdING9TTHJsQ1E4X3p6eVRXNTc3OXE3TTB0YXlmZ3hBZERMS1h6WGZfM0hEakRNY3RheDM5a0tYZ0ZMR0d5UGdhejlaZ9IBrgFBVV95cUxPUTdfSlBtNGUtRlAxRDM1LXR0X0pqU1JHSGF0NlRVY1RWWGpFWG9qY3FuZ1hKZV82QW9tSW5NekZqeUJWU1hqUmpDZjFFTkFmUTZHdVdhT1g1N1g5M1FWXy1vU3dmbDY1X0s3OWJJUldNbVhiS2VsWVJjdFFBbFZ5YU1ycnpDTVFqQVJkal9oVjFLRm5vXzJNZEZqQ1dDTWM4V1c1alRUWHNhNXpyelE?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-10T11:04:59Z",
+      "likes": 21
+    },
+    {
       "id": "p_cars_news_153052193",
       "title": "В России предложили уточнить предел ответственности страховщиков по ОСАГО - Тарантас Ньюс",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
@@ -36,28 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-10T09:56:15Z",
       "likes": 13
-    },
-    {
-      "id": "p_cars_news_3200310700",
-      "title": "АВТОВАЗ раскрыл особенности работы режимов движения LADA Iskra - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
-      "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNDJYRGwxVEs2OXZaeHc1ajlzQ1lrM2ZmeG16YlFuZDZPTnVJT3VTQjJnQVI3TV9obnQzanNCTmlmcGtzcGZraGtfWGlJdEpoTm1uRjdFemhPLXl4M1NfVDljV1Q5WDhucE9GVFJUdXpGTGZtMkRzc3o2M3RDOFZjNVNtRVNpUTVqM09pTmpRVzh5MDluZHVfcGxseGI1NzZqRmlJ0gGnAUFVX3lxTFBMcEpROV82a0Qzc2JGRzNyRXM0dmZybXdfdkFTcGdENUI0aFBLZXhIZzlsU2Q1S0dGeU1jU2RPV2M2OGFxMWV1UDhaVGVTYW9HelpqZlZDMG80THNVUEtTQllFa256YjdRVUpuZWJjN2RCeEZZazVPeUU5b1dRY21zQ25ZNzZEcXFMVTRkWUhjSzMyeGtwLTd3Ynp6Yk04TGxmWDNLNmZv?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-10T08:40:15Z",
-      "likes": 20
-    },
-    {
-      "id": "p_cars_news_3037439131",
-      "title": "«Авито Авто»: интерес к новым кроссоверам в России вырос на 13,6% - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
-      "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZEN4QWdLLXN1c1FKX0EwOXl1bUsxeEhWNlYxZlpCMUdKNDJpVm9Wb0FoVjltTG90V3ZfaHpjYXpWdzQ4Z1dLQnhfZjNlZmc1Qk9JX2RaUENBOU5hQ3U3WktES1BLZG10ekxUT0VLUlg3OGdVSGtSdmY4Z2dzZl9jb1NtS09CUUpOVG5SYXJ4dlk2RUdCM0lEQ0gwZHB2Z9IBogFBVV95cUxOS2tyeEM5djdlSk4tZ1ZWX0xRNmV4MWlSTHR0WDRfelB4WnU0Ni1uVGFqbjA0NFRYeER5cGl4d1B6R0xSdzBLWlBxRzlSNHM5b2ZKLXFrVXJlLXdSX1h4anBZRmQ1bVlxSjA4STl6dFhaNXJ2NnpXU1I4aC13czBOOFJwT3RfZGVEODVTZkRlX0xjYVRNc2hHUlNkQUVoYU9BWnc?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-10T07:23:44Z",
-      "likes": 9
     }
   ]
 }

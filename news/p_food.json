@@ -1,9 +1,31 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-11T01:31:03.560316Z",
+  "updatedAt": "2026-12-11T05:49:45.462693Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_707525364",
+      "title": "Хрустящие огурцы, обжаренная говядина и щедрость специй: готовим корейский салат вэ-ча. Рубрика «Ре…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Областная газета | Свердловская область.",
+      "emoji": "🍜",
+      "sourceName": "Областная газета | Свердловская область",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05akN6RnJtT3l5SFJPYUNoaThtcmpxb0lPWUZ6X3NBaG1FOEZZSGU1Z3A4V3M4MkVzX016NG1CZjZRaFpNVDRFUjZKNmF0dndwZW8w?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-11T04:30:03Z",
+      "likes": 80
+    },
+    {
+      "id": "p_food_news_1476083920",
+      "title": "«Классика дешевле модных альтернатив»: индекс оливье — 2026 от торговой сети ПОБЕДА - НТР 24",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: НТР 24.",
+      "emoji": "🍜",
+      "sourceName": "НТР 24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNd0kwM0d3SzBkNWJrTktrVEZtS3I0dGR4NEp4Z2JCWl9OeUVVcG1QR1hBdUIwR0Vrb21BOTJCanVUTlByenY0MGVNVmNpcW1DWVJZVTZXU0JVWEpqX0tHS2RITUh4TzhGOWtoTGIwU3g4ZGJRRTY5NVpZMFpCMUJmODZXdEgtMzlwRE8tNXZKRkNOVUNvY2RraEdxM3ljT29NRVVhemVDZlRRZHczdER1RGlicWcwQ2lFMnFJSA?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-11T03:27:09Z",
+      "likes": 62
+    },
     {
       "id": "p_food_news_2644604733",
       "title": "«Гойда!» и анютины глазки: чем сибирский повар покорил судей «Битвы шефов» - Gorsite.ru",
@@ -12,7 +34,7 @@
       "sourceName": "Gorsite.ru",
       "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnE0SEw2MkxDNldGQ0lBMWttXzVWTEFTTG5KMi1RMDRkcktKTllSbEdWdF9pcGZzRFY2dDV4RldUUkFoWUU2SnpmaFB6MkhDSk1uNmV2UzJfTzFoLTlXQUd2Q2tiLXM2ODhZeDB2cC1CT2w3UDZ1SGpSbEpPZERpcDRVdXFzMkRpY1h2UVJVN0RGQzR2TE0xV2pYOFBlQ0hNaXNvWEc4cHV0Q1BZWFRB?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-10T23:38:32Z",
+      "publishedAt": "2026-12-10T23:43:17Z",
       "likes": 81
     },
     {
@@ -27,37 +49,15 @@
       "likes": 45
     },
     {
-      "id": "p_food_news_1284493037",
-      "title": "Что готовит Екатерина на Новый год: любимый рецепт оливье из детства - Леди Mail",
+      "id": "p_food_news_2060162007",
+      "title": "Что готовит Олеся на Новый год: любимый рецепт сырной закуски «Овечки» - Леди Mail",
       "summary": "Рецепты, вкусы и уютные ужины. Источник: Леди Mail.",
       "emoji": "🍜",
       "sourceName": "Леди Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUDRUTHpKUDhLMFhEbHd4RGhMYnV1Nm00bmNQcmY4YVhPU3RaZ0JFeFFtMUVOS1NPZG1qR1FSNmFVck91emJIY0RWMzZKaVZpdnJ2TUxESkhoNGgzZlNZYjFYT214dVNLTFZnUldWSmZYaEdfazBkWEh3a1FXYk15NGZoX1o3aHU4OWFROUJPaHk4djk0eklaMU1paEQxVjVyZ3Q5cWRsWEQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV1E1eTJKa2lxR0FSbWhUazJjZHpFRWlXY29kT0ZpR3BXcXVLOTBvVGRHX29sNkE3bWNVS1lHRzJ4ZzdnSVZOaTh3Y0doWWRQUVJOV05RY2ZmN1RRMTh6ZVIya3BhSFg0Y2M4c1NieTloVF94SHFsZHVnWXBVRGltQTNHWWVrcTBGZ0NxOWIyalZqMnM?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-10T19:33:45Z",
-      "likes": 14
-    },
-    {
-      "id": "p_food_news_3014360866",
-      "title": "Что нельзя ставить на новогодний стол 2027 года – пять блюд, которые советуют избегать - amp.fakty.…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: amp.fakty.ua.",
-      "emoji": "🍜",
-      "sourceName": "amp.fakty.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZy0tdmJCWE5rV29oNkJEZ1FsNnVFUlg0TW01aUpONkNBS24tLXVUOGhNNUVEMVF5cUJXdnk4ckxob1pUeElDak02NTFjS1kxbkRaS0N5VDlaVjNxNGdYUkxvX0hOODZWQ2t2RkpZMGRkZ0dzdFhzdGE0dXd6S09BaWFPX3pKYmM0R0I5b3QzLWd4blQwbjdtbnNydm5TTzJaNVk3ZlY3SG45VWQwb2dudkhnRQ?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-10T16:15:00Z",
-      "likes": 81
-    },
-    {
-      "id": "p_food_news_1649151888",
-      "title": "Кухню Горного Алтая планируют представить в меню местных ресторанов и гостиниц - RuNews24",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: RuNews24.",
-      "emoji": "🍜",
-      "sourceName": "RuNews24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVGRiU0lqVnNPSFhuZ2Y3ZlpZeXpDR2prS3d3eEtBRm5IUUNwU3M2S0FmWE5LUWQ5aDZyTUlZcTVIQ2VEaDBlbENWZ0lrMGpGNm1La3pZOVdadUR2ak1KdEhMakJocTdfY2liLVZlb0ZlelNBNEdfTWlDdHBsLUhnNy1Gcm1HZy1fUnFyNk5sd0NMeEM4b1lIaEhGbEZIbWlJc1FlMVBobjZXWG5MUGpieC1EaldBeVRiRHlTLWpvRUZpeWlJdFRv?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-10T14:52:00Z",
-      "likes": 82
+      "publishedAt": "2026-12-10T20:09:28Z",
+      "likes": 89
     }
   ]
 }

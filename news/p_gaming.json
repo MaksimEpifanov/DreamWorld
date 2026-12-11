@@ -1,63 +1,63 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-12-11T01:31:03.560316Z",
+  "updatedAt": "2026-12-11T05:49:45.462693Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gaming_news_4281782174",
-      "title": "Французские архитекторы анонсировали C2135, игру о паркуре по невозможным руинам и восхождении на т…",
+      "id": "p_gaming_news_3003016469",
+      "title": "Итоги The Game Awards 2026: кто победил и какие игры анонсировали - Т—Ж",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Т—Ж.",
+      "emoji": "🎮",
+      "sourceName": "Т—Ж",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ydjV5VW1aUkxsR240d1BMdWdfcWtGeTNLZFpIeTlQamE2aHRQY0w3enpOclA5TXV4NTBMSjZmZGtnUzBGNXdKUVFqVQ?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-11T05:37:30Z",
+      "likes": 83
+    },
+    {
+      "id": "p_gaming_news_2181261419",
+      "title": "На The Game Awards выбрали лучшую видеоигру года и показали трейлеры будущих тайтлов - 66.RU",
+      "summary": "Кооп, рейды и вечерние катки. Источник: 66.RU.",
+      "emoji": "🎮",
+      "sourceName": "66.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSFNfZ0cyLURtb0tNalhndE5FWWR5SVRnN0sxVU5udUJmZklTQ0Jwa3RNRnE2blg0cjVKazZhb0h0YUNQelkydGxRRW8xR1ItdTEwLVduZFJNWFdEcE9ISEt0eUJ0VERJRUoxV3p2Z0hwTFNNcUNIZmRVT0dCMEZtbGE3aHI5SmFZMUJsaVNvZ1BBTjBrUmFTRV96Q05sQjVwaklTQWxQazFHXzVVX0QtSTBqOUNicXBjSHVWOGF3?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-11T05:35:16Z",
+      "likes": 10
+    },
+    {
+      "id": "p_gaming_news_29452385",
+      "title": "Издатель GTA VI добрался до главного фанатского порта игры на ПК через Cloudflare - GameGPU",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GameGPU.",
+      "emoji": "🎮",
+      "sourceName": "GameGPU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcV9maG5ScllBMEMtUU5HUGxUZk1HOF9KZk4zLWxHY25vZzRsMGp2Umw1QkhEWlRRWkhTQTQxdGFpTUhmMVlEN2pCRVlrMTlpZDRNYURRN1dOaWM4OWhDVnJhRloxMlpQR1hQVlNjZXhIbUxkWTdhYzNMZmM0UkVybWhMWG9HUW5sV2Z3a0U3Mm5JTGFHU1FhakptV09OSFctTmNWRnJKdEZacjRlRExYd1lR?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-11T05:32:30Z",
+      "likes": 12
+    },
+    {
+      "id": "p_gaming_news_3287329461",
+      "title": "Deutscher Entwicklerpreis 2026: Anno 117 признали лучшей немецкой игрой года - Hardwareluxx Russia",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Hardwareluxx Russia.",
+      "emoji": "🎮",
+      "sourceName": "Hardwareluxx Russia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS2hrOTI1bTZxd0hYS2UySWNBaEFQTTJyOGVFNXFiRFJFa0Y1ZWN0ZmVHS3JHa0Zya3ZBNWlhYXJxbi02NzUzWXdreW9ZNEpNWUpSY0Jzd25mcFNIaEZraGxFRmp5cE4yUHRoQVBGMkRrZy1CaEdSVGpHZFFtdmRyeFpnZkd3QkhTWEtwUlZ0X1ZEWTFBdmx2cTJKMkhRSjJzcVdhUVJDLVg3Rk1kbGdDS05YOHVOVUItUzgtVHdmQXE2Nkp4cnBsR0RfaXRueEt1RW5XUA?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-11T05:19:43Z",
+      "likes": 22
+    },
+    {
+      "id": "p_gaming_news_4061606783",
+      "title": "GTA 6 стала игрой года на The Game Awards 2026, а The Witcher 4 признали самой ожидаемой - Shazoo",
       "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
       "emoji": "🎮",
       "sourceName": "Shazoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZDVtMnUtaDFzSHJfWmw1TTJFb0t2NUJUbnZyMUFIa21Md3hBRFhIQXU1OFBLVjQtc3ZNLXd1VV85UjQyS2pnQ0prY3h2R2Z5NkVmWHRDYnZQSG1hUmFGdDVZVzZMeFl2dXF1RUZqRkNFVmdrNFpCSEFfVjdod0pKTHpJeDk3dVN0TENJTGtGLWdYXzNKNUV0ZVJOVkc4a01rNHhyUjRoRmtqREhqSUhKV0kzQVpENHNieC02dWlaR181cE5sUGpwTVVXWE01VDBNczJWM0pLTQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS2FJX0NiTTFjSW41X3NrQUdJemdSWDlZRkRJeHJNNHlBZnNvdXpSRFBwTlJPZ09KWEFQOHgtSEVPY2RreDYxVmxFLVp3Vklfc2FzUzhCbVZybVBENDJ5cVowYkhLVElsQVlrS2NGNm4zR0V2STVVZm5PeDdaVW0zQXpyTTBFb0t4TUZJc2QwUk1SbFZ1dlhyQ2NWazJVLTBXQlh0NnRwU3hRNVg0VTBURGFNdzZMb3A4am5xWUQxdFM?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-11T00:50:00Z",
-      "likes": 37
-    },
-    {
-      "id": "p_gaming_news_157273413",
-      "title": "Все анонсы The Game Awards 2026 — главные премьеры и трейлеры игр - Igromania.ru",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Igromania.ru.",
-      "emoji": "🎮",
-      "sourceName": "Igromania.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPemp3Q1hhOG5pVTBpZ2FkMTVPaUYtQkVYLVg4Yk51ajNwdFEtcjFWdlFwUkRzTDRaUkhHcEh1YkJYcmpHU0VsNmV4WFJEdEg1V0FJblZ0SHNlQUdGT005R1JFei1HeWhhVGRQNV9HUnZlSUZ2MmZtT1o0QmVWR1dSWG5tZHlkS1Z3bVZkUDhRbHFBeWJBeVpSNGQwZVctWkx3VElWZWVUcXprQQ?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-11T00:42:06Z",
-      "likes": 44
-    },
-    {
-      "id": "p_gaming_news_2446290175",
-      "title": "The Game Awards 2026 — все игровые анонсы, новые трейлеры и победители премии (LIVE) - Клуб DNS",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Клуб DNS.",
-      "emoji": "🎮",
-      "sourceName": "Клуб DNS",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVzdRZi1wOVBTMEhGZ2o4Skg1azMtbWtPeldOcmFNNFZGWUZGSklONlJZVmFPUDdTOUh6eUdCdTgyeVRIS0Y3RnZyMTB5NC1fenpkUy1GbElLVXNid3daRUhaN2pfTXp6d01mcWk1cmEzby1DZlZoTDl0eDNpTzAxbE9Jb3RxMUZWWUJZOWZ0eEs4TVpEek5EZWVYZ3lBS2U1U0x2UjU0T3gxQ0VqMVHSAa4BQVVfeXFMT1c3UWYtcDlQUzBIRmdqOEpINWszLW1rT3pXTnJhTTRWRllGRkpJTjZSWVZhT1A3UzlIenlHQnU4MnlUSEtGN0Z2cjEweTQtX3p6ZFMtRmxJS1VzYnd3WkVIWjdqX016endNZnFpNXJhM28tQ2ZWaEw5dHgzaU8wMWxPSW90cTFGVllCWTlmdHhLOE1aRHpORGVlWGd5QUtlNVNMdlI1NE94MUNFajFR?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-11T00:40:16Z",
-      "likes": 61
-    },
-    {
-      "id": "p_gaming_news_4246097381",
-      "title": "«Авторадио» проведёт двойной суперфинал игры «Много денег» - onair.ru",
-      "summary": "Кооп, рейды и вечерние катки. Источник: onair.ru.",
-      "emoji": "🎮",
-      "sourceName": "onair.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRmlWbjc2TlVWZ2RUZFFWUkFWVUpucVBDNVF0UWNOb0ZpNHlqWjRKUEtiY01vWURYNWlvcjk0a1JLaFRjUFZpOTROTlc2YUlKREl1bHd2MjBseU9IOEpXbGRObWp5eDUyNWdCOEtuVXh6LVVnYXBEcVhrZDRCOU51NGpEVUpWYWxxSG1mLQ?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-10T23:04:09Z",
-      "likes": 59
-    },
-    {
-      "id": "p_gaming_news_2560558521",
-      "title": "Нападающий «Питтсбурга» Кросби — о Малкине: «Показывать такую игру в его возрасте — это потрясающе»…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Матч ТВ.",
-      "emoji": "🎮",
-      "sourceName": "Матч ТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaDVtMFB0dVhQUEhseEJDR2NwNFluM2c5NkxuV3FELUxIclRYWThEVGFyelcxdE5iUGQzaU5rMDFkRkQybUphQnVVLVhXdGpwNmpzRDZBSElhOXhoZVpiYW5VYkhEYVhkckJCR3hPX0RIVEY4Sjhrak9vNkZxUWdDYjVlTDR1VFR1eXN3WnBWcklPb3Z1NnJLS1ItSlE1dFc0WkgtbUZYTnNKRUlFSlBSTHZWMUdPdjZjY0hoaFJnN21SRklLbzRjZWc3RzM4enQydFVTR3dfT1RTM3BOZGh2Tg?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-10T22:50:28Z",
-      "likes": 79
+      "publishedAt": "2026-12-11T04:45:00Z",
+      "likes": 57
     }
   ]
 }

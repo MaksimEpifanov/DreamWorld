@@ -1,9 +1,42 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-11T01:31:03.560316Z",
+  "updatedAt": "2026-12-11T05:49:45.462693Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cinema_news_814265633",
+      "title": "Самые знаменитые и популярные фильмы 2026 года по подсчетам IMDB - Maximonline",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Maximonline.",
+      "emoji": "🎬",
+      "sourceName": "Maximonline",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOW9PZ2t0VExHdkxXcjBBODFFejlTMmZOWUpnSTBUZnZ5bktQZHJuRVhENFd0WEJNeldLXzJ1cndNZDFjRzl4THVOZ1lZT284UC1uNVc1S3BJM0pONVFIakIzQlJZb3hXT0JIZC1Xd1pxNlcxb2N6TGhFQW9GUGM1VjVHcmRVUE02S09CUWpvN1huUmFmM0VrWHJQQ2hwYkJnai03N3JVM1BaaTRaRnpiWnFVc1RzeEJsa1E?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-11T05:01:11Z",
+      "likes": 27
+    },
+    {
+      "id": "p_cinema_news_3964985853",
+      "title": "«Фоллаут» 3 сезон: дата выхода, сюжет, актёры и трейлер с The Game Awards 2026 - CyberMeta",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: CyberMeta.",
+      "emoji": "🎬",
+      "sourceName": "CyberMeta",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX2F6VHh4MDdsX2ZZMUwzb2JHalhmS3FfVGJZRjNrMzcwcTNBX3Bfa1o5RE9qeTcxZlhMcGpNbllGR1FjYVFHVzJFNDlKQWhqRlRzMTNMQUV3U0FZY2Zwcklody1SWjVxRG1NOVRTc1h1SGJrUktlbnZfcko1WFJQckRyVktrc0hwOXhDNERCalg2M2o0aGdjdXRpOA?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-11T02:04:24Z",
+      "likes": 28
+    },
+    {
+      "id": "p_cinema_news_584508659",
+      "title": "Сериал Fallout вернётся на Prime Video летом 2027 года: состоялся анонс третьего сезона на TGA 2026…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: CyberMeta.",
+      "emoji": "🎬",
+      "sourceName": "CyberMeta",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaUk4RTFXc0E5dkRiRFNCQUo5eUIxM3AzTUF5RFRGNnZOMGVUTVdBaXVSQXNMaTFQY1QtLWZFUVhBQXpIeUN6TFpIYzVLMjIzX0RfeWJaZk1FUm5ueGU0UC1JZXo1MUdwVWliaTJOMHBQeW9hM2poM0Zpbll4aEUzSlhOeS1BakVpSm4wT0VTR3Z3UF9yUG0xZkFQUzFuS2M?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-11T01:51:57Z",
+      "likes": 43
+    },
     {
       "id": "p_cinema_news_2482235825",
       "title": "Мэттью Макконахи и Вуди Харрельсон стали братьями в сериале: первый трейлер - Кино Mail",
@@ -16,48 +49,15 @@
       "likes": 33
     },
     {
-      "id": "p_cinema_news_1426159822",
-      "title": "Культовый фильм «Пятница, 13-е» вернётся на экраны после почти 20-летнего перерыва - Ukr.net",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Ukr.net.",
+      "id": "p_cinema_news_2407371107",
+      "title": "Путин высказался о фигуре Сталина и пообещал посмотреть сериал о советском вожде - prospect.com.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: prospect.com.ru.",
       "emoji": "🎬",
-      "sourceName": "Ukr.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TNVI0WjA5Tkd4S2V3MnBoZmFoMV9CQndNc1V2anlZcWhUREYtRnlGbm9MeHRqaGg5dEtwZ1E5aG9ya3RWZ01QV201bXRZb3FrSjNVZ3ZwVEZRUEIydHlXMklsdzFrRmV5ZXFPX1Q2NzJwUQ?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMHJpQnk4WEhrYnVsNHlCMW5CQ21ybF9Hd1dxaDE1S3k1bXAxYjE3dC1nOElCZE1qOUc0by1hNWdDd29DekJOQThhY3czeEJ2RmliUlloZ2ZVdjVvcTVSTzl1QlVxQldRUFFxVUNJdHA1cmZJSTBTajFfTnRNdzFOaGZienJoelctZFNhdXgtUEFkTmhlQTM2NlIwRXNfbU9UWW9WZWtEN19vZlFGSmNfVnp6NmRVSS1PTHAzMldEc2pOQQ?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-10T21:20:59Z",
-      "likes": 16
-    },
-    {
-      "id": "p_cinema_news_1662253820",
-      "title": "«Бриллиантовая бабочка» — бесплатные кинопоказы в 20 городах - РЕВИЗОР.РУ",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: РЕВИЗОР.РУ.",
-      "emoji": "🎬",
-      "sourceName": "РЕВИЗОР.РУ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb1g3YkxXYWZHVFV5cnRMRk56NzRTdVdyWDAxdHdsT0h4bHVYOHg2eUswc2JRaWd6VnBBTG0xUjdFNmJPTExfcERPcFVzaVYxS2FtNktQU19JVHNwX0pmcjBjNjBPYVpPZEs5SGxETktIc2wzcXpMazMwUG8zRUxRVml4ZHJUNjRnYWxtd3VfSG9pMi1LdTRSUA?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-10T20:19:00Z",
-      "likes": 40
-    },
-    {
-      "id": "p_cinema_news_2330607796",
-      "title": "Лучшие книги и фильмы 2026 года по версии Барака Обамы - ForumDaily",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: ForumDaily.",
-      "emoji": "🎬",
-      "sourceName": "ForumDaily",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTzYwdEhfQUhOVzlTX1lwOWlPSjNiY0JKa0VxOFpVMWQ1NGxrRzhVYTVXRWVFbzVkT0tCaTBDZWJuVXlzTjJWUi1UUEtHa1U1dVZtYXNGUGVzdEFxZGlYYWhGZ0szZlBJODhSNG95QW82UWRLWWtyTkRKbk1BUjZPSDNabDV5RGJhSGtFRWstNA?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-10T17:00:00Z",
+      "publishedAt": "2026-12-10T22:42:54Z",
       "likes": 61
-    },
-    {
-      "id": "p_cinema_news_2847288164",
-      "title": "HBO показал тизер 2-го сезона \"Рыцаря семи королевств\": когда премьера (видео) - УНИАН",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: УНИАН.",
-      "emoji": "🎬",
-      "sourceName": "УНИАН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOazFqTnFjS2VTd3QzZVdmc1cxYlJHRHY3YmxBUHRHMHFXZUhXUVM3Wmdfd0hHZzVHODJBVXktZDh6ZW5tZVAwZkJDOC1WdGtrTFUwYTlkOGRPR3ByQlI2TmVVdUxYTVo3WnUtQXloMHlYLW93NEFKUTYzTGJzT2NZM196dXNFTWVQdlNRZ1BZVzF1YzE1RFZXbV9QdXZQM19Dd3BfWWFOMVRZVEJpbTVULXJWaThXMkFKeUtSZ1lEYm14OVk0dWfSAcsBQVVfeXFMTllpdThuRks1WVR0T0lvX1M4UHpJVk1IQXNoUTV0QVBoY2d4bXhsdXdXaXNXRWNxa01lSldLUEtpOTVUd1VyYzFwWGk3ZDlURENzV21rRFQwdTAxNnFIS1hNelRsVkdkbm5YVWhTZUpiYmxwczgwTFZ2TXYyQTQtWE9ETlFmLUk5S3prZUlqeDc5UmxoTFVKbkZuNlhYU0hLRzlOVlRGdFliWkJTYTgzbHJZRE1ScFlkQVZLSDVFS1ZaQlNETW44Y2hpdVU?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-10T16:40:00Z",
-      "likes": 80
     }
   ]
 }

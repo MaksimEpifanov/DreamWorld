@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-11T01:31:03.560316Z",
+  "updatedAt": "2026-12-11T05:49:45.462693Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_2079591458",
-      "title": "«Сиэтл» передал Овечкину клюшку с автографом главного тренера - Newsroom24",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Newsroom24.",
+      "id": "p_sports_news_364845828",
+      "title": "Результативная игра Протаса-старшего помогла \"Вашингтону\" обыграть \"Сиэтл\" в поединке НХЛ - Sport5.…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport5.by.",
       "emoji": "⚽",
-      "sourceName": "Newsroom24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDalpZSG5Rck5UWjlpNjd4aU9BcDlHYWdMV3ZNdWxCOGNLektlR1pSTDlYNFlRVmp4Ym0xNG5FQUMtSTlWYkFMTUtpV3VxY3IySUxFdXJqSkUxNlZ0VWdHMzNQcE9GSXVF?oc=5",
+      "sourceName": "Sport5.by",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVkU1UTU4Y2xJQmhkdFNyODdlY2NQM0x4QTdTQVQxWDVTRHU2ZGx0WENuWGdfQ1JhSTBCc3JQa185dTZ0NUQ1Q3pPWE1sYnhCeW5CZE9EdEpDTXNXaDhfRk1Lc05kX1R1VkZLb2JwS2tBbjJvRkhha3FSbFVuVkpBN2YxbW5kU0E1Yy1DN1Vnb0YzY0otTG5aaWd5aXg0c0xyQlBJdkVPTERqNEdmdlh5QWE3a1d5Rkx3VG9Zcg?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-11T01:08:24Z",
-      "likes": 50
+      "publishedAt": "2026-12-11T05:49:16Z",
+      "likes": 79
     },
     {
-      "id": "p_sports_news_3402883778",
-      "title": "Барбашев забил гол в своей 700-й игре в НХЛ - Sport24.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport24.ru.",
+      "id": "p_sports_news_3846812253",
+      "title": "«Тампа» крупно уступила «Бостону», несмотря на 26 сейвов Василевского - Советский спорт",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Советский спорт.",
       "emoji": "⚽",
-      "sourceName": "Sport24.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbUFnWVBfYV9GOHhpamlKczhrS3dIU3kxX0Z5bjNhN2g0VFFWWkl3SENBSnAtR2FzaVhQc1dycWVrZjZPamVSdllXMkJJSWE0T3RPblRJcHV4YnZFTjV3YkRHN3l6ZWdfdmtleU1WWW1HT3VIWmtYNkFFdF84SWNDSE5GQkZONHF3U2dyddIBkgFBVV95cUxOS1dfV1JzUG9Tb3dTWXhfLUJJMDhhakVhYlVnZFZadjdvamZxbXUzNU5GZkJnd1hyVnVxaE1WRG5FMzFaUlJ6b3kxcjJXRWhoNlo5TUNlMUVDOFhXTkNoQ2xrY2dPYWs4S0U5SFdpZXJrYmJKa2tTcFZNX0ZjeEo4d0g1YnJld29MblVieGRWOHRZZw?oc=5",
+      "sourceName": "Советский спорт",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMDRydlRpelJNMDlNUHJtYnBRZE9pdXdNUE9CVG1iYXo1bm1jZkVPemtZLXZRSFF1OXU5V2sxTEtWa0prRTQ5b2t1NGplbGFPRjNKWF9rbmpnUHFCRVFZZzh6dUdmcVVnTVl0WUZ6dDRFdFhuS1QtNUxIN0t5cGNPWGo2Zm5VbWpmenFFX2pBdHFZd04xWU5NaG5nNVNkemR0R1Br?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-11T00:58:31Z",
-      "likes": 3
+      "publishedAt": "2026-12-11T05:45:00Z",
+      "likes": 30
     },
     {
-      "id": "p_sports_news_477969115",
-      "title": "«Сиэтл» подарил Овечкину клюшку с автографом тренера и попросил ее не перепродавать - Матч ТВ",
+      "id": "p_sports_news_684821222",
+      "title": "«Вашингтон» обыграл «Сиэтл» в матче НХЛ, Овечкин сделал результативную передачу - Матч ТВ",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
       "emoji": "⚽",
       "sourceName": "Матч ТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNlRxZmhucENucjdGRS04bWVNMjljb01KbmZkX0lvaVZBVWNWYlZ4X3FHclNMQXl4S1RCYW55T01uWUR5d3F4T1hUcnI3eUd6RG91MkhfTmMxZFduNHB2X1dpMmFfWXowenVUVjA0LXU2RzAtejU5aW15eTZCSUdMOC1xV29EVkV4R2FUUmdLekZXMWtaM05CSi1lRVRfR3U0MWVhMGpvZU9OS051cndSaENIdHBuMkdOYnVjblpCRWwwaDBuOVV0cmZmakY?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN0tVSXBpb0lCdlNJT0Z2UDhqS1NUTXZjN1VTYnBJOVhHbjdpeXI2QTQxaFpfeW1EcDdvaVVta0pNS1FSVDl5TTFEOUdRUVY0V3N0M1VtamtVbXZkalQzM2l0RndXNXB4OXhYZWFWdHo4MnVkQndqd01EQzlMbFRISzVYcENvQktaVnBrdmYxUW5UN010c3dJcTdQNzA1VVA1dHhEeEx0S2h1QzFSQWF3RzZrNXA1U2MyVmF5UHVTNWg4Z1M2MUE?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-11T00:41:33Z",
-      "likes": 20
+      "publishedAt": "2026-12-11T05:36:39Z",
+      "likes": 5
     },
     {
-      "id": "p_sports_news_2435889488",
-      "title": "«Сиэтл» — «Вашингтон»: во сколько начало матча НХЛ, где смотреть трансляцию - sport-express.net",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
+      "id": "p_sports_news_914094305",
+      "title": "«Вашингтон» уверенно обыграл «Сиэтл» в НХЛ, на счету Овечкина ассист - Советский спорт",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Советский спорт.",
       "emoji": "⚽",
-      "sourceName": "sport-express.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZUJOSUw4b0Z0a0IzS19rWHQ1TGVJS2I5R3FTVGdYRmkzYXh4Y0lNUTlncU85NUJFcUpCTlFaOF9uMWxxaGNYWnJJMlR2dWVZek9SS3dhb2Y2VmM1dWRGQUlYN2dZNkZSOTRoUF95SzhFVWhmQ0F5TzBXRjY2WlZ4S2J0MVVaOTZjZVJQSVlkMmZWSEc0VWpyTXBGSG9MR1pRSVJfNGhmYWdhMkptc0hCMC1aNF8wZEdkXzVUN3ZJbUlaTWhkRXdLUHRXUkxMb3ZrbXVlUFpUMDJDQQ?oc=5",
+      "sourceName": "Советский спорт",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbnNYcmFLbnZjRjE2ci0td1pmQ1FWTkhLeHRRN2hzTFplYkVLOTRYdkw2WklNUFVabkRnamV3bXlsM2NLWlJLUVp2Y1VSem01SkdpQmlwc0FyX1lTOFd2V2tRWC1pdWk4b3B1ZUF4RVBEQ21VbGoyLWFHbTMySEhPdGk3ZHNBdjVITzMxYlNLcl9Oc1MtM3pwa19WVGxmZWdFWDBZNHd3?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-11T00:30:00Z",
-      "likes": 9
+      "publishedAt": "2026-12-11T05:31:00Z",
+      "likes": 64
     },
     {
-      "id": "p_sports_news_1561070039",
-      "title": "Сиэтл – Вашингтон: смотреть онлайн трансляцию матча НХЛ в прямом эфире 11 декабря 2026 - Metaratings",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Metaratings.",
+      "id": "p_sports_news_2066084351",
+      "title": "Зрители в Сиэтле овациями стоя встретили последний матч в карьере Овечкина - Sport.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport.ru.",
       "emoji": "⚽",
-      "sourceName": "Metaratings",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdGNxWW1QaWF1d2NCOFpGdmZpT3NLSEMzOGhCS0ZQSDhfSHJCVVJENFFHLUxVem9GRDBUSHBhQkNMTHd3dklOQzFLU2VKa2dBQXY5OVVuZXQtNnFFQUdNX0d2dTFiazR4VU9IR29jUGZmMmQ1SVA2Q1Y3YTJoYWc2elEyRDNwa2xGRHc4WFFTM2dteFR3N0hjc2hTTTlzM1JuTFFoSmtIR1JGcGp0R29hR3FWZW5RRFVFRnhB?oc=5",
+      "sourceName": "Sport.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeFFoWXNkd3pDV1lnTDRHYTRHNEs5dHlHYnVub0J0eTUxazhfaTNzbFlDYjFvTDlFbThOUjBYWjk4bS0waHl2X0N5b2hXTnNCUWxlSnBkTXl0ZWVFTVZpZFYxVEdhZDhlS2pvSHRoQ0h5c0p2a3RmYzBfc3AwM1djZjF1YTk5MnJmX2tDT2tFeE43NkZyZXdhNnB6cktEU2VST1dSMHh5R1JmR0dUS1ZZR1YyMDFtN0kxVDFYb093?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-11T00:30:00Z",
-      "likes": 24
+      "publishedAt": "2026-12-11T05:30:42Z",
+      "likes": 74
     }
   ]
 }

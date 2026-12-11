@@ -1,9 +1,20 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-11T01:31:03.560316Z",
+  "updatedAt": "2026-12-11T05:49:45.462693Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_music_news_3193308264",
+      "title": "BTS анонсировали тур: даты концертов и предпродажи билетов 2026 год - obltv.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: obltv.ru.",
+      "emoji": "🎵",
+      "sourceName": "obltv.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUHo4MElsSXpVX0RQTnc1WjNfa2dxWnRoSVQzcjhMTVBabHcyaGpEN3NuYWdmb2x1c3QzRm04MmlZc2NvbjkteENRclBEYkp1aGgwWHVPVzhudGhUemV0ZFp6aU1zQ0J0ckVnMnBWb09HTlAtN3ZPZTNRWXNjVF9qSGI0eUt5Zzd6akR1ZXlGTGVPODBPb3RrUEg3T3JkM0t4Tm1tWUFTaw?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-11T01:30:00Z",
+      "likes": 4
+    },
     {
       "id": "p_music_news_4284816080",
       "title": "Концертный альбом DREAM THEATER готовится к релизу - castlerock.ru",
@@ -47,17 +58,6 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-10T14:52:56Z",
       "likes": 56
-    },
-    {
-      "id": "p_music_news_1610673033",
-      "title": "Концерт Владимир Ждамиров в Казани — Максимилианс — 10.12.2026 18:00 - https://zur-kazan.ru/",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: https://zur-kazan.ru/.",
-      "emoji": "🎵",
-      "sourceName": "https://zur-kazan.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wWFdhNTNtRGlVb1lmREVwNGx1MkVRMTlkWFEyV1IxUjRXekNtZmZaWGRQQmloQi1vSEljTTNCOGhPb1VIZDMzY0lLN2piQVZGcERNcHZ6aWRMemxiUGtDSkc4UVZRcFNyN0ZpdTJHZw?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-10T14:42:43Z",
-      "likes": 31
     }
   ]
 }

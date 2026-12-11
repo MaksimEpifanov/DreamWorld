@@ -1,9 +1,20 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-11T01:31:03.560316Z",
+  "updatedAt": "2026-12-11T05:49:45.462693Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_274114793",
+      "title": "За два месяца дефицит бюджета США достиг почти 590 миллиардов долларов. - Vietnam.vn",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
+      "emoji": "💰",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oZTRkOXVoQl9reE04REhFYmYteUhzdmVZV1dBUDU0cDkwc192WTZaakR4anA1UHVPZU1EVnpFVnM3S0R0QTRNelVWZGQwTWU4WGRmZ1gyWHpXbzNxMWNvZjFyOWNfTDRrdVA0cFRZbXU5ZFdSUHJUZ1dDTEtuQ2M?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-11T05:38:59Z",
+      "likes": 71
+    },
     {
       "id": "p_finance_news_1787418675",
       "title": "Ханой, Бакнинь и Хатинь лидируют по темпам выделения государственных инвестиционных средств. - Viet…",
@@ -47,17 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-10T13:53:05Z",
       "likes": 49
-    },
-    {
-      "id": "p_finance_news_2550768415",
-      "title": "Экономика Кубани показала устойчивость: бюджет края превысил 506 миллиардов - Краснодар .BZ независ…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Краснодар .BZ независимое СМИ Кубани.",
-      "emoji": "💰",
-      "sourceName": "Краснодар .BZ независимое СМИ Кубани",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWWU4Q3R2S05Fai1zYUNNVzNGc2tqUHA3N01oSHExc2VyN0cybGVrNkRqRUk1RjUxZUoweHR5ZXBHSXVJRzNNSk1XX3d1UGJITFZhV3Eza0dwckI2dEN2WDdwNTJSVkQ1SkhuQUduTWotZW9qRDZlMzRsSmZPTWVRSEJicVhJenFXQlo2MmZSNG9YSnRQWkVDOXJ3TV9yd0JvOXZqWUtiazNUUWozeURDLUVEMGg?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-10T13:27:41Z",
-      "likes": 33
     }
   ]
 }

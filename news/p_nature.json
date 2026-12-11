@@ -1,9 +1,20 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-11T01:31:03.560316Z",
-  "source": "google-rss+bing-rss",
+  "updatedAt": "2026-12-11T05:49:45.462693Z",
+  "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_nature_news_484496407",
+      "title": "Дикие животные заселяют запретную зону Чернобыля - DW.com",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: DW.com.",
+      "emoji": "🌲",
+      "sourceName": "DW.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcUFjNENmc2JKTnI3YzNSdmllV0ZHY1VqOHRnTElXVzdnYUNzY3M5QWtrU21VYzJWTEszb3VRS0xzTXA5MmZwTDRCODFEeE00QUNNOFJ0T3hTRWVCWHZ1YkhqWkNPampCTUkzSmJzQ3c4MkJwVnZGeUlpc0syVmVSUkQ0aUJZRmZq?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-10T22:41:27Z",
+      "likes": 74
+    },
     {
       "id": "p_nature_news_4072350120",
       "title": "В Минприроды представили топ-10 заповедных маршрутов для брянских туристов - Bryansktoday",
@@ -16,15 +27,26 @@
       "likes": 76
     },
     {
-      "id": "p_nature_news_3630646386",
+      "id": "p_nature_news_2259206687",
+      "title": "35 лет Независимости: достижения Маркакольского заповедника - Altainews",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Altainews.",
+      "emoji": "🌲",
+      "sourceName": "Altainews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOWV1Zm04a0stdU1wb2R3UUV5cmZpT1JJeDRvTGtaQVNwWXFkTVNrcktZTlhvSDNjQjRuSXlmYnZsLWdjQzlfZVpRQXRlQTN1bjlJampabkxBUFJQdjRSY3FjT3VReEFrX29HZnpIaHNyRUliNFJDX1V1aWJQQXZVTVJ4UUtTYldlSURrdkdBLXJrNXRDVWYybzFRRDJYYTJ3M3ViRg?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-10T15:00:00Z",
+      "likes": 79
+    },
+    {
+      "id": "p_nature_news_1896219355",
       "title": "В нацпарке \"Тузловские лиманы\" собралось много фазанов: ученый объяснил причину (видео) - УНИАН",
       "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: УНИАН.",
       "emoji": "🌲",
       "sourceName": "УНИАН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRXZHdGZ4ZDkwY0lJVm5TUzBWelNqeFdtWWkxYlgzRmxyUkRybzVjcHdkWjBlYWRTOVl1cWlCMEx0NjNTWFl6bXpucnZzb0hZaHpCNGZLZG14alJBV2VIM3lsWDdadTBzcFItMExZWC1Ec0x1X2VWWl9KSzhiN0xWdkxZSDZvUDlLd1RTaV9hcHFMbU5wR1BTbjRoZFR6bXVXbktKUzNWN1E5dm8zb29NUE9Ub0dLU1BKX0xURVdCdWNjVGlsR25iOVhpdWdneGR4SkJBQ0U5Wng5N3ljOWpmc3k4c27SAeoBQVVfeXFMTVpjaW5LTlZTbHQ3cktlSG1RV1ljRnBpMUZQUHhaZU1CVnVieFRwd0dZdnZiM1psdzNod3Q1Z1RaWGZXV00yQ1ltWmk1eVZJTGR2SDFqSF8zTnlyQTFhcllVbWpNelQ3U1NjRzhIZEJKT0Iwb2xNdk5ybzFiNUVOd3FsNjhsLTJnYXNDVTZySW5MTWVjc3RNWHpYSGpJNktYM1d3ZmNrUzlrckt2bFBDd1hCMk1GN18tMkNFaksxWWRLTmZsbjBoOThMcDNoRnJQcnFZMW1QbktocWJUa0NLUkY1VDlhN0FwVkFR?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWmNpbktOVlNsdDdyS2VIbVFXWWNGcGkxRlBQeFplTUJWdWJ4VHB3R1l2dmIzWmx3M2h3dDVnVFpYZldXTTJDWW1aaTV5VklMZHZIMWpIXzNOeXJBMWFyWVVtak16VDdTU2NHOEhkQkpPQjBvbE12TnJvMWI1RU53cWw2OGwtMmdhc0NVNnJJbkxNZWNzdE1YelhIakk2S1gzV3dmY2tTOWtyS3ZsUEN3WEIyTUY3Xy0yQ0VqSzFZZEtOZmxuMGg5OExwM2hGclBycVkxbVBuS2hxYlRrQ0tSRjVUOWE3QXBWQVHSAeoBQVVfeXFMTVpjaW5LTlZTbHQ3cktlSG1RV1ljRnBpMUZQUHhaZU1CVnVieFRwd0dZdnZiM1psdzNod3Q1Z1RaWGZXV00yQ1ltWmk1eVZJTGR2SDFqSF8zTnlyQTFhcllVbWpNelQ3U1NjRzhIZEJKT0Iwb2xNdk5ybzFiNUVOd3FsNjhsLTJnYXNDVTZySW5MTWVjc3RNWHpYSGpJNktYM1d3ZmNrUzlrckt2bFBDd1hCMk1GN18tMkNFaksxWWRLTmZsbjBoOThMcDNoRnJQcnFZMW1QbktocWJUa0NLUkY1VDlhN0FwVkFR?oc=5",
       "tag": "Природа",
       "publishedAt": "2026-12-10T09:28:53Z",
-      "likes": 79
+      "likes": 58
     },
     {
       "id": "p_nature_news_1664515791",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-10T07:15:51Z",
       "likes": 12
-    },
-    {
-      "id": "p_nature_news_3684618371",
-      "title": "Фотогеничные пушистики попали в объектив Воронежского заповедника - Блокнот Воронеж",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Блокнот Воронеж.",
-      "emoji": "🌲",
-      "sourceName": "Блокнот Воронеж",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS3VHcWRxd1hiTnEydlFmZ3dGZi1ldkItUHY4MzJfMlpTODZnM2VDdkdCT1hfbVZ3ZlJZeXB6dmt0NlN2RzhiZDVveTRGbGE3WTFnZ1RDU29xUGVfdVRxVnpHT1VaS0NLVGg1SVM0UXRyYjRZVGhsWVRmMHFoSGJzdlFXOWZ5eGNYcjVLUnJvZzJhaEc1M3c?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-10T03:12:40Z",
-      "likes": 42
-    },
-    {
-      "id": "p_nature_news_2432185389",
-      "title": "На страже природы: как экологические добровольцы помогают сохранять окружающую среду",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: nia.",
-      "emoji": "🌲",
-      "sourceName": "nia",
-      "sourceUrl": "https://nia.eco/2026/12/05/154670/",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T02:43:00Z",
-      "likes": 84
     }
   ]
 }
