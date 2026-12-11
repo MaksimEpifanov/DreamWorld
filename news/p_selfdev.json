@@ -1,30 +1,30 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-11T15:02:20.409130Z",
+  "updatedAt": "2026-12-11T20:57:51.075648Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_selfdev_news_1065322552",
+      "id": "p_selfdev_news_2243324019",
+      "title": "Краткий гид по саморазвитию с ИИ: как превратить чат-бота в коуча - Cursorinfo",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Cursorinfo.",
+      "emoji": "🚀",
+      "sourceName": "Cursorinfo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM1htWWYxY0lXMlpLcGxsc1BrM05Rc3hNclYzNDllZHFKaXR5V0FjdXdQMjRydzlhMDd5aWRwM3JWZG4zVU4wWTI4UGFWRl8wUktXUjg0eFFFQWRTZHVCYVdiS29KM2JWXzhsd09JVjVnRTh2Snd5dDhsS0JBZEo0YXVIX1BmeFpMZjlGTjF4cDdWTmdpX3c5UzYtSkgxeWVzTmIw0gGoAUFVX3lxTE9jZS10MHVxVWtyZ2M4aFlUcEMtY3BpeUJCWE1uN282Z213Mk5kbURWU2dtUzVqbUYzVEd1VC14OWY2eWNhZURIc3hCTURCbTlkLW9fUGdwQ2hsLXdHMnNVSFNWQ3BERWZlVi1fdEo3c3NDNHFjY0YzcXRvRnNvdmdtX2tsaXVqRVJFaG5ZeVozXzhtVHFfeE1CSkgyNnNnVmxWa0dsRFhtRg?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-11T18:17:27Z",
+      "likes": 15
+    },
+    {
+      "id": "p_selfdev_news_4121050726",
       "title": "Привычку, которая истощает организм и вредит психике, назвала психолог - Cursorinfo",
       "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Cursorinfo.",
       "emoji": "🚀",
       "sourceName": "Cursorinfo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObW9wcU1vSU9DU0I5SHRBenRuRU01dWZwM0ZlM2hPU2hZa1lmenZxUXp3YUJGX3F4a0dyb09Qb2FkeGdqT3Uzb0E4azJrbUJrcXNRbGMzQXJDclRLZ2xwZFMyMHVQRTZNMWdVX25lR3V4TjJILTJ2WW5pNHgyN21qd1NleTRvRVp2Q2pjM01rSC1PTnJ3SjE0U1YwLUxrMFV5SnBGOW5MS3hfNzTSAcwBQVVfeXFMTTJ2UlFzZy1OS1dRZXdrTEktUmVpaU1jZmU0Q09lNGdob3YtYW9EWXU0dy1DMU1GY0VBMFFDT0JsQlRwZE1vSFREejdGSmR4OHhRdHZpQXloZUxGTE55TEc2RElDYTh5YWlLaFk3MC11OF9PaWhKUVVqVG9NYXRzRHVWQ2IyNmc1NkNKYXZRR3gtX3A1eGFRRklmTElDUlEwZ2xTeFRkWG5kOEN2azQ0YW9fQmVJUUh0bWJuVFJlMDlOTExKTGg2SURlOE1o?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX0RUSFhIQkttdEZpUTBUcTl4TGxmNmhONWNTQmhNOXZ1UTlJdkczUkY2ekVrZll2bEJxUFdHMnZOUkdaU1hfaW9PclZfZ2pXc0xUR2wzb2p2bG1tUHhkOTRtVGFUd1JhbGtTaDdCMUJlZUVxTzRRMlpCczhxMDJfNHdPeHR0dndCRDBaN2FjZ1NGSDM3V0VNb05iU05STWczaEU1UjJ6Vjl5aUZkUHN1Z9IBsAFBVV95cUxOX0RUSFhIQkttdEZpUTBUcTl4TGxmNmhONWNTQmhNOXZ1UTlJdkczUkY2ekVrZll2bEJxUFdHMnZOUkdaU1hfaW9PclZfZ2pXc0xUR2wzb2p2bG1tUHhkOTRtVGFUd1JhbGtTaDdCMUJlZUVxTzRRMlpCczhxMDJfNHdPeHR0dndCRDBaN2FjZ1NGSDM3V0VNb05iU05STWczaEU1UjJ6Vjl5aUZkUHN1Zw?oc=5",
       "tag": "Книги",
       "publishedAt": "2026-12-11T13:33:45Z",
-      "likes": 7
-    },
-    {
-      "id": "p_selfdev_news_2779580310",
-      "title": "Мотивация молодежи к всестороннему развитию. - Vietnam.vn",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Vietnam.vn.",
-      "emoji": "🚀",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tTTh4RW9QdWY4emdJWFNnQnVHemdPelVWTmRvLW5pMzZ2ZEpRaklMU3dfWnNMc2lLTFFsVmJubGpSMloxbnVsM1BZZ2R6VXowLVBRaU9LZ0l2WFUyZjloMnJ2RENLZWZqQkNXSUNCckg2R1JyYmxmbks4VFRVTDA?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-11T10:47:33Z",
-      "likes": 52
+      "likes": 45
     },
     {
       "id": "p_selfdev_news_2480306921",

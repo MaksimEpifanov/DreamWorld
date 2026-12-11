@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-11T15:02:20.409130Z",
+  "updatedAt": "2026-12-11T20:57:51.075648Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_3074985499",
-      "title": "Кирилл Готовец выделил своего фаворита среди белорусских хоккеистов в НХЛ - Новости Хоккея Беларуси",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Новости Хоккея Беларуси.",
+      "id": "p_sports_news_2002799123",
+      "title": "Игроки НХЛ назвали «Монреаль» лучшим по качеству льда в анонимном опросе - StavkiPrognozy.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
       "emoji": "⚽",
-      "sourceName": "Новости Хоккея Беларуси",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVFZsS0dJYWF1ekk4VHlHVUZ6UnV1RE9uUmRVcl9vRnlQODdqY1FBUkRZM2FRcGZ3OVlpLVFQZFFUYVdTd010Wll2TlpGN3MyNG1YaE5ZaHhraE1rcFNLWXB5eF9IYmpNQ2hYLUpfTGs0V3o5SUFnTG9ocGNqYUNBNG1ubXlwdFRqTW9lM3V1UFNnX2JoVkFnSV9SMm1qbVNzOV9COXQyUk5JSEw4bFhxTmp3OHJUdnYxOXk3UTVsVkFIdw?oc=5",
+      "sourceName": "StavkiPrognozy.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVVI0Wl9XZ1F3MHZPQ2tBZzdMbjk2UmRSMXVCRVo0YmxISTFfb0hZQzFBSDNhV0FYMHcyX0NncTR4ZnJ1QWR0VkZINkJDd1M3VnhOb0QyekhObHJyUU16ZjBnOXY3emdBeVRRRnNYSlJWTEVhX3NsUDJYemhtYTVJUUN0b2FkWEJrdFZhMXZsUE9ZMjh0TTZKai1WX1otdHRZdENOYl9FVkd1WEtNamdVeG5rUQ?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-11T14:34:43Z",
+      "publishedAt": "2026-12-11T20:46:21Z",
+      "likes": 81
+    },
+    {
+      "id": "p_sports_news_1174523246",
+      "title": "Владелец «Вашингтона»: «Овечкин хочет уйти победителем. Не думаю, что он бросит начатое» - Матч ТВ",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
+      "emoji": "⚽",
+      "sourceName": "Матч ТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMHBQZG9EYlM2TFpKM1Z0b21aOXIyQ3p0ME1MdkJYYS1RTjZHN3hqQldhbXY2cDNrSUd0WURZRHFISDZVTHBvR2lHN2w3YW9HZmlfdHlpWUVCWWd4bHUyWXJ3YVJkWThybmNzXzJqR3FEelpCRklZWWxRN25aMURfeno2YjhiMkphVnJ3YlRkMExfY0Jrb1pkQ0pSQTBHRXlMbmxjTU1vRkRsUHBfdm1RQkNTVHdZc09OUE5qNmI3NmEwbjY5N0cxY1IwaGEySnAyM05v?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-11T20:22:36Z",
       "likes": 84
     },
     {
-      "id": "p_sports_news_1981332339",
-      "title": "«Торонто» возглавил рейтинг самых дорогих клубов НХЛ по версии Forbes - sport-express.net",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
+      "id": "p_sports_news_2591899247",
+      "title": "Кучеров пропустит матч «Тампы» с «Питтсбургом» - Рейтинг Букмекеров",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
       "emoji": "⚽",
-      "sourceName": "sport-express.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVU5xbjFrajYtVUZZVjJmYWRiM1NpU2ROVURjNTF2S09NSFAwRnlKN3Z6aEl0Y0lfVHpkR3d1YXBnbWdJTlo5dm4yRkQzcndvS0tIWjV1YUljZTVoLW5HUHVQUXp6aTNBOFhlN1lpajF1bmU2X2cyU2p2ZVZDTVpmNlJRLVdvV1NOeVpMZ0EyNldjU0NXVGQ1ZFpmNHlpT0w1V3pPU1N6azlnb2tlTGQ3TTM3ODVoZkRScTc2cmtQcw?oc=5",
+      "sourceName": "Рейтинг Букмекеров",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbDJnQUJpRU9VWGEza3VpUDcxQ280WE9GNERQWXJLcjhPTHhoYzFnZl9QRVp2bEtIcTVURkNhYjZieklqdkcyejBraW1TSzdtV2R0Q0ZvQm5SMzNXNDRFeEdhTGZ5SEVlZFVPVThTNmFVQXJ5UnZHLXIzT28tZVJNVW1zNF85QQ?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-11T13:43:00Z",
-      "likes": 73
+      "publishedAt": "2026-12-11T19:57:03Z",
+      "likes": 78
     },
     {
-      "id": "p_sports_news_199907576",
-      "title": "новости: Дубль Макдэвида принес «Эдмонтону» шестую победу подряд и вывел на первое место в НХЛ - NH…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: NHL.RU.",
+      "id": "p_sports_news_1250398615",
+      "title": "НХЛ может установить вступительный взнос в размере 3,5 млрд долларов - Новости Хоккея Беларуси",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Новости Хоккея Беларуси.",
       "emoji": "⚽",
-      "sourceName": "NHL.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9OS1lwbTVPelBxNXltbTBOQVNGTkJqelJuLUdYZzhjNTBTSDQ3Rlp0d0tLMDhUMTlfQUJaYl9FRE1aUnJxRTRtYUdVWk0?oc=5",
+      "sourceName": "Новости Хоккея Беларуси",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRlhIakxBa0tHMFRwV1hXNlFicFUtY0lROTRNb2ZQLVJmTUFZNUpGSzBBMnZYNlVXNmVsTnlNSnU2NHJHYU14cFEwbjBpTzF5WEJ0OGg1OGxpVzRJc0kzS1Bka3dzOENQY2poTUFBb2ozVjlJTkxUZ1VxMmZoUVhFSGNjVS1YXzcxVElxUkZ2aVU4cGR4Q2E3bmhqY24wNEVpUndSM01XbTRVZFBJdW9vUXRLZFRJcTA4MWc?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-11T13:03:51Z",
-      "likes": 71
+      "publishedAt": "2026-12-11T19:53:16Z",
+      "likes": 87
     },
     {
-      "id": "p_sports_news_3449503917",
-      "title": "Александру Овечкину разбили нос клюшкой в матче НХЛ - Вечерний Санкт-Петербург",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Вечерний Санкт-Петербург.",
+      "id": "p_sports_news_1734166489",
+      "title": "Кучеров не поможет «Тампе» в пятой игре подряд - Советский спорт",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Советский спорт.",
       "emoji": "⚽",
-      "sourceName": "Вечерний Санкт-Петербург",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc2NSSElkNkY4dWZiaVdmT0htRGFsSHdEdGk2RVpyWVNTYThVYUk4WWNjWGxEbkZDOWJvMktacWNwaU43TWc5TV9nMFpwLXQ3RDVnWmwtSUFBSFlFTWJyQUY1X25vUG9IVnBiS1c3ejlUR3RWOUxRRHZaM184ZmhCdkd4YllpOWZOR2gxZ1JwUk92SVJzcVE?oc=5",
+      "sourceName": "Советский спорт",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOTN0bWsxc3hGRlByZXI5aHR1UmFBejVLSE1GZEJJMmlzbGRyY0NJVl9uel9TX1UyaG5sWVkxWFNpbGFMU3FvVE51cjR0amtGQ0k2aVdzX0dLMG5ORmJBYTdGSmR2REdLNDloZm1CTUxVSUQ0SVB3d3BZd200S1JGaXdMaWlWMG9OQ2JkVw?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-11T12:39:27Z",
-      "likes": 90
-    },
-    {
-      "id": "p_sports_news_2694278543",
-      "title": "Коко Гофф посетила матч НХЛ между \"Флоридой Пантерз\" и \"Питтсбург Пингвинз\" - GoTennis.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: GoTennis.ru.",
-      "emoji": "⚽",
-      "sourceName": "GoTennis.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc0pyZENhRWRXa2ZGNlQ2WHh5UDVYdlBUTWNnRFZQaUFUUGVaelM3UjhRQnRxUkFoVEM1QUt3dEduaWZ2R1dXOHpPdlJQeXRGekdpUnJnTVNhWnNlWjRpYjNGVnBManNWempPRzc1bmJ0X2lWMzRxR1UzQzJGZ3RfT0xYc0lfeHB4SW82LWlEWV93Rk04ck5vREpHSFMwTWgteDZieDF1Tlc0a0ZvMjM0?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-11T12:25:00Z",
-      "likes": 61
+      "publishedAt": "2026-12-11T19:29:00Z",
+      "likes": 53
     }
   ]
 }

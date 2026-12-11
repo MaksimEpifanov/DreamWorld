@@ -1,63 +1,63 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-11T15:02:20.409130Z",
+  "updatedAt": "2026-12-11T20:57:51.075648Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cinema_news_3168433675",
-      "title": "Мария Смольникова, Евгений Стычкин и Андрей Максимов расскажут историю Лили Брик 24 декабря - Кино-…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
+      "id": "p_cinema_news_4276492156",
+      "title": "Джоан Роулинг проигнорирует мировую премьеру сериала «Гарри Поттер» - Эхо Москвы",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Эхо Москвы.",
       "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45OEVxOGJ3QlhUNFEtT2NOaVJqRk1zeWVDbGdJUENreVN2d2FjX1N4ZllTdTAxeEM3ZXZBVTVFZ21YV3BEVEtHbEgxUm9OTzVPMWtnaGFoRzl2amFDM2FVYndDYW8?oc=5",
+      "sourceName": "Эхо Москвы",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN0ZiVGIxZkJEVE9CcElMVWU2bHdTN19CNERUeFhLdmsxUkwzdUl3QWtzT0ZZaGZyRlZ4U0tMRGd1aXplZnJXSUFaT0lmaDB0eWkwMlJKUDhmdEEtaDVQM0pZS2hEOUJEeUZmUktXNGpxejlybHBlQTZPallRVkloTDVsZG9VaVYyQkhTRFlLOVpncnRZcnl0bWV3cXo2WUQ0U1JEWi1n?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-11T14:13:34Z",
-      "likes": 16
+      "publishedAt": "2026-12-11T20:14:13Z",
+      "likes": 62
     },
     {
-      "id": "p_cinema_news_4103545820",
-      "title": "Лучшие из лучших: IMDb назвал топ-20 популярных сериалов 2026 года - Время Пресс",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Время Пресс.",
+      "id": "p_cinema_news_174370977",
+      "title": "Появились первые кадры 5-го сезона сериала «Непобедимый» в преддверии премьеры на Prime Video в фев…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Animation Magazine.",
       "emoji": "🎬",
-      "sourceName": "Время Пресс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbjdkTXFLRnhCd2c3QzNmbEhxS1otVjUtYlVtZHZMYjNsNDMwd1Y1SUxLMHZtV3R4RV8tN3ltM08zQ1FJX2JtN2tySVlWam0zU0tfWmluNjNJelczZW1uamxBeWF1YXdJdXRwVks4Sk1IdjhoWWkzTTcxWXRCZzB2dk53VDVhYm9BM1lBTE9rVGRwTWUxUEVV?oc=5",
+      "sourceName": "Animation Magazine",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRzJqbXBBWFg1ckhyU1k1cmpfN1RDSUdGU3pyWGdFdUJfOTBUSzdGMlZ0ZXh4VlpzU1FrQWZTN0FFYXQ1RVlEN1M3aktyVVNXNXdYYjF6bGhTZ2JDX1BULU95RWVJTklydmVuVHh2TF9HdXVzTWFZQkp3REtfR3RwVGdkTmNvWEF6ZEgtc0x0NHdTazU3b01UbzN5aTZxYkowQ2xzR1RyVE5oWlR2ODFDWXo4RGRhM1l5?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-11T13:50:49Z",
-      "likes": 29
+      "publishedAt": "2026-12-11T18:31:20Z",
+      "likes": 51
     },
     {
-      "id": "p_cinema_news_2147731309",
-      "title": "У фильма «Жуки. Новая жизнь» появилась дата выхода. Комедия выйдет после нового сезона «Жуков» на Т…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: click-or-die.ru.",
+      "id": "p_cinema_news_3411746965",
+      "title": "«Бортко, а вы тонкий тролль». Потомок семьи, где троих расстреляли и еще 18 репрессировали, ответил режиссеру сериала «…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Е1.ру.",
       "emoji": "🎬",
-      "sourceName": "click-or-die.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcmJIV2V2Nnc0S0xHWk5JMkNsamJNTGFnUWY1QlBUcUZNNWFobmdrTVRDVWZEQkhPMnVLMThNTm5ZSXBhSDAxSlV3Qmhaajg4bV91VjNDT2c0N1FSYklwbENYWVVFZjkwV1JQWW1SbnBoaVl5M1ZRQjRRSDNGai1MZ1BmUnBRV3poMHdKLUs4eXFxajh5Mm5SbGxaUjZqUl9QZ2cxem1LN1hwWjBzNXBLa0JuU01iZy1pb1B5S3NoMGNYY3RVZzVwRGs3bw?oc=5",
+      "sourceName": "Е1.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIWGFfR1pQdWpWV1p1d2FHX251SHphWW9uNjdMT21RY2RXV2JjR2t2clNMWnFPeUNBWlBYbUFOb0VEVkM3MDF4SVYxby1lLXc2YjBsMTRaSGE3WUxweEdqeA?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-11T13:43:49Z",
-      "likes": 14
+      "publishedAt": "2026-12-11T17:30:26Z",
+      "likes": 79
     },
     {
-      "id": "p_cinema_news_2904164802",
-      "title": "\"Кровавая Секира\": вышел трейлер нового исторического сериала от создателя \"Викингов\" (видео) - УНИ…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: УНИАН.",
+      "id": "p_cinema_news_1989626965",
+      "title": "Это 20 лучших фильмов 2026 года – и Роберт Паттинсон повсюду - Люкс ФМ",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Люкс ФМ.",
       "emoji": "🎬",
-      "sourceName": "УНИАН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbU1ra2xaR2hFczZscy1kU09ydmthN2RxT2J0Tl9fV1MzMUxZUkxvY1pTZjZWWHY4VF9COG1CQkFXaGI4eTdWT0tMRXRjWFRfWWk0WHpiazU1RktXX2Zscm1fVXp6amRieXlRdFBxbGhvSGJZZE1rNUpyZ1dVRDY1Q18zTVM2UTVQZHlLRWxGbndXVW82SFRJeDlNX2o4SlJSbzlQZnR0OUFfVjhtOXNXOGQ3Zms5bGYyZ1ZXZndKN25OQjTSAcgBQVVfeXFMTy14ZXhDZW90Um1nb3Z3N19qcEZ2cml2dTFMQmY1MHNFMGJGNnc4Q084WEhwWUozVzc0TUFORXhBRmJqTEkwOF9DVlo2cElrYXhuVGt0X3BhMHRDUFNJWUxEdmtiTWExU2tJSnRfVERUMTlNaEZWNDVJT2pOZTl3dXdqdGM3d2I5TWZLSGNXVzF2MHNmcjhvRlpSdVNGMlR1eHRtUk1FZ0R5c1RYRUx6MjU0aXVMejVfSWNrR1JNdC1MVjRxNk9Sc2U?oc=5",
+      "sourceName": "Люкс ФМ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQmQ0cmZkdXVBNVhVOVA2Rjg3NDlfbWlmOUhvRkFFZkU5WkdfV3oyV0RqQWY3R19RZVJGNl9jYkd3U1g0R0Z1V09xWUNqTGdsa1ZaZlR2dnZEUWxUbk91RWItMUpjaGFUaXlsTUVKN0NPcktNUHNHWnRYeGNRaWVRU2d6VEx2NTBjb2tmQ2xSMlZPQTjSAZgBQVVfeXFMTWdDMHJ0XzhIUlluWGNHYUhYR0lGOWRpbURTYWxjRnpZY0ZWaE8yVDllWTdMYjNHeHJ2cTRyMWRKcUxRSnJLTjZXNVNqV1NnS1gxOVk3X2NpblRWQnZTX2Y4YkdhWGllSVJPeU1mTHVLamR5NkpCLTVWVEtrM1I4Q2JhMTZ4Q1hlNndSanpxU0R2WHNhTUpPbVY?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-11T13:20:00Z",
-      "likes": 73
+      "publishedAt": "2026-12-11T16:33:00Z",
+      "likes": 68
     },
     {
-      "id": "p_cinema_news_1734742501",
-      "title": "Глеб Калюжный будет бороться с ПТСР в сериале «Ритм возвращения» - Кино-Театр.Ру",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
+      "id": "p_cinema_news_938172439",
+      "title": "Укрытие 4 сезон: когда выйдет финальная часть сериала-антиутопии - Вікна-новини",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Вікна-новини.",
       "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vd1lmVDZaRzJYOGZNTWQtTXlSNGNOSk1PQnNtSnJOZzh2d25Rc1k5QXpnM1VpNHNVMFNWTUVrOU0xVUJGMFhVamRJSVhIaWlFT283dHRrSGJHaWJueEd1eU9tUUE?oc=5",
+      "sourceName": "Вікна-новини",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZmxiNGtsd3RtX1NzR3lzWUxGUWVaeW44YUlPdTQxQ0Q4YzhoTTk5R0Frbm5nbW1uUDREVWpwTVBqRklxY0c1emJmOUN2SnI3RjZNTzdnNWtYdFpaQVlWbk5PSVRpSGJuTzFUNVFKci01STdNYjFFRF95eFMwZS15YWhUTzkySUV0SERsNdIBkgFBVV95cUxOR19fWlB5NkNkQjFTa3FueVlzYk1YSTRsS1ptTGF6aWpPT192OFNXdGpONjRCeUtCT2pjTU1qOEhnNWJIWjBveWhxOXFiS0ZFU1RfWlI3bTZxQ1BYWU92MDRCWWJLR0VqRDNqOHpBUlRXVE05Q1hQSkxFSDdBMVJ0LXdFQ2tfNXdhRER1ZmZnSHVVdw?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-11T12:54:03Z",
-      "likes": 42
+      "publishedAt": "2026-12-11T16:30:50Z",
+      "likes": 4
     }
   ]
 }

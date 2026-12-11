@@ -1,6 +1,6 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-11T15:02:20.409130Z",
+  "updatedAt": "2026-12-11T20:57:51.075648Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -14,6 +14,17 @@
       "tag": "Природа",
       "publishedAt": "2026-12-11T14:33:13Z",
       "likes": 20
+    },
+    {
+      "id": "p_nature_news_859270794",
+      "title": "Следы снегоходов в заповедниках: нарушения выявили в Истре и Наро-Фоминске - REGIONS.ru",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: REGIONS.ru.",
+      "emoji": "🌲",
+      "sourceName": "REGIONS.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTXpKaW5wcXhfdm83ejk3R3hsZWNNZWJMWnN6bEE2OF9seGprYkdJM3NGWE1yd3htVnpRMVVibW1qUFZEQWRkREtSX1F4dUt3R1dGTGdUZmpFQjhTUnFnT1RMejN0YWczdnNPOURiN2JDVTF4MkNTdkNvOUFBbzJ2ZlYtMGhXQXVYRmpPRmxkbjZTcFBwOGZxLXNfNExZOWpmdGRycWxEaldhUQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T13:25:00Z",
+      "likes": 22
     },
     {
       "id": "p_nature_news_3798361265",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-11T09:51:13Z",
       "likes": 70
-    },
-    {
-      "id": "p_nature_news_1766331354",
-      "title": "Медведь шатун разорил домик и стал выходить к кордонам в заповеднике Прикамья - properm.ru",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: properm.ru.",
-      "emoji": "🌲",
-      "sourceName": "properm.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTXEzNVBCek5Nc0ZZbG8xaUtOREJtSTFheEFrSlZDTnFLaTZkMUZleUZtLXR2OGdBX2R0UERlSzVTNjY0NkowX3ZNaEVETE5zZ3ZmRlB3TVpZSzVOcjRtV1lyYWcyd3RGMEJoSHlQUld3bWsxemxTSldwRWFHS2F4R0hUWVZnU0dHN3VvSTN2c25xOE9OcWl3M1dwaV94TGlNZW8yV1JKYmZfaVJhNEVxMG1jcTZFMjZ3UzJF?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T09:48:25Z",
-      "likes": 8
     }
   ]
 }

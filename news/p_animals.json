@@ -1,19 +1,41 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-11T15:02:20.409130Z",
+  "updatedAt": "2026-12-11T20:57:51.075648Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_animals_news_3918562967",
-      "title": "Целое стадо зубров оказалось в ловушке на болоте в Польше: на помощь пришли спасатели - Rubryka",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Rubryka.",
+      "id": "p_animals_news_183553423",
+      "title": "Бойцы «Хартии» спасли двух котят с помощью дрона под Купянском (видео) - objectiv.tv",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: objectiv.tv.",
       "emoji": "🐾",
-      "sourceName": "Rubryka",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hUWxTMGwyQU44MzY2VHNDa282TkxGVHFoSDNaWmdaZk1rYjh0ZEIyaDVITnlKd2xaQmQzUGFublRXZVpUSENhVERJeVktR2phZEhzcHd4ckxhS1k?oc=5",
+      "sourceName": "objectiv.tv",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYzA3NC1oNjFTQVFjR1Q3Z2xkbU5rbVdGS0RIQmw2ek0tTy1mY1FOZndUbzduZVpwbkFtZ2h3ZkxObC0tS2xvVS03UjlFdFN5WFdTQmtCTXpqcjZ6dU1CNDE5OVJHaUg3NnJldmNURHJtM0lDVzY5a0d4Njk0VFRGR1RKMlFrVzN6RXQ0QWowWkhMWXVOR2FlSU9odEhaZDkyUElfTkVidGUzNHlHZzZuZ29oUHlrSTlNS2ZF?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-11T14:37:32Z",
-      "likes": 8
+      "publishedAt": "2026-12-11T16:57:00Z",
+      "likes": 50
+    },
+    {
+      "id": "p_animals_news_141876973",
+      "title": "Впервые в Израиле заметили редкое животное из Южной Азии (ВИДЕО) - Cursorinfo",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Cursorinfo.",
+      "emoji": "🐾",
+      "sourceName": "Cursorinfo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRnlOci1CMWxNR21yMkhWcUJBZkhBVEpnczRCX3FMMEFyTTVjdTEzWkp3Q3ZEb1FUSHJzQVlTQXdtcTRxQWtQeUhfMVVQcFRuM3dJSnI3RXlBekN1V19VTkFzY3hlX0oxdXBxS1VnYnlsVGp0SlRjaFRkb2VSYVhJVzVwUFVpMktsODY1TzlNa1ZEWlVqdXhBMkdOYmJaWjc4OGVqY1ZiUGU2TFHSAasBQVVfeXFMTUZ5TnItQjFsTUdtcjJIVnFCQWZIQVRKZ3M0Ql9xTDBBck01Y3UxM1pKd0N2RG9RVEhyc0FZU0F3bXE0cUFrUHlIXzFVUHBUbjN3SUpyN0V5QXpDdVdfVU5Bc2N4ZV9KMXVwcUtVZ2J5bFRqdEpUY2hUZG9lUmFYSVc1cFBVaTJLbDg2NU85TWtWRFpVanV4QTJHTmJiWlo3ODhlamNWYlBlNkxR?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T15:11:56Z",
+      "likes": 45
+    },
+    {
+      "id": "p_animals_news_3980218668",
+      "title": "«Наоми очень боялась людей»: как работа с кинологом помогает животному из приюта найти семью - Т—Ж",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Т—Ж.",
+      "emoji": "🐾",
+      "sourceName": "Т—Ж",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wTk5LX2ItNE13amlNR3c3ZEt1UzhVdnVNNnB1VWxlU3lQWUpWMDhtbzJac3FiV2gzcm0tc0JnVHM4RUFEYXc3WklTTGpZdW1RQXBR?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T15:08:44Z",
+      "likes": 81
     },
     {
       "id": "p_animals_news_2018185001",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-11T13:00:00Z",
       "likes": 37
-    },
-    {
-      "id": "p_animals_news_3537829900",
-      "title": "В Хюэ с помощью фотоловушек было обнаружено множество редких видов животных. - Vietnam.vn",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Vietnam.vn.",
-      "emoji": "🐾",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOazltaG9uNnNDUE1SenF0WU1ZR1JhRE54a0lUcHR5TkdMeHpWNFVDZUhsUHdxdnhaRG1YTVZZNk9uUWxJNlhCbkNUN2ttczlXbHVnX3dENFlSd2hvQ1R3YVR3bTdLTmlJbnRBQ2NaZ0E1MGR4OFB4eUtiR2FEeXROZmFDeWJGQWRZU2c?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T10:54:58Z",
-      "likes": 37
-    },
-    {
-      "id": "p_animals_news_3732068558",
-      "title": "В Беларуси запустили сервис помощи животным из приютов. Можно купить конкретные вещи или стать «Тай…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: CityDog.io.",
-      "emoji": "🐾",
-      "sourceName": "CityDog.io",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83MjNaMXJmNFBkSkRuWk0tdnhnUmFUaFBkS2ozNUZVSHZTQjRKeUM5MDJfZUVIaVhCbHZxMVl6MFc3ZWU2d2lVTDMyWnJ5aW4yaHZHYtIBWkFVX3lxTE1HTnVFbVV2X1V0RmZiNmJVVUpPdlNNa1p2TEd4LUtDbUhYSHA1YTQwNmxoMVlMNF9XSGtwRzAtQTFrd3dMVlMxY3gydnlWWTV6WUdRMFE1ZUpiZw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T09:31:50Z",
-      "likes": 72
     }
   ]
 }

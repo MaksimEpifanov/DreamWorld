@@ -1,9 +1,31 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-11T15:02:20.409130Z",
+  "updatedAt": "2026-12-11T20:57:51.075648Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_collecting_news_3581964099",
+      "title": "В Канзасе продают коллекцию винтажного софта всего за $1000 - Wylsacom",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Wylsacom.",
+      "emoji": "🧩",
+      "sourceName": "Wylsacom",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM1JOckZicHNQUE0yRGRiQ2pPT29IMXdZTGV6TkczaWJGdDhVUy1RcHVGTjlIUlJuYU5kb0xZVHk3a3ZrWHZ2R09rb21NaW5xN1ozSnh5SWQ5TXdBX0s2ODZrRHIxbnVSM21BaDhtTDNKTXl1RGJZUzR1ajJ3cnRJNnBtUURha3ZQ?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-11T15:46:49Z",
+      "likes": 39
+    },
+    {
+      "id": "p_collecting_news_507198155",
+      "title": "Марк Цукерберг стал отцом в четвертый раз. - L'Unione Sarda",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: L'Unione Sarda.",
+      "emoji": "🧩",
+      "sourceName": "L'Unione Sarda",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPQ2llM09UaUlDOTZTVXJGTWVQbmhxaDltWHVwMy1jeWxlamowY0tJVXNJdmNzMFhDcGZ4NWVCeU9qWmEzdGp3MmF0dUFydDBvbVpJU09DYng1eHpwVHF1cGI1bEJGLVZoUjdiaWh0V2tWQlVnSzhGdmh2a0Q0aktCVjJhQ0xfLTMyVDIzbWVXTHNlWExBUVUxbEU1REZuaHpkNy1FRWlDNE1tRHlBRXJZNEltb0VudGZidy1PQk4zTFF5Z3dQdEI2VFRNT0R0Q1VNTGxhY2VSNjFFQ19iUzl6R2JjTHh3S0FTMHVYMmdRNVZBUHNZNFZHOVAtTklRTE1pNHp0YnNTU2Z1Y05aZGdOb084MDhIVmpmdWxnWDdUVWMxOGZNdlhXQ195b2lxTklvLWpULVhWN3dzRXZ4WVpSOVBHeFRiNXpDWXg1bEkxVko3aGhxdFNVVXRjM0JNUzBfVEM2azJUOUR5OHZTbHZ5MdIB-AJBVV95cUxQQ2NabTFXS3VyOWVwRWRhS3FXQzk0S0haNjZYbm1MLVlDM2lLRGtMa2RnamljYm91MHE5b1NSakFtcllzNnBYc0RZcC1oUld2VlZZYlFCdGR5eDRZOEdPSmp5dmw3U2NFaE5SU0FjZnBSWk9saG1VbFhRdE1ZSVVNVE1MSFp3MENnZkszZTRhYVp6RDJVX2Y2cnMwOVlqSmNxSEpuSkgxdU4tcW80QmJzQWxENXZMS2pUNzJaVk5aUktaQkswNUtiR3JxdFVwUWJHajcxTEpLLVg4RnJrbDItcHB6dHM3emhDRzBSam5WaVh5Sl9HdGM4bFVBd0p4UTRzQTNSZWFIUUQyMjBOREFBcmFhQ2VzNkFwZFZTdm5MbGFmX1R4TmNhZ1VrLWtyOEc3Yl9QY2dlVjJaZG9UZDF4VmF5My1XS3RGRlRwaFQ5TXBVb0tXSEE0cEdFZmYwN0FLZlVSQWlkSThuel9xNmZhVEpVSUdNOWxQ?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-11T13:39:37Z",
+      "likes": 90
+    },
     {
       "id": "p_collecting_news_2413262561",
       "title": "«Art-Labyrinth» организует Благотворительный культурный гала-вечер и аукцион искусства для открытия…",
@@ -27,37 +49,15 @@
       "likes": 16
     },
     {
-      "id": "p_collecting_news_801774944",
+      "id": "p_collecting_news_2846725120",
       "title": "Метшин почти сделал Казань известной с помощью потерянной «скрипки Страдивари» - evening-kazan",
       "summary": "Редкости, обмен и полки сокровищ. Источник: evening-kazan.",
       "emoji": "🧩",
       "sourceName": "evening-kazan",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcVVNbWxnWE5URUlrUjBwX2dETktWeUFVMXhSd3ZwTkx6cjZmTU1JemNEaFg3NVc0RGo5MlJJd0xxLTlHbzV6aUctWThJR0dxRlRoSU9OcFBjUEFvVDZPRWI0VzFmVnRUc3dsN1NVeVFVREo4UXVjTHBONGNVUjdwVjJRdlhyQ1RfSlZJa1hHbU1QRW5sWEFxYllpUk42NllXUkRCZ2w2XzZNLXZEX0FRUDFKTy02QzYtU0kwaGF5azI1RTJSYVpDSHRn0gHKAUFVX3lxTE1xVU1tbGdYTlRFSWtSMHBfZ0ROS1Z5QVUxeFJ3dnBOTHpyNmZNTUl6Y0RoWDc1VzREajkyUkl3THEtOUdvNXppRy1ZOElHR3FGVGhJT05wUGNQQW9UNk9FYjRXMWZWdFRzd2w3U1V5UVVESjhRdWNMcE40Y1VSN3BWMlF2WHJDVF9KVklrWEdtTVBFbmxYQXFiWWlSTjY2WVdSREJnbDZfNk0tdkRfQVFQMUpPLTZDNi1TSTBoYXlrMjVFMlJhWkNIdGc?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMHFuQ1pkak45YVRuMTZnSTlZbTdNOVBzaWY1SkFNZEFXb3Rqa0RDYXF4S3ZsRGU5R1BhOGpmSnJnVDFuTldUTzdOOVJHOVZ6MFRCQ1ozRmtVS204dWk3WE9Zb193OGtPVnJ3VlZjMmNybmQyUjdBLWx1V0dNaEp6TlR1a3FCX3lOcWwybml0dlhsNENNVHRWQmtuWXZLSzF0OXZKMjlNbjlxOWlvSXNXOFd0WWNsWU9oTGhDblFuWFRtVjFG0gHKAUFVX3lxTE1xVU1tbGdYTlRFSWtSMHBfZ0ROS1Z5QVUxeFJ3dnBOTHpyNmZNTUl6Y0RoWDc1VzREajkyUkl3THEtOUdvNXppRy1ZOElHR3FGVGhJT05wUGNQQW9UNk9FYjRXMWZWdFRzd2w3U1V5UVVESjhRdWNMcE40Y1VSN3BWMlF2WHJDVF9KVklrWEdtTVBFbmxYQXFiWWlSTjY2WVdSREJnbDZfNk0tdkRfQVFQMUpPLTZDNi1TSTBoYXlrMjVFMlJhWkNIdGc?oc=5",
       "tag": "Искусство",
       "publishedAt": "2026-12-11T12:08:00Z",
-      "likes": 49
-    },
-    {
-      "id": "p_collecting_news_3908939843",
-      "title": "Ильсур Метшин пригласил ярмарку современного искусства Cosmoscow в Казань - Enter",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Enter.",
-      "emoji": "🧩",
-      "sourceName": "Enter",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV3VPQmtyRVd4TDQxbkVDVmFEOTRESjBXNzVzcER2dGNrVjJnVlhod0hRR3g3TDMwY3c2TEdibEo2dXZJSE9HNld4Ukd3azc4RmE1OUFWYkVVUzlzU1JNa0VscWxwOFoxV2IwU2pCWWFnUk9UV3NDc0JFQm5ISFBRNllUV2doeW9Zc0JWcDVJNDVQUmE4RDZ0TFdEQnFpQi1XN2hV0gGrAUFVX3lxTE45Mi1YOTU1Y0prOVVmVUNaTHQwWkRaX1ZMSzM4cWUyUk5VVjZ0OEd6RHVXOXR1QWlWenZ1aUtqZzNCcG8tZEl3T2xHX3hMaXprb3pleFdycDUtR3JzYzVwVGFqQ0RhTFVNSnZjNWFFRWRsOUE2Z3FtZ3ZnOVVOdUVuMjlDbjBkZTdWakJVUkFyczhBR2ZFR09tMlNDNjYxMUszT3ZtMVRiWDQ5Zw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-11T11:00:32Z",
-      "likes": 88
-    },
-    {
-      "id": "p_collecting_news_228368998",
-      "title": "Метшин рассказал, как Казань чуть не получила скрипку Страдивари: «Вот так во мне и умер коллекцион…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: БИЗНЕС Online — Новости Казани.",
-      "emoji": "🧩",
-      "sourceName": "БИЗНЕС Online — Новости Казани",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83ME9iVGoxblVoSHFWTVM1Slo0ekM5V1V2TVN4Q3E2RGMtRVZoRWNYV2Y4SUM0bk9wY0J6anlLUWlJVGp1OUFfNXMzTldFNGcybGkzetIBU0FVX3lxTFBjSDVkNG50WV9OT3JMRU9UMGN0aFl0UHUwWHo2aFp0Tmd2LXRUbHF2TkJtRGcwTEVyUVJDVXFudTdVZWthVlVEY0l5dVFvdWlIUnMw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-11T10:51:00Z",
-      "likes": 91
+      "likes": 65
     }
   ]
 }

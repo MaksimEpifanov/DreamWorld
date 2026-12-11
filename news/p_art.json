@@ -1,41 +1,19 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-11T15:02:20.409130Z",
+  "updatedAt": "2026-12-11T20:57:51.075648Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_art_news_527885440",
-      "title": "Новгородская афиша: время чудес, целители в искусстве и зимней сказки торжество - Газета «Новгород",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Газета «Новгород.",
+      "id": "p_art_news_2557907561",
+      "title": "ГУГГЕНХАЙМ АБУ-ДАБИ ОТКРЫВАЕТСЯ СЕГОДНЯ ЗАКАЗАМИ ХУДОЖНИКОВ, ВЫСТАВКАМИ И ОБЩЕСТВЕННЫМИ ПРОГРАММАМИ…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: PR Newswire.",
       "emoji": "🎨",
-      "sourceName": "Газета «Новгород",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSmc3cWZCUmdCN2F6ajFKNDVRTXFnZVBra1JqY3ZLOWI1U1hiWW5DTk9Mc2pXU2txaTJzLTVIbWEydnhtUEFWbzZGRGNBRU5MdTRvQ2tCRjRKZDROVmo1aThHa19LdXYtM0tuMzlnN2s5eDhVUEhEQTB1cDZxcU0wd1J2UTVWNmc2dlFDdU5DSGFqQWFiSEYwSVdMWHNOQXlZRmJVYnhNemRYb216UllBZ3pQLU4zNkFpTTRwY2hYNA?oc=5",
+      "sourceName": "PR Newswire",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oam1pSlFUUXlrWmZLeC1oMjBvcnF0bUtuRGFELXVaS1NpbkRFVmdlb2Ntb3JHUVprdnBqcHdzVkVRV1AyX0ZwUzBsT3dyenJ4UW02YW9JcVBmTDhSejNOLURtNFh0dkoxV3FiOVBYWUdob3gzM1RhSklB?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-11T15:00:00Z",
-      "likes": 69
-    },
-    {
-      "id": "p_art_news_4185439719",
-      "title": "Новости - В Абу-Даби открылся крупнейший в мире музей Гуггенхайма - РЕВИЗОР.РУ",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: РЕВИЗОР.РУ.",
-      "emoji": "🎨",
-      "sourceName": "РЕВИЗОР.РУ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUFdBbjZlUk44UnhRMXFDOVc5SndrLWxVTGplVEFYR2YtY28tdTZkYU9RYllKNzI1cHUtcDNsdG1UU3RURW1jTUdKcU8yYW9xM3JKZ2k2Tk5KWTdEY0lxaHFic2R0TVdJSzRONGw4ZElvV0xPU0JkTUVFNEliS0ZtU0hneGs4S1NLRWpV?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-11T13:30:00Z",
-      "likes": 48
-    },
-    {
-      "id": "p_art_news_3908000168",
-      "title": "Выставки Москвы на новогодние каникулы 2027 года: что посмотреть в январе - RUSSPASS Журнал",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: RUSSPASS Журнал.",
-      "emoji": "🎨",
-      "sourceName": "RUSSPASS Журнал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaVBvdnppaDdRRTBuemNsbkgxV1VHbzJhY3BzWk4tMmRMOER0WkNyX1dsallhVG5YNDlhTVZKSG5EUzhpSDlZbFNGMW1kVmpmNTQ1NWRaRVliVGo5QWY5bVc3ZWdoY2R4bUVYTXlsdEdmUC1pNGdxeV96UnRxZDFURzJPd2Y5MmYwWlNDd0VrSERKeVhsQkhqeGpPS1lxZ0U?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-11T13:20:47Z",
-      "likes": 83
+      "publishedAt": "2026-12-11T19:28:00Z",
+      "likes": 34
     },
     {
       "id": "p_art_news_969118997",
@@ -45,19 +23,41 @@
       "sourceName": "Куда сходить в Москве",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeFVLNHItVWNPSFlUOFFBTFpOdFJOS2k5V1dIQ3RBMVBBQzgyaDhJVk5nc0tWN2ZnUnVsaVRfY1NZNmV6WFVyYW9mZ0p1a2k3THdpVi1OZENMQnJ4UUdJVjBuWHBJU3RJRnJiRTVLTnhZTTNpT3g3TmUxWXQ0LS04aF9NNkdJUzAy?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-11T13:03:55Z",
+      "publishedAt": "2026-12-11T19:04:52Z",
       "likes": 36
     },
     {
-      "id": "p_art_news_3353098677",
-      "title": "Афиша Бишкека на выходные: оркестр из Вены, концерт Любови Успенской и выставки - 24.KG",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: 24.KG.",
+      "id": "p_art_news_2712577284",
+      "title": "Выставка «Зима в ажуре. Кружево, золотное шитье и современное искусство» - Куда сходить в Москве",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Куда сходить в Москве.",
       "emoji": "🎨",
-      "sourceName": "24.KG",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yby1pNC1CRm90dUZReGIySlE3RG5LNnRQS3dTSUszNGVrM0V2dVNFTHBIY1pRbEZuaDZJMmNvSWJwLU1sOFlWcGZpREl1c09ZVHdTVkNNakY3V2FjQ2VjODNScWxEenlf?oc=5",
+      "sourceName": "Куда сходить в Москве",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTl85Q0Q1Q1NLNTcwN3VtaFJlNXB4Yk9KOFVKQWxybnNhWk03bjRSMTd5NnVvMzJDbzdTdWdiSFNOZXJKNG0yNVNxaUFNWlE4N0pCdkd0ZG4yU1NqZnlrUGZRdFRlQjN1NHJxUTA1ZGVUYy1tVk5nMGNyb1pRUk9uSXBFRTNaaC1vNkExOC1aVkdkd2tBbkhtSDFjQ3RaLW1sc3c?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-11T13:00:07Z",
-      "likes": 69
+      "publishedAt": "2026-12-11T18:32:51Z",
+      "likes": 24
+    },
+    {
+      "id": "p_art_news_224616744",
+      "title": "Выставка «Сначала был город» - Куда сходить в Санкт-Петербурге",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Куда сходить в Санкт-Петербурге.",
+      "emoji": "🎨",
+      "sourceName": "Куда сходить в Санкт-Петербурге",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QZUNKaHNyb0p2al9ZcC1nTW1TeFk5NU9sQnhZNk1xaTMzT3VwbUdRZFg5dmtGNWZFajd0Wm1KM0Iyc29jUVBsSlRlend6QmNRdDJwd3NGU3JiYkFIaDJOVWZ5YzQ?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-11T18:08:47Z",
+      "likes": 43
+    },
+    {
+      "id": "p_art_news_920384530",
+      "title": "В Музее декоративного искусства открылась выставка «Платье как событие» - Газета «Культура",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Газета «Культура.",
+      "emoji": "🎨",
+      "sourceName": "Газета «Культура",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMXl0X25oVVgxNzlIWHVoRWRmMGp4bmh6dFU3dDRwUWc3VDV6Vzh0NkFRMEozdG5sTEU3MDJ1eTUxSUgtc2s3bmxKN0N2LTZ2Y04xSEZzSnJ4TGt4Nmo5TXcwYmhHZGd5TVp4VVFITU5acm12dDJwOGd5LU8wTFVXSHp3X3M1Z1N3cnU2WVZYbktZNzBwV3UxbWktNl85N08xMTMzMUN6ckRBS0ctWjlmY2EzSUhoQQ?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-11T17:49:01Z",
+      "likes": 85
     }
   ]
 }

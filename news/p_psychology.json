@@ -1,9 +1,20 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-11T15:02:20.409130Z",
+  "updatedAt": "2026-12-11T20:57:51.075648Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_psychology_news_226576760",
+      "title": "Психологи назвали фразу, выдающую высокий эмоциональный интеллект - Cursorinfo",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Cursorinfo.",
+      "emoji": "🧠",
+      "sourceName": "Cursorinfo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdWpEeC1mTnhnNWExbWxxRFFxRTdfZmptR05Jd1JlcWlqNEYyeUNoZFRmVENLQlJCMUkzbWg5ZXdNS0NWb0VFRjhpdGlRcTJHRmtiYXNpazF1ZFI2Y1lMN0pzSzdfQ0Y5cjkzT0NObXNwdURFcjBjQ0VjbTI2NjZ3eFp4bVRGMGo3UmpVOEJrbGVLdEFHSE55WTFsYkd1Ni1aTnRDRU5BbEQxZDTSAasBQVVfeXFMUHVqRHgtZk54ZzVhMW1scURRcUU3X2ZqbUdOSXdSZXFpajRGMnlDaGRUZlRDS0JSQjFJM21oOWV3TUtDVm9FRUY4aXRpUXEyR0ZrYmFzaWsxdWRSNmNZTDdKc0s3X0NGOXI5M09DTm1zcHVERXIwY0NFY20yNjY2d3haeG1URjBqN1JqVThCa2xlS3RBR0hOeVkxbGJHdTYtWk50Q0VOQWxEMWQ0?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-11T18:18:44Z",
+      "likes": 19
+    },
     {
       "id": "p_psychology_news_1170890537",
       "title": "Почему мы вечно ищем в партнере собственное отражение: 5 способов не потерять себя в таких отношени…",
@@ -16,15 +27,15 @@
       "likes": 45
     },
     {
-      "id": "p_psychology_news_1055604337",
+      "id": "p_psychology_news_1796412923",
       "title": "Январь декабря мудренее: Психолог объяснила, как пережить «день массовых расставаний» 11.12.26 - Зд…",
       "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Здоровье Mail.",
       "emoji": "🧠",
       "sourceName": "Здоровье Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOTZGY3lTX2huRFljYm9TWDdBRjIwWW9aSmlqSkJBSGc3UkJyRXF0MVpWTVNpamU4WG1Ld05xS2JMbHBWb3VLb0F6R3R5RUZKNkxzRERMd01JbjRSOEdYbDA4RzdWVzkxTXRmeHBlYVpvb3lOYXBXMVlidDZOQ0F1MXM1dXhLNUp4ektjaDFhZnM3VklrODVTT01BMllDb29COHhKSmJOQjlVd20yZWxtT1Z5blJZUEZKdW1qYldmbGtkMmFBZktvSjJUYTVTeDVvcHRRdFJhN0c5WjQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcEthbnJJajg1QmsyTW9HTHQwaFJXelp0UGF2M2piU3R5VUEtMHluNktIeEJLd0x5TkFUdnp0b1F6OGk4a19oYUEzZjNCdk40TDlOVHRNU3FlOUd6c2V6al92eVEzUjlMVUVFNmZ5V2dOeUFNRnFCZFVHVk9oYnNPZ2Rxa0dQWm5kQ2FJQTNpMXBEVEtIc1FNTDRHWEcxYjEyZlBCTWRHNHYtZE1ydE1UNllyLW9CRE9Ed1I1RlBkQzlieGhC?oc=5",
       "tag": "Книги",
       "publishedAt": "2026-12-11T13:28:31Z",
-      "likes": 63
+      "likes": 34
     },
     {
       "id": "p_psychology_news_1625559714",
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-11T09:53:00Z",
       "likes": 75
-    },
-    {
-      "id": "p_psychology_news_3276301492",
-      "title": "Почему \"игнор\" разрушает отношения и как положить конец этой игре в молчанку - ТСН",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: ТСН.",
-      "emoji": "🧠",
-      "sourceName": "ТСН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeVlVdTNfSlF6RUpqcUdHeW1GUGNObzQ2VUc4T1pmcExhQzlxemhCVE5uQ1hmVDNSanIyaVEzaW1GZUFOMHAxVGhmVXhSUHFxOTFGZFVyTjYyb1VlU1hxZmJJYmhObXhCdlN4eURTRTU0aXlXaG1GNEs4N3dVOEhTYVJsWVBPdllRNUJBUl9JQ1A1TGVCOW01NHM1M3R0YzNCTmRNMFZWOUpFOWFqeWNQVFZtQzU4dW5XNzUwcjVZdXVLZ2d0Z1RNNWRBMU01R2txNkpCMzd3Z9IB3AFBVV95cUxNS0hiMHlRM2F0TllrUllHU2tvNWc0UXZ3UmlJbTJiSjFwNGpJNnl3RUEwOHdPemgxSFJCZlZxT2UzOEtCZVBuMThSZXZRYTFsSzFSd3d1elkta2gwY2dZU0oyMFlxZGFaN1paS3pXWjJNZ3VYSnR1bFZKSGktemJZN0s0U2RRV3R1WjNieVlJcXB2N2d5LTFoX01CMjRwZ3hVVDlLeXpFcDlGd1hsN1l5R1RyUFRoTTlTODRhVldxMkZZQkFyUEVlN1NJQ3ZtVHNfUFVPZVFzTEZ0OXRH?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-11T09:34:11Z",
-      "likes": 50
     }
   ]
 }

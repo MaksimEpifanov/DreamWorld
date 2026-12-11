@@ -1,9 +1,31 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-11T15:02:20.409130Z",
+  "updatedAt": "2026-12-11T20:57:51.075648Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_2484934332",
+      "title": "Год Огненной Козы-2027: салат с красной рыбой и гранатом, который, по поверьям, «притягивает» деньг…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Tourprom.",
+      "emoji": "🍜",
+      "sourceName": "Tourprom",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9RcHg5V3BGTVNfNVhGY1M1TkZVQjBxS3VvS0Z2ZmpZLWhyWTQwdDFoV1RsckdvMTV6TXpqQzlTczRMQW0yQmhiOGhlSQ?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-11T20:00:07Z",
+      "likes": 27
+    },
+    {
+      "id": "p_food_news_2136337280",
+      "title": "Что подать на праздничный стол, чтобы удивить гостей: 6 рецептов, ставшие фаворитами 2026 года - ТСН",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: ТСН.",
+      "emoji": "🍜",
+      "sourceName": "ТСН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVlpHV2k0ZG1sN3VXdENnOXpQMVVWanU5dTBieDBHdjlpOW1ZclE1aWlzcXV1dDZvT3lfWGV4OG1vZEI0Skg1U2J0RTYxVHBWVE1ILVBjVnBta2xMLXh2NUg5cU1ZMmpyN09vRFdjeWZqbDh0c25qVmtNUlQxdGpRTEQ2RU1sT2Z2Wm5QbGlyVl90NVNGcnFnX2ZYbHphdHJBRlJkX3JmTWktZWw1dk1HS0dkQ192c1cwWnU1NjlWREctZmhGeWlZU3N6RVpycGx1M3VqUE5GUTNTVGNVbDRn0gHkAUFVX3lxTFBEUnoxOENxMG0xaVBwWjNnYXc5SUdNLXpGQWtHbm5jRXZpempVVlg4SnJGN0R4U1VkeW1ZYkNFQjBUd2U2M29Xb1BrcWsyXzZEVVRNdVVrcTlwOFNmcGFBcEtTUHBjalZ6R0QxazVtSDA2WHctWGNnczN2RThOaUdYajU2MHR6VTNPUnA2dFREU3FIRDhDQzl4ZTJENDlVYTB6dm5VNnptR1ZYZ2U5dlA2WVVoWWVoSjFQdnA4Vm5hWDctTTlfOWgtRUxhTlZMTXdLRjI4SFlUcWVGMTdKU2ZHcDZFYQ?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-11T17:39:16Z",
+      "likes": 9
+    },
     {
       "id": "p_food_news_2916756444",
       "title": "«Каждый день — что-то новое». Как известный шеф-повар служит в 3-м армейском корпусе, воплощает сво…",
@@ -36,28 +58,6 @@
       "tag": "Кулинария",
       "publishedAt": "2026-12-11T12:49:26Z",
       "likes": 20
-    },
-    {
-      "id": "p_food_news_895419712",
-      "title": "В России появился ГОСТ на оливье: как теперь правильно готовить салат - Hi-News.ru",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Hi-News.ru.",
-      "emoji": "🍜",
-      "sourceName": "Hi-News.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTVBUN2JaaDk0Q2dfMU55c1NUMHFqRXdCT0tSb0VkSEVSaVlsd2o1S1ZZcTFaWkZZVGZUNlQ5Z082M09rZWJjVjd4Vy1xZHBHVlpxamU5emNhRk5rbWR5aW4xZTkydlVKUUtWVkhVZTdneEZ3Zng2U2pRdnZZR0VTQWtBLVA5Y1BDRzF1NklQaHFRMHQtSzZaQ1VzWHBYRHlPYU8zSEpZVQ?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-11T12:00:03Z",
-      "likes": 79
-    },
-    {
-      "id": "p_food_news_609347126",
-      "title": "Женщины чаще мужчин ищут рестораны с татарской кухней в Казани - 11 декабря 2026 | 116.ру - 116.ru",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: 116.ru.",
-      "emoji": "🍜",
-      "sourceName": "116.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5EMUVGR1V3M2kxY1FsUWY1My1EOTk0U1hldjFWdndCbWJJYVBPd2l1dENmWVlxR2t0cnd1dXZsU0J5cS1rRDMtVW9ZazE2QmxWT0tnYTctV283am9C?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-11T11:56:34Z",
-      "likes": 47
     }
   ]
 }

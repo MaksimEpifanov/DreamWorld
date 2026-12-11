@@ -1,9 +1,20 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-11T15:02:20.409130Z",
+  "updatedAt": "2026-12-11T20:57:51.075648Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_3042866766",
+      "title": "Самолеты, вертолеты и железные дороги: Румыния перетряхнула бюджет ради европейских миллиардов - Пр…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Правда.Ру.",
+      "emoji": "💰",
+      "sourceName": "Правда.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVnd4QmxSVGtQdUNyaFZaMGlPb0hiMU9IdXZDVkV2LVo0V0JnWDlJMUJmNWo5bzV4V29HY2s0VUVHcFYyZktmb01vYklJOGxUZ2hBVVFlM0hvbjhUMFVSbl93UGlhSk9DaTdzQWZYOHBBejRIU2ljUlVzOWs5N19tM3NNWW1TZGs4XzBhM3FzX0k4RHJMQWtYTw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-11T17:40:00Z",
+      "likes": 34
+    },
     {
       "id": "p_finance_news_514748042",
       "title": "Финансовый чек-лист перед Новым годом: 10 важных проверок личных финансов - Финансы Mail",
@@ -14,17 +25,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-11T13:30:00Z",
       "likes": 77
-    },
-    {
-      "id": "p_finance_news_3203849230",
-      "title": "Минфин снизил оценку структурного дефицита бюджета в ноябре - Frank Media",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Frank Media.",
-      "emoji": "💰",
-      "sourceName": "Frank Media",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5KMVA0RzR5V2hyZXdYbk5RNHVxYTFXdHpPdGFwVTc5YldZeGRzR1JFMWIyZExlNEtmQ2NCa3ZqcWRKdw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-11T11:58:00Z",
-      "likes": 72
     },
     {
       "id": "p_finance_news_1016899329",

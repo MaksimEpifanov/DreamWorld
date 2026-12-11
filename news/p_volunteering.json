@@ -1,15 +1,15 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-11T15:02:20.409130Z",
+  "updatedAt": "2026-12-11T20:57:51.075648Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
       "id": "p_volunteering_news_1998162291",
-      "title": "От добрых идей – к реальным делам - rydnyimedia.kz",
-      "summary": "Помощь людям, приютам и природе. Источник: rydnyimedia.kz.",
+      "title": "От добрых идей – к реальным делам - Главные новости Рудного",
+      "summary": "Помощь людям, приютам и природе. Источник: Главные новости Рудного.",
       "emoji": "🤝",
-      "sourceName": "rydnyimedia.kz",
+      "sourceName": "Главные новости Рудного",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LVjVoSm1vNjk0SkRtVnhTZklMZ1dHSld0bXY2YlROTGpmTWQxUzRkcjB2S19JeXFuY19BQWVnNXFlS0xHaXgtMGxValExYnFnX3hXemVOUlFET3dnVFNPMHFKSEc?oc=5",
       "tag": "Природа",
       "publishedAt": "2026-12-11T09:09:59Z",

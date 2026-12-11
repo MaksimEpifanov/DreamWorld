@@ -1,9 +1,31 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-11T15:02:20.409130Z",
+  "updatedAt": "2026-12-11T20:57:51.075648Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_travel_news_1042374757",
+      "title": "Калининград за 3–5 дней: что посмотреть, куда поехать и как спланировать отдых - ОмскПресс",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: ОмскПресс.",
+      "emoji": "✈️",
+      "sourceName": "ОмскПресс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNzQtQko3QzlEUTVFcFlOSjQxZHE2UFpCTFNfTnRUR2lKQnVURk1kdl9mNG1JeWlCTnlyQmNrOFZpd0FKb0E4N2FIVktCNFNxQ3VZb2JndjFINnMyeE5NSC1NZlFXenRpWnBhOUtnTWdnZTBRY0d6MVIxMkxONVJqUlQ0NjRFNDZhWERKcHl1XzIycDJxS2NNeEhzdExXSmNhOWpTd2lNV3hILW01?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-11T15:20:35Z",
+      "likes": 45
+    },
+    {
+      "id": "p_travel_news_197581193",
+      "title": "Туристический маршрут 2027 года: 11 уникальных мест Франции, включая знаменитую Дорогу Наполеона -…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Inkorr.",
+      "emoji": "✈️",
+      "sourceName": "Inkorr",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOazNYNXUyYmRZY0VrNFVOZVBWRmZEV1BOYTVneVNZQUo2ajNTZ08yUHhLUDd2LWFDRHNFZnpoRGhiSVg2MmVBRlN2VUlNS25nb1A2Rmh4S3RMcGl6cm5jem84M1Vxa21DdFE0b3oyTGlFT3dwMXhJTFAxNkhDZU5kMkcwYTlKbUg4WGxJVWNpX1ZIdEtYa1NqSDgtclhLZWFPSWxaUkRSVm12VTRmdURkWEtydUw1QmxIRkV4aTctbnk4R1JFeXfSAcsBQVVfeXFMUE55ZlB6cEt3eXBNMU9kcEsyQ1l4OFc3U0w5WHA2YTJKaDRtbkl3cUdjMVpHZTBvcThxc0RaNTQ2V3hva213VFFlTEZ4dkRvZENTa0x0MjlneVJVRWpzazhRWDlhZUNKVkdfTVN2Wnlsc2I4NHN5VHo3VFQtc2E0blR1bWRzRmJmNzJWR3FCOXVwaHNoNkVONl9qOUlPSlBPVlhBYTFrMjVPUWhIeUd5U0ZXNUFvWTFZU1VrOEZ0MHlxOFc5VDVVb3NZSXM?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-11T14:36:49Z",
+      "likes": 17
+    },
     {
       "id": "p_travel_news_3844837437",
       "title": "\"Маршрут Наполеона\" признали лучшим направлением Франции для путешествия в 2027 году - УНИАН",
@@ -16,48 +38,26 @@
       "likes": 40
     },
     {
-      "id": "p_travel_news_2000173443",
-      "title": "На Харьковщине планируют обустроить новый туристический маршрут - Харків Тудей",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Харків Тудей.",
+      "id": "p_travel_news_3898408750",
+      "title": "Макао для туристов: как добраться, что посмотреть и с чем совместить поездку - Полис 812",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Полис 812.",
       "emoji": "✈️",
-      "sourceName": "Харків Тудей",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUW5hOFJqNG5mZHZ0TmRMS3QxZml1dTBKUURYRDl6ejNzN0NrMS1iRXV6VC00TjFZckZONVhqRHdpWXBZRlNIbVBfSG83MHZ2bEpXVGxSbXRaYzJUd2RGanpSWUhDQkFqOHF5SmFKTjJfQ0QxdjNlckxwSm9xQkVaNDRjRWJqQTZ5WG45R1pJYmc4S01QUUtINXJiaWlmd9IBqAFBVV95cUxNSnlRQmU2b3ZmOEdVMUR0R3ZTaTducDlPcEc3THJSUXR0bklhWktVdm9vbVVLTElZZTNTQmF6bXh6dml3Ykk2RjNNa0dEOGRMRTB3OUJuQ1ZDYXlaMG5SX3RNcEt5MVR0aWxWUWJPQmRta21vQ3RUQW5Sc05YU0tvYWxzWEJSQzRvanZZZnViZmlYVjUtTllqQV9rb19YOHhJN2NpSUtyb0g?oc=5",
+      "sourceName": "Полис 812",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWXhLV1NKN2U2X2NoNnlrWmY4aGdFd0NZdFMzd2ZBRjFNUy1aSWFxeTdPcWo0WENnRm1UVGhjUXN2RE1QeWxTMWJNRzJ0Q1FpdHZuSVBHUHdPeWVVMXZqUFJPME9odTRqbTJHOVVNT3ZOa1VmT0UxWkh3LUlFb0lLTTJ2WVBGX3RiSGVqNkJnZHhuWjJkeUJ0MmVBN0l4UzVsWjE0?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-11T12:13:52Z",
-      "likes": 90
+      "publishedAt": "2026-12-11T13:27:50Z",
+      "likes": 88
     },
     {
-      "id": "p_travel_news_740781006",
-      "title": "В гости к Деду Морозу и Снегурочке: 50 юных активистов Тульской области отправились в сказочное путешествие - городской…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: городской сайт Новомосковска.",
+      "id": "p_travel_news_2824702482",
+      "title": "Горнолыжный отдых на Камчатке: курорты, фрирайд, хели-ски и цены 2026/2027 - Полис 812",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Полис 812.",
       "emoji": "✈️",
-      "sourceName": "городской сайт Новомосковска",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQkZNUjNYZVRQSWVZbGpXdVdKaHNnT0poaEtJcHZjaGdiTzZnc0lYYUxKakpfMlBGbV9aZmdZRV9QODNZeXVmbEJlTzJUSTJTdUdYTmVlcmp2UHJrLXdOM0tSLUZULUJCUFlKQ0RMdUtzR2FQTHcxREs1VUhhb090Y2ZrRlJNWFF5VVFOaFRsOWV6dHgyQl92a1Y0X2ZZalhLeGd2YUNDVE54eXh3RGM1c0w2WG5tLTY3NkxwSjREdkg5Z2JuOU1MdlBR?oc=5",
+      "sourceName": "Полис 812",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQklLdXZZa3ZadkJrVjNFLWtlSmQyMm5tbEJtOWdIME1aLWtBQjA5alFqQ0dDMFBYVWlraEJzVmRzMmY5QmwyWS1VZVI3YzAxb2NvQ2pWSl9XVnBqSVJTcmNSeThYSFljZzI5eFlGTkFpdVczSFhPRzJyTVFnVnFWR1pEaFBTczNCSWxhQnZwRVdKbDFNRjA2Y0NiOGJ1dVRvMkE?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-11T09:33:50Z",
-      "likes": 62
-    },
-    {
-      "id": "p_travel_news_1428773411",
-      "title": "Молодежи в России предложили оплатить поездки на Крайний Север по аналогу Пушкинской карты - Newslab",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Newslab.",
-      "emoji": "✈️",
-      "sourceName": "Newslab",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1OTU1YOHZ6RVIzZzlwazZjX0N3ZFJRUm5TRTdvdU96Z3dObm04dFdfc21FYzd4UUdXaG9LREhJLUs3Vm8wTUHSAVpBVV95cUxQQUNCUlFndm5kbnZqTnF6SEU1b3FTOG05NHVyWU1zZkdUWkxWa24xVWtvR2QycGRvSjRSTDdfcEdJSGRUTXlIV21rYnBLUFFJNGU4V2hfZkNaaWc?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-11T09:00:00Z",
-      "likes": 41
-    },
-    {
-      "id": "p_travel_news_760074613",
-      "title": "«Панарктик Стар» представил новые экспедиционные маршруты - Российский союз туриндустрии (РСТ)",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Российский союз туриндустрии (РСТ).",
-      "emoji": "✈️",
-      "sourceName": "Российский союз туриндустрии (РСТ)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMjkzcjZNcEpWTGptb1ZtekJ0a3REWnZWR3JRanhFZG5wX2NGUnpPMWhDU0pxVXB4RFM1OWk4TnFhb1FRY1ZxbWNPUUdJUm5WeXBiczl3Qk9YTWs0X3h2Y2w4RjAtc3lrWGY0NUlEOTlFcDk2bVNwd3o5dDVkbkNQVDRnZ1JXY3ZtZXJqdEtibFoxMENqVng4a28wUl9vZw?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-11T08:53:36Z",
-      "likes": 47
+      "publishedAt": "2026-12-11T13:27:50Z",
+      "likes": 6
     }
   ]
 }

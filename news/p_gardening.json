@@ -1,9 +1,42 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-11T15:02:20.409130Z",
+  "updatedAt": "2026-12-11T20:57:51.075648Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_712883152",
+      "title": "Важно не пропустить даты: когда сеять томаты на рассаду в 2027 для рекордного урожая – Лунный кален…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Городовой.",
+      "emoji": "🌱",
+      "sourceName": "Городовой",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORjJMRTJzUXZZR2tQNGJnTWFranNWdjQ4Mko2dzc4LWctaUwxS2FIUlh1Vzllc0thTGhnYUl1aG53N1dLcXBlUE9KVjV3U1RLMkZzTnVWTXNjRDFONTR2UEJnT2wwSHJQWjlXX09JbU5KYzh2RzRvdkNvdGJnYlFiaGk4TXp6OEs1aFQta2R2UWh3M1UwLWpJa3Q1QktaNUtrY1J1RWlRZGVJb0NiSWUwdlRZeGROZGthS2NnSDJ1NlhkZ3ZBb3VxeDlOdHJBUHNBMmZBWGJoRFI4ZUNNTzg0aXZldmw5TE94cXBr?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T17:23:00Z",
+      "likes": 82
+    },
+    {
+      "id": "p_gardening_news_2735875638",
+      "title": "Посадили у забора — получили живую изгородь и витаминный урожай: осенью ветки ломятся от красных пл…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Правда.Ру.",
+      "emoji": "🌱",
+      "sourceName": "Правда.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObU0tSVdGcG84VzNzWTF3eGIyYVZCRkJUV3NfNnJqZFNaUWltTDdLZ2VGelY1ZVFncjhILTU3bE9pYk56aFl1NWFVaWY3UVp3WjkwR0xNLWpmNkJVS0tEamVldHdsdXFiMlhGclc2M01VS19YRTZEUm1TdUlfeXkzdUdRSFFKeDA?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T16:45:00Z",
+      "likes": 38
+    },
+    {
+      "id": "p_gardening_news_3097932679",
+      "title": "Обрезка винограда зимой: садовод показал, какие почки дадут хороший урожай - Главред",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Главред.",
+      "emoji": "🌱",
+      "sourceName": "Главред",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZHUyMjZiTzBvWFcxRm8tTldnNmlqYTFHbmVQYUllSXIwVjZhS0taUWlKYjF1aFdsYzJpTVFnTnUwTHpaa2h5WEFfLTF3eWhmbFJWWHJ3aERrX0E5c3RCU1UtNG1IXzA3dzFZampyeGM3N2wwSkd3bi1TR3NsbzJ3TEVMdjVuSHBqYWxQSmVZZjFvUzRTYTBQWlMxSkpvb3J1M1ozMHFGZEtUMUpOTTZtX2xlVml4WTktMEVaNUF30gHDAUFVX3lxTE84cXpEVGNyU091dHgxSGNyRDZiUS1hUWhJMGVuZk9yNnBzSTFJOWhWbWVSaTlOZVYwcUEyT2dsR0x1Y1RfaFBWYndTcXNqbWJnbDVlOHRJU1UxMnJ5ZWhkV3N3RWRIWW1LV2RLQ1MzbW9qLUQtTjlUYVFLNV9acmhlUEhrakwzOXBnQnJRbExFMi11VHdadUlBcmlmVXBJam85SXJvMDY3QUd6OGdzZFNZbDlaeVRjR2VMSEhsSGpuYTNUbw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T16:28:00Z",
+      "likes": 39
+    },
     {
       "id": "p_gardening_news_3002515142",
       "title": "Как метеоданные помогают сохранить урожай и снизить затраты - Kursiv Media Узбекистан",
@@ -16,48 +49,15 @@
       "likes": 57
     },
     {
-      "id": "p_gardening_news_1396978562",
-      "title": "Клубника в середине ноября: как укрыть кусты и не выпреть под укрытием зимой - Белновости",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Белновости.",
+      "id": "p_gardening_news_826478028",
+      "title": "Лунный календарь садовода и огородника на 11 декабря 2026 года - Погода Mail",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Погода Mail.",
       "emoji": "🌱",
-      "sourceName": "Белновости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMndKME4wRFpkM1RxcmhQM2Z1ZHF5TGVfYjg4dktDendXeXFLLUtaNFp5eXg3cUpYdERWSUNHZ0hjbjFGUm94XzZnN3h2aUFlWVFLNnNXZUhkVXZvQ1lLWE40R3J3bERkVFF6ZThWZmMzTjdrQWw0eTdCLXB5LVBXSGE1WG5zZGtwYlBJNkV2aEhkcHJzaTdZeUpkUlNxeXVoRW1sUVZXaGFralhpd2l0dVBBRlE?oc=5",
+      "sourceName": "Погода Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XTVVBMUxvajJLakJ3UXU4TEQ2ZmM0bTRpcWVaMHEwcjNIX3RPYkFtQVo3Xy1jekp0eDUxU19lVVhxTTRwUUlBME1kZFJZZw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-11T02:50:31Z",
-      "likes": 21
-    },
-    {
-      "id": "p_gardening_news_837499857",
-      "title": "Не сорт, а настоящий томатный комбинат: вяжет плоды целыми гирляндами – сладкие, мясистые и без еди…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Vluki.ru.",
-      "emoji": "🌱",
-      "sourceName": "Vluki.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4yUWdnTEcxdHFBSjVwVzNXSXhreFU4bXdzTWV3ajhudk10NkhkZ0oxeGRqNnhpdHVrb1dPN19BN3F5UQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T01:47:45Z",
-      "likes": 36
-    },
-    {
-      "id": "p_gardening_news_1762526078",
-      "title": "Чем подкормить озимый чеснок зимой: удобрение для щедрого урожая - Ukr.net",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Ukr.net.",
-      "emoji": "🌱",
-      "sourceName": "Ukr.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvQVVIa3d3bWh1RjVaQm9QR2JKZXl1NnVSSENsb2hnSXp5OUxJQ0I4d29TVTAwcGJHUE5KN2M4NHVyanZ0bHkzVktVS3RyY3BsQVJSX2s0WUNyOFNKNlBNTDRmVHdOcE1ELXd3?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-10T22:45:58Z",
-      "likes": 61
-    },
-    {
-      "id": "p_gardening_news_1063665514",
-      "title": "В начале декабря дачники литрами скупают нашатырь в \"Светофоре\": всю зиму спят спокойно - урожай в…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Progorod33.",
-      "emoji": "🌱",
-      "sourceName": "Progorod33",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1CZkJHU0F2a3RjZDQ2OWVLYmxTVzlrSTNyd2tzMUFKLUlSUWtnQy1fOE9qYmdoV0l1VkJHS3p0bzd6MjhIOTZ3bg?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-10T19:04:00Z",
-      "likes": 60
+      "publishedAt": "2026-12-11T03:00:04Z",
+      "likes": 84
     }
   ]
 }

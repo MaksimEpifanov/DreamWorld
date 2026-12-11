@@ -1,20 +1,9 @@
 {
   "planetId": "p_other",
-  "updatedAt": "2026-12-11T15:02:20.409130Z",
-  "source": "google-rss+bing-rss",
+  "updatedAt": "2026-12-11T20:57:51.075648Z",
+  "source": "bing-rss",
   "mode": "template",
   "news": [
-    {
-      "id": "p_other_news_1736497754",
-      "title": "Житель Башкортостана Рушан Садыков собрал коллекцию из 100 игровых футбольных джерси - ГТРК «Башкор…",
-      "summary": "Необычные увлечения и темы вне списка. Источник: ГТРК «Башкортостан.",
-      "emoji": "✨",
-      "sourceName": "ГТРК «Башкортостан",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeERnQk9xWjNVckVqXzdsQ2UtRlQyUlZCTER1Vm9hSmVsSy1nYklzM1I4R2JLTzhIYnozenp1dXFRMllFNjdUdFpuRE4temVTYUZ0T3hhbkZ1RWliNTMtZHk5Q1pIdGRzTENWczk1VEpSQ3FwX0p4c1lRSlpUU3UxX19UalBweFpBVEdHRjVYanVpMkZvTHAtQk5iZHFHQ3lBd0RVNHB4Y0hQc2hWZk1FY3N4MUxoWm1S0gG-AUFVX3lxTE5vYmIyeXZub3I1U1ZmWDJhTnhyU1d3a0hCVy1iS0hmbUR1RkhQZTVpWWd2Y3lDckR5aGNLeWhPVm1CaXc2RnFEY002NHhQZlVBOVNVQ3k1WHlaZm4xTUd4cFZ0RGpkMERhaU55WW1wMWtaZmE2Zjl6WmZsSF9ZLXdXTTRueklZVnFkbmlQUkFSam9BcmdRQVNiczhTNmp2SW9PQ2JiN0V0Z1A1Z1U0Smw3Q0hEdkk4ZzdKcllXYmc?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-10T16:56:33Z",
-      "likes": 69
-    },
     {
       "id": "p_other_news_533308097",
       "title": "Забота о кирпичах. Какие необычные хобби появляются у молодежи в мире",
@@ -58,6 +47,17 @@
       "tag": "Игры",
       "publishedAt": "2025-09-22T01:00:00Z",
       "likes": 17
+    },
+    {
+      "id": "p_other_news_2063185312",
+      "title": "Лера Кудрявцева показала необычное увлечение 6-летней дочери",
+      "summary": "Необычные увлечения и темы вне списка. Источник: muz-tv.",
+      "emoji": "✨",
+      "sourceName": "muz-tv",
+      "sourceUrl": "https://muz-tv.ru/news/lera-kudryavceva-pokazala-neobychnoe-uvlechenie-6-letney-docheri/",
+      "tag": "Игры",
+      "publishedAt": "2025-07-18T23:49:00Z",
+      "likes": 11
     }
   ]
 }

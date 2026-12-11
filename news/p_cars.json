@@ -1,63 +1,63 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-11T15:02:20.409130Z",
+  "updatedAt": "2026-12-11T20:57:51.075648Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cars_news_2435753479",
-      "title": "Выгодный ремонт: В «Балтийском лизинге» раскрыли нюансы предпродажной подготовки автомобиля - Smart…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Smart-Lab.",
+      "id": "p_cars_news_2893161440",
+      "title": "Nissan начнёт производство возрождённого внедорожника Xterra летом 2029 года - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
       "emoji": "🚗",
-      "sourceName": "Smart-Lab",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1YeTVGcGlzdUxpWmJUbUxOQ1VMZTlaRTV1VWcwSEF5Nk5FdW5SWlR5TnlJTzJGRFZvWHBPMjg3THprRW5iRWtEa3VrSi1mQQ?oc=5",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM2J4cjJYcTMycmFDaUQ3TGRpYzd6NDNSbWdXckJTZEllU3RhVVpzRHFRM3pNUnVVcTl3Z29xWk1kUDR4N1YwdHZrUVFBdTM0NzBVeHhObWJzeHI1cHo1dG8yZVRvSi1Sc1ZfclhoSWZxbXFNaGNKWkY2eG1oeHFuemN1TWxSaTBBZTlTS1BjQ2V0bTAzZ3RsR1VfSUZ1R200WTNMdnRSbjJyVldLOVhsczM4a1Znd9IBugFBVV95cUxQWWhQemRidTVVa0ViOEVGbGNxQkhHRjIzSTRFOVB5Rk5tRi1nSWFhS0FkOTIxRTB1LTJnNjdDbmJVTzI5R1J3TTBTUk5LSnUybWFPX21QQjlMUHdaLW5QX1NMdTJMc2FCUEVCNmlxSzhoMkZJdkR4QUloNHpzSVFlTHhYeG9YTzV2bVg2WXVmb19ja01Dd3M2Qy1PNWRfOTRiLWc5ejJDSFMyVmtGbV9zOVVwV1VNTnZzYkE?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-11T14:02:55Z",
-      "likes": 50
+      "publishedAt": "2026-12-11T12:00:32Z",
+      "likes": 78
     },
     {
-      "id": "p_cars_news_3295630951",
-      "title": "Новую флагманскую «Ладу» переведут на «Аврору». Что ждет кроссовер «Азимут» - Автоновости дня",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
+      "id": "p_cars_news_1822071199",
+      "title": "Volkswagen будет разрабатывать собственные автомобильные чипы в Дрездене - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
       "emoji": "🚗",
-      "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LWmRpTUJQczZIbHJCV3ZiSk5pODdLT0dPWjA2TE1aZG8xcWRsaV9vTjZydmlJWERPWTJBUFBpckp3aTJ3b2xPWnhYOXJoSVNmZE1ReDY4TTNjUlUzNUZZ0gFkQVVfeXFMTXZlZ29ZN29lWThHNFgzaXIzX1l6OWpORVpIWlVoYWxyU3dNa2ZSbTBBdzBfSDFXLXNUWmQxNS04SlJrV0tDOFRwSE5yYklFUUlwZ0V4VFBrU1FUOHV6NUlSd3hEZg?oc=5",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV0UyN0Zub2VEQWhsSWlUaEZPV21sTjY5V21nQnljb1d1TW5JVW91SGJrMkRCcUswLWNYVTljZmVPQWJTd0I0QzJPWGZXVWFNc2VQODNPMjItTjdJcG1UTTZqU3pZMVFSMGhacHZxRWZ1LUlJVWlZRUlzVlFsZnROOFYwNGRnMnpnSDlnY09vb1oxTzFNeUg3dVZIQUNlMm9GZHFNUXZGQ2h3dmPSAa8BQVVfeXFMTkUwMkZwY3Z6SkVnb0dXbjc1Qi1Sc1A5d0VvWHYzTzg1dUxtTlJhYm00VXp3X09IVzN3UUppOVdxN1BOTllwbjNXeTlZdUhTYm5GTjhucmpsbkxBYnlVcnJJRUZWWExXZkRJTWsxdVRqUEZ1a1M4SlA5ZHl0anJiTEhrLTdmZzRMZTVOVGhhMjhEYXFqS0NhWjFmdUVvQ0htTWpZM05VOXlNR0sySzNmUQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-11T13:47:46Z",
-      "likes": 72
-    },
-    {
-      "id": "p_cars_news_3888863230",
-      "title": "Комфорт до слёз: Автоблогер из ФРГ убедился в мрачном будущем автопрома ЕС, сев за руль «китайца» -…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Life.ru.",
-      "emoji": "🚗",
-      "sourceName": "Life.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTTBFOU9oQm5OUjRLNFRRVThTbEJJblRhaEhaNnQwNXpXMDBZMmNINUNMQzBESndWZXhmTHFSTFphSDEtTGhlNi0zdllwWHlQNWhpYzVKYnBtWFhiWHR5OGZOT0daRXJvMXh4UGlrdTBqdjgwOVpKMkl1a0daNm1GUEcwWUIzT0dhUlVnalphS0h0eE5yMkF0NWVGenlkZw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-11T13:38:43Z",
+      "publishedAt": "2026-12-11T11:10:06Z",
       "likes": 59
     },
     {
-      "id": "p_cars_news_3592785023",
-      "title": "В Германии автоблогер снял видеообзор китайского кроссовера, который растрогал его до слез - rznonl…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: rznonline.ru.",
+      "id": "p_cars_news_4098941699",
+      "title": "Новые Mercedes-Benz GLE 300 d 2026 года предлагают в России от 12,3 млн рублей - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
       "emoji": "🚗",
-      "sourceName": "rznonline.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOGhVa2RZMW5vdlpHcUNOOXMydFBXakZqemVZZUJWOEdRN2phQ2JWQXdZUUpSWDA0Mkg2UVU5Z2tqd3dxU083UFZaQXliTmpMQWRRS3NuYXliV1dUU2VkSk0zVjRxYXF3Z1NUa09BZ1NTZFRqaFNWai1NbDZNbHFTYzd2VHVZSlZYcnFqTlp1R2VBTWRneks5NVVmYlRvUWEwel9uTEZWQkpFQkFlbkxjUVYxTFlKR1hRNFZwQzdBV09PSjRXX2dsTFp5MFY?oc=5",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMzhITGtkV2tuclhoNmhGdXI3OG9nVnBYV0EwdTNMVUJqMzZBWkRZbGw3NGNoblZWVk5xTjluMFZsWXNaMHVtMnM1YzMxallUeGZtVWdidUlBelFHVmFxcThtcnZwcy1FbG5SVm1nRG9PTGQwQ09ZdDQ2WnJpV0Z5VFdrc1RnMmhjejZlMWxMRHJrVU5xZTFTY0pXZ1BzNjBPNXRhbF9KY2pGNjZUNnFmcEhRc0ZTZ9IBugFBVV95cUxNZkN2LXFTdjBsOWtRLTQ1dmhNY0NJNWh1Qjk1b0JkSXBoYVBVa3g2enNqTmd0WHFVVlNsS0xOTmNKeEdXUVl2M25XOTJMR3lmOWtiNGtDSS0yMEJBSFNSd0U5azVVaXBkN3M2RkZ1a2xheGppNnBZdkxrTGt4N2g4VFFaaVpXazFoUmgtTVhxekM5SlRJZTVpZlhEUV90TFN2UFNHaVV5Njc2X3NBODRpMFFjMHNfWkVPVHc?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-11T13:33:27Z",
-      "likes": 43
+      "publishedAt": "2026-12-11T10:01:42Z",
+      "likes": 17
     },
     {
-      "id": "p_cars_news_2269732010",
-      "title": "Немец расплакался за рулем китайского кроссовера Li Auto L8 - Главный Региональный",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Главный Региональный.",
+      "id": "p_cars_news_4091818630",
+      "title": "«Авито Авто»: средняя цена электрокаров и гибридов с пробегом достигла 3,9 млн рублей - Тарантас Нь…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
       "emoji": "🚗",
-      "sourceName": "Главный Региональный",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTVRuV1NNMVk5V1F5QUtldWlrTzYxUHJETkQ2cndrZG4ybTduYTRYSjlvUHcyNmcwN05uTXRkeHJ4djVDM1Y3VUlPejVCTDc4OXJmZnQ3WkZrVG50bG1Oek44RjBIUEhEMVJpYjM3dTJ3MnRqM3hkRGNFYlBVNVRFNmJhOGdRN3Jrd19xV3owUDRxdzFnWTI3cEh3UHYwSlg2R2dnV09pQV9zdw?oc=5",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMkY5clVwQzZQSzJGUEZwam1EUlBZcEdseXZfeDRiRzctemE2Q1YwZzhndnlxdmQ0TWhEWTlHM3FieHRTVGtpOU5lbEdNTWF3dzI5NEFqQmVKb3R4clYzMjl2N2k1WWJMN296Vnlha0lSZXNiYWtzaVZ5Wk1CT0lLUHd2dGNBQnRJSjVkOEo5OWRMTC1lUWQtVENCeE9kV0hiUkxITXdqeTFBa0NIWnFwUExVTDhRMEJVdTFoSFJR0gHCAUFVX3lxTE56dmlhcGgwNUZTdlhVNjRyTng1TG1tM21KQVcxZEVfT3VuWVlySXlVVFgzSUFpeWxGZ3o5Z2wzZndkeTNhcEk5ejBFX2p2cXNYREdjUU9BMTlGZzRYQk52cmN2SXZhalNseVNOZ3VnejJxZU9qaXdQQ05WUmMwU1ZYakRDdHJpQWt1a2pzZG5xc3pMaU1ZOEJUS25BZ2xwLW5sNzhPZGVldXZHWlUtQWNIUlJINkZZaVdJcF96WkhrUjlB?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-11T12:55:59Z",
-      "likes": 85
+      "publishedAt": "2026-12-11T08:34:39Z",
+      "likes": 75
+    },
+    {
+      "id": "p_cars_news_182135456",
+      "title": "Корейские автомобили утратили преимущество перед европейскими по цене запчастей - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "emoji": "🚗",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaXRmUC1tUFd6SFNwcmxIS2xHemxLLU1GeUo1Um1jN0R0LThMZ1FBLWxFZE5vTXdBSFBWNy1pX0VhS3UydHIySWRhdW91WUw4YVk0ZnV2ZVdRcU1HWkZtQWt6X2tnaGFfTU1fR2xFQzdjUVpOeURtTFZjSmI4dkRFVnFFd3FKMkRZMGlleVNjUnRISkdnZmhmMFZFSnNHdWY5QVQ0REwtMkVHWUxtNi1sR1RVOVFwNmRKWDN30gG_AUFVX3lxTE5BYXUwUmZmX1lWT3E1Z0l2R0FVYjhMN2JWSGd4V0h6ZklEQzRpcTBWQmQtZkFTRExwZkdwdWZZUFV2Z3FibjFCUVU4cDRRU0ZYbHNHVzFJQllMYXRFV083M3FpSXNudlFIMUkxNnNxY1dVNFVQR3l4Szl5el9GSjZ1bmVCRk1sRFp5UFo1ZjNKTUx1LUVpMEt5VkhPcXpuZlEyTVRIVS1Qd1F3Wl83UG1VeDd2bTZlcFJOb283VHIw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-11T07:33:15Z",
+      "likes": 9
     }
   ]
 }

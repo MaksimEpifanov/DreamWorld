@@ -1,9 +1,42 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-11T15:02:20.409130Z",
+  "updatedAt": "2026-12-11T20:57:51.075648Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_reading_news_461585210",
+      "title": "YouTube запустил в США страницу с бесплатными аудиокнигами и видео о книгах - mediasat.info",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: mediasat.info.",
+      "emoji": "📖",
+      "sourceName": "mediasat.info",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS1hwUHl0T09UWTBwRk5mZjdHYXp6ZjlmTmZYajZQOHV4NVRCMGlTNExLZFRwejB3QVFDMHViVXhpNW12bndMNEZyVGNKdmFybEZPUFRFZ2oyZEoyX1Jqa3JfM21ibkdmMkZQTm1lMHlLZFo2NEdackRyQ2d5OENXM2NYMDNRLUc1RFZaZGRrZWZMcFBHaVd3QmhjaGtPcmpFR2xseC1rdFlweGpRRGRoUXhwaHk?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-11T16:47:04Z",
+      "likes": 40
+    },
+    {
+      "id": "p_reading_news_1336478095",
+      "title": "Сон фюрера кончается по-русски. О чём на самом деле скандальный роман Владимира Сорокина «Берлин, А…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: ZIMA Magazine.",
+      "emoji": "📖",
+      "sourceName": "ZIMA Magazine",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPendxSjRWWkhHelM0UnNwTUJxbHR0TE9GUzkxMEc4MDJFVlgzQU5wZVdQd0M0ZXJSdlVuemd2djNmd2pQQnp0eGFWekVrUk1zNmNkc1JObkYzQ2NpVlhROHRvaUd5eHk2eEpJazFlMF9NMlZvQzRGT3VOV2ozcVp4YzhsUFlHdTNzVkt4UkJhbFRpckdFeVpaZEhtVW4wTnZhaDk1WWVqMExldGhKeUVwOFVB?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-11T16:25:02Z",
+      "likes": 42
+    },
+    {
+      "id": "p_reading_news_3260107790",
+      "title": "В Издательском Совете прошел круглый стол «Литературные журналы в наши дни» - Официальный портал Мо…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Официальный портал Московской Патриархии.",
+      "emoji": "📖",
+      "sourceName": "Официальный портал Московской Патриархии",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NOWY3c25fMEdZU2V6WjNPdUNudGhaTVdkU3hDZkxXQm5wb3M1ZkNXaXBqX3o4UEJTUmJRM1E3dWdhWWNReTRsNHgxM2k2Zw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-11T15:54:03Z",
+      "likes": 46
+    },
     {
       "id": "p_reading_news_354075059",
       "title": "Читатель Толстов: книжные новинки недели с 7 по 13 декабря - Вся Тверь",
@@ -12,12 +45,12 @@
       "sourceName": "Вся Тверь",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUUdHQXVCVkZmbzc2VDBjUlBkR1BaZEVKb2JEYUdYWXlmVVF2QWF1RENNRUZPTDV0eFVWOFRXaGZUTzg5SHZGenJGQU9HaFluWXM4R3BzT3lsNlVzUU9KZllwTTExbl9ZbW9ubDJvZHRJTF9PRFlCcGdRdlJlZVd6Wmt3UXFfeU9PYlhVYk5lVWI4cFJWYWZ3ajctaHJqNzY1cDlEUy1XUVBJbTVLOXdCS0sweG9ySjdLY19neDhsa2pGdw?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-11T15:00:11Z",
+      "publishedAt": "2026-12-11T15:11:28Z",
       "likes": 77
     },
     {
       "id": "p_reading_news_1333381517",
-      "title": "Издательство «Бомбора» нарастила продажи на 4% на падающем книжном рынке - Реальное время",
+      "title": "Издательство «Бомбора» нарастило продажи на 4% на падающем книжном рынке - Реальное время",
       "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Реальное время.",
       "emoji": "📖",
       "sourceName": "Реальное время",
@@ -25,39 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-11T14:04:00Z",
       "likes": 50
-    },
-    {
-      "id": "p_reading_news_533503990",
-      "title": "Студенты медиашколы Report встретились с писателями и поэтами в Союзе писателей Азербайджана - Repo…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Report.az.",
-      "emoji": "📖",
-      "sourceName": "Report.az",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ2NIUDdWRFQyMEZrZUJ5VC1xLTJnTFppQXNkZmxsYWVRVDBqMmJxUEJLZ2tUbGtKUGstZ3E1ZDVESlRXTjlMNEV4UEY1WHF0N1pETkRYN3M1TWsyUkZtWHFPcFlGYUFXY0FOMU9EZ2V0VTJuREZiclpmbXl2QmRURFhJSW9HTnZaRjNhd3dHSW03Zml6ZTVUa0c2ejhHdWxZNDhMRDNScnR4TWl1R1NXMnU2YzIyUDkwOEdCaEt6YkM4RDh0Qnc?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-11T13:46:40Z",
-      "likes": 24
-    },
-    {
-      "id": "p_reading_news_3084378484",
-      "title": "В «Читай-городе» назвали главные книги 2026 года у брянских читателей - Bryansktoday",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Bryansktoday.",
-      "emoji": "📖",
-      "sourceName": "Bryansktoday",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ScXZ6aFRqaDUzbVZjNEYyRnFjeUgwaGM5TXNBbFRHVkxEeVVvWWp4QjFMRDgzcFRsZGx1YUR1NTZMcjVfY2t4SWN2VndVNEk?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-11T13:17:00Z",
-      "likes": 20
-    },
-    {
-      "id": "p_reading_news_611066706",
-      "title": "На презентации книги «Бань Дэй и Бань Тток» (вьетнамские пирожки из клейкого риса) читателям будут…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
-      "emoji": "📖",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcXd0WVFaa1M5MUZ0ekNBa2RUczRjOGdkR2xJRHU3aUFQMERFTTN3QWgzbWsxQy1oWklJVmFYVkJ2elFMdW55dVltNXZ2LWZYLU9zaU1aNU1vaTNzOGNYSThQWUNYN3ZNNmI3RHI4RV92bU53MlAtM0ZqNmlaY3B3R01VY0xneF9vMkFicDRkMFA0MEZsNDBrNlVOSG9fVlcxdUV6bGZVTEd4NDQ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-11T12:05:36Z",
-      "likes": 62
     }
   ]
 }
