@@ -1,9 +1,20 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-11T05:49:45.462693Z",
-  "source": "google-rss",
+  "updatedAt": "2026-12-11T08:06:34.004099Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_psychology_news_2013877405",
+      "title": "Ребёнок не хочет целовать бабушку: Психолог объяснил, чем опасно принуждение к нежности - Life.ru",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Life.ru.",
+      "emoji": "🧠",
+      "sourceName": "Life.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRlBvZzFZTmtfMXVwblBncXZYcW4teWw1ejdfVkN3UzU2TEJtNU45MWFhYVdGd3pDbHdHYlRQRnFzaTFwY1V0ay1IdERaVTR4cmZjWkV1akRWRnBHR1FaU3M4ODlTX0hFckVtbUlFa2dLTFFmMzF1MUQxVFZiQlhOdEM4UGROeXJLQnBuLTBXRU9RQWQwcF9xTFRrTmg?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-11T07:50:16Z",
+      "likes": 4
+    },
     {
       "id": "p_psychology_news_2360145271",
       "title": "Путин отметил значимость психологической помощи бойцам СВО - Психологическая газета",
@@ -27,28 +38,6 @@
       "likes": 8
     },
     {
-      "id": "p_psychology_news_4140187214",
-      "title": "Психолог оценила вероятность существования «гена измен» - Փաստինֆո",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Փաստինֆո.",
-      "emoji": "🧠",
-      "sourceName": "Փաստինֆո",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxOMVkxMGZHNzRiWkJjRW9LWTJjQjQtcHoyTGVWOG9mWU9LMEthYkdTamJPRVF6Q3hpLW9EbHdwR2hzN2lOajRFM0NDbVZOdU5nSEhQdEdubDRsNW1zdDJCUGFDVHBfZ05XRW5BOUQ3aEwzYVd3LU13WHBhVFNoWl8wY3FZLWd0dmZ3RGdvVmdkT0lZTmlPR1Z1SkhWSW5vYlY0ZHVpdWowakdvaWZOY2pBZ1kxalhtdERlcDZ3amJiR0dJcjhTV3pmczhteXZzN0hnQ19JVTRDQ3Z6cFp2bGk3Tl9venFpeWlsZWVuaVRXazlIMEpKcVhBdklJRXZMbWtCbTRLVE1qMzVJcnVGVnJWTy1oakZjYzY1Yjkta1JsR3MyT0V0Wmo5eFJ5MWF0aTBsaHdSay1UUzB4T2d2Zm5KZTFiY2ZndDJQWUgyUnFJekttME9YM0FvanJPRWxOb2YtY1A1Rkd4cU05UGFqZzI2Y0RFcEREMlRmbEVIY09VQm15ejFpSkcyYWVDQUxGelE0NWk4aFNRanJwbTZiaURTUW5Ca213YVRqWTB4ZksxNWR3bkVtTkVNTXJaaFpqcmhRcTV0Yjc5T1BucmhRaHhPaERrU1NSV3JWS1BZQmJOa3M3d0NSS19F?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-10T15:18:42Z",
-      "likes": 11
-    },
-    {
-      "id": "p_psychology_news_1514584747",
-      "title": "Россиянам объяснили, почему одиночество и отношения без любви бьют по здоровью - Газета",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Газета.",
-      "emoji": "🧠",
-      "sourceName": "Газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBnMjJ1ZUdHT2o1MGtzdkIxVVd4NExPenNwWVE1TFFBUUJBX0hhYUk2MWtEQjY1Si14RElEd1BnSnJyZGJ3bnlhdkdxVTJHRXM2LWt1MUVsUDU0dTNBVlVkc2Fxc1YzZjN6aFNXN0hRd2lnZExL0gF0QVVfeXFMUGcyMnVlR0dPajUwa3N2QjFVV3g0TE96c3BZUTVMUUFRQkFfSGFhSTYxa0RCNjVKLXhESUR3UGdKcnJkYndueWF2R3FVMkdFczYta3UxRWxQNTR1M0FWVWRzYXFzVjNmM3poU1c3SFF3aWdkTEs?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-10T14:26:53Z",
-      "likes": 74
-    },
-    {
       "id": "p_psychology_news_982760780",
       "title": "Психологи назвали привычку бабушек и дедушек, которую внуки запоминают на всю жизнь - Главред",
       "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Главред.",
@@ -58,6 +47,17 @@
       "tag": "Книги",
       "publishedAt": "2026-12-10T14:20:00Z",
       "likes": 73
+    },
+    {
+      "id": "p_psychology_news_3965083254",
+      "title": "Психолог назвала три фразы, которые помогают ребенку вырасти уверенным в себе",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Главред.",
+      "emoji": "🧠",
+      "sourceName": "Главред",
+      "sourceUrl": "https://glavred.info/mamam/psiholog-nazvala-tri-frazy-kotorye-pomogayut-rebenku-vyrasti-uverennym-v-sebe-10819367.html",
+      "tag": "Книги",
+      "publishedAt": "2026-12-09T08:17:00Z",
+      "likes": 45
     }
   ]
 }

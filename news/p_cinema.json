@@ -1,9 +1,42 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-11T05:49:45.462693Z",
+  "updatedAt": "2026-12-11T08:06:34.004099Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cinema_news_2039043760",
+      "title": "Сериал «Поместье с привидениями»: актеры и роли - 24Smi",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: 24Smi.",
+      "emoji": "🎬",
+      "sourceName": "24Smi",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVFlHRWNYcDdHWFBCRVlab2pVa2FTTS1YSExjb2tQSzJ0ZWl1bllqY3VqdlhvMFJVWi1iUEhSMmlMOV9MNUpobUNyNk5vNDVNY2JqNWt5bW1wTzFtenY1LW1zNUxiQkt3bFViQ3VfSFdIemVLOGoxRzROWGxoS0o1bVJ1bndOLUlH?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-11T07:43:59Z",
+      "likes": 52
+    },
+    {
+      "id": "p_cinema_news_3879767685",
+      "title": "Вышел первый тизер 3-го сезона сериала \"Фоллаут\" (видео) - УНИАН",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: УНИАН.",
+      "emoji": "🎬",
+      "sourceName": "УНИАН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeE5fSkRZNEZUUXNvb3UwdVk4NFZqUm9qNEpPVmhlMG12M0IyT2gyeHFzWlhVMUxZWGF3eDdGMW50S2ptYUtwZ2E1bHVvWFRSckZycHZKdnl3dWR0SEJKSVA2N2N2UXllMmVvSVlYeUJWbjNaai1wMFNNcm8tN3NaUkVIZlA0UVBGT1EtWl9Vd0diMEkzbk4wcHJ1Y041Q1JrZGhxQ2xQN3VlNFNtcHZzOUZB0gG3AUFVX3lxTFAwNFNVZ0xDV3BGcGJSWi1BVVdkX2pxWXh3Z3drVjZ1WjYxMjFUN1ctVkRtX25Jc3pfOWdDTWZMTGlJUGxKd2ZFTzVuMklJY1RpNUloMlI2cEx4bTBkbUd5d2tJSzFBck9lZXVnTXZwLWluTnNnQTVhUFM0RXhhTmgwZzNQSUZ6ZVY0VFJ4SmdWdWdLVjh1c3hvZjJNbHZ1Ul9INmNoNXZLOURzZzV2dzZBeEw0Y0M0UQ?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-11T07:12:00Z",
+      "likes": 75
+    },
+    {
+      "id": "p_cinema_news_1728966548",
+      "title": "После фестиваля Vrai de Vrai: 22 бесплатных документальных фильма на TroisCouleurs - Sortir à Paris",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Sortir à Paris.",
+      "emoji": "🎬",
+      "sourceName": "Sortir à Paris",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPczhQOUlOZ3dKcE1HMU5RRmczZXB3YmN3b1lPRW5jWTBTNGZ6Ynpna19TZTBoN3M0M2s5VWF0ZXJQekthNjlFOGpUTHFGMHAyMnZ6MnE0TVBTelJfYTdhSVFwbDVIdXVGQ0xERlpsZXJxeGhhOG5lVVdCQ2JvZ1VMdXhaalh2RnlCNUNGZ3pEOUdRZTl1THFyTHJhUzlpQ1lPWllySWp5ZGpacjNVdi1UNWhZM2FnS2RGbzBMdk5kdlRnakcwREt6dVJxNFMwaDZNVzFlQW13X1BpeGh0OXZMSnRFZUl6RXF3ZTBxYTRKZmE4Q2k1TklVQzdKX0lGWGVIdzJTdGdubkcweGVRZy1NUFNPS04ybjQ?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-11T06:59:53Z",
+      "likes": 61
+    },
     {
       "id": "p_cinema_news_814265633",
       "title": "Самые знаменитые и популярные фильмы 2026 года по подсчетам IMDB - Maximonline",
@@ -25,39 +58,6 @@
       "tag": "Кино",
       "publishedAt": "2026-12-11T02:04:24Z",
       "likes": 28
-    },
-    {
-      "id": "p_cinema_news_584508659",
-      "title": "Сериал Fallout вернётся на Prime Video летом 2027 года: состоялся анонс третьего сезона на TGA 2026…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: CyberMeta.",
-      "emoji": "🎬",
-      "sourceName": "CyberMeta",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaUk4RTFXc0E5dkRiRFNCQUo5eUIxM3AzTUF5RFRGNnZOMGVUTVdBaXVSQXNMaTFQY1QtLWZFUVhBQXpIeUN6TFpIYzVLMjIzX0RfeWJaZk1FUm5ueGU0UC1JZXo1MUdwVWliaTJOMHBQeW9hM2poM0Zpbll4aEUzSlhOeS1BakVpSm4wT0VTR3Z3UF9yUG0xZkFQUzFuS2M?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-11T01:51:57Z",
-      "likes": 43
-    },
-    {
-      "id": "p_cinema_news_2482235825",
-      "title": "Мэттью Макконахи и Вуди Харрельсон стали братьями в сериале: первый трейлер - Кино Mail",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино Mail.",
-      "emoji": "🎬",
-      "sourceName": "Кино Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcUxuZy1Dbmh3Yy1Ra3RXRlBYczViN0VtbFBVOGtvWVhMNXdvcEl6ZEl0ejNsNktlQTZGcVhoT05iTXRnUWd5QzhoQV9oQTdOR0VXQk1Pb211dzJ1WFVQbFJsTG9JMTVycDZLSjcwRWpmV002dVNDeGtFRElXT3ZYaUJKenFnSmZNN3YybmRSQVlreXRLYmJSMFJ0ZDFlaVdVam9vTThLYkhKNFk?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-10T23:38:48Z",
-      "likes": 33
-    },
-    {
-      "id": "p_cinema_news_2407371107",
-      "title": "Путин высказался о фигуре Сталина и пообещал посмотреть сериал о советском вожде - prospect.com.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: prospect.com.ru.",
-      "emoji": "🎬",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMHJpQnk4WEhrYnVsNHlCMW5CQ21ybF9Hd1dxaDE1S3k1bXAxYjE3dC1nOElCZE1qOUc0by1hNWdDd29DekJOQThhY3czeEJ2RmliUlloZ2ZVdjVvcTVSTzl1QlVxQldRUFFxVUNJdHA1cmZJSTBTajFfTnRNdzFOaGZienJoelctZFNhdXgtUEFkTmhlQTM2NlIwRXNfbU9UWW9WZWtEN19vZlFGSmNfVnp6NmRVSS1PTHAzMldEc2pOQQ?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-10T22:42:54Z",
-      "likes": 61
     }
   ]
 }

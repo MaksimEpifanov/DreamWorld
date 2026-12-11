@@ -1,41 +1,41 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-11T05:49:45.462693Z",
+  "updatedAt": "2026-12-11T08:06:34.004099Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_selfdev_news_1508593229",
-      "title": "Итоги развития сельского хозяйства в Северо-Казахстанской области - Вечерняя Астана",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Вечерняя Астана.",
+      "id": "p_selfdev_news_2372076713",
+      "title": "Мотивация развития партийных членов в частном секторе — Часть 2: Усиление роли политического ядра в…",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Vietnam.vn.",
       "emoji": "🚀",
-      "sourceName": "Вечерняя Астана",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc3U0aEJua05lRUtkQVFaemprbU1XTThYbkNvaFlGcmFqWmwxTDlFRVBYWlNfdXlEWjBTLUVnM19LUmJwYV9HcWRUTzVtSTdjWlVWMjIwNTNrZVlBeTlGRkZlWXVsSmsxUUtOQjdfVlExYmJFMW0zSUhKOEEyVDJNeUprdS14TnY0WUZScmw2cGVzZ0ZIUWVqeUtUSml4QQ?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbnRGUHgyMWp2NDQ2Q3FvZFgxMnREZWhVTWVhVFVLMUVGZnY5amlVWFlWQlRYazQwNnNuLXJOY1NrX0JGTjFaZmZOMm5oenFBSWdpcUdycXUydUhJNUJncHd1QXVwQ0lHc2pROTNTZzhXNHRHeElwWGRDMDFCSDRPaVpieHUxUFJhZWVuSTRKQm5hMV9xaTZUbWxQMURIZnlHUDhsRmpzNnRsMG5JbHpGaVJBcGpUbFZVOVNRUTJTZ2VWNG5vd0Rxa1VETmNZZUJDNTBBT1NEU19XQ1YtOURLVTV5YmM?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-10T07:31:00Z",
-      "likes": 40
+      "publishedAt": "2026-12-10T22:55:38Z",
+      "likes": 89
     },
     {
-      "id": "p_selfdev_news_59103045",
-      "title": "Как сохранить юный дух и интерес к жизни после 70: 4 удивительные привычки, которые работают - Своб…",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Свободный взгляд.",
+      "id": "p_selfdev_news_2937681505",
+      "title": "Итоги развития сельского хозяйства в Северо-Казахстанской области - Регистр ТВ Казахстан",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Регистр ТВ Казахстан.",
       "emoji": "🚀",
-      "sourceName": "Свободный взгляд",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObDl1Uk00Q0pvcWJVWjlMU2o0WmYzdzVDUGpGd2M2U1dBTFR2SF9MN3FlTGM4WHZrcENINFlRakpLbkptcnRCTWJDUFFTbno5VXBXLUFCYy1Gcm84c1gzcjFFT0kzenJxMERKckdjTkRtV283RmNwRl9LTDlXaGNma0tLV2ZBakdISjEwamoyNW1qSFpGalpLVWhwcElNSThjdFp1b1RobVFoTnNQdlpvTjhkSVM4OXJXWWt5TEJhdXJldGFITDRJ?oc=5",
+      "sourceName": "Регистр ТВ Казахстан",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS2VfNXpKcXpqM3hwR2g4eEl6TDNqa0VrLVNKWWd1LUt0NWNHQlh5dkJOT2F6SHZOejhUOTdFci1nbnA4VTZOQXc4LTYwYXVJc0xsV2hTTW9GWlBIX3FSbkhBX29TNy1jblZNaURQUU1MM1JpSHUwTDZVUUFGMW9LS1dIOFU3Y05YaTZweldCeGM3ZlpMZmJUVjRYRjZKMVhCUDZtblVR?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-10T07:15:56Z",
-      "likes": 65
+      "publishedAt": "2026-12-10T11:14:29Z",
+      "likes": 56
     },
     {
-      "id": "p_selfdev_news_1187833231",
-      "title": "Андрей Галкин | Врач-остеопат | Невролог | Коучинг здоровья - MAX",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: MAX.",
+      "id": "p_selfdev_news_519511408",
+      "title": "Anthropic отложила обучение новой модели ИИ ради безопасности и предложила замедлить развитие ...",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Sostav.ru.",
       "emoji": "🚀",
-      "sourceName": "MAX",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9YeXA2UW92UHY3VnIxbzI3Nl92NUdfZUNTWU94LW1XR0hvQ3phdVhzOWVDT0Q0bHZ5SVVQdC1McElnT1ZoR1NlbFNPTkk?oc=5",
+      "sourceName": "Sostav.ru",
+      "sourceUrl": "https://www.sostav.ru/blogs/293567/124207",
       "tag": "Книги",
-      "publishedAt": "2026-12-10T06:30:15Z",
-      "likes": 8
+      "publishedAt": "2026-12-02T03:09:00Z",
+      "likes": 71
     },
     {
       "id": "p_selfdev_news_4034042400",

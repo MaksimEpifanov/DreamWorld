@@ -1,19 +1,19 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-11T05:49:45.462693Z",
+  "updatedAt": "2026-12-11T08:06:34.004099Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_collecting_news_4230183424",
-      "title": "Проверьте старые кошельки: за редкие азербайджанские купюры коллекционеры платят сотни манатов - Ba…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Baku.ws.",
+      "id": "p_collecting_news_1054857766",
+      "title": "В парке «Зарядье» в Москве откроется предновогодний маркет молодого искусства - Newsroom24",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Newsroom24.",
       "emoji": "🧩",
-      "sourceName": "Baku.ws",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNT0pDLUJwdEhyUXJjQ1hGTFRhbUtvRXRLTU1RZl9fNmlfVDFLRnN3eTY5ZG5DZ1k2eDhnNG1kMXFQWG13YUNlWWtQNDV2elF0NnBMY2tnbzd1SDgtbGpVTEZVck9FUmdwTGxDRmZ4Vjl1aWx1ZTJQMjBoTVBYekk4MXpLY1VKZDdyVFlKQVRyTU9qbEVjSFBleGN0WlRzTmFEdTNQNWl1bEp0cWU1dHdiQU1RYWVhY3p5Z3pCUy1XVnpkeWc?oc=5",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoMzFXNmRkcTBEeGxsNDBaWnh6dXU5OVZrMlpRZl9DMTdDcmZoZjFFNDZBYzFHeHBtcnMzdDgtREYtcGhFdlZhRUtfc1dDY21yMFlsbm9tMjBkeFd2RERBYjJjVmpHUQ?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-11T05:53:21Z",
-      "likes": 53
+      "publishedAt": "2026-12-11T05:10:22Z",
+      "likes": 71
     },
     {
       "id": "p_collecting_news_2984545791",
@@ -38,6 +38,17 @@
       "likes": 13
     },
     {
+      "id": "p_collecting_news_3211730754",
+      "title": "Проверьте старые кошельки: за редкие азербайджанские купюры коллекционеры платят сотни манатов - Ви…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Oxu.Az.",
+      "emoji": "🧩",
+      "sourceName": "Oxu.Az",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUVB4WkJnMVZ4SFlwcElwSWQtYm45VlFaWVhmaTZ2VmxJVzU1RGtuU0VHNnk2STloelA4TXUxZUxrZzdzQ29xWlFwOWdySnByWE1Sc01wWG80Mm1MTUNOMWJ4U3dhU0d2V0tQaEN5X1pUM3FkS2pkdlFjdENYODdBbEhRZ2xRT0xyLVJJR3gwSUxvS3RKT0ROUVF4U21KbjRFc2Q1amxIeTNpZ2hHaUZGNERwTGdPUTlJQlN6THB5TTk3X0M0NjFVWA?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-10T21:20:00Z",
+      "likes": 7
+    },
+    {
       "id": "p_collecting_news_122105337",
       "title": "Второй серийный De Tomaso P72 передан мексиканскому коллекционеру - iXBT.com",
       "summary": "Редкости, обмен и полки сокровищ. Источник: iXBT.com.",
@@ -47,17 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-10T17:13:57Z",
       "likes": 36
-    },
-    {
-      "id": "p_collecting_news_1736497754",
-      "title": "Житель Башкортостана Рушан Садыков собрал коллекцию из 100 игровых футбольных джерси - ГТРК «Башкор…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: ГТРК «Башкортостан.",
-      "emoji": "🧩",
-      "sourceName": "ГТРК «Башкортостан",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeERnQk9xWjNVckVqXzdsQ2UtRlQyUlZCTER1Vm9hSmVsSy1nYklzM1I4R2JLTzhIYnozenp1dXFRMllFNjdUdFpuRE4temVTYUZ0T3hhbkZ1RWliNTMtZHk5Q1pIdGRzTENWczk1VEpSQ3FwX0p4c1lRSlpUU3UxX19UalBweFpBVEdHRjVYanVpMkZvTHAtQk5iZHFHQ3lBd0RVNHB4Y0hQc2hWZk1FY3N4MUxoWm1S0gG-AUFVX3lxTE5vYmIyeXZub3I1U1ZmWDJhTnhyU1d3a0hCVy1iS0hmbUR1RkhQZTVpWWd2Y3lDckR5aGNLeWhPVm1CaXc2RnFEY002NHhQZlVBOVNVQ3k1WHlaZm4xTUd4cFZ0RGpkMERhaU55WW1wMWtaZmE2Zjl6WmZsSF9ZLXdXTTRueklZVnFkbmlQUkFSam9BcmdRQVNiczhTNmp2SW9PQ2JiN0V0Z1A1Z1U0Smw3Q0hEdkk4ZzdKcllXYmc?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-10T16:56:33Z",
-      "likes": 56
     }
   ]
 }

@@ -1,9 +1,20 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-11T05:49:45.462693Z",
+  "updatedAt": "2026-12-11T08:06:34.004099Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_3002515142",
+      "title": "Как метеоданные помогают сохранить урожай и снизить затраты - Kursiv Media Узбекистан",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Kursiv Media Узбекистан.",
+      "emoji": "🌱",
+      "sourceName": "Kursiv Media Узбекистан",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hUjV3ODJzNmVoZ09hS3NreE0zbEs2eEZza2hkWHVFbkhIZV9UNUxMWmpieldQR3pNbVBfUmpTc1ExSUZIQklfUHkzRnVqZ1dReGtjck5UOXlRU3RYYllFN1dlZ1NnbGFMOHlkNw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T06:27:21Z",
+      "likes": 57
+    },
     {
       "id": "p_gardening_news_1396978562",
       "title": "Клубника в середине ноября: как укрыть кусты и не выпреть под укрытием зимой - Белновости",
@@ -27,6 +38,17 @@
       "likes": 36
     },
     {
+      "id": "p_gardening_news_1762526078",
+      "title": "Чем подкормить озимый чеснок зимой: удобрение для щедрого урожая - Ukr.net",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Ukr.net.",
+      "emoji": "🌱",
+      "sourceName": "Ukr.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvQVVIa3d3bWh1RjVaQm9QR2JKZXl1NnVSSENsb2hnSXp5OUxJQ0I4d29TVTAwcGJHUE5KN2M4NHVyanZ0bHkzVktVS3RyY3BsQVJSX2s0WUNyOFNKNlBNTDRmVHdOcE1ELXd3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-10T22:45:58Z",
+      "likes": 61
+    },
+    {
       "id": "p_gardening_news_1063665514",
       "title": "В начале декабря дачники литрами скупают нашатырь в \"Светофоре\": всю зиму спят спокойно - урожай в…",
       "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Progorod33.",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-10T19:04:00Z",
       "likes": 60
-    },
-    {
-      "id": "p_gardening_news_1333619392",
-      "title": "Обычная малина рядом не конкурент: эти сорта дают ягоды по 25 граммов и не жалеют урожая - Правда.Ру",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Правда.Ру.",
-      "emoji": "🌱",
-      "sourceName": "Правда.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVG84SU1KQ3k5VmlwZ2pSY2YxSkl6UWtjbHc4aTVzcllFaXZISmpkUjVFekM5ZWJuNTkxY0dGX09WbnBKVzZFRFl1VGhsZ1FRMVZEaHVMMDBYY1dkcEI2LVdTZWw5ekw4cjVhaHBxZGc1V1EyOTNaczFJSHRub0Y3UXFB?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-10T18:26:00Z",
-      "likes": 86
-    },
-    {
-      "id": "p_gardening_news_737765432",
-      "title": "Не спешите перекапывать грядки перед зимой — иногда это приносит больше вреда: что советуют опытные…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Peterburg2.ru.",
-      "emoji": "🌱",
-      "sourceName": "Peterburg2.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN1l4RU9KWXljbnYxWWxXZzZ5MlRzX2tsbXdmZjZBQ1c3UHNTdkJzQXdQbk9iZVZ3bXg5Q3ZjYzJFQ2t0M1U4Z0FabjZ5OFRXNm1wYmVsUmJqYUM1bTZYREZLVGlfYkNWUnJpcDJWTVAySGM0U3RxM3JILUVMTXBaT2Fqb0hmc2RIQ0U0aUM0WXdISjR2Z09MZXJqcldSc0XSAZ8BQVVfeXFMTTdZeEVPSll5Y252MVlsV2c2eTJUc19rbG13ZmY2QUNXN1BzU3ZCc0F3UG5PYmVWd214OUN2Y2MyRUNrdDNVOGdBWm42eThUVzZtcGJlbFJiamFDNW02WERGS1RpX2JDVlJyaXAyVk1QMkhjNFN0cTNySC1FTE1wWk9ham9IZnNkSENFNGlDNFl3SEo0dmdPTGVyanJXUnNF?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-10T17:16:00Z",
-      "likes": 27
     }
   ]
 }

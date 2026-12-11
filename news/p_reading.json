@@ -1,63 +1,63 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-11T05:49:45.462693Z",
+  "updatedAt": "2026-12-11T08:06:34.004099Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_613041485",
-      "title": "Драматическое произведение впервые победило на премии \"Книга года ВВС 2026\" - MY.UA",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: MY.UA.",
+      "id": "p_reading_news_2739538758",
+      "title": "«Вспышка и ИИ»: Писатель Веркин объяснил загадку финала романа «Площадь оружия» - Национальная Служ…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Национальная Служба Новостей.",
       "emoji": "📖",
-      "sourceName": "MY.UA",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdWNuRHNoeXBERXkyOGUtTmNPS3Q0OU9GV2NfRkIzRlJCRnZrN0xKd1JXTlFJSjVKRDRZeE5yMkUzTmJNWmduUk1EaWhXajRObjFCc3FxdTVuaEhQWjN0b29tcFRTRVIwRnMwZEp3WlIxUWo1d3EwVmkxbnRpenBPSndmVFh5a3IzODhTLWFvbGxzT2s1ZDh6em9reDBxS1hvSU1NZElydGN6dkZRTkRkNWZGN3VraGPSAbcBQVVfeXFMTnVjbkRzaHlwREV5MjhlLU5jT0t0NDlPRldjX0ZCM0ZSQkZ2azdMSndSV05RSUo1SkQ0WXhOcjJFM05iTVpnblJNRGloV2o0Tm4xQnNxcXU1bmhIUFozdG9vbXBUU0VSMEZzMGRKd1pSMVFqNXdxMFZpMW50aXpwT0p3ZlRYeWtyMzg4Uy1hb2xsc09rNWQ4enpva3gwcUtYb0lNTWRJcnRjenZGUU5EZDVmRjd1a2hj?oc=5",
+      "sourceName": "Национальная Служба Новостей",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWDRocmwyT0RDVlVWaExuRk9CeTNtbkVoZmVldjVLVzh2aXRndFJlTUE5N3dLUDdMN2tMNEF0QVIxWWhxZG1sZVEyWEtDMVA0bnBHNjNVYU9YbmVrZXBUSEJ6bEZyNWZhT29aY2Y3bzY3UnJaNXZmMVVVUTdWdE5GUERwa1UzaXFueHh0NnpqQVRiY0ZfOFJhY0ZjYVJkWEpkX1HSAacBQVVfeXFMT3p4WXRMM2E1ODFnNFU2enZDeFZkVmtNUWtoMGpPaTk1SzBGNFZCRmVMZDNXMFpZaEhuVmc5VEFpNDYzUjRvdnZsbDhhLUR4Wmp5NkdCdF92aFo4YVRVQUFDU3l6NEU0dnlDejc1UDk5NzV1c1ZrcDBhWXJQUkg2LUMxeDZ3R0RGcjRhSHpJSUs1U0lGWFhhdlJwNlhrcExKZG9DSjc1ZEU?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-10T20:57:21Z",
-      "likes": 5
+      "publishedAt": "2026-12-11T07:56:24Z",
+      "likes": 11
     },
     {
-      "id": "p_reading_news_1007850145",
-      "title": "Литературное пространство не знает границ - Казахстанская правда",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Казахстанская правда.",
+      "id": "p_reading_news_1616747617",
+      "title": "Павлодарский писатель: «Автор не должен становиться заложником читателя» - PavlodarNews.kz",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: PavlodarNews.kz.",
       "emoji": "📖",
-      "sourceName": "Казахстанская правда",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44SFNnTmlVRmtjeEM4dF9sVnRTX1VKbU5TMUlSM2szZjUxN1BZb29tYTI5a1A2SGF2LWhlU3FmQWl3MGlNMmlLS0dnSUk0TEtNSDlnd0dzcnNqU293cU41VW9leEdoVTJGRHJrTzNTQ0h5NmJZ?oc=5",
+      "sourceName": "PavlodarNews.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM2lkcWM5NjJYUTRQa3hSOWdqVDE2bTlBamxZYVlrTlZEOWg2LWZGV0VaNkpaaW1RZl9xeFdVU3JVXzdaUWlOem90TUg3dFhkLXVoeXFDT0Nad0ZKcDlCbnRwbzhteVBwRGFIZmlyT0lpQzlhQlIwNDVEUl8zVFZPaUM0dE53a1N5U0pnU1RzQURLR2k4WW05QVUxQlZSbjRR?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-10T19:33:47Z",
-      "likes": 80
+      "publishedAt": "2026-12-11T07:20:23Z",
+      "likes": 3
     },
     {
-      "id": "p_reading_news_3463798560",
-      "title": "Научная библиотека «Фараб» в Туркестане перешла на круглосуточный режим работы - 24.kz",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: 24.kz.",
+      "id": "p_reading_news_1162915617",
+      "title": "Нижегородский книжный рынок реагирует на новые запросы читателей - Время Н",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Время Н.",
       "emoji": "📖",
-      "sourceName": "24.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZnMtT2VINVFZM0huZy1WTlRpWGU5SlkwSF9SdUVUOUgyam5OQ1pZWUQyTTAzakZIdWVoeG5QeHNkZnVibmdzTEx6MlBWTlQxLVlsMGZmLUMzdkJGOFQ4THBxM2hSckVHWXVvMHZOdlNybmxwOHU3d3hLTGlxZmdMa2tIZjRUeHNtV0tVYWpRQTRKcUhuR1d1bkNDNnliUkdkZTQyYUlkdi10aEFTR3VIcEVmcTRGLVk10gG-AUFVX3lxTE10Qk9hRWJfcEJSWGFQSTJqSWNxWXdzVkVhbGsxOGlyMUlMemZfUjZlQWV6cmVOdmRtbWJGYmJZTEk5eFZKa2w3bG93cXV4eXJ1NUlkQ0lZLVJ6OUJRbENWb0FYUDNLM1BSZ3p6SlE3UTNGTE1kSHpHbXhGMVV2MDlncGF4R0NrQ1o1WGdjSmxVeTl2RWtkRm5LLWdiTmZaV2NCR3duTTZaY0F1bF9ZR1NydWFwVV9fUldrNDRYV0E?oc=5",
+      "sourceName": "Время Н",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzQUZ4OXVEbWY5c20waGNuZnhrQ0l2T0EyTF9aRnl6TEFpNFQxQU1pMFZQakRVUU44TWVDYm9OZWpzWl9FdE1Wek52dEd4dTRW?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-10T17:21:49Z",
-      "likes": 91
+      "publishedAt": "2026-12-11T06:17:00Z",
+      "likes": 17
     },
     {
-      "id": "p_reading_news_3130008471",
-      "title": "Писатель Мамед Орудж в медиа-школе Report: \"Написать книгу проще, чем найти читателя\" - Report.az",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Report.az.",
+      "id": "p_reading_news_3138058387",
+      "title": "Тайные книги от «Ленты.ру» подарят читателям в книжном магазине «Москва» - Lenta News",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Lenta News.",
       "emoji": "📖",
-      "sourceName": "Report.az",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdTU4WG1iMzFmQVBCTUFRdEdUdTFQZVpzb2ctNXVCTGxTVU5jcnhBR01NU0R1elVwSUtydEdUX2Q4dTRoWVczU1h0SHZQX2g0UHAzQmtsR19sTWJHRWpUU29CZUpxeUxEd1R4M0xPNXNQNGJDYUFOSWItSXplclM2ckd1MzVrU1I0NjNwbzJHaDBOUE8xODZpRHVVQlJKM0JIMW5BN24wN2FRSWQ4ckc4LXBGdVRpQ2xS?oc=5",
+      "sourceName": "Lenta News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KLUEwd2NVMWdMdGUtbHkzdjVXalVKdXBfcmdULUtReEk3WDRSbnN3czdZZC1hS0JWa1BnbkV2dWljMnZtR3ZOYnMwWUxvU3RpT19CVTBhdGp1MElGdVR0RNIBYEFVX3lxTE1KLUEwd2NVMWdMdGUtbHkzdjVXalVKdXBfcmdULUtReEk3WDRSbnN3czdZZC1hS0JWa1BnbkV2dWljMnZtR3ZOYnMwWUxvU3RpT19CVTBhdGp1MElGdVR0RA?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-10T15:02:00Z",
-      "likes": 55
+      "publishedAt": "2026-12-11T06:16:29Z",
+      "likes": 15
     },
     {
-      "id": "p_reading_news_1992222532",
-      "title": "Отвлечься от боевых будней: запорожцы передали военным 70 книг - Справжнє",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Справжнє.",
+      "id": "p_reading_news_4256157123",
+      "title": "Иллюстрированные книги на английском языке знакомят читателей со всей страной с красотой вьетнамско…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
       "emoji": "📖",
-      "sourceName": "Справжнє",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSFU3OUdiVnpGQjk5SlVISm81NEtGSG5UUy1VZGpXdjA4ZzNhYjVOOUNsZ092NExDZlBqcWc4Y1BDUTB3ak93NjVPWHZTbHp3aGdiZmxhZmJsblJZYWlvY1BGM09PZ2dGQ0tsOGQwNDVfSkJ6dmJPS1NVak9tdVhNTkNsTFp2SWZ5eU5oLUNCRHkzUkpYRlk5c0FLLW1MamZrNnhmMXM3WDN6TUQ1V2dOVXAtQWVFQQ?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV1lMQWZtYnQ2WE80d0duOHJlNHpBQ180VDg5NmJSZFkxS1lPRzJwZ2xVTThZWER5WFY2dURNRjJSR2trZnlUdUpqZUJJWUZFbllKTHg4MjNjNHhFdzVQTFk4OXQzODA2bHNHRFlDaElVakkwY1BmRkJHbDQwM2JWM2pfRTlyY0xOV2ptY1owN1ZEbDlUTXc?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-10T14:51:56Z",
-      "likes": 27
+      "publishedAt": "2026-12-11T04:56:04Z",
+      "likes": 73
     }
   ]
 }

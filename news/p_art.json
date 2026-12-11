@@ -1,9 +1,53 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-11T05:49:45.462693Z",
+  "updatedAt": "2026-12-11T08:06:34.004099Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_art_news_1695002730",
+      "title": "В Дмитровском кремле открылась выставка к 80-летию Союза художников Подмосковья - Газета «Культура",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Газета «Культура.",
+      "emoji": "🎨",
+      "sourceName": "Газета «Культура",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaXlNTU5HWmQydnJsTlNKVmtwLXdKTDhVOFpCc25QbkJxTXV4WGNULVR1WkdHVHVIbW9nd1k0cFpiR2JXMUdSbVFwZndWMWp1Q2JWTzRzcmlLQkFqa0xKVUlZdkFxdmluN0FvdkpYWWw0Z3RqYVJaODBKRTFvVWhKbU45X2J1NF9YWjlvS2FOMXdsZktSQXoySF83OE5xcmxaWGdOYko5Y0tIeDUxU1czT0JvNlpGZjJEY2JJYlFhR0IwRElrbUMzVGJn?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-11T08:03:26Z",
+      "likes": 92
+    },
+    {
+      "id": "p_art_news_969118997",
+      "title": "Выставка «Платье как событие. Искусство преображения» - Куда сходить в Москве",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Куда сходить в Москве.",
+      "emoji": "🎨",
+      "sourceName": "Куда сходить в Москве",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeFVLNHItVWNPSFlUOFFBTFpOdFJOS2k5V1dIQ3RBMVBBQzgyaDhJVk5nc0tWN2ZnUnVsaVRfY1NZNmV6WFVyYW9mZ0p1a2k3THdpVi1OZENMQnJ4UUdJVjBuWHBJU3RJRnJiRTVLTnhZTTNpT3g3TmUxWXQ0LS04aF9NNkdJUzAy?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-11T07:15:46Z",
+      "likes": 36
+    },
+    {
+      "id": "p_art_news_2126668565",
+      "title": "Объединение искусств и укрепление дружбы между Вьетнамом и Южной Кореей. - Vietnam.vn",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Vietnam.vn.",
+      "emoji": "🎨",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMUJseFlwRFliTVpSMkRxbVpocVZyc0VjUjZENUZRWHg4VUx1ZkZ6cmdodEgxN0FVTkk5SzU3NlZhRHRfZUxNakxIOFZmOTNzcmhhbjVnV2F5MUFtX2ZWblBzdGJOLVVYd3RCS19VbHJGMzBiZHNsdTVlOVpjckp0WUh5ekNmeXBNaDFWNQ?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-11T06:45:17Z",
+      "likes": 36
+    },
+    {
+      "id": "p_art_news_2712577284",
+      "title": "Выставка «Зима в ажуре. Кружево, золотное шитье и современное искусство» - Куда сходить в Москве",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Куда сходить в Москве.",
+      "emoji": "🎨",
+      "sourceName": "Куда сходить в Москве",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTl85Q0Q1Q1NLNTcwN3VtaFJlNXB4Yk9KOFVKQWxybnNhWk03bjRSMTd5NnVvMzJDbzdTdWdiSFNOZXJKNG0yNVNxaUFNWlE4N0pCdkd0ZG4yU1NqZnlrUGZRdFRlQjN1NHJxUTA1ZGVUYy1tVk5nMGNyb1pRUk9uSXBFRTNaaC1vNkExOC1aVkdkd2tBbkhtSDFjQ3RaLW1sc3c?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-11T06:22:41Z",
+      "likes": 24
+    },
     {
       "id": "p_art_news_1211216013",
       "title": "\"Конек-Горбунок\" и сказки Пушкина: в Самаре открылись две выставки художников, чьи иллюстрации помн…",
@@ -14,50 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-11T04:21:00Z",
       "likes": 6
-    },
-    {
-      "id": "p_art_news_4239878068",
-      "title": "Молодые художники представят свои работы на маркете в парке «Зарядье» / Новости города / Сайт Москв…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: mos.ru.",
-      "emoji": "🎨",
-      "sourceName": "mos.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xS01NLVF0Y3E0Z0RuT2VUTVhMVTBVSmVKV0M5NThzNkxwek50TllyVHc5OGphOXNWTGhNaHdVMnk4ZUxqT21WRFpPMjM2Y2dC?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-11T04:01:02Z",
-      "likes": 54
-    },
-    {
-      "id": "p_art_news_1635078999",
-      "title": "Картина Анастасии Щипановой в стенах музея MEAM в Барселоне - SMINEWS",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: SMINEWS.",
-      "emoji": "🎨",
-      "sourceName": "SMINEWS",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5FQTlIVkc3cjgwbGNXVVhkX01aYzZJNWFrWkdVWFEzVVp4SWF2NEhzLUxVRTh1TEdJTjB3?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-11T03:45:24Z",
-      "likes": 34
-    },
-    {
-      "id": "p_art_news_1763889126",
-      "title": "Выставку работ профессора АГУИККИ Дьулустана Бойтунова открыли в арт-галерее «Ургэл - Якутия24",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Якутия24.",
-      "emoji": "🎨",
-      "sourceName": "Якутия24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbGNqVGtLaE1GN0ZwOTZrLXRUWVFKWWhRd3M0ZHpLbTlnSWt2TnV6NVc2R1lWZDlGcGo2SGNjZFZScEZ6TGotYUNJeUFvNXYtOWJ0NE9kRmVmRVdoc2QwbnFsMV96V0VYWVp1UlRDYllZaUpISWJrLTBzaVlfSW9wbjlvQkdfVlE2NVpQMF9fbV9UdEZyNHdQd2kwSmNqSEdTcXh1cG5PNV9ZQQ?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-11T02:19:12Z",
-      "likes": 50
-    },
-    {
-      "id": "p_art_news_969118997",
-      "title": "Выставка «Платье как событие. Искусство преображения» - Куда сходить в Москве",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Куда сходить в Москве.",
-      "emoji": "🎨",
-      "sourceName": "Куда сходить в Москве",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeFVLNHItVWNPSFlUOFFBTFpOdFJOS2k5V1dIQ3RBMVBBQzgyaDhJVk5nc0tWN2ZnUnVsaVRfY1NZNmV6WFVyYW9mZ0p1a2k3THdpVi1OZENMQnJ4UUdJVjBuWHBJU3RJRnJiRTVLTnhZTTNpT3g3TmUxWXQ0LS04aF9NNkdJUzAy?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-10T23:35:07Z",
-      "likes": 36
     }
   ]
 }

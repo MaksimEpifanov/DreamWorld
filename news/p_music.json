@@ -1,9 +1,20 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-11T05:49:45.462693Z",
+  "updatedAt": "2026-12-11T08:06:34.004099Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_music_news_1103592400",
+      "title": "DARIGA выпустила новый альбом в жанре dreamy R&B - 98mag",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: 98mag.",
+      "emoji": "🎵",
+      "sourceName": "98mag",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSWoyVkpIaWVTUDBreXU5V0JiLXJyWTV6c19FSnZDN1ozc1hEdzZWQjZ5Z0c3NDdaNnVnVUdmRG0wU21JaVZXcllTUDgwUEJCXy14aFplN3RDdHJFLWNoc2FYcEQ1UjN4cWlHM19YMFkyWS1IVFpLWWRUa3dOcVZSWXdB?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-11T06:20:18Z",
+      "likes": 89
+    },
     {
       "id": "p_music_news_3193308264",
       "title": "BTS анонсировали тур: даты концертов и предпродажи билетов 2026 год - obltv.ru",
@@ -36,17 +47,6 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-10T16:03:20Z",
       "likes": 56
-    },
-    {
-      "id": "p_music_news_2046989205",
-      "title": "Руководитель брянского ансамбля народной музыки удостоен медали Минкультуры РФ - prospect.com.ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: prospect.com.ru.",
-      "emoji": "🎵",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ2Jfb0NDbVFvYlUxZTV0MG5hSXVIbElKbm1BMkhJYWIyS01hNExDVUJET1RTR2R6cWgyay16SDAydzZIMHpLdElOc2dsMVdaNlVRdWRsdEtJS2xRYlhUTmJtdHdBQWpZd0gxZ1lGRG85RWFFdFFhUWRMT2FXazZianA1d3JwYjNOYlZUQk1Jc21DMHNqZlhVckVZellqN25DVHNtd3dGbVhyaHlIVmdTTDRMN1gtQVJubHBtdA?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-10T15:19:04Z",
-      "likes": 50
     },
     {
       "id": "p_music_news_849536720",

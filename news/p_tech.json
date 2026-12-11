@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-11T05:49:45.462693Z",
+  "updatedAt": "2026-12-11T08:06:34.004099Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_1885377580",
-      "title": "Продвижение мира агентов: Huawei демонстрирует новейшие инновации на выставке GITEX GLOBAL 2026 - p…",
+      "id": "p_tech_news_1466313627",
+      "title": "Раскройте масштаб впечатлений: Huawei представила новые продукты, включая HUAWEI Pura X Max, на глобальной презентации…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: GoHa.Ru.",
+      "emoji": "💻",
+      "sourceName": "GoHa.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaFRnNWV2b2JHSFpvNXRrcE9YcWhGYVh6SnJyM2NOZ1U4LWtPZ0piMFV5S2d1ZHdyZnBXbnVmMGV6SDZvZThZNjdFNW1kYkVoWm5mejhhVDRqdlBtZy1uTHVBYWp4NHZwZHpVa0tLY3UwME5kQk1TMzM1TGZ0SUJPNi1HMnRkNEU5ODB3NkQydUlDZFhyVUlrT0dLS2JHMEJVQjROc1NmSmhRZm12WDdzcEVGc3IwYjMzNEduNERBd29lN3dXNHVJYnRIcTV6bHRLZk10OHJnQ2JCcE5HaTBZ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-11T02:29:08Z",
+      "likes": 86
+    },
+    {
+      "id": "p_tech_news_1598717744",
+      "title": "Apple скоро пустит очередную модель iPhone под нож. Её уже нет в планах компании на ближайшие годы…",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
       "emoji": "💻",
       "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSjBvSVlQTm42SzRwSy10MDZGTEYzTTJWeUJwSEZuZGtsTGVOWi04Um43NmpPZy1DcHlhM25fT3k5Qm5qbjNOeXBGcHgtcW1yTkN1XzFoWjI0LWF3VlN1cHJvM0dmWHpXaUc4cklxa1pTazVzYUZBODQ1Sk5nRDJRN1lmcEhkSmpESkVUTTQwdkItR0w2SXZnZ2hfSF9SSWxpcVFCck9XOEtlU193ZWJtb2VzdWhIbnR1WElqclk3UnRTY2ZXNzU0NmdTc2NOQkwxS2djTg?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPanhMTEN5cmRCYWlFeWtUNmhEOXE5XzZXYXBhc3lHdEZoSVllZnAxLS1adGt2a0ZIb25pcWJrN05FbE9QcldMblJjdEhISm13T29nUjlRWlE1eFpxX1E0WWd6Q3AyTWI4S0tKWV9aYWdRbU9XSUYxZmtVV0U4ZGtuZ3NjOTZSTkdKdFpZS1FRVi1GMGJHOWxiM2tuODh4VFp0THRzVDUzT0xLbG92a2kxZF82NUg3ajVmVjBNR3Vvbjhadnoxb1NNTkVSUmR4MElMWmlqbW4wLW0?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-11T05:40:57Z",
-      "likes": 65
+      "publishedAt": "2026-12-11T01:03:45Z",
+      "likes": 3
     },
     {
-      "id": "p_tech_news_719416947",
-      "title": "От ИИ до MIT: чему учатся онлайн в Университете «Мирас» - OTYRAR",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: OTYRAR.",
+      "id": "p_tech_news_1904445100",
+      "title": "Очень большой смартфон от Honor. Honor X10 Note с экраном 7,5 дюйма, батареей 8800 мА·ч и ценой око…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
       "emoji": "💻",
-      "sourceName": "OTYRAR",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV2djT0o5akV0dmI3dWR0ZzhzREI1ZkhCbHJqVVJTTXg4V2I3ZEpOandpSG4xUjVsWmJlQ2FLaVQ4NGxUeVdqbFVOcy1mV1JLNmZwSHJPWnZBMFJGVlgzRkdmVHhJMUlTV2YxS3BLYUpGOUxsSmprWjMyU2gwRUhzYnRJSTlPbnhiTmc?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNjJoSmRGaFdWN2t0bmVOQklRY1JxOVRwbEhqUXlYU3hHSnd4NTZDa1NDVmU2VV9FTUVFVVRTOUZrTG1fM2xOUmRiZ3VZN3lYRVVtaWVwOTB4MGRRMWQ3X1d3cEZlVzgxeEY5MEdUS0VzRFQ5UHNoOWhOUnpPR2tOZzVScWpPZUw5emp1UXlPNHAzWUw4czFKcWdrNno4R2tEZEFUUWhJU3BYWElKUzRNTVhvSkpWYTBkY3NJYWJKVExtSzI3OGJSYjNtemRZVVlQMzMzS0FfSDNUdw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-11T05:00:38Z",
-      "likes": 46
+      "publishedAt": "2026-12-10T23:33:23Z",
+      "likes": 26
     },
     {
-      "id": "p_tech_news_3840932297",
-      "title": "Компания Lenovo завершает поставку в Вьетнам премиальной линейки ноутбуков AI Yoga с многочисленным…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
+      "id": "p_tech_news_2375274864",
+      "title": "Глобальную версию ультратонких HUAWEI WATCH Air оценили в 430 евро - prospect.com.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
       "emoji": "💻",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdEFQN2J1ZHN1WTJCUzZZWlBMN2haV2pndnpXeUNMUmIxMFprNG40aFFabHF6OGdFWUZzemlBajZYSGpaeUZndEdBU1Fsd2MyaEpELWs3elJKOVRIT0NCZ1ZKNFUtaVdtclBsR2MwbDhwcEdSWkpJdHJkQm1xdVdXOWZWaEVqeWlGSjladFM3RUlYWnRPamhNbTJ6TkxELWdwcHlLdkVidm0yajJJSnNyelFybmliX2I0XzVmeTBn?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNl80MVVJWjBVblVzRnh1ZkdNQ0l5SWMtdTc2WHVhLVJmWWJuT01leG9VZmo1TE5PUnRtWGRYLWkxUFpLbGMyOVhyUW5maElCS1B1UExIZV9BYlM4Y3VRb3pMQUV4RnNSTWlfSkhKQ1NlY3FKRmFVRVFqWGtFNEl4OGZBa1R4ZVc2Rk5Kdm41MTJDeXlWekRZTkdIczVuQnQtWUN5eVJUbGlEaDZ1b1E?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-11T04:40:25Z",
-      "likes": 8
+      "publishedAt": "2026-12-10T23:17:35Z",
+      "likes": 86
     },
     {
-      "id": "p_tech_news_942951994",
-      "title": "В Microsoft заявили о переходе ИИ на непонятный людям язык neuralese - iXBT.com",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
+      "id": "p_tech_news_490434838",
+      "title": "Apple готовит по две версии iPhone 20 Pro и iPhone 20 Pro Max — с полностью безрамочным экраном и с…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
       "emoji": "💻",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeUNxOHVFMTdaYjJBR0M0VFM1OFVuUTdGSFJYM0piX3FSWURZT2VROW05OGFLclhqMGk3X3l6d1pYX1E1MDNIMmlld0VnWk5XaTVMX2N5RVZIaTlILVBsQzQ2ZEpYY09ORTBDXzlRTmNpWEFQbEl6cHFES3VBOEpXRHR2UExpVEVSX25hUzdDYzNGWk9YTEVqejliRHFJMkExb1hHX2dvaENOaW9nNTFqbNIBsAFBVV95cUxQeUNxOHVFMTdaYjJBR0M0VFM1OFVuUTdGSFJYM0piX3FSWURZT2VROW05OGFLclhqMGk3X3l6d1pYX1E1MDNIMmlld0VnWk5XaTVMX2N5RVZIaTlILVBsQzQ2ZEpYY09ORTBDXzlRTmNpWEFQbEl6cHFES3VBOEpXRHR2UExpVEVSX25hUzdDYzNGWk9YTEVqejliRHFJMkExb1hHX2dvaENOaW9nNTFqbA?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaDZ4a0h5VVBrSkRSWnp5LWpxbWoxcWRaeW44SFJBSU5FMVlDaVVuSUF6SzZ0cjI1cUYzQ0Vic0VIbEdmUzNwbWhLMU5kZVR0alUzT3VWYzFvV2ZGam9IdlRhWmZkZlhGa0laRzZyNUZqdEs1Y0FHbXczVi13UE5oUUZBamlHNHZYeHdlaDlTekt3NVVHR3dWX183dlFmenh6Q3Zqb0o2S0Z4WmhERVBoS29lYmxGRDNHd3ZMM1dRaTBaNzhsbXViY3NFa2JHTnE5Sk9JSzV5eTFPQQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-11T04:09:17Z",
-      "likes": 50
-    },
-    {
-      "id": "p_tech_news_3609486846",
-      "title": "Смартфон Galaxy S27: снижение характеристик - DGL.RU",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: DGL.RU.",
-      "emoji": "💻",
-      "sourceName": "DGL.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81eUFBV0VubUQwY3NpZGZVcm5ZWXdhcEo0LVBnNWNkWnl3bjZyanNZNFJtdjRRQ2VaYzcwMXpCc2xrdW1Rd01KTW1VeF9DWTdJbzFuWmxhcUpWUjhNbHpNd0Q0bDZpMUh4MnJlWFExWGZJYllk?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-10T21:54:53Z",
-      "likes": 70
+      "publishedAt": "2026-12-10T23:17:35Z",
+      "likes": 92
     }
   ]
 }

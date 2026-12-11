@@ -1,6 +1,6 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-11T05:49:45.462693Z",
+  "updatedAt": "2026-12-11T08:06:34.004099Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -27,17 +27,6 @@
       "likes": 26
     },
     {
-      "id": "p_finance_news_2555287227",
-      "title": "Российские инвестиции ограничены бюджетом / От редакции - Независимая газета",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Независимая газета.",
-      "emoji": "💰",
-      "sourceName": "Независимая газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuWmhnYnN3NEZfMU5IMEEwd0pUdThGOXNWNnRDc09ZWGdpNGdKTWt0Nno5UEpVNDBMZWRJZ3JkcGRQdWt6STFPRDc4Y1UySUdwdmVRMkxtNnRGT2JtS0NHRFkzZS0?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-10T17:35:30Z",
-      "likes": 8
-    },
-    {
       "id": "p_finance_news_3937957774",
       "title": "Лекция «Методы социальной инженерии на службе у финансовых мошенников» в Москве - Мои Финансы",
       "summary": "Бюджет, накопления и инвестиции без воды. Источник: Мои Финансы.",
@@ -58,6 +47,17 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-10T13:53:05Z",
       "likes": 49
+    },
+    {
+      "id": "p_finance_news_764028505",
+      "title": "Госбюджет-2027 принят: какими будут минимальная зарплата, курс доллара и социальные выплаты - Мінфін",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Мінфін.",
+      "emoji": "💰",
+      "sourceName": "Мінфін",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4RTNnMm9OOFZQelZ5V3Ixcm5tZ29QSHdpMHM2dXJlYmE5ZUVkR2lEV2QyM01XNlNEbTdEWHB4RG04VXpsVTR1MnpLQzJDVEhxbWdaazl30gFbQVVfeXFMUFRzcHRMVGY2NUFQMlNuWkZ4YVpKRk5GRmJaTmUxY0ZDMG0xaEdJbDh5ZklKamdRWlB4bjJ4Rzc5UHNOdnJlWWNFdlZkMTVUdUozdDlGRjFfNG0waw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-10T13:43:00Z",
+      "likes": 90
     }
   ]
 }

@@ -1,9 +1,20 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-11T05:49:45.462693Z",
-  "source": "google-rss",
+  "updatedAt": "2026-12-11T08:06:34.004099Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_nature_news_3637918050",
+      "title": "Горы Казахстана – не просто высота, а целый мир живой природы - GOV.KZ",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: GOV.KZ.",
+      "emoji": "🌲",
+      "sourceName": "GOV.KZ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LUEM1SXY2YTB2a2JqSjFHdldHTmduQThkcjNnYkdyX3d6OThlMEp5ZWVGYU5RaEdJMF9ETGF4WFJzeUpSbkZ2R2JTeXdPNVV2YnBXWWh5RmRESmh6N1pQZzl0WUJ3VUg0WHVScjIwek92QQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T05:34:24Z",
+      "likes": 70
+    },
     {
       "id": "p_nature_news_484496407",
       "title": "Дикие животные заселяют запретную зону Чернобыля - DW.com",
@@ -27,17 +38,6 @@
       "likes": 76
     },
     {
-      "id": "p_nature_news_2259206687",
-      "title": "35 лет Независимости: достижения Маркакольского заповедника - Altainews",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Altainews.",
-      "emoji": "🌲",
-      "sourceName": "Altainews",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOWV1Zm04a0stdU1wb2R3UUV5cmZpT1JJeDRvTGtaQVNwWXFkTVNrcktZTlhvSDNjQjRuSXlmYnZsLWdjQzlfZVpRQXRlQTN1bjlJampabkxBUFJQdjRSY3FjT3VReEFrX29HZnpIaHNyRUliNFJDX1V1aWJQQXZVTVJ4UUtTYldlSURrdkdBLXJrNXRDVWYybzFRRDJYYTJ3M3ViRg?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-10T15:00:00Z",
-      "likes": 79
-    },
-    {
       "id": "p_nature_news_1896219355",
       "title": "В нацпарке \"Тузловские лиманы\" собралось много фазанов: ученый объяснил причину (видео) - УНИАН",
       "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: УНИАН.",
@@ -49,15 +49,15 @@
       "likes": 58
     },
     {
-      "id": "p_nature_news_1664515791",
-      "title": "Раскрытие «золотых ресурсов» местной экологии и культуры. - Vietnam.vn",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Vietnam.vn.",
+      "id": "p_nature_news_2432185389",
+      "title": "На страже природы: как экологические добровольцы помогают сохранять окружающую среду",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: nia.",
       "emoji": "🌲",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVRaMGprRmNrb053ajVHNk8zaVF6V3oxUGd4RGZwVkJwMi1ZLXVaekprWDBvVXpyLU02dVY0OGtXWGRxNlFSQ05WX1hZd3hqSTR6RF94NVFjWjNNUUlVeHpFT2x1VE9NaURRSjJfeVdUZnpScUhWQ21YNFo4OWRLcFkzWDVwUWRfZUE?oc=5",
+      "sourceName": "nia",
+      "sourceUrl": "https://nia.eco/2026/12/05/154670/",
       "tag": "Природа",
-      "publishedAt": "2026-12-10T07:15:51Z",
-      "likes": 12
+      "publishedAt": "2026-12-05T02:43:00Z",
+      "likes": 84
     }
   ]
 }

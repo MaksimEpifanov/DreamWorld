@@ -1,9 +1,20 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-11T05:49:45.462693Z",
+  "updatedAt": "2026-12-11T08:06:34.004099Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_2825375682",
+      "title": "Самые мерзкие деликатесы мира: подборка реально редких гадких вкусностей - Выборг ТВ",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Выборг ТВ.",
+      "emoji": "🍜",
+      "sourceName": "Выборг ТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONVBNNU9MaDliekM0Tmt2QVlwUFNScUZQV3hYSU5wOGIybUhJLUNLZTJjUVlOSzZJU1pxWWlmUXhtNFE2QjRKTTFNU01POGtEVTN4dkM0OUlta0FEcDdEU1lRWDc3Q1E3OGZVWTVrelhLN3ZqZ0dzLTFBLVZjNUhwTTExXy0zd0llZDhPS3BsRlZjUnNjUWRES3BCa1MxRzNRWkJB?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-11T06:20:00Z",
+      "likes": 20
+    },
     {
       "id": "p_food_news_707525364",
       "title": "Хрустящие огурцы, обжаренная говядина и щедрость специй: готовим корейский салат вэ-ча. Рубрика «Ре…",
@@ -47,17 +58,6 @@
       "tag": "Кулинария",
       "publishedAt": "2026-12-10T20:15:27Z",
       "likes": 45
-    },
-    {
-      "id": "p_food_news_2060162007",
-      "title": "Что готовит Олеся на Новый год: любимый рецепт сырной закуски «Овечки» - Леди Mail",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Леди Mail.",
-      "emoji": "🍜",
-      "sourceName": "Леди Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV1E1eTJKa2lxR0FSbWhUazJjZHpFRWlXY29kT0ZpR3BXcXVLOTBvVGRHX29sNkE3bWNVS1lHRzJ4ZzdnSVZOaTh3Y0doWWRQUVJOV05RY2ZmN1RRMTh6ZVIya3BhSFg0Y2M4c1NieTloVF94SHFsZHVnWXBVRGltQTNHWWVrcTBGZ0NxOWIyalZqMnM?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-10T20:09:28Z",
-      "likes": 89
     }
   ]
 }

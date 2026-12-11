@@ -1,9 +1,20 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-11T05:49:45.462693Z",
+  "updatedAt": "2026-12-11T08:06:34.004099Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_fishing_news_1300544688",
+      "title": "Нижегородские рыболовы празднуют открытие сезона «твердой воды» - Открытый Нижний",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Открытый Нижний.",
+      "emoji": "🎣",
+      "sourceName": "Открытый Нижний",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTUt5NWpjLUtfMmF6S09RNTY0cmtPQVZreHFFSHVKVkltamhLUVk1Rkh3dU13WWw0MENQc0Fvd25VdnpfeTZ3bnpsMG1lajJwV25wMzFTWUotb2FLNGZWV2dmQktkTlUzRnBEY2RYdldrcTZCX0h0MWE2NnZ1QkEzSHV3UGxUMHdscUY4RkU0OGpsQ0R4QXRsWktSR2JlZC0tcGM3SVB3ZnlRVmhXMEVocTd3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T07:50:00Z",
+      "likes": 25
+    },
     {
       "id": "p_fishing_news_158797938",
       "title": "Для коренных малочисленных народов Красноярского края ввели ограничения на вылов рыбы » Запад24 - З…",
@@ -14,28 +25,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-11T05:00:41Z",
       "likes": 53
-    },
-    {
-      "id": "p_fishing_news_2222729208",
-      "title": "В Бурятии браконьер осужден за вылов 302 рыбы на Байкале к 280 часам работ - jurisora.ru",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: jurisora.ru.",
-      "emoji": "🎣",
-      "sourceName": "jurisora.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5XSXdWd2x1UU9lTnJON0lKZVhKV3QtOUFSRnRkQVJkdUlIVXlKcWtoTk1NTWRlb2p5X2UxR0hkTUlyQnd2bldVVXVjSV9JRlZhdXVvLXppWFlteUdyZmhxaTBJN3pKNHFnUHJlVDlxaWhpaEZFUkl6LU43VkhUZw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-10T07:57:25Z",
-      "likes": 38
-    },
-    {
-      "id": "p_fishing_news_751863748",
-      "title": "Новые правила рыбалки: с 11 декабря рыбаков Хабаровского края ждут перемены, которые многих удивят…",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: PROKHAB.RU.",
-      "emoji": "🎣",
-      "sourceName": "PROKHAB.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeHFYcDJDZE9ra19iYWZWZ3h3T0thRlpMOTVpREN4c1VRb3BoeG1fWjZYMFpISC1SN3pVcHo0R0xqRG9EV3hWazVzcFgwakE5U0NiMUIwcWFya1NTX2JpNTFMS2hBWEE1UlBMc2pVbnVRLTBsTGkxUUNmY19HYTAzOUYxSFJTSTdmOTdKSFZvYlc1aFpvaVJ3eENidmh2UXZ2WThtZFc5ZWZUTWluZ2FnTUtLUmFvZzA1SVZ2cg?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-10T05:59:09Z",
-      "likes": 66
     },
     {
       "id": "p_fishing_news_139244559",
