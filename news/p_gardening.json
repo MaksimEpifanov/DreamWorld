@@ -1,9 +1,20 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-10T19:44:13.188458Z",
+  "updatedAt": "2026-12-11T01:31:03.560316Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_1063665514",
+      "title": "В начале декабря дачники литрами скупают нашатырь в \"Светофоре\": всю зиму спят спокойно - урожай в…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Progorod33.",
+      "emoji": "🌱",
+      "sourceName": "Progorod33",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1CZkJHU0F2a3RjZDQ2OWVLYmxTVzlrSTNyd2tzMUFKLUlSUWtnQy1fOE9qYmdoV0l1VkJHS3p0bzd6MjhIOTZ3bg?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-10T19:04:00Z",
+      "likes": 60
+    },
     {
       "id": "p_gardening_news_1333619392",
       "title": "Обычная малина рядом не конкурент: эти сорта дают ягоды по 25 граммов и не жалеют урожая - Правда.Ру",
@@ -34,7 +45,7 @@
       "sourceName": "КУ66",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNWphaFhZckpTXzFnemRjbkoxOGM0WFdWZFlkWUdVVF93ckw3bmRYNXhpT3ZHS3laVXJSaERGaGUxS2lFd0NGem5aQWQ5ZF9iemZQRzR3N2NyRm1WN2t5OUlSbE9FZFJieTEyTEF3REo1ZVIyLXB4M3dsdnZ6azQzTEF5VWZ6cGdCbW5NOUdJTXZrN1VnSlhFdGFJeEhQTUhKcXlucFhzVURDZXFDR3lBRmxNSmI?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-10T15:31:46Z",
+      "publishedAt": "2026-12-10T15:31:33Z",
       "likes": 51
     },
     {
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-10T11:38:00Z",
       "likes": 21
-    },
-    {
-      "id": "p_gardening_news_4256880703",
-      "title": "5 овощей, которые я высаживаю под зиму уже 15 лет — собираю самый ранний урожай на зависть соседям…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Про Город Кирово-Чепецк.",
-      "emoji": "🌱",
-      "sourceName": "Про Город Кирово-Чепецк",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GRk9ORlIwaUdmSEJUcWVTcVg0TnQ2MHZGMXR3QWNHeXgtbDBya2NuUF9rVzBkUWRBaWpwYWVSZ1gxWm92YllHbQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-10T09:10:00Z",
-      "likes": 17
     }
   ]
 }

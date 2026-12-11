@@ -1,6 +1,6 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-10T19:44:13.188458Z",
+  "updatedAt": "2026-12-11T01:31:03.560316Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -12,7 +12,7 @@
       "sourceName": "castlerock.ru",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZXNaZHh1UDc1TzlNUzZyRWRNVWlibjZrWl9KOWN2X3BHTjFVb010TURnQVlGcnFwYzQ1aDJTM1dDSlFpUm9leV9POFdkcVZDTFcwcHJsYmFrd3FvZHplZDBVNzlvSGRtQ1BsUU1DbzIxRkpaNTgtV3dIdmEzelA2QVdzQXhMYTVrTkZvbUN5MDhPSVJOOXdqaWx2bmZWV0c4WWc?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-10T18:36:38Z",
+      "publishedAt": "2026-12-10T18:36:15Z",
       "likes": 44
     },
     {
@@ -27,6 +27,17 @@
       "likes": 56
     },
     {
+      "id": "p_music_news_2046989205",
+      "title": "Руководитель брянского ансамбля народной музыки удостоен медали Минкультуры РФ - prospect.com.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: prospect.com.ru.",
+      "emoji": "🎵",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ2Jfb0NDbVFvYlUxZTV0MG5hSXVIbElKbm1BMkhJYWIyS01hNExDVUJET1RTR2R6cWgyay16SDAydzZIMHpLdElOc2dsMVdaNlVRdWRsdEtJS2xRYlhUTmJtdHdBQWpZd0gxZ1lGRG85RWFFdFFhUWRMT2FXazZianA1d3JwYjNOYlZUQk1Jc21DMHNqZlhVckVZellqN25DVHNtd3dGbVhyaHlIVmdTTDRMN1gtQVJubHBtdA?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-10T15:19:04Z",
+      "likes": 50
+    },
+    {
       "id": "p_music_news_849536720",
       "title": "Pink Floyd установили рекорд в чарте Billboard 200 с альбомом «The Dark Side of the Moon - Soyuz.Ru",
       "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Soyuz.Ru.",
@@ -39,25 +50,14 @@
     },
     {
       "id": "p_music_news_1610673033",
-      "title": "Концерт Владимир Ждамиров в Казани — Максимилианс — 10.12.2026 18:00 - zur-kazan.ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: zur-kazan.ru.",
+      "title": "Концерт Владимир Ждамиров в Казани — Максимилианс — 10.12.2026 18:00 - https://zur-kazan.ru/",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: https://zur-kazan.ru/.",
       "emoji": "🎵",
-      "sourceName": "zur-kazan.ru",
+      "sourceName": "https://zur-kazan.ru/",
       "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wWFdhNTNtRGlVb1lmREVwNGx1MkVRMTlkWFEyV1IxUjRXekNtZmZaWGRQQmloQi1vSEljTTNCOGhPb1VIZDMzY0lLN2piQVZGcERNcHZ6aWRMemxiUGtDSkc4UVZRcFNyN0ZpdTJHZw?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-10T14:02:17Z",
+      "publishedAt": "2026-12-10T14:42:43Z",
       "likes": 31
-    },
-    {
-      "id": "p_music_news_1233939312",
-      "title": "NewJeans выпустят мини-альбом в 2027 году после работы над музыкой в Копенгагене, Лондоне и Лос-Анд…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: YesAsia.ru.",
-      "emoji": "🎵",
-      "sourceName": "YesAsia.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Od3Myem12RjBzXzkzLXJ1SlQzMkNweXZTSnJ6ZGRZaGZZQlBqSjZ1bW0tZE8wN25ocVJlb20xZkVxRXk3RWNaZUMxYjZ4M1U?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-10T10:11:33Z",
-      "likes": 76
     }
   ]
 }

@@ -1,9 +1,31 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-10T19:44:13.188458Z",
+  "updatedAt": "2026-12-11T01:31:03.560316Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_selfdev_news_2372076713",
+      "title": "Мотивация развития партийных членов в частном секторе — Часть 2: Усиление роли политического ядра в…",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Vietnam.vn.",
+      "emoji": "🚀",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbnRGUHgyMWp2NDQ2Q3FvZFgxMnREZWhVTWVhVFVLMUVGZnY5amlVWFlWQlRYazQwNnNuLXJOY1NrX0JGTjFaZmZOMm5oenFBSWdpcUdycXUydUhJNUJncHd1QXVwQ0lHc2pROTNTZzhXNHRHeElwWGRDMDFCSDRPaVpieHUxUFJhZWVuSTRKQm5hMV9xaTZUbWxQMURIZnlHUDhsRmpzNnRsMG5JbHpGaVJBcGpUbFZVOVNRUTJTZ2VWNG5vd0Rxa1VETmNZZUJDNTBBT1NEU19XQ1YtOURLVTV5YmM?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-10T22:55:38Z",
+      "likes": 89
+    },
+    {
+      "id": "p_selfdev_news_859546684",
+      "title": "Удостоенный награды CSI два года подряд, продукт Maca Dai Viet подпитывает стремление к дальнейшему развитию бренда Ong…",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Vietnam.vn.",
+      "emoji": "🚀",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNl8xQ0NpQ3VUeXRnclJSR1JlUktzbkpiY1l4WV9rOHFxSXItZDN4YVlORk14SEJuOXhvYlVMT3RlelUyVjNaa2FaeUFHVVR1cmRpOXliWHZyYmtQSktoSXU0am9aOXFhTWtnQzZ0V1E2WmtYNFNieG4xT0RVSk0wcDVSbm1sb1pIdnVENEFhVmJsS3liYzZhcmJfMEpheGZJcVA3Q0x3S1N6OWJoTnoxeWlrbndscHFrclpoMFpUWXhvc08wSkpHSlhIZGJjWmR2b0ptdC0tYw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-10T07:42:38Z",
+      "likes": 45
+    },
     {
       "id": "p_selfdev_news_59103045",
       "title": "Как сохранить юный дух и интерес к жизни после 70: 4 удивительные привычки, которые работают - Своб…",
@@ -36,28 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-10T05:38:00Z",
       "likes": 51
-    },
-    {
-      "id": "p_selfdev_news_4159210912",
-      "title": "Итоги развития сельского хозяйства подвели в Северо-Казахстанской области - Новости Zakon.kz",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Новости Zakon.kz.",
-      "emoji": "🚀",
-      "sourceName": "Новости Zakon.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaUtfRnVxMXY2YTFMVUdQWnZ6NDVZUVFnYW9OQWZWbUZEX0R0ay1JbXQyVTk5R0lHQVd6SnhLSmdsWkducjBNTVRmZE9ESXZXTkozaEJWdURSOXBjUHEzME94bEYwTGROOWsxMVZoS0Q2NjlRQ0RvRDI3MDNlb0JSbWlvbjlZVkhaOWZ4LVFkczlEZU93eXFCUTFWZWJlQlduMmg0WDMxTHFuVHRQdGdSNTRWaDBTTFhpSGpv0gHAAUFVX3lxTE1rRHdoMW02LVZ2TnlGdmtyNWpqRFhteVlXbXp0bmwtMklaanNYR04tS3NSeGhRQ0ZrcUtNOXFLLXZBTHEtbFJCQko0YkppaWFkdGFyWE50dDdsUHJ0bXV1ZnRCR1AyU0o2UlB2aEVKQ0FROW1mZENLTGwxRVFpaWlKNTZPaHMxMDBlVW1GbFZOcnNzVW1xWVJodzJCRTc3eU1OaWN5eExONF9NYVpNbzRxcXY2blVBMHpzczJrUzRiVw?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-10T04:21:00Z",
-      "likes": 37
-    },
-    {
-      "id": "p_selfdev_news_793997030",
-      "title": "Рабочие чаты и уведомления крадут продуктивность: эксперт объяснил причину - Liter.kz",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Liter.kz.",
-      "emoji": "🚀",
-      "sourceName": "Liter.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPamRCYmZQZXh2UVNVZEx5SXEzUFNGRFM4YlFyekxwb1hlZ1IyODE5NDNSaXBFSmxzazhUZng4SElnYTV5M05WTUUwS1BPbktfcXgwbmV2MjJnWTZzVGd3Z19Ddzc0dzh0V3ZyQXhRV3BjeEYyTV9DSDJja3JoREdMWks0SV9fdzRKQlM0bGZ5bnViRDUtMGtLSzIwU2tLQWI3WmhYSjNZWWXSAa4BQVVfeXFMTnlwVS1VTTlRUF9hLTNnUEt6d0dOb3dIbDh4amRpbjZuN05BcW1EYmRXcG1adjhGemYyVDVramIwTVIxRGxkOHpOTkpQR1pENW9LdlhXRFJLc2ZwdWo3RmNZbVpVcDRYV2ZqdndWSWpNSDhFZzNFS2xackkxaEg5U0Fzc1NaMTlDNWlpX3RId29PQTN3MlRkZUhoazUyZ2VPa1RyTHRPSUw4Z0pKZWR3?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-10T00:25:35Z",
-      "likes": 42
     }
   ]
 }

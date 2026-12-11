@@ -1,6 +1,6 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-10T19:44:13.188458Z",
+  "updatedAt": "2026-12-11T01:31:03.560316Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -12,7 +12,7 @@
       "sourceName": "Казахстанская правда",
       "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44SFNnTmlVRmtjeEM4dF9sVnRTX1VKbU5TMUlSM2szZjUxN1BZb29tYTI5a1A2SGF2LWhlU3FmQWl3MGlNMmlLS0dnSUk0TEtNSDlnd0dzcnNqU293cU41VW9leEdoVTJGRHJrTzNTQ0h5NmJZ?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-10T18:18:14Z",
+      "publishedAt": "2026-12-10T19:33:47Z",
       "likes": 80
     },
     {

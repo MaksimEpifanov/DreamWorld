@@ -1,9 +1,42 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-10T19:44:13.188458Z",
+  "updatedAt": "2026-12-11T01:31:03.560316Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_1385514417",
+      "title": "Ветеринары из Ростовской области спасают кошку с переломом таза - DonDay",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: DonDay.",
+      "emoji": "🐾",
+      "sourceName": "DonDay",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbHZxeXNRQkUwYXpuY1RyWW1xMWtHYVpqWS1rNlhxNFlRemZEX2FqS0lzYXM0cl9xaWxRcHdfVnRWYWdnUlZpejJQbWRPYnc0UjNfZFhTUDZGdWZFZVlvSUVKa3E4a2tCT093MFkwS2Zqd1lxdGNTeWNxVTFEWjRfRDJYM2ltZnlwOE1wbmNXOWhDelBINVJ0eUxWWXNnTzI2NHZuTkYwNEJwQQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-10T21:00:53Z",
+      "likes": 73
+    },
+    {
+      "id": "p_animals_news_2268501052",
+      "title": "В Барнауле крупнейший кошачий приют России нуждается в помощи - prospect.com.ru",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: prospect.com.ru.",
+      "emoji": "🐾",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeEpXOGFXODBZa3lhMl9iUzNMMmJ2Sk5FX1E5Y3h0R2FuUFhjNXhmMGJzbWdzRTZxd1RFLVl5QXh6QXRDMkM4ZHFsMmdLN2pQOE5lNE5tOWRVV1B3SmE2UTI1NHZTUnZNZ25zQUpwanA4aHE4Y2pCYlgzRHhxaGtZZW5lcjdpQnROa0tndHJVT2hrdzdlMW5tYUpteUJCbU5nQW1fZzMxRXNYTm15NzRF?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-10T20:13:11Z",
+      "likes": 26
+    },
+    {
+      "id": "p_animals_news_4080042092",
+      "title": "Парк‑приют «Земля Прайда» под Клином завоевал Всероссийскую премию «Экопозитив» - radio1.ru",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: radio1.ru.",
+      "emoji": "🐾",
+      "sourceName": "radio1.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWkdIbTA3SE96eDBQN3ZodFpXOEE0SzBkWUx5bHFQTkIza095VnAxNjhXUVAwWTlhcDRHMlJBVnRSVnlMRkFuMUE5dFhnckEyaWpaOGYzbE51dzBqZl9aQlh3NFlDdzFMSUFNTE9va2V0UU5KZlpEQjRVeThTZXJhOUExcjl1em05V2VzSHp5NXlGcDFETzNRc3UzUkJNVlA1cXAzYmhGajRzQ1RXUmI1akZnYTU?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-10T19:56:12Z",
+      "likes": 7
+    },
     {
       "id": "p_animals_news_2813110342",
       "title": "Вместо боеприпасов – два котенка: бойцы \"Хартии\" эвакуировали малышей с помощью боевого дрона Vampi…",
@@ -25,39 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-10T16:00:00Z",
       "likes": 11
-    },
-    {
-      "id": "p_animals_news_2510933806",
-      "title": "Международный день прав животных отмечают 10 декабря - Национальные проекты России",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Национальные проекты России.",
-      "emoji": "🐾",
-      "sourceName": "Национальные проекты России",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVl9idk52NjNROE5TR0d6WG9kZU1pd0FEWmtBaElTckt5S0NjSlRLdndvNmRxSk1GT3JJVWp0UGdqdDZIb0dHUkpxNGJwQklmRjFKMHVHTEItSXdzdHZqWVg4WGY1Q2R2SkVURG9HYXB3a3B2dEthbWI1TktzQjc1WHkzTDJlY2N5M25BVTBWTm82SllZWlY1b0VnZVlKTlNVWGlRM3QyMWFuTUczakE?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-10T15:58:21Z",
-      "likes": 40
-    },
-    {
-      "id": "p_animals_news_355213227",
-      "title": "В Харькове ищут хозяев для четырех эвакуированных собачек - dumka.media",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: dumka.media.",
-      "emoji": "🐾",
-      "sourceName": "dumka.media",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWFliaUdlbWUxQjR6blV2UF80cGVJc0ZsYnFacFFBN3Rid0s1Y1JIUEsyVE9fM1RrNkRxVlVHQnl6VHQ1SVR1amdnUjB4Rkpkc2F0cXlkeTZtbm1uZnVZTFZ1ZHh3U3ZZTDk5enYxWjVKQkl0NmNYNUJ0OGJUaE5JVDE3UTctVkh4emI0YUZXbWRvcDhHdVMtdng3VlpjZ2piRUZ6UFRqZElHSnB0bXc?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-10T15:23:29Z",
-      "likes": 27
-    },
-    {
-      "id": "p_animals_news_4110875317",
-      "title": "Сотрудники Госавтоинспекции и дети из Дно помогли бездомным животным - prospect.com.ru",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: prospect.com.ru.",
-      "emoji": "🐾",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPekxjSjV3QVRaS3kxSEVRZ29mcktuRVc0VnV3X2hBanFCNkNVZGZ5QVJ5c1pNRXBiRlJrejFxMm0zb2N3bi15TlNoYUlpVksxRHV2YVBOWk9OZ3o3R1RnajNwUFhRWEdBZ1BYZXd1UTJIcmZHWllmT3ktdHFJb2NzUEpPR0ZZakNiTGtOTGprRDhTcVVIMS1mTWhZTmJuZjMzQ0hva0MxbE9LcmVmNFJ0Yg?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-10T15:01:32Z",
-      "likes": 85
     }
   ]
 }

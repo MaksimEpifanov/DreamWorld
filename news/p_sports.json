@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-10T19:44:13.188458Z",
+  "updatedAt": "2026-12-11T01:31:03.560316Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_416645730",
-      "title": "Сидни Кросби назвал потрясающей результативность Евгения Малкина в НХЛ - StavkiPrognozy.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
+      "id": "p_sports_news_2079591458",
+      "title": "«Сиэтл» передал Овечкину клюшку с автографом главного тренера - Newsroom24",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Newsroom24.",
       "emoji": "⚽",
-      "sourceName": "StavkiPrognozy.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdDNEZ0pNbHlYV3g3ZVNhRlhGZDNJYjE2RzlHOGM2RUktc3d5RTBDbGRESlc3SE1xSlZYeE5WcWpBandVUFFNcVFISUsxZlBkR29EbUwxRkJacm9lLWluUWhHc1B6T2o2dTZXTTFYR1JTMjhiaEJFVXNQdmVYa1pjT1JuaGlpZHVER3dRdVVWSG5FZmwtWHQzQmZ0VGVyLUotM0U4aUFwV2dTSVFfYUk5Y0xwYW9pTG8?oc=5",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDalpZSG5Rck5UWjlpNjd4aU9BcDlHYWdMV3ZNdWxCOGNLektlR1pSTDlYNFlRVmp4Ym0xNG5FQUMtSTlWYkFMTUtpV3VxY3IySUxFdXJqSkUxNlZ0VWdHMzNQcE9GSXVF?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-10T18:36:32Z",
-      "likes": 61
+      "publishedAt": "2026-12-11T01:08:24Z",
+      "likes": 50
     },
     {
-      "id": "p_sports_news_1438639231",
-      "title": "Летанг назвал Малкина будущим членом Зала хоккейной славы - sport-express.net",
+      "id": "p_sports_news_3402883778",
+      "title": "Барбашев забил гол в своей 700-й игре в НХЛ - Sport24.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport24.ru.",
+      "emoji": "⚽",
+      "sourceName": "Sport24.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbUFnWVBfYV9GOHhpamlKczhrS3dIU3kxX0Z5bjNhN2g0VFFWWkl3SENBSnAtR2FzaVhQc1dycWVrZjZPamVSdllXMkJJSWE0T3RPblRJcHV4YnZFTjV3YkRHN3l6ZWdfdmtleU1WWW1HT3VIWmtYNkFFdF84SWNDSE5GQkZONHF3U2dyddIBkgFBVV95cUxOS1dfV1JzUG9Tb3dTWXhfLUJJMDhhakVhYlVnZFZadjdvamZxbXUzNU5GZkJnd1hyVnVxaE1WRG5FMzFaUlJ6b3kxcjJXRWhoNlo5TUNlMUVDOFhXTkNoQ2xrY2dPYWs4S0U5SFdpZXJrYmJKa2tTcFZNX0ZjeEo4d0g1YnJld29MblVieGRWOHRZZw?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-11T00:58:31Z",
+      "likes": 3
+    },
+    {
+      "id": "p_sports_news_477969115",
+      "title": "«Сиэтл» подарил Овечкину клюшку с автографом тренера и попросил ее не перепродавать - Матч ТВ",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
+      "emoji": "⚽",
+      "sourceName": "Матч ТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNlRxZmhucENucjdGRS04bWVNMjljb01KbmZkX0lvaVZBVWNWYlZ4X3FHclNMQXl4S1RCYW55T01uWUR5d3F4T1hUcnI3eUd6RG91MkhfTmMxZFduNHB2X1dpMmFfWXowenVUVjA0LXU2RzAtejU5aW15eTZCSUdMOC1xV29EVkV4R2FUUmdLekZXMWtaM05CSi1lRVRfR3U0MWVhMGpvZU9OS051cndSaENIdHBuMkdOYnVjblpCRWwwaDBuOVV0cmZmakY?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-11T00:41:33Z",
+      "likes": 20
+    },
+    {
+      "id": "p_sports_news_2435889488",
+      "title": "«Сиэтл» — «Вашингтон»: во сколько начало матча НХЛ, где смотреть трансляцию - sport-express.net",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
       "emoji": "⚽",
       "sourceName": "sport-express.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX25HNkprU3p1ZXY0RHFlZklUWWlBU2hVM1BFRVdINHEySTNDZGE4WmRQTklVOW92QTA3eWRpYVVfb0VDbEc4UVAzRzJWWVRieDlHajVnelQwd1FrRkVnYnhJaUVLT2NwNFJ5U0NuTXVfbGd0VlRFUUR0d250ZFFBUGo2ellxX0h3MUF2S2lGOFF1MXBvUzZJTUwyNF9Pd2xxX0x2M2k4ZVhoemw5UExCZUgyakdnUQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZUJOSUw4b0Z0a0IzS19rWHQ1TGVJS2I5R3FTVGdYRmkzYXh4Y0lNUTlncU85NUJFcUpCTlFaOF9uMWxxaGNYWnJJMlR2dWVZek9SS3dhb2Y2VmM1dWRGQUlYN2dZNkZSOTRoUF95SzhFVWhmQ0F5TzBXRjY2WlZ4S2J0MVVaOTZjZVJQSVlkMmZWSEc0VWpyTXBGSG9MR1pRSVJfNGhmYWdhMkptc0hCMC1aNF8wZEdkXzVUN3ZJbUlaTWhkRXdLUHRXUkxMb3ZrbXVlUFpUMDJDQQ?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-10T18:04:00Z",
-      "likes": 69
+      "publishedAt": "2026-12-11T00:30:00Z",
+      "likes": 9
     },
     {
-      "id": "p_sports_news_3143537279",
-      "title": "Топ-события пятницы: финал Гран-при ISU, Овечкин в НХЛ, футбол, НБА и биатлон - https://www.champio…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
+      "id": "p_sports_news_1561070039",
+      "title": "Сиэтл – Вашингтон: смотреть онлайн трансляцию матча НХЛ в прямом эфире 11 декабря 2026 - Metaratings",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Metaratings.",
       "emoji": "⚽",
-      "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOcHN1STNrWUY4a1B0eFlpeU83OURFYmpXZkxoMWpKWUZUOUVsZ001RTNVU2NiYWtOR1VrTUlzNG91alpTSnJEam5WajIyNHNaVFczOGdKVk9oQThnSlZCRF8wejBZTEp5NzlMTFJNM09NM1B4Y1VNendOUkZSXzYtN19kMmRudXNkclFKOWhVMDhWTGljeWcyaVpRV0RBc1lJdV9LOEh6NHlTYWh1QUIwNi1vOU94aHlmOHlLOTZXZEk0VHdwMzJ4VmxIV21KQUpUNEZNaHdnU3FTOGZQOEdhaEk0TFpfeE9TRFBncmNGeTdQZzBtUlliZ3NR?oc=5",
+      "sourceName": "Metaratings",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdGNxWW1QaWF1d2NCOFpGdmZpT3NLSEMzOGhCS0ZQSDhfSHJCVVJENFFHLUxVem9GRDBUSHBhQkNMTHd3dklOQzFLU2VKa2dBQXY5OVVuZXQtNnFFQUdNX0d2dTFiazR4VU9IR29jUGZmMmQ1SVA2Q1Y3YTJoYWc2elEyRDNwa2xGRHc4WFFTM2dteFR3N0hjc2hTTTlzM1JuTFFoSmtIR1JGcGp0R29hR3FWZW5RRFVFRnhB?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-10T18:00:05Z",
-      "likes": 45
-    },
-    {
-      "id": "p_sports_news_1957953655",
-      "title": "Сборная Швейцарии по хоккею будет бойкотировать матчи против России на чемпионате мира - Sportbox",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sportbox.",
-      "emoji": "⚽",
-      "sourceName": "Sportbox",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQy1ZSjRTc1YtS252WDlzV0pOTXQ4LWljWEQ1SGFueXVmYnM1T3k0YzQyUDBydmdyU0dzbkdFX0V3WERsN085NjFONUp6YzNDcUt6emFmMU9fRjlHUk9JZHliNHMyMUlKakZ1TnhwTUZuSnY3Zl9LckhXRXFJMzc0SEVGdUJLdXlVLUZmeTA5X3dVaDd5UGVWU2ZBRjMzeGY1OGN4ejJjbHFibUw0aXloQVdWd3o5Rnd1ZFYzUFFuMzVSMWJVeWxTeTlfTVlyMDJuVXk1Q0xabVVYU0xIdWtWMGZXbGMzWFpR?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-10T17:46:15Z",
-      "likes": 29
-    },
-    {
-      "id": "p_sports_news_1151229727",
-      "title": "Психи из Эдмонтона захватили НХЛ 10.12.2026 - legalbet.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: legalbet.ru.",
-      "emoji": "⚽",
-      "sourceName": "legalbet.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9kaDdhVURPYm94dEd6M1dRWGxFQ0NOMEctTFZST0duWDJaME45amQxcDNlZ3RhWGFHNF9tNWFnOVRPbno4NHdn?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-10T17:30:48Z",
-      "likes": 36
+      "publishedAt": "2026-12-11T00:30:00Z",
+      "likes": 24
     }
   ]
 }

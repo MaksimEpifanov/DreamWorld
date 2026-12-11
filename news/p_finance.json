@@ -1,9 +1,31 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-10T19:44:13.188458Z",
+  "updatedAt": "2026-12-11T01:31:03.560316Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_1787418675",
+      "title": "Ханой, Бакнинь и Хатинь лидируют по темпам выделения государственных инвестиционных средств. - Viet…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
+      "emoji": "💰",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQWpJM2NsWER0TExDZlRHX05JY3VvZ3J3STVJYXJJa0s0LTFGa2hscVRfU0o3c2NHQVlZeWRpODlpaEx3OHA4eGJkTzlNM0JPWDhmRHE2NjBkN2RhM01tUmFjMFNqaFZQYUtyaTFDSE5tVFc3NzdDWVRGYTZNbWxRU3NaNlBGd2tySVBiTU0xRFRuM0E?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-10T23:58:51Z",
+      "likes": 26
+    },
+    {
+      "id": "p_finance_news_2555287227",
+      "title": "Российские инвестиции ограничены бюджетом / От редакции - Независимая газета",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Независимая газета.",
+      "emoji": "💰",
+      "sourceName": "Независимая газета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuWmhnYnN3NEZfMU5IMEEwd0pUdThGOXNWNnRDc09ZWGdpNGdKTWt0Nno5UEpVNDBMZWRJZ3JkcGRQdWt6STFPRDc4Y1UySUdwdmVRMkxtNnRGT2JtS0NHRFkzZS0?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-10T17:35:30Z",
+      "likes": 8
+    },
     {
       "id": "p_finance_news_3937957774",
       "title": "Лекция «Методы социальной инженерии на службе у финансовых мошенников» в Москве - Мои Финансы",
@@ -14,17 +36,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-10T15:35:06Z",
       "likes": 29
-    },
-    {
-      "id": "p_finance_news_1043759132",
-      "title": "Инвестиции в экономику Вологодской области превысили 162 миллиарда - prospect.com.ru",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: prospect.com.ru.",
-      "emoji": "💰",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTndwdmIxVEJmYUxLZkxGQjQwZGlSTXozNXdsVGdwTjFoMXNITnFhbVVKbUxyUG1WMmRKT00zT3BpSURUSm1LMl9mNGswS3JqRWk5bHNhZ3I5MmVLMzNBeFEtMGYzSm03cWNVYW53VlcyNzl6YkhLRjF1Ym5NSXVnRDU2YlVSR2hXQVZNTno2SjlUVVVCUjJua2s1T01pWHRQLVJ3WTcyTy1KakoyZEE?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-10T15:19:04Z",
-      "likes": 27
     },
     {
       "id": "p_finance_news_835952432",
@@ -46,17 +57,6 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWWU4Q3R2S05Fai1zYUNNVzNGc2tqUHA3N01oSHExc2VyN0cybGVrNkRqRUk1RjUxZUoweHR5ZXBHSXVJRzNNSk1XX3d1UGJITFZhV3Eza0dwckI2dEN2WDdwNTJSVkQ1SkhuQUduTWotZW9qRDZlMzRsSmZPTWVRSEJicVhJenFXQlo2MmZSNG9YSnRQWkVDOXJ3TV9yd0JvOXZqWUtiazNUUWozeURDLUVEMGg?oc=5",
       "tag": "Технологии",
       "publishedAt": "2026-12-10T13:27:41Z",
-      "likes": 33
-    },
-    {
-      "id": "p_finance_news_4004823085",
-      "title": "Экономика Москвы переходит от фазы адаптации к кризисам к экспансии - Выбор народа",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Выбор народа.",
-      "emoji": "💰",
-      "sourceName": "Выбор народа",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPclh0dElBTXRMRVdIeDZ2Y2pkNmNXRVJFQzZsZGtxV253blJJNE4xRG1neHB4WmNidnpiZzB2Wk80aWtqVk54MmpUSXczMEhOanh0YlhVTzMteGw0dVJsVDVPc1R4Q2lnT0FxdEhtTlh6ZzUyNy1HU3FEcHY3ZmdRUVBhUS0zNVpfelg4NndWa2pyQ21rQW9acTkwT3ExNWlkcTV0NzRpSk15ZmlHSmpMeW94UjBOel9ONmNfTmxhUWpBMWpicUtYbg?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-10T13:02:52Z",
       "likes": 33
     }
   ]

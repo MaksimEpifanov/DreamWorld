@@ -1,19 +1,52 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-10T19:44:13.188458Z",
+  "updatedAt": "2026-12-11T01:31:03.560316Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_318137027",
+      "id": "p_tech_news_147686328",
+      "title": "Amazon готовит россыпь мобильных ИИ-гаджетов — среди них могут оказаться умные очки - 3DNews",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: 3DNews.",
+      "emoji": "💻",
+      "sourceName": "3DNews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE1IMW5WcGdIMEppQzdnZllGcXpKWGNwS2t5d1FtTUpLZEp1TXNFcWFtUzRqb3lOemxzYUtoY3h30gGuAUFVX3lxTE1JeGdJaGNLUWR3bTlaLXRxVmd4UUJPcnQ3NVNNLUVCNDlIaWVTVlZzU25WZ1lJUnlpc2d0REdQd3I2X1pHVzhGcWMyV0RJdG44UFZ2S1ZMbHZsZlR3MDZzR0xJSVdlcFJ5QTlWQV9VUXlwNWJPYkRCRDR4Y1NRM1VHSlRyeUpGcTQ1WV9QS1dnRFR0M3k5ODBkeFp4OVFLYmNfTnVDREMwcXNNb0wyZw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-10T21:47:00Z",
+      "likes": 47
+    },
+    {
+      "id": "p_tech_news_3039191498",
+      "title": "NVIDIA представила технологию Reflex 2 - prospect.com.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "emoji": "💻",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbVhEQXZEaTBZTXo4S1ItY25SUDgwZzdkemVMMWY4VEpiZWs4NlhYMEw2RjVfd3VZMEpjNGE1dHljM0JsZUhRZTF3ZkxYenFiZ3dqTEl1YlRFU0pSaDNIQ0NHeUM5WHp5akJONDhFN3A5UVNSRmdhTnc1aUFIQlQ3RjBEb1JHZUtr?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-10T21:32:54Z",
+      "likes": 15
+    },
+    {
+      "id": "p_tech_news_2508360347",
+      "title": "Apple готовит по две версии iPhone 20 Pro и iPhone 20 Pro Max — с полностью безрамочным экраном и с…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
+      "emoji": "💻",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeVY1Q0o5UzFpUjVMLWE4QWNjbVMyT0UxQlo3OXUtT24yYkpCbHR0VWtJZ2pqM1NQV2xwUVRWQ3Z0bm93LUpPN1ZXUGQzdjRuWS1sb3RZUTF2REQ0am5BNnRtR2F3a3o1T05DUkVld1ZoNUpvSFJrV3YxUFV6bTM4M2YyU3VTVlhYcWNtYXVWR2U2b0l4NEwxNnZSMUFSNFJhTGxJRTJnOXJNa2NHbXI5NFFsSmxPOHB1MHpQVEdySUNrM0ZjRklMXzl2ZmZhOHFSWDE3a3pYVldKVjU0TzFEZdIB5gFBVV95cUxQZ1VfTmpiY0trM01USXBZZC1CdlVvYXJRSUZCdlVIQXVhZHRURkhnSlFVYl9FekpwaEx2d1g3bzZQTURJRmpDV1VvdVJNSWh0aWVwZVZnY2xUVl9Zc183S1Z3YVJfOGdLRkthYkRCUll3bGhoNmhhRFlEcHRHVlJ3WVRRVGZqQXJXWVE4OW4yR2MyNlhQbHJNQS1pSVdLYVhPSy0tVkZ2aWdub0VaUjBIMHNMVXZZbFRSUjhBUnhmUGViUW1STUlINHRhb0tRY2hRVzFSaGRZbk1aUjRWN19OZk9ta1BOZw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-10T20:45:00Z",
+      "likes": 86
+    },
+    {
+      "id": "p_tech_news_2782839229",
       "title": "Кризис в сфере компьютерного оборудования может положить начало новой эре оптимизации программ - 24…",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: 24 Канал.",
       "emoji": "💻",
       "sourceName": "24 Канал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcFFmbkdiYVQ0NTVQRmxFTnVhaG5XcFdqdWVBNzgtWXg3T0tRelcyV1pyYnhoVDJOX25Ebl9CSVBidjk5TVc5dnpoOTFnbXRKVVhVazBQdUpKelZyT3AtdG1OWHBucWEyVC1UZDEtYXRyWTFNOElxVFB5VWdnUmxZM2cwYzBuN0lCZUxlYlpGY0Z0OVBqcWJhRjJNcXNuNU1zNDBBRlBYTdIBpwFBVV95cUxNcFFmbkdiYVQ0NTVQRmxFTnVhaG5XcFdqdWVBNzgtWXg3T0tRelcyV1pyYnhoVDJOX25Ebl9CSVBidjk5TVc5dnpoOTFnbXRKVVhVazBQdUpKelZyT3AtdG1OWHBucWEyVC1UZDEtYXRyWTFNOElxVFB5VWdnUmxZM2cwYzBuN0lCZUxlYlpGY0Z0OVBqcWJhRjJNcXNuNU1zNDBBRlBYTQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVDZpSmxVeEk2UVFFWnJLUEhMbVVZTlRObHVGT1h2X0huY01ESTZwLUZMTlVkb2t6S00zWWg3aW1ENDFtOVRWSkN6ZXhkLUtNdWRzV0dvMEZHNU9fd0J2aHZ3R1o0NnpQMWZ5cHJRZGV0QTVJbUlwUEtUQXpVRFpXLVFNellqT0REaDNsOEgwM2djTUJQdHZKblgzSHZTaXNFX0HSAacBQVVfeXFMTXBRZm5HYmFUNDU1UEZsRU51YWhuV3BXanVlQTc4LVl4N09LUXpXMldacmJ4aFQyTl9uRG5fQklQYnY5OU1XOXZ6aDkxZ210SlVYVWswUHVKSnpWck9wLXRtTlhwbnFhMlQtVGQxLWF0clkxTThJcVRQeVVnZ1JsWTNnMGMwbjdJQmVMZWJaRmNGdDlQanFiYUYyTXFzbjVNczQwQUZQWE0?oc=5",
       "tag": "Технологии",
       "publishedAt": "2026-12-10T19:00:00Z",
-      "likes": 40
+      "likes": 58
     },
     {
       "id": "p_tech_news_1215393020",
@@ -25,39 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-10T16:45:18Z",
       "likes": 41
-    },
-    {
-      "id": "p_tech_news_415498816",
-      "title": "В КазНУ открылась мастерская гуманоидных роботов - Qaz365.kz",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Qaz365.kz.",
-      "emoji": "💻",
-      "sourceName": "Qaz365.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ1dDcm9oUUNqUGFIRDdBV1NKd1hXNVp2ZjFub00wS1R3LVozc1pGSjF1THNtOWdMVXJFT0ttRjZRZ1F3UjIyXzY1WE5FalBuQlZpOHBPcktPLXpxbWNWNW9YNW05NHpYSUxfUE11UTZOUDdKNWt0b0x6eF9lbnZ5OW9FRjc2WXdndUN4dVJFRUvSAZYBQVVfeXFMTktMRDNfenZvV2RsS1l3OUZEc0hEdk1NZnFrWEw2ZV9GaFFPeS1wMTBfTmx4bGVQRjZONGJoSXVCUkNoSXVhQzZicGMtakNoTmJiWHU1R095aWZKaEpnaVBiMk8xcE5HSm1pRmZJTE92WmFVYlZSakVhcnZuZVBsdWR5aWtvZXVJbjFHTkI3ZVVaNThNUDFR?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-10T16:18:00Z",
-      "likes": 55
-    },
-    {
-      "id": "p_tech_news_2263597771",
-      "title": "Под знаком ИИ: в Украине нашли новый способ уничтожения вражеских дронов - Слово и Дело",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Слово и Дело.",
-      "emoji": "💻",
-      "sourceName": "Слово и Дело",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMktpS0FFZ0hRZ1dHaGw5WlJTQ3BacGFXem5MN09wSFZaYVNfY3hFLUxOdTFTMi1UTHUwOEdvVkFrdEtfbGZad0g4RlRncUU1SFc0U1ZYVElYNVdjNWNtNzR2SlpjU2ZVUG9SYkswVGZhb01Ga0JVSjhCbHFBMVA3S0tSVWsyMUFkN1I2TTBndEVEQ0xHM09STF93TzZ0ZTdqWkYxVlkxaHdIR3pKdEl3UlUxel9ZOHduQVhaczNpcEt5OURMUlZzU2d0Sm1pVWYtRkItb1dLRU3SAd4BQVVfeXFMT29XODFrMjJMdnJwalNaWE5oSE9fX3FhaDRfcGVyN1JDa2RUOFpDenN2bXg5WW1YbmtucFItb2JMUkRPZ0FvRUU3NW1SVXRaeVBrZE5meDFBdm42VGY3bEg1TUVFWV9yQ3lBaTMtemE5ZUc1bHc1ZlE4RGVmWHlhQWV3UmpqSUZWSTJ5NGZJY0tWVmRmZVVPd3NlX2lGN1IzUVJHa2xHb2RlNURCQ0pUUjM5TWxsVlptWlZJdS1WSmM3WE5HaEEtajNnSW9halBSc0FUUGEwNzgyV2dSN2pn?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-10T15:40:00Z",
-      "likes": 33
-    },
-    {
-      "id": "p_tech_news_2409900640",
-      "title": "Китайские роботы станцевали под музыку робота-диджея: видео - Телеканал «Наука",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Телеканал «Наука.",
-      "emoji": "💻",
-      "sourceName": "Телеканал «Наука",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORUlZaDc5Yl95ZXVhVHJUVEw1dGtGRG5nVm9OMlpSMWxseF8xcnE4WENYTFJRUW0yM2tzTVpFLVJNeWRmYk9uODFNTlJPa3RSM2lPN3VHYkw4UGVSZ0RkRUliOFNPRDRZWFk0Q1ZCeTYyWTBLYm9YZExMdXFFcEJGbk5KZE5jS1hja1p5NQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-10T14:48:20Z",
-      "likes": 44
     }
   ]
 }

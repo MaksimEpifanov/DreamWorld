@@ -1,63 +1,63 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-12-10T19:44:13.188458Z",
+  "updatedAt": "2026-12-11T01:31:03.560316Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gaming_news_329369381",
-      "title": "В PS Plus Extra и Premium добавят Astro Bot, Mass Effect Legendary Edition, The Alters и еще шесть игр - Shazoo",
+      "id": "p_gaming_news_4281782174",
+      "title": "Французские архитекторы анонсировали C2135, игру о паркуре по невозможным руинам и восхождении на т…",
       "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
       "emoji": "🎮",
       "sourceName": "Shazoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS3JNeGJJaWF5bUxIaVZ5MHUwczJPMGJWZGhIb1Bpem1QUlRTTlAxbGxOTWJfZEJ2eGVWd2U5eUVEb0o3YzRGYl9EWUhZOWViaklSN1U2MXlWLVZwVVVFMlAyQXlhY2tNYTIxbmNOS0RXN0E4amJuYXV5Q1BqTEpzVWpCQ1RXNzRYRG5ZcjJ4eUR4cDZ6bmJN?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZDVtMnUtaDFzSHJfWmw1TTJFb0t2NUJUbnZyMUFIa21Md3hBRFhIQXU1OFBLVjQtc3ZNLXd1VV85UjQyS2pnQ0prY3h2R2Z5NkVmWHRDYnZQSG1hUmFGdDVZVzZMeFl2dXF1RUZqRkNFVmdrNFpCSEFfVjdod0pKTHpJeDk3dVN0TENJTGtGLWdYXzNKNUV0ZVJOVkc4a01rNHhyUjRoRmtqREhqSUhKV0kzQVpENHNieC02dWlaR181cE5sUGpwTVVXWE01VDBNczJWM0pLTQ?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-10T19:20:00Z",
-      "likes": 67
-    },
-    {
-      "id": "p_gaming_news_3291813621",
-      "title": "Удвоенные сердца и свечи до 17 декабря 2026 года, зимняя ярмарка и стена подарков: что ждет игроков…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
-      "emoji": "🎮",
-      "sourceName": "GoHa.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTnRnMDFmVFNxV1JSZVQyRHQ3QnBlNE9vTTROWGU3VFhWVkRHWDNBeGtQTlA0QUhPc3hQNXFBZV9zVXVKVDBidXFhZDMzNjNpZXUzcGRCWjNaNHFxYXJkVm92dkMtZjRGLTRLMW4yNTZ6MkZhb09ObU9WaUFlRGtuRHNNS2xLUUpQcDN3cS1TVmdzMk9ndV9VRG0xZ2NPamJpNHktUi1VeDloSjJfRkFVdHN0THFVQmNUTWJTU3NJR0hzVnU5TGVIT3JpTkowMDR0MzZjN2tFRWloY1NoMktQYV9xNGZWbzBwdmFSTDVqTFBWampxU01MN2p4b1h6Q0VIR3c?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-10T19:00:00Z",
+      "publishedAt": "2026-12-11T00:50:00Z",
       "likes": 37
     },
     {
-      "id": "p_gaming_news_651288776",
-      "title": "Sony предупредила издателей игр последнем сроке заказа дисков для PlayStation - RB.RU",
-      "summary": "Кооп, рейды и вечерние катки. Источник: RB.RU.",
+      "id": "p_gaming_news_157273413",
+      "title": "Все анонсы The Game Awards 2026 — главные премьеры и трейлеры игр - Igromania.ru",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Igromania.ru.",
       "emoji": "🎮",
-      "sourceName": "RB.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWDJ4bzEtWTYxVFp3NnRtY01XWThGQU02TXFsX2ljX1N3OENrb0VCN01FQWtCSjMza2hrZy1ReExTZmgxY2tPTWY5WFZUSWsyMGZWWVd5aEgzTmlVZVFLcC0zM0F6OU50aV9yV0xxb09PZUxjY3hCOTl3R2VuN0xSYmlhSGlSVlNQc09aRzlackRBTDVYdlBralVwdVdIMHRxSUQ4Y0hPdjlINHpmd1pHQTAzY2ZESXJvaTJsR24yTGtoRlo3?oc=5",
+      "sourceName": "Igromania.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPemp3Q1hhOG5pVTBpZ2FkMTVPaUYtQkVYLVg4Yk51ajNwdFEtcjFWdlFwUkRzTDRaUkhHcEh1YkJYcmpHU0VsNmV4WFJEdEg1V0FJblZ0SHNlQUdGT005R1JFei1HeWhhVGRQNV9HUnZlSUZ2MmZtT1o0QmVWR1dSWG5tZHlkS1Z3bVZkUDhRbHFBeWJBeVpSNGQwZVctWkx3VElWZWVUcXprQQ?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-10T18:30:00Z",
-      "likes": 46
+      "publishedAt": "2026-12-11T00:42:06Z",
+      "likes": 44
     },
     {
-      "id": "p_gaming_news_2569102134",
-      "title": "The Finals стала первой игрой с поддержкой технологии NVIDIA Reflex 2 - iXBT.games",
-      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
+      "id": "p_gaming_news_2446290175",
+      "title": "The Game Awards 2026 — все игровые анонсы, новые трейлеры и победители премии (LIVE) - Клуб DNS",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Клуб DNS.",
       "emoji": "🎮",
-      "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTllYS19FRHRMN2l4MWNBVDVnMEluSk04RDFiUnVUelhBT29mUy1GOWEtMXZUbWdiS0ZRTEJTRGpwOWRjZUwtcGVkbWhzeG9tVnJDTldSbl9VTnNFYXF1YS1pT2YwSnp5QmRvdV9FdkhqM1FCY280Q3R5QlJ4NXJ6WHI1ZWpyTDQtTm42TXYyc2gtTFBaYjlJRG1lc2tuRFptUU1lYWxjT2FrQ21aNHfSAbMBQVVfeXFMTVFqRFZKMXpyNFlUdjBfSThieGJMMlRYQWJZc2l4UUo2RDFaQUxTckFsMG54YUd6NVl3V2N2RGk5T3VkMTJ0YWlnanVQYV8zbEdBS1lqdnMwSDgySDBuVW9hYmQ4RWZZaFRtRTFTUGU4WnJrVllzS1Y4emdidkV3TXRzemxIaW9EZ1M3WU5aTzU5TzVBNlBid3VyU3ZrdmtiTzhCNEMzbmF2ekkzM3d2bW9GU2s?oc=5",
+      "sourceName": "Клуб DNS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVzdRZi1wOVBTMEhGZ2o4Skg1azMtbWtPeldOcmFNNFZGWUZGSklONlJZVmFPUDdTOUh6eUdCdTgyeVRIS0Y3RnZyMTB5NC1fenpkUy1GbElLVXNid3daRUhaN2pfTXp6d01mcWk1cmEzby1DZlZoTDl0eDNpTzAxbE9Jb3RxMUZWWUJZOWZ0eEs4TVpEek5EZWVYZ3lBS2U1U0x2UjU0T3gxQ0VqMVHSAa4BQVVfeXFMT1c3UWYtcDlQUzBIRmdqOEpINWszLW1rT3pXTnJhTTRWRllGRkpJTjZSWVZhT1A3UzlIenlHQnU4MnlUSEtGN0Z2cjEweTQtX3p6ZFMtRmxJS1VzYnd3WkVIWjdqX016endNZnFpNXJhM28tQ2ZWaEw5dHgzaU8wMWxPSW90cTFGVllCWTlmdHhLOE1aRHpORGVlWGd5QUtlNVNMdlI1NE94MUNFajFR?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-10T18:30:00Z",
-      "likes": 91
+      "publishedAt": "2026-12-11T00:40:16Z",
+      "likes": 61
     },
     {
-      "id": "p_gaming_news_4193673306",
-      "title": "Почему игроки ругают крупные IT-корпорации, но молятся на Гейба Ньюэлла - Shazoo",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
+      "id": "p_gaming_news_4246097381",
+      "title": "«Авторадио» проведёт двойной суперфинал игры «Много денег» - onair.ru",
+      "summary": "Кооп, рейды и вечерние катки. Источник: onair.ru.",
       "emoji": "🎮",
-      "sourceName": "Shazoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaGMzUUV5bmFGYlk4ZTlBbnRqc2xTQk5CSEFfQ0VZWllNMUtxVDdEVmhtM1hDSk1JRWRKM3ZxcDRWYlVISFcxakhPRzU3RnlJbTN0VDR5YmxiOEkzY0VXVTRzejFoT18wSDR1WFZEY2VYYmh5MjdxSU9lSmVFcHRhSnRCeFVQeGRzaXlaTnhHd1BoSEZLcWxsSHAzZWhCUDIyMnlhSGV6dW5idDRTMGc?oc=5",
+      "sourceName": "onair.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRmlWbjc2TlVWZ2RUZFFWUkFWVUpucVBDNVF0UWNOb0ZpNHlqWjRKUEtiY01vWURYNWlvcjk0a1JLaFRjUFZpOTROTlc2YUlKREl1bHd2MjBseU9IOEpXbGRObWp5eDUyNWdCOEtuVXh6LVVnYXBEcVhrZDRCOU51NGpEVUpWYWxxSG1mLQ?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-10T18:20:00Z",
-      "likes": 8
+      "publishedAt": "2026-12-10T23:04:09Z",
+      "likes": 59
+    },
+    {
+      "id": "p_gaming_news_2560558521",
+      "title": "Нападающий «Питтсбурга» Кросби — о Малкине: «Показывать такую игру в его возрасте — это потрясающе»…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Матч ТВ.",
+      "emoji": "🎮",
+      "sourceName": "Матч ТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaDVtMFB0dVhQUEhseEJDR2NwNFluM2c5NkxuV3FELUxIclRYWThEVGFyelcxdE5iUGQzaU5rMDFkRkQybUphQnVVLVhXdGpwNmpzRDZBSElhOXhoZVpiYW5VYkhEYVhkckJCR3hPX0RIVEY4Sjhrak9vNkZxUWdDYjVlTDR1VFR1eXN3WnBWcklPb3Z1NnJLS1ItSlE1dFc0WkgtbUZYTnNKRUlFSlBSTHZWMUdPdjZjY0hoaFJnN21SRklLbzRjZWc3RzM4enQydFVTR3dfT1RTM3BOZGh2Tg?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-10T22:50:28Z",
+      "likes": 79
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-10T19:44:13.188458Z",
+  "updatedAt": "2026-12-11T01:31:03.560316Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cinema_news_507991814",
-      "title": "Дублированный трейлер сериала «Гарри Поттер» обещает премьеру в СНГ вместе с остальным миром - КГ-П…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: КГ-Портал.",
+      "id": "p_cinema_news_2482235825",
+      "title": "Мэттью Макконахи и Вуди Харрельсон стали братьями в сериале: первый трейлер - Кино Mail",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино Mail.",
       "emoji": "🎬",
-      "sourceName": "КГ-Портал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdmsyZmpTRTZGNEMwTFZoMXNPRVdLVjBMaWRFSUVTb3JmSkNjd0hTNHEzWFZlZUlPRDdCclIyQ0lPdTFLYWZ2b2d2VFVnNkhkZGQ0ZzExQ0pKR3VWZGZyemRyT0ViSDVRUEE0Y0x4azlDM2EwSjZhODZDcXJJRWRtZjMzajNkUzd0SUplT0ktcTJBYUNib2ItU2oxVDR0THlZbjhGYjlueUlERVp2eWFCT01HTF9EUEZ6WV9rQXNDblJ3TUNJNGI0?oc=5",
+      "sourceName": "Кино Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcUxuZy1Dbmh3Yy1Ra3RXRlBYczViN0VtbFBVOGtvWVhMNXdvcEl6ZEl0ejNsNktlQTZGcVhoT05iTXRnUWd5QzhoQV9oQTdOR0VXQk1Pb211dzJ1WFVQbFJsTG9JMTVycDZLSjcwRWpmV002dVNDeGtFRElXT3ZYaUJKenFnSmZNN3YybmRSQVlreXRLYmJSMFJ0ZDFlaVdVam9vTThLYkhKNFk?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-10T19:27:00Z",
-      "likes": 5
+      "publishedAt": "2026-12-10T23:38:48Z",
+      "likes": 33
     },
     {
-      "id": "p_cinema_news_3506784200",
-      "title": "Вышел тизер 2 сезона «Рыцаря Семи королевств» с датой премьеры - Soyuz.Ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Soyuz.Ru.",
+      "id": "p_cinema_news_1426159822",
+      "title": "Культовый фильм «Пятница, 13-е» вернётся на экраны после почти 20-летнего перерыва - Ukr.net",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Ukr.net.",
       "emoji": "🎬",
-      "sourceName": "Soyuz.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcnlOdzh1TzNDS013QlFGb0ZoSWI0bDhaXzdpd0NoVlFzNU1wSUxVY1Y3WER2NjJDbU9GTmpBUXlyeDd6cURhUjZXYzlGb1UzVXpiNU9FSW1kaE1lWkpHVmNlLWF6TnRRV21CTzRZS2lWOS1zYXdRcENzRGZmTmlUUVJSajVsc0pqVVhHN1dRWWlhQQ?oc=5",
+      "sourceName": "Ukr.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TNVI0WjA5Tkd4S2V3MnBoZmFoMV9CQndNc1V2anlZcWhUREYtRnlGbm9MeHRqaGg5dEtwZ1E5aG9ya3RWZ01QV201bXRZb3FrSjNVZ3ZwVEZRUEIydHlXMklsdzFrRmV5ZXFPX1Q2NzJwUQ?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-10T16:49:32Z",
-      "likes": 63
+      "publishedAt": "2026-12-10T21:20:59Z",
+      "likes": 16
     },
     {
-      "id": "p_cinema_news_2406982418",
+      "id": "p_cinema_news_1662253820",
+      "title": "«Бриллиантовая бабочка» — бесплатные кинопоказы в 20 городах - РЕВИЗОР.РУ",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: РЕВИЗОР.РУ.",
+      "emoji": "🎬",
+      "sourceName": "РЕВИЗОР.РУ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb1g3YkxXYWZHVFV5cnRMRk56NzRTdVdyWDAxdHdsT0h4bHVYOHg2eUswc2JRaWd6VnBBTG0xUjdFNmJPTExfcERPcFVzaVYxS2FtNktQU19JVHNwX0pmcjBjNjBPYVpPZEs5SGxETktIc2wzcXpMazMwUG8zRUxRVml4ZHJUNjRnYWxtd3VfSG9pMi1LdTRSUA?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-10T20:19:00Z",
+      "likes": 40
+    },
+    {
+      "id": "p_cinema_news_2330607796",
+      "title": "Лучшие книги и фильмы 2026 года по версии Барака Обамы - ForumDaily",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: ForumDaily.",
+      "emoji": "🎬",
+      "sourceName": "ForumDaily",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTzYwdEhfQUhOVzlTX1lwOWlPSjNiY0JKa0VxOFpVMWQ1NGxrRzhVYTVXRWVFbzVkT0tCaTBDZWJuVXlzTjJWUi1UUEtHa1U1dVZtYXNGUGVzdEFxZGlYYWhGZ0szZlBJODhSNG95QW82UWRLWWtyTkRKbk1BUjZPSDNabDV5RGJhSGtFRWstNA?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-10T17:00:00Z",
+      "likes": 61
+    },
+    {
+      "id": "p_cinema_news_2847288164",
       "title": "HBO показал тизер 2-го сезона \"Рыцаря семи королевств\": когда премьера (видео) - УНИАН",
       "summary": "Киновечер, громкие премьеры и споры о классике. Источник: УНИАН.",
       "emoji": "🎬",
       "sourceName": "УНИАН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWWl1OG5GSzVZVHRPSW9fUzhQeklWTUhBc2hRNXRBUGhjZ3hteGx1d1dpc1dFY3FrTWVKV0tQS2k5NVR3VXJjMXBYaTdkOVREQ3NXbWtEVDB1MDE2cUhLWE16VGxWR2RublhVaFNlSmJibHBzODBMVnZNdjJBNC1YT0ROUWYtSTlLemtlSWp4NzlSbGhMVUpuRm42WFhTSEtHOU5WVEZ0WWJaQlNhODNscllETVJwWWRBVktINUVLVlpCU0RNbjhjaGl1VdIBywFBVV95cUxOWWl1OG5GSzVZVHRPSW9fUzhQeklWTUhBc2hRNXRBUGhjZ3hteGx1d1dpc1dFY3FrTWVKV0tQS2k5NVR3VXJjMXBYaTdkOVREQ3NXbWtEVDB1MDE2cUhLWE16VGxWR2RublhVaFNlSmJibHBzODBMVnZNdjJBNC1YT0ROUWYtSTlLemtlSWp4NzlSbGhMVUpuRm42WFhTSEtHOU5WVEZ0WWJaQlNhODNscllETVJwWWRBVktINUVLVlpCU0RNbjhjaGl1VQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOazFqTnFjS2VTd3QzZVdmc1cxYlJHRHY3YmxBUHRHMHFXZUhXUVM3Wmdfd0hHZzVHODJBVXktZDh6ZW5tZVAwZkJDOC1WdGtrTFUwYTlkOGRPR3ByQlI2TmVVdUxYTVo3WnUtQXloMHlYLW93NEFKUTYzTGJzT2NZM196dXNFTWVQdlNRZ1BZVzF1YzE1RFZXbV9QdXZQM19Dd3BfWWFOMVRZVEJpbTVULXJWaThXMkFKeUtSZ1lEYm14OVk0dWfSAcsBQVVfeXFMTllpdThuRks1WVR0T0lvX1M4UHpJVk1IQXNoUTV0QVBoY2d4bXhsdXdXaXNXRWNxa01lSldLUEtpOTVUd1VyYzFwWGk3ZDlURENzV21rRFQwdTAxNnFIS1hNelRsVkdkbm5YVWhTZUpiYmxwczgwTFZ2TXYyQTQtWE9ETlFmLUk5S3prZUlqeDc5UmxoTFVKbkZuNlhYU0hLRzlOVlRGdFliWkJTYTgzbHJZRE1ScFlkQVZLSDVFS1ZaQlNETW44Y2hpdVU?oc=5",
       "tag": "Кино",
       "publishedAt": "2026-12-10T16:40:00Z",
-      "likes": 69
-    },
-    {
-      "id": "p_cinema_news_2076056084",
-      "title": "Лёгкие фильмы на вечер — необременительное кино, чтобы расслабиться - www.kinoafisha.info",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: www.kinoafisha.info.",
-      "emoji": "🎬",
-      "sourceName": "www.kinoafisha.info",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMkhiUnZmMm9QVkZzWHIxUG1MSHphWlh1SlljeURnSEVHcVlIdU1QbUMtRDNQRFF2SHdwSGppTHRKU20wVl82X20wUHBhN1BWOWE3Y1FmcTY2Z283VlM5Y0FERXhQQ2VXbnhiTDJCYmhwdVN2UGNDV2ZZa2lFeVljQnNwQ0NCdWFLN1VMckZuNHR5UF92dUx1T2dVZWFPX3ZkcTkyRm5fMGQ5OU1FdXZyUi1n?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-10T15:55:29Z",
-      "likes": 45
-    },
-    {
-      "id": "p_cinema_news_3312022351",
-      "title": "Самые ожидаемые сериалы 2027 года — обновляемый список - Т—Ж",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Т—Ж.",
-      "emoji": "🎬",
-      "sourceName": "Т—Ж",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByRXNySTE5eFhhTHZGcTI3TGszZnN6bDlhbkFuZVFkazRQVTI1SVI5bjMwX05DN0RFSExUbmgydTh2Wmo3Nk83bnpobUZ1NmVoVFE?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-10T15:44:55Z",
-      "likes": 35
+      "likes": 80
     }
   ]
 }

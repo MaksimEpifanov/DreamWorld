@@ -1,9 +1,42 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-10T19:44:13.188458Z",
+  "updatedAt": "2026-12-11T01:31:03.560316Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_2644604733",
+      "title": "«Гойда!» и анютины глазки: чем сибирский повар покорил судей «Битвы шефов» - Gorsite.ru",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Gorsite.ru.",
+      "emoji": "🍜",
+      "sourceName": "Gorsite.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnE0SEw2MkxDNldGQ0lBMWttXzVWTEFTTG5KMi1RMDRkcktKTllSbEdWdF9pcGZzRFY2dDV4RldUUkFoWUU2SnpmaFB6MkhDSk1uNmV2UzJfTzFoLTlXQUd2Q2tiLXM2ODhZeDB2cC1CT2w3UDZ1SGpSbEpPZERpcDRVdXFzMkRpY1h2UVJVN0RGQzR2TE0xV2pYOFBlQ0hNaXNvWEc4cHV0Q1BZWFRB?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-10T23:38:32Z",
+      "likes": 81
+    },
+    {
+      "id": "p_food_news_2418767045",
+      "title": "Что готовит автор блога «Натали на кухне» на Новый год: любимый рецепт салата «Грибная полянка» - Л…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Леди Mail.",
+      "emoji": "🍜",
+      "sourceName": "Леди Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUWFmUHRfZGc2THVwMTVVeDY3VVdTUGZabVpNdzR6U3liYjk1SGpIVGo0b2lWOFc5SWtwNDNYZnFzVl9SQnh0cWlBUGlIcVQtT25MSDRiaUUydjlWemx2OTdEcmdjaWZJZkNPM2dCcHZEUVNvU0N6Z0Z3SURRcloyQ3FYNF9OU0NGa2RvY0NsenRDenYwRG56V0dvdXVlUURUWGNv?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-10T20:15:27Z",
+      "likes": 45
+    },
+    {
+      "id": "p_food_news_1284493037",
+      "title": "Что готовит Екатерина на Новый год: любимый рецепт оливье из детства - Леди Mail",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Леди Mail.",
+      "emoji": "🍜",
+      "sourceName": "Леди Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUDRUTHpKUDhLMFhEbHd4RGhMYnV1Nm00bmNQcmY4YVhPU3RaZ0JFeFFtMUVOS1NPZG1qR1FSNmFVck91emJIY0RWMzZKaVZpdnJ2TUxESkhoNGgzZlNZYjFYT214dVNLTFZnUldWSmZYaEdfazBkWEh3a1FXYk15NGZoX1o3aHU4OWFROUJPaHk4djk0eklaMU1paEQxVjVyZ3Q5cWRsWEQ?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-10T19:33:45Z",
+      "likes": 14
+    },
     {
       "id": "p_food_news_3014360866",
       "title": "Что нельзя ставить на новогодний стол 2027 года – пять блюд, которые советуют избегать - amp.fakty.…",
@@ -25,39 +58,6 @@
       "tag": "Кулинария",
       "publishedAt": "2026-12-10T14:52:00Z",
       "likes": 82
-    },
-    {
-      "id": "p_food_news_1312798424",
-      "title": "Какие блюда добавить на новогодний стол, чтобы он стал более полезным - Толк – новости Барнаула, Ал…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Толк – новости Барнаула, Алтая и Алтайского края.",
-      "emoji": "🍜",
-      "sourceName": "Толк – новости Барнаула, Алтая и Алтайского края",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdjJaRENuS2dNWTE4YnFTV2JrN0FlMk5wYXZHdzhBZU1JUTJQZDRmOGdrNlNKbllaZVF1Nmp4WHNyNG41TlRRX3VxV1BsQkt5ZS12aVExdDNZVjE0TzhuUFJMdUREbmszMW5Nb2dLakdoUVhQOWVrVWJrYWlkSEI1NHNMS3o0WmR2ampXYnZ6VDVDQm1QdjNweFhLZUwxd0xzeTNsbDdFQUvSAa4BQVVfeXFMTWdxcjlQQUdVeUJfME5Dd0ctQUtYU2JfMUlNN1VseW0tVzdFbGJBWkxJLVBYX19VeWoxOUZyclhPZ1UyZUYyeWx0SU1ZWG9iLUVKcUxWM2FtbXJNdUVLNGpGd0I2QmF0aFg3WThnS1c4VmhaTW5PaVFMNklUUFhlUlFJNnJsN1otUG9WVHIyd1BoVTRKNFpwcDNlT3VhalREYjNhRmtKZkx1clA3Umdn?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-10T14:19:13Z",
-      "likes": 37
-    },
-    {
-      "id": "p_food_news_170436520",
-      "title": "Не только оливье: 3 зимних салата, которые стоит приготовить в холодный сезон - newizv.ru",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: newizv.ru.",
-      "emoji": "🍜",
-      "sourceName": "newizv.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQjF4d2stRjZzNzNIN3l0MUZkeFNEOTB2MDRIZFFYRndyTEFIMDdxb29KQVZpQnNTdjhjX0lNSUJkY21kdWxaYmJYVjRfY3FGVU9OV3p2ZlhiM1JTU3pBdVdMM2MtcFpHRWJRNjhMcFY4MGl2SHl5dS1SSDd2RVZRNDc1YjY0TlpEVDE1MFZwNndydnZvc2M5UWxyZHNXT00xYXczZV8tUHpIV1NONmZJOHlFSjA?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-10T13:47:21Z",
-      "likes": 36
-    },
-    {
-      "id": "p_food_news_3368991833",
-      "title": "«А почему лук не съел?» В Германии открыли ресторан, где бабушки готовят по старинным семейным рецептам - Вокруг света",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Вокруг света.",
-      "emoji": "🍜",
-      "sourceName": "Вокруг света",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmFvY3VRWGJHVUU5SzRqQnJ6UnVWQlZ5RXEtWmM1Ti10UnRncloxUWwwejhhUTJSQTZ5OVAtQ21femF2UUNPYzFCMkttZzB3a3A2UVBJLW9sOW45aTRGM01QV1BCbXFWWVpYakhSNG5uWlpUQWVHSlFmMjR1T3FSNGxGZ3cwaWljWUprY3RuQlZ2QkhZM1kzSVg4czVDVVlsWXg0ejdDZlkxdElQYThXcnZoeWl5WVRHZWpxcm1IY01vdHdYUWptcEpsdjBCUWEwRnJNcG5WeGVlZlc3aUE?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-10T12:26:49Z",
-      "likes": 30
     }
   ]
 }

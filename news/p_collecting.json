@@ -1,9 +1,31 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-10T19:44:13.188458Z",
+  "updatedAt": "2026-12-11T01:31:03.560316Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_collecting_news_3130111834",
+      "title": "Переберите старые советские монеты: за эти 5 «юбилеек» СССР коллекционеры готовы отдать тысячи рубл…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Банки Юга.ру.",
+      "emoji": "🧩",
+      "sourceName": "Банки Юга.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9iSnEzT013NGdQVmZnTWh0MWU2MjRSNVdLNDJ4SlFBV1VXXzhmT0JMaE40X0RCVUp1NTVvS2Vfckh4QWhjbGpvaFFCSGbSAVJBVV95cUxNbWdiNDhZcTVuQVFDSnhZQVQzUE9TUEZ0NWd4T2JJajd2OGVBTWFvOEFpUVdzc1BEVWJBYzhqZXR6VlI5d3hIakpMUmpETXktdVB3?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-10T22:12:45Z",
+      "likes": 13
+    },
+    {
+      "id": "p_collecting_news_3211730754",
+      "title": "Проверьте старые кошельки: за редкие азербайджанские купюры коллекционеры платят сотни манатов - Ви…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Oxu.Az.",
+      "emoji": "🧩",
+      "sourceName": "Oxu.Az",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUVB4WkJnMVZ4SFlwcElwSWQtYm45VlFaWVhmaTZ2VmxJVzU1RGtuU0VHNnk2STloelA4TXUxZUxrZzdzQ29xWlFwOWdySnByWE1Sc01wWG80Mm1MTUNOMWJ4U3dhU0d2V0tQaEN5X1pUM3FkS2pkdlFjdENYODdBbEhRZ2xRT0xyLVJJR3gwSUxvS3RKT0ROUVF4U21KbjRFc2Q1amxIeTNpZ2hHaUZGNERwTGdPUTlJQlN6THB5TTk3X0M0NjFVWA?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-10T21:20:00Z",
+      "likes": 7
+    },
     {
       "id": "p_collecting_news_122105337",
       "title": "Второй серийный De Tomaso P72 передан мексиканскому коллекционеру - iXBT.com",
@@ -36,28 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-10T15:45:00Z",
       "likes": 82
-    },
-    {
-      "id": "p_collecting_news_247053318",
-      "title": "Французский аукционный дом iDealwine сообщил о росте продаж на 13,6% в денежном выражении в 2026 го…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Vinetur.",
-      "emoji": "🧩",
-      "sourceName": "Vinetur",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRmJJZy1YNS1RaWJKVTVsT2Nqa3F4QXhDc01NZGJVdmU1eFN5bElMbU92a0ZDd3NfeGlyMTBDQnVmN0pGUE5tSWplc3lEQzBCNldTSFh0MEt1aTJlMWVsUlFXZy1kVXNKRWFnNTBseXp2YmJzVXhUOFZYMk5rcjE2b0c1b1B6UW4xZGlTcTBueDZWWTRpSEVCblNnWkhPQkxxU3owZVVkQWpkTjdGRHlzWU1iZ3VRZTk1ekFjLXp4MUp4QdIBxwFBVV95cUxQbzI0SHhZXzJIZXJjRzduQ0JsU3ZqOTJkaC1pNmh1T3BrNnBiUERFaDdWbUJlbkxKVXZGSHNDRGdPT0xlN0hYbDVwQUJVeXZIdEVrak9DNnZmRnpvcF8xd1hwX040N01fTGZxV1Zjay1HWDV5czBqRlJrNmRDeUpKcWdpcG5nTDAtVU5QQ1FFZGc4cUptQ2Y4aTQ3cTJjSk5oNEF6Q244SjRwMjVwTVZmYVFtM2Z3VkM2c1FIRTQ5SWh6QktQSk9z?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-10T15:32:52Z",
-      "likes": 6
-    },
-    {
-      "id": "p_collecting_news_3722143598",
-      "title": "В Ровно представили коллекцию из тысячи рождественских открыток: самой старой из них – 127 лет - Ru…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Rubryka.",
-      "emoji": "🧩",
-      "sourceName": "Rubryka",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWXQySlU2ODhrd3pSMXo2SWdkVDJlLXR3enBSZW5TUHZPNWxoSTBGYlBMTHlCS0lFaGZUdWt1dnp5UGRVdjMtX2UtUmFwdHU1YUI4c1B4YVBkeTl5VEZNUkVWOHhETVUxLVZySWZtNnkyOC04X190VjZLOFd5VlJGQmtR?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-10T15:30:33Z",
-      "likes": 57
     }
   ]
 }
