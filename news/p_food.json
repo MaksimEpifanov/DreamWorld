@@ -1,63 +1,63 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-11T10:12:15.953881Z",
+  "updatedAt": "2026-12-11T15:02:20.409130Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_food_news_3172924840",
-      "title": "Новогодние салаты из 5 ингредиентов: 8 простых рецептов, которые украсят стол в 2027 году - Оскол С…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Оскол Сити.",
+      "id": "p_food_news_2916756444",
+      "title": "«Каждый день — что-то новое». Как известный шеф-повар служит в 3-м армейском корпусе, воплощает сво…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: NV.",
       "emoji": "🍜",
-      "sourceName": "Оскол Сити",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMDAzNHI1Uk4wU1VuN2NVTTdyNFlILXgyYUxjbUxoamxGbzI0a2gwVnNMTmEyakNtV3MxbTFZbUc3a1p3LWViMWxVdjRUdVNWY2tQRTdMbEU2U0ZQaE9qd2h6Rld2TTcwbmF3bGR2ZXhHSWlTX1hXMUVELUU5X1NYdi1JdFlLSXd5MGVQMzhTM3FzdWZkeVVfSFJmNTNUOTFBV3B3eGtkSzROdW1nLVdKeXRCZ1hMTEk?oc=5",
+      "sourceName": "NV",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZFB5WUNkbGxZOU53bzNzeGlYeGxVYmx0anB3LUlreWNLMVlnZDljdzd0TVZfVEI3eExFc0R0cDJCaXlvaWNabFloWHF2dFZXVTYzOE1pcU5QU0dwbklTcDZwQUhlcHNrVTFKbkdzanpMUVNBOUdTYUJjcFlVMzhZN21HcGRHb1ctQ2xTa1BhT00yU0FGVVJQUTU3VTVLenpNbVpCb194SmdSUENPalhHSjZydHN2LWVmM1p5VEhIY3lnSDJrWDFydHhNZ25CeVlw0gG_AUFVX3lxTE5qT1VveTI0R3N4dWs4QjZ3MWpMNXozUG1vZ1ZkQkdaMjI4SVpXMDhJZlJwMmkzcXUxa0pEaDZNRkRQZVlPY29xNWNSYXF6TmNrVHhBMEhWWUhjZERNaDZ2YmprMFQ2OC1naXQ1UTZiMFBCVlFvUGZyZHJOT1hnVGZhd2RfOFBpSHBiM2NwdEoxZ0hCdmp4cklhcUM3WXlXY0VfZDFjV0pCUWxpVkNyQnB6SlExNlBDMUFOeU11RTl3?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-11T09:39:40Z",
-      "likes": 7
+      "publishedAt": "2026-12-11T14:46:00Z",
+      "likes": 83
     },
     {
-      "id": "p_food_news_3520468230",
-      "title": "Диетолог раскрыла рецепт полезного майонеза на Новый год - Национальная Служба Новостей",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Национальная Служба Новостей.",
+      "id": "p_food_news_3527992453",
+      "title": "Оригинальная закуска к праздничному столу на Новый год: рецепт от шеф-повара (фото) - ФОКУС",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: ФОКУС.",
       "emoji": "🍜",
-      "sourceName": "Национальная Служба Новостей",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWjdBX2ptUm5MbXZBbS03cXQ1eENsVmxDX3kwdkVNendITXJhY3JreXVRNFYteHl4ODJlTmxOY3pYd0lUR1A2NkVhUEZ6QmExcjNmWXZLVXVLM3FVdjdwMkVMV3lxOTJDUjhfc2FCRVc0c25fSmN4TGVNTDdjNF95Y3A2ZWRxVUXSAYwBQVVfeXFMTk0tN3dzRE9WSnFiSlNoamhGSkYtS1pOeGpmYTZLTl9uaHJQcnhzTVhPV3hyMFoxWFVOSndTTFctREVPS2FrR29iYnc5WnNJNXVXdFFpYVk1UmFLQm9Xb1VxSHVVMmpVQmJSWWRkMm9pTE5YMVJPeGhaUVlYVXNncWNXdzBUcWJxUnpxNkU?oc=5",
+      "sourceName": "ФОКУС",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYVJ5cm9kN1Zmb1BKS3hBUjY4WWliVXRmazhoMUhNbTUtVUpXLUhHWVRNRWNYMFZvZU53cVVLU2I0THRWaUNZeFg5WGhaMXl1Z21PXzd1eFFwMkMwMGhXaHNfdkxpY2h4a3JCQm9La2kwdEhmOVd2bXRqYUQzVDdGWkQtRVphSDVyN2ZsTzlOX1MteUxncjlpNWVzSWtRdklBSDBvZzN4b2l6elUwSG1TMU9jaUcyQ1nSAbwBQVVfeXFMTUxOcDl3Zzc3VGl4bV95Qkl6Z0E0V0lVZ18zeUlhMkg3bEdDaUQ1UElGeTJYWDdvb0ozTHFjWm5ONDFzSzU1bUxpVWR5b25nOElmT2VoLURVUVQtbmRFNWs2T3FrQm81UmVJOEVlZ0lEMUUzLUx0U1R6YXNMdFdrM1lUZlNxN3pKNmF2R2pTSG5vUTlHbDZVSDdBNmRsM3pubUhMcGgxT1lHVFp2NWRJVlJuMFlmY0o2OW9qTXo?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-11T09:22:07Z",
-      "likes": 78
+      "publishedAt": "2026-12-11T13:40:37Z",
+      "likes": 42
     },
     {
-      "id": "p_food_news_760009190",
-      "title": "Мед, казылык и кедровые конфеты: знакомимся с кухней горных регионов на московских ярмарках - mos.ru",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: mos.ru.",
+      "id": "p_food_news_2373513248",
+      "title": "Торчин® и украинская кухня: как бренд помогает готовить классические блюда – от борща до оливье - i…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: informator.ua.",
       "emoji": "🍜",
-      "sourceName": "mos.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aQkZNMkNvWVE4Mk5NclVVVHdwUzJhOV9pd3d0T1RsUXNHSXp1bjN3M2ZVY3BmdTZrVlZkY1ZOM2p4cWtwa0p0QW9qQzBBaDFq?oc=5",
+      "sourceName": "informator.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY0dPSnVDdWdCOWVrcUtKc0drQ1NQbE9sRTVBbTZMdy1jZDBmSTlGUEQyaU1zOUtvN2RCNFNrSUl5SmRGaHpoclBjMlM2UDlSUW1McTRiSER0OFdqQWlWTy04WkF4SmdtWDNuS1AyZlZwYUhRaWhhMkExVG5RUnpPWlFNT3ZWU1pKMUNQaWtXWkFKLW5iNVdvOU9UNS01RGJkTDBUTEhUN0ZJQkZqMjNIdmxnTHRkaTFXSm9pT0lpZw?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-11T09:04:03Z",
-      "likes": 71
-    },
-    {
-      "id": "p_food_news_2825375682",
-      "title": "Самые мерзкие деликатесы мира: подборка реально редких гадких вкусностей - Выборг ТВ",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Выборг ТВ.",
-      "emoji": "🍜",
-      "sourceName": "Выборг ТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONVBNNU9MaDliekM0Tmt2QVlwUFNScUZQV3hYSU5wOGIybUhJLUNLZTJjUVlOSzZJU1pxWWlmUXhtNFE2QjRKTTFNU01POGtEVTN4dkM0OUlta0FEcDdEU1lRWDc3Q1E3OGZVWTVrelhLN3ZqZ0dzLTFBLVZjNUhwTTExXy0zd0llZDhPS3BsRlZjUnNjUWRES3BCa1MxRzNRWkJB?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-11T06:20:00Z",
+      "publishedAt": "2026-12-11T12:49:26Z",
       "likes": 20
     },
     {
-      "id": "p_food_news_707525364",
-      "title": "Хрустящие огурцы, обжаренная говядина и щедрость специй: готовим корейский салат вэ-ча. Рубрика «Ре…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Областная газета | Свердловская область.",
+      "id": "p_food_news_895419712",
+      "title": "В России появился ГОСТ на оливье: как теперь правильно готовить салат - Hi-News.ru",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Hi-News.ru.",
       "emoji": "🍜",
-      "sourceName": "Областная газета | Свердловская область",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05akN6RnJtT3l5SFJPYUNoaThtcmpxb0lPWUZ6X3NBaG1FOEZZSGU1Z3A4V3M4MkVzX016NG1CZjZRaFpNVDRFUjZKNmF0dndwZW8w?oc=5",
+      "sourceName": "Hi-News.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTVBUN2JaaDk0Q2dfMU55c1NUMHFqRXdCT0tSb0VkSEVSaVlsd2o1S1ZZcTFaWkZZVGZUNlQ5Z082M09rZWJjVjd4Vy1xZHBHVlpxamU5emNhRk5rbWR5aW4xZTkydlVKUUtWVkhVZTdneEZ3Zng2U2pRdnZZR0VTQWtBLVA5Y1BDRzF1NklQaHFRMHQtSzZaQ1VzWHBYRHlPYU8zSEpZVQ?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-11T04:30:03Z",
-      "likes": 80
+      "publishedAt": "2026-12-11T12:00:03Z",
+      "likes": 79
+    },
+    {
+      "id": "p_food_news_609347126",
+      "title": "Женщины чаще мужчин ищут рестораны с татарской кухней в Казани - 11 декабря 2026 | 116.ру - 116.ru",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: 116.ru.",
+      "emoji": "🍜",
+      "sourceName": "116.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5EMUVGR1V3M2kxY1FsUWY1My1EOTk0U1hldjFWdndCbWJJYVBPd2l1dENmWVlxR2t0cnd1dXZsU0J5cS1rRDMtVW9ZazE2QmxWT0tnYTctV283am9C?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-11T11:56:34Z",
+      "likes": 47
     }
   ]
 }

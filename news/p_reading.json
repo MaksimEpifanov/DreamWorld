@@ -1,63 +1,63 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-11T10:12:15.953881Z",
+  "updatedAt": "2026-12-11T15:02:20.409130Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_3268824104",
-      "title": "Бесплатные аудиокниги, книжные обзоры и рекомендации авторов: YouTube создала отдельную площадку дл…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: iXBT.com.",
+      "id": "p_reading_news_354075059",
+      "title": "Читатель Толстов: книжные новинки недели с 7 по 13 декабря - Вся Тверь",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Вся Тверь.",
       "emoji": "📖",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcGhKZ0I5QmRyOVVOQmVzUk1NMHhBXzA4ajhEUGpXakpuMkZlM2ZyQVRrbndVSnM3aXdXYWhaY0xRVGNBbnlVT2RfbW1KNm9GSFpMV1R3aDF6OVI5YUlOMy1oc2t6cE85V3FOS0RqQnVaQWpSNTVKMXVGeVVId3VfdG9CbHRUZUstRWtCM0ZlQjh6c21DNVNMdFVTQ2JnanVULXBVU2pTR0E3UG1QQjZycWVWRDVsY1JrQkR3X0xWMzJmT2dDMHF2Q0pWY3hFUWs0akRFazlFSzBSbmdfQVdnME5ad2pYT3NQZmJGdy1mZWx4bGNK0gH0AUFVX3lxTE9waEpnQjlCZHI5VU5CZXNSTU0weEFfMDhqOERQaldqSm4yRmUzZnJBVGtud1VKczdpd1dhaFpjTFFUY0FueVVPZF9tbUo2b0ZIWkxXVHdoMXo5UjlhSU4zLWhza3pwTzlXcU5LRGpCdVpBalI1NUoxdUZ5VUh3dV90b0JsdFRlSy1Fa0IzRmVCOHpzbUM1U0x0VVNDYmdqdVQtcFVTalNHQTdQbVBCNnJxZVZENWxjUmtCRHdfTFYzMmZPZ0MwcXZDSlZjeEVRazRqREVrOUVLMFJuZ19BV2cwTlp3alhPc1BmYkZ3LWZlbHhsY0o?oc=5",
+      "sourceName": "Вся Тверь",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUUdHQXVCVkZmbzc2VDBjUlBkR1BaZEVKb2JEYUdYWXlmVVF2QWF1RENNRUZPTDV0eFVWOFRXaGZUTzg5SHZGenJGQU9HaFluWXM4R3BzT3lsNlVzUU9KZllwTTExbl9ZbW9ubDJvZHRJTF9PRFlCcGdRdlJlZVd6Wmt3UXFfeU9PYlhVYk5lVWI4cFJWYWZ3ajctaHJqNzY1cDlEUy1XUVBJbTVLOXdCS0sweG9ySjdLY19neDhsa2pGdw?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-11T09:27:06Z",
-      "likes": 30
+      "publishedAt": "2026-12-11T15:00:11Z",
+      "likes": 77
     },
     {
-      "id": "p_reading_news_2739538758",
-      "title": "«Вспышка и ИИ»: Писатель Веркин объяснил загадку финала романа «Площадь оружия» - Национальная Служ…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Национальная Служба Новостей.",
+      "id": "p_reading_news_1333381517",
+      "title": "Издательство «Бомбора» нарастила продажи на 4% на падающем книжном рынке - Реальное время",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Реальное время.",
       "emoji": "📖",
-      "sourceName": "Национальная Служба Новостей",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWDRocmwyT0RDVlVWaExuRk9CeTNtbkVoZmVldjVLVzh2aXRndFJlTUE5N3dLUDdMN2tMNEF0QVIxWWhxZG1sZVEyWEtDMVA0bnBHNjNVYU9YbmVrZXBUSEJ6bEZyNWZhT29aY2Y3bzY3UnJaNXZmMVVVUTdWdE5GUERwa1UzaXFueHh0NnpqQVRiY0ZfOFJhY0ZjYVJkWEpkX1HSAacBQVVfeXFMT3p4WXRMM2E1ODFnNFU2enZDeFZkVmtNUWtoMGpPaTk1SzBGNFZCRmVMZDNXMFpZaEhuVmc5VEFpNDYzUjRvdnZsbDhhLUR4Wmp5NkdCdF92aFo4YVRVQUFDU3l6NEU0dnlDejc1UDk5NzV1c1ZrcDBhWXJQUkg2LUMxeDZ3R0RGcjRhSHpJSUs1U0lGWFhhdlJwNlhrcExKZG9DSjc1ZEU?oc=5",
+      "sourceName": "Реальное время",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX1o0VzhJZEVDSVNYUklIMkpmVHczZV9faFNpeFFWRERLbE02NWhkdXUzWGFXM0c5c3hjSHVkNkI4MEtyZGo3cGR3QjdieC1ocGl2T1lhc2Z1cHBHSzFSS05fUHk2dHZUbFVmeTBGbUFhNDA3RnBfaF9KNDdPSnR0R19YNFF3eWlQek93dzZFNk4yNDBpZFRyRmNfUk9uN0ZuY0o1TnJVVWxnM3hjanc4?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-11T07:56:24Z",
-      "likes": 11
+      "publishedAt": "2026-12-11T14:04:00Z",
+      "likes": 50
     },
     {
-      "id": "p_reading_news_1616747617",
-      "title": "Павлодарский писатель: «Автор не должен становиться заложником читателя» - PavlodarNews.kz",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: PavlodarNews.kz.",
+      "id": "p_reading_news_533503990",
+      "title": "Студенты медиашколы Report встретились с писателями и поэтами в Союзе писателей Азербайджана - Repo…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Report.az.",
       "emoji": "📖",
-      "sourceName": "PavlodarNews.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM2lkcWM5NjJYUTRQa3hSOWdqVDE2bTlBamxZYVlrTlZEOWg2LWZGV0VaNkpaaW1RZl9xeFdVU3JVXzdaUWlOem90TUg3dFhkLXVoeXFDT0Nad0ZKcDlCbnRwbzhteVBwRGFIZmlyT0lpQzlhQlIwNDVEUl8zVFZPaUM0dE53a1N5U0pnU1RzQURLR2k4WW05QVUxQlZSbjRR?oc=5",
+      "sourceName": "Report.az",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ2NIUDdWRFQyMEZrZUJ5VC1xLTJnTFppQXNkZmxsYWVRVDBqMmJxUEJLZ2tUbGtKUGstZ3E1ZDVESlRXTjlMNEV4UEY1WHF0N1pETkRYN3M1TWsyUkZtWHFPcFlGYUFXY0FOMU9EZ2V0VTJuREZiclpmbXl2QmRURFhJSW9HTnZaRjNhd3dHSW03Zml6ZTVUa0c2ejhHdWxZNDhMRDNScnR4TWl1R1NXMnU2YzIyUDkwOEdCaEt6YkM4RDh0Qnc?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-11T07:20:23Z",
-      "likes": 3
+      "publishedAt": "2026-12-11T13:46:40Z",
+      "likes": 24
     },
     {
-      "id": "p_reading_news_1162915617",
-      "title": "Нижегородский книжный рынок реагирует на новые запросы читателей - Время Н",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Время Н.",
+      "id": "p_reading_news_3084378484",
+      "title": "В «Читай-городе» назвали главные книги 2026 года у брянских читателей - Bryansktoday",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Bryansktoday.",
       "emoji": "📖",
-      "sourceName": "Время Н",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzQUZ4OXVEbWY5c20waGNuZnhrQ0l2T0EyTF9aRnl6TEFpNFQxQU1pMFZQakRVUU44TWVDYm9OZWpzWl9FdE1Wek52dEd4dTRW?oc=5",
+      "sourceName": "Bryansktoday",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ScXZ6aFRqaDUzbVZjNEYyRnFjeUgwaGM5TXNBbFRHVkxEeVVvWWp4QjFMRDgzcFRsZGx1YUR1NTZMcjVfY2t4SWN2VndVNEk?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-11T06:17:00Z",
-      "likes": 17
+      "publishedAt": "2026-12-11T13:17:00Z",
+      "likes": 20
     },
     {
-      "id": "p_reading_news_3138058387",
-      "title": "Тайные книги от «Ленты.ру» подарят читателям в книжном магазине «Москва» - Lenta News",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Lenta News.",
+      "id": "p_reading_news_611066706",
+      "title": "На презентации книги «Бань Дэй и Бань Тток» (вьетнамские пирожки из клейкого риса) читателям будут…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
       "emoji": "📖",
-      "sourceName": "Lenta News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KLUEwd2NVMWdMdGUtbHkzdjVXalVKdXBfcmdULUtReEk3WDRSbnN3czdZZC1hS0JWa1BnbkV2dWljMnZtR3ZOYnMwWUxvU3RpT19CVTBhdGp1MElGdVR0RNIBYEFVX3lxTE1KLUEwd2NVMWdMdGUtbHkzdjVXalVKdXBfcmdULUtReEk3WDRSbnN3czdZZC1hS0JWa1BnbkV2dWljMnZtR3ZOYnMwWUxvU3RpT19CVTBhdGp1MElGdVR0RA?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcXd0WVFaa1M5MUZ0ekNBa2RUczRjOGdkR2xJRHU3aUFQMERFTTN3QWgzbWsxQy1oWklJVmFYVkJ2elFMdW55dVltNXZ2LWZYLU9zaU1aNU1vaTNzOGNYSThQWUNYN3ZNNmI3RHI4RV92bU53MlAtM0ZqNmlaY3B3R01VY0xneF9vMkFicDRkMFA0MEZsNDBrNlVOSG9fVlcxdUV6bGZVTEd4NDQ?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-11T06:16:29Z",
-      "likes": 15
+      "publishedAt": "2026-12-11T12:05:36Z",
+      "likes": 62
     }
   ]
 }

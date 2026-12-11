@@ -1,9 +1,20 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-11T10:12:15.953881Z",
+  "updatedAt": "2026-12-11T15:02:20.409130Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_fishing_news_31747855",
+      "title": "Трофейный налим на стук — простая снасть: ловим ночью, пока другие спят - prospect.com.ru",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: prospect.com.ru.",
+      "emoji": "🎣",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUUZSMDZCc3c2NFNXekhuaUROMjduX0NIbVpSck5EY2xvOXJNMUNnbXhPeFFOTkg0a2J6X1Etc0FYOHNQRmlsZG8yb0lBandFcTBWaXNNT0RMNHVPenFqSEZRdzlabE9YY09rZThVWjQtRlhpaXBXZW5nRXdVeUZhYmlQR1QwSlZGRnFtZUxvYVVDQlBaUmdzMXVTQXlBNmE0SnpldGYwU0pHUnJJLXhUaQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T12:25:11Z",
+      "likes": 33
+    },
     {
       "id": "p_fishing_news_100355129",
       "title": "В Астраханской области начал действовать запрет на вылов щуки - yugrf.ru",
@@ -34,7 +45,7 @@
       "sourceName": "Запад24",
       "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQm5idDVJOEx0RlkxRjhKZnlmODA2T2thZVRTVGlkdFFZcjgxWTBGMEd2TVg1TVJjNFB5WnRzZHJFNEFtaExHdUJNcXZQTWlEZ0c5ZVE2V29BMFBVQXlPVktUQlVSUDBmSTZLb2YwQmp4b3QwS0J1cEw3RUU4NVZEUWRBTUVPZksybzRWaDFVZFNwZG1BTmc5QzhzeG43RXRrelZsczdVdV9IQnFaV3FyMkNuRHR2WUZrakNxTlMzSWtLT2MtWnd3?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-11T05:00:41Z",
+      "publishedAt": "2026-12-11T06:00:41Z",
       "likes": 53
     },
     {
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-05T01:16:00Z",
       "likes": 53
-    },
-    {
-      "id": "p_fishing_news_3152479653",
-      "title": "Зимняя рыбалка в Беларуси: какую рыбу ловить, снасти, водоемы и правила на льду",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: kopyl.",
-      "emoji": "🎣",
-      "sourceName": "kopyl",
-      "sourceUrl": "https://kopyl.by/svezhie-novosti/item/45572-zimnyaya-rybalka-v-belarusi-kakuyu-rybu-lovit-snasti-vodoemy-i-pravila-na-ldu",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T21:10:00Z",
-      "likes": 21
     }
   ]
 }

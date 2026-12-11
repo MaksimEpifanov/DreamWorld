@@ -1,63 +1,63 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-12-11T10:12:15.953881Z",
+  "updatedAt": "2026-12-11T15:02:20.409130Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gaming_news_3710164185",
-      "title": "GTA 6 признана игрой года на церемонии The Game Awards — всего геймерская новинка получила восемь н…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: RB.RU.",
+      "id": "p_gaming_news_1590977790",
+      "title": "Первые детали игры про Леголаса из «Властелина колец» - Мир фантастики и фэнтези",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Мир фантастики и фэнтези.",
       "emoji": "🎮",
-      "sourceName": "RB.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU2pidUZ4SDIzS1Z0aVl3U201bmdGT3J5SGVqeGpuRnNzSkNMVllYOGY4VjQzYXNhTmo3cmViMW5CdnppYUtZZ0Y3Z0tseEJuZmZhX25RVFYtNFdkblBSUjRUSFo2LVhDRDNmUExSeVNpM3ZfcnZCNFVtcllHdXVleXgta25yMVRRZVdENVVuN2hWNUsxaC0zZ2xYWG8ySkYxNDR2clczeVFnbEF5eG91MTBsdDZwQllwZUNV?oc=5",
+      "sourceName": "Мир фантастики и фэнтези",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZGpfOXBtOU1rcVpTeENfV2FrbElTcU1EUVFlekt6cngwVGRnaUpIanFRVEhKd0hlcDdqUXFvNEQ2MnJvUEtTTmZEOS14UzktY0l3bUE0djZlbzZlVGtHYklkQ19kT1hRV3VmZ2JicVE0VmQwbEZWVkFzMVl3b1BnbUtB?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-11T10:00:00Z",
-      "likes": 6
+      "publishedAt": "2026-12-11T15:03:16Z",
+      "likes": 54
     },
     {
-      "id": "p_gaming_news_731495446",
-      "title": "Фанаты Crusader Kings 3 с тысячами часов в игре грозят Paradox бойкотом из-за ИИ-текстов в DLC - Sh…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
+      "id": "p_gaming_news_3566510766",
+      "title": "The Game Awards 2026: главные игровые анонсы и неожиданные премьеры - Hardwareluxx Russia",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Hardwareluxx Russia.",
       "emoji": "🎮",
-      "sourceName": "Shazoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaFFMVUdTTTR5ZWJOTkh0V1JvdmJpUEN1QmRfdFdJc0w4UkZjb1lyYTNzNlBWT2tpR1k2Wm5YTEVLck9PTy1Bdjgycklqb0FiSmplRkxaQU5uOXBxNHpnTWE0UUdIdjA1a1ZpYnFuV0hwWUxrUDdoMlJ5Vjc1NXR0aHcwUnlqRXFCLTVZMU1zNVk5V0ZfTXJ5N3Nodm1mYlZkUktLLUlfZTUzck1XcWU0R2cyd3VLcVNMTWdWdUozSlZINFF0anA4ZXM1bEY?oc=5",
+      "sourceName": "Hardwareluxx Russia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeWk2MjJleHNlQzNQSEN0bTQ0dHpUT1VYWUxiNW54d3FKZ1l5UmU1TEVDSDFPenZOSHl5VUFrQWtoS1ExOGYzMV85azJHck5oYVEwYS1OekJmQ2dxeGQ3UW5oWGZsdUhQSmNnMTYwaTFlOE8xV090bUhHMVBaMVdlYjZEN1A1bnNDY2Q3TmNOZU9OVUE2UzlNQ0RBYUFRbldyeTBUTkJTcG1ENFA5YkRUN0NBb0huMldUZUdqeU5vclluWXYz?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-11T10:00:00Z",
-      "likes": 34
+      "publishedAt": "2026-12-11T14:43:50Z",
+      "likes": 58
     },
     {
-      "id": "p_gaming_news_1512465317",
-      "title": "Три дня на Марсе: курганских школьников пригласили на космические игры - URA.RU",
-      "summary": "Кооп, рейды и вечерние катки. Источник: URA.RU.",
+      "id": "p_gaming_news_4181269227",
+      "title": "Депутат Юрий Иванищев стал соорганизатором игры «РосКвиз», посвящённой Дню Конституции - Омский гор…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Омский городской Совет.",
       "emoji": "🎮",
-      "sourceName": "URA.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE93cXR1MDUxcDZyTFYwOU1McFRfZUhDTkdQeDdtd19BSmlQQTlKbHA4cXlSaDVPVHhQa2FpY0NCaW5TQ3dQaG1Z?oc=5",
+      "sourceName": "Омский городской Совет",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQandwMnJaaURVMHVVMXJ3WEM3bVgtZXVsbUZHUmZTMTBWYkE2V2paVURGQWNGbklFWEd3clJfX0Y2MHRvcHpQemhfSmJLckpUalN3UlBlOC1lU2JpZ1ltcGtJeDBzYlpDOGdXMF9CaVJ6MXZRZWJZZjc5YkJ3T2xCUW5mR0tycmhMS0xCY1A5X09xM2ZFN09Jb0FSd3RDZVliTTZvcjJpempsRW51NnVtSW9vZ180bmV1WWxlQQ?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-11T09:54:00Z",
-      "likes": 56
+      "publishedAt": "2026-12-11T14:41:19Z",
+      "likes": 87
     },
     {
-      "id": "p_gaming_news_2552531051",
-      "title": "Сбер представил настольную игру «ИИсследователи», объединившую космонавтику и ИИ - novostivolgograd…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: novostivolgograda.ru.",
+      "id": "p_gaming_news_749343087",
+      "title": "Габулов — о лучших вратарях первой части сезона в РПЛ: Хорошее впечатление осталось от игры Расулов…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Рейтинг Букмекеров.",
       "emoji": "🎮",
-      "sourceName": "novostivolgograda.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMWw0b1pFMm5iN1pXLVp0djRYeUdrcjlNUXJ4azA2UU83NHp3Y3h6ZjMwSzM4a1FieVpBMU9tOUpVVWc4TF9HNGYwZ2NVMGU1SzV4a2dsUmxXU3RoaVFTaWNOSkZKUzVqdFBuWDJ2Sy1QT1VyRVh6cWdSTG5TX1l1ZkUzZFk0cDBVcnliZ0Qtb2tkcVBLM1FwLWJJYkp4aWw3MDB6WDNEYU5iLVIxV2NVbHZzeEVZMFdJMkltMkQ4SkduNllYYmVIckVFQ2g?oc=5",
+      "sourceName": "Рейтинг Букмекеров",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWW1rU3VWeGVfUUpNeDBkVXhwZkd6bVg1cFVJTUdfWkJURmJhZXhESy1kMC01ZXQ5Vm51dEZIWnB2TWg2NEhEY0dkQ2JVNGx4Q1BUZHRKSVJtVmpBWDZmNEpDaGlBT21DX2prNHZsWWp4THhpZC1Hc1hkSGwxbzVoODlzZWQ4anVhSzE4a1BxQWZZb3BidVZrM1ZITzIxS0ZxQWJSdGlwRXdPMFZXVzZNZV9ZOG4wQ05DakxiVlhrUld4RHhzV1BJRTlVSGxPa05rNWJ0ODBPRmR0bV83alM2R3JB?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-11T09:20:57Z",
-      "likes": 61
+      "publishedAt": "2026-12-11T14:38:18Z",
+      "likes": 44
     },
     {
-      "id": "p_gaming_news_3014899145",
-      "title": "В СГТУ состоялся демо-день в рамках акселерационной программы «Игры разума» - Саратовский государст…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Саратовский государственный технический университет имени Гагарина Ю.А. 🎓.",
+      "id": "p_gaming_news_957262406",
+      "title": "Во Владивостоке стартовали Игры боевых искусств памяти Героя России Гудкова - vostokmedia.com",
+      "summary": "Кооп, рейды и вечерние катки. Источник: vostokmedia.com.",
       "emoji": "🎮",
-      "sourceName": "Саратовский государственный технический университет имени Г…",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd2xabk5lUzRWVzlJekRENV9oTmNub0gxNUlPUkptaDBoSEpyanhqUnptbkdfakp1LUIzUkhKSVhXLTZFVFotc1gtY3dlb3VYcVZaMHhocVlhVkVlT1VGcGxCU3hNWWhkOEd3TldrUV9uR0k1MUhQQVZvZXU4VTB1X1JyODQxMG5iMHhFWUJhZ080TjVFMmZJRE1tOTBvM2VzUkQ5NTd0WTJvdw?oc=5",
+      "sourceName": "vostokmedia.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMmNHbGNlbGZnYVF0a2ZueURnVkwxc2xHWWhuQnlTMTdqbGRDRkZLMDVYVVZBdU9mNVZWdW9zUDZFVFlUZllrMHh0cEJXVEw1dHdEUkNEYnNTbzE2MjhrdDIwdjExV2hyYjc2S3Eta0pvUC1aUVUyUkoyZkhmVkstR3JkbHh4eHFobmpKUENVNnV5ZENlTjJVdmdBNmoxckJxNmhkSW9wTkktc2tBZVd5VEs3Ul9hS0t0RXB1dGxvUkdsMnM?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-11T08:54:05Z",
-      "likes": 10
+      "publishedAt": "2026-12-11T14:13:30Z",
+      "likes": 3
     }
   ]
 }

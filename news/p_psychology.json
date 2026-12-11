@@ -1,9 +1,42 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-11T10:12:15.953881Z",
+  "updatedAt": "2026-12-11T15:02:20.409130Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_psychology_news_1170890537",
+      "title": "Почему мы вечно ищем в партнере собственное отражение: 5 способов не потерять себя в таких отношени…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Izhlife.",
+      "emoji": "🧠",
+      "sourceName": "Izhlife",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPblpMLUxsYkZFdURZRkxoY1ZKNTFJUlYtVnBlY1RremJQTXZEMTZabUhWTnZpMkFZRk5McmIxRDBqOGUwYjNlQVpBbV9LcFJldTQzczFackJTcmZkN1gtVXdUamlIYWw0RlJkUDc2ZHlzellZd3NBTzdVUXFTRjY2ZGtJS182aDlFOUJ2T1M2WDB3bkVsU3pBeGw5ZFhhZDUtNzJZVFNSSG94NkNsWjllTXJlWmhhOS1iTmpzNHR3MnpXZEpRVkRFSVNHTUNlVTBX?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-11T13:30:00Z",
+      "likes": 45
+    },
+    {
+      "id": "p_psychology_news_1055604337",
+      "title": "Январь декабря мудренее: Психолог объяснила, как пережить «день массовых расставаний» 11.12.26 - Зд…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Здоровье Mail.",
+      "emoji": "🧠",
+      "sourceName": "Здоровье Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOTZGY3lTX2huRFljYm9TWDdBRjIwWW9aSmlqSkJBSGc3UkJyRXF0MVpWTVNpamU4WG1Ld05xS2JMbHBWb3VLb0F6R3R5RUZKNkxzRERMd01JbjRSOEdYbDA4RzdWVzkxTXRmeHBlYVpvb3lOYXBXMVlidDZOQ0F1MXM1dXhLNUp4ektjaDFhZnM3VklrODVTT01BMllDb29COHhKSmJOQjlVd20yZWxtT1Z5blJZUEZKdW1qYldmbGtkMmFBZktvSjJUYTVTeDVvcHRRdFJhN0c5WjQ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-11T13:28:31Z",
+      "likes": 63
+    },
+    {
+      "id": "p_psychology_news_1625559714",
+      "title": "Хватит всем угождать: психолог объяснила, как научиться го... - Моя Околица",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Моя Околица.",
+      "emoji": "🧠",
+      "sourceName": "Моя Околица",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSG5YaEZDeTR0Zk9oeFhkLXpwXy1yRzRmT2IxRTNhTC10dXFZR2RkaXYwMzVadWd5NDlaR2t1dk5XZlgyTkc3cExCV1RwS190Z0p5RmZmalNIRV9Bc3k1RzZSLU91bXJvODBRY000MVRTSElxUE8zcEhNZmF1SkJidkZ6Z2VMTFJjRWdGdmlmSUh6d2N1dTE2MTg0eFZjcWhqcFVfNHRnaXpxNzZKQmRFMVZMNHRYWklZNnM1OHE2clo0MmJHZmw0QtIBzgFBVV95cUxQMC11T1hPNy1zcGhzc0RhamFGTkI2YjlOR19seW5QZ1I2OEtvYzBLZ1AxTm04VE5kdGttSEcyTC1xTnpQazJpZS1LWmdmdmtvSElkck1laUZfeWRiSS1Zd1p1RmhYUURLb3BIOGo1cDc2dTNRcTdicHVPaHJlTjJ0RVlYRzNVUG5oTUdvakhReDFYb0JkQkEyNnN6Z2owVmNWMGhfejN2dkhIRlBmampubFZyV3VVcEdUR3ZUSlY2bld0WGRqZkp0dF96UFROUQ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-11T11:40:19Z",
+      "likes": 28
+    },
     {
       "id": "p_psychology_news_3960021881",
       "title": "Психолог Шпагина: короткие видео отучают общаться и говорить на сложные темы - prospect.com.ru",
@@ -25,39 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-11T09:34:11Z",
       "likes": 50
-    },
-    {
-      "id": "p_psychology_news_3783692746",
-      "title": "Часто плачете даже из-за мелочей: психологи нашли объяснение - новости Израиля и мира - Cursorinfo",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Cursorinfo.",
-      "emoji": "🧠",
-      "sourceName": "Cursorinfo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdzBsTHVaT2xNX25jTVlaaUhIcmJPaE5md3dKbTA1R0NQVGxBOWlWelVTdl9fUkVKcFEtbUN4Q0gwd3BNMWNBQXp0UGdUbWVnZlcwdzMtODJZMEdSTlFYeldSeHFkQzlDbEo0cWo5R2JfQWVpeXpVbmJLMnFBWG92TVc5R1VENGxqZmF0VWgxc1Z1eW1ZQjRqaUtBZk9kRl9k0gH0AkFVX3lxTE1GQWpNQVQ0ZjVJWVVlOHdGbTlFQkgzdVZSTkRNNVBReFQ5c3ZoUnBQVTBTU3U5THdscFI4SVY3bGZqcGtTRFNrOGExbElvRVlheE1UXzVRT2N3V3J4eG5hbVc5THI1R05jOENvdHNyb2huRDVxX29sUkNBN2VsMHNRdUp5cmNRcUd4VUI2QVBxUmdFVV9uQVVjREdaMldqZlhLS3NrYkxNWU81cy11Q04xeXlXd2Y1d203WGJjSVowa0pabFpTb0VCZXMyU3dmY2w1amFVSlBGRm83Wl8tQlk5cnExMHVKMlhUdnZkSEJyTExEOHd0OHlFMlRybmxRbVpwUVc4dzF6WWhocDhTQlV1QmlURVRlcXVOcUNmTXJVY1lNYlZGdTM1Tzk0dk5KdXJKN2VxcmthRzB1VEx3dW96Z3VnYldlUnZnUGEwYk9oQ0dxYlBSLWphTnFndGdlRkplTEE3NDlPbzIwSkFERFA4R3FQMw?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-11T08:34:40Z",
-      "likes": 49
-    },
-    {
-      "id": "p_psychology_news_2013877405",
-      "title": "Ребёнок не хочет целовать бабушку: Психолог объяснил, чем опасно принуждение к нежности - Life.ru",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Life.ru.",
-      "emoji": "🧠",
-      "sourceName": "Life.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRlBvZzFZTmtfMXVwblBncXZYcW4teWw1ejdfVkN3UzU2TEJtNU45MWFhYVdGd3pDbHdHYlRQRnFzaTFwY1V0ay1IdERaVTR4cmZjWkV1akRWRnBHR1FaU3M4ODlTX0hFckVtbUlFa2dLTFFmMzF1MUQxVFZiQlhOdEM4UGROeXJLQnBuLTBXRU9RQWQwcF9xTFRrTmg?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-11T07:50:16Z",
-      "likes": 4
-    },
-    {
-      "id": "p_psychology_news_2360145271",
-      "title": "Путин отметил значимость психологической помощи бойцам СВО - Психологическая газета",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Психологическая газета.",
-      "emoji": "🧠",
-      "sourceName": "Психологическая газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBLYkxwNDBjNVN0RjJFNGpGYlJSMWJMT3dpVl9TUzFJWGV4X2lPQTUxV091OEIxMUhBNUhkanJuZw?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-10T23:11:02Z",
-      "likes": 85
     }
   ]
 }

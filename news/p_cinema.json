@@ -1,63 +1,63 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-11T10:12:15.953881Z",
+  "updatedAt": "2026-12-11T15:02:20.409130Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cinema_news_1907057544",
-      "title": "Cтартовали съёмки сериала «Ритм возвращения» с Глебом Калюжным — Новости на Фильм Про - Фильм Про",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Фильм Про.",
-      "emoji": "🎬",
-      "sourceName": "Фильм Про",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4zbXU2Wi1EVWVqTmhVZTJHSWlIcWo5bGVlcmY5QmRURkxwQ1U2cU1zakUzdl9aVXF2c0xLOWlCaWI1NE80YnpwYWNsd1ZfaUk?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-11T10:01:39Z",
-      "likes": 73
-    },
-    {
-      "id": "p_cinema_news_1229834202",
-      "title": "Какие фильмы и сериалы мы все будем смотреть в 2027 году? Отвечает киноколумнист PEOPLETALK Макс Чк…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Peopletalk.",
-      "emoji": "🎬",
-      "sourceName": "Peopletalk",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTl9VM3JoMXRuaE9uSnd2X3B3dTNtT3hpbzIzSG1qc1JqQmp1ZlBETGM5ZEdjTDhNZ01Cakx3QXlIODNwTE9mQnd3d04tb2RiM3dKY0lrOWZNWHVtOTJJcGNmM3kyZE9tSm55UHhDLTI5a2VaM1paS1Q1bGR3M1RKblluMTZxcWEwNUhwRVJWVmxtdGE5N19pOG5YU1AtYjVFdll3QzN5TERXQnRpQzQyRENDamlsN2E0RTlHaW5wREFOdUtQOWFmNkxDZVpvZWfSAdQBQVVfeXFMTUhSaFhrTnJwRUVDNTJ4d2JzQlJ4ZkZJSjRITDhEcE9vdlFyU2puOHg5M2s3WE9sQzFWYnotS2JhY1prX1NsRnJWT0c1VmdDd0ZyVW8xXzk2LTdxSk04UE5lV05uUUt3MlRvUWtueUNBU1ItWnQtSXZnTm1oMExnMnFmb0RvMUlxQzNlYks3dFlKOWNwZ2MwbS1kc3VZem5aa3BLWlF2T2p3RTdsRkNfSF9sd1RtNF9CZ1JuUmxWaXZtUUNKdFhLT3Etd3EyUXlsYkV4Yjc?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-11T09:00:00Z",
-      "likes": 13
-    },
-    {
-      "id": "p_cinema_news_4055179755",
-      "title": "Из сериала «Сталин» удалили эпизод с оправданием депортации крымских татар - Национальный акцент",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Национальный акцент.",
-      "emoji": "🎬",
-      "sourceName": "Национальный акцент",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTC0yQWJNRkI2S0ZaOEN3WGxJa0FtZU9EbE1lU3ZaTXFLbmtFdnhGdGptS0RfRnRrWUV4WlJSVGk0dE82OVV4X0pEYkFoNTdEcG1Ra1ppSVEyU1dpZHpnbGE5NFNBU0VETC1tenlDOFhHbUR5bTRUT0xETjAyZVBtbWg5WWRtRF9SbHh4aTg1ODU4VTliRHhpTHltMUZtS2VMNzNMcE5GeWlNV2Vp?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-11T08:58:39Z",
-      "likes": 12
-    },
-    {
-      "id": "p_cinema_news_3969583010",
-      "title": "«Хоттабыч», «Снежная королева» и продолжение «Льда»: «НМГ Кинопрокат» провела презентацию своих про…",
+      "id": "p_cinema_news_3168433675",
+      "title": "Мария Смольникова, Евгений Стычкин и Андрей Максимов расскажут историю Лили Брик 24 декабря - Кино-…",
       "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
       "emoji": "🎬",
       "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90YjE2M3ZUQWdVQjlXVUszRllicU1MUk9RU3JMM3R6c2hGYl9jdmhZREt4XzNTYzJIQVBvNWdrazBFWlZDQVpnS011SndicWEzaHZxUTBFZWpHMFpQTjhlYUZpSG8?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45OEVxOGJ3QlhUNFEtT2NOaVJqRk1zeWVDbGdJUENreVN2d2FjX1N4ZllTdTAxeEM3ZXZBVTVFZ21YV3BEVEtHbEgxUm9OTzVPMWtnaGFoRzl2amFDM2FVYndDYW8?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-11T08:45:14Z",
-      "likes": 37
+      "publishedAt": "2026-12-11T14:13:34Z",
+      "likes": 16
     },
     {
-      "id": "p_cinema_news_3642229518",
-      "title": "Звезда «Интернов» назвал «неприличные» для показа во время СВО фильмы - EADaily",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: EADaily.",
+      "id": "p_cinema_news_4103545820",
+      "title": "Лучшие из лучших: IMDb назвал топ-20 популярных сериалов 2026 года - Время Пресс",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Время Пресс.",
       "emoji": "🎬",
-      "sourceName": "EADaily",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUDRUdlVBVjF5Z2tXc1k0T0ZpeWRxSFQzM3B0TEhvUXIxOFZrdUhOay1DTWtpZG9fYzNhbm9fX2ZfcWtnMFFHQ3ZnaE8zb29hdHgxRHZfdzZUc0lmeFB5eTBTRGhmcFBCYW5JLVI2Ry1zaTcwRnE2Y05iXzhWZFNMWEdPRG9SbjFvcS1BZ3RPVF90YzNxLWhKWFkzSElieHI2Rm93QWQ3MjNMZ9IBrgFBVV95cUxQTUxxM1M3SEltZUpqeDlWejR6MS14V0VIS2V3R3JneEVEUlFHNEZoVURJcmdFQVpEUVVwUmdGMVc5bmhyX3BIUHJHLVNSeUNsb1ZTYTdUNE05TTFzSUEtYWRKNzFzUVNpTTFyZllQQ3B0OXNjNDZITkpYQUtRZHdLeWktLVBiRHpjbV9veFBWWmdXRnhreWVLbnNIQXNpcTNidi1oQVNnaFdqT25lR0E?oc=5",
+      "sourceName": "Время Пресс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbjdkTXFLRnhCd2c3QzNmbEhxS1otVjUtYlVtZHZMYjNsNDMwd1Y1SUxLMHZtV3R4RV8tN3ltM08zQ1FJX2JtN2tySVlWam0zU0tfWmluNjNJelczZW1uamxBeWF1YXdJdXRwVks4Sk1IdjhoWWkzTTcxWXRCZzB2dk53VDVhYm9BM1lBTE9rVGRwTWUxUEVV?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-11T08:40:00Z",
-      "likes": 34
+      "publishedAt": "2026-12-11T13:50:49Z",
+      "likes": 29
+    },
+    {
+      "id": "p_cinema_news_2147731309",
+      "title": "У фильма «Жуки. Новая жизнь» появилась дата выхода. Комедия выйдет после нового сезона «Жуков» на Т…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: click-or-die.ru.",
+      "emoji": "🎬",
+      "sourceName": "click-or-die.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcmJIV2V2Nnc0S0xHWk5JMkNsamJNTGFnUWY1QlBUcUZNNWFobmdrTVRDVWZEQkhPMnVLMThNTm5ZSXBhSDAxSlV3Qmhaajg4bV91VjNDT2c0N1FSYklwbENYWVVFZjkwV1JQWW1SbnBoaVl5M1ZRQjRRSDNGai1MZ1BmUnBRV3poMHdKLUs4eXFxajh5Mm5SbGxaUjZqUl9QZ2cxem1LN1hwWjBzNXBLa0JuU01iZy1pb1B5S3NoMGNYY3RVZzVwRGs3bw?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-11T13:43:49Z",
+      "likes": 14
+    },
+    {
+      "id": "p_cinema_news_2904164802",
+      "title": "\"Кровавая Секира\": вышел трейлер нового исторического сериала от создателя \"Викингов\" (видео) - УНИ…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: УНИАН.",
+      "emoji": "🎬",
+      "sourceName": "УНИАН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbU1ra2xaR2hFczZscy1kU09ydmthN2RxT2J0Tl9fV1MzMUxZUkxvY1pTZjZWWHY4VF9COG1CQkFXaGI4eTdWT0tMRXRjWFRfWWk0WHpiazU1RktXX2Zscm1fVXp6amRieXlRdFBxbGhvSGJZZE1rNUpyZ1dVRDY1Q18zTVM2UTVQZHlLRWxGbndXVW82SFRJeDlNX2o4SlJSbzlQZnR0OUFfVjhtOXNXOGQ3Zms5bGYyZ1ZXZndKN25OQjTSAcgBQVVfeXFMTy14ZXhDZW90Um1nb3Z3N19qcEZ2cml2dTFMQmY1MHNFMGJGNnc4Q084WEhwWUozVzc0TUFORXhBRmJqTEkwOF9DVlo2cElrYXhuVGt0X3BhMHRDUFNJWUxEdmtiTWExU2tJSnRfVERUMTlNaEZWNDVJT2pOZTl3dXdqdGM3d2I5TWZLSGNXVzF2MHNmcjhvRlpSdVNGMlR1eHRtUk1FZ0R5c1RYRUx6MjU0aXVMejVfSWNrR1JNdC1MVjRxNk9Sc2U?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-11T13:20:00Z",
+      "likes": 73
+    },
+    {
+      "id": "p_cinema_news_1734742501",
+      "title": "Глеб Калюжный будет бороться с ПТСР в сериале «Ритм возвращения» - Кино-Театр.Ру",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
+      "emoji": "🎬",
+      "sourceName": "Кино-Театр.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vd1lmVDZaRzJYOGZNTWQtTXlSNGNOSk1PQnNtSnJOZzh2d25Rc1k5QXpnM1VpNHNVMFNWTUVrOU0xVUJGMFhVamRJSVhIaWlFT283dHRrSGJHaWJueEd1eU9tUUE?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-11T12:54:03Z",
+      "likes": 42
     }
   ]
 }

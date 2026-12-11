@@ -1,63 +1,63 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-11T10:12:15.953881Z",
+  "updatedAt": "2026-12-11T15:02:20.409130Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cars_news_2833158183",
-      "title": "Tarantas.News подсчитал снижение средних цен трёх китайских кроссоверов - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "id": "p_cars_news_2435753479",
+      "title": "Выгодный ремонт: В «Балтийском лизинге» раскрыли нюансы предпродажной подготовки автомобиля - Smart…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Smart-Lab.",
       "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON2g0UzA0WnJ4eG1JYnlKNFpidTMzcVRZVEU0cXRWTWFoRDEzWVhiS1Y4bmtuQ1VHYzlkOU53UTZTZTNQQWtuc3VVczNQeF80dFZsOGdLN3piNDJLdFVDU3JSUmZNM1ZCWXpwQlhaMk44Rl9KMDZ3ajlCb01hT0pnODYzOVBLSnFlSld0aEpITmIxLTVObDk1TUFwa2RicUlVdTBqN1JEUTZ6bFJKbVhEc0VfWdIBswFBVV95cUxON2g0UzA0WnJ4eG1JYnlKNFpidTMzcVRZVEU0cXRWTWFoRDEzWVhiS1Y4bmtuQ1VHYzlkOU53UTZTZTNQQWtuc3VVczNQeF80dFZsOGdLN3piNDJLdFVDU3JSUmZNM1ZCWXpwQlhaMk44Rl9KMDZ3ajlCb01hT0pnODYzOVBLSnFlSld0aEpITmIxLTVObDk1TUFwa2RicUlVdTBqN1JEUTZ6bFJKbVhEc0VfWQ?oc=5",
+      "sourceName": "Smart-Lab",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1YeTVGcGlzdUxpWmJUbUxOQ1VMZTlaRTV1VWcwSEF5Nk5FdW5SWlR5TnlJTzJGRFZvWHBPMjg3THprRW5iRWtEa3VrSi1mQQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-11T05:45:00Z",
-      "likes": 15
+      "publishedAt": "2026-12-11T14:02:55Z",
+      "likes": 50
     },
     {
-      "id": "p_cars_news_1117753565",
-      "title": "АвтоВАЗ зарегистрировал товарные знаки Niva и LADA PHEV 4WD - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "id": "p_cars_news_3295630951",
+      "title": "Новую флагманскую «Ладу» переведут на «Аврору». Что ждет кроссовер «Азимут» - Автоновости дня",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
       "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORGkySEpKbldfcTZoZDBoVHJ6Ri11YWlTUVBEQjEydTFuUEZZcGg0c1M5Sjc0bVhsbS1yY1pRQk14WF9aMTAzMzU4Mk91d2Vjb3VQZ0pIN2lOTTdNaldIcTdvUTdKLXlSLUFVeEJMSXQ1N3VacVhiSldKUTJ3c295QnMwZTZkQTZUckpheENCODU3OENnYjgyTGN0RdIBnwFBVV95cUxPQlVPSVJId2Q3Z2lXOVRiTFUzMUg3N04xclpmY0xEclNqT09UbEY5YlRmVHRSMU9GTExVX2hMYXktczVDMGtSWkNHY3Z2T0RxNFp0bnNWQkI4c0U4cHF4bXdpR1hubE1FZFFGRVNCb0N0YlpHSi1GeTMza2RoVU1YZWhhRTRYSDFNdElpZlVjZmlnVlVfaGg3b2tLZEwzNWM?oc=5",
+      "sourceName": "Автоновости дня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LWmRpTUJQczZIbHJCV3ZiSk5pODdLT0dPWjA2TE1aZG8xcWRsaV9vTjZydmlJWERPWTJBUFBpckp3aTJ3b2xPWnhYOXJoSVNmZE1ReDY4TTNjUlUzNUZZ0gFkQVVfeXFMTXZlZ29ZN29lWThHNFgzaXIzX1l6OWpORVpIWlVoYWxyU3dNa2ZSbTBBdzBfSDFXLXNUWmQxNS04SlJrV0tDOFRwSE5yYklFUUlwZ0V4VFBrU1FUOHV6NUlSd3hEZg?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-11T04:06:14Z",
+      "publishedAt": "2026-12-11T13:47:46Z",
+      "likes": 72
+    },
+    {
+      "id": "p_cars_news_3888863230",
+      "title": "Комфорт до слёз: Автоблогер из ФРГ убедился в мрачном будущем автопрома ЕС, сев за руль «китайца» -…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Life.ru.",
+      "emoji": "🚗",
+      "sourceName": "Life.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTTBFOU9oQm5OUjRLNFRRVThTbEJJblRhaEhaNnQwNXpXMDBZMmNINUNMQzBESndWZXhmTHFSTFphSDEtTGhlNi0zdllwWHlQNWhpYzVKYnBtWFhiWHR5OGZOT0daRXJvMXh4UGlrdTBqdjgwOVpKMkl1a0daNm1GUEcwWUIzT0dhUlVnalphS0h0eE5yMkF0NWVGenlkZw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-11T13:38:43Z",
+      "likes": 59
+    },
+    {
+      "id": "p_cars_news_3592785023",
+      "title": "В Германии автоблогер снял видеообзор китайского кроссовера, который растрогал его до слез - rznonl…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: rznonline.ru.",
+      "emoji": "🚗",
+      "sourceName": "rznonline.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOGhVa2RZMW5vdlpHcUNOOXMydFBXakZqemVZZUJWOEdRN2phQ2JWQXdZUUpSWDA0Mkg2UVU5Z2tqd3dxU083UFZaQXliTmpMQWRRS3NuYXliV1dUU2VkSk0zVjRxYXF3Z1NUa09BZ1NTZFRqaFNWai1NbDZNbHFTYzd2VHVZSlZYcnFqTlp1R2VBTWRneks5NVVmYlRvUWEwel9uTEZWQkpFQkFlbkxjUVYxTFlKR1hRNFZwQzdBV09PSjRXX2dsTFp5MFY?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-11T13:33:27Z",
+      "likes": 43
+    },
+    {
+      "id": "p_cars_news_2269732010",
+      "title": "Немец расплакался за рулем китайского кроссовера Li Auto L8 - Главный Региональный",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Главный Региональный.",
+      "emoji": "🚗",
+      "sourceName": "Главный Региональный",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTVRuV1NNMVk5V1F5QUtldWlrTzYxUHJETkQ2cndrZG4ybTduYTRYSjlvUHcyNmcwN05uTXRkeHJ4djVDM1Y3VUlPejVCTDc4OXJmZnQ3WkZrVG50bG1Oek44RjBIUEhEMVJpYjM3dTJ3MnRqM3hkRGNFYlBVNVRFNmJhOGdRN3Jrd19xV3owUDRxdzFnWTI3cEh3UHYwSlg2R2dnV09pQV9zdw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-11T12:55:59Z",
       "likes": 85
-    },
-    {
-      "id": "p_cars_news_4125323677",
-      "title": "Эксперт Архипов объяснил, почему зимние реагенты ускоряют коррозию автомобиля - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
-      "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdIVi1kZDBxaVIwbksxVWJvMzFpZUNRV3pQTGo3V0xDMm8xZmlaLVNkS3BvbERTRTZSR0NVd3FwQ05ZMXdXRUtnTnFDamc2VXg0YTRZd2kteWNmcDUwSnEwY2F4SnhuM3FjdVVYVldsd1FiajBMb0w0ZWRvWFhpWDJBUm8wWDNLbGtMWGZRaWtqWTRhYmRpb1AtTEcyX1Bad01LQmFWTnJpRURKaTdsVkxGWWRPU25M0gG8AUFVX3lxTE1iWUwyMkpnWW5aaE92V2EwNUI4Zm0xcFNkdEdHM3o0Mkl5bTNGQXlMa19JSmJJeEt3U0UyMXNPMnVndFR3OGs1VzdfU3JscC1HUk83eUJDVmFmeW5ZYVZ0MzFnOUx4bkliV29ueS1UUWVnREpzTHNxcHRwZGthVng3ZHNhbVJRRnhBcG9QTy11OEZrQkEtbkVOVDFMajlUZEdCVFI3eDlkMGpKaWZ3ck56R2gyVzZtME1oVjdM?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-10T13:21:36Z",
-      "likes": 64
-    },
-    {
-      "id": "p_cars_news_546725736",
-      "title": "В России могут сократить льготы на проезд электромобилей по платным трассам - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
-      "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcmRlbXVPaWNlc1BVd1JOaFBZd1ZoU0wzemMxZVE1R1pIT1hDRXk5Nnhna0dnb2Z2cVFiUnVQOGQxYWl5LU9wWTZnVkIwdXpKZ3hHXzJjM2JFM0hjUjhzUVc2LVE2Z3RqZVk3aHJteFAxMHZGWVZ3a2dIY3RnZHJYdXNlVDZBd2djaDdyemdMTU12eVpta0lnWFE3UGc5SVVDbFNZSk5vcnVxcTZvdHfSAbIBQVVfeXFMTlphQTRTR3BQaFo3aS03UlJJclc5OWxGOE1FQzMxVktkVkxCWFBIWHZydUJnVzlKTTBYenBnNndnVVZuYlpYUndoTXNYQW51SGNNdVRDa2xtaWFwODZybVVIR0VjVlB1ZVI3QUdPNkNLWUVtdEpiWFNmbWZsV1pacVBXd1N6VVJwRGpoTDZSMFVNRzhWMlNYLW9nLVNIWFFlWnd1QmQtTjl3YWZDNFFOWXBSQQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-10T12:15:59Z",
-      "likes": 29
-    },
-    {
-      "id": "p_cars_news_110744945",
-      "title": "Вышло обновление 1.73 для Gran Turismo 7: семь новых автомобилей, трасса Autumn Ring, \"Семейный реж…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: PlayGround.ru.",
-      "emoji": "🚗",
-      "sourceName": "PlayGround.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNdEV5QlRqWjdTQzEzUGk1b09PcmdQUHhraDd1aDZWRE5xMnhESHh0Vmtlc2lXeXVYWDZqNWRxTmdqLW1SelRfVUdSbVFLdEV5c1VNbERaaW1kT3NkdDBON2dBa0JBQjZpSVZpcEhUMjAzbDZRNHpQQTVJbDZwSVBSZUdkWVBiWGFsbDBuS2dKeUhmcUxTNGwtUUxGT0ItV0VHb0s5dGhkNUZBWlQ4WnpIRFByVVVBcHAwdWJ3cThvWW9nc0hsQjV3OE5KM3BoaHZKWlhQMTZJeUFJdGtFVUdvNkpjdklTYlZGc1FNTEJQOU9hd08wSjBKaWEzMkQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-10T11:42:50Z",
-      "likes": 37
     }
   ]
 }

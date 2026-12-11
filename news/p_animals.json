@@ -1,63 +1,63 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-11T10:12:15.953881Z",
+  "updatedAt": "2026-12-11T15:02:20.409130Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_animals_news_1596477368",
-      "title": "Не только комбинезон: что поможет сделать зиму для питомца приятнее и безопаснее - VSE42.Ru",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: VSE42.Ru.",
+      "id": "p_animals_news_3918562967",
+      "title": "Целое стадо зубров оказалось в ловушке на болоте в Польше: на помощь пришли спасатели - Rubryka",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Rubryka.",
       "emoji": "🐾",
-      "sourceName": "VSE42.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5nak5ueGdURmNQSjBXd3BSM0NER05tWmUwbjRpVlhwcnIwdmRTVkREWklmTHhTOVo2OU0wRE5XTlFVckZn0gFKQVVfeXFMUG5FWE1ScGhZTnpTMVRJZXNaQ1dwZWZvNnlCNmJ6Y0xqQzR3Q3FVY2FUMERJMzNRR29OR0NGVmQ4VjVQSnZuSndBdmc?oc=5",
+      "sourceName": "Rubryka",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hUWxTMGwyQU44MzY2VHNDa282TkxGVHFoSDNaWmdaZk1rYjh0ZEIyaDVITnlKd2xaQmQzUGFublRXZVpUSENhVERJeVktR2phZEhzcHd4ckxhS1k?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-11T09:16:04Z",
-      "likes": 67
+      "publishedAt": "2026-12-11T14:37:32Z",
+      "likes": 8
     },
     {
-      "id": "p_animals_news_4096831884",
-      "title": "«Зимние столовые» для лесных обитателей: как БООР помогает животным пережить холода - NewGrodno.By",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: NewGrodno.By.",
+      "id": "p_animals_news_2018185001",
+      "title": "В Ижевске объявили сбор помощи раненой собаке с улицы Пойма — Новости Ижевска и Удмуртии - Udm-info…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Udm-info.ru.",
       "emoji": "🐾",
-      "sourceName": "NewGrodno.By",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZG1iZUU3RVJyeFBIa19zS1I2SE5zMEpEcFUxOXdEVWlzZF82NGstY2JiSFB5V2JiejVLX0FMaWFaR3hqSXRxaU5vT0FyRFBMaVJRWjFDS20yemstZTNUMzFKNGQ5VXlHZFpFYUdPY2t0cnNmWDdHMXFZb3YzV1czN011Y9IBgwFBVV95cUxPZG1iZUU3RVJyeFBIa19zS1I2SE5zMEpEcFUxOXdEVWlzZF82NGstY2JiSFB5V2JiejVLX0FMaWFaR3hqSXRxaU5vT0FyRFBMaVJRWjFDS20yemstZTNUMzFKNGQ5VXlHZFpFYUdPY2t0cnNmWDdHMXFZb3YzV1czN011Yw?oc=5",
+      "sourceName": "Udm-info.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUzk1WGtjZzA0ZTFKaEFiandfR3hBNzl6dUcwOThETW9FYWtPamtkeGlmSlQxLUxtZEZQZVVQZ2lzWGdubS16Y0FiM19rVlBLdTZ6S05ILVN4emNwM2R1OEJGM3JhZXdNTnNzOS1qZFV4cVdqanF4NV9oQmxBSDhOa00wMXktQ0JsdFFTZDNMNzFSLU5pN201ZjVra1NsUGo5TWhjRnd3Vjk3VWNi?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-11T09:01:51Z",
-      "likes": 23
+      "publishedAt": "2026-12-11T13:50:00Z",
+      "likes": 62
     },
     {
-      "id": "p_animals_news_3373311343",
-      "title": "В Казахстане за три месяца усыпили около 1500 бродячих собак - Главный Региональный",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Главный Региональный.",
+      "id": "p_animals_news_1422147783",
+      "title": "Взяли одну собаку — теперь заботятся о двухстах: как в Чирчике появился приют «Милость - UzNews.uz",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: UzNews.uz.",
       "emoji": "🐾",
-      "sourceName": "Главный Региональный",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN19vRWtDZVBkRGlad2duR3c2MzB4M09TT01aMy1rcDdaT1YzZlk5Vk1UWXVZNnRBVUJPV3EycHNJR0pDMlhtNnFiNlp2WEdXS3dRN2V1NzVqN3A1TUhKY2NLV1owZkw3RmpQbDJkY2lxcUNyN3ZIOWR2LXEwV1NXdmFRNW9NeklwcnhkWXR1bUdWUWhfc2dUUQ?oc=5",
+      "sourceName": "UzNews.uz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE13c3FyR3JMejRvX3E0NFRGRlhtcFVXLXRiUTdMYUhpYzVoUExpaGJMdWxkVVBOM2tVNVdGOXNiM0NVNlhkWWVR?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-11T08:52:38Z",
-      "likes": 51
+      "publishedAt": "2026-12-11T13:00:00Z",
+      "likes": 37
     },
     {
-      "id": "p_animals_news_136771484",
-      "title": "Какой у вашей собаки характер: ученые нашли пять типов - Новости Беларуси | БелТА",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Новости Беларуси | БелТА.",
+      "id": "p_animals_news_3537829900",
+      "title": "В Хюэ с помощью фотоловушек было обнаружено множество редких видов животных. - Vietnam.vn",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Vietnam.vn.",
       "emoji": "🐾",
-      "sourceName": "Новости Беларуси | БелТА",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMXRKSm9idEJLWFh5MUZUVDNpakJoM0VIRWVqOUFvcEdKcUxmVHd3UGs5Y2VUc0tWUmotLW1ycmNvWDJWZlV3aUtEcV9JRk9URDdrNmREZnBVVVY1M0FHdUNRZVBjeEFOZEFXT050Zk5QejZrTGZTY2k0SjMwWmQ2cl9BdVRzVU5OT2NPSlktcUgyWFpPMmJtZFZiTDdsOTg?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOazltaG9uNnNDUE1SenF0WU1ZR1JhRE54a0lUcHR5TkdMeHpWNFVDZUhsUHdxdnhaRG1YTVZZNk9uUWxJNlhCbkNUN2ttczlXbHVnX3dENFlSd2hvQ1R3YVR3bTdLTmlJbnRBQ2NaZ0E1MGR4OFB4eUtiR2FEeXROZmFDeWJGQWRZU2c?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-11T08:28:20Z",
-      "likes": 31
+      "publishedAt": "2026-12-11T10:54:58Z",
+      "likes": 37
     },
     {
-      "id": "p_animals_news_35293401",
-      "title": "На Новый год животных в Новосибирске поджидают опасности - Om1 Новосибирск",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Om1 Новосибирск.",
+      "id": "p_animals_news_3732068558",
+      "title": "В Беларуси запустили сервис помощи животным из приютов. Можно купить конкретные вещи или стать «Тай…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: CityDog.io.",
       "emoji": "🐾",
-      "sourceName": "Om1 Новосибирск",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPODF6eUlUUFJ6Q3E1ZlhCYWdyNk04a0lEdFFJY1dNVXo0a0k5ZGVfdlEyV0ZWRHZrMFlpbUlDOEhDMkxfV1IxODhSZUNVR3NwV2dhRHU5aUJCN2VkY1Bsam1oYVktV05aYjlvMVR4b096OGVkZGU0SEQ2cEVnOFhlWW1BVHd5QzMzT2FrX185WTdQbFd5NGJrdUVnNGVBSEY2XzduZWJqc18?oc=5",
+      "sourceName": "CityDog.io",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83MjNaMXJmNFBkSkRuWk0tdnhnUmFUaFBkS2ozNUZVSHZTQjRKeUM5MDJfZUVIaVhCbHZxMVl6MFc3ZWU2d2lVTDMyWnJ5aW4yaHZHYtIBWkFVX3lxTE1HTnVFbVV2X1V0RmZiNmJVVUpPdlNNa1p2TEd4LUtDbUhYSHA1YTQwNmxoMVlMNF9XSGtwRzAtQTFrd3dMVlMxY3gydnlWWTV6WUdRMFE1ZUpiZw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-11T07:57:00Z",
-      "likes": 26
+      "publishedAt": "2026-12-11T09:31:50Z",
+      "likes": 72
     }
   ]
 }

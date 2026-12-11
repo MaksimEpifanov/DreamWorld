@@ -1,6 +1,6 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-11T10:12:15.953881Z",
+  "updatedAt": "2026-12-11T15:02:20.409130Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -38,6 +38,17 @@
       "likes": 44
     },
     {
+      "id": "p_volunteering_news_1750890920",
+      "title": "В агрогородке Октябрьская прошел областной слет «серебряных» волонтеров - VITBICHI.BY",
+      "summary": "Помощь людям, приютам и природе. Источник: VITBICHI.BY.",
+      "emoji": "🤝",
+      "sourceName": "VITBICHI.BY",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMmpSdVptakVhTTh0bFNsdC0yLWhNMWFiRmJERm90M0RyOWF4MTJIclhjSHNybWFRN0IyQkkyUzNwdzBBcVJ2dGN5QXhDcUZNSmJpR3g0OU9jVkl3Mk5kZ1k4aVdmOURVTlR1VlJpcm1WbkZyNnVhTU1tYWZ0MFM5bVVvend3U2pBY245bzRlXzU4dlRBUWNNQmNHaFJDaXhIVXBoMEV6YkVYNlVmY2s5SUNMb2ptZw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T02:17:30Z",
+      "likes": 38
+    },
+    {
       "id": "p_volunteering_news_127124421",
       "title": "Волонтёрство – благородное занятие - Белорецкий рабочий",
       "summary": "Помощь людям, приютам и природе. Источник: Белорецкий рабочий.",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-11T01:53:00Z",
       "likes": 91
-    },
-    {
-      "id": "p_volunteering_news_748789530",
-      "title": "«Созвездие добрых дел» - Тихвин on-line",
-      "summary": "Помощь людям, приютам и природе. Источник: Тихвин on-line.",
-      "emoji": "🤝",
-      "sourceName": "Тихвин on-line",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1uYVA5UnZxMWVoRWRMQzlkbVk5dTZLWnlNaVJoZl9pTTc1Uzk4R0RneWI5RFJBd3JhajlYa2lqQUVESDJiTkVFQ09qOA?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-10T17:38:57Z",
-      "likes": 90
     }
   ]
 }

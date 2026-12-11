@@ -1,9 +1,42 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-11T10:12:15.953881Z",
+  "updatedAt": "2026-12-11T15:02:20.409130Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_travel_news_3844837437",
+      "title": "\"Маршрут Наполеона\" признали лучшим направлением Франции для путешествия в 2027 году - УНИАН",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: УНИАН.",
+      "emoji": "✈️",
+      "sourceName": "УНИАН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOFJxbTZjbFp6M3h3akVSRXZYMGt3b3JLZTBfU3g5c1BvYTRocXVMOXloOEZvVnRwQ2xSSElQT2hLTDJaTWdDT0Z1Sy1yUXJrWGFkdV9jaXloRURMT1Z6YTM5WXNwc1JmajZ5Zk13RjZPRUdGMWctcG1KRHlReklQN0lLdmRjMzVvRW5LUF9iU1o0OXRsWjJpSEhHLVlvNzFzUTM5REhlMUs0Z9IBugFBVV95cUxPc05DQTUtdlNOVUk2UjBGRlBiRDZQeFgyTWRUVEhESnFvbmlEaXctaWF4Q0MwU3B5SWxReUNWZnVWekZtaTFHcFBGVEJxSW1lWS1hQ19BdHBHN3FsZzdKSUptbXdOckE3M0NtRTNOS2U0SjBQU2c5MWptVGNZZU5RRGo5UXp5VVN0RDVONjhGMXBTTHdvang4VjJ0NFNHZDBPMjNDbnNXWDNGWFFoM2J3ZlBUb3ctQmhjNnc?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-11T14:02:00Z",
+      "likes": 40
+    },
+    {
+      "id": "p_travel_news_2000173443",
+      "title": "На Харьковщине планируют обустроить новый туристический маршрут - Харків Тудей",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Харків Тудей.",
+      "emoji": "✈️",
+      "sourceName": "Харків Тудей",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUW5hOFJqNG5mZHZ0TmRMS3QxZml1dTBKUURYRDl6ejNzN0NrMS1iRXV6VC00TjFZckZONVhqRHdpWXBZRlNIbVBfSG83MHZ2bEpXVGxSbXRaYzJUd2RGanpSWUhDQkFqOHF5SmFKTjJfQ0QxdjNlckxwSm9xQkVaNDRjRWJqQTZ5WG45R1pJYmc4S01QUUtINXJiaWlmd9IBqAFBVV95cUxNSnlRQmU2b3ZmOEdVMUR0R3ZTaTducDlPcEc3THJSUXR0bklhWktVdm9vbVVLTElZZTNTQmF6bXh6dml3Ykk2RjNNa0dEOGRMRTB3OUJuQ1ZDYXlaMG5SX3RNcEt5MVR0aWxWUWJPQmRta21vQ3RUQW5Sc05YU0tvYWxzWEJSQzRvanZZZnViZmlYVjUtTllqQV9rb19YOHhJN2NpSUtyb0g?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-11T12:13:52Z",
+      "likes": 90
+    },
+    {
+      "id": "p_travel_news_740781006",
+      "title": "В гости к Деду Морозу и Снегурочке: 50 юных активистов Тульской области отправились в сказочное путешествие - городской…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: городской сайт Новомосковска.",
+      "emoji": "✈️",
+      "sourceName": "городской сайт Новомосковска",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQkZNUjNYZVRQSWVZbGpXdVdKaHNnT0poaEtJcHZjaGdiTzZnc0lYYUxKakpfMlBGbV9aZmdZRV9QODNZeXVmbEJlTzJUSTJTdUdYTmVlcmp2UHJrLXdOM0tSLUZULUJCUFlKQ0RMdUtzR2FQTHcxREs1VUhhb090Y2ZrRlJNWFF5VVFOaFRsOWV6dHgyQl92a1Y0X2ZZalhLeGd2YUNDVE54eXh3RGM1c0w2WG5tLTY3NkxwSjREdkg5Z2JuOU1MdlBR?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-11T09:33:50Z",
+      "likes": 62
+    },
     {
       "id": "p_travel_news_1428773411",
       "title": "Молодежи в России предложили оплатить поездки на Крайний Север по аналогу Пушкинской карты - Newslab",
@@ -25,39 +58,6 @@
       "tag": "Путешествия",
       "publishedAt": "2026-12-11T08:53:36Z",
       "likes": 47
-    },
-    {
-      "id": "p_travel_news_740781006",
-      "title": "В гости к Деду Морозу и Снегурочке: 50 юных активистов Тульской области отправились в сказочное путешествие - городской…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: городской сайт Новомосковска.",
-      "emoji": "✈️",
-      "sourceName": "городской сайт Новомосковска",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQkZNUjNYZVRQSWVZbGpXdVdKaHNnT0poaEtJcHZjaGdiTzZnc0lYYUxKakpfMlBGbV9aZmdZRV9QODNZeXVmbEJlTzJUSTJTdUdYTmVlcmp2UHJrLXdOM0tSLUZULUJCUFlKQ0RMdUtzR2FQTHcxREs1VUhhb090Y2ZrRlJNWFF5VVFOaFRsOWV6dHgyQl92a1Y0X2ZZalhLeGd2YUNDVE54eXh3RGM1c0w2WG5tLTY3NkxwSjREdkg5Z2JuOU1MdlBR?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-11T08:52:59Z",
-      "likes": 62
-    },
-    {
-      "id": "p_travel_news_749441867",
-      "title": "Более 60% россиян, планирующих новогоднюю поездку по стране, готовы доверить ИИ выбор маршрута - ЯС…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: ЯСИА.",
-      "emoji": "✈️",
-      "sourceName": "ЯСИА",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdTRLaHlKX1FDODI1dFNGTmcyNDBLV2lVUXN5YnB4alFxNnliaHZMbWl2Z1RGUE9iT2xYbU4zZFNUZ3ZhM1dZb2FIekZZTUhpcTRQWThveXRwVFJBX1dSbWZORTBpdGc3ekZISDBOYXNZeGltdVhZX1FJOVhaRXJGWVZGYVVsSXAyVWpSU2pDM3doUi02aVBCSkxEelJDOFVCZjl2X1M0dmtiRERWcmcxSkVsVEs?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-11T08:00:30Z",
-      "likes": 50
-    },
-    {
-      "id": "p_travel_news_2675124382",
-      "title": "Дилижан вошёл в число 100 лучших устойчивых туристических историй мира - Armenpress",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Armenpress.",
-      "emoji": "✈️",
-      "sourceName": "Armenpress",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9fSlRSR3JwRDFYUDdXXzZRc3pOaEpNUWRCWGV5bWlnWVdydGF5ODIwYWxmZjZ5cTRacVFtYXFSTGU3eXlRMURkQzQ4bldpUE9GQ0RERWJ5ONIBV0FVX3lxTE9fSlRSR3JwRDFYUDdXXzZRc3pOaEpNUWRCWGV5bWlnWVdydGF5ODIwYWxmZjZ5cTRacVFtYXFSTGU3eXlRMURkQzQ4bldpUE9GQ0RERWJ5OA?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-11T07:47:00Z",
-      "likes": 57
     }
   ]
 }

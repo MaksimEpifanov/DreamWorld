@@ -1,9 +1,42 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-11T10:12:15.953881Z",
+  "updatedAt": "2026-12-11T15:02:20.409130Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_514748042",
+      "title": "Финансовый чек-лист перед Новым годом: 10 важных проверок личных финансов - Финансы Mail",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Финансы Mail.",
+      "emoji": "💰",
+      "sourceName": "Финансы Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWUJuZ1ZPZnZaNjFhRk9SM2VLT1NINmpJbW9MTGpuTklYd3Z6ZlA4MFZwYnYwNXFyQ3NXQU5aZUZMWDZlZjlDMjV5eFFseTNOMmJLMTVwckYyaXUyUHV2S0lQZy1Mb2VYU2RwZUZ3b2wtaXNVUGh5SVFZck5URDdKeVVOMWdkbHdkOUc0dWRJUG5nbExadzFaZGVCM0pxaDE4a1ZBLTlfVkVCOGd0UFViRVNSbw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-11T13:30:00Z",
+      "likes": 77
+    },
+    {
+      "id": "p_finance_news_3203849230",
+      "title": "Минфин снизил оценку структурного дефицита бюджета в ноябре - Frank Media",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Frank Media.",
+      "emoji": "💰",
+      "sourceName": "Frank Media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5KMVA0RzR5V2hyZXdYbk5RNHVxYTFXdHpPdGFwVTc5YldZeGRzR1JFMWIyZExlNEtmQ2NCa3ZqcWRKdw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-11T11:58:00Z",
+      "likes": 72
+    },
+    {
+      "id": "p_finance_news_1016899329",
+      "title": "Кинолекторий «Письмо деду морозу. Финансовая грамотность на большом экране» в Москве - Мои Финансы",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Мои Финансы.",
+      "emoji": "💰",
+      "sourceName": "Мои Финансы",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPam1zZkJqY2oyMjhZdFFOR2pMSWxDOHowSHV0UjMxbHJFWmpxSkNjeTVCOFBLbXAwckJqOXptc1dzTlNCTDBJVUpRSHpQbWpTNjFpTVJUazVCdDlSU0x0cEJwUkt2S2xyWmxzOWxObmtFeE92QzRqbVVLN1VvS0lUOHQtWEg3cTJNYkJXR1dCWkNiSFVQTTAxUllrNWRHYVRiUl9vRkpDS2o1NjdyaE9Sb0x4RDhENHNDWlNESVFtMFpCeHlSVGNzZHNrbklLVVZ3ZlpGUEFB?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-11T10:30:20Z",
+      "likes": 81
+    },
     {
       "id": "p_finance_news_2823242168",
       "title": "150 миллионов перед закрытием года. Что стоит за новым финансовым решением Москвы по Крыму - Новост…",
@@ -25,39 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-11T09:00:00Z",
       "likes": 84
-    },
-    {
-      "id": "p_finance_news_2312989589",
-      "title": "Бюджет Венесуэлы на 2027 год: расходы, социальные инвестиции и снижение инфляции - Финансы Mail",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Финансы Mail.",
-      "emoji": "💰",
-      "sourceName": "Финансы Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcGlEWHRtX2RIb0tWYW9mcEJfUm95TTBZSUpqYk1Db2M5VnZxMlJ3Sk1jZjJlVmZVT0FIbWQ3T05DN01FNHNlOVA3a1R3OTVvcjRfQmR3NUhtNzE0Uk9DZU12UDVBZ0twNjNBa2p5YUlIUWdhMVExc01Dc25QUzZqeHBQVjRCcmZ4OTI0NGc3YWxQZTdSOVdvRWVKNGVPa29abXpYRlZ2SHFSd0xqZzBOXzdFc3JlZWo4YjZUeWpn?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-11T08:16:46Z",
-      "likes": 16
-    },
-    {
-      "id": "p_finance_news_2955760815",
-      "title": "Politico: перенос саммита ЕС по бюджету стал предвестником политического хаоса - Ведомости",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Ведомости.",
-      "emoji": "💰",
-      "sourceName": "Ведомости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uaWxiVmxvUDNkRjk2d1Fwa3JBbl9UNzlrMDBUQzMtYUlWdkFGWlAwRFFwSFpjUTBIWFZicnNmeG1NVUFNNDFfaFliLWFFc1RjOWlIQ2RJTGVZN1lOQkJlcFpHbmJ5c3R4MldCSWxld29QMVp2M1lvc3hrUnpFUQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-11T06:45:31Z",
-      "likes": 82
-    },
-    {
-      "id": "p_finance_news_274114793",
-      "title": "За два месяца дефицит бюджета США достиг почти 590 миллиардов долларов. - Vietnam.vn",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
-      "emoji": "💰",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oZTRkOXVoQl9reE04REhFYmYteUhzdmVZV1dBUDU0cDkwc192WTZaakR4anA1UHVPZU1EVnpFVnM3S0R0QTRNelVWZGQwTWU4WGRmZ1gyWHpXbzNxMWNvZjFyOWNfTDRrdVA0cFRZbXU5ZFdSUHJUZ1dDTEtuQ2M?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-11T05:38:59Z",
-      "likes": 71
     }
   ]
 }
