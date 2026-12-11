@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-11T08:06:34.004099Z",
+  "updatedAt": "2026-12-11T10:12:15.953881Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_2279959168",
-      "title": "Овечкину разбили нос в победном матче НХЛ против «Сиэтла» - radio1.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: radio1.ru.",
-      "emoji": "⚽",
-      "sourceName": "radio1.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaVVzYlBwWnNFMnFiOWg0Y2xzeTNnYV9xejdJcmRKOTNQWmt6TkZJQk96cGpNbWotbFNzWHh2dWhqbjlVbWkyYVk3VFZfQ0gxd1N0MDBkTXZMd2E0a2JNeWJlRWlWa01FTUFDNjhoMnp0QjZLbThzMUhxc3lJR2Z2U0VqSnYxV3QyQTlWVmRQRC0xSXAwTUtSOHBJcUI?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-11T07:51:57Z",
-      "likes": 74
-    },
-    {
-      "id": "p_sports_news_246149485",
-      "title": "Илья Протас — об игре за «Вашингтон», рекордной выездной серии и личных целях в НХЛ - Новости Хокке…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Новости Хоккея Беларуси.",
-      "emoji": "⚽",
-      "sourceName": "Новости Хоккея Беларуси",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbUktckdWdnZmR1VCcnEtUmRNTkU1NDJVV3JPUE1BT0IxYlp4RUo5VnI3VW80enZBQVQzSzU1aFJXQV9xQVQ5S3h2YkZtUmthNTE1cEhYTHNPNEZTWktkYkVhd2hkWjZ5d1VkQm9IOEpnYVg3SXpZbG9MLTcyMlE3YXNwOWpTVHh6ejdIR3lob1M5VWxud1NxNHB6RVlmeXg5RUNSVDNrWlBMMThTUHZla0VWU2hSc08zWEdueDBVUVZraFljT3FJZUNPT3I?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-11T07:51:15Z",
-      "likes": 90
-    },
-    {
-      "id": "p_sports_news_2536546263",
-      "title": "Овечкину разбили нос клюшкой в матче НХЛ против «Сиэтла» - Рейтинг Букмекеров",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
-      "emoji": "⚽",
-      "sourceName": "Рейтинг Букмекеров",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbUo4TUJBd0ttMV9QV2NIbHV2eU13M29MLVg3d1dXZ2lUN3U3b0Fxd1VVS3o0YXVvcUcyUmZYUFFISmNCRF82UmQ3bFlRMGMwMS1sTk5TdXVkTGFGbElLdWxwN1ZOc19wU3NKZkpNbXdhUnNYZ3FENXQ4Nm9jWVVldkZFdXVxUFdFdUd1aEhyR3htVHBzSi1QSQ?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-11T07:47:20Z",
-      "likes": 23
-    },
-    {
-      "id": "p_sports_news_1104864821",
-      "title": "Макдэвид — в погоне за Гретцки. Лидер «Эдмонтона» нацелился на новые рекорды НХЛ - sport-express.net",
+      "id": "p_sports_news_450381528",
+      "title": "Келлер стал пятым среди действующих американских хоккеистов НХЛ по скорости достижения 400 передач…",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
       "emoji": "⚽",
       "sourceName": "sport-express.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORlJtYU5ZS2tfdEJlaWpYZnozY2swYW90WHRyWTM2MndvbTdfSkdONmFzX2VUeGx2eHR3UnRESjM3QnJ4YUZjYmNlNEx1VmtGM1V2Ykl5dUpmTmdDLTFNSzdQRzhfTXJyanp6TmR5WTNkLVY5NTR4ejdNYnBKS0NiXzdWeUJERTYwcTdUakdmYTN3TGFZTFdZczFYWC1ybUQzNXNud1duY3RqQm1ydWxKR1ZZSVpya0huS05CMEFIdDBseVByT0Z6Ynk0c3F2V0o1bVBfWHk4WlotaTB0SW50ZUZjYWtsRkxQT1FJVllkNGU5SjQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQNmY0ZzlzRjAyQ1EtVmRzaXhUTm5EZWlaaWpOTGVDYUtFYlRDa3Fncm95NkNDQmFid3hqOWMyTDZtdnlkM0J3TEpCcnRkbVd3YjFuOERfb0FFU3N4S1ZMZjFHbDdINk5sWWZVZDhyVi04Z3UtQVduMXlMc0c0MWpaMjVnZVVIcG9ndU1LYU5PWEVmbG5yOTNQc01jQ3JickkyU25PSFBoTEg3WllrNXhQZmdhQkE3NmFUWHowMjkyb1ZKMnVTeDJicXlUeDhFcGxJMTVDVnhNMUkzeC04OXh2eGx0aTZNeW93VERXMnVFVWZlUGtRVG94dExpM2wxblB6VGdQRzExWHBNYzI2TVRF?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-11T07:45:01Z",
-      "likes": 5
+      "publishedAt": "2026-12-11T09:36:00Z",
+      "likes": 40
     },
     {
-      "id": "p_sports_news_2254214078",
-      "title": "Хоккеист Сурин заявил, что «Нэшвилл» ждет его в следующем сезоне НХЛ - Матч ТВ",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
+      "id": "p_sports_news_2364076825",
+      "title": "Оценки белорусов в НХЛ по версии HockeyStatCards: Хорошая игра братьев Протасов, средний рейтинг Бо…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Новости Хоккея Беларуси.",
       "emoji": "⚽",
-      "sourceName": "Матч ТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZnE5N0R5VEo2ZTExYmVscWNaR2pqMTdzT0NoZ1IzME9paVlQbUVuSHN3TjliR2kxcUdGeGxXRVRURVQ3d0VyWWN1UlpkZ2phcGtXT2NZMWdiSHZfYjM0cEhUMVBvSFJtWm1EcGhqc2JMeDAyOWExTDZtd1FPTUNTZk9QS0hCMUx5eUY4czY1b21DaWgtbmRFX1h4OWplM2VsemFoSERrNHNlWVI5YlVnU2VqZVF2TGtUNVU4UEtRVQ?oc=5",
+      "sourceName": "Новости Хоккея Беларуси",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQakt0dU4tclJCcU5Bb01TTHByZm1vUm5WUFFTNVloUFNIYlNUZC1kR0lmSFM4WkFRQUg3T2RQT0Yta19oMHlCYWJ1Rm9UYjFmWDBub2xpRkdhcmx2aEJVMnR6VWM2RDVVN2VUQVFucC1EbGxVM1VKQl90Z09wRnFFZEpucDhxZlJmcXY4SkZRWFc1elBBZGZqRGxSVkhGcUlDUUJjbldpTkVkamhZR2RLWA?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-11T07:43:15Z",
-      "likes": 50
+      "publishedAt": "2026-12-11T09:00:41Z",
+      "likes": 15
+    },
+    {
+      "id": "p_sports_news_1590491134",
+      "title": "НХЛ, расписание и результаты 12 декабря: «Детройт» — «Рейнджерс», «Сан-Хосе» — «Лос-Анджелес». Все…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
+      "emoji": "⚽",
+      "sourceName": "sport-express.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPR0RzYkE1RFpyNUlJeGo4Y0QwM0t2UkFuSkJrb2FZeHFNdFItT0l3b0phY2x4Mkx1WFhXdk5ONW55QlN1M2NmMC1EckhaZHR1ZjZ2aFlfNnNHdGN6dklrdmkzU25IWmlvdnZwTno4UVlRTklLM0U2eF80el9RQm80N3Rhd3pMRXVVMWVvTTd0YkkxcXhfb1Nqc1BXcS1OenRPR2JxdlFjaklkNXFVbnVrRklwdjRIcG1QbkZFd3lfQ3R5QllvNmZaN1JGNk1pa1kyQ3Vsd2lJWWZ3TThjZTZwalE0VGNIRXd5NUs3aUFhNC1YOXNrRHcxeWJZM0JuVjMw?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-11T09:00:00Z",
+      "likes": 26
+    },
+    {
+      "id": "p_sports_news_3785313462",
+      "title": "Коламбус Блю Джекетс — Миннесота Уайлд | Сезон НХЛ 2026/27 | 11.12.2026 - Rusbiathlon",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Rusbiathlon.",
+      "emoji": "⚽",
+      "sourceName": "Rusbiathlon",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jLVdacF95NGg5ZjdaTHd2MVJ4U0dVdGZjbEtTcm1fYV9hNG9ERWRkd0QxdGRzUE1TNjY5VXJUV1pEMnRkQ0tONy13VzBFWnlVY2JGalExMWE?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-11T08:58:56Z",
+      "likes": 57
+    },
+    {
+      "id": "p_sports_news_2291700863",
+      "title": "Нью-Йорк Айлендерз — Калгари Флэймз | Сезон НХЛ 2026/27 | 11.12.2026 - Rusbiathlon",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Rusbiathlon.",
+      "emoji": "⚽",
+      "sourceName": "Rusbiathlon",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80VHBoaHhBTFc1VzUyRElkOTROYUpDa1YtOEg1eFpUSHlTcVhTdUV5RXJwQktPQWtHOW5iYUNTNXBIVk1MVDl6Z0o5VHpVWVlHa2lvZmdzTFo?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-11T08:58:56Z",
+      "likes": 86
     }
   ]
 }

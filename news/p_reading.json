@@ -1,9 +1,20 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-11T08:06:34.004099Z",
+  "updatedAt": "2026-12-11T10:12:15.953881Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_reading_news_3268824104",
+      "title": "Бесплатные аудиокниги, книжные обзоры и рекомендации авторов: YouTube создала отдельную площадку дл…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: iXBT.com.",
+      "emoji": "📖",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcGhKZ0I5QmRyOVVOQmVzUk1NMHhBXzA4ajhEUGpXakpuMkZlM2ZyQVRrbndVSnM3aXdXYWhaY0xRVGNBbnlVT2RfbW1KNm9GSFpMV1R3aDF6OVI5YUlOMy1oc2t6cE85V3FOS0RqQnVaQWpSNTVKMXVGeVVId3VfdG9CbHRUZUstRWtCM0ZlQjh6c21DNVNMdFVTQ2JnanVULXBVU2pTR0E3UG1QQjZycWVWRDVsY1JrQkR3X0xWMzJmT2dDMHF2Q0pWY3hFUWs0akRFazlFSzBSbmdfQVdnME5ad2pYT3NQZmJGdy1mZWx4bGNK0gH0AUFVX3lxTE9waEpnQjlCZHI5VU5CZXNSTU0weEFfMDhqOERQaldqSm4yRmUzZnJBVGtud1VKczdpd1dhaFpjTFFUY0FueVVPZF9tbUo2b0ZIWkxXVHdoMXo5UjlhSU4zLWhza3pwTzlXcU5LRGpCdVpBalI1NUoxdUZ5VUh3dV90b0JsdFRlSy1Fa0IzRmVCOHpzbUM1U0x0VVNDYmdqdVQtcFVTalNHQTdQbVBCNnJxZVZENWxjUmtCRHdfTFYzMmZPZ0MwcXZDSlZjeEVRazRqREVrOUVLMFJuZ19BV2cwTlp3alhPc1BmYkZ3LWZlbHhsY0o?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-11T09:27:06Z",
+      "likes": 30
+    },
     {
       "id": "p_reading_news_2739538758",
       "title": "«Вспышка и ИИ»: Писатель Веркин объяснил загадку финала романа «Площадь оружия» - Национальная Служ…",
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-11T06:16:29Z",
       "likes": 15
-    },
-    {
-      "id": "p_reading_news_4256157123",
-      "title": "Иллюстрированные книги на английском языке знакомят читателей со всей страной с красотой вьетнамско…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
-      "emoji": "📖",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV1lMQWZtYnQ2WE80d0duOHJlNHpBQ180VDg5NmJSZFkxS1lPRzJwZ2xVTThZWER5WFY2dURNRjJSR2trZnlUdUpqZUJJWUZFbllKTHg4MjNjNHhFdzVQTFk4OXQzODA2bHNHRFlDaElVakkwY1BmRkJHbDQwM2JWM2pfRTlyY0xOV2ptY1owN1ZEbDlUTXc?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-11T04:56:04Z",
-      "likes": 73
     }
   ]
 }

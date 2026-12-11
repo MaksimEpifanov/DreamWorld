@@ -1,9 +1,20 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-11T08:06:34.004099Z",
-  "source": "google-rss+bing-rss",
+  "updatedAt": "2026-12-11T10:12:15.953881Z",
+  "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_nature_news_1766331354",
+      "title": "Медведь шатун разорил домик и стал выходить к кордонам в заповеднике Прикамья - properm.ru",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: properm.ru.",
+      "emoji": "🌲",
+      "sourceName": "properm.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTXEzNVBCek5Nc0ZZbG8xaUtOREJtSTFheEFrSlZDTnFLaTZkMUZleUZtLXR2OGdBX2R0UERlSzVTNjY0NkowX3ZNaEVETE5zZ3ZmRlB3TVpZSzVOcjRtV1lyYWcyd3RGMEJoSHlQUld3bWsxemxTSldwRWFHS2F4R0hUWVZnU0dHN3VvSTN2c25xOE9OcWl3M1dwaV94TGlNZW8yV1JKYmZfaVJhNEVxMG1jcTZFMjZ3UzJF?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T09:48:25Z",
+      "likes": 8
+    },
     {
       "id": "p_nature_news_3637918050",
       "title": "Горы Казахстана – не просто высота, а целый мир живой природы - GOV.KZ",
@@ -38,26 +49,15 @@
       "likes": 76
     },
     {
-      "id": "p_nature_news_1896219355",
-      "title": "В нацпарке \"Тузловские лиманы\" собралось много фазанов: ученый объяснил причину (видео) - УНИАН",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: УНИАН.",
+      "id": "p_nature_news_2259206687",
+      "title": "35 лет Независимости: достижения Маркакольского заповедника - Altainews",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Altainews.",
       "emoji": "🌲",
-      "sourceName": "УНИАН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWmNpbktOVlNsdDdyS2VIbVFXWWNGcGkxRlBQeFplTUJWdWJ4VHB3R1l2dmIzWmx3M2h3dDVnVFpYZldXTTJDWW1aaTV5VklMZHZIMWpIXzNOeXJBMWFyWVVtak16VDdTU2NHOEhkQkpPQjBvbE12TnJvMWI1RU53cWw2OGwtMmdhc0NVNnJJbkxNZWNzdE1YelhIakk2S1gzV3dmY2tTOWtyS3ZsUEN3WEIyTUY3Xy0yQ0VqSzFZZEtOZmxuMGg5OExwM2hGclBycVkxbVBuS2hxYlRrQ0tSRjVUOWE3QXBWQVHSAeoBQVVfeXFMTVpjaW5LTlZTbHQ3cktlSG1RV1ljRnBpMUZQUHhaZU1CVnVieFRwd0dZdnZiM1psdzNod3Q1Z1RaWGZXV00yQ1ltWmk1eVZJTGR2SDFqSF8zTnlyQTFhcllVbWpNelQ3U1NjRzhIZEJKT0Iwb2xNdk5ybzFiNUVOd3FsNjhsLTJnYXNDVTZySW5MTWVjc3RNWHpYSGpJNktYM1d3ZmNrUzlrckt2bFBDd1hCMk1GN18tMkNFaksxWWRLTmZsbjBoOThMcDNoRnJQcnFZMW1QbktocWJUa0NLUkY1VDlhN0FwVkFR?oc=5",
+      "sourceName": "Altainews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOWV1Zm04a0stdU1wb2R3UUV5cmZpT1JJeDRvTGtaQVNwWXFkTVNrcktZTlhvSDNjQjRuSXlmYnZsLWdjQzlfZVpRQXRlQTN1bjlJampabkxBUFJQdjRSY3FjT3VReEFrX29HZnpIaHNyRUliNFJDX1V1aWJQQXZVTVJ4UUtTYldlSURrdkdBLXJrNXRDVWYybzFRRDJYYTJ3M3ViRg?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-10T09:28:53Z",
-      "likes": 58
-    },
-    {
-      "id": "p_nature_news_2432185389",
-      "title": "На страже природы: как экологические добровольцы помогают сохранять окружающую среду",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: nia.",
-      "emoji": "🌲",
-      "sourceName": "nia",
-      "sourceUrl": "https://nia.eco/2026/12/05/154670/",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T02:43:00Z",
-      "likes": 84
+      "publishedAt": "2026-12-10T15:00:00Z",
+      "likes": 79
     }
   ]
 }

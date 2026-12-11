@@ -1,9 +1,20 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-11T08:06:34.004099Z",
+  "updatedAt": "2026-12-11T10:12:15.953881Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_fishing_news_100355129",
+      "title": "В Астраханской области начал действовать запрет на вылов щуки - yugrf.ru",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: yugrf.ru.",
+      "emoji": "🎣",
+      "sourceName": "yugrf.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWGRJVHFNcUFiQUdvemt1ZUlCTjdNaDMydl9iY0ljdHZZckhSc1FLSEdILU9ENFUyZ2lWejdSN1RNZFUwanJUbWlzRGdNd3p3NWJFMEhiWXhHR05RRFZyQm4xYUJPYWxTblVtcC1kZ0ZEbjdrMVZudU1vaFROOHRrSEd5dnhmYU9sX3dqUlc2dFYyNVplc1pESlB0eEtTdEx0NUNyOQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T09:16:42Z",
+      "likes": 49
+    },
     {
       "id": "p_fishing_news_1300544688",
       "title": "Нижегородские рыболовы празднуют открытие сезона «твердой воды» - Открытый Нижний",

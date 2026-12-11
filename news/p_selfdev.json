@@ -1,9 +1,31 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-11T08:06:34.004099Z",
+  "updatedAt": "2026-12-11T10:12:15.953881Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_selfdev_news_2056174674",
+      "title": "Исследование: некоторые обезьяны могут заниматься саморазвитием ради удовольствия - Нож — Интеллект…",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Нож — Интеллектуальный журнал о культуре и обществе..",
+      "emoji": "🚀",
+      "sourceName": "Нож — Интеллектуальный журнал о культуре и обществе.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYl9pYkdSRmItd2UxVVl4SUc1TjBxNTNlQ0F4WWdOa3c3M3NIQ0c2NFlmRVF5a2o0Y3FKNzgtNEZVSkxlVUtoZ2RqQVlSWm5yYWhaVlJqbWhMRFZtT2l5TnU5SGlkWHN5QnZVZ2w4RWFBUWlRbmVjbGRWUDNxcV9seUJCZEJieWg5Wl9fUkdIbXVyMVYyNDNJUjJHdTVXS1RGMmhr?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-11T09:45:10Z",
+      "likes": 73
+    },
+    {
+      "id": "p_selfdev_news_3367828140",
+      "title": "Tarun Shridhar: Индии следует сосредоточиться на продуктивности молочного скота и прибыльности ферм…",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Dairynews.today.",
+      "emoji": "🚀",
+      "sourceName": "Dairynews.today",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbmNhekZ1Ty1GQUZOclRqWjl2bXozQ3JpQUJyVU8ydmFfSUJEekxPajhaMkF0RER3a1Y5NXFkTmZsNGdYTnpJZUwwMEJJSzIwWTl4NHdmeFlYMnNjVTBPUjV5OWVCUkIwOGRKMzl5bDdETnAzRV9MNWVWeWRxdlRxRTBvb05qcVlSMlBmbDJnQkJ1RGt1WFV6bnJ5YjRWdDE0emp3NjByQmx0TlgtckVrM1d2c2dtdG9EZVV4WWpR?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-11T09:27:24Z",
+      "likes": 65
+    },
     {
       "id": "p_selfdev_news_2372076713",
       "title": "Мотивация развития партийных членов в частном секторе — Часть 2: Усиление роли политического ядра в…",
@@ -25,17 +47,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-10T11:14:29Z",
       "likes": 56
-    },
-    {
-      "id": "p_selfdev_news_519511408",
-      "title": "Anthropic отложила обучение новой модели ИИ ради безопасности и предложила замедлить развитие ...",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Sostav.ru.",
-      "emoji": "🚀",
-      "sourceName": "Sostav.ru",
-      "sourceUrl": "https://www.sostav.ru/blogs/293567/124207",
-      "tag": "Книги",
-      "publishedAt": "2026-12-02T03:09:00Z",
-      "likes": 71
     },
     {
       "id": "p_selfdev_news_4034042400",

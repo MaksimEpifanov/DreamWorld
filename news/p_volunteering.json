@@ -1,9 +1,31 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-11T08:06:34.004099Z",
+  "updatedAt": "2026-12-11T10:12:15.953881Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_volunteering_news_1998162291",
+      "title": "От добрых идей – к реальным делам - rydnyimedia.kz",
+      "summary": "Помощь людям, приютам и природе. Источник: rydnyimedia.kz.",
+      "emoji": "🤝",
+      "sourceName": "rydnyimedia.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LVjVoSm1vNjk0SkRtVnhTZklMZ1dHSld0bXY2YlROTGpmTWQxUzRkcjB2S19JeXFuY19BQWVnNXFlS0xHaXgtMGxValExYnFnX3hXemVOUlFET3dnVFNPMHFKSEc?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T09:09:59Z",
+      "likes": 73
+    },
+    {
+      "id": "p_volunteering_news_4049573510",
+      "title": "В Сургуте наградили волонтеров ко Дню добровольца - Сургутская трибуна",
+      "summary": "Помощь людям, приютам и природе. Источник: Сургутская трибуна.",
+      "emoji": "🤝",
+      "sourceName": "Сургутская трибуна",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObU11SkdKb2ROSFpfaUNSTXgwSG9NTHFaUFozMklqWmdDbEhpSm1QaWdlTVRRcC1uR05lSnBFTWU1Z0xQSm1ObDRlWTA4Zi16a1ItTjM2aXhaV0FjUm5iRFZ4YnhRNG0xVWcyZkJlRi1Mb3NmZlFkWFVhX2lINThfQ1dON2JBS3ZRWU8yNFU5LXJZdw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T05:42:18Z",
+      "likes": 35
+    },
     {
       "id": "p_volunteering_news_1923874617",
       "title": "Около сотни волонтеров посетили приют для бездомных животных в Красноярске - Новости ТВК",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-10T17:38:57Z",
       "likes": 90
-    },
-    {
-      "id": "p_volunteering_news_1958738306",
-      "title": "Благотворительная акция помощи животным объединила десятки сотрудников «РН-ГИР» - Агентство нефтега…",
-      "summary": "Помощь людям, приютам и природе. Источник: Агентство нефтегазовой информации.",
-      "emoji": "🤝",
-      "sourceName": "Агентство нефтегазовой информации",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwVBVV95cUxPZ0N4Qkx0dTloRGY1Wk5FdFl3SEZyS2p5WTBKY2U5YnFubE85V2w3RUNwbzNsTUp4VVhxZHhSdmkydHVSVFdFSkRlbHZjNVFvUXNyNmVVVGdKNmRTbU0xU1FNLXQtSkpQN2lsdnZuaE5mZEcya2M0dXBNZGo3VGZzMVNNYlg1eF9ManYwUHdKcWRTb0Jqa2w2Q294Tk5zZmFkOFp3Y25GaVlKMVljWXpNVGQtUGFtckRrYkNIdXEzSUpnUzZQR3FJc0Z1NE9yNHV1NXIxODZoMkZQbW5nZFZmX082U0NrWmR1dFJOUFY3SGY2S3VVTjlzY01oVGJwTkYxQU9lOVFmZHhoM2NJUG5sQmlWZEEwd0JMUW1aMk1uUlJzSTlhbFJ1Z3Q1dlhoV3ROaVFneUktdlZSRUtHZWdubU5QTzBrQU12Mnp2V0hMVk5MallyWnNNYTByQ25zX1FYSXJ1RW00R3Q5eTFFYWtjeE1MMHVxeHY5Wmw1TEZ1YkZQalRLdFRwSGs0dnBUV1JlYTM3Zk5tU2pKM3lsX1FGMDhBUkI2NWhrZk9lczRDU1RyRmYtYnNVcFBHdHBuM1ZiRkxwMkp6TzJuSDAxMVlzQlJYMllTc1d4UjVGOXFjdUNWNHBEMFQ5SzYzazJ6TDVQS3AzSHg1ZGFYaVQ1b3ZlcWQ0X2lkUVNlMTRkd0toeS0yQ2JmR2FPMDduaWhCNVVPNENMVng4VVFXRkdCWmtubk5naFJWSmtReGxCS2JtVlJSVlhUR0FyU09RNElfYkcydE5xVkZoU1YxLUdhZ3lzbU9SczEza0tVY2MzcXZ6SVlsYTBLdjgtejVZZ05IR1Q0ZERuaFpPWkUxYUNSdXZVT2p4QmRKcklEY3BUX3VJdw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-10T12:49:56Z",
-      "likes": 8
-    },
-    {
-      "id": "p_volunteering_news_3682729805",
-      "title": "Свыше 150 тысяч саратовцев вовлечены в добровольческое движение - https://prov-telegraf.ru/",
-      "summary": "Помощь людям, приютам и природе. Источник: https://prov-telegraf.ru/.",
-      "emoji": "🤝",
-      "sourceName": "https://prov-telegraf.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY2tEQUZJTlVRZHpqbjcwdUhQTmZzWE1LRmh6MFlULWsyT19mRG14VTVMMmhORTFUc3ExRjdGUlFncUQ4NzJOUlVWTzJubkJGOWlrWmdfdjVJREEwSVl6VUdjRllTMU5vbWZubDNDSnYwNkVPR21tXzZxM2wyVDRwSlB2dHU5VDAxOU93OGVodEM1RnpvMUFNVHFEeUpvM0xEempCYg?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-10T12:11:03Z",
-      "likes": 11
     }
   ]
 }

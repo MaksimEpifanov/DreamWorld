@@ -1,9 +1,53 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-11T08:06:34.004099Z",
+  "updatedAt": "2026-12-11T10:12:15.953881Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_2823242168",
+      "title": "150 миллионов перед закрытием года. Что стоит за новым финансовым решением Москвы по Крыму - Новост…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Новости Севастополя.",
+      "emoji": "💰",
+      "sourceName": "Новости Севастополя",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWm1PVFpyZzNDMlV1UmEwUnlEZDd5RUhyRER5SHlCR0l1cmVlb1gtd1Qwa1ZJOHZjZ0xuUjAwa2dpSXcyVVppa1ZUcEtNdTBoM3F1SkZmdUQ4ZUJsc3NNMmRHcjlRZXlVNkZxcHQtSzhHdE11aE5JbXlqWC1VZUo5RC1UelZ2bmN4ZlpzMm9nT0M4ZG5jcjExbjh0ZnZsSmdIMHhUVWVjbW5PWHA1Y1ZDRXJTLS13UzRlRUQw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-11T09:28:52Z",
+      "likes": 69
+    },
+    {
+      "id": "p_finance_news_3947077854",
+      "title": "ЦБ 18 декабря, скорее всего, оставит ставку на уровне 14%: что ждет вклады и кредиты - Реальное вре…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Реальное время.",
+      "emoji": "💰",
+      "sourceName": "Реальное время",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQckdFeWxHcWE3Z2ZBZ04wY0diQm8wM0FGYVNVY3M5WnhZVlZWdUsyR3FvWVdjMThNbGNYUUp0TU9wM1Z3ZHQ5dTBET29lQnpVOURkZURwTkhBRkR2bGQwaVdGLXZXc0M2b2dmYnJEXzVCcjNvUURtbm9teHd4WVdPdnBrOFZYUHNpbjc5bTVTaEFyMGoxRWxaTVROTE1LdjRneW1WM2NsVXNWc3hacENOTnlKYkY?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-11T09:00:00Z",
+      "likes": 84
+    },
+    {
+      "id": "p_finance_news_2312989589",
+      "title": "Бюджет Венесуэлы на 2027 год: расходы, социальные инвестиции и снижение инфляции - Финансы Mail",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Финансы Mail.",
+      "emoji": "💰",
+      "sourceName": "Финансы Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcGlEWHRtX2RIb0tWYW9mcEJfUm95TTBZSUpqYk1Db2M5VnZxMlJ3Sk1jZjJlVmZVT0FIbWQ3T05DN01FNHNlOVA3a1R3OTVvcjRfQmR3NUhtNzE0Uk9DZU12UDVBZ0twNjNBa2p5YUlIUWdhMVExc01Dc25QUzZqeHBQVjRCcmZ4OTI0NGc3YWxQZTdSOVdvRWVKNGVPa29abXpYRlZ2SHFSd0xqZzBOXzdFc3JlZWo4YjZUeWpn?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-11T08:16:46Z",
+      "likes": 16
+    },
+    {
+      "id": "p_finance_news_2955760815",
+      "title": "Politico: перенос саммита ЕС по бюджету стал предвестником политического хаоса - Ведомости",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Ведомости.",
+      "emoji": "💰",
+      "sourceName": "Ведомости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uaWxiVmxvUDNkRjk2d1Fwa3JBbl9UNzlrMDBUQzMtYUlWdkFGWlAwRFFwSFpjUTBIWFZicnNmeG1NVUFNNDFfaFliLWFFc1RjOWlIQ2RJTGVZN1lOQkJlcFpHbmJ5c3R4MldCSWxld29QMVp2M1lvc3hrUnpFUQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-11T06:45:31Z",
+      "likes": 82
+    },
     {
       "id": "p_finance_news_274114793",
       "title": "За два месяца дефицит бюджета США достиг почти 590 миллиардов долларов. - Vietnam.vn",
@@ -14,50 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-11T05:38:59Z",
       "likes": 71
-    },
-    {
-      "id": "p_finance_news_1787418675",
-      "title": "Ханой, Бакнинь и Хатинь лидируют по темпам выделения государственных инвестиционных средств. - Viet…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
-      "emoji": "💰",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQWpJM2NsWER0TExDZlRHX05JY3VvZ3J3STVJYXJJa0s0LTFGa2hscVRfU0o3c2NHQVlZeWRpODlpaEx3OHA4eGJkTzlNM0JPWDhmRHE2NjBkN2RhM01tUmFjMFNqaFZQYUtyaTFDSE5tVFc3NzdDWVRGYTZNbWxRU3NaNlBGd2tySVBiTU0xRFRuM0E?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-10T23:58:51Z",
-      "likes": 26
-    },
-    {
-      "id": "p_finance_news_3937957774",
-      "title": "Лекция «Методы социальной инженерии на службе у финансовых мошенников» в Москве - Мои Финансы",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Мои Финансы.",
-      "emoji": "💰",
-      "sourceName": "Мои Финансы",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMmU4UHJGMHY3V3NicnpTbXZQYlZXWnQyYm1TUFlQc1NYaHEySEdmSVM4al9hSzVnRFZVQklqZEpzaUh0UmR5OGJZaDdrZE5vaEd1ODBLeHR5Q0l1M2FCV2YxSDNvUENnWE40M1FJVnR4b21Ua2RqRmxhdG10UGFIdGtVQVgwUzhJWXhLTXlWZEF3bDRCU1lyaG1QaXpzSk1aZFBGQ3VvZGJKSDVxNk93TG05SEJibE1fbTBxYUwtNDdjYUVfSXJiZUI0UVpKVlRWbGtv?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-10T15:35:06Z",
-      "likes": 29
-    },
-    {
-      "id": "p_finance_news_835952432",
-      "title": "«Европейская Солидарность» отвергает бюджет-2027 из-за недостаточного финансирования армии и поддер…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Inkorr.",
-      "emoji": "💰",
-      "sourceName": "Inkorr",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNXFiNFFpR2JEdWh1WDdZSUVtN0xVSVZ6Q2tKbGRZa1ZUNFo3QW5lVU5PSTJ6YTlpSzc4LVR0OXB4YlItSUdVZDNSc3lLV180cEp4VmhNV1ZZTnJvNExTZWhZdXdzWTVqRnBrdXI0QWhJVlQtYVUwUDY0Zi1xVHdaZWFIVjRKTlMwUUhHWnhwT0E3NnlJdzB3YV9WQ19YVWh3cXJZcnZwa2s4TVo2ODJJMW1OYUU5NXYtSHRyelVRZjlQV2l1dlZJTFdhbFhOLVRveFoxajhIOUd1RWs5X2hJ0gHfAUFVX3lxTE01cWI0UWlHYkR1aHVYN1lJRW03TFVJVnpDa0psZFlrVlQ0WjdBbmVVTk9JMnphOWlLNzgtVHQ5cHhiUi1JR1VkM1JzeUtXXzRwSnhWaE1XVllOcm80TFNlaFl1d3NZNWpGcGt1cjRBaElWVC1hVTBQNjRmLXFUd1plYUhWNEpOUzBRSEdaeHBPQTc2eUl3MHdhX1ZDX1hVaHdxcllydnBrazhNWjY4MkkxbU5hRTk1di1IdHJ6VVFmOVBXaXV2VklMV2FsWE4tVG94WjFqOEg5R3VFazlfaEk?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-10T13:53:05Z",
-      "likes": 49
-    },
-    {
-      "id": "p_finance_news_764028505",
-      "title": "Госбюджет-2027 принят: какими будут минимальная зарплата, курс доллара и социальные выплаты - Мінфін",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Мінфін.",
-      "emoji": "💰",
-      "sourceName": "Мінфін",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4RTNnMm9OOFZQelZ5V3Ixcm5tZ29QSHdpMHM2dXJlYmE5ZUVkR2lEV2QyM01XNlNEbTdEWHB4RG04VXpsVTR1MnpLQzJDVEhxbWdaazl30gFbQVVfeXFMUFRzcHRMVGY2NUFQMlNuWkZ4YVpKRk5GRmJaTmUxY0ZDMG0xaEdJbDh5ZklKamdRWlB4bjJ4Rzc5UHNOdnJlWWNFdlZkMTVUdUozdDlGRjFfNG0waw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-10T13:43:00Z",
-      "likes": 90
     }
   ]
 }

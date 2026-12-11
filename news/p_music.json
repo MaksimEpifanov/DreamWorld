@@ -1,9 +1,20 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-11T08:06:34.004099Z",
+  "updatedAt": "2026-12-11T10:12:15.953881Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_music_news_170445959",
+      "title": "Jamala, KLER, MONATIK и другие: кто стал победителем музыкальной премии Megogo Music Awards 2026 -…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: 24 Канал.",
+      "emoji": "🎵",
+      "sourceName": "24 Канал",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYk1FcUxIX3pJNW42aU4xdUg2MTdPcl9sa1FQLVJ4YVgzR3BQd1piWkJib2FCekpkVzdYbVJnSF9pTVBWcE0zcV95TzZKWWo2TWVDLTdHY3JwUW9tSVlrWTJCLWRxOGRXOEl2TVJwTVJpY3J2OHktcGJxSEFyU3FzZkNwblNXRHRJQ3ozcGpCc2RvZ2NoNlNFeEo5OTJ4QXdMelU40gGoAUFVX3lxTE9sRHlEa3RxR3lhdjEtUGlRbmlEMkZ1TVRzeWZWcmpzRXhITnpRcWVBMG4tV0ExWklnZkZyRDRFUEpkNHFoMllOemVJWnN2ZGVvUXQ5UnpfbXpmcnlmUTNFQ0gwNkdkRm9VSVNEck5hckxKVG9wanJtYlBhTVdIcVZ0V0NiZm5XbWlwRXRBMUpqYV9hQWt3bjNUc0dSQjlCeFBMWkswVlNWWg?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-11T09:00:00Z",
+      "likes": 75
+    },
     {
       "id": "p_music_news_1103592400",
       "title": "DARIGA выпустила новый альбом в жанре dreamy R&B - 98mag",
@@ -12,7 +23,7 @@
       "sourceName": "98mag",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSWoyVkpIaWVTUDBreXU5V0JiLXJyWTV6c19FSnZDN1ozc1hEdzZWQjZ5Z0c3NDdaNnVnVUdmRG0wU21JaVZXcllTUDgwUEJCXy14aFplN3RDdHJFLWNoc2FYcEQ1UjN4cWlHM19YMFkyWS1IVFpLWWRUa3dOcVZSWXdB?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-11T06:20:18Z",
+      "publishedAt": "2026-12-11T08:48:45Z",
       "likes": 89
     },
     {
@@ -45,18 +56,7 @@
       "sourceName": "Hi-Fi.ru",
       "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5dl9aSE5Ddm1OemdTTzE1dXg4VlVFNU1JaDRRWnVFNVczSjY1UGdvNEdxWWZXYndIVGpzZ3VZZTRxR1hkMzc0a25mdXo5bXFrTVdrV2ZnaDdmWFVyNm10SnRRSzM0N2Z1R2FNOFJ5bzdMdXM?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-10T16:03:20Z",
-      "likes": 56
-    },
-    {
-      "id": "p_music_news_849536720",
-      "title": "Pink Floyd установили рекорд в чарте Billboard 200 с альбомом «The Dark Side of the Moon - Soyuz.Ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Soyuz.Ru.",
-      "emoji": "🎵",
-      "sourceName": "Soyuz.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORGN5cUhTYmxOUUVkZXQtekF5cEdZMWhNbWp6U0ZkeEhjQklnZGhOcnFYY3pMUE4zMlFlNTdCNDlIUE03alViMzZRZDN5WEp6SWVXbVBlelRTX0V3Znc2M2FMODNVVjU4NnJTWlR5Q1lGdmY3WVhyWU1Qczhtd2liTURpdkcyNjNDRTQwcHdQOHduWmtpcTRMSTBWbm9KTnJZZ3Z3YlYwYXA3QzNfbGFlRTVfbw?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-10T14:52:56Z",
+      "publishedAt": "2026-12-10T16:03:45Z",
       "likes": 56
     }
   ]

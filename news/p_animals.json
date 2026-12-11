@@ -1,9 +1,53 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-11T08:06:34.004099Z",
+  "updatedAt": "2026-12-11T10:12:15.953881Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_1596477368",
+      "title": "Не только комбинезон: что поможет сделать зиму для питомца приятнее и безопаснее - VSE42.Ru",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: VSE42.Ru.",
+      "emoji": "🐾",
+      "sourceName": "VSE42.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5nak5ueGdURmNQSjBXd3BSM0NER05tWmUwbjRpVlhwcnIwdmRTVkREWklmTHhTOVo2OU0wRE5XTlFVckZn0gFKQVVfeXFMUG5FWE1ScGhZTnpTMVRJZXNaQ1dwZWZvNnlCNmJ6Y0xqQzR3Q3FVY2FUMERJMzNRR29OR0NGVmQ4VjVQSnZuSndBdmc?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T09:16:04Z",
+      "likes": 67
+    },
+    {
+      "id": "p_animals_news_4096831884",
+      "title": "«Зимние столовые» для лесных обитателей: как БООР помогает животным пережить холода - NewGrodno.By",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: NewGrodno.By.",
+      "emoji": "🐾",
+      "sourceName": "NewGrodno.By",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZG1iZUU3RVJyeFBIa19zS1I2SE5zMEpEcFUxOXdEVWlzZF82NGstY2JiSFB5V2JiejVLX0FMaWFaR3hqSXRxaU5vT0FyRFBMaVJRWjFDS20yemstZTNUMzFKNGQ5VXlHZFpFYUdPY2t0cnNmWDdHMXFZb3YzV1czN011Y9IBgwFBVV95cUxPZG1iZUU3RVJyeFBIa19zS1I2SE5zMEpEcFUxOXdEVWlzZF82NGstY2JiSFB5V2JiejVLX0FMaWFaR3hqSXRxaU5vT0FyRFBMaVJRWjFDS20yemstZTNUMzFKNGQ5VXlHZFpFYUdPY2t0cnNmWDdHMXFZb3YzV1czN011Yw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T09:01:51Z",
+      "likes": 23
+    },
+    {
+      "id": "p_animals_news_3373311343",
+      "title": "В Казахстане за три месяца усыпили около 1500 бродячих собак - Главный Региональный",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Главный Региональный.",
+      "emoji": "🐾",
+      "sourceName": "Главный Региональный",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN19vRWtDZVBkRGlad2duR3c2MzB4M09TT01aMy1rcDdaT1YzZlk5Vk1UWXVZNnRBVUJPV3EycHNJR0pDMlhtNnFiNlp2WEdXS3dRN2V1NzVqN3A1TUhKY2NLV1owZkw3RmpQbDJkY2lxcUNyN3ZIOWR2LXEwV1NXdmFRNW9NeklwcnhkWXR1bUdWUWhfc2dUUQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T08:52:38Z",
+      "likes": 51
+    },
+    {
+      "id": "p_animals_news_136771484",
+      "title": "Какой у вашей собаки характер: ученые нашли пять типов - Новости Беларуси | БелТА",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Новости Беларуси | БелТА.",
+      "emoji": "🐾",
+      "sourceName": "Новости Беларуси | БелТА",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMXRKSm9idEJLWFh5MUZUVDNpakJoM0VIRWVqOUFvcEdKcUxmVHd3UGs5Y2VUc0tWUmotLW1ycmNvWDJWZlV3aUtEcV9JRk9URDdrNmREZnBVVVY1M0FHdUNRZVBjeEFOZEFXT050Zk5QejZrTGZTY2k0SjMwWmQ2cl9BdVRzVU5OT2NPSlktcUgyWFpPMmJtZFZiTDdsOTg?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T08:28:20Z",
+      "likes": 31
+    },
     {
       "id": "p_animals_news_35293401",
       "title": "На Новый год животных в Новосибирске поджидают опасности - Om1 Новосибирск",
@@ -14,50 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-11T07:57:00Z",
       "likes": 26
-    },
-    {
-      "id": "p_animals_news_352014604",
-      "title": "От отлова до поиска дома: как изменятся правила работы с безнадзорными животными в Беларуси - ОНТ",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: ОНТ.",
-      "emoji": "🐾",
-      "sourceName": "ОНТ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVlFqamNwRHNlbmVWbFdZTVZwX3NpM1dJc3pBVGdmRW1MUGhqVE5BN3F0MWpZYktOZmt4NE9yVDdqUllOSXp3YmdLLUlEeEx0c2hqVVc2MEFrc0N6Um1remVkQ3l6RlNEQ2NHTEs3ZUpZNmJHVi1STkhSdFN4Z2NrTWhudzByV2Uxakg4b2hLZENwZHVmc0ZPelJ4MWoweVY2MW40V2Zud1BuNjlIamF0NTJsN3RUU2d2akZIVmlRUHpKVXNhQ1ZFbzhQMzdZYWpDRTYwanRWbDBfRzQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T07:48:08Z",
-      "likes": 37
-    },
-    {
-      "id": "p_animals_news_3996305410",
-      "title": "Забота о братьях меньших: на Южном Урале наградят победителей конкурса рисунков «Защита животных гл…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Урал-пресс-информ.",
-      "emoji": "🐾",
-      "sourceName": "Урал-пресс-информ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdEdMX042cklaeUVMTmFrVlktSkZLbkhSVklNcWd4NFpUNHFBYlk0UTg5dnV5TFpGN05ZOGZhbDNTQnQwUXR1N1l6NnZ2Ylp6RmhIRGVsbWs5NXpDdEJSa2tGcWZJV196Ykc3NEg3RUphYXFoMU1HNnZYSUdEUHc2b3B0dmJiREJhSU1GamN2V1pfNWJ2US1jbjVuTzRydWllV2toTExZZmFVOTc1V295dUs2M0ZwRWRXOE9r?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T06:45:42Z",
-      "likes": 47
-    },
-    {
-      "id": "p_animals_news_1640522650",
-      "title": "С заботой о братьях меньших. В МЖКХ разъяснили новые подходы к отлову животных - Виртуальный Брест",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Виртуальный Брест.",
-      "emoji": "🐾",
-      "sourceName": "Виртуальный Брест",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBId3ByUG9qV2pWZy1Hdk1fOC1IRDl3ZHRtc0RJWk1GUFhFS1l4eDRqQ2EtRG9GMHVKemdiWHgyYUZBQmtHX0JfMTh4RFpHRjQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T05:53:48Z",
-      "likes": 77
-    },
-    {
-      "id": "p_animals_news_300542477",
-      "title": "Приют «Пес и Кот» в Южно-Сахалинске просит о помощи с больными щенками - Сахалин-Курилы",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Сахалин-Курилы.",
-      "emoji": "🐾",
-      "sourceName": "Сахалин-Курилы",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOEt2WFZ4OXhLY2VUTWk4bTl6b0hBVHRJcWJlT0xYZjFvYUdJempJTzU2N0lpb0xaZ1J0ME5yd05sVGRQU2VMYWZlaThMU0FkTFZtRFZHVGVpQzVYOUYzS2hWSjBHNjgzd0JRcHhLMGhva2d5LUhTZlQ0QnRtX0tJTTJfSzFZOUlNd0NILVF4aXdrUkhwdGNvZ3pYelhoVXJzd2tDYUs4OFBUblUwc2RaOU1RUlpfcS1MT1FWbw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T05:51:47Z",
-      "likes": 31
     }
   ]
 }

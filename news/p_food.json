@@ -1,9 +1,42 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-11T08:06:34.004099Z",
+  "updatedAt": "2026-12-11T10:12:15.953881Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_3172924840",
+      "title": "Новогодние салаты из 5 ингредиентов: 8 простых рецептов, которые украсят стол в 2027 году - Оскол С…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Оскол Сити.",
+      "emoji": "🍜",
+      "sourceName": "Оскол Сити",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMDAzNHI1Uk4wU1VuN2NVTTdyNFlILXgyYUxjbUxoamxGbzI0a2gwVnNMTmEyakNtV3MxbTFZbUc3a1p3LWViMWxVdjRUdVNWY2tQRTdMbEU2U0ZQaE9qd2h6Rld2TTcwbmF3bGR2ZXhHSWlTX1hXMUVELUU5X1NYdi1JdFlLSXd5MGVQMzhTM3FzdWZkeVVfSFJmNTNUOTFBV3B3eGtkSzROdW1nLVdKeXRCZ1hMTEk?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-11T09:39:40Z",
+      "likes": 7
+    },
+    {
+      "id": "p_food_news_3520468230",
+      "title": "Диетолог раскрыла рецепт полезного майонеза на Новый год - Национальная Служба Новостей",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Национальная Служба Новостей.",
+      "emoji": "🍜",
+      "sourceName": "Национальная Служба Новостей",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWjdBX2ptUm5MbXZBbS03cXQ1eENsVmxDX3kwdkVNendITXJhY3JreXVRNFYteHl4ODJlTmxOY3pYd0lUR1A2NkVhUEZ6QmExcjNmWXZLVXVLM3FVdjdwMkVMV3lxOTJDUjhfc2FCRVc0c25fSmN4TGVNTDdjNF95Y3A2ZWRxVUXSAYwBQVVfeXFMTk0tN3dzRE9WSnFiSlNoamhGSkYtS1pOeGpmYTZLTl9uaHJQcnhzTVhPV3hyMFoxWFVOSndTTFctREVPS2FrR29iYnc5WnNJNXVXdFFpYVk1UmFLQm9Xb1VxSHVVMmpVQmJSWWRkMm9pTE5YMVJPeGhaUVlYVXNncWNXdzBUcWJxUnpxNkU?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-11T09:22:07Z",
+      "likes": 78
+    },
+    {
+      "id": "p_food_news_760009190",
+      "title": "Мед, казылык и кедровые конфеты: знакомимся с кухней горных регионов на московских ярмарках - mos.ru",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: mos.ru.",
+      "emoji": "🍜",
+      "sourceName": "mos.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aQkZNMkNvWVE4Mk5NclVVVHdwUzJhOV9pd3d0T1RsUXNHSXp1bjN3M2ZVY3BmdTZrVlZkY1ZOM2p4cWtwa0p0QW9qQzBBaDFq?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-11T09:04:03Z",
+      "likes": 71
+    },
     {
       "id": "p_food_news_2825375682",
       "title": "Самые мерзкие деликатесы мира: подборка реально редких гадких вкусностей - Выборг ТВ",
@@ -25,39 +58,6 @@
       "tag": "Кулинария",
       "publishedAt": "2026-12-11T04:30:03Z",
       "likes": 80
-    },
-    {
-      "id": "p_food_news_1476083920",
-      "title": "«Классика дешевле модных альтернатив»: индекс оливье — 2026 от торговой сети ПОБЕДА - НТР 24",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: НТР 24.",
-      "emoji": "🍜",
-      "sourceName": "НТР 24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNd0kwM0d3SzBkNWJrTktrVEZtS3I0dGR4NEp4Z2JCWl9OeUVVcG1QR1hBdUIwR0Vrb21BOTJCanVUTlByenY0MGVNVmNpcW1DWVJZVTZXU0JVWEpqX0tHS2RITUh4TzhGOWtoTGIwU3g4ZGJRRTY5NVpZMFpCMUJmODZXdEgtMzlwRE8tNXZKRkNOVUNvY2RraEdxM3ljT29NRVVhemVDZlRRZHczdER1RGlicWcwQ2lFMnFJSA?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-11T03:27:09Z",
-      "likes": 62
-    },
-    {
-      "id": "p_food_news_2644604733",
-      "title": "«Гойда!» и анютины глазки: чем сибирский повар покорил судей «Битвы шефов» - Gorsite.ru",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Gorsite.ru.",
-      "emoji": "🍜",
-      "sourceName": "Gorsite.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnE0SEw2MkxDNldGQ0lBMWttXzVWTEFTTG5KMi1RMDRkcktKTllSbEdWdF9pcGZzRFY2dDV4RldUUkFoWUU2SnpmaFB6MkhDSk1uNmV2UzJfTzFoLTlXQUd2Q2tiLXM2ODhZeDB2cC1CT2w3UDZ1SGpSbEpPZERpcDRVdXFzMkRpY1h2UVJVN0RGQzR2TE0xV2pYOFBlQ0hNaXNvWEc4cHV0Q1BZWFRB?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-10T23:43:17Z",
-      "likes": 81
-    },
-    {
-      "id": "p_food_news_2418767045",
-      "title": "Что готовит автор блога «Натали на кухне» на Новый год: любимый рецепт салата «Грибная полянка» - Л…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Леди Mail.",
-      "emoji": "🍜",
-      "sourceName": "Леди Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUWFmUHRfZGc2THVwMTVVeDY3VVdTUGZabVpNdzR6U3liYjk1SGpIVGo0b2lWOFc5SWtwNDNYZnFzVl9SQnh0cWlBUGlIcVQtT25MSDRiaUUydjlWemx2OTdEcmdjaWZJZkNPM2dCcHZEUVNvU0N6Z0Z3SURRcloyQ3FYNF9OU0NGa2RvY0NsenRDenYwRG56V0dvdXVlUURUWGNv?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-10T20:15:27Z",
-      "likes": 45
     }
   ]
 }

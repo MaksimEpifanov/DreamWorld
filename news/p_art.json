@@ -1,20 +1,9 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-11T08:06:34.004099Z",
+  "updatedAt": "2026-12-11T10:12:15.953881Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
-    {
-      "id": "p_art_news_1695002730",
-      "title": "В Дмитровском кремле открылась выставка к 80-летию Союза художников Подмосковья - Газета «Культура",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Газета «Культура.",
-      "emoji": "🎨",
-      "sourceName": "Газета «Культура",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaXlNTU5HWmQydnJsTlNKVmtwLXdKTDhVOFpCc25QbkJxTXV4WGNULVR1WkdHVHVIbW9nd1k0cFpiR2JXMUdSbVFwZndWMWp1Q2JWTzRzcmlLQkFqa0xKVUlZdkFxdmluN0FvdkpYWWw0Z3RqYVJaODBKRTFvVWhKbU45X2J1NF9YWjlvS2FOMXdsZktSQXoySF83OE5xcmxaWGdOYko5Y0tIeDUxU1czT0JvNlpGZjJEY2JJYlFhR0IwRElrbUMzVGJn?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-11T08:03:26Z",
-      "likes": 92
-    },
     {
       "id": "p_art_news_969118997",
       "title": "Выставка «Платье как событие. Искусство преображения» - Куда сходить в Москве",
@@ -23,18 +12,7 @@
       "sourceName": "Куда сходить в Москве",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeFVLNHItVWNPSFlUOFFBTFpOdFJOS2k5V1dIQ3RBMVBBQzgyaDhJVk5nc0tWN2ZnUnVsaVRfY1NZNmV6WFVyYW9mZ0p1a2k3THdpVi1OZENMQnJ4UUdJVjBuWHBJU3RJRnJiRTVLTnhZTTNpT3g3TmUxWXQ0LS04aF9NNkdJUzAy?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-11T07:15:46Z",
-      "likes": 36
-    },
-    {
-      "id": "p_art_news_2126668565",
-      "title": "Объединение искусств и укрепление дружбы между Вьетнамом и Южной Кореей. - Vietnam.vn",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Vietnam.vn.",
-      "emoji": "🎨",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMUJseFlwRFliTVpSMkRxbVpocVZyc0VjUjZENUZRWHg4VUx1ZkZ6cmdodEgxN0FVTkk5SzU3NlZhRHRfZUxNakxIOFZmOTNzcmhhbjVnV2F5MUFtX2ZWblBzdGJOLVVYd3RCS19VbHJGMzBiZHNsdTVlOVpjckp0WUh5ekNmeXBNaDFWNQ?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-11T06:45:17Z",
+      "publishedAt": "2026-12-11T10:03:18Z",
       "likes": 36
     },
     {
@@ -45,19 +23,41 @@
       "sourceName": "Куда сходить в Москве",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTl85Q0Q1Q1NLNTcwN3VtaFJlNXB4Yk9KOFVKQWxybnNhWk03bjRSMTd5NnVvMzJDbzdTdWdiSFNOZXJKNG0yNVNxaUFNWlE4N0pCdkd0ZG4yU1NqZnlrUGZRdFRlQjN1NHJxUTA1ZGVUYy1tVk5nMGNyb1pRUk9uSXBFRTNaaC1vNkExOC1aVkdkd2tBbkhtSDFjQ3RaLW1sc3c?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-11T06:22:41Z",
+      "publishedAt": "2026-12-11T09:23:11Z",
       "likes": 24
     },
     {
-      "id": "p_art_news_1211216013",
-      "title": "\"Конек-Горбунок\" и сказки Пушкина: в Самаре открылись две выставки художников, чьи иллюстрации помн…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Волга Ньюс.",
+      "id": "p_art_news_1257437292",
+      "title": "В Курске впервые открылась выставка графики Александра Шураева - Курская правда",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Курская правда.",
       "emoji": "🎨",
-      "sourceName": "Волга Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDbWYzUnV1MGh5MHh4YWN6c21pdS05bzV4cUxJTm9MRWhJT2JiT0pWWkNOVWVKUHZVNDJtSXZGMnlmcjRZMFJOakpZRnZDcWM?oc=5",
+      "sourceName": "Курская правда",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTk5jLWp2aklvMk9HNG8wWXMxQkI4aFVIUVNla29lRnJjOHluVTduQVd4SVZGcERuVDFHeDN6OE5FU1FxckxVS1c3NHBPeUg4akpTTmo5ejZXX3RObEZjaWNIWnNYWUd0NWRZSktfWmdyYmdnYUVtYkVyb2t3UW9mU0lWZUQ5VW9ud0cxT28xRmNWS1Bqd0w3Qg?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-11T04:21:00Z",
-      "likes": 6
+      "publishedAt": "2026-12-11T09:20:42Z",
+      "likes": 65
+    },
+    {
+      "id": "p_art_news_463906695",
+      "title": "Автор «Каменного цветка»: на Урале открылась выставка, посвященная яркому представителю свердловско…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Областная газета | Свердловская область.",
+      "emoji": "🎨",
+      "sourceName": "Областная газета | Свердловская область",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zNC1nNUpQMUNnRXBiRzRYTVo0ZnZDazBOUXh3OGQwOVBkUWxjQ094R1F4THI5R0hmX3FRUVdZMFZTenU3ZC1SRWd6Yk5nNDFIWklF?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-11T08:28:18Z",
+      "likes": 5
+    },
+    {
+      "id": "p_art_news_3622586042",
+      "title": "Она оставила Краснодару мир искусства: год памяти Нины Стрижовой - ВК Пресс» Краснодар",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: ВК Пресс» Краснодар.",
+      "emoji": "🎨",
+      "sourceName": "ВК Пресс» Краснодар",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSkNsRlNxbmVwY3Y2a19VRkJZd0xQZVJNZTJFVUo4NWdHNDBlMDNRZDhZOGN4Ylh6MzNOMWtBYnl5X1VrRkZ6UUhZS2l4SmVfZzF5QmNlaEdlbUNCWW9BQ2xtX013SldOeXNqdDIwcXJBWVpWYjRmN2JIQzJlQUlqQ0paVXhPLU9acVJuUmEyZWdIbDctN0NpM0NBblVvUmdXSmlMRkdDbw?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-11T08:26:55Z",
+      "likes": 22
     }
   ]
 }

@@ -1,9 +1,42 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-11T08:06:34.004099Z",
-  "source": "google-rss+bing-rss",
+  "updatedAt": "2026-12-11T10:12:15.953881Z",
+  "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_psychology_news_3960021881",
+      "title": "Психолог Шпагина: короткие видео отучают общаться и говорить на сложные темы - prospect.com.ru",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: prospect.com.ru.",
+      "emoji": "🧠",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUVpkdDFzUWplYVljWUZLZXVyb0hRS2NNZVBlckpSNGQ4NkJ6OWU5T1FxczltSmItN1RWbXRTM3htMl9WWHJJVGhPZnUyY2J4NVJIdlNYY0x3cjVIY0pNZ2MxMU1NOGVzRWlKMUpmQlU0QXAxVmh3RE1zQ0FaRmh2eVVwaWFxc2xfcF9yWUtBRlNRSGVHeWpiaEVZUjNsZHhDcjJlcVIxRmd2b3pUWVZiQTJCNVR0eE9aSnlCV0tB?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-11T09:53:00Z",
+      "likes": 75
+    },
+    {
+      "id": "p_psychology_news_3276301492",
+      "title": "Почему \"игнор\" разрушает отношения и как положить конец этой игре в молчанку - ТСН",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: ТСН.",
+      "emoji": "🧠",
+      "sourceName": "ТСН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeVlVdTNfSlF6RUpqcUdHeW1GUGNObzQ2VUc4T1pmcExhQzlxemhCVE5uQ1hmVDNSanIyaVEzaW1GZUFOMHAxVGhmVXhSUHFxOTFGZFVyTjYyb1VlU1hxZmJJYmhObXhCdlN4eURTRTU0aXlXaG1GNEs4N3dVOEhTYVJsWVBPdllRNUJBUl9JQ1A1TGVCOW01NHM1M3R0YzNCTmRNMFZWOUpFOWFqeWNQVFZtQzU4dW5XNzUwcjVZdXVLZ2d0Z1RNNWRBMU01R2txNkpCMzd3Z9IB3AFBVV95cUxNS0hiMHlRM2F0TllrUllHU2tvNWc0UXZ3UmlJbTJiSjFwNGpJNnl3RUEwOHdPemgxSFJCZlZxT2UzOEtCZVBuMThSZXZRYTFsSzFSd3d1elkta2gwY2dZU0oyMFlxZGFaN1paS3pXWjJNZ3VYSnR1bFZKSGktemJZN0s0U2RRV3R1WjNieVlJcXB2N2d5LTFoX01CMjRwZ3hVVDlLeXpFcDlGd1hsN1l5R1RyUFRoTTlTODRhVldxMkZZQkFyUEVlN1NJQ3ZtVHNfUFVPZVFzTEZ0OXRH?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-11T09:34:11Z",
+      "likes": 50
+    },
+    {
+      "id": "p_psychology_news_3783692746",
+      "title": "Часто плачете даже из-за мелочей: психологи нашли объяснение - новости Израиля и мира - Cursorinfo",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Cursorinfo.",
+      "emoji": "🧠",
+      "sourceName": "Cursorinfo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdzBsTHVaT2xNX25jTVlaaUhIcmJPaE5md3dKbTA1R0NQVGxBOWlWelVTdl9fUkVKcFEtbUN4Q0gwd3BNMWNBQXp0UGdUbWVnZlcwdzMtODJZMEdSTlFYeldSeHFkQzlDbEo0cWo5R2JfQWVpeXpVbmJLMnFBWG92TVc5R1VENGxqZmF0VWgxc1Z1eW1ZQjRqaUtBZk9kRl9k0gH0AkFVX3lxTE1GQWpNQVQ0ZjVJWVVlOHdGbTlFQkgzdVZSTkRNNVBReFQ5c3ZoUnBQVTBTU3U5THdscFI4SVY3bGZqcGtTRFNrOGExbElvRVlheE1UXzVRT2N3V3J4eG5hbVc5THI1R05jOENvdHNyb2huRDVxX29sUkNBN2VsMHNRdUp5cmNRcUd4VUI2QVBxUmdFVV9uQVVjREdaMldqZlhLS3NrYkxNWU81cy11Q04xeXlXd2Y1d203WGJjSVowa0pabFpTb0VCZXMyU3dmY2w1amFVSlBGRm83Wl8tQlk5cnExMHVKMlhUdnZkSEJyTExEOHd0OHlFMlRybmxRbVpwUVc4dzF6WWhocDhTQlV1QmlURVRlcXVOcUNmTXJVY1lNYlZGdTM1Tzk0dk5KdXJKN2VxcmthRzB1VEx3dW96Z3VnYldlUnZnUGEwYk9oQ0dxYlBSLWphTnFndGdlRkplTEE3NDlPbzIwSkFERFA4R3FQMw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-11T08:34:40Z",
+      "likes": 49
+    },
     {
       "id": "p_psychology_news_2013877405",
       "title": "Ребёнок не хочет целовать бабушку: Психолог объяснил, чем опасно принуждение к нежности - Life.ru",
@@ -25,39 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-10T23:11:02Z",
       "likes": 85
-    },
-    {
-      "id": "p_psychology_news_1138216083",
-      "title": "Не целуй без разрешения. В Китае готовят правила интимных отношений человека и роботов - Новости Се…",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Новости Севастополя.",
-      "emoji": "🧠",
-      "sourceName": "Новости Севастополя",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWU1uYnE5ZUJwZXlBanpEaDR0bjdmTWx1VjdBTEVJSjhhclhFX3JvdFVQaF9HS19BT2hybkNVTXd0SnVzQUV4MS1KUXRyTTdZZHhwcEVfNzNRby1QS1lBYjY0YlJQOExzd3FTWnd5M0I0MEZZUUtZZ29QOUVFV1VJWC04NGNaUEJsZnZpbU9JREpQeE5ncUtCRVRXUl9oOVprSllMOTJpeVlwcHA1Q2xBbVJVQnBtRzVpaFE?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-10T15:27:43Z",
-      "likes": 8
-    },
-    {
-      "id": "p_psychology_news_982760780",
-      "title": "Психологи назвали привычку бабушек и дедушек, которую внуки запоминают на всю жизнь - Главред",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Главред.",
-      "emoji": "🧠",
-      "sourceName": "Главред",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQenUtS2p2cFgzVnVKdnhDRUp4aDdUS1BiUDFFM204VUItM0JDQlFFT2ZpTVBPcDdQMFJ3WnF5cl8wY2hVVi1nUGpxYmlVWHhzR2JXR1dVTkc3NWdFYVVPZWw5b1ZTNXBfYVYzZVVzUWI4ZXh4Q1NuaXgzU1ZKTXVHSXRmVFhkUmlnd2Ryb0xlcVJ3ZXViS3hPVG9UWTlZdFRraVBpUDJ6dGluY19Id002WXJ3NkRwTDlIWEo5RGlnTGZBODQxdy03TUtDN1lObVnSAdQBQVVfeXFMT1dsNTg5Q0lid09OQUtfYWltTUpUT2xqVkN1LVVxZEI2eWRnTzhhOVctWml3MTR3c2l0U3ZnWk84U0NfVS1qOTBRM3ZOdWpXMDhXZmtveEhRbEVMRUg1Nnp4RGFYRjYxVTlZZU9yWTUxbkVBQUhDaWlOV19EYWJrQ3ZaYUlvZjZWZjlMVUJwWm4yZVpoNkVmYlRyZmY0OFlHLWpOV045UWo2YnZ4c0RXeEpkLWdCWlMwOTdNTjRwY2xJTzdtNUd6bm8wb0ZNaURxalh3dHE?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-10T14:20:00Z",
-      "likes": 73
-    },
-    {
-      "id": "p_psychology_news_3965083254",
-      "title": "Психолог назвала три фразы, которые помогают ребенку вырасти уверенным в себе",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Главред.",
-      "emoji": "🧠",
-      "sourceName": "Главред",
-      "sourceUrl": "https://glavred.info/mamam/psiholog-nazvala-tri-frazy-kotorye-pomogayut-rebenku-vyrasti-uverennym-v-sebe-10819367.html",
-      "tag": "Книги",
-      "publishedAt": "2026-12-09T08:17:00Z",
-      "likes": 45
     }
   ]
 }

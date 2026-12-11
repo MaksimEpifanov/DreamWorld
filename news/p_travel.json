@@ -1,63 +1,63 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-11T08:06:34.004099Z",
+  "updatedAt": "2026-12-11T10:12:15.953881Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_travel_news_877048230",
-      "title": "Туристический поезд «В Сибирь» на новогодние каникулы 2027: маршрут и цены - Новокузнецк.ru",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Новокузнецк.ru.",
+      "id": "p_travel_news_1428773411",
+      "title": "Молодежи в России предложили оплатить поездки на Крайний Север по аналогу Пушкинской карты - Newslab",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Newslab.",
       "emoji": "✈️",
-      "sourceName": "Новокузнецк.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUmJwa2ROVFR3LVQ0QndQdktNVkZELTlfMWJWeEwzeEZWb0YwMDFPSzJuUVlycDg4XzN2blFvazVQa01JTUdtbnh6VGxxZktKMlBsVHpWc3dKTkdXSURlejZGTm1xa0dHLXJwVU1qdjY5U2U0NDlYemJ1bFNEcmtPd3RsOEZwX0p2ZENpUU84YkhtMnNfWTlEVW9GQ0ZzY2NSZ2NqR2dRYUw3Z2JGUkE?oc=5",
+      "sourceName": "Newslab",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1OTU1YOHZ6RVIzZzlwazZjX0N3ZFJRUm5TRTdvdU96Z3dObm04dFdfc21FYzd4UUdXaG9LREhJLUs3Vm8wTUHSAVpBVV95cUxQQUNCUlFndm5kbnZqTnF6SEU1b3FTOG05NHVyWU1zZkdUWkxWa24xVWtvR2QycGRvSjRSTDdfcEdJSGRUTXlIV21rYnBLUFFJNGU4V2hfZkNaaWc?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-11T07:34:57Z",
-      "likes": 26
+      "publishedAt": "2026-12-11T09:00:00Z",
+      "likes": 41
     },
     {
-      "id": "p_travel_news_2294137793",
-      "title": "Директор департамента рассказал о случаях притеснений туристов на плавучем рынке Кай Ранг. - Vietna…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
+      "id": "p_travel_news_760074613",
+      "title": "«Панарктик Стар» представил новые экспедиционные маршруты - Российский союз туриндустрии (РСТ)",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Российский союз туриндустрии (РСТ).",
       "emoji": "✈️",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSHlSYnlvS0MtNUtWcU1ZYXg4Q0VvNGxVOFZ3dTA3Q19Qa3M3RERqX1BMaU9wQ1A5THgwOXVxRFQ4Yk1EVFBQMExUbmVkOGlCcTg3SlpVMjdxaHZ5Q1FtOHNUUXE0cFVWU3h5MnluUm5tRWZoUzBJRURrcFUwNWl0UFVfc283YVY2RkJWZzI3NFZBNW8?oc=5",
+      "sourceName": "Российский союз туриндустрии (РСТ)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMjkzcjZNcEpWTGptb1ZtekJ0a3REWnZWR3JRanhFZG5wX2NGUnpPMWhDU0pxVXB4RFM1OWk4TnFhb1FRY1ZxbWNPUUdJUm5WeXBiczl3Qk9YTWs0X3h2Y2w4RjAtc3lrWGY0NUlEOTlFcDk2bVNwd3o5dDVkbkNQVDRnZ1JXY3ZtZXJqdEtibFoxMENqVng4a28wUl9vZw?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-11T07:18:23Z",
-      "likes": 72
-    },
-    {
-      "id": "p_travel_news_1211725736",
-      "title": "Туристический поезд «В Сибирь» на новогодние каникулы 2027: маршрут и цены - Сибдепо • Журнал о жиз…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Сибдепо • Журнал о жизни в Кузбассе.",
-      "emoji": "✈️",
-      "sourceName": "Сибдепо • Журнал о жизни в Кузбассе",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMmxTSDlNMU82djV6TDY5ZGpCT2dGeV9tanF5U3Q5ekRGX201LWhJYmNWOFZuUUVuZmlxYmVHbUdUQWg1eS1xbGVWMHdPQW05TzdFNkJnb1JFdXN6c3ZXeVVESVB1V0dZMThkQVd1Z09EdjdwUWdQSWJobklDZ0M0bGRIX3NyN2pHaHpFWjMteVN6TExqamhLc193OVNtUW1DejNRTg?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-11T07:17:30Z",
-      "likes": 59
-    },
-    {
-      "id": "p_travel_news_2280135914",
-      "title": "Первый зимний туристический поезд связал Китай и Казахстан - SteppeNews.kz",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: SteppeNews.kz.",
-      "emoji": "✈️",
-      "sourceName": "SteppeNews.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaXFzV0Z5eWI3T2wtZkxpcENXRXpOMnJNb0xXMHJrRFhEMnpvbEhPUy12aWsxZlVjU2JQRWZHWWpWZEU5R0IwQXVURzd5NTdLMnpTUk1fOWMtR09kQ3RKakFCd2MtVjBKZU1KVDRyT1VCdm56aHg5aDhMYXpHaDdVMG95Q1U4MFZUMl9BdmlrczlXaG8wNDFIMQ?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-11T06:07:40Z",
+      "publishedAt": "2026-12-11T08:53:36Z",
       "likes": 47
     },
     {
-      "id": "p_travel_news_3498730247",
-      "title": "Более 60% россиян, планирующих новогоднюю поездку по стране, готовы доверить ИИ выбор маршрута - Го…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Город на Бире.",
+      "id": "p_travel_news_740781006",
+      "title": "В гости к Деду Морозу и Снегурочке: 50 юных активистов Тульской области отправились в сказочное путешествие - городской…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: городской сайт Новомосковска.",
       "emoji": "✈️",
-      "sourceName": "Город на Бире",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVm13TkgxN3lSZXBzRDVKa2c2UFN6Z3lBNkR4dXc1cnZESURVMS04SjhCeGVRWldhaFFFNDlTdTZWeDhodllKRjFLNXIwakVTZnV4WGpEdjl2MjNLenI5NXZfY1VWclFzYkNsT2w1UmdnYnd0RWswR0VlTkdkRW1hTWFLb2xFSDNTeFlFbldhUnZjWVhORjNYMHdyc0IwaUwwWHp0d2tjU1AzejdQbU9mRl9VdHlUTTNwRlFLYjBmV2JMRjlBcWNhX3psQUNwSVR1VVJtalRYN2NidEI5OGZ3N25jV1BhSFE1cDk3dGFxYjdwMlduWHlaaDhMYlBKZGV6MC1MREFvZEk?oc=5",
+      "sourceName": "городской сайт Новомосковска",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQkZNUjNYZVRQSWVZbGpXdVdKaHNnT0poaEtJcHZjaGdiTzZnc0lYYUxKakpfMlBGbV9aZmdZRV9QODNZeXVmbEJlTzJUSTJTdUdYTmVlcmp2UHJrLXdOM0tSLUZULUJCUFlKQ0RMdUtzR2FQTHcxREs1VUhhb090Y2ZrRlJNWFF5VVFOaFRsOWV6dHgyQl92a1Y0X2ZZalhLeGd2YUNDVE54eXh3RGM1c0w2WG5tLTY3NkxwSjREdkg5Z2JuOU1MdlBR?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-11T05:52:33Z",
-      "likes": 87
+      "publishedAt": "2026-12-11T08:52:59Z",
+      "likes": 62
+    },
+    {
+      "id": "p_travel_news_749441867",
+      "title": "Более 60% россиян, планирующих новогоднюю поездку по стране, готовы доверить ИИ выбор маршрута - ЯС…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: ЯСИА.",
+      "emoji": "✈️",
+      "sourceName": "ЯСИА",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdTRLaHlKX1FDODI1dFNGTmcyNDBLV2lVUXN5YnB4alFxNnliaHZMbWl2Z1RGUE9iT2xYbU4zZFNUZ3ZhM1dZb2FIekZZTUhpcTRQWThveXRwVFJBX1dSbWZORTBpdGc3ekZISDBOYXNZeGltdVhZX1FJOVhaRXJGWVZGYVVsSXAyVWpSU2pDM3doUi02aVBCSkxEelJDOFVCZjl2X1M0dmtiRERWcmcxSkVsVEs?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-11T08:00:30Z",
+      "likes": 50
+    },
+    {
+      "id": "p_travel_news_2675124382",
+      "title": "Дилижан вошёл в число 100 лучших устойчивых туристических историй мира - Armenpress",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Armenpress.",
+      "emoji": "✈️",
+      "sourceName": "Armenpress",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9fSlRSR3JwRDFYUDdXXzZRc3pOaEpNUWRCWGV5bWlnWVdydGF5ODIwYWxmZjZ5cTRacVFtYXFSTGU3eXlRMURkQzQ4bldpUE9GQ0RERWJ5ONIBV0FVX3lxTE9fSlRSR3JwRDFYUDdXXzZRc3pOaEpNUWRCWGV5bWlnWVdydGF5ODIwYWxmZjZ5cTRacVFtYXFSTGU3eXlRMURkQzQ4bldpUE9GQ0RERWJ5OA?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-11T07:47:00Z",
+      "likes": 57
     }
   ]
 }
