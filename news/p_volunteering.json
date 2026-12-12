@@ -1,9 +1,42 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-12T14:45:40.539546Z",
+  "updatedAt": "2026-12-12T19:41:56.568749Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_volunteering_news_3468800746",
+      "title": "«Человеку всегда важно ощущать себя нужным»: волгоградский волонтер – о служении, грандиозных проек…",
+      "summary": "Помощь людям, приютам и природе. Источник: V102.ru.",
+      "emoji": "🤝",
+      "sourceName": "V102.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBOai15X2N3eV9PejBUQVhmN2hvcFkwVEF6Nk02ZllQak5IRVBueEVRWDF0UHI5bGQ5aVJKaHpMNVRHUUpkT0V30gFGQVVfeXFMT3c4NG5WRzBOM1NSdHAzME5EVVd2Z2ViaXRIb19WeDc4ZXE2ZC1fLUQxTEFwaG5FUHFCSVFiSzFJanJ1Z0Z4UQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T15:53:46Z",
+      "likes": 10
+    },
+    {
+      "id": "p_volunteering_news_3689491145",
+      "title": "В Бронницах прошла акция «Добрая покупка» в поддержку приюта животных - radio1.ru",
+      "summary": "Помощь людям, приютам и природе. Источник: radio1.ru.",
+      "emoji": "🤝",
+      "sourceName": "radio1.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd3VQbDV5c0dsSi1FTDFpaVluZlh0RzVPeGxaWHh4SnpKQkdDUWVyR0o5MUpTSk5MTVBXR254RkQwSndoWFQwVU1Jb0tUdGJoM3B3VVpzWWU4M2JfNHFWY0tiYlNGdUJZcVRUNWZLWXdGVU5GY1NUa2ktT3BEM2lNTXFFNE9wenZhNmk3NnJtQldDaHZUcl9mSHZFOVpvc0xXc0FVb0J4b1FBTGlqbVF3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T14:59:43Z",
+      "likes": 44
+    },
+    {
+      "id": "p_volunteering_news_2402593678",
+      "title": "Добровольцы БРСМ помогли устранить последствия снегопада в Минске - БелТА",
+      "summary": "Помощь людям, приютам и природе. Источник: БелТА.",
+      "emoji": "🤝",
+      "sourceName": "БелТА",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdHJjcDh0YW94SjNheUItbU4zNi1nLUJRMjZBTTdnWGQ1XzdjQktFemhyelpzVXFwako4aUVLRjhvSXdvd0w2bUZVTDVOWHVaX3VndUlyaGFTY2ppd3F5ZHpobGQwNFRZNF9TVk5hMWd3MWtqR05iT3dfemh2aGVRN3JTX3FTMWg4Vk16ZFdPcGFaTlVfTzI4TFluUzFwV1hjSjRYejBiMVFpWDRu?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T13:05:36Z",
+      "likes": 24
+    },
     {
       "id": "p_volunteering_news_2154941265",
       "title": "В Череповце прошла добрая акция в поддержку приютских животных - Официальный сайт Череповца",
@@ -12,30 +45,8 @@
       "sourceName": "Официальный сайт Череповца",
       "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcm5QVXUtZzhZaFpaczk2WEFUNy1sTDJFZUtmMXJIRzctam50RUZyMENvbDhIYVM0Y1hwb0FGOV82LXNQM040ZFFaaVpOZnNMb2Y2cTR2VkVQR3Y1Y1FVNWVYSUZHRmFvLXpzVEpJTTA0XzMxR1Z3Zy1Nck9GcF9sUnBtQXdzNFI4YXU2UnFLQmhpM19mQ1Z6Vjd3?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-12T12:01:04Z",
+      "publishedAt": "2026-12-12T12:02:14Z",
       "likes": 30
-    },
-    {
-      "id": "p_volunteering_news_2752868917",
-      "title": "Тверская область представила опыт поддержки волонтёров - Твериград",
-      "summary": "Помощь людям, приютам и природе. Источник: Твериград.",
-      "emoji": "🤝",
-      "sourceName": "Твериград",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRXltRk9nQnNFVGZrYzd3UWVNLXpjYjJlRHJTNU1LeV9mOWlZUF9ZZjdVaWllVTJlV0tfRGdFRDEzTFE3Wm5JNjRGNFJ4YzRJNW9pVExFYzBHbzU0Q1AxUDdyQWNSY25lZTl1LXJLaDdJZ3NDOVlGSnNhZTZqSEJyN2ZSUk1nR1gwbEJTd2xrWlRzNE9aUE1hYW9NbnZmNXZmMlNjMmRKR1FLWktTeklSdjRnSlhBNDc4QWc?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-12T07:05:12Z",
-      "likes": 89
-    },
-    {
-      "id": "p_volunteering_news_2158465021",
-      "title": "В Югре проходит акция «Зимняя неделя добра»: как помочь ветеранам, детям и приютам - UGRA.RU",
-      "summary": "Помощь людям, приютам и природе. Источник: UGRA.RU.",
-      "emoji": "🤝",
-      "sourceName": "UGRA.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQWtuWUEybXpCTnd2N2N4OXdMV2NSa1hWaTk1c25GSW1YeHd5LUJGeWFHRlg2b3ZuLUZGclFmVTBqNEhnek83Mng1UEFaWGlhNWE2LVgwQWhWSlMtS3haRFZ0RHZPYVV4VUZPS1BBVDdEZm9yellwX2ZSX3dfM1lWZVhCMUN2VVY4cGdCQUdCN1BXWXZrdmVsTHBjQWEyS25LLTFCS2N1elFMSTVMZTJZaHViWGdCV3hkUjBKSFZVTQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-12T05:33:28Z",
-      "likes": 19
     },
     {
       "id": "p_volunteering_news_67154621",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-11T23:47:00Z",
       "likes": 45
-    },
-    {
-      "id": "p_volunteering_news_896080657",
-      "title": "Епископ Братский Константин провел 10-дневную смену на Донбассе в качестве добровольца Патриаршей г…",
-      "summary": "Помощь людям, приютам и природе. Источник: Официальный портал Московской Патриархии.",
-      "emoji": "🤝",
-      "sourceName": "Официальный портал Московской Патриархии",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9kT0toQnlLYUhpcEh3ZUQ3RkFDMmk0RXl4SVhpN2RmOHpjMFl4NmZkV2tVUWpDNFc3MlBDeUt4VTdsZVEyRTlVWVZodnM0Zw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T16:21:45Z",
-      "likes": 16
     }
   ]
 }

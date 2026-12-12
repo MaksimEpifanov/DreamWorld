@@ -1,63 +1,63 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-12T14:45:40.539546Z",
+  "updatedAt": "2026-12-12T19:41:56.568749Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_art_news_4014992946",
-      "title": "Выставка «Китайский зодиак: диалог со временем» художника Фам Ань Хая. - Vietnam.vn",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Vietnam.vn.",
+      "id": "p_art_news_1177422319",
+      "title": "В Музее Фаберже показали возвращённую в Россию коллекцию портсигаров - dp.ru",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: dp.ru.",
       "emoji": "🎨",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLWo2dk02STRKYU1YenpaOEFYRE16cldkU2Y1aFpFMjhKSFZ3UGdXNk8wWUlWQlh5ZjhfZDF5RDlxMVBkZF9KdzI2cEswblV0T2xSMDlhTGZNaDg3OGxXdkVSNklVcUFYVzZuQV9sdE5mU1RQX01PTHQ3bE5lR29iaW5Bc0ZBVlY3UHBkY3lYaHBKX0RCVEJ6ZDlvemw?oc=5",
+      "sourceName": "dp.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFcWpDZjE4Ti1BazQ4aEJYM1VKeXlpcHg3V0RNeEtfNldMTWlqUHZvc2lXZFJCTHFrNGk0STA4dFdVWUZyc3k5WHFnTkVIaGc2MTdhZEllbEhOeXBLQ29vY1E1X05rbElsQUlGQlJ4RXVvc0ozWENMZEtwWkxoZ9IBiAFBVV95cUxPRE5xbmx2bGtTdkp5bWluY0ZaLWdGTFlyUXJxOXZ1VXJtd1Q0WjU4VUdiVGV0RHpZODQtcC1nSWVHc3NvQ0tvd005a1BOSWo3bndaQ0wzSUJXVTRiOGY0czV2cXVNSnA1ajRhVmZpUEhnOEdrdDlnX19hWkZ3UDJTYmFDRE4xNE94?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-12T13:17:43Z",
-      "likes": 14
+      "publishedAt": "2026-12-12T17:57:00Z",
+      "likes": 71
     },
     {
-      "id": "p_art_news_969118997",
-      "title": "Выставка «Платье как событие. Искусство преображения» - Куда сходить в Москве",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Куда сходить в Москве.",
+      "id": "p_art_news_3413127814",
+      "title": "Вместе с Музеем Коваленко выбираем картины для арт-проекта «Галерея «Локо» - ПБК Локомотив-Кубань",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: ПБК Локомотив-Кубань.",
       "emoji": "🎨",
-      "sourceName": "Куда сходить в Москве",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeFVLNHItVWNPSFlUOFFBTFpOdFJOS2k5V1dIQ3RBMVBBQzgyaDhJVk5nc0tWN2ZnUnVsaVRfY1NZNmV6WFVyYW9mZ0p1a2k3THdpVi1OZENMQnJ4UUdJVjBuWHBJU3RJRnJiRTVLTnhZTTNpT3g3TmUxWXQ0LS04aF9NNkdJUzAy?oc=5",
+      "sourceName": "ПБК Локомотив-Кубань",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XQzRMaElUaWdETjNvYjZ0c1NhTXU2aU5Mb2NpVzgwd2xFM3NoNmNFeTRqSFRjRmY3S01jdWpSWnRUWThVejJZaVFiZw?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-12T11:21:25Z",
-      "likes": 36
+      "publishedAt": "2026-12-12T16:41:26Z",
+      "likes": 45
     },
     {
-      "id": "p_art_news_3311915716",
-      "title": "«Что есть истина?»: Русский музей – Калуге - Знамя Калуга",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Знамя Калуга.",
+      "id": "p_art_news_3337518269",
+      "title": "В Мстере Владимирской области открылась выставка «Русский импрессионизм» - Национальные проекты Рос…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Национальные проекты России.",
       "emoji": "🎨",
-      "sourceName": "Знамя Калуга",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiU0p5VG11dzhhNjc1elZTOEg2ZjRpUVVKMy1CSkYtV214QjZiQUZ2YVRTb1U1SS05ckhPa1I2M1pYWWRYY3huQVA3eFd3LXFWa2tGaHRxQ0lYVTNhRmJNbl9YaEhJaklvU19GME4wR04zNEd4cWdlME5n?oc=5",
+      "sourceName": "Национальные проекты России",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX0hMOFJpSW5RT0dDSl9GQjI4Mm1Wb0VaaENiWmZ1TTg1dFJ2NjBCY0dRMER1V0xxaWNJQzhNSVVtaHpDWDlnX0stdTl6Ti04ck9SdEo3MTNNZkExR0F3NGVIYVVJNGNBd2pDSXhWQ284a1dpdDhieTAyMnhQOGFmOWpLbXVteENPTEk4UzBwSWlEaU1icWdPOFdqemRiSmViRk13TWJvSXJxMVB6ZlpDMUR5WFV0QnFGX1FRcmJ3?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-12T11:08:52Z",
-      "likes": 69
+      "publishedAt": "2026-12-12T16:30:00Z",
+      "likes": 86
     },
     {
-      "id": "p_art_news_2322284504",
-      "title": "Работа самарского художника-графика и дизайнера Михаила Головачева представлена в Санкт-Петербурге…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: НИА Самара.",
+      "id": "p_art_news_324059367",
+      "title": "В Смоленске в фойе Дворца культуры профсоюзов открылась выставка - Newsroom24",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Newsroom24.",
       "emoji": "🎨",
-      "sourceName": "НИА Самара",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYzB4NUxZcV92bHNpOTlqVjFmMEdCc0pLWjN4Y1lqSl9hSUJyVjZaWk8yeDZhM0lEUUxzOHZHZFJBNmEybTcwcVdXN2Y2azJRN0RuS1pENmJSZl80MDZQM2d1TVBHbVNoNVJSTnQ3c2FkOFl3X3E3c0FsQmI5bGh0a0t4QzFiN1A5NU1IaTBSRnFNcmZ2WVpNOE0xYTNXNGVIMXA0VFRvdGExWXl0bTBGM25nWVBVeFNEUnRaUE1IMkF6TkR4dWNtRDM1TDAxLXBXbGpCS1U2dy01VHI3ZUE?oc=5",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNQ1ZXakJEbVhLMDZ4cWNHUEhPTlhzekVoWV9kZ2dtRHpNNFNMUlZ2TTFjLXdRTE9ud2lKMEY0cXlVcXJVSzRSREJTZXpxZ1J0MVp4cGZvNlZfY0xLWFZQQ1NYa1dLaDlY?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-12T11:05:00Z",
-      "likes": 17
+      "publishedAt": "2026-12-12T16:28:10Z",
+      "likes": 63
     },
     {
-      "id": "p_art_news_1437372738",
-      "title": "В Вятском художественном музее открылась выставка «сурового стиля», посвященная 100-летию Андрея Ва…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Киров.ру.",
+      "id": "p_art_news_17466305",
+      "title": "Умер известный алтайский художник Николай Острицов - prospect.com.ru",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: prospect.com.ru.",
       "emoji": "🎨",
-      "sourceName": "Киров.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWGt5U3NrUUlJRmJ1a2JTejJuTGhicm5CWklrV1VHUUZkXzJic3hGcUVSQUp4RGpHQ2xCZDN2VWEydUlqaHVmeWRTbU9jd0xNcV9IVlBfVElUWUtiTjgxMEtkbUF5VmxtVHNBaWVIMTlvVDlGU05IMzZPVkJJZXgyZUxrQ0ktNzRCbHFiUktoYVFCNE9sZTJCNkNRZVc4Wl9GTkVwc0tKV3JSVUpOTkNhWGRXNk8xQnpKcl9LWG5sUnY2VVl4WXVNM2N0aTRlOHlmNWtnb0VaNnZ6ZnN1U192NVh3?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUDdNZzBsWG5DUFpiYjhIbHZVVTVJMjNNeVNKSXdKeklsTVJwNDN3dTZGZW05LW1iMEN2dThoenFIREFKaFZFdWFBNXlKUWFBNm80YmktaTZ6aHlHcHlhOGJXclItVjdnalQwWVo1MmFlQ0xvMFpzejB0MjB2OS1TQndYeGMxNUY3NUZ1YUphRGZEcllZbENlVQ?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-12T11:01:41Z",
-      "likes": 29
+      "publishedAt": "2026-12-12T16:01:42Z",
+      "likes": 82
     }
   ]
 }

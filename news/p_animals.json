@@ -1,9 +1,53 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-12T14:45:40.539546Z",
+  "updatedAt": "2026-12-12T19:41:56.568749Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_1433173767",
+      "title": "В Саранске стартует акция «Снежный Гав» в помощь бездомным животным - Инфо РМ",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Инфо РМ.",
+      "emoji": "🐾",
+      "sourceName": "Инфо РМ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaUR5TkpHQWdjS203UjBXcEEtRW9iWWNwbFB4Nk1yR3FHTlg5MmFsSHJQY0QtZXgwN3NvVkNLSkZuajBiZXRTNjVhRXpzS25TMEN6T0JXdXhQYmNsS2RxeV92S1hBMFJIZFVNRjhNN0tnUWtnMEo4Q3JjUERBQ041b09oOVZzYlNVNEl3OC16UUpUeVZsV1NKRFVCYWxOUS1UWXRjM0tDZ3luck80?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T17:28:54Z",
+      "likes": 60
+    },
+    {
+      "id": "p_animals_news_3689491145",
+      "title": "В Бронницах прошла акция «Добрая покупка» в поддержку приюта животных - radio1.ru",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: radio1.ru.",
+      "emoji": "🐾",
+      "sourceName": "radio1.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd3VQbDV5c0dsSi1FTDFpaVluZlh0RzVPeGxaWHh4SnpKQkdDUWVyR0o5MUpTSk5MTVBXR254RkQwSndoWFQwVU1Jb0tUdGJoM3B3VVpzWWU4M2JfNHFWY0tiYlNGdUJZcVRUNWZLWXdGVU5GY1NUa2ktT3BEM2lNTXFFNE9wenZhNmk3NnJtQldDaHZUcl9mSHZFOVpvc0xXc0FVb0J4b1FBTGlqbVF3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T14:59:43Z",
+      "likes": 31
+    },
+    {
+      "id": "p_animals_news_430013298",
+      "title": "Кошкин дом в законе и отказ от графиков отлова: что изменится в отношении безнадзорных животных - С…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: СБ. Беларусь сегодня.",
+      "emoji": "🐾",
+      "sourceName": "СБ. Беларусь сегодня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMGtCZHdhazFoR2Y2MHR2bXN5OUZrTm9CcmZ3RE4zRHAyYzUwRXJMTTRrQnpXN0djNEItdFBWTHdXZWZ6UTl2c1VlM2IzVUljOEpVbER2aUhzdHRpckZEMGZ4UVhtYjROcnZIWkY1Q2FjMllfeWt2NnJoVzk5akJqU3dlQ3F2TERERlRPM1Y2WG5HODc3ZFQwZEwwemNmbnFFZGtoNkQtVEs1dnhBOHVQZkNhVk51bzJPLUJZdEhSWjZfWDRaUXZXQjhiWGFiTHdfWHV6VTVR0gHWAUFVX3lxTE0wa0Jkd2FrMWhHZjYwdHZtc3k5RmtOb0JyZndETjNEcDJjNTBFckxNNGtCelc3R2M0Qi10UFZMd1dlZnpROXZzVWUzYjNVSWM4SlVsRHZpSHN0dGlyRkQwZnhRWG1iNE5ydkhaRjVDYWMyWV95a3Y2cmhXOTlqQmpTd2VDcXZMRERGVE8zVjZYbkc4NzdkVDBkTDB6Y2ZucUVka2g2RC1USzV2eEE4dVBmQ2FWTnVvMk8tQll0SFJaNl9YNFpRdldCOGJYYWJMd19YdXpVNVE?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T13:51:20Z",
+      "likes": 82
+    },
+    {
+      "id": "p_animals_news_4270494760",
+      "title": "Как защитить домашних питомцев от зимних холодов: опыт служебных собак пограничников - Inkorr",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Inkorr.",
+      "emoji": "🐾",
+      "sourceName": "Inkorr",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQR0Y5Tkd6Zmw5bWo5ZU00a1hSOGI4SWxEY3ZZeW9TbG1sd05NaVgwdkdndUtvRnFndWlUcGhSbjlSM3haRHRlRy1Tek4tdF9BX29qQjlCdFZOajRpQXd6emh1VFpia3RHSkFQeC1ud3VHbjI0c0lNZHVOdWhsTmtvZ0tFTHo0eEhTdS1ycmk5OEN0SjRsSXdpcU1lV2l3a2pSUGQ1VUFxR0hzdlg3d3pHQlNzd0VQUm5rNS1OY0xtY3RWTDhzYWfSAcsBQVVfeXFMUEUyZWlvNXNWb2xTMFAyVUZ5alVaQmNoa3VpbjNtTnZQT2U5alNtc1UtMktEYW1sUVVHSmIxamVIVi1qLV8xUFBqYmRkYVMxZVp3ejdWU21WUnluczZQQ2psaGVIZHJkalVVY0pLUjhIeWNGZ3dOMVJFUG5VUk5RMEFJOUhkclZlbWhhb1VvZXpBeVhSQmZoQVR4dW1yRVVESGZEd2NTUy10Z2ZYaTQyRENiYkRVZDVjMmZkM2d6Um12ZzVTRll3ODZnVjQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T12:28:22Z",
+      "likes": 81
+    },
     {
       "id": "p_animals_news_2154941265",
       "title": "В Череповце прошла добрая акция в поддержку приютских животных - Официальный сайт Череповца",
@@ -12,52 +56,8 @@
       "sourceName": "Официальный сайт Череповца",
       "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcm5QVXUtZzhZaFpaczk2WEFUNy1sTDJFZUtmMXJIRzctam50RUZyMENvbDhIYVM0Y1hwb0FGOV82LXNQM040ZFFaaVpOZnNMb2Y2cTR2VkVQR3Y1Y1FVNWVYSUZHRmFvLXpzVEpJTTA0XzMxR1Z3Zy1Nck9GcF9sUnBtQXdzNFI4YXU2UnFLQmhpM19mQ1Z6Vjd3?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-12T12:01:04Z",
+      "publishedAt": "2026-12-12T12:02:14Z",
       "likes": 11
-    },
-    {
-      "id": "p_animals_news_1522546191",
-      "title": "С заботой о братьях меньших. В МЖКХ разъяснили новые подходы к отлову животных - Газета «Березинска…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Газета «Березинская панорама.",
-      "emoji": "🐾",
-      "sourceName": "Газета «Березинская панорама",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa3piZVNJakhlUXZPeFAzZHhwcEN3bHV5M0tIdjc2U1JDWmF3RGh3T0hieVNzMmZjTTVodnlodzNEVWhsaTJ1clM0Mklac3R0Q1RZaEpDRUFDb0pLVlJNS0NuRVVlNnE5ZkZDemk1N2toa256cFhnRURBVXV2YlZIMWdGZjdtal9qZVFMNV9SNDFma1ozcnhxR3Z2aktleGVkTi04amxvRHc2eGdWNVcxOUY1dXVFWFNHcG5Yb2JkeVNIMXd0a1h5dXNLYkt6Q1gxWTFn?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-12T09:10:58Z",
-      "likes": 84
-    },
-    {
-      "id": "p_animals_news_1607170561",
-      "title": "Доклад студентов UIT о подсчете диких животных с использованием БПЛА, представленный на конференции…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Vietnam.vn.",
-      "emoji": "🐾",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObGtXTFdqaDlZaEtiOC1oM09UalA4VHRfdDhWNjZuUGU1M2FYMjFHRWZHdEN3VUM2QzdCV3Iyb004WGFfQUlfMUpWOFZ4RlVmUGtrbmYtZ1VGd21PWUhwSGFXc05aSE1Vb1lWdnZSOTVnZEdPbTF5RndwdU9fa2JOV2NiYXdMaXVORnhQdW1jYW51dXRVZ2VjMW9fdXY0aGVfY2c?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-12T07:59:58Z",
-      "likes": 44
-    },
-    {
-      "id": "p_animals_news_1201665356",
-      "title": "60 кошек и собак будут искать дом на новогоднем Зоофесте в Мытищах - Питомцы Mail",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Питомцы Mail.",
-      "emoji": "🐾",
-      "sourceName": "Питомцы Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWGFjaXp6LWVOM3ZkY3F3ckd4dnhmWE1meEdLSW5zcU5oTFJrV3hsd29kSEVkQTZVQXJzTVNocWxVeWNaNV9INzNpWWxIYUUxN01QMklsX3U1bkU0U01fTDZ0ZERnWWhVQXdfMllhdjhTSlBMLVVER1BMVks0NWpEaU93dC1BaDBnSmtrbFJWOWdmM0UzNlRINURR?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-12T06:00:00Z",
-      "likes": 52
-    },
-    {
-      "id": "p_animals_news_2158465021",
-      "title": "В Югре проходит акция «Зимняя неделя добра»: как помочь ветеранам, детям и приютам - UGRA.RU",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: UGRA.RU.",
-      "emoji": "🐾",
-      "sourceName": "UGRA.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQWtuWUEybXpCTnd2N2N4OXdMV2NSa1hWaTk1c25GSW1YeHd5LUJGeWFHRlg2b3ZuLUZGclFmVTBqNEhnek83Mng1UEFaWGlhNWE2LVgwQWhWSlMtS3haRFZ0RHZPYVV4VUZPS1BBVDdEZm9yellwX2ZSX3dfM1lWZVhCMUN2VVY4cGdCQUdCN1BXWXZrdmVsTHBjQWEyS25LLTFCS2N1elFMSTVMZTJZaHViWGdCV3hkUjBKSFZVTQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-12T05:33:28Z",
-      "likes": 63
     }
   ]
 }

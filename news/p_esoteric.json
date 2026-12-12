@@ -1,9 +1,20 @@
 {
   "planetId": "p_esoteric",
-  "updatedAt": "2026-12-12T14:45:40.539546Z",
+  "updatedAt": "2026-12-12T19:41:56.568749Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_esoteric_news_766304768",
+      "title": "Гороскоп на 13 декабря по картам Таро: Овнам - забота, Весам - давняя договоренность - УНИАН",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: УНИАН.",
+      "emoji": "🔮",
+      "sourceName": "УНИАН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSGdpd0d2VnAzLTRialNpOTkxQXkwWU03RV9jUXJTanF5Z0lJWXRydUM1cm5WTEV6OVJBbTBtS0FUSFl6TlN5cUpVMnFOOVBCVTlzRnp1VDUtcjFrYjUxVi16clJKUm81WlFGUjUteWZISXZXRVpnRFpJTFNpLUJKZlU3cElUQzFveXRCWno1aEdnM1prb0k3OUZQWW5feVpab0tHcmtlQVhPVzFUY19UakowM19TbFpJTWhVdnRR0gHDAUFVX3lxTE9oSmIwS1RJeG8yajlMNGc4eDM1d29PZzNubFJHSm0xRzJCTGlGVHVWZkc0N2FrQ29meFhMeFprR2RMdVVLdkFucG9lZm9JSlVVQVdoQ2VpR0JvZHdIcGRIbnJISUhRRTNtaGJvdDhtYTNuNVU3bGJuSGswSm9aeDFZUnE0NGZFU3JfRFlYSU9CYlo3WmljU0FQdkw3MjRMZGg1MW1EVm0zYWFkNkpCMm1ydWwtdE5nMktpT3ROVmoyUWdnTQ?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-12T16:00:00Z",
+      "likes": 29
+    },
     {
       "id": "p_esoteric_news_880138740",
       "title": "Три знака Зодиака, которым нельзя рассказывать о своих планах заранее - Cursorinfo",
@@ -47,17 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-12T05:01:39Z",
       "likes": 45
-    },
-    {
-      "id": "p_esoteric_news_1407198809",
-      "title": "Гороскоп на 12 декабря 2026 г. Козерогам — забыть об обязанностях, Близнецам — выключить телефон -…",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Meta.ua.",
-      "emoji": "🔮",
-      "sourceName": "Meta.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ3dxSWJIQXpIMHBrSVdXcEdRakozeFdqMTJraGxIMDljcjZ5b1M1NUc4NGZKWTVRTGdySlVxNHFiQ3E0NG03VWMzUkFUWDNaRTM4WTZqaUI1NmhWNlpvMmRIX0FQUTVqMzFiekRDdXV5TU9rRy1QN2MtMWVEMHdKWHhlQmN3NXBNX3NjUUFIUzZGTV94RS1pVHJTNTNiWU9tdUlhemFocHdHX2gtbm9TS3hPd0FiMTBnSkd5ZXdwTXE2cnQ1YUJjaUJRNzVyVEdZTXc?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-11T15:30:00Z",
-      "likes": 34
     }
   ]
 }

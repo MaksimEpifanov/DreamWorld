@@ -1,63 +1,63 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-12T14:45:40.539546Z",
+  "updatedAt": "2026-12-12T19:41:56.568749Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_food_news_3495627065",
-      "title": "Крестьянская сливуха, суп с крапивой и медовик с яблоками: что готовили в Тамбовской области в прог…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Онлайн Тамбов.ру.",
+      "id": "p_food_news_1551526631",
+      "title": "Старинные техники, цветы в блюдах и борьба: что подготовили участникам МастерШеф Профессионалы-5 -…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Meta.ua.",
       "emoji": "🍜",
-      "sourceName": "Онлайн Тамбов.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeHhLOXQzRlJWWUNYNU00ZHJMTHVqQ0VPZnlBaXNqZGVQcHRZWTFXNHQ5ZTF4MlJyazZqMkV1cDhIcC00aVZiekFnSnVKaXJxa2FRTUNwcHFBWVByZEpWR3BpTF94RTQ3SDBfcGNLTl96Rm8wUG5SZFJDMTYxVm5ybXFtM0psZ1RNenBPZy1wZVBNTjY0eDZIU2NuWkpLZEZVS29KTlNXRnJveGFtMnE1Vy05eDc4Tkx6MF9mcVg4YjYwdGRuQUY5eFZOSWlIQ3RLNV9ydzNubm84dw?oc=5",
+      "sourceName": "Meta.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYkxNZFBwVkVoc3FJd1VfdDFyb0gzZDNHSVNYOHlmM3h6MEZUNlNyZE5QNVoyZW4wZ2hCODdmUndBRzBtQ01wZ0pTejNrU1RDM1BFbEJUeHRDMTBtRVp0MlIxZEpmTElVTnAzQWpNRjV1UHd0X3h1UGtvN0hLdjVTOTF1clFWc25FUDY4QmRKRHJnWURvczB2eWhZV1JGa0pmblE5NHlLejdvRUs5elFpVTZ6RGFPTklKb1k2ZWhmOWVIcDd4V09JNHpLLURmU2c?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-12T13:22:51Z",
-      "likes": 60
+      "publishedAt": "2026-12-12T19:35:00Z",
+      "likes": 89
     },
     {
-      "id": "p_food_news_1747875323",
-      "title": "Меню на Новый год 2027: 3 недорогих и эффектных блюда - GPVN.RU",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: GPVN.RU.",
-      "emoji": "🍜",
-      "sourceName": "GPVN.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE85TTJ0eWFmR3NUd0J2QlBRRkwxeUN3RTZ6My1pNEk1bGlhQTVtbVZCM2VMMFVJUi1NUkE?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-12T13:00:13Z",
-      "likes": 77
-    },
-    {
-      "id": "p_food_news_1558201415",
-      "title": "В День Фо невероятно популярны супы фо с лососем и фо со свиной рулькой, приготовленные на необычно…",
+      "id": "p_food_news_375938657",
+      "title": "Стенд компании Cholimex Food на выставке Pho Day 2026: привлек более 3000 посетителей благодаря своему блюду «Говяжий ф…",
       "summary": "Рецепты, вкусы и уютные ужины. Источник: Vietnam.vn.",
       "emoji": "🍜",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcEJ3ajhMQ0xvbHVhQnFYZWFKMG1yMXNwa1V0blU0S1NkTGJpZzZvem1sS3dkQWJvbUpSWnFRX0FCaE41MTFPbGI0b1E2cG5MdTF1UEhZeVpTTzlrbzN4ZWFjUDdKMzRSTjlJbWRGc2RkbnB2NjdZZVkteEQ1QkNwTVoyTDVNcU9yekgtNG9CSTEzWkJGeTlaSGYwMmp3UUU?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZklFb19PUGQ4ck95OTdoOExRa0tZZTNLRVZYZmEtQ2NQVWdvYkcyNzlmaklldG5mcEF4SVhlWGhUWFExRjRPRUJvNXJadDM1dldDcjNJRmkwVmNmWHhEblpwT0NsWFpPd0xnajdENmQ5VjRuckRmY2Z5VDBpNUNPanotY2w0akFQU2dwZk9EVzlvQ3NrUjhmV05XYm1QS2VYc3AwenYwZS04WjEtNDR6Qi1KREo1Zw?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-12T12:21:27Z",
-      "likes": 26
+      "publishedAt": "2026-12-12T15:55:27Z",
+      "likes": 84
     },
     {
-      "id": "p_food_news_3719061776",
-      "title": "Больше, чем просто еда. Какой должна быть настоящая грузинская кухня — рассказывает шеф-повар - NV",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: NV.",
+      "id": "p_food_news_381230096",
+      "title": "Новогодний стол за 200 рублей: мастер фуршетного дела из Гатово поделилась рецептами - Пристоличье",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Пристоличье.",
       "emoji": "🍜",
-      "sourceName": "NV",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQWN0LVZPUGhhVWlwM2hfRlBnQi0wbmJGbFRaQVcxMnIwdkk1RThpbDhNRlBmT2o0U0lXRUZuZjFkNEI4aG16NU95S0h2T05PWnJyc1FoZzBOTnBqRFBOSHhZai1zVlRKWFczbnpDdDlhdVl4YWlyeHFFdU9MajhKTmVfQWQwdnNtX25LclVMenByT29QaWVyajhIMVRCWXM5RVdNSVQ1NTdjSDVUQURhOXFlT1RkbXfSAaYBQVVfeXFMTkp0bEMyaXpubjlBM2dMaG5xQjg4MkFMWTc4dWFGNUN1dXpYTFpCTFNnUzhubk9zb19JVUFBdHZ4b0xUclZfN1JwcGdhZkV6aUJCX2dvVjFNeVNxNHllRmp0aWVhX0J5RGx6VnAtbnBDZlQ1RGpKb3J2VHAzS3ZFX2xMODV4S1h2NHFCVVhtOHBJQS1QTFB2eGNQSGZnVDU2bGR0ZnRjdw?oc=5",
+      "sourceName": "Пристоличье",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQc3dMeUFKUHlvVWJzcTNHTWo2SWFxdUNaNjhmVXh1cUJ4LXlwQ091alYwSWJ4V0VtX2lDeFA0S3htbFFsMmQyWWIxYm1KNE9hZkgxd1hsSlVib3ZMMUlVdmVQekUyRVp3WDBjM3hzRHNzUV8wNzUwdlhfVjhhaDVGZDI1XzV2emc1djR6Q1hLM0xFQzhpTzdWT2RvazRIWDd2WGZJT0N1N1gtdlRUUjZFWUU2cFU1XzQ?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-12T10:08:00Z",
-      "likes": 78
+      "publishedAt": "2026-12-12T15:53:07Z",
+      "likes": 13
     },
     {
-      "id": "p_food_news_1686621850",
-      "title": "Любовь Успенская поделилась эксклюзивным рецептом оливье на Новый год - URA.RU",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: URA.RU.",
+      "id": "p_food_news_1719629517",
+      "title": "В Мурманске на фестивале национальной кухни представили арктическую кухню - Newsroom24",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Newsroom24.",
       "emoji": "🍜",
-      "sourceName": "URA.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1EcTEzdEJ5SGxnVXBpNXI1SGlnOHdOTHFtemZnV2dFdTA5WHhCWjYzSS1sc0dsQjctenYxTUMtWWtnY0V5Qk1F?oc=5",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NTGxQdlNYNnBtODlWaXlwb050dGVyaGlaM0ZoRDRLRWRaZVhrQkhUZDFNZ0xlX0prV1hNTlE5S3kyVkFHRnhGOEkzcF84SmZ6aEM5NWVfUkRqY0dDTVROMHZBNjI0eThsQUhj?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-12T09:54:00Z",
-      "likes": 5
+      "publishedAt": "2026-12-12T15:43:48Z",
+      "likes": 49
+    },
+    {
+      "id": "p_food_news_1375850525",
+      "title": "Чем удивить гостей на Новый год: 4 легких салата с необычными сочетаниями - 5.ua",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: 5.ua.",
+      "emoji": "🍜",
+      "sourceName": "5.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9FcDg4WlZCdHV6czVOS2xSa0N4aHRDZzltanVPNkFoUTlzTVpYR3RzeDdJQjJJZ0x3b2hDekpsTlp5eURTT0QwcjlB?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-12T15:18:00Z",
+      "likes": 82
     }
   ]
 }

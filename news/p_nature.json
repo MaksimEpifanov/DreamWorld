@@ -1,9 +1,20 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-12T14:45:40.539546Z",
-  "source": "google-rss+bing-rss",
+  "updatedAt": "2026-12-12T19:41:56.568749Z",
+  "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_nature_news_1333056020",
+      "title": "В «Брянском лесу» попросили не поздравлять обитателей с Днём прав животных - РИА «Стрела",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: РИА «Стрела.",
+      "emoji": "🌲",
+      "sourceName": "РИА «Стрела",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1pSC1rLXlFdDZNMnZCWWxiR2s3bVd2UFk5a2hpTFF5WndkRjF3N1UzcmJrbmtVcVo2VVBQemdJYlpGXy1x?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T19:26:40Z",
+      "likes": 19
+    },
     {
       "id": "p_nature_news_703792084",
       "title": "Дикая природа онлайн: 12 мест, где можно наблюдать за животными в прямом эфире - НИА «Экология",
@@ -27,6 +38,17 @@
       "likes": 71
     },
     {
+      "id": "p_nature_news_3756427053",
+      "title": "Зубр-«разведчик» из Кавказского заповедника попал в объектив фотоловушек — Независимое СМИ Кубани -…",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Краснодар .BZ независимое СМИ Кубани.",
+      "emoji": "🌲",
+      "sourceName": "Краснодар .BZ независимое СМИ Кубани",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZmk0YW1vTnRmOWh6X05fdGd6MXFCU04zUDIzRWhOM01tN2FWUkpXSTBXTXFjNGRmRGZKVXhOSkMxQ1hsV3I3OS1HWk5ha2U5dDlLTkJUZ0ZwbjRUU2M1STBjcl9hdUR6T0hFcE0teTdJQnVRajZ4Y3Vtb21xZDN4X0RPQ2tRMmxGWmVBRWRCbnJ2ZHBjSDc4cXhuV241SGd5OGJ5NEhndzBoTVQ4OWNMaGQ4NlFPNXQ1NDNwX3hYUWFiQQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T12:33:54Z",
+      "likes": 16
+    },
+    {
       "id": "p_nature_news_2962829215",
       "title": "Усилия по защите дикой природы - Vietnam.vn",
       "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Vietnam.vn.",
@@ -35,28 +57,6 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yakZqRElITmY1RUhEV0Q0YTYzeGJSYm85c1lzU2hDSmdaZ294Yy0ydmprU0NoUGUxLVF6M2RWY2RjMGFSVXFkNXFXS0pwdk40R2lfTW13eUFONDJ5M0R1eEprVXNMbC1J?oc=5",
       "tag": "Природа",
       "publishedAt": "2026-12-12T07:25:44Z",
-      "likes": 84
-    },
-    {
-      "id": "p_nature_news_1143868667",
-      "title": "Фотоловушки показали скрытую жизнь диких животных в Рязанской области - Про Город Рязань",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Про Город Рязань.",
-      "emoji": "🌲",
-      "sourceName": "Про Город Рязань",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WOEE5c2FsQVFObEpFQjVOS3pGZDNVcnpDcnJvaGt6R3pSQklJbk1YLTVCMmRNTUtIaklYOUNWYmtha0I4OHQ4?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-12T06:09:00Z",
-      "likes": 28
-    },
-    {
-      "id": "p_nature_news_2432185389",
-      "title": "На страже природы: как экологические добровольцы помогают сохранять окружающую среду",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: nia.",
-      "emoji": "🌲",
-      "sourceName": "nia",
-      "sourceUrl": "https://nia.eco/2026/12/05/154670/",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T02:43:00Z",
       "likes": 84
     }
   ]

@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-12T14:45:40.539546Z",
+  "updatedAt": "2026-12-12T19:41:56.568749Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_487449959",
-      "title": "Семинар «Автономные системы беспилотных летательных аппаратов — применение встроенных систем, сочетающих искусственный…",
+      "id": "p_tech_news_3556263073",
+      "title": "Приближение применения технологий искусственного интеллекта к учреждениям первичной медико-санитарн…",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
       "emoji": "💻",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY00xckhKa0JRQVdxU0R1d0xxNHRBUEs2QWFHWThBVGZGa1ZlVFVfWDRjb3dJQXo5MzREY1lRVDQwdF9MQzF3M2RiQnA4ZjdPamRyemFRbV9MT28wZUZ3QzVoTmhPZzI1b2JCTkJ0SDd2TWgwQkdkUzZybm9qSk0zODA5aGlpYjBuLWpJUFo0UWhwdFNiRF82TkM2X0haaGNxYmRV?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaW56b0lhRHVsZFJ3UjZycVh3ZEd6bnFhcXZWeGRjcDlHLXdJalRaUVZHanMtUDdaalVvOEpaZGUyV3FaVnF6SUpZT0ozWnVRcU9KcGJyaWlHM0JaSzY5MXNTMU5JQWJqYVNuY0k0WHhrQXI2cGVfRmdsakVhTUlfZ0t3?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-12T13:22:46Z",
-      "likes": 81
+      "publishedAt": "2026-12-12T18:21:48Z",
+      "likes": 69
     },
     {
-      "id": "p_tech_news_2942261511",
-      "title": "«Наше время истекает»: Microsoft предупредила о масштабной AI-катастрофе уже через 60 дней - Root-N…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Root-Nation.com.",
-      "emoji": "💻",
-      "sourceName": "Root-Nation.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX2VVdy0zLUc4WG9vemdQWVBLQnB0VXVhSG9KLU1vS0dFV3FhdGIzdnNTVmE1RWhhaENkaE1Ya2trQnkxajB2NUdROWw2X1JXNm1pb1hzRkNURFdpRlE4WWVOSUlfdE5GUlBXeHp4RDUtMFJSMm9iRTFfVFlySjh3REZHMnc2YjBIYnlaVUZiSzdDbTZEbmNOZnBIM3FxSTg?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T12:39:53Z",
-      "likes": 20
-    },
-    {
-      "id": "p_tech_news_2149446189",
-      "title": "Google представила ИИ-модели для точной расшифровки речи - prospect.com.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
-      "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSUNWZ0l2Sko5OW5tbUwzc0NhNTBZLWNSS0hMbEFuX255aTgzVG9OemNmYk41MWpzZzZNY24yZ1Z4eDRBTE84MmtCSnBvcC11cVEyYzBjRnhhSS1Fd29xOGpJdXlCdnBjbUZEbWhGZDUxUGNxREpmOWxidmx3UEhKOGtBOHIzcmVqYWV5ZHIyazNfRG1CX3hDOFVjWkpmOTRmaXRj?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T12:35:24Z",
-      "likes": 47
-    },
-    {
-      "id": "p_tech_news_2841849912",
-      "title": "Samsung готовит новые функции для камеры и обработки фотографий: в One UI 9.5 появится возможность.…",
+      "id": "p_tech_news_2643297544",
+      "title": "Nothing OS 5 готовит смартфонам новую роль: создавать программы теперь можно без кода - iXBT.com",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
       "emoji": "💻",
       "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQRWlCemhlTFVDaS02OEZ1em01YVh0ekQ5VE4ydHlMbURybUlFZk1vVVc3RDYwRkVpLS1JQlE3SF9jWTMtRTcxUVdtZ1d3U1RQTnJXLUJOb1VPX2w1TUxPX0F3WkYxekNvZTlGVzB6Z1ZiTHpvenpfOFp6b2J5SWw5QlhFRW5qZ2JzVHFpaldaVF9QQkt2OXBKOVpqQ0NHWG1HRzN4emF1c0RiRWNSUGNKcFdwUE8tbUlSR2g3UlhseTBRZWNjZjBfY3RUaWNxRDJTWktFeDhfZUtEalJNODZlY1I5N2tabUs3UVlwc3lzTlVaZEdYRzAxelIyWkVJT1BWWHBPWW1kS3pyZS03OFVHTlFSZXVTOHRxOTdUQThFRlVKUdIBogJBVV95cUxQRWlCemhlTFVDaS02OEZ1em01YVh0ekQ5VE4ydHlMbURybUlFZk1vVVc3RDYwRkVpLS1JQlE3SF9jWTMtRTcxUVdtZ1d3U1RQTnJXLUJOb1VPX2w1TUxPX0F3WkYxekNvZTlGVzB6Z1ZiTHpvenpfOFp6b2J5SWw5QlhFRW5qZ2JzVHFpaldaVF9QQkt2OXBKOVpqQ0NHWG1HRzN4emF1c0RiRWNSUGNKcFdwUE8tbUlSR2g3UlhseTBRZWNjZjBfY3RUaWNxRDJTWktFeDhfZUtEalJNODZlY1I5N2tabUs3UVlwc3lzTlVaZEdYRzAxelIyWkVJT1BWWHBPWW1kS3pyZS03OFVHTlFSZXVTOHRxOTdUQThFRlVKUQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMG92Zi1NSzRHV25aSVVTOVJRM1hhYXdGLU1YS0ozXzh4cG5CTEZxVjRnTXUyczJMNnFYWDMtRGJYckduNmtJMXJlelFtWENHbFFEOW8xU2ZtUUhYTXB6Z05CaUlFWVpGd04tblFIVFE5SC1DM0FOZjdsTDNDelVIQXgzODJ2R0NRT25jb1ZzWlhDdTZwMTh2a3J1NHRvRGgyRktnT2VFY0xvQjNtOWk3NVVKSXRWeWFIUEtSbnZR0gHDAUFVX3lxTE5sOEtFdTZNT2hnaEo4VjlYaUlaOWJwUUZrcUkzX1VSYVQ5VTBtdldHMmgzMjE5UlJHSjhOZDM4RXFKVFVxdzdLYjVzakJzXzJGdUR0RHNab0U2S3I2eW92TXp1VF9IUlVjcjRDb3d6bjcxVUZFa2xlUHVZeFUtMnJycDIwNWk0RlMzdGRkSWRnaUxNOGlyYVRsN0luU2hIdHJGakhmVTlBNjBma004cVd4a2tQLW1KNWY3RF9NSk5SWHhJSQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-12T12:25:27Z",
-      "likes": 11
+      "publishedAt": "2026-12-12T17:43:48Z",
+      "likes": 77
     },
     {
-      "id": "p_tech_news_78225827",
-      "title": "Новое умное кольцо с ИИ записывает разговоры и расшифровывает их без подписки - Notebookcheck-ru.com",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Notebookcheck-ru.com.",
+      "id": "p_tech_news_2749095270",
+      "title": "Искусственный интеллект помог «Газпромнефть-СМ» создать масла для новых китайских автомобилей - pro…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
       "emoji": "💻",
-      "sourceName": "Notebookcheck-ru.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT1RIcWRwOTVYLW1Memd3cHdPVGZmczdCdUpWU2Q2YmlKR1kxcEFsQzBXT1RYZEhocTR1WFNzdnMwYmZBaDljUkhkUUNTOEZteEJGb2JkSDN6SHZ5NE1xYWFneGxSOHpEa3Jja3NZSTgzbG1MRWg5Tkt5WHUtcGphdDRTQ2t5NGJJTW96aGZreEp3UXZta18ySW9qQVE0ZTlqZ3VYaE5HZWE0d0RiNTB0OEF1Z1ZDSkNEN01mNTFGTWU5QjRf?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTEI4VThVT3h2SkhjMVJXRGJkWGpCUE5MaXZGS0lrS0RBUE5KRXpoNmhHaFF6Z2lMbVNtYzQ5Y2MyZmVVaVdxanpUZ3hiVVBocGhNTzdJZ0FxN0ZJWlNrRlRnWnZUeC1xa2ZCVXNtSVM2NE5ZRHQtelpFS2xBN29hZzVPZmdoNHFUaW9qMDNDVXZqTzdRY0d6ZldCc1F2MFBYTDg0MEtqbnVrbHh6YmQyTlQxNTJWZUFfVnJKTzRQRk81UWloeldZNmg2VQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-12T11:14:00Z",
-      "likes": 29
+      "publishedAt": "2026-12-12T16:31:42Z",
+      "likes": 85
+    },
+    {
+      "id": "p_tech_news_2350837579",
+      "title": "Suno предложит маркировать участие человека в создании музыки с помощью ИИ - prospect.com.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "emoji": "💻",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb0xtRkdoMlA1WHJWdVpaWW5GN3lFYV9vM29uczUtajBtTW41TXZ4ajZDcGJPTjRqVGxIWUhkM21JazAzcTRXcjRxVzNoLUxOcnQ4WjBjNmdaYy04RTBZV0xJSFNLVDh4alJLdmRQZ05UdW15dHN6SENpTHhJY3JBRFJVOEFWU1RNQWdhZjB1ZUFMbXloZEZXYnVRdE43RjVPUy1LNkxHNEc2V0c4NW5aVEY0QXRBRi1kdkJJ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-12T16:11:42Z",
+      "likes": 27
+    },
+    {
+      "id": "p_tech_news_3059786765",
+      "title": "Журналисты раскритиковали новый ИИ-гаджет Muse Charm от компании Meta - INVOLTA TECHNOLOGIES",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: INVOLTA TECHNOLOGIES.",
+      "emoji": "💻",
+      "sourceName": "INVOLTA TECHNOLOGIES",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZDNjLXpTVkhDS2k5YVNxSFRRWVRZLW01VmtXYl91SXlvTEVBUG1uYllQUTBreUY4V0ZHYVRPX0M5VGp6VDd6YTRpUDZib2NUTU5ncTJ1bkRBVnF4RXRxOWo3aC1CUml6b0hkR3g1eTM3T0V4SlNQV2EzSnVYWThGYWYwZmhPTjZPUGdkdmEtX0JzSGUyS0FJaVItc3hwcGNhSC1TTw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-12T16:11:11Z",
+      "likes": 65
     }
   ]
 }

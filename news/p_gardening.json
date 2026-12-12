@@ -1,19 +1,19 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-12T14:45:40.539546Z",
+  "updatedAt": "2026-12-12T19:41:56.568749Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gardening_news_1134895235",
-      "title": "Лучших садоводов и фермеров определили в Чечне - Чечня Сегодня",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Чечня Сегодня.",
+      "id": "p_gardening_news_936854365",
+      "title": "Урожай ведрами — 6 лучших сортов перца для теплицы: толстые стенки, сахарный вкус - EAOMedia",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: EAOMedia.",
       "emoji": "🌱",
-      "sourceName": "Чечня Сегодня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE12ZWYxSmVZQ21IWk5KZ2w0QXVELUpzZERDcHk3UzhOUUpDWFNSN2loMG1WOXVJUl9aMHY5em01dVFKd3ZYQVFKQ29Wb3NrQQ?oc=5",
+      "sourceName": "EAOMedia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE16OWhYLXBPWFA2a1p6bFluUEdSbFloYUZkcF9UWndfU3ViSEJCV3ZkbGQ1dlJLbkxja3NDcUR5dzBoWXlqd1lLRg?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-12T14:08:00Z",
-      "likes": 43
+      "publishedAt": "2026-12-12T19:15:00Z",
+      "likes": 59
     },
     {
       "id": "p_gardening_news_2792766350",
@@ -49,15 +49,15 @@
       "likes": 10
     },
     {
-      "id": "p_gardening_news_3681416397",
-      "title": "Добавляю копеечный порошок в лунку при посадке перца: кусты ломятся от крупных плодов до самых замо…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Про Город Ярославль.",
+      "id": "p_gardening_news_982665926",
+      "title": "Лунный календарь садовода и огородника на 12 декабря 2026 года - Погода Mail",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Погода Mail.",
       "emoji": "🌱",
-      "sourceName": "Про Город Ярославль",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xX0JibUZzNXJrUlpnei03RERPMlYtdjV1b2ZWaDc5Sk1sS1lUYU5OdmpJOHNfa1U3OElrMC1ibkxMRlFNa1Ftbw?oc=5",
+      "sourceName": "Погода Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4cGF3eGhGYUZwM243OG5hT1pPN1N6RXlTM1RLUFdJLW1ITHA3RGhzaTkzeElOOUtGNzdYdldzRFdrVXU4SU5JS1hoRXA2QQ?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-12T02:11:46Z",
-      "likes": 21
+      "publishedAt": "2026-12-12T03:00:04Z",
+      "likes": 28
     }
   ]
 }

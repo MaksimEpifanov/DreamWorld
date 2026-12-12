@@ -1,9 +1,20 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-12T14:45:40.539546Z",
+  "updatedAt": "2026-12-12T19:41:56.568749Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_collecting_news_1177422319",
+      "title": "В Музее Фаберже показали возвращённую в Россию коллекцию портсигаров - dp.ru",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: dp.ru.",
+      "emoji": "🧩",
+      "sourceName": "dp.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFcWpDZjE4Ti1BazQ4aEJYM1VKeXlpcHg3V0RNeEtfNldMTWlqUHZvc2lXZFJCTHFrNGk0STA4dFdVWUZyc3k5WHFnTkVIaGc2MTdhZEllbEhOeXBLQ29vY1E1X05rbElsQUlGQlJ4RXVvc0ozWENMZEtwWkxoZ9IBiAFBVV95cUxPRE5xbmx2bGtTdkp5bWluY0ZaLWdGTFlyUXJxOXZ1VXJtd1Q0WjU4VUdiVGV0RHpZODQtcC1nSWVHc3NvQ0tvd005a1BOSWo3bndaQ0wzSUJXVTRiOGY0czV2cXVNSnA1ajRhVmZpUEhnOEdrdDlnX19hWkZ3UDJTYmFDRE4xNE94?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-12T17:57:00Z",
+      "likes": 44
+    },
     {
       "id": "p_collecting_news_3110081864",
       "title": "JoyToy показала распаковку фигурки чумного космодесантника «Гвардии Смерти» из Warhammer 40,000 - i…",
@@ -47,17 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-12T07:02:13Z",
       "likes": 52
-    },
-    {
-      "id": "p_collecting_news_2405599828",
-      "title": "Эти монеты принесут тысячи гривен: что продать для заработка - Novyny.LIVE",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Novyny.LIVE.",
-      "emoji": "🧩",
-      "sourceName": "Novyny.LIVE",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObE1oV1hnbENzQ01pTk4ybUotOFNjZWIzMVctTU03YjdDNTRWRXBNeldzSzZNLThsZi03eXgtd1BEWW11TjJnYnlJM3JvUGF0M1ZNdWxoUGg2LWVid2JUWVlDbGFBSWYxczZhXzhQa2l5eGFkdy1MZjZLWU9CUDFuMWxKVDNubWFIbWxDdnZkcE1vTUhGRllMZmdmOURaSmNvZWJvTTZzRWvSAa4BQVVfeXFMUDNWU2UwTmk5aFZmeV9pQ2VGNmROc1pZN1BnMnZPZTU1X2tCUEdNZDVHRHdhMUtNSU9pWWJuSExCYm01S2d2bTZjT1pndlNCdm81UUtLS3UteEo3UjRBWVlXeTRub0tKU0E3NUxENmp3eXl1cHNidFJ4bUJXWEc2OG0xdk9DNE5WX3ZyejI1X2F3X3B4M0xWRDZ1WjZGUWdkVFFiT0l1dXVDYXJhclhR?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-12T06:13:00Z",
-      "likes": 39
     }
   ]
 }

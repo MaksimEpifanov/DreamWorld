@@ -1,9 +1,42 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-12T14:45:40.539546Z",
+  "updatedAt": "2026-12-12T19:41:56.568749Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_travel_news_3416757062",
+      "title": "В Волгоградской области организовали новый водный экомаршрут - Волгоградская Правда",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Волгоградская Правда.",
+      "emoji": "✈️",
+      "sourceName": "Волгоградская Правда",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWFd2MTZ4Ml9Zakw1LUp0enByNVNKLXBENG14U2J3WlNneU5YYTVBdE1zTVliaEdMdENLNXFUUlBxMUQ2SjVTN21uSXNhYW1KTnVQTG5qYUozMURKcEZJcmo4RURQY0xNc0NlSndUYjBqZndBRnhEaHkwbUhEYlBOTTNnaXFJSnQybFVCcGpQa2cxWkdIT3YyRW16M0I4QlJOU0E?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-12T19:06:35Z",
+      "likes": 16
+    },
+    {
+      "id": "p_travel_news_2854171828",
+      "title": "Запуск пакета мер стимулирования для повышения операционной эффективности авиамаршрута Донг Хой — К…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
+      "emoji": "✈️",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTkVGMDh4cVpobklyaXBpc1ZSVUZnN2pRVkcwQVg2QW43dUR5dzZNZDhWMElRVU40X2t4eHZfdTVQbVhSemEzcTZ4T0JaZWRfSmkweUNJbDRxNjJpZFNpQjRNSnZmWC1PZWhRbVZKOGJSbEx1OUFJX1JZdW5jZHlfNUpfT3hCRFdlQ3ZWVXhpYUIxZGQxbDNPbUtR?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-12T16:50:53Z",
+      "likes": 47
+    },
+    {
+      "id": "p_travel_news_1659805350",
+      "title": "Из Варшавы открыт новый прямой авиамаршрут. И это отличная новость для любителей дальних путешестви…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Delfi.",
+      "emoji": "✈️",
+      "sourceName": "Delfi",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNnZZMnByT3hCUVRyVU1ZdnlBQi1qaW5ZaExzZXNTX2tzUGFjM3hCc0xXS0ctZVNMTzNIMGc4MU9KV2EtWE9BZERzX21ma1dybWVHWmNyaGxKQmJHdHl3NUhLQkg4NmtGbF8taVlUdFYzM2JkRkdqY1gzV3BZX2VVQl9lalFLcUVMeklPNGxjemhtZlZOZVdPSXZ1RGptME9zOHdOekM2RFpwYjNiSG50QzVOMklWXzhOM1VMLVNwUWtrRnNJbFBIZFp0c255X0pWS3VvT0N6TGxNbW9hQ0lHV1pqbU1GaGs?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-12T16:42:47Z",
+      "likes": 83
+    },
     {
       "id": "p_travel_news_2642684420",
       "title": "Конференция по развитию туристического продукта Куангчи-Кханьхоа - Vietnam.vn",
@@ -25,39 +58,6 @@
       "tag": "Путешествия",
       "publishedAt": "2026-12-12T14:04:00Z",
       "likes": 80
-    },
-    {
-      "id": "p_travel_news_3366477331",
-      "title": "Приехали в отпуск, а отеля нет: путешественников предупреждают - мошенники добрались до Booking.com…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Otkrito.lv.",
-      "emoji": "✈️",
-      "sourceName": "Otkrito.lv",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMWpIRlh2N19EbjZoTDlOTlVFYW9CMlBsakQ4TlJWTi15bDRlSVBKNTBHMVkwak1Oa0lSV3ViRkgtYzJ3T2pDbDE0dVM3d3NMbjJLLWUwNE4yX1UyM1UtclFCMi0telhvUUpwQjlPbUU0Nkl2RHRxeVpxd1RPTkxPQ1I3eVpzUlpWNUhUSkZsWjZRYS10cWVnSGdLQVQ1c3c0MHBWNEdaQWoyMVJzd29vVkFxbENRNGpkTThodUJYaUlWc3lhZXo0Yk5WQ3lreXE1X2lyNy1R?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-12T13:48:13Z",
-      "likes": 86
-    },
-    {
-      "id": "p_travel_news_3038215728",
-      "title": "Более полмиллиона туристов к 2029 году: как Восточный Казахстан строит экономику впечатлений - Azat…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Azattyq Ruhy.",
-      "emoji": "✈️",
-      "sourceName": "Azattyq Ruhy",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaDhXS3VES3NUT1Z3Y1l0UTVyXzZpcTNDVGw3WjZfR0ZYb3VNWFZxTlBLUmxEeFNuWVMtLVY4X1JMSU1jZHVWYWRtRmt0OHV0NkdsSU1kc0c3WVljbG1QWHd0ZWs2Y0x3Z0NOLUVwOWZvS0VJd2V4cWVkdXFOSEFsTF9VdHFWc2JwOFpwSVBvc3VrcktzLVpoaWF4U2ZfUDZEN21qYXFRSmcyeW5XSVZfOEJlbVVUWjRNR05pSkN4cjRwWTk1UGZjRFRUcHBQWHFncDRJ0gHYAUFVX3lxTE10aTJ1NEUzbGljS3ZJVEFfempzb2dhaGNSMzQyX2lBaFU5ci1xZE5mczBJSV82dUNETU0yYkgyczlMNUh1UUxkNS0tVnNza0hiNE5TQTVwYWdZcHY3QllGeXN1ZUdxQXdKVUVnTEFxcEV0aTQ5c2FmNU5Pd1hrLUdLU1d3bkNOazM4NFlWR25YcHQwMDN2TVcwRTBxTC1hNlV1SWdZWVNjQ0NDNURDSjQxU2tXR2w3UnZxRWpmSDVrOVJFck5Jc095dzVrcEJnWUx5cGdxSy1iSA?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-12T12:53:00Z",
-      "likes": 87
-    },
-    {
-      "id": "p_travel_news_733215921",
-      "title": "Лыткарино Московской области с начала года посетили более 88 тыс. туристов - Национальные проекты Р…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Национальные проекты России.",
-      "emoji": "✈️",
-      "sourceName": "Национальные проекты России",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcktrdVo2TEZlRUM0bnM5ODJVYWJBMDlsajhKXzUtVXNubDJtb1VCY21IYVZEQWMzNzNsTzVCQ3laZVlIeDdXMXZzcGRZWkJnTFU2OWFOd1NJRG5VYml4WlI5YzBXNUYtSE5heGNMeUlXSjREa18yVHpOUElBZG95MTd0azF2TnNQMEpEbTE3V0xqQnVxR1NrQm5XQWR1UVJZd2lGSjU1cGdlUUFCcmVFOFJEWkUwMFl4anE3TXBtVEZRVXJO?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-12T12:39:48Z",
-      "likes": 27
     }
   ]
 }

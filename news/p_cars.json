@@ -1,63 +1,63 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-12T14:45:40.539546Z",
+  "updatedAt": "2026-12-12T19:41:56.568749Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cars_news_3420557161",
+      "id": "p_cars_news_2027189244",
+      "title": "В России переписали цены на популярные кроссоверы Omoda. Сколько стоят Omoda C5 и C7 теперь - Автон…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
+      "emoji": "🚗",
+      "sourceName": "Автоновости дня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zLWp4UnhIS2xMazB3QzNBNG9PNWp4LThIcnBWMTh2NzZSMnNIdFNFNXNGNTg4Z0hNTTF2QktIQnF5RnQwOGVvV0kyTVpHR2JaRldtZDI3ejFxZUZWa1VR0gFkQVVfeXFMUFIzbGxZbUl1UXJWcE82VzUxM1VLWEpEeE1DdDFaUUd3Q1B3cnI1QU90b3RxTXB0Z0ZGRUpxbjdrYWI5TDBRSFZhSFNvVm03N0hHRjZsZkJTY1R2c09Cbl96LWUySA?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-12T17:42:47Z",
+      "likes": 57
+    },
+    {
+      "id": "p_cars_news_897696129",
+      "title": "Самый эмоциональный тест-драйв. Почему Li Auto L8 Livis довел до с... - Китайские автомобили",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Китайские автомобили.",
+      "emoji": "🚗",
+      "sourceName": "Китайские автомобили",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZ0RvV3dLTEhWT0czRG4zX2RiLW1BQ214NzhtcDkyMk9vNWZvYm9aamNwWmRnQUozcG1HVTRncnFoWEl1TzN1TEEtZFVGLXVNaDVGRUM5VHFaUlBPZjBOM3ZXVE94TEE2RXlVbVVDVUdQLVlFM19pXzdzUUhFMW9oRTJtcjLSAYQBQVVfeXFMT2dEb1d3S0xIVk9HM0RuM19kYi1tQUNteDc4bXA5MjJPbzVmb2JvWmpjcFpkZ0FKM3BtR1U0Z3JxaFhJdU8zdUxBLWRVRi11TWg1RkVDOVRxWlJQT2YwTjN2V1RPeExBNkV5VW1VQ1VHUC1ZRTNfaV83c1FIRTFvaEUybXIy?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-12T17:13:51Z",
+      "likes": 60
+    },
+    {
+      "id": "p_cars_news_2213034725",
+      "title": "Смотрите, какая машина: Ravon R2 2016-2020 2017 года за 619 000 рублей на Авто.ру! - Авто.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "emoji": "🚗",
+      "sourceName": "Авто.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fZ25yb181NzFkMVpvZm1oUjUtSkl3ZTlBelBBeElTMXBqMUJYd3JFY09uclJEcG5OU3pMVDcxYl92RHJ5WGFtVVFOQUpVNVNpV0xBRmtPNXRjanc4Z1d6UnRfekhyVi1yUm1RMg?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-12T17:10:26Z",
+      "likes": 40
+    },
+    {
+      "id": "p_cars_news_2266020213",
+      "title": "Смотрите, какая машина: Lada (ВАЗ) 2115 1997-2012 2007 года за 99 000 рублей на Авто.ру! - Авто.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "emoji": "🚗",
+      "sourceName": "Авто.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1c3lidVdxYmY4UVVaZ0ZTNDNHM1c4c2NjRnRyQmRFVWQtMFVMUlUwMEFqMVlCdm1YZ1V1cENsMEZwWmZJUUluUEkwUHh1d2hmN21FeXVrdGsyNnhjVENHYm5ZU1VFc1UyRXcxMw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-12T15:10:50Z",
+      "likes": 36
+    },
+    {
+      "id": "p_cars_news_3835270838",
       "title": "AUDI E7X: немецко-китайское детище появилось в московских автосалонах - iXBT.com",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: iXBT.com.",
       "emoji": "🚗",
       "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb3d4cW1xVm1LVHJuMXpIdllWQ0JkWndMLU5aOHVhZGRQLTQwSTNacUFUWW5UX3psQWRhNlVMWERsZVVPWlRGU2lueFNodEFWVGIwdVA1ejRnZF9xcGV2RTVGY1VyN29WOXpTelMzLUZSNWhaektpeHNHYUxCdW51YVdJZ09SQzJjSGdTRVlzVFNNcVMweGdGcnBoR1I0am5HNTRuV0R1QVXSAa4BQVVfeXFMT2lXOGVyVEwzLUtZSlZ2aVpNLU5oTzdYbUdfT3luakV4dmlkc2Q0VWc1RXlMZnVzQUh6R0VCNDAyQnhSNkFGUkdGdGxyc1MwT0ViVklOcFhYcmdGSE5VdEtNM1EzQVlGWkhyNk40T3JZakxOc2YtaFpaU3VjcUZhaWtrRXhvQUlGRGQ4cVAwWFNhMzBRYU8wdnp2ekl3TmRad0ZGUS1HUzlfM1QyWE1B?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaVc4ZXJUTDMtS1lKVnZpWk0tTmhPN1htR19PeW5qRXh2aWRzZDRVZzVFeUxmdXNBSHpHRUI0MDJCeFI2QUZSR0Z0bHJzUzBPRWJWSU5wWFhyZ0ZITlV0S00zUTNBWUZaSHI2TjRPcllqTE5zZi1oWlpTdWNxRmFpa2tFeG9BSUZEZDhxUDBYU2EzMFFhTzB2enZ6SXdOZFp3RkZRLUdTOV8zVDJYTUHSAa4BQVVfeXFMT2lXOGVyVEwzLUtZSlZ2aVpNLU5oTzdYbUdfT3luakV4dmlkc2Q0VWc1RXlMZnVzQUh6R0VCNDAyQnhSNkFGUkdGdGxyc1MwT0ViVklOcFhYcmdGSE5VdEtNM1EzQVlGWkhyNk40T3JZakxOc2YtaFpaU3VjcUZhaWtrRXhvQUlGRGQ4cVAwWFNhMzBRYU8wdnp2ekl3TmRad0ZGUS1HUzlfM1QyWE1B?oc=5",
       "tag": "Технологии",
       "publishedAt": "2026-12-12T14:05:45Z",
-      "likes": 61
-    },
-    {
-      "id": "p_cars_news_1121159640",
-      "title": "В Россию хлынули сотни новых корейских кроссоверов. Сколько стоит легендарный «Спортейдж» теперь -…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
-      "emoji": "🚗",
-      "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IU0tPTmozTkxDYkR5M0NFZUpETWY0UkZ4ejhKMy1kRGtod3EwaTg3OEd5cFE4a0FadmFMcm8wcnoyTkhQeU1zWlQyZzlaNFhTSWJjckp5OUdmUXNEVlE3TdIBZkFVX3lxTE5XYmtSbGExc2gxOW1PUEdnSVVERURBMXhKb1NncnE4SS1xZjh2R0VmdGtfMDg0dC1XNHM0NE9TRXFMaFVnSGtwWGpjd3B0ejlmcjBiQlhmclNyVDFBLUJkVDFMVEJfUQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T13:44:39Z",
       "likes": 35
-    },
-    {
-      "id": "p_cars_news_4142451824",
-      "title": "Названы самые доступные автомобили с «автоматом» в 2026 году - Авто Mail",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто Mail.",
-      "emoji": "🚗",
-      "sourceName": "Авто Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUUQzRWJnMVZodDVvSkd4bFZpRWxhY0d5VmVQRTNlOWxCUHdqRHdlS25NRGNYT01yeWxESzNCUGs1bzlvejdaMF9HVlJITHNaNTNaM2ZTWlBJUHRRcUR4dkFLTmZweHl1SVJVdDZXVndiRk9fN3pHZVBSWDl3UXZlSjlsdk9NMnlPWTRwQ3BMaTZieXBTMWt0S3pqNFZORFE?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T13:30:04Z",
-      "likes": 85
-    },
-    {
-      "id": "p_cars_news_1724073370",
-      "title": "В России появилась копия Toyota HiAce от завода «Автотор». Что з?... - Китайские автомобили",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Китайские автомобили.",
-      "emoji": "🚗",
-      "sourceName": "Китайские автомобили",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTmd5Rm1Qb3hySzJmUTF6X2VlaF90bDV2STYxYU53cGFMRFREMW82QkN3dnhfV0xTamxRT2dzdXAwd05VVkR2ck93X2wzRDZEbzBVY0hLX1FsaHExQkFjcE82d2oyUVdNQ3hJUndPNFJRTXNqNlFkLXZpVzBNNVJPcTk3UdIBgwFBVV95cUxPTmd5Rm1Qb3hySzJmUTF6X2VlaF90bDV2STYxYU53cGFMRFREMW82QkN3dnhfV0xTamxRT2dzdXAwd05VVkR2ck93X2wzRDZEbzBVY0hLX1FsaHExQkFjcE82d2oyUVdNQ3hJUndPNFJRTXNqNlFkLXZpVzBNNVJPcTk3UQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T13:26:24Z",
-      "likes": 58
-    },
-    {
-      "id": "p_cars_news_527851967",
-      "title": "Volkswagen Tiguan I Рестайлинг, 2014 - Авто.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
-      "emoji": "🚗",
-      "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3elMybXUxalVqNlpERW9CZThrQ3pxOGdSU1AxZW1meGhuYlhHck94Ul9sTE1zM3pwSUtGTkhuVHl1amZ3ZFpjU0JVVHhhRW5fdk5DaEdWOS1zNUNZTkdJN3BiSG1Vb1pDM2M1M3lJVHZFYVRHMHhrZg?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T12:53:21Z",
-      "likes": 30
     }
   ]
 }

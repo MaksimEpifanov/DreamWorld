@@ -1,6 +1,6 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-12T14:45:40.539546Z",
+  "updatedAt": "2026-12-12T19:41:56.568749Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -49,15 +49,15 @@
       "likes": 65
     },
     {
-      "id": "p_reading_news_3305503965",
-      "title": "Состоялось вручение премии «Читатель года-2026» - Новый Качканар",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Новый Качканар.",
+      "id": "p_reading_news_2854049078",
+      "title": "Салим Бабуллаоглу: Превращение литературы в товар подавляет художественный вкус - crossmedia.az",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: crossmedia.az.",
       "emoji": "📖",
-      "sourceName": "Новый Качканар",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOdUdsUkNIaXJCeXB2bGU1TDMzUWZ0WTIyZUZGYmljR2hDWEVYcEZJYnpBVm5LSHkzT0RZbUF4VHM4cEp0ZWoxV3lDYzR4MkNrbW1xbE04NmpQNDNxYmFNT2R3aTVJLWN6M3FKX19XMFZEMGlSZUZqX3VuaW42UHVUWWs5QnNIYVhTTjdmb3o1TDR2TTZ2RUFpejVNVmpUdGw3S3ZjejZwZU1ydk5SQWFZenNDRnFSQkV5YXJTZHJIZ0VUaFViNG9wRkduUlNVeF9lclZ4NGRfYU1YNFBfV29NRXNFR1UtSU8wcUxNdnBiMGdOMDRjNVozQTNOdWlnZnhCbU9PU0Nzcm8zR3pzTGItcmozdXBGTUsyN2xKNXFraTBPUWZpOXFOZm4xNS1XeDF1LUdwN3l5SXpwY3hpbEh2N0E2dGRhMmhKZk41TTU1b0U?oc=5",
+      "sourceName": "crossmedia.az",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2eC1fY1Z4S19PUWtWWEE2em5ZbzFhVWlHdDQ3MERnOE43U1R5RHhwaUlhZUwxZldRWEZsOGJQYk4xTmJaYmVKazBZNldKd3lk?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-12T06:54:12Z",
-      "likes": 53
+      "publishedAt": "2026-12-12T08:10:00Z",
+      "likes": 44
     }
   ]
 }
