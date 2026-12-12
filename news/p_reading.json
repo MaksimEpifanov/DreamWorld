@@ -1,9 +1,20 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-12T08:15:45.725405Z",
+  "updatedAt": "2026-12-12T10:30:52.231884Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_reading_news_3453004153",
+      "title": "В Бурятии состоялся конкурс профмастерства среди библиотекарей - Национальные проекты России",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Национальные проекты России.",
+      "emoji": "📖",
+      "sourceName": "Национальные проекты России",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNamxQWG10clhiaG9aV0F5X1dsdlJsODRBRnYtanFuXzBaRlhNRXpfcnV4V1R2SzViNXFjMDh6YVVGWmg3WEFSekZubU54MmlSVXZaVmpfSzJNOHRwZlBRSG1KX2VqSm9EaGUwMVNSRnVCU2M3T1o1Rk16WmV2OWF4UXJGaHNJSWF4RlZHZl9LOUNHNFp3d3BYZmh1T0xOT295YWJlUk1wMWQ2R091RWFidUJWa3czYnEx?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-12T08:54:43Z",
+      "likes": 65
+    },
     {
       "id": "p_reading_news_4136052777",
       "title": "Конкур – парный спорт - Литературная газета",
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-11T16:25:02Z",
       "likes": 42
-    },
-    {
-      "id": "p_reading_news_3260107790",
-      "title": "В Издательском Совете прошел круглый стол «Литературные журналы в наши дни» - Официальный портал Мо…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Официальный портал Московской Патриархии.",
-      "emoji": "📖",
-      "sourceName": "Официальный портал Московской Патриархии",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NOWY3c25fMEdZU2V6WjNPdUNudGhaTVdkU3hDZkxXQm5wb3M1ZkNXaXBqX3o4UEJTUmJRM1E3dWdhWWNReTRsNHgxM2k2Zw?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-11T15:54:03Z",
-      "likes": 46
     }
   ]
 }

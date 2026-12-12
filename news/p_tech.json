@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-12T08:15:45.725405Z",
+  "updatedAt": "2026-12-12T10:30:52.231884Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_163250823",
-      "title": "Сразу 5 новых функций для смартфонов Galaxy: Samsung готовит масштабное обновление приложения «Теле…",
+      "id": "p_tech_news_1578548395",
+      "title": "Samsung запатентовала гибридную рамку из титана и алюминия для смартфонов - prospect.com.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "emoji": "💻",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNjRkS2s0bWFnd1VrYi1ZYzRmWEdGMmJGT0tfQ1E3X2k2a0RGdDBONmFpM25fTlRIU0FTYWo3SzBrVGxNWUNNR21OM09VaVJ6UU90WjdvMUd1bWp4VU1ZZDVkcF9SYWhCR2pYR1p6RUNCcEplcE9kV3ByWmZCTmNMMHFLT2FvMjZncXBZUTh1Q1YycXZNbmNLUnVLNFFhakFTUHNFQ3RidTg2VVdGZXhYVFBBeWN6aWtWckI0?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-12T09:14:03Z",
+      "likes": 49
+    },
+    {
+      "id": "p_tech_news_2645937324",
+      "title": "Motorola готовит наушники с камерами для работы с искусственным интеллектом - prospect.com.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "emoji": "💻",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ2R3WC03NXdiLWxzb2FQUFZ2RTlTaGJudVVBd192ajlEc09CYnkyVENpaWQzaFZPbmhOYVRQVmNUaHowRWJUTkh2TnByRWtaWExUOW05QmN3dFB4TkctZkR3eHhDT3pnaGN6MHRrLWIxRmlvdmZKZWxCei10bGlaZXRTZE5FVGthNzh4ZHpROThFaktvYWpuUUNYYktlX3RPTkpQak5OZUdtbk5uVXItZHo5bHBROTZSYVA4?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-12T09:13:57Z",
+      "likes": 56
+    },
+    {
+      "id": "p_tech_news_407219843",
+      "title": "ИИ ускорил разработку Российской орбитальной станции - prospect.com.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "emoji": "💻",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSjVvOFVnZmdSVng5dk1TRjc1UU1YV21vTFBGWE9QT1JkdGp4RTFQWXZkVlRMSS0waFIxVUR1NEx1bUV2RHlMY0tGcHNhNkVseDBvbUpMNS1DRk1RMDdNZjJxUThSMTk0aDZXZndURmc2eFlnSXdJbjdIeHllbVEwQkdjUTNvNEs5RFVDbmt0NEVTWEJYdUFsM2Nn?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-12T08:53:37Z",
+      "likes": 39
+    },
+    {
+      "id": "p_tech_news_3715304190",
+      "title": "ИИ рассказал Би-би-си, как сделать и взорвать бомбу. Что показала проверка его инструкций? - BBC",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: BBC.",
+      "emoji": "💻",
+      "sourceName": "BBC",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94ZWxQVnd2NVdMS0p2QXVINllYUEZKeVpXNDNPOFQ3bFlJZk9GTV9KbVJkVVhDMG5qSkJ5ZzljUGpuY2gtTktPRExscENpQ1ROaWFNcDdjY3BReU9LbnU00gFkQVVfeXFMT1N6VnBweXoxQkRUbG5OZEJZNzk3WG9QTVVteVBXMVgxWTBKejFzX0VfRlBaazRVV3Mzdzk3QUtiUURRbjM5ZDlnMzVmWGtsWVloemRuTjBjMVROd3Y3MXBxSzhZSw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-12T08:41:07Z",
+      "likes": 69
+    },
+    {
+      "id": "p_tech_news_3043670964",
+      "title": "Зарядка, которая ремонтирует батарею. Новая технология вдвое увеличила срок службы литий-металличес…",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
       "emoji": "💻",
       "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOUxsMjRYQVgxdzVOVFJBQ3FQbUJUcU80VjVsVDJMaWZJdFA4eGEzYVZfTjVrN0RVVlJsYTZMeEg5OThUejBpSXo0eVVkaWI2QWRiVnlha2hBbF9DOVVRLVFkZERfMXBoMGpMTXZYMEYteHVOZmNFVE5pTUJBcXhNZE8zVlQzZFNJU0tYRFdhVEFmWEZfd0pWMGRkRTVBZTN0MkpFdm9malVHUkFUemxLVE5YN2NIOWMtT3FfczF4U05OLW9EOWxxTnZTMHMzYXR6cWRRbGpFLVY0WlVMWk9hU3ItQXZMQ01FUEFrTGFub9IB7wFBVV95cUxQOUxsMjRYQVgxdzVOVFJBQ3FQbUJUcU80VjVsVDJMaWZJdFA4eGEzYVZfTjVrN0RVVlJsYTZMeEg5OThUejBpSXo0eVVkaWI2QWRiVnlha2hBbF9DOVVRLVFkZERfMXBoMGpMTXZYMEYteHVOZmNFVE5pTUJBcXhNZE8zVlQzZFNJU0tYRFdhVEFmWEZfd0pWMGRkRTVBZTN0MkpFdm9malVHUkFUemxLVE5YN2NIOWMtT3FfczF4U05OLW9EOWxxTnZTMHMzYXR6cWRRbGpFLVY0WlVMWk9hU3ItQXZMQ01FUEFrTGFubw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNLUxKbEE5OUpNaHp6UVFscHBGZFFTSDVyWGdxWUJUdktfM0piRGdoZGhUdkNETEZrZVcybFF5MnRnSnFsOVI3dnZKU0UwRHVZLVRqOGpRa3FjRGFUdU1SN2FoS3BTbFcxMDdTcXY1d05QcWVuT2tDQlJ5Wl9DaVYyMF94OW45cTJseVVLT0tzNG9ubmpfLXNldU5rRWJQWFQ1VlZFSGlyWkxlckpmRnI4OTZBRFRrY00xNHFvSy0ta1VFTnhpNGlKMUt1eUd0R1J4ZGRBSWR3a0VyUGRpRG9jQWFIcXRoUTlmaUR4SUZycURrQWN6R2tLdDN30gH6AUFVX3lxTE0tTEpsQTk5Sk1oenpRUWxwcEZkUVNINXJYZ3FZQlR2S18zSmJEZ2hkaFR2Q0RMRmtlVzJsUXkydGdKcWw5Ujd2dkpTRTBEdVktVGo4alFrcWNEYVR1TVI3YWhLcFNsVzEwN1NxdjV3TlBxZW5Pa0NCUnlaX0NpVjIwX3g5bjlxMmx5VUtPS3M0b25ual8tc2V1TmtFYlBYVDVWVkVIaXJaTGVySmZGcjg5NkFEVGtjTTE0cW9LLS1rVUVOeGk0aUoxS3V5R3RHUnhkZEFJZHdrRXJQZGlEb2NBYUhxdGhROWZpRHhJRnJxRGtBY3pHa0t0M3c?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-12T07:29:10Z",
-      "likes": 78
-    },
-    {
-      "id": "p_tech_news_794682574",
-      "title": "Роботы играют в шахматы с людьми на пешеходной улице вокруг озера Хоан Кием. - Vietnam.vn",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
-      "emoji": "💻",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeENoWjBwOTdud3BUcmdKZ3M4Rlo1ZXNzYUlJVHlySy1weHpZMjVWWHhWYTlFbW8yYWl1Q1Z1WjdmZ0ZSa016S1JUTnJXWXhIaHlUMDJVYTRrUzgtT21ZU29XR3l5SXlJNzFGMWZjQ3ItTmtST3RSbjF2R1pqcE1VUExBNnp4OEk?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T07:08:10Z",
-      "likes": 66
-    },
-    {
-      "id": "p_tech_news_1129422192",
-      "title": "В САФУ разработали квантовый магнитометр для геологоразведки - prospect.com.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
-      "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUm1qQmJJeXF3SVdzT2ZYNEhJd21tb0EyYTJ4NTdXWjROWTJmbFpGV1kwQU1ld1lDTDBEcDlXQ0ZQOXJvWmRJLXBQYXc2ZmJnMmc5YVJ5dkhpd284Y1JqS2FzRDBXTzJJZTgzem9XaEdRZ0FWQ1ktOW9SOS1zU0hYa1h0Y2F5V25JVmE0V0VMei1vVFNhREZpT3hDaGE3am92eGotcEpB?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T06:13:31Z",
-      "likes": 78
-    },
-    {
-      "id": "p_tech_news_3934328842",
-      "title": "В МАИ создадут цифровое управление питанием серверов с ИИ - prospect.com.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
-      "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZTV5ajVERUd2ekJTSVZWeFBQbmpMbkRnd2pycUVneGUwUS1NQ3Z6TXJQZzFDbGZfMVZCdXV0Z0JYSkJzNzJPaXI2X2dyZC0xcVFEYlZuWlBlelh4UlNkVmtkZjNMTDJHbWc5S09RbG9QeXRaWXNwT2QtTktDWXZra3ItX01WTHdfZ2ItOXdhb0l0SHdNcHdLSEl6aHZyXzM1V0E?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T06:13:02Z",
-      "likes": 47
-    },
-    {
-      "id": "p_tech_news_1482896571",
-      "title": "В православной гимназии обсудили вызовы искусственного интеллекта - REGIONS.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: REGIONS.ru.",
-      "emoji": "💻",
-      "sourceName": "REGIONS.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb0JoZ0xVMktLbG1YVmpTZzVpbEk5R053X002a0RybGh3Z2lCMnYwQ0QtZWNpUWVIU3NTemFaZzRRUnBLeGNIMHB3dkJNcXprdFo4OVJTdzEwQVVaWVNucy04UTZLU2NhVEJndnNsRzhOQzBNMjhwMGExa2lJaXFNUk93NGEzekhReURmcVgyVjVieW4zNWhHTjc1R3hpb19tXzktdm12aEpSbzJK?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T06:00:00Z",
-      "likes": 16
+      "publishedAt": "2026-12-12T08:12:00Z",
+      "likes": 38
     }
   ]
 }

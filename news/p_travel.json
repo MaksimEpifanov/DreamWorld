@@ -1,63 +1,63 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-12T08:15:45.725405Z",
+  "updatedAt": "2026-12-12T10:30:52.231884Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_travel_news_3804764396",
-      "title": "Сервис Ask Maps в Google Maps создает многодневные автомобильные маршруты с использованием искусств…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
+      "id": "p_travel_news_1481159932",
+      "title": "В Алматы прибыл первый зимний туристический поезд из Китая - Tizgin kz",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Tizgin kz.",
       "emoji": "✈️",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ20ycjVwZE1jWHdIbGM5dG5hSjZkTFo3WkFzU29sVlVVdWM3N3NjVk5vRnpIbTZwZ2pSZ2p4c2dIRkRxWWk5dVJrblJ6NU5LU2d5ZDNtY0o3dnUzanN1blZJWEIyUlJoLXFYSHNzeV80WDZSWXZqUHpiVXdhZTJzcFBBcjQ5R3lZMWJ1SExzNVE4VzJNSjZnX3NsNlg3RXBQUUtJYktGdERHQU91RWYxNWYwM20wdkVCVmY2Zlpn?oc=5",
+      "sourceName": "Tizgin kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeXVYbTkzSG40VE51dlNEUUMxTUlGZFNqdXBlT3FVdDNoRWQzdXZBMWpZWVNmLUFyRHA5QTRiLXFFdVBwYTY0T01qekhUTU5OTWZBa0JrTDRhY3dBbDFGckxjYk9TZjhvTFY3OFRaUUQtcTdvcXR2Q09UMVdLTno3VGRMZE4zUQ?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-12T05:32:24Z",
+      "publishedAt": "2026-12-12T10:22:29Z",
+      "likes": 89
+    },
+    {
+      "id": "p_travel_news_1193293051",
+      "title": "Кисловодские музеи вошли в автомобильный туристический маршрут «Нити традиций» - Победа 26",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Победа 26.",
+      "emoji": "✈️",
+      "sourceName": "Победа 26",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORW52QnBFUzJLcHlPekEzQTRTZjBMNnQ5UDVXWEpmU0RSVnMwMV9rY291RXFSSU9ZWk4tMl9tX3dXSktvT2lQcG9oQ0RoblhPT2ExRVpvWGNMblRJTjVBTk53QXUxRG9pelo0bGZKYnVIZTczd0hTT2F1NXNRa0JwTW5fTkN5SE1YeUhIV3ZiQ2JrYWNjRGxFLVF6NzBrT2ViR1RJT01lQ3VVVlJXTDhPV05xeEJqS3RGZFh4c3lFdkE1aHY2dWxINA?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-12T09:05:37Z",
       "likes": 40
     },
     {
-      "id": "p_travel_news_809320621",
-      "title": "Авиакомпания Vietjet запускает прямой рейс между Нячангом и Сингапуром, соединяя два популярных туристических направлен…",
+      "id": "p_travel_news_4256726635",
+      "title": "По мнению пользователей: Russpass назвал три самых популярных осенних маршрута - mos.ru",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: mos.ru.",
+      "emoji": "✈️",
+      "sourceName": "mos.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1PNDJLR2YzU1FLMWdvR1pIWWdJczQwYU9uQ19hSFU3T0JxbjJHWTd2SDlHbXRxWnJjcWVUb05ib2plR3NwSnZqS1hmaHlYS0JD?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-12T09:01:05Z",
+      "likes": 90
+    },
+    {
+      "id": "p_travel_news_231350738",
+      "title": "От Ханоя до Хошимина iCAUR продолжает свое путешествие, предлагая впечатления на маршрутах V23 и V2…",
       "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
       "emoji": "✈️",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZDkzYV9JdHprTzc3dnhFXzJlWVUzalhqVDNOZGRrNXVWM21fUUJjeTJrTENkc1MycTZ6MzJtNVNCc2gxT05RVUhUV21lUmxQemVIeC10ME9Gc2NwMW4wS1MtcVBFdzVoQ0VLbXBjVWI0ZXM5Z3QwY1FzbUVTdnBMc3FFVzRmZDBFRDl6dTlTX0lFUmhralBjQ0VBZjFJTUd5VDZOM05mUkUyTGR3RExFcGVn?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV1FwdHlQd2ZhVktOOWFab3FjWmFKQi01SG5yYmtvTnF1eUI2NTZ6V1FNeHREVWpSc2R3TjFRSkJrZTV3NFZhbElxMGszQ0tQZnpKckpKS0I5eERVVWVacGRLUGZQQ05XeXVDRmRCeTBSeS16UXpPcGxPaDRpdy10TG96cHdScTVUbEFVVE9hNlBJNHR5Qi02WVZyRQ?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-12T04:59:04Z",
-      "likes": 39
+      "publishedAt": "2026-12-12T08:00:00Z",
+      "likes": 78
     },
     {
-      "id": "p_travel_news_2839117420",
-      "title": "Лида официально объявлена туристической столицей СНГ на 2027 год - Tuda-Suda",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Tuda-Suda.",
+      "id": "p_travel_news_3303846979",
+      "title": "Автомобильный туристический маршрут по городам КМВ разработали на Ставрополье - Своё ТВ",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Своё ТВ.",
       "emoji": "✈️",
-      "sourceName": "Tuda-Suda",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbG1aNG1KTGhpalBaZDNjU3AweUowTHdmSUM1YndVQ0h4Z3BGejZyS3dnanpCQ1pZSTZvNElCaXFxUU90SDJ5RUJKRU10eXppem54bzdzUGkydjVETWwzUDNzRkRHZEFoZ29JS1lfcGo0N2MtaXdYWFdyZ2tQYlp0WHUyVWxUb2ctb190dVhBRDBwUTZVcWFDWkxBOVVNVkdyNU5JQU5wNlVkdXNFYXo3LS1R?oc=5",
+      "sourceName": "Своё ТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdno1Skg3cHpEaElKMG4wTjZvMEpaVWE2NnpUOGJwSlJEQ3gtOElJMl82UW96VE5RNWFodkdMR3hLdEwtaklBZXJRb1FheElLXzByS2J0Wksta3dvUkhBekdaNHNhdi1DSDNLUGdzRk4wNTBDdmJ1WVY4TTVtdVNVMlpUeWFueS1ITmphUVFZMlZXUGkxOV9leGFsZ3o5TnNoVDZtX0tR?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-12T04:31:54Z",
-      "likes": 24
-    },
-    {
-      "id": "p_travel_news_980396080",
-      "title": "Новый авиамаршрут в Дананг: сладкие плоды многолетней рекламной кампании. - Vietnam.vn",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
-      "emoji": "✈️",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEJXa0RMMWRiS0JsanhCTDNMdnhkTzJOd1hWcGd2akRYenh1dUVfaVlZLVJUQWE3eXdkcEtPZGE1ODVsWkZxdUxJcFRZNkhnbkMxUHY3MG5xMmJDZHVZTjFjOVc2UlZSb3NrRlJjalN3TDBCdktRMTZYUmxUSnE0REFIb3hpWTVROS1qUENvYXlWUFhBdDZ4bw?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-12T04:06:00Z",
-      "likes": 53
-    },
-    {
-      "id": "p_travel_news_2503406636",
-      "title": "Новый автобусный маршрут свяжет станцию метро «ВДНХ» и Мытищи с 19 декабря - prospect.com.ru",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: prospect.com.ru.",
-      "emoji": "✈️",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVUdXNmtWb0hZWmlIdkFzaTNHblcycl9hbEVZOWFOdlV1b2lJVnNBaFliU0VNMVFtajRFT0taYzRQaWVIYWNQamdwdFR4MlR6WHlFM3B1S05ubS1zbmxTa3Q1eFBSWkk5SDhqYVpqWDJCTTNLMWNqSEt4cXRzNFJ4OHJxVFVTYlhFaTBDV3VJdE5hQ1MwLTZqWDdCTVVKc2t0YlFodE5hY01OWjVyNWVFSmxPRmRYZEFhNmZhSHpn?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-12T03:42:38Z",
-      "likes": 28
+      "publishedAt": "2026-12-12T06:56:20Z",
+      "likes": 62
     }
   ]
 }

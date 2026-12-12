@@ -1,9 +1,31 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-12T08:15:45.725405Z",
+  "updatedAt": "2026-12-12T10:30:52.231884Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_nature_news_2962829215",
+      "title": "Усилия по защите дикой природы - Vietnam.vn",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Vietnam.vn.",
+      "emoji": "🌲",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yakZqRElITmY1RUhEV0Q0YTYzeGJSYm85c1lzU2hDSmdaZ294Yy0ydmprU0NoUGUxLVF6M2RWY2RjMGFSVXFkNXFXS0pwdk40R2lfTW13eUFONDJ5M0R1eEprVXNMbC1J?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T07:25:44Z",
+      "likes": 84
+    },
+    {
+      "id": "p_nature_news_293594075",
+      "title": "Фотоловушки показали скрытую жизнь диких животных в Рязанской области - Про Город Рязань",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Про Город Рязань.",
+      "emoji": "🌲",
+      "sourceName": "Про Город Рязань",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBfTnF3bjhuOG1xXzk4bWZHRXZXdXM0UWF6eDNkcVJCTHlGVUJ4LUttbmgyU0t3SjB3YjlOYXE3ZVB1R1VLTFpUNTMyWS0?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T06:09:00Z",
+      "likes": 6
+    },
     {
       "id": "p_nature_news_2110384590",
       "title": "Редкий случай: у слонихи в индийском заповеднике родились близнецы - Моя Планета",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-11T11:26:59Z",
       "likes": 66
-    },
-    {
-      "id": "p_nature_news_3537829900",
-      "title": "В Хюэ с помощью фотоловушек было обнаружено множество редких видов животных. - Vietnam.vn",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Vietnam.vn.",
-      "emoji": "🌲",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOazltaG9uNnNDUE1SenF0WU1ZR1JhRE54a0lUcHR5TkdMeHpWNFVDZUhsUHdxdnhaRG1YTVZZNk9uUWxJNlhCbkNUN2ttczlXbHVnX3dENFlSd2hvQ1R3YVR3bTdLTmlJbnRBQ2NaZ0E1MGR4OFB4eUtiR2FEeXROZmFDeWJGQWRZU2c?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T10:54:58Z",
-      "likes": 85
-    },
-    {
-      "id": "p_nature_news_3637918050",
-      "title": "Горы Казахстана – не просто высота, а целый мир живой природы - GOV.KZ",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: GOV.KZ.",
-      "emoji": "🌲",
-      "sourceName": "GOV.KZ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LUEM1SXY2YTB2a2JqSjFHdldHTmduQThkcjNnYkdyX3d6OThlMEp5ZWVGYU5RaEdJMF9ETGF4WFJzeUpSbkZ2R2JTeXdPNVV2YnBXWWh5RmRESmh6N1pQZzl0WUJ3VUg0WHVScjIwek92QQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T09:51:13Z",
-      "likes": 70
     }
   ]
 }

@@ -1,19 +1,52 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-12-12T08:15:45.725405Z",
+  "updatedAt": "2026-12-12T10:30:52.231884Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gaming_news_2130465337",
-      "title": "Nafany: «Karrigan способен играть на уровне apEX — ему просто нужна хорошая команда» - Esports.ru",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Esports.ru.",
+      "id": "p_gaming_news_975068369",
+      "title": "Judas Кена Левина: дата выхода 2027 и всё об игре I Deadbrush - Dead Brush",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Dead Brush.",
       "emoji": "🎮",
-      "sourceName": "Esports.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQWt0WnpKSHEtQ1NYa2RkSEw1cFpXRHFOUmJpeGJ6Q1JWazlIRzhTSnk0NEJDOWg4MXFfdDk2YkRNQzBVR2g2TVRoWml5YTl4QVo2bDI0eV9aWlNEa2E0VDdnYUdUdERRN1J4UGYwSEdfb2VrNURXSm9NV2M0R3VkazhHY1JtM0JvRlRzYVYtQ1ZrdEJNUXc?oc=5",
+      "sourceName": "Dead Brush",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBieENNTW5rdlV4S2V6OV9pdjFLT2tvSl9sOV82SUNCaGtSZldGUkFFVWxsWFRvSWhZSDdZbUNSTjl2OFFJVWdiTGQ4OFBXTkpuQi05TldGak5DWGRfcTRkSw?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-12T07:57:21Z",
-      "likes": 7
+      "publishedAt": "2026-12-12T10:02:48Z",
+      "likes": 87
+    },
+    {
+      "id": "p_gaming_news_2350802009",
+      "title": "Samsung пожертвовала S Pen ради тонких смартфонов, а Apple вернула стилус в игру - iXBT.com",
+      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.com.",
+      "emoji": "🎮",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWjFDTVBxUDdDVmZ4LWRuNWtQMVhRSVZXeEJKV3IxRFVxTmpSVVh3RDA0RjVCaldfQXQ2M2tVbDdaR3VZa19HeUNNdFJYVlZLZkNrMWx4eGowMHFsUnhtQVdwcGttbXJ1Wkp1ak5uUlJoeVp1bW94QU9OV3hqb1lkUTRNODlYSlpiRkNrcjgzMGpzNHRWVlBSTUtiMUhrbXM3VjNzeUxqajRBZnNLOXJtX3g4QmNiTFVKd3fSAb8BQVVfeXFMTVo5Q2lrclIyTXh0N20xaldzUVJxRmZNbmcyM3ZpQVBtNktfUFlpYTlOR0lzLU1LOENRekxhbFV2eWJtYUw2Y2JfRHFQN2x1RzVkQnM2TUk2MlJMZjEzbENDek1qcElLUzNJaXYxUGREdWpNSFVDYVBWRDRLVkF4c2RCQXhLSjBzbzNwaXB1NnJvYS03WnNoYVZwRWFiOFZrd2V1SGthc1RpVE5SWkJCa3lBRlREbXVTcVdHQnZ1MFE?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-12T09:23:12Z",
+      "likes": 27
+    },
+    {
+      "id": "p_gaming_news_3431201045",
+      "title": "Игра «Lords of the Fallen II» будет стоить 59,99 долларов; на момент выпуска коллекционного издания…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: EGW.News.",
+      "emoji": "🎮",
+      "sourceName": "EGW.News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbExlWFBHQU1DcVJ0QnNMQXdIV3lyeU8xMGY5TUJKVXRGX2hud25LY2NtcFhKaUVlM0t6bi1MQ19FZWNkc3A5VXVRenBsYUhWeEloWXVBUjhtYjI5eERiV3U1ZEpCaEhneFF3VFdKYjBvOWt4ZUNrZ3ZaWUJzeDYtY2pDMFY5bkxJNkowMDREM3FIQlRLU1J6MGpDdDZTWDZu?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-12T09:18:46Z",
+      "likes": 35
+    },
+    {
+      "id": "p_gaming_news_413067787",
+      "title": "В России открылся предзаказ на настольные игры «Калипсо», «Лёд и идолы» и «Возьми и запиши музыку»…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
+      "emoji": "🎮",
+      "sourceName": "iXBT.games",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ2hJMURsM1lxWmJhSnFpN2laYTc4YW02UERLdC1GdXlUZER1UTEwRlhLbWg4X1ZuZVg2T0FLWHFFYXZLWjdhMlEtMjlzU3dpWXFPN056Rlk4cGRUS0dTWkdGenNZbVBqb0Q4YTRFMVREQ2RxSmE5UU1fNmVqQnA2eEFDaDg1elBGQVc0ank3ZFpWNXFZb01CY1M0V1NNWnNNZ3BhWEUzRHhMMWhZZVU1ZkZBczBqSHU0NTg2YW9BSXhSYUlrb0QzSG1n0gHPAUFVX3lxTE9nUUlGU0xiZzZsQUJXRzNPYWtoT2RTVmhta1pfN3ExWVpuT0tkbDRieWhFakV2amZ4a0hJZVhaYnozbDJsR1FyQkJsQ0xiZEplbjZDam8zYTF5MDU4YWp5dGlPM1NXRlBIclRZbWI5UlBfSl9tUDNEbkpnVzdnYXBHZTdaZF9OYVNrZ3hQZkZVX3NwcmpydThVX1p2ZC1jb3Y1cXU5bzhLU2lDajgyZzJtQlZGQ0l4VktGZ2t5WGdoX2lkZE1USlprTlpjYzJmUQ?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-12T08:33:00Z",
+      "likes": 44
     },
     {
       "id": "p_gaming_news_3889970570",
@@ -25,39 +58,6 @@
       "tag": "Игры",
       "publishedAt": "2026-12-12T07:57:00Z",
       "likes": 39
-    },
-    {
-      "id": "p_gaming_news_2854286039",
-      "title": "Epic Games выпустила Unreal Engine 5.9. Что изменилось в игровом движке - iXBT.games",
-      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
-      "emoji": "🎮",
-      "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdlRhVzE2bVVIbDZDZmlWTkFuOHFNSUN0clhUNUpGUkFWcjN0QkpQRVFOQkMwbFJ5NHJvbkpaTkJZcDdXbUs3eDRLWVlFZkNVZEt4OFNfV3d5RXY0aWJKNmRVWjJETFJtOURadXVSR2FiVXRjWjdla3F2dlVZV1NQSDRBdm53VWdwTDFuSS1oRGJaN2FjVTdFak9MTUNGNmFLQWhpSkFNbm9GRU9K0gGyAUFVX3lxTFB0NkgzaGlzR2dTV2E1c1ZzeE00VkVvZ3lJMXBtX1EyZDV3RlFpUHN3TUVVRmw4bEdzVmt6aG1vemdmdk5BTXQxcDMtRFNxalNGTm5MYUM2MlpOdGxVYnhkNTc2WDBNc0VQN0pfSERjR2Y2ZGhPYXFxZXBjdnRiN0NUSThZa083cTVHaENXWEVsdl9CeGhWSTZRMWhFcWxFeHJnOXRUa2YyVkg2cUZXRVZaSGc?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-12T07:53:00Z",
-      "likes": 88
-    },
-    {
-      "id": "p_gaming_news_3327941061",
-      "title": "Warhammer 40,000: Dawn of War IV получила первый крупный патч. Разработчики исправили множество про…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
-      "emoji": "🎮",
-      "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQ3FuNy1vSWdQZUJlZmd6YUpRU0syaWpEVVE5ekEtOFItenQzNFFXcHZHZ1E3b3R0SG5VcnlQV1JKeVZQV3NhdjBmTjFNN2tRVFVWZ2FfVkRTLVFobzhQbDlsWlp1YXRtM1Z4RWs0ZGVMclVzYkRQSjFEM29jbEstUnRNTklXWmlvMlNyUFVCOEh2RE1iT29SRllMell4eWhad3dVWlVpRktpWWpBSzU2a09uakNKekJrcVhmaWU4NEpwMzQ2NE5YUklLVGtSQXFWZ0QwSU9qRdIB3AFBVV95cUxQNnA0VFlNckxqcjRZVjhMZzBjaDVhMTVIWWVPeEVDOGhlWnJ0d0diZnVfN0I3dnloOFp4MF9wckxOZk5XdG1mYnh1anl1LUJxUEU0VXEzdmFQM3dROXVXOGN1dWp6dkdiTUJFRHJ0N1haR1FkUzFWMXRmM2JrWjlOeGJVOWdWWGhXNHExREdHdTh6M0RiQ2duVEdxVkJELVZZTVI0Z004a1dfX2pkQUJfMjR3X0RTeDlHVHEwM0FoX0JkUnc5eGFoUmtCX0NkZlVOOGVObHpYdWdWZ0FP?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-12T07:27:00Z",
-      "likes": 39
-    },
-    {
-      "id": "p_gaming_news_297281982",
-      "title": "Всего пять минут вместо нескольких часов. GPT-6.3 очень быстро создала целую игру, в отличие от Fab…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.com.",
-      "emoji": "🎮",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZUdnSzRVbVpLaE5JdUppVE5hT282OW1uUW9oNVozMVZab2V3ZkliTzhHVmRsbUFhSlhpN2ZfTmNQdlJjTWVabTQ5Rnk2US1LVVVvLUJlWENFYXNkd2VyUXNXdVUtWnd6SlJ1UHpYLV83VzlTX3FYNUNTOXhwTjBFTFdDYUFCTEs2Z2x6bWRBSE1VTzVFUWp5YVZkMWlDOHV3dWdnZmxManlXb1ZYVU40R3FVNjdiV25pYUlRbHo3dlN5QUk5Nk9nSjZfYXhZTl9FYmhYX3o0dzE2Z9IB3wFBVV95cUxQYjQ0Z1B4TG9JV0tYbnNRY1RJbXo2aUg1ekZ0VFVJM25URDJxMWtUWlhyd1N5TUxXTzNJOUhhY3pZZm9pb2xYUkNJc1RueTBaZlZOblRWNE51VU53b2U4N3pNc3Nfb2hPSTI4YjVHeXFsVzJSQUFsRGVPZnpQMmxBbUdvMTFHVVhBbWlJRjRUUUQ3aU1Ody0xUFVmRkN3T0YzcG1URWpIaURkb19pRmpfZUpGenRwU2gzNEs1d1N3LUtKT2RsRDB1R3BIRnZTUDlCSGo0dlFwdE0wN0hXOFJZ?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-12T07:24:00Z",
-      "likes": 23
     }
   ]
 }

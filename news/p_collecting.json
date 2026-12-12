@@ -1,9 +1,20 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-12T08:15:45.725405Z",
+  "updatedAt": "2026-12-12T10:30:52.231884Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_collecting_news_1176079652",
+      "title": "Есть образцы конца XIX века. В Иркутске дорого продают коллекцию марок из разных стран мира - ircit…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: ircity.ru.",
+      "emoji": "🧩",
+      "sourceName": "ircity.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOdXQ5YzhlV3UxcU1yTzUtOEswVDdLdE1LWm9wSzVpVGg3LXNNU3g4VGo2S0R1aGx5WkpuZGdzeU1qTERNTm1vYl80eUl4bzNkZDhpYjVaV1lhcEZ5cENuMA?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-12T09:30:00Z",
+      "likes": 38
+    },
     {
       "id": "p_collecting_news_423018537",
       "title": "McLaren продала с аукциона машину Формулы-1 2027 года - Мир Формулы-1",
@@ -47,17 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-12T05:00:00Z",
       "likes": 84
-    },
-    {
-      "id": "p_collecting_news_71198574",
-      "title": "Самый дорогой в мире автомобильный номерной знак стоит почти 390 миллиардов донгов. - Vietnam.vn",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Vietnam.vn.",
-      "emoji": "🧩",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX2FCaElfVjhDdkRhQlptN1E2NDVRY2Q5enoxSzY1SEgteER5TWNXdGEtU2s1QTV1b3RqRXhRNy1IeGxfN0lFaXFRY2lQdm52TVJIZUZ5aDlocGRhbjY2dFFZQnlUUU1IOUkySVZYc2dmZGNQMUNxRW1hdDJ0OVM0U3JzMlo?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-12T01:27:25Z",
-      "likes": 82
     }
   ]
 }

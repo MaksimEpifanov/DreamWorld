@@ -1,9 +1,53 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-12T08:15:45.725405Z",
+  "updatedAt": "2026-12-12T10:30:52.231884Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_3719061776",
+      "title": "Больше, чем просто еда. Какой должна быть настоящая грузинская кухня — рассказывает шеф-повар - NV",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: NV.",
+      "emoji": "🍜",
+      "sourceName": "NV",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQWN0LVZPUGhhVWlwM2hfRlBnQi0wbmJGbFRaQVcxMnIwdkk1RThpbDhNRlBmT2o0U0lXRUZuZjFkNEI4aG16NU95S0h2T05PWnJyc1FoZzBOTnBqRFBOSHhZai1zVlRKWFczbnpDdDlhdVl4YWlyeHFFdU9MajhKTmVfQWQwdnNtX25LclVMenByT29QaWVyajhIMVRCWXM5RVdNSVQ1NTdjSDVUQURhOXFlT1RkbXfSAaYBQVVfeXFMTkp0bEMyaXpubjlBM2dMaG5xQjg4MkFMWTc4dWFGNUN1dXpYTFpCTFNnUzhubk9zb19JVUFBdHZ4b0xUclZfN1JwcGdhZkV6aUJCX2dvVjFNeVNxNHllRmp0aWVhX0J5RGx6VnAtbnBDZlQ1RGpKb3J2VHAzS3ZFX2xMODV4S1h2NHFCVVhtOHBJQS1QTFB2eGNQSGZnVDU2bGR0ZnRjdw?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-12T10:08:00Z",
+      "likes": 78
+    },
+    {
+      "id": "p_food_news_1686621850",
+      "title": "Любовь Успенская поделилась эксклюзивным рецептом оливье на Новый год - URA.RU",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: URA.RU.",
+      "emoji": "🍜",
+      "sourceName": "URA.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1EcTEzdEJ5SGxnVXBpNXI1SGlnOHdOTHFtemZnV2dFdTA5WHhCWjYzSS1sc0dsQjctenYxTUMtWWtnY0V5Qk1F?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-12T09:54:00Z",
+      "likes": 5
+    },
+    {
+      "id": "p_food_news_3669508502",
+      "title": "Россиянам рассказали, как приготовить полезный майонез к Новому году - Здоровье Mail",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Здоровье Mail.",
+      "emoji": "🍜",
+      "sourceName": "Здоровье Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY3BPaWRhVE9McHBleFpGaUM3SnFySW1QNUVpcW9VdGVaa3p3REpiYmxWbUx1Z012MDdmb0gyWXJ4c01xbHA0NTd6a0JSOFkzTW9ZY1B2MzUwdWRsOExYb0F2djExTVVHYXZQNDU2TFlUY2pZSnFoMkpNSkZBNlFPRTExSC1VSERyTENPWFZlNEY5aEx1SHpIaGdabE5DRzRsTVB3S0Y0RDU?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-12T09:27:04Z",
+      "likes": 45
+    },
+    {
+      "id": "p_food_news_2689424767",
+      "title": "В Мурманске готовили дагестанские чуду и хинкал на финале кулинарного проекта - Newsroom24",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Newsroom24.",
+      "emoji": "🍜",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSdnlOTERpNlluRTEyZ1hNZnVzU0FpYUNYd2JDY3hIU1NtYi1oNTdQaHJjejYzNDl6Rkc2RHhyOHA1UGppT3NfbmRvUVlGUDl1VVRuaHIwU2dBSk1VUVVSOElfT2hoQl94dnk0?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-12T04:42:57Z",
+      "likes": 65
+    },
     {
       "id": "p_food_news_3954931912",
       "title": "«Кулинарные приключения Донала в Азии» — расписание на ТВ Mail - ТВ Mail",
@@ -14,50 +58,6 @@
       "tag": "Кулинария",
       "publishedAt": "2026-12-12T02:12:36Z",
       "likes": 8
-    },
-    {
-      "id": "p_food_news_3010573523",
-      "title": "Хруст снаружи и бархат внутри: привезла новый рецепт картошки по-деревенски из Беларуси - PG21.RU",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: PG21.RU.",
-      "emoji": "🍜",
-      "sourceName": "PG21.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBCWWhmZGF6MFBXYmN1RklsLUdUNnpqcjJMRHl3cWluQlhfNkIzNmRJLWhkNE54SXBMS3htc3RiWW4?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-12T02:08:35Z",
-      "likes": 17
-    },
-    {
-      "id": "p_food_news_2605530920",
-      "title": "Готовые новогодние блюда из супермаркета: можно ли доверить праздничный стол ретейлерам - 78.ru",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: 78.ru.",
-      "emoji": "🍜",
-      "sourceName": "78.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPXzJnWWpETElPbDN6ZXB6WWJMbzV0MExkVUFhbmpRdzcteWQ2YWFDZERaanUyYzJjSjAxQWJUSkcxdDhOaUdLbnRrM0huWEcwNGlVM1lEUXZ3Yk51aURVYXJxdzc3Z2dYSXdqRVpKcXRuZ19fbUxhQ0xOeTk2LTBXb3k0bF9hN0I1M3hCTklYajY2SFVSQ1lmWWpITWZkTmlmVHJIdi00SUlVOVFQRGhVbU1hQ3VtWGhMOVY00gHAAUFVX3lxTE1BYlMxVEdtbU9fdTE4Unh6Tmxndy14RHJSNW8yYWVlRklTaGt4YlR6d1lmei1zQmlLRDN3QWNPTi1mLTJCV3VvVVdUMmRYQzRSWkt3dDVheFZvYzhuYnJGZnF0eUd4TUR2bXR1NUxreUZTd09yanpPZmRvZVpFeWwxVThVbnA2aGlIWlo0bWNBZUhvZWdwY0t1RHNhSER2Q1NkOHY4bVRhWGlTQlhBeEd1SWM0UlJTR0VKQ2RRcGZHZg?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-11T21:36:40Z",
-      "likes": 32
-    },
-    {
-      "id": "p_food_news_2484934332",
-      "title": "Год Огненной Козы-2027: салат с красной рыбой и гранатом, который, по поверьям, «притягивает» деньг…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Tourprom.",
-      "emoji": "🍜",
-      "sourceName": "Tourprom",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9RcHg5V3BGTVNfNVhGY1M1TkZVQjBxS3VvS0Z2ZmpZLWhyWTQwdDFoV1RsckdvMTV6TXpqQzlTczRMQW0yQmhiOGhlSQ?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-11T20:00:07Z",
-      "likes": 27
-    },
-    {
-      "id": "p_food_news_2136337280",
-      "title": "Что подать на праздничный стол, чтобы удивить гостей: 6 рецептов, ставшие фаворитами 2026 года - ТСН",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: ТСН.",
-      "emoji": "🍜",
-      "sourceName": "ТСН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVlpHV2k0ZG1sN3VXdENnOXpQMVVWanU5dTBieDBHdjlpOW1ZclE1aWlzcXV1dDZvT3lfWGV4OG1vZEI0Skg1U2J0RTYxVHBWVE1ILVBjVnBta2xMLXh2NUg5cU1ZMmpyN09vRFdjeWZqbDh0c25qVmtNUlQxdGpRTEQ2RU1sT2Z2Wm5QbGlyVl90NVNGcnFnX2ZYbHphdHJBRlJkX3JmTWktZWw1dk1HS0dkQ192c1cwWnU1NjlWREctZmhGeWlZU3N6RVpycGx1M3VqUE5GUTNTVGNVbDRn0gHkAUFVX3lxTFBEUnoxOENxMG0xaVBwWjNnYXc5SUdNLXpGQWtHbm5jRXZpempVVlg4SnJGN0R4U1VkeW1ZYkNFQjBUd2U2M29Xb1BrcWsyXzZEVVRNdVVrcTlwOFNmcGFBcEtTUHBjalZ6R0QxazVtSDA2WHctWGNnczN2RThOaUdYajU2MHR6VTNPUnA2dFREU3FIRDhDQzl4ZTJENDlVYTB6dm5VNnptR1ZYZ2U5dlA2WVVoWWVoSjFQdnA4Vm5hWDctTTlfOWgtRUxhTlZMTXdLRjI4SFlUcWVGMTdKU2ZHcDZFYQ?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-11T17:39:16Z",
-      "likes": 9
     }
   ]
 }

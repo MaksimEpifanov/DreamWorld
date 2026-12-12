@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-12T08:15:45.725405Z",
+  "updatedAt": "2026-12-12T10:30:52.231884Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_3538676673",
-      "title": "новости: Бусси побил рекорд НХЛ 1944 года по скорости достижения 40 побед - NHL.RU",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: NHL.RU.",
+      "id": "p_sports_news_429831642",
+      "title": "Хоккеисты «Калгари» уступили «Филадельфии» в матче чемпионата НХЛ - СБ. Беларусь сегодня",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: СБ. Беларусь сегодня.",
       "emoji": "⚽",
-      "sourceName": "NHL.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNN2puLW85NTdsVkhmcHNObWNMZFVaZ0RaS2pYb09yb3E5SVdQMFhYdkRWRG1OUWFQa19PVXZaVC1wZ2t4dWtacksyS0U?oc=5",
+      "sourceName": "СБ. Беларусь сегодня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb3FXS3dab0hMS1NXS3Z0WFJ4OXFGd2s3Vnlpc3ZnRWthUnc3d0N1bHAwN2xyOW1PWnloX0h0REZ1bEl1LTd1dmZ0RnRpX2JhSXVFS1lreHkyRUFKSXN2bHpLS1pTZkZ4ZE1ldi1BNUxyX05OcVprMTlvU2RiSHhLV3ZVMmRCcElYUWdZSTAzQWVFOTZHMEdWSGZ2M1HSAaQBQVVfeXFMTUJwX2hwcW8wT1E2Y2JCc2dNV092R3k0YjVzeXM5UW4xOWYxM2gxZHN4SUdqY01ENk9nT1l5bS1haG1FdVVDNGZjTkpWSEJGdXpVZk9oN29YWUpFdFRsTGFMUjdXXzA1UGJOUGhaN0xxdTFSOUEtRjBLMjZodkdLVFZybXhFaXB2TWNXVlM3b1paeGJWM1BrNzFwMnVqb2xWQWVTYXA?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-12T07:58:17Z",
-      "likes": 36
+      "publishedAt": "2026-12-12T09:33:56Z",
+      "likes": 61
     },
     {
-      "id": "p_sports_news_2986225595",
-      "title": "новости: Нэйтан Маккиннон вернулся к тренировкам с «Колорадо» - NHL.RU",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: NHL.RU.",
+      "id": "p_sports_news_3711984000",
+      "title": "Национальная хоккейная лига, Декабрь - Матч ТВ",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
       "emoji": "⚽",
-      "sourceName": "NHL.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sQ2k3Wkl0cHl1U3RYNU1rMkpBUFIzeWxrN09ueDJMQ2xWTEpjMWw4dGVQeDYxaXFQejBOM2JKNkNuY2xXR0RsaUpnc2k?oc=5",
+      "sourceName": "Матч ТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdXhRSHFXTFlPSzdyMmlYVnhyVGM2UlRRZzRQLU11QnVSc2E2X0FZRlpCbTZaaHhaa3ZRUGl1RmI0RXR0c196N2xsVm9qWlhxajBJSTk0NDVwdzluWk5seEQ1UklKV0JCaVhpSjc0Y1hVM09JdzdHQXJTUUZVcDR6dXktVUNxMTJydmNqSVRfWmI5SVU?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-12T07:39:31Z",
-      "likes": 24
+      "publishedAt": "2026-12-12T09:02:20Z",
+      "likes": 16
     },
     {
-      "id": "p_sports_news_818991116",
-      "title": "Одноклубник Колосова установил уникальное достижение в матче против \"Калгари\" Егора Шаранговича - S…",
+      "id": "p_sports_news_1579648293",
+      "title": "Форвард «Филадельфии» Форстер назван первой звездой игрового дня в НХЛ - LiveResult",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: LiveResult.",
+      "emoji": "⚽",
+      "sourceName": "LiveResult",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPenNLNXRlVUpZSGNqR05TbzBHQWtZVVNqaDZyQ0RKMVVKam9GckdaaWVkajZkdGdIYUw3c1h2Y1BNU0tkcE82OGVyUG1NbzFrbDBVem9ZdkczN2FSX3dueUIyRFhrbmJGLWtvMzVEVnJjc1R5VjEzaHFQQlg4c193Z0dpeUNmbUExSDZ1WjdzUk1IWWpyWGZhbGNWaTI5MC1rU0ZsVmxPR1FfOHhoTlRxc0k3aw?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-12T08:42:04Z",
+      "likes": 9
+    },
+    {
+      "id": "p_sports_news_1685180687",
+      "title": "Лукашенко заявил, что не ощущает радости от результатов минского «Динамо» в КХЛ - Sportbox",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sportbox.",
+      "emoji": "⚽",
+      "sourceName": "Sportbox",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcWthWFNmdXI2dnBHR09qR0Yzbjk1dGhSQ0h0emg5WUZ5VUMzVS01elY4RHMwOEsxSV9zdllReWFwYi1wN2lqRDRxS3NHRUZ5WFJBb0V1OVJUbmhmNnRjTXZnYzdFTmc3UEpiY0Z5WGRDUUlrTGVwR1ZMNzgwbGtBTEd5eEJYU3A3RlVKNl95Nmh6RU8zS3k3bEJKRVlJNDdjWXVjbFFPVFBEVHVZRVdmZS1nS0pmR3JSNGZJaHJJazI5N2FYVEhuX09QQUdNUzlwYndfdGNtajVpRlRvWVN4MWVwemI?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-12T08:26:31Z",
+      "likes": 71
+    },
+    {
+      "id": "p_sports_news_3910166684",
+      "title": "Как минимум 28% хоккеистов НХЛ употребляют жевательный табак: итоги опроса игроков - Sport5.by",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport5.by.",
       "emoji": "⚽",
       "sourceName": "Sport5.by",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU1dBT1hZbjdvLTRkZUVrTTZ3SEY1M1FqcWJlUl95U1BYbU9FVUlGRHRoTWlHQXBsUHAxTW9CdDVZQWd1RGxYQmprUU9UaWZpTEVvdk5QYThhdVQ5YjN5MVJGVnFnUndQbTBJTGNMMHl2UUstcVl6MTZaTnVtaGpsMXh0ZTFsbVowOUFmbjJPYzBYU1VzdXEycHgtdm9TNzVNRGdrT2hHYzNvMjlXcFVPVUQ5OWZxemhzcDZabVdTRmJtUWFN?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQlhEYmxmSzNDWV9qRmRhRmRxUlFEOW45ZGNOX1FOWUZNR2tPYnNyUjBuRFgzSUZiYzhocFVuaVBSNG5QRHdVNlhwWkhpVGNGU05ZU1F1M0xUMWMxek9JUlJNSGp3MGsyNEFPbFozOExjS1FvX0tnYTBUN3JETmRmbmlONnQ3bldoRFBzQkNWRkd3alV0cmhzR3ItV0Z0Mm9hMjBBd1ZPNWRCVE5kU3p0dnJB?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-12T07:37:53Z",
-      "likes": 50
-    },
-    {
-      "id": "p_sports_news_1438279735",
-      "title": "НХЛ. Рейнджерс в непростом матче обыграл Детройт, победы Филадельфии и Сан-Хосе - Sportarena.ua",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sportarena.ua.",
-      "emoji": "⚽",
-      "sourceName": "Sportarena.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSnFzczc4cWhnRTJyNzZTVlJyTDFxVk15dnZHNjJRa2h4ZmlIN1NBMTl3cy1rclJQeHdZbUdZVW93NXFMdE51b3V6SWZrT1pJTk92aHQ3S0laSHdEenM4SEhDX2hNdTd3amhHSHJWZTRHbkJVT3VKSXRMVjJBZ24zNVN3WXFvNFQzQ2Vn?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-12T07:30:06Z",
+      "publishedAt": "2026-12-12T08:22:00Z",
       "likes": 75
-    },
-    {
-      "id": "p_sports_news_1477432611",
-      "title": "Селебрини сравнялся с Макдэвидом по числу матчей в НХЛ с двумя и более голевыми передачами до 21 го…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
-      "emoji": "⚽",
-      "sourceName": "sport-express.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTmJXMzJnb0lWQXo2Z0VnZmdTMVBKMTVKcjFNbEYwblg5YzNxSTV2NU1GdEk2WDdYTUdRMDNXWXpzWnpPRURaZ0ktTzJQajNIVld6RS10ZFhHUzM4MEtxS1BhdWo0empnUFFKQldPUUNSUWdWQ2FrR1FseGV5WGhrVkJSc1N0WVM2dTdqM3JUYWh4VFd2dDRsX1h1cHpLQ250bEttMmp2alVpZ2tTS1YyVmN6UTNpVm5pcUpyNXhuZE5pNmdXVG5GaV9yZEQ2a0VPemZDWmZGdEZCMFZfMERnM0xfT1FZZ3h2Vy1zX2pqa2xMQml0?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-12T07:18:00Z",
-      "likes": 41
     }
   ]
 }

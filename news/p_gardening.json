@@ -1,20 +1,9 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-12T08:15:45.725405Z",
-  "source": "google-rss",
+  "updatedAt": "2026-12-12T10:30:52.231884Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
-    {
-      "id": "p_gardening_news_49404284",
-      "title": "Донг Тхап: Цветочная деревня Са Дек надеется на богатый урожай и хорошие цены на цветы к празднику…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Vietnam.vn.",
-      "emoji": "🌱",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcE5ncFFRbWhkd0RFT3RjWXV6bGEyU29tZDIxLTR5NG9udWFHcUhKbDdORXc2MGk4Nm9RbXVnZFRZTWZlOHM3WG1IVU44TGFPM3NBOGRTbDR6cThHLWtuWk5XX0lTSV9RbHZKLXZSZDZtSkExYUpmdnZsMFFBTnNQM0xTNnA2R0pwV0tJOFlIQk1iaUk?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-12T04:32:33Z",
-      "likes": 45
-    },
     {
       "id": "p_gardening_news_1930873023",
       "title": "Не ждите весны: какие растения можно посадить в теплице уже сейчас - Tochka.by",
@@ -27,37 +16,48 @@
       "likes": 10
     },
     {
-      "id": "p_gardening_news_3681416397",
-      "title": "Добавляю копеечный порошок в лунку при посадке перца: кусты ломятся от крупных плодов до самых замо…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Про Город Ярославль.",
+      "id": "p_gardening_news_1312843986",
+      "title": "Луна диктует дачникам свои правила: даты посева томатов, которые лучше не пропустить в 2027 году -…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Правда.Ру.",
       "emoji": "🌱",
-      "sourceName": "Про Город Ярославль",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xX0JibUZzNXJrUlpnei03RERPMlYtdjV1b2ZWaDc5Sk1sS1lUYU5OdmpJOHNfa1U3OElrMC1ibkxMRlFNa1Ftbw?oc=5",
+      "sourceName": "Правда.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSmVrS0tiQS1VS1g5RlRVSWNXaXFEWmp0TWN3WVFrd0Y2Z0ZNNzJPRktjeXhuQzRXU2lxR1o1Zk1RQ2xFbXZ1YnRMWkp5TmdRbHdDUUtuWmxiczR6cjAwQ1RfREtJdnVBdTNtUEhlXy1YSFlPanhlY3J4MFZDUmU1dDd1NW1YVDQzTHBB?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-12T02:11:46Z",
-      "likes": 21
+      "publishedAt": "2026-12-11T17:38:00Z",
+      "likes": 68
     },
     {
-      "id": "p_gardening_news_259498357",
-      "title": "Эти 2 сорта огурцов сажаю каждый год — урожай прёт даже в Подмосковье, а зеленцы собирают ведрами -…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Про Город Киров.",
+      "id": "p_gardening_news_2384140733",
+      "title": "Огород без дачи: жителям Удмуртии назвали топ-5 растений для создания зимнего огорода прямо в ...",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: IZHLIFE.",
       "emoji": "🌱",
-      "sourceName": "Про Город Киров",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1zbENrQy1vZVUyUnZ1LUJWUTZfLTRSaVY1bWl1RnhHUl8tcGtkcFQwX0FZS0xELU9pUHpueTNSaUl5NW5ycWZOWg?oc=5",
+      "sourceName": "IZHLIFE",
+      "sourceUrl": "https://izhlife.ru/dosug/ogorod-bez-dachi-zhitelyam-udmurtii-nazvali-top-5-rasteniy-dlya-sozdaniya-zimnego-ogoroda-pryamo-v-k.html",
       "tag": "Природа",
-      "publishedAt": "2026-12-12T00:35:25Z",
-      "likes": 31
+      "publishedAt": "2026-12-11T16:30:00Z",
+      "likes": 5
     },
     {
-      "id": "p_gardening_news_712883152",
-      "title": "Важно не пропустить даты: когда сеять томаты на рассаду в 2027 для рекордного урожая – Лунный кален…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Городовой.",
+      "id": "p_gardening_news_1876902886",
+      "title": "Дачники оставляют часть огорода пустой, сами того не замечая: где скрывается резерв для новых ...",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Правда.Ру.",
       "emoji": "🌱",
-      "sourceName": "Городовой",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORjJMRTJzUXZZR2tQNGJnTWFranNWdjQ4Mko2dzc4LWctaUwxS2FIUlh1Vzllc0thTGhnYUl1aG53N1dLcXBlUE9KVjV3U1RLMkZzTnVWTXNjRDFONTR2UEJnT2wwSHJQWjlXX09JbU5KYzh2RzRvdkNvdGJnYlFiaGk4TXp6OEs1aFQta2R2UWh3M1UwLWpJa3Q1QktaNUtrY1J1RWlRZGVJb0NiSWUwdlRZeGROZGthS2NnSDJ1NlhkZ3ZBb3VxeDlOdHJBUHNBMmZBWGJoRFI4ZUNNTzg0aXZldmw5TE94cXBr?oc=5",
+      "sourceName": "Правда.Ру",
+      "sourceUrl": "https://www.pravda.ru/news/gardening/2455081-layered-garden-interplanting/",
       "tag": "Природа",
-      "publishedAt": "2026-12-11T17:23:00Z",
-      "likes": 82
+      "publishedAt": "2026-12-07T05:39:00Z",
+      "likes": 37
+    },
+    {
+      "id": "p_gardening_news_3660725364",
+      "title": "Удобрение огорода в декабре: готовим грядки к весне",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: УНИАН.",
+      "emoji": "🌱",
+      "sourceName": "УНИАН",
+      "sourceUrl": "https://www.unian.net/lite/ogorod/kak-udobrit-zemlyu-na-zimu-podgotovka-gryadok-k-vesne-13579368.html",
+      "tag": "Природа",
+      "publishedAt": "2026-12-04T05:28:00Z",
+      "likes": 91
     }
   ]
 }

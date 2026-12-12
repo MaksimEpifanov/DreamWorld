@@ -1,6 +1,6 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-12T08:15:45.725405Z",
+  "updatedAt": "2026-12-12T10:30:52.231884Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -27,17 +27,6 @@
       "likes": 63
     },
     {
-      "id": "p_animals_news_3070611533",
-      "title": "Как позаботиться о собаке зимой: адресник, теплая одежда и тихое место - Катунь 24",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Катунь 24.",
-      "emoji": "🐾",
-      "sourceName": "Катунь 24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZjB3X3l0Q0EyMjJJX2RHdm5vZlQ1UkhueFItMXR2cGNGU1VZVHZJbFNBbDBGMUgtaVVLQTZFYWFNLURjTDRya1dJMGctQl9qdE1PYmZWbTIwZHhwZmtRaFFwWWlPQ25ZSF9pSkpzc3JxZHNBeWc2a0ZkZllCR2VZbDdFSjNGalJ5SzRwWktZeEtBZXNwZGswV2hnU2RkbDdMeEJWaUFvVVBNZw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-12T03:43:00Z",
-      "likes": 13
-    },
-    {
       "id": "p_animals_news_1238295202",
       "title": "Туляки смогут подарить новогодние подарки животным из приютов - Первый Тульский",
       "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Первый Тульский.",
@@ -58,6 +47,17 @@
       "tag": "Природа",
       "publishedAt": "2026-12-11T16:57:00Z",
       "likes": 50
+    },
+    {
+      "id": "p_animals_news_141876973",
+      "title": "Впервые в Израиле заметили редкое животное из Южной Азии (ВИДЕО) - Cursorinfo",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Cursorinfo.",
+      "emoji": "🐾",
+      "sourceName": "Cursorinfo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRnlOci1CMWxNR21yMkhWcUJBZkhBVEpnczRCX3FMMEFyTTVjdTEzWkp3Q3ZEb1FUSHJzQVlTQXdtcTRxQWtQeUhfMVVQcFRuM3dJSnI3RXlBekN1V19VTkFzY3hlX0oxdXBxS1VnYnlsVGp0SlRjaFRkb2VSYVhJVzVwUFVpMktsODY1TzlNa1ZEWlVqdXhBMkdOYmJaWjc4OGVqY1ZiUGU2TFHSAasBQVVfeXFMTUZ5TnItQjFsTUdtcjJIVnFCQWZIQVRKZ3M0Ql9xTDBBck01Y3UxM1pKd0N2RG9RVEhyc0FZU0F3bXE0cUFrUHlIXzFVUHBUbjN3SUpyN0V5QXpDdVdfVU5Bc2N4ZV9KMXVwcUtVZ2J5bFRqdEpUY2hUZG9lUmFYSVc1cFBVaTJLbDg2NU85TWtWRFpVanV4QTJHTmJiWlo3ODhlamNWYlBlNkxR?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T15:11:56Z",
+      "likes": 45
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-12T08:15:45.725405Z",
+  "updatedAt": "2026-12-12T10:30:52.231884Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_art_news_4244489656",
-      "title": "Сёстры-художницы представили в Абакане выставку «Тандем»: живопись, музыка и диалог поколений - Aba…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Abakan.ru.",
+      "id": "p_art_news_3377796793",
+      "title": "С 19 декабря в Музее Выксы пройдет выставка «В некотором царстве» - ART Узел",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: ART Узел.",
       "emoji": "🎨",
-      "sourceName": "Abakan.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOS1lMS3dXU0xVd2prOTRoSUNIUlk0MVZQdHRaMTNLU0hHMVhoNjhLekJjbEtzYl90YVBweTlxZmpsNEEtM1p5QUlBYzJ6b3dSb0xqV1ZWaG1jNnB1VkJQSGwxZWFkS3B4MXRKOWJ6b3l0bWdBa3R3UlpucWRZNlBqVTBNVV9DR3ZxakpvVXViM01ZQm9WZE9oU1NHS3E3MWhneHY2NUJHS2VzdkhWazFmOUZSSExJZzRfMTU5blFMTUJMSU5jd3B2eVpwVEtXcnhSZHVrTC1TdlE3NjVLN1lmbUlYTS1JcTJNQ0V5bkNOWQ?oc=5",
+      "sourceName": "ART Узел",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY2VmNWxSdlpacmJXenp1MlZqXzhKWWtHZ1gxbUJvNVpFQ2thSmFxcmJjOGUxYmQtSTlFazlaanFsR1pXM01haFR6dUU4NEZtNkpZUjlnNzJCV0M2WVRKNnZBOC1oXzVFTzdEdjRZRXNKUVMxME1FUmV4QThGenFMUktTcGdwRjE1NjlSNGFfT0tyLVkxbGhN?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-12T07:54:24Z",
-      "likes": 56
+      "publishedAt": "2026-12-12T10:32:58Z",
+      "likes": 23
     },
     {
-      "id": "p_art_news_3879112419",
-      "title": "«Архитектура сна»: чем удивляет первая выставка Алана Иманбаева - SteppeNews.kz",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: SteppeNews.kz.",
+      "id": "p_art_news_2765967773",
+      "title": "Берлинский музей ищет носителей крымскотатарской культуры для резиденции в рамках подготовки выстав…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Крым.Реалии.",
       "emoji": "🎨",
-      "sourceName": "SteppeNews.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTGljdmNuSlJuLWJrYllrS3AtTW1QODVmb29rbk03NXEyNXJ0RllGV1lyWUlqb3FQUWowSnZYYmtZelowYlBTUHpEUWRpVjh4MnR2R2VfeElhREpRVWRTeVFiWldEc2Z1aHJyclVsT1VhcHBiR1BId2RvWlJlWi1QcFJoS3dSdEhZNjFZOTBNUnU3eUZzdEVjSlRpR20?oc=5",
+      "sourceName": "Крым.Реалии",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80NUMyZGNnWUFXcUNYZ090SUQ4bG9hLXVSMV9XVWFLYnV0RGxhV0g1UmRUVzh5a0hia25pUGJoaXlTRmdaTG93YlNuaVk4V2Q0elQ1LVJ4RVR1dEl2MDRLek53dFBXWXhXN29pSUNSc9IBckFVX3lxTE1SX0d5dFlSX3RHNF9BRDhVcGU5SThuVWZSYW4tZXdkdnJfT2RoQXFFbHJ1TFIzZXByUWk0TFRNSHZzQ1NHaHhEd0JSZUpFTG1fcXU0QTE5WGx2QlVXR2l1SW55OWFXQmp5R0QtUUdCODRodw?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-12T07:29:16Z",
-      "likes": 31
+      "publishedAt": "2026-12-12T10:00:00Z",
+      "likes": 28
     },
     {
-      "id": "p_art_news_3871343067",
-      "title": "Из столиц — в провинцию: зачем художники переезжают в маленькие города - Нож — Интеллектуальный жур…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Нож — Интеллектуальный журнал о культуре и обществе..",
+      "id": "p_art_news_224616744",
+      "title": "Выставка «Сначала был город» - Куда сходить в Санкт-Петербурге",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Куда сходить в Санкт-Петербурге.",
       "emoji": "🎨",
-      "sourceName": "Нож — Интеллектуальный журнал о культуре и обществе.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUFF2UklNTVF4eExidkRZSTRCbnZhQ1lPXzNuS1lhUXltZ3lLUkUzeEhiVFR4OURPZmRrQkhGdmk4LV9GM2ViaU80QUcwUnBoMzJFaE9JMDZEVVdKMmN6ZnZ5MHNVYnFIQU5rYnlRQWpYSU10azZGY0xGc2J6WXY2TVk3ZTRadDZEb0pEX3BubVlPRGxmMlpCbExnMA?oc=5",
+      "sourceName": "Куда сходить в Санкт-Петербурге",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QZUNKaHNyb0p2al9ZcC1nTW1TeFk5NU9sQnhZNk1xaTMzT3VwbUdRZFg5dmtGNWZFajd0Wm1KM0Iyc29jUVBsSlRlend6QmNRdDJwd3NGU3JiYkFIaDJOVWZ5YzQ?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-12T07:00:45Z",
-      "likes": 60
+      "publishedAt": "2026-12-12T09:27:02Z",
+      "likes": 43
     },
     {
-      "id": "p_art_news_2724229577",
-      "title": "\"Тени свободы\": выставку оригинальных произведений Тараса Шевченко открыли в Вильнюсе (ФОТО) - Теле…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Телеканал Дім.",
+      "id": "p_art_news_1242014321",
+      "title": "Новгородский музей-заповедник запланировал 60 выставок на 2027 год - The World Inform",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: The World Inform.",
       "emoji": "🎨",
-      "sourceName": "Телеканал Дім",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd0xZaWhYVTJTWWlWQjdYV3BTanFqeUpJMDBCUzNycFdHcXpzTnBXNEE1Z1pVVHRJN3dVcHdXUUtvcVNzRUFBQ0xKMjBOUGE4WGJJOElGeGp4eDRQM3BZclVqNGRDOU9EY3ZoSkV3SjRZcWdKWEkza3VPaG9zemVpZGl6RHZVTHl3ZFAya2hfdEdSeC1QQmZwajZBRk01OG5MU3VkRTZjM0ZMRmwwakw1bWln?oc=5",
+      "sourceName": "The World Inform",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdF9ZT0hwdEZWNlotb3hHZGdLZnZhSTRXdmtwVkJzX08tT095SHNmS1lXTG9HZnFUeGhFTGszMHcxWlBBa1NGc3ZYWW13UlhxX0J0SFphN1hMZnZObXFabE1YUGRTV2hqaFZoMXpNaXBkcEh3NUZHTlpOdDA5d1U5TFFSYlRPTWI3NlowOXhRekp5M0xBNm02bEpwS0U5eEFMVGxJZXRCNk5tQQ?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-12T06:37:49Z",
-      "likes": 50
+      "publishedAt": "2026-12-12T09:06:18Z",
+      "likes": 49
     },
     {
-      "id": "p_art_news_1481468928",
-      "title": "В Якутске открылась выставка Дьулустана Бойтунова, посвященная якутской лошади - SakhaDay",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: SakhaDay.",
+      "id": "p_art_news_969118997",
+      "title": "Выставка «Платье как событие. Искусство преображения» - Куда сходить в Москве",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Куда сходить в Москве.",
       "emoji": "🎨",
-      "sourceName": "SakhaDay",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdHRtR29IeGpjdFVWODFGd0lYNXVWcVhhOHZkalJxZVU3bHB0dUdmNEZkQnZEWElrakV1eEI3WTlDTGRxcGVXSENIWldlSlRUd3Y0clVBT3kwOWVwamc5LUh2eHlJNnBoc1dxUUROYmtuQ3B5VVotMWxCRVhyTjlpZnFSZFdZNlIxb3R0Um00bXRldTBsNmI4d3otOHoydGJya01ObkZoaDJBUG1G?oc=5",
+      "sourceName": "Куда сходить в Москве",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeFVLNHItVWNPSFlUOFFBTFpOdFJOS2k5V1dIQ3RBMVBBQzgyaDhJVk5nc0tWN2ZnUnVsaVRfY1NZNmV6WFVyYW9mZ0p1a2k3THdpVi1OZENMQnJ4UUdJVjBuWHBJU3RJRnJiRTVLTnhZTTNpT3g3TmUxWXQ0LS04aF9NNkdJUzAy?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-12T05:49:50Z",
-      "likes": 6
+      "publishedAt": "2026-12-12T08:53:47Z",
+      "likes": 36
     }
   ]
 }
