@@ -1,9 +1,42 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-12T01:28:51.985417Z",
+  "updatedAt": "2026-12-12T05:49:29.918790Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_2158465021",
+      "title": "В Югре проходит акция «Зимняя неделя добра»: как помочь ветеранам, детям и приютам - UGRA.RU",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: UGRA.RU.",
+      "emoji": "🐾",
+      "sourceName": "UGRA.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQWtuWUEybXpCTnd2N2N4OXdMV2NSa1hWaTk1c25GSW1YeHd5LUJGeWFHRlg2b3ZuLUZGclFmVTBqNEhnek83Mng1UEFaWGlhNWE2LVgwQWhWSlMtS3haRFZ0RHZPYVV4VUZPS1BBVDdEZm9yellwX2ZSX3dfM1lWZVhCMUN2VVY4cGdCQUdCN1BXWXZrdmVsTHBjQWEyS25LLTFCS2N1elFMSTVMZTJZaHViWGdCV3hkUjBKSFZVTQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T05:33:28Z",
+      "likes": 63
+    },
+    {
+      "id": "p_animals_news_3070611533",
+      "title": "Как позаботиться о собаке зимой: адресник, теплая одежда и тихое место - Катунь 24",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Катунь 24.",
+      "emoji": "🐾",
+      "sourceName": "Катунь 24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZjB3X3l0Q0EyMjJJX2RHdm5vZlQ1UkhueFItMXR2cGNGU1VZVHZJbFNBbDBGMUgtaVVLQTZFYWFNLURjTDRya1dJMGctQl9qdE1PYmZWbTIwZHhwZmtRaFFwWWlPQ25ZSF9pSkpzc3JxZHNBeWc2a0ZkZllCR2VZbDdFSjNGalJ5SzRwWktZeEtBZXNwZGswV2hnU2RkbDdMeEJWaUFvVVBNZw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T03:43:00Z",
+      "likes": 13
+    },
+    {
+      "id": "p_animals_news_1238295202",
+      "title": "Туляки смогут подарить новогодние подарки животным из приютов - Первый Тульский",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Первый Тульский.",
+      "emoji": "🐾",
+      "sourceName": "Первый Тульский",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQTVTbnhVUFR0NUozd2JQT1RXSDloazNLb1BpYkNHVG1DaUgtYnRLMWx3SUJMeGcyNFdKc3NIeVNMLVM2ajJZdks5ZU9rMUhfTjlMQ0MzbVFqOE54bzg1VHJnaFZOS1ZEMEwyR1h2SW1WSmpqbGRlWWhvWFNLMDRRUV91Zjc4U2Vxa0ZISy1ZRWV2YTVpQjdpb0ZyaTAxTjktM1NredIBqgFBVV95cUxPaGlvZmxobjNGa2F2Q2VzbUJadkFiZ3pjSUhybnZwUE53Z0xTSURJNmxFMFRBX2pNRGoxQmxXVElvVVlfNG9WYThVN1cxYTM1QlhJc3lkTEZFcUptaF9nb1g2YkpELS1EYjdTTlJFZ2w1cm5oMDJhZmJKRFpiTXdESFhHdnlfWnNYdDB5ZEE2ajc4bmVyRXNlNF9ud3FQT2phdVpVLXBxUy04QQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T21:45:00Z",
+      "likes": 61
+    },
     {
       "id": "p_animals_news_183553423",
       "title": "Бойцы «Хартии» спасли двух котят с помощью дрона под Купянском (видео) - objectiv.tv",
@@ -25,39 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-11T15:11:56Z",
       "likes": 45
-    },
-    {
-      "id": "p_animals_news_3980218668",
-      "title": "«Наоми очень боялась людей»: как работа с кинологом помогает животному из приюта найти семью - Т—Ж",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Т—Ж.",
-      "emoji": "🐾",
-      "sourceName": "Т—Ж",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wTk5LX2ItNE13amlNR3c3ZEt1UzhVdnVNNnB1VWxlU3lQWUpWMDhtbzJac3FiV2gzcm0tc0JnVHM4RUFEYXc3WklTTGpZdW1RQXBR?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T15:08:44Z",
-      "likes": 81
-    },
-    {
-      "id": "p_animals_news_2018185001",
-      "title": "В Ижевске объявили сбор помощи раненой собаке с улицы Пойма — Новости Ижевска и Удмуртии - Udm-info…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Udm-info.ru.",
-      "emoji": "🐾",
-      "sourceName": "Udm-info.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUzk1WGtjZzA0ZTFKaEFiandfR3hBNzl6dUcwOThETW9FYWtPamtkeGlmSlQxLUxtZEZQZVVQZ2lzWGdubS16Y0FiM19rVlBLdTZ6S05ILVN4emNwM2R1OEJGM3JhZXdNTnNzOS1qZFV4cVdqanF4NV9oQmxBSDhOa00wMXktQ0JsdFFTZDNMNzFSLU5pN201ZjVra1NsUGo5TWhjRnd3Vjk3VWNi?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T13:50:00Z",
-      "likes": 62
-    },
-    {
-      "id": "p_animals_news_1422147783",
-      "title": "Взяли одну собаку — теперь заботятся о двухстах: как в Чирчике появился приют «Милость - UzNews.uz",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: UzNews.uz.",
-      "emoji": "🐾",
-      "sourceName": "UzNews.uz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE13c3FyR3JMejRvX3E0NFRGRlhtcFVXLXRiUTdMYUhpYzVoUExpaGJMdWxkVVBOM2tVNVdGOXNiM0NVNlhkWWVR?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T13:00:00Z",
-      "likes": 37
     }
   ]
 }

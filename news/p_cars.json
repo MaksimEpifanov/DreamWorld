@@ -1,9 +1,20 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-12T01:28:51.985417Z",
+  "updatedAt": "2026-12-12T05:49:29.918790Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cars_news_496411511",
+      "title": "Новый гоночный хронограф Seiko лимитированной серии переносит яркие приборы с автомобильной панели…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Notebookcheck-ru.com.",
+      "emoji": "🚗",
+      "sourceName": "Notebookcheck-ru.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZ25vZnRjT3NPZ1BOMWhnd3Q5LTB5NUlMQy1KWXhiMDlkV3czSVM0SnkyeUxnMXpDTXMxbnpuZkVyV3AtRS1yOWtWVERvSDkyVHVMTEljc1pjZzcwY0FENGEzLTNzbzZoQ3ZrLXltUHpmcDVWQjJFaVJrcl9UVnlYTHV2WjhpSzhJaHp3SnBwSERubHRuSWtXTnczbUd1cnFReWFqQktNbmhlV1NKQmtyVEI4NGxzZlh6TklsQm1vQ0QwY1VGNjBVNHRGak9YNTc1MmVfRGplcl84azk0UGdOc0tqUmVMSGoycno0VW1wb0F6ZXlsRjNxQkVB?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-11T23:59:00Z",
+      "likes": 17
+    },
     {
       "id": "p_cars_news_2893161440",
       "title": "Nissan начнёт производство возрождённого внедорожника Xterra летом 2029 года - Тарантас Ньюс",
@@ -47,17 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-11T09:16:58Z",
       "likes": 68
-    },
-    {
-      "id": "p_cars_news_4091818630",
-      "title": "«Авито Авто»: средняя цена электрокаров и гибридов с пробегом достигла 3,9 млн рублей - Тарантас Нь…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
-      "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMkY5clVwQzZQSzJGUEZwam1EUlBZcEdseXZfeDRiRzctemE2Q1YwZzhndnlxdmQ0TWhEWTlHM3FieHRTVGtpOU5lbEdNTWF3dzI5NEFqQmVKb3R4clYzMjl2N2k1WWJMN296Vnlha0lSZXNiYWtzaVZ5Wk1CT0lLUHd2dGNBQnRJSjVkOEo5OWRMTC1lUWQtVENCeE9kV0hiUkxITXdqeTFBa0NIWnFwUExVTDhRMEJVdTFoSFJR0gHCAUFVX3lxTE56dmlhcGgwNUZTdlhVNjRyTng1TG1tM21KQVcxZEVfT3VuWVlySXlVVFgzSUFpeWxGZ3o5Z2wzZndkeTNhcEk5ejBFX2p2cXNYREdjUU9BMTlGZzRYQk52cmN2SXZhalNseVNOZ3VnejJxZU9qaXdQQ05WUmMwU1ZYakRDdHJpQWt1a2pzZG5xc3pMaU1ZOEJUS25BZ2xwLW5sNzhPZGVldXZHWlUtQWNIUlJINkZZaVdJcF96WkhrUjlB?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-11T08:34:39Z",
-      "likes": 75
     }
   ]
 }

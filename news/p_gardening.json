@@ -1,9 +1,42 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-12T01:28:51.985417Z",
+  "updatedAt": "2026-12-12T05:49:29.918790Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_49404284",
+      "title": "Донг Тхап: Цветочная деревня Са Дек надеется на богатый урожай и хорошие цены на цветы к празднику…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Vietnam.vn.",
+      "emoji": "🌱",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcE5ncFFRbWhkd0RFT3RjWXV6bGEyU29tZDIxLTR5NG9udWFHcUhKbDdORXc2MGk4Nm9RbXVnZFRZTWZlOHM3WG1IVU44TGFPM3NBOGRTbDR6cThHLWtuWk5XX0lTSV9RbHZKLXZSZDZtSkExYUpmdnZsMFFBTnNQM0xTNnA2R0pwV0tJOFlIQk1iaUk?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T04:32:33Z",
+      "likes": 45
+    },
+    {
+      "id": "p_gardening_news_1930873023",
+      "title": "Не ждите весны: какие растения можно посадить в теплице уже сейчас - Tochka.by",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Tochka.by.",
+      "emoji": "🌱",
+      "sourceName": "Tochka.by",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQkpzR3U1ZVVfajRZRmVhaVBGaXV3X3FxdkNQTXZlZnZGMmJabGh6Z0FSa01wY2pNMWhHRldibmRHeXlfcE1iYlcyRlg0ZWI2bTJTRHFrM1NxWEI3bVB4RGRQTmpGenoxSkFBLWFvX25vRExLSXZOeU1MdVBwZXM0NEJVTWhHNGxMSHZQMjRQRWFIU2xUdlM1QWw2TGIwNmY2cjAzaWFmRE1lQQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T04:20:00Z",
+      "likes": 10
+    },
+    {
+      "id": "p_gardening_news_3681416397",
+      "title": "Добавляю копеечный порошок в лунку при посадке перца: кусты ломятся от крупных плодов до самых замо…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Про Город Ярославль.",
+      "emoji": "🌱",
+      "sourceName": "Про Город Ярославль",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xX0JibUZzNXJrUlpnei03RERPMlYtdjV1b2ZWaDc5Sk1sS1lUYU5OdmpJOHNfa1U3OElrMC1ibkxMRlFNa1Ftbw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T02:11:46Z",
+      "likes": 21
+    },
     {
       "id": "p_gardening_news_259498357",
       "title": "Эти 2 сорта огурцов сажаю каждый год — урожай прёт даже в Подмосковье, а зеленцы собирают ведрами -…",
@@ -12,7 +45,7 @@
       "sourceName": "Про Город Киров",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1zbENrQy1vZVUyUnZ1LUJWUTZfLTRSaVY1bWl1RnhHUl8tcGtkcFQwX0FZS0xELU9pUHpueTNSaUl5NW5ycWZOWg?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-12T00:31:01Z",
+      "publishedAt": "2026-12-12T00:35:25Z",
       "likes": 31
     },
     {
@@ -25,39 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-11T17:23:00Z",
       "likes": 82
-    },
-    {
-      "id": "p_gardening_news_2735875638",
-      "title": "Посадили у забора — получили живую изгородь и витаминный урожай: осенью ветки ломятся от красных пл…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Правда.Ру.",
-      "emoji": "🌱",
-      "sourceName": "Правда.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObU0tSVdGcG84VzNzWTF3eGIyYVZCRkJUV3NfNnJqZFNaUWltTDdLZ2VGelY1ZVFncjhILTU3bE9pYk56aFl1NWFVaWY3UVp3WjkwR0xNLWpmNkJVS0tEamVldHdsdXFiMlhGclc2M01VS19YRTZEUm1TdUlfeXkzdUdRSFFKeDA?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T16:45:00Z",
-      "likes": 38
-    },
-    {
-      "id": "p_gardening_news_3097932679",
-      "title": "Обрезка винограда зимой: садовод показал, какие почки дадут хороший урожай - Главред",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Главред.",
-      "emoji": "🌱",
-      "sourceName": "Главред",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZHUyMjZiTzBvWFcxRm8tTldnNmlqYTFHbmVQYUllSXIwVjZhS0taUWlKYjF1aFdsYzJpTVFnTnUwTHpaa2h5WEFfLTF3eWhmbFJWWHJ3aERrX0E5c3RCU1UtNG1IXzA3dzFZampyeGM3N2wwSkd3bi1TR3NsbzJ3TEVMdjVuSHBqYWxQSmVZZjFvUzRTYTBQWlMxSkpvb3J1M1ozMHFGZEtUMUpOTTZtX2xlVml4WTktMEVaNUF30gHDAUFVX3lxTE84cXpEVGNyU091dHgxSGNyRDZiUS1hUWhJMGVuZk9yNnBzSTFJOWhWbWVSaTlOZVYwcUEyT2dsR0x1Y1RfaFBWYndTcXNqbWJnbDVlOHRJU1UxMnJ5ZWhkV3N3RWRIWW1LV2RLQ1MzbW9qLUQtTjlUYVFLNV9acmhlUEhrakwzOXBnQnJRbExFMi11VHdadUlBcmlmVXBJam85SXJvMDY3QUd6OGdzZFNZbDlaeVRjR2VMSEhsSGpuYTNUbw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T16:28:00Z",
-      "likes": 39
-    },
-    {
-      "id": "p_gardening_news_3002515142",
-      "title": "Цена правильного момента: как метеоданные помогают сохранить урожай и деньги - Kursiv Media Узбекис…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Kursiv Media Узбекистан.",
-      "emoji": "🌱",
-      "sourceName": "Kursiv Media Узбекистан",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hUjV3ODJzNmVoZ09hS3NreE0zbEs2eEZza2hkWHVFbkhIZV9UNUxMWmpieldQR3pNbVBfUmpTc1ExSUZIQklfUHkzRnVqZ1dReGtjck5UOXlRU3RYYllFN1dlZ1NnbGFMOHlkNw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T06:27:21Z",
-      "likes": 57
     }
   ]
 }

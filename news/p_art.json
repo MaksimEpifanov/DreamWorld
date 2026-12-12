@@ -1,63 +1,63 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-12T01:28:51.985417Z",
+  "updatedAt": "2026-12-12T05:49:29.918790Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_art_news_969118997",
-      "title": "Выставка «Платье как событие. Искусство преображения» - Куда сходить в Москве",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Куда сходить в Москве.",
+      "id": "p_art_news_1481468928",
+      "title": "В Якутске открылась выставка Дьулустана Бойтунова, посвященная якутской лошади - SakhaDay",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: SakhaDay.",
       "emoji": "🎨",
-      "sourceName": "Куда сходить в Москве",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeFVLNHItVWNPSFlUOFFBTFpOdFJOS2k5V1dIQ3RBMVBBQzgyaDhJVk5nc0tWN2ZnUnVsaVRfY1NZNmV6WFVyYW9mZ0p1a2k3THdpVi1OZENMQnJ4UUdJVjBuWHBJU3RJRnJiRTVLTnhZTTNpT3g3TmUxWXQ0LS04aF9NNkdJUzAy?oc=5",
+      "sourceName": "SakhaDay",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdHRtR29IeGpjdFVWODFGd0lYNXVWcVhhOHZkalJxZVU3bHB0dUdmNEZkQnZEWElrakV1eEI3WTlDTGRxcGVXSENIWldlSlRUd3Y0clVBT3kwOWVwamc5LUh2eHlJNnBoc1dxUUROYmtuQ3B5VVotMWxCRVhyTjlpZnFSZFdZNlIxb3R0Um00bXRldTBsNmI4d3otOHoydGJya01ObkZoaDJBUG1G?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-11T22:09:19Z",
-      "likes": 36
+      "publishedAt": "2026-12-12T05:49:50Z",
+      "likes": 6
     },
     {
-      "id": "p_art_news_3338809478",
-      "title": "15 интересных мест Петрозаводска: история, музеи и архитектура - Карелия.Ньюс",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Карелия.Ньюс.",
+      "id": "p_art_news_2703181005",
+      "title": "«Быт или не быт?»: в Барнауле откроется выставка о повседневной жизни советских людей - Вечерний Ба…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Вечерний Барнаул.",
       "emoji": "🎨",
-      "sourceName": "Карелия.Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRzhBd2F1NzN0bG1NR3hWSzhUWUVnVjVaUElkQnFsNW1mRGIwNFViTVlOYkhSNTZKbEpBSm5fdm5tR0M2QjBWODh2YTVETUswb0NzYU9OekF1TjBXNUViUU9iVGtONTFsRW1MVXVPbG5Yb0dRY0JEUzZHSmMxdG9wTDdZeEVaM3M?oc=5",
+      "sourceName": "Вечерний Барнаул",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZVV4OXlTOGN5YWZ3SHV4Mmp4amt1bFEyYWZjUXFYME1LYWw4eWlReWFUSlN4U1hmWGxVcEczbkhubFFlWG5DZ051aEZ2clczZ0FHRUhEeWNSQTdvdnN2bzRqX2ZiM2ZfR2J3RW13TW5SYmZNV2ZaWlp0cmcwNjU3QWlhY2hOWnllVVZsQ09xNzgwRVZFaDRNWjNtSExmUmNWdG9xXzV1N2pyOFAxME1VVlc4UGxqWU9n?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-11T20:02:07Z",
-      "likes": 49
+      "publishedAt": "2026-12-12T04:16:59Z",
+      "likes": 20
     },
     {
-      "id": "p_art_news_2547036450",
-      "title": "«20х20. Мир в кармане». В Тирасполе открылась новая выставка приднестровских художников - Новости П…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Новости Приднестровья.",
+      "id": "p_art_news_130759018",
+      "title": "Расширение пространства для международных связей в сфере искусства. - Vietnam.vn",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Vietnam.vn.",
       "emoji": "🎨",
-      "sourceName": "Новости Приднестровья",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWnUxMEtlZm5nNjBTQkVwUkpUbGx6dUFWWTRfVWJ3VlRUZDBnRjhuZ296VkMtRVpxbVZIaEJuZUU2OUd1MHh2NDhCWHJmTGZ0eFYzdV96TlBLbU9IWGdHRTBVN2UxVmJIbTVlaXVHNVp2dkdRN25yeU4ydnBZUEZveU5DV2lKUFV3VS02blI5WlhENE1rbHFZanRRd3A5dw?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VR1FRaFhwckE3XzZQWDFjd2NibjkzdlZqbU50NkxPMUZhY2Fjck9iOTA0UFo5d1dTOS1rZTR6WjlCcnY1OWItcUo0M3lzRDduUUNDTlNMOS1CdVhuM1FvaE5YTHVLWlNQa0RGSUF2bUYtUVlyeElSQg?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-11T17:28:00Z",
-      "likes": 80
+      "publishedAt": "2026-12-12T03:57:13Z",
+      "likes": 14
     },
     {
-      "id": "p_art_news_2812614958",
-      "title": "Какими были первые работы Ады Рыбачук и Владимира Мельниченко: в Киеве открылась выставка - Дзеркал…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Дзеркало тижня.",
+      "id": "p_art_news_132359314",
+      "title": "В Петербурге открылась выставка, посвящённая ордену Святого Георгия - prospect.com.ru",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: prospect.com.ru.",
       "emoji": "🎨",
-      "sourceName": "Дзеркало тижня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORWxZYWlIa21XeFFwNW42cFhGUnJiTUFhejBVS0JXTHJNWUk2Y2FLUk54UWdrTW9WVkFXd1VPb1VGeGlWa3dEaklXLVA4R1NpZGxzY3FyZEZpRE9pbFlyN1VDSEc0V0dkbE9TNDFiQkY0dExnR2dNMW93RTJfNjNycVd5RVQwOGRMWHRjNHVYSUhYcGhKck1XdVJEYVNWWnpYMDBvQllsakZkZ3M4NllmN0Vob3R4QQ?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdnoyNVdEQ1o0ZE95ZXpENkZCbTRIYkVuTUItYVh1YmZNbHF3Qjl4OUU5OENPMFR3cmx0akVmTTBEOFJqZ0FYSEpKRFVxSTZDZTJwRkFaT3JYTFRKSVdhZUJMQV9xYTBlaUpQQVViVkJjZUFjekZrZ3J1dUVaX05jTDk4cjIyRzVUX1VkZU04ekVsYnE1WUlSeWszZVNqZE9kNUNsSDNrTFNhc0FYY0YtWUhtSQ?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-11T17:18:00Z",
-      "likes": 53
+      "publishedAt": "2026-12-12T03:23:24Z",
+      "likes": 10
     },
     {
-      "id": "p_art_news_1119338253",
-      "title": "В 19 библиотеках СВАО откроются выставки о зимнем спорте - мой райon",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: мой райon.",
+      "id": "p_art_news_2235058660",
+      "title": "В Якутске откроют выставку скульптуры по законам музыки - ЯСИА",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: ЯСИА.",
       "emoji": "🎨",
-      "sourceName": "мой райon",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYkdxN0FjaGJNSlZBUzBkcEtlc2RLVy1xbk54YnBSR0pXTXhkR2Rpd184bmRpZThUeEpiLVBMQVFBd1E1OE5FeGp4TUE1Mk84cURJenVSTlRxcU9pZjFLbk9ZN3pMQVRwMHhYclFMMHpHakZ2RzRZZHN3dEdUNHg5NTRPRQ?oc=5",
+      "sourceName": "ЯСИА",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE15OUJEbnhFcUl5OFdHOWlpMF9lWnh5aGR1SnhxN05LQllpS1UwZWJlck1iU0Y5bTg3d3hJaW4xZWJjMmhSUWZHaVN0MmF2aDBkbEYybDlob3dHdFMwRzllY0Z4Nk9nWFFKbzlxVk5OVjhvaGxvWkJnbkd4aUs4dw?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-11T17:07:11Z",
-      "likes": 57
+      "publishedAt": "2026-12-12T00:37:25Z",
+      "likes": 42
     }
   ]
 }

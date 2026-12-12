@@ -1,9 +1,20 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-12T01:28:51.985417Z",
+  "updatedAt": "2026-12-12T05:49:29.918790Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_psychology_news_2100536198",
+      "title": "Одиночество может серьезно навредить здоровью - психологи - Cursorinfo",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Cursorinfo.",
+      "emoji": "🧠",
+      "sourceName": "Cursorinfo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQVZxX1RLTGxZd2VOQWlPMGdYSlVJVGNoTG1zU2s5MFE1RndnUm9Ia3NLUlNUMmxNNFJZVVF6S3dKcHBLVkV6RjBvUW1GVVM3emJ5TVBNUjVjelptcjBOdWJkb3lIelJ5QWRqa3dNc2dmZy1SYUZ2LUFHdnlPZzhvbzZzWHZKVjF4cDUzRjR1aUdaWnE4a2tZTGN30gGaAUFVX3lxTE1BVnFfVEtMbFl3ZU5BaU8wZ1hKVUlUY2hMbXNTazkwUTVGd2dSb0hrc0tSU1QybE00UllVUXpLd0pwcEtWRXpGMG9RbUZVUzd6YnlNUE1SNWN6Wm1yME51YmRveUh6UnlBZGprd01zZ2ZnLVJhRnYtQUd2eU9nOG9vNnNYdkpWMXhwNTNGNHVpR1pacThra1lMY3c?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-12T00:15:04Z",
+      "likes": 51
+    },
     {
       "id": "p_psychology_news_226576760",
       "title": "Психологи назвали фразу, выдающую высокий эмоциональный интеллект - Cursorinfo",
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-11T11:40:19Z",
       "likes": 28
-    },
-    {
-      "id": "p_psychology_news_3960021881",
-      "title": "Психолог Шпагина: короткие видео отучают общаться и говорить на сложные темы - prospect.com.ru",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: prospect.com.ru.",
-      "emoji": "🧠",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUVpkdDFzUWplYVljWUZLZXVyb0hRS2NNZVBlckpSNGQ4NkJ6OWU5T1FxczltSmItN1RWbXRTM3htMl9WWHJJVGhPZnUyY2J4NVJIdlNYY0x3cjVIY0pNZ2MxMU1NOGVzRWlKMUpmQlU0QXAxVmh3RE1zQ0FaRmh2eVVwaWFxc2xfcF9yWUtBRlNRSGVHeWpiaEVZUjNsZHhDcjJlcVIxRmd2b3pUWVZiQTJCNVR0eE9aSnlCV0tB?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-11T10:03:00Z",
-      "likes": 75
     }
   ]
 }

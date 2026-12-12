@@ -1,9 +1,53 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-12T01:28:51.985417Z",
+  "updatedAt": "2026-12-12T05:49:29.918790Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_travel_news_3804764396",
+      "title": "Сервис Ask Maps в Google Maps создает многодневные автомобильные маршруты с использованием искусств…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
+      "emoji": "✈️",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ20ycjVwZE1jWHdIbGM5dG5hSjZkTFo3WkFzU29sVlVVdWM3N3NjVk5vRnpIbTZwZ2pSZ2p4c2dIRkRxWWk5dVJrblJ6NU5LU2d5ZDNtY0o3dnUzanN1blZJWEIyUlJoLXFYSHNzeV80WDZSWXZqUHpiVXdhZTJzcFBBcjQ5R3lZMWJ1SExzNVE4VzJNSjZnX3NsNlg3RXBQUUtJYktGdERHQU91RWYxNWYwM20wdkVCVmY2Zlpn?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-12T05:32:24Z",
+      "likes": 40
+    },
+    {
+      "id": "p_travel_news_809320621",
+      "title": "Авиакомпания Vietjet запускает прямой рейс между Нячангом и Сингапуром, соединяя два популярных туристических направлен…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
+      "emoji": "✈️",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZDkzYV9JdHprTzc3dnhFXzJlWVUzalhqVDNOZGRrNXVWM21fUUJjeTJrTENkc1MycTZ6MzJtNVNCc2gxT05RVUhUV21lUmxQemVIeC10ME9Gc2NwMW4wS1MtcVBFdzVoQ0VLbXBjVWI0ZXM5Z3QwY1FzbUVTdnBMc3FFVzRmZDBFRDl6dTlTX0lFUmhralBjQ0VBZjFJTUd5VDZOM05mUkUyTGR3RExFcGVn?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-12T04:59:04Z",
+      "likes": 39
+    },
+    {
+      "id": "p_travel_news_2839117420",
+      "title": "Лида официально объявлена туристической столицей СНГ на 2027 год - Tuda-Suda",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Tuda-Suda.",
+      "emoji": "✈️",
+      "sourceName": "Tuda-Suda",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbG1aNG1KTGhpalBaZDNjU3AweUowTHdmSUM1YndVQ0h4Z3BGejZyS3dnanpCQ1pZSTZvNElCaXFxUU90SDJ5RUJKRU10eXppem54bzdzUGkydjVETWwzUDNzRkRHZEFoZ29JS1lfcGo0N2MtaXdYWFdyZ2tQYlp0WHUyVWxUb2ctb190dVhBRDBwUTZVcWFDWkxBOVVNVkdyNU5JQU5wNlVkdXNFYXo3LS1R?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-12T04:31:54Z",
+      "likes": 24
+    },
+    {
+      "id": "p_travel_news_980396080",
+      "title": "Новый авиамаршрут в Дананг: сладкие плоды многолетней рекламной кампании. - Vietnam.vn",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
+      "emoji": "✈️",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEJXa0RMMWRiS0JsanhCTDNMdnhkTzJOd1hWcGd2akRYenh1dUVfaVlZLVJUQWE3eXdkcEtPZGE1ODVsWkZxdUxJcFRZNkhnbkMxUHY3MG5xMmJDZHVZTjFjOVc2UlZSb3NrRlJjalN3TDBCdktRMTZYUmxUSnE0REFIb3hpWTVROS1qUENvYXlWUFhBdDZ4bw?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-12T04:06:00Z",
+      "likes": 53
+    },
     {
       "id": "p_travel_news_3277240029",
       "title": "Почему Сапа возглавит тренд поисковых запросов по путешествиям во Вьетнам в 2026 году? - Vietnam.vn",
@@ -14,50 +58,6 @@
       "tag": "Путешествия",
       "publishedAt": "2026-12-12T00:50:35Z",
       "likes": 71
-    },
-    {
-      "id": "p_travel_news_2503406636",
-      "title": "Новый автобусный маршрут свяжет станцию метро «ВДНХ» и Мытищи с 19 декабря - prospect.com.ru",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: prospect.com.ru.",
-      "emoji": "✈️",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVUdXNmtWb0hZWmlIdkFzaTNHblcycl9hbEVZOWFOdlV1b2lJVnNBaFliU0VNMVFtajRFT0taYzRQaWVIYWNQamdwdFR4MlR6WHlFM3B1S05ubS1zbmxTa3Q1eFBSWkk5SDhqYVpqWDJCTTNLMWNqSEt4cXRzNFJ4OHJxVFVTYlhFaTBDV3VJdE5hQ1MwLTZqWDdCTVVKc2t0YlFodE5hY01OWjVyNWVFSmxPRmRYZEFhNmZhSHpn?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-11T23:51:57Z",
-      "likes": 28
-    },
-    {
-      "id": "p_travel_news_1042374757",
-      "title": "Калининград за 3–5 дней: что посмотреть, куда поехать и как спланировать отдых - ОмскПресс",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: ОмскПресс.",
-      "emoji": "✈️",
-      "sourceName": "ОмскПресс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNzQtQko3QzlEUTVFcFlOSjQxZHE2UFpCTFNfTnRUR2lKQnVURk1kdl9mNG1JeWlCTnlyQmNrOFZpd0FKb0E4N2FIVktCNFNxQ3VZb2JndjFINnMyeE5NSC1NZlFXenRpWnBhOUtnTWdnZTBRY0d6MVIxMkxONVJqUlQ0NjRFNDZhWERKcHl1XzIycDJxS2NNeEhzdExXSmNhOWpTd2lNV3hILW01?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-11T15:20:35Z",
-      "likes": 45
-    },
-    {
-      "id": "p_travel_news_197581193",
-      "title": "Туристический маршрут 2027 года: 11 уникальных мест Франции, включая знаменитую Дорогу Наполеона -…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Inkorr.",
-      "emoji": "✈️",
-      "sourceName": "Inkorr",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOazNYNXUyYmRZY0VrNFVOZVBWRmZEV1BOYTVneVNZQUo2ajNTZ08yUHhLUDd2LWFDRHNFZnpoRGhiSVg2MmVBRlN2VUlNS25nb1A2Rmh4S3RMcGl6cm5jem84M1Vxa21DdFE0b3oyTGlFT3dwMXhJTFAxNkhDZU5kMkcwYTlKbUg4WGxJVWNpX1ZIdEtYa1NqSDgtclhLZWFPSWxaUkRSVm12VTRmdURkWEtydUw1QmxIRkV4aTctbnk4R1JFeXfSAcsBQVVfeXFMUE55ZlB6cEt3eXBNMU9kcEsyQ1l4OFc3U0w5WHA2YTJKaDRtbkl3cUdjMVpHZTBvcThxc0RaNTQ2V3hva213VFFlTEZ4dkRvZENTa0x0MjlneVJVRWpzazhRWDlhZUNKVkdfTVN2Wnlsc2I4NHN5VHo3VFQtc2E0blR1bWRzRmJmNzJWR3FCOXVwaHNoNkVONl9qOUlPSlBPVlhBYTFrMjVPUWhIeUd5U0ZXNUFvWTFZU1VrOEZ0MHlxOFc5VDVVb3NZSXM?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-11T14:36:49Z",
-      "likes": 17
-    },
-    {
-      "id": "p_travel_news_3844837437",
-      "title": "\"Маршрут Наполеона\" признали лучшим направлением Франции для путешествия в 2027 году - УНИАН",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: УНИАН.",
-      "emoji": "✈️",
-      "sourceName": "УНИАН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOFJxbTZjbFp6M3h3akVSRXZYMGt3b3JLZTBfU3g5c1BvYTRocXVMOXloOEZvVnRwQ2xSSElQT2hLTDJaTWdDT0Z1Sy1yUXJrWGFkdV9jaXloRURMT1Z6YTM5WXNwc1JmajZ5Zk13RjZPRUdGMWctcG1KRHlReklQN0lLdmRjMzVvRW5LUF9iU1o0OXRsWjJpSEhHLVlvNzFzUTM5REhlMUs0Z9IBugFBVV95cUxPc05DQTUtdlNOVUk2UjBGRlBiRDZQeFgyTWRUVEhESnFvbmlEaXctaWF4Q0MwU3B5SWxReUNWZnVWekZtaTFHcFBGVEJxSW1lWS1hQ19BdHBHN3FsZzdKSUptbXdOckE3M0NtRTNOS2U0SjBQU2c5MWptVGNZZU5RRGo5UXp5VVN0RDVONjhGMXBTTHdvang4VjJ0NFNHZDBPMjNDbnNXWDNGWFFoM2J3ZlBUb3ctQmhjNnc?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-11T14:02:00Z",
-      "likes": 40
     }
   ]
 }

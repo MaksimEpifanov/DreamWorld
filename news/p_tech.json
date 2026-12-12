@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-12T01:28:51.985417Z",
+  "updatedAt": "2026-12-12T05:49:29.918790Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_2185150093",
-      "title": "Технологический сбор: вырастут ли цены на ноутбуки и смартфоны и что учесть производителям и импорт…",
+      "id": "p_tech_news_4205097833",
+      "title": "Интегрированное охлаждение чипов: TRUMPF создает микроструктуры сверхкороткими лазерными импульсами…",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
       "emoji": "💻",
       "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdWwwSVFkR1RfMVl5ZzBfYjlGVV85UFI4M29qSmQ2d1hwdnRMd0xQa25zREh3Z2dXVUdCOXdmdXQ2U05JOUktNW41MUFaS2YwUEc2TUliSDVpM0w3QmtnS0k2RUIyYUpjdzh1X3V3ZUQ1T0ZkZU9DUnhqZmRSRDFQZ25PLXRvU3B2bFM3aXUtQUZodVZWbkFpejJlTDFRakFwanNFVFJxZGhOZWd2dlRha1Zha09mcklLbXhLei1VRzgwTHN3bUhGdjdRem9KRGlqOHMtcWRHN0RnZw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM1hYUGIxcmd0bzZtQkh5ODhtUm5GWWFMbGVKLUVyQXZNbmRlQzAyNWttemxPYjlRMWg1QVowRTRBZGlGS1lldjJONk94MHY1RUFzV0ZEa2toNnBGTDZOZWd6LWRaM3Ridl9kT1dtSVdKNl9hQ3F1eHZrVU5Nb2JUMjJrcTZ4RnQ3enZ0V1hTc2RmSEYtMy15TWd5RHJoa01vU0s4V3p5Ym5jUWZHM29qSk5YVjFZMmI3RU5pTTFGYlExX0YxTFZGbHUwekdFMHdDaFUyZHhKYw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-12T00:01:47Z",
-      "likes": 21
+      "publishedAt": "2026-12-12T05:32:48Z",
+      "likes": 24
     },
     {
-      "id": "p_tech_news_234890199",
-      "title": "На новогодней елке «Яндекса» можно создать и оживить игрушки с «Алисой AI» - prospect.com.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "id": "p_tech_news_1397775441",
+      "title": "10 прогнозов о мире в 2027 году: от «единорогов-одиночек» и «контента ручной работы» до агентов искусственного интеллек…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
       "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWHJPNEhfc3R4M1lsYmg2WjNwcV8zUUZzRmZLU2xDVUdpWkp4Ymw2NzZQUUNnUS05SUpvZlFkUFBMWm04SXVBTTlOcmNSQjJMQUZBS3MwZ3FPbmh3YjlzOFVHNnZoU3EwWWxKazV3VWd2d2hzc3oydktneDBieFEtc3dZcm9PeHBOOGNYSnduTVN3ZDlRM1RWdFFsMm00ckhzMTZ1elAxcXBnZm5QSXFWbGZ3?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQmROaDk1Zm5KS01FSEFrenRHMU5lOVRTd0hWTWVPUnRKVVpsdU02MF96R3duZWF0N284T0xkVmdHOEpIY3dHV2J2enh2VWdMX2FVUm5tVDNjOTJQT1ZhMEVPeW5rTWFyRENMMzQtVnNyTXVFLUFWN1RsSmlDOUZsejRkOEM2dll5R3pneVNiMzhqaU41b1Z6Z09BWkw1cmRuVVd4R2VHdmp1M0Nfd3RPMA?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-11T23:53:24Z",
-      "likes": 11
+      "publishedAt": "2026-12-12T05:18:10Z",
+      "likes": 91
     },
     {
-      "id": "p_tech_news_67044119",
-      "title": "ОВЕН выпустил контроллер ПЛК110-ALTA с российской средой разработки AltaIDE - RUБЕЖ",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: RUБЕЖ.",
+      "id": "p_tech_news_1830711820",
+      "title": "Samsung и Verizon за запустили сеть vRAN на чипах Intel Xeon 6 - Optimism.kz",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Optimism.kz.",
       "emoji": "💻",
-      "sourceName": "RUБЕЖ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMVZIWXU0UGx5UkVmeHUzMWt2OHhFQ3dxc1RaYUwzT05qMVVmLVJmaFlkYTNBMEZEcHhIaThKbHliQzNJaWVSNmFMbENBQ0dENHV5REZ2eW13cjJkRDRYVHZYeFBCOG5zMnVmMGQyTHFXX3IybXlERFY1Yl9VOWxXS01PVVAtM0doOWItTVl0UDd1aW9yMDhHNFhrOVhWU2JKTlhwR016ME5LVV85ZXRubEhOSnVSQQ?oc=5",
+      "sourceName": "Optimism.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmJMUTFuR3VIYkVBbkJCN1hiNDhZaWFxQVhIUVg5ZktZaVhmaXVINzktTTc2RGdRTEYtMmxSdkhYOXZ3OW5WMUJ5akV1ZVAxYWY0TVk2aFVBWG85am82R3ZPcHZ0Nm91SlpCVTFPQ0I2MV9QUXVlV29rVWl2YlJlZVJUbEFSRFozT004MllHbS0yTE9fTXFPZ3hn?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-11T22:56:26Z",
-      "likes": 48
+      "publishedAt": "2026-12-12T05:11:25Z",
+      "likes": 56
     },
     {
-      "id": "p_tech_news_884081347",
-      "title": "«Роскосмос»: ИИ ускорит создание Российской орбитальной станции - TelecomDaily",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: TelecomDaily.",
+      "id": "p_tech_news_2219893454",
+      "title": "NVIDIA объединяет людей и роботов для перезапуска заводов США - Optimism.kz",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Optimism.kz.",
       "emoji": "💻",
-      "sourceName": "TelecomDaily",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNU9WTVh6dUlhX3hyOTJGMWRTOFZ5cG5FNk1lRVVwbHFRV0ZoZGFWdHI1TGNmNEhPZ3FCa211YWpLQWJUclhra01nV3RvdUp6eGhIaTk3RXdOWDhaVUFUQWZnY08zd1J3YW5HbVJmbTNscjVYNUJtVEhOaWJUWFJVeFRsbkJDM1ZDQ1FTNGpfOU0tbjlfV1RFVjFvNm9JUjBN?oc=5",
+      "sourceName": "Optimism.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ0gzTnlhY1k2QkxZNi1EYi1hV0ZjX0hUWTU2a2NlV1hNTXFMNjhyelhkVzJJaHA1ZWd5WFhWQnRic0JlQmlDSF8zZFlfRVd2Y1d5ZEs2R1lKZC1OcU9QRE5mTXpzbHFYeDZVN040blViZjgxU2IwUVQ2Xzh3SHZaVVlPVzBwTzZUU0VYRVpsZDIyX0tDbGlybzlQS2E?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-11T22:21:08Z",
-      "likes": 84
+      "publishedAt": "2026-12-12T05:06:23Z",
+      "likes": 80
     },
     {
-      "id": "p_tech_news_1601014939",
-      "title": "Xiaomi может первой выпустить смартфон с новым ИИ-сопроцессором Qualcomm Firewheel - DGL.RU",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: DGL.RU.",
+      "id": "p_tech_news_2073700564",
+      "title": "Xiaomi может первой представить смартфон с новым ИИ-процессором Qualcomm Firewheel - Свободный взгл…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Свободный взгляд.",
       "emoji": "💻",
-      "sourceName": "DGL.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5OUVh4aDloamFNRmJRN2R3TXphcnFWcHhpcVh2UzUzUFVmMU1MXzRvN3VwSGxTa3BhLURRcnlMSDJ1TmtXdF9zc01yaEZPUjZkRDM4VXdMV3VvTUdkQUV2QUhJNGxza0pzYmF6c0VtODlkV3ljdXktRHhKMA?oc=5",
+      "sourceName": "Свободный взгляд",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRkRqZHdfcDdjalFoQmhlb0FWTml2RVZUcVNEalBVRTVhSDZTaF81c1h0X1N4eDc0Ym10c1lmdzVSMGRmcGQzaWFPOUh2bnAtcWRUTjhsWXlyTjAyTjBhQVMzaWs1d192SnpVZm9XMDJOZjZ1QnZhUmxNZi1VWXlUOTE4ZWJMRmRsS2hxYVpKb20zVDlUOFRQWVlIanhRQWVzaE9mMHN2WDU2NjZzMVlONEhVTlY0UzlnOEFaSm16QQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-11T21:47:50Z",
-      "likes": 5
+      "publishedAt": "2026-12-12T03:10:18Z",
+      "likes": 74
     }
   ]
 }

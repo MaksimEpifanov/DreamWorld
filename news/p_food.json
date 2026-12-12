@@ -1,9 +1,31 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-12T01:28:51.985417Z",
+  "updatedAt": "2026-12-12T05:49:29.918790Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_3954931912",
+      "title": "«Кулинарные приключения Донала в Азии» — расписание на ТВ Mail - ТВ Mail",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: ТВ Mail.",
+      "emoji": "🍜",
+      "sourceName": "ТВ Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qQ2EzZEJzUUJSTTVLSEVpeDFlZVI0SUM4Ymt2RmZYZmlUQXhCNWwyOEUzMURRSjVqZWtIWThvV0VRWlkyRzNwTDJtS0drand4RHBZbnNTRlljQ19aVkh0OUVPT2xxeDlJY1hJ?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-12T02:12:36Z",
+      "likes": 8
+    },
+    {
+      "id": "p_food_news_3010573523",
+      "title": "Хруст снаружи и бархат внутри: привезла новый рецепт картошки по-деревенски из Беларуси - PG21.RU",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: PG21.RU.",
+      "emoji": "🍜",
+      "sourceName": "PG21.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBCWWhmZGF6MFBXYmN1RklsLUdUNnpqcjJMRHl3cWluQlhfNkIzNmRJLWhkNE54SXBMS3htc3RiWW4?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-12T01:53:51Z",
+      "likes": 17
+    },
     {
       "id": "p_food_news_2605530920",
       "title": "Готовые новогодние блюда из супермаркета: можно ли доверить праздничный стол ретейлерам - 78.ru",
@@ -36,28 +58,6 @@
       "tag": "Кулинария",
       "publishedAt": "2026-12-11T17:39:16Z",
       "likes": 9
-    },
-    {
-      "id": "p_food_news_2916756444",
-      "title": "«Каждый день — что-то новое». Как известный шеф-повар служит в 3-м армейском корпусе, воплощает сво…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: NV.",
-      "emoji": "🍜",
-      "sourceName": "NV",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZFB5WUNkbGxZOU53bzNzeGlYeGxVYmx0anB3LUlreWNLMVlnZDljdzd0TVZfVEI3eExFc0R0cDJCaXlvaWNabFloWHF2dFZXVTYzOE1pcU5QU0dwbklTcDZwQUhlcHNrVTFKbkdzanpMUVNBOUdTYUJjcFlVMzhZN21HcGRHb1ctQ2xTa1BhT00yU0FGVVJQUTU3VTVLenpNbVpCb194SmdSUENPalhHSjZydHN2LWVmM1p5VEhIY3lnSDJrWDFydHhNZ25CeVlw0gG_AUFVX3lxTE5qT1VveTI0R3N4dWs4QjZ3MWpMNXozUG1vZ1ZkQkdaMjI4SVpXMDhJZlJwMmkzcXUxa0pEaDZNRkRQZVlPY29xNWNSYXF6TmNrVHhBMEhWWUhjZERNaDZ2YmprMFQ2OC1naXQ1UTZiMFBCVlFvUGZyZHJOT1hnVGZhd2RfOFBpSHBiM2NwdEoxZ0hCdmp4cklhcUM3WXlXY0VfZDFjV0pCUWxpVkNyQnB6SlExNlBDMUFOeU11RTl3?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-11T14:46:00Z",
-      "likes": 83
-    },
-    {
-      "id": "p_food_news_620725748",
-      "title": "Голубцы с грибами и блины с тунцом. Какие еще блюда будут на праздничном столе у Оксаны Вояж - Горд…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Гордон.",
-      "emoji": "🍜",
-      "sourceName": "Гордон",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVTUxa0RWdGU0TTVXamN1dEQzWmtBdFdPZkVnZktSZUswa2RuTUk4dVkzMkk1R0xpV3d6RHZMbUlvSVhFTjlaRnVEYkhkbmZXbzh6Wllzb1NCME1KTXFLSFpPaFlTYk5GS29oZHpKY3BZMGI4U3daOHJ2bUFWaTVTOC1SQ3ZYRE9EcTZZSFFoaW1ndDBWUXNTdElvUndvaXlEMXUwZ2t6MzN0MmZfNTJnbmZWS0ZlTEFrZlNoZV9FZTJabFRLWXpqYmVod0x3a05aaTVKQ0VnM0RVZF8yLVJGb2VzNlJqbGxBOWtrUlpR0gHyAUFVX3lxTE5kRmRmajNDLWN6aVhmRHRTNFZacFZDQmN5XzZUN29EVlpGUXhUWjlOU2hvMVhaSVdOODFUaUVKMDZyNk9qYUtxZ240OFpvZlRLbmxnZHR6SER0RkNGLWlqQVZ2TUtRNDU0MmFSLXo4b1FNV0RmRkVZRjJ3S2R0M3FkNnFudWt3Y3dvclNPbEFXd0U3UkRKVTBneE1fQzVXNThDYXRORVNfZ3EyYVN4RExuR0JaTTBsbUp4VjJISktuRldQNmQ5NUwzcmZ3cGI0OFNNejhsY2wyR3p5bUNBaG1JWENpUFNVQzhxYTNsSTBzVFVR?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-11T14:35:31Z",
-      "likes": 16
     }
   ]
 }

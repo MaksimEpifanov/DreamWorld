@@ -1,19 +1,19 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-12T01:28:51.985417Z",
+  "updatedAt": "2026-12-12T05:49:29.918790Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_1550887493",
-      "title": "В издательстве «Беларусь» вышла новая книга «Курган Славы — сакральны сімвал Вялікай Айчыннай вайны…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: СБ. Беларусь сегодня.",
+      "id": "p_reading_news_4247430772",
+      "title": "Книга «Бродячая черепаха» и её путешествие через Вьетнам закладывают основы культуры чтения. - Viet…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
       "emoji": "📖",
-      "sourceName": "СБ. Беларусь сегодня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV0cxaGxMZDJyV3NaWnl3dTB2RHdEdnQ2RTgxcGZLV1UxRVIyUWZjbnY2a2c5WVp2U3IzakZJeXpWRkZueUZtMG9Eb192eHBrWTY5ZV9XS3dKMUw0Z2xSSXR3ckRfR2Z6cXZlTEJLd2tvR1VWcDN1OXpHUnhuUVYtck9xUThIN0RFWXB6TjJpcGZURWF1QUNNYVNpUEVXXzBwdHRMTGJZZm1Id2d5YlhnU1o0ZzhuNDE5Rm9xNGJhNE9YNmdZZFHSAc4BQVVfeXFMTVM1enRIT0w0YVhFU21SV1lVbVF4ZHJ0WC13RU83elBaQ0l4VHEtT1paZ0V5ZWJOXzROTXdnODRZWXJETHBZc3JVRFhIRFhnek9fWDc5a0NSYnVCT084NTltRVp5ZGJLUkJ1SG94cDJIN242WmNfVWc1bEE2RloxY2ZUSWx4eGxGeE8yLXluOGh5SDZGY19QaGZyTERONU5mSEtDWFExdDRROXgxWDRhUGZSam1id05YbjdsTWJ4SFR6SGNqdER5WExMTndLOHc?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU1dETDNGSWVGemQ1b1N2ak9pMEozOVhHYVRBaVF4V3pPb1RPdkZ1RzY1bVFMeFJkdV94bmRWd2dZRUNQX21JWk1FS0JVV1Y5amc0VW13UHRISXZzNjlfVUtsN3hOLVktdjNLQU1od09ieG9YVVg0M1I0a2VMMnJrenlzdTh0TnVBMUdiYg?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-11T16:58:27Z",
-      "likes": 23
+      "publishedAt": "2026-12-11T21:59:03Z",
+      "likes": 87
     },
     {
       "id": "p_reading_news_461585210",
@@ -38,17 +38,6 @@
       "likes": 42
     },
     {
-      "id": "p_reading_news_899976767",
-      "title": "«Севкабель» развернётся к книгам - Культура Петербурга",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Культура Петербурга.",
-      "emoji": "📖",
-      "sourceName": "Культура Петербурга",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00N2dUQXk1eHV3VlJWR082OWF5MklRTGtRNGtFQnF3bzlEeG11Sm5XdmcyZXE2MGhkVThkWGtwNV90NFVWbF9lQWVaVHBBOUpDdUNTbEhPSWhsMml3NHJwUFRCM2VqOWNNOU16NUhFakc?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-11T16:18:05Z",
-      "likes": 34
-    },
-    {
       "id": "p_reading_news_3260107790",
       "title": "В Издательском Совете прошел круглый стол «Литературные журналы в наши дни» - Официальный портал Мо…",
       "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Официальный портал Московской Патриархии.",
@@ -58,6 +47,17 @@
       "tag": "Книги",
       "publishedAt": "2026-12-11T15:54:03Z",
       "likes": 46
+    },
+    {
+      "id": "p_reading_news_354075059",
+      "title": "Читатель Толстов: книжные новинки недели с 7 по 13 декабря - Вся Тверь",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Вся Тверь.",
+      "emoji": "📖",
+      "sourceName": "Вся Тверь",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUUdHQXVCVkZmbzc2VDBjUlBkR1BaZEVKb2JEYUdYWXlmVVF2QWF1RENNRUZPTDV0eFVWOFRXaGZUTzg5SHZGenJGQU9HaFluWXM4R3BzT3lsNlVzUU9KZllwTTExbl9ZbW9ubDJvZHRJTF9PRFlCcGdRdlJlZVd6Wmt3UXFfeU9PYlhVYk5lVWI4cFJWYWZ3ajctaHJqNzY1cDlEUy1XUVBJbTVLOXdCS0sweG9ySjdLY19neDhsa2pGdw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-11T15:11:28Z",
+      "likes": 77
     }
   ]
 }

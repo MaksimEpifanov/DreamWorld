@@ -1,9 +1,20 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-12T01:28:51.985417Z",
+  "updatedAt": "2026-12-12T05:49:29.918790Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_music_news_1420359315",
+      "title": "IU неожиданно удалила свой аккаунт в Instagram, намекнув на возвращение на музыкальную сцену. - Vie…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Vietnam.vn.",
+      "emoji": "🎵",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb0hHdGpnTlI3eUxTNU1fTUU2V0llSkZJS1FLM1RnX0xacW9EN2NYTVZQQ3JoUFF3aHc0T3BQSVJua1ZTNlhkSzR2NnhqOElvV0diX0tONGJ4Mms5TW11YVdSa0lpRU9ZdW4zTkxpVWJ5amRZZmc0VjNnQ1hNdk45M1VWTUhnWDVGUi1fR3pERkRwcE1hSW5rb01pMTY?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-12T04:22:19Z",
+      "likes": 8
+    },
     {
       "id": "p_music_news_2569537665",
       "title": "Vulvarine раскрыли подробности своего нового альбома - Astarta",
@@ -47,17 +58,6 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-11T15:27:08Z",
       "likes": 59
-    },
-    {
-      "id": "p_music_news_458206440",
-      "title": "Лайв-альбомы Twenty One Pilots, Black Sabbath и Ricky Montgomery, а ещё Bring Me the Horizon в филь…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: 2х2.медиа.",
-      "emoji": "🎵",
-      "sourceName": "2х2.медиа",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DUnFTalc0LTluTkpVbzl0cC10R29US29vdDQtQkg2ZGlSVFpudlNod29HVHY0QWw5S2tqOW5pVHQ0RHp6bHAtX3QxV1M3am1p?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-11T14:26:01Z",
-      "likes": 88
     }
   ]
 }

@@ -1,9 +1,20 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-12T01:28:51.985417Z",
+  "updatedAt": "2026-12-12T05:49:29.918790Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_342157012",
+      "title": "«Главная ошибка — пытаться сильно увеличить сбережения». Финансовый аналитик рассказала, как убереч…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: 86.ру.",
+      "emoji": "💰",
+      "sourceName": "86.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wUWJxNkRnNkZfY2k0b3pDUW42N2RhRkp0MXYwcUxxcEdrMFd5cnRzVUcxem0yUWpTenBYYkhZVmRpU2VLYS1jTTJTVWl3LV85UmM5VVZxU2RMcHFfeWc?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-12T05:00:26Z",
+      "likes": 46
+    },
     {
       "id": "p_finance_news_2117018326",
       "title": "Парламент Болгарии принял бюджет на 2027 год с дефицитом 3,5% ВВП - InvestFuture",
@@ -47,17 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-11T13:30:00Z",
       "likes": 77
-    },
-    {
-      "id": "p_finance_news_1016899329",
-      "title": "Кинолекторий «Письмо деду морозу. Финансовая грамотность на большом экране» в Москве - Мои Финансы",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Мои Финансы.",
-      "emoji": "💰",
-      "sourceName": "Мои Финансы",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPam1zZkJqY2oyMjhZdFFOR2pMSWxDOHowSHV0UjMxbHJFWmpxSkNjeTVCOFBLbXAwckJqOXptc1dzTlNCTDBJVUpRSHpQbWpTNjFpTVJUazVCdDlSU0x0cEJwUkt2S2xyWmxzOWxObmtFeE92QzRqbVVLN1VvS0lUOHQtWEg3cTJNYkJXR1dCWkNiSFVQTTAxUllrNWRHYVRiUl9vRkpDS2o1NjdyaE9Sb0x4RDhENHNDWlNESVFtMFpCeHlSVGNzZHNrbklLVVZ3ZlpGUEFB?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-11T10:30:20Z",
-      "likes": 81
     }
   ]
 }

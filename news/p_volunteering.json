@@ -1,9 +1,53 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-12T01:28:51.985417Z",
+  "updatedAt": "2026-12-12T05:49:29.918790Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_volunteering_news_1466659848",
+      "title": "Житель Мамадышского района получил республиканскую премию добровольцев - Телеканал Татарстан 24",
+      "summary": "Помощь людям, приютам и природе. Источник: Телеканал Татарстан 24.",
+      "emoji": "🤝",
+      "sourceName": "Телеканал Татарстан 24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOazJRdFl1V3NzSEZvdE1ZeFd3T3RtRDRHRWJwUXdTandzenBPSUJ5cTFyYktsM1pCSjUyVnN6OE5GenFRd2NyOVB2blloNU8xMEdwY0tXM1FQWWRkcUZUWjlEQ2g2NU5QbW1taXZKanJ6Uktrbko5ZERJOXRFekhta21FZGZmeHdJRDB4OThuWHNOcVBmYk40WE4tQnA0cmxTcHhnbGRRcmVURDg?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T11:43:00Z",
+      "likes": 80
+    },
+    {
+      "id": "p_volunteering_news_3632191502",
+      "title": "Подведены итоги форума #МыВместе - Агентство социальной информации",
+      "summary": "Помощь людям, приютам и природе. Источник: Агентство социальной информации.",
+      "emoji": "🤝",
+      "sourceName": "Агентство социальной информации",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeGRXcDV6MFBYaUtUblJYSGNDbE5HLTk1Z3V5azRRYzAxLXhfN0ljbTNpbWZYblF3c1J5Q3F4em9VeG5hTi1SNERwd3hJVkpIMVhKcmhtMDZTT3JUZG80REdNb19hQXNkTXdvNXlEeFV5Snp6R2J3emw3WXhtZTFQWmhWZTRzOWhfUmlOUnVEVU9hLWZ4eno4MlMxcEVPWk1scUNsMTNFdW1IenhzTzRscGF0M3FocW4wZVZCTVl2c01UMGpOSDJxaWFzNEhfN25TZ0FZ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T10:32:31Z",
+      "likes": 49
+    },
+    {
+      "id": "p_volunteering_news_1445573755",
+      "title": "Забайкальский форум добровольцев объединил сотни активистов - РТК Забайкалье",
+      "summary": "Помощь людям, приютам и природе. Источник: РТК Забайкалье.",
+      "emoji": "🤝",
+      "sourceName": "РТК Забайкалье",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSkNyeGtuN01hWXEyRHM3YmI0dDFQVVhFTU85by1xemt1cjFlU0RzZ3FEaWREejFFX2ljdXhjRmtXZUhBM3otWTVwaDBDT0JlS29DQWxFdzBTY3p0NXgwS3VWcWdTSUpRSHM5dGdJSkhIYThaT3NSMG9rdjR6blFnMU1PMXBBdzFPQmpLWg?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T10:28:24Z",
+      "likes": 37
+    },
+    {
+      "id": "p_volunteering_news_1009818600",
+      "title": "В городской библиотеке имени Горького состоялся «Форум добрых дел» - Газета \"Город и горожане\"",
+      "summary": "Помощь людям, приютам и природе. Источник: Газета \"Город и горожане\".",
+      "emoji": "🤝",
+      "sourceName": "Газета \"Город и горожане\"",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVEpreGZpcWJGY20xM0RMdWdvWlhZWG14WlRUb0R5UFlzQ082YmdkdW9GeXBzX0RIZGRpQy1mVjVmN3V3cVZoTHRTMTk1Q1U4RGd5R3VUemlrSGlJMk1zM0t3S3M5eGlFekQzMlp5U0d4d1pYZXl3NnhZOTJBRDVUWXg0TGZNQlNlM3pDMGdUZGNiajVCek5v?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T09:36:51Z",
+      "likes": 64
+    },
     {
       "id": "p_volunteering_news_1998162291",
       "title": "От добрых идей – к реальным делам - Главные новости Рудного",
@@ -14,50 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-11T09:09:59Z",
       "likes": 73
-    },
-    {
-      "id": "p_volunteering_news_4049573510",
-      "title": "В Сургуте наградили волонтеров ко Дню добровольца - Сургутская трибуна",
-      "summary": "Помощь людям, приютам и природе. Источник: Сургутская трибуна.",
-      "emoji": "🤝",
-      "sourceName": "Сургутская трибуна",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObU11SkdKb2ROSFpfaUNSTXgwSG9NTHFaUFozMklqWmdDbEhpSm1QaWdlTVRRcC1uR05lSnBFTWU1Z0xQSm1ObDRlWTA4Zi16a1ItTjM2aXhaV0FjUm5iRFZ4YnhRNG0xVWcyZkJlRi1Mb3NmZlFkWFVhX2lINThfQ1dON2JBS3ZRWU8yNFU5LXJZdw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T05:42:18Z",
-      "likes": 35
-    },
-    {
-      "id": "p_volunteering_news_1923874617",
-      "title": "Около сотни волонтеров посетили приют для бездомных животных в Красноярске - Новости ТВК",
-      "summary": "Помощь людям, приютам и природе. Источник: Новости ТВК.",
-      "emoji": "🤝",
-      "sourceName": "Новости ТВК",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QOGI1UzZERF9MRkNyRVB6U3gyN2t1UURkQldlUm15ZUlvNmNQQWVmalgzR2tNckxBLV9mNUllckxzTWtfallmOVpoZDJzZ25ydGxXcjVB?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T04:47:00Z",
-      "likes": 44
-    },
-    {
-      "id": "p_volunteering_news_1750890920",
-      "title": "В агрогородке Октябрьская прошел областной слет «серебряных» волонтеров - VITBICHI.BY",
-      "summary": "Помощь людям, приютам и природе. Источник: VITBICHI.BY.",
-      "emoji": "🤝",
-      "sourceName": "VITBICHI.BY",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMmpSdVptakVhTTh0bFNsdC0yLWhNMWFiRmJERm90M0RyOWF4MTJIclhjSHNybWFRN0IyQkkyUzNwdzBBcVJ2dGN5QXhDcUZNSmJpR3g0OU9jVkl3Mk5kZ1k4aVdmOURVTlR1VlJpcm1WbkZyNnVhTU1tYWZ0MFM5bVVvend3U2pBY245bzRlXzU4dlRBUWNNQmNHaFJDaXhIVXBoMEV6YkVYNlVmY2s5SUNMb2ptZw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T02:17:30Z",
-      "likes": 38
-    },
-    {
-      "id": "p_volunteering_news_127124421",
-      "title": "Волонтёрство – благородное занятие - Белорецкий рабочий",
-      "summary": "Помощь людям, приютам и природе. Источник: Белорецкий рабочий.",
-      "emoji": "🤝",
-      "sourceName": "Белорецкий рабочий",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTFdzZlp0MTlra2dmMTRMM1ctblowTk1uMkJlUkVYSDFDaWJJVllXMHVWNkwxQ1A2ckMyS2ltbzJMSmZzZWVxa3lvWFkxeEhvdnNSazN6NldPNmNIWXVKVTgzSmRheGVBcHNnUXZVcFdqekY3UEp4MlBUUnVDYTY3YlVCNlRJUmtvZkd1UzRqT1huWEoxaHl6Y0d5NXkyZXZP?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T01:53:00Z",
-      "likes": 91
     }
   ]
 }

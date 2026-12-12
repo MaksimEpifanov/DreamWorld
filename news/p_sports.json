@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-12T01:28:51.985417Z",
+  "updatedAt": "2026-12-12T05:49:29.918790Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_1717582507",
-      "title": "Защитник «Рейнджерс» Гавриков забил «Детройту» третий гол в сезоне, Тарасенко отдал второй голевой пас в матче - sport-…",
+      "id": "p_sports_news_1501143237",
+      "title": "Себастьян Ахо обошёл Яри Курри по победным шайбам в НХЛ - StavkiPrognozy.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
+      "emoji": "⚽",
+      "sourceName": "StavkiPrognozy.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZWFKMEVjNWRHT2RnY1ppTDhaZWwzQXd6ZlY4blJ4RjN6ZmJNeWYySThuWUxXbXotalQxN0xhRkJ0VTFBZXNScHVKRHU5dVk4WXctTnoyLUN4d0VONGRGMU1pVEJIOC1wb280SmNheEZNU29CZl9ITThmOUxybmdfUnpkNU43Y0NSRWFIRmtNaGtjeXp4Z0tIMDAyZzRIZVF3RDFqVw?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-12T05:31:48Z",
+      "likes": 88
+    },
+    {
+      "id": "p_sports_news_2178399438",
+      "title": "Ахо обошел Курри и поднялся на второе место по количеству победных голов среди финских хоккеистов в…",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
       "emoji": "⚽",
       "sourceName": "sport-express.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQN1Y0RkJFbXI5SFlKWm85UUhXWTVsSE1QQWE0bUtPMnZ1MEpqQ3hsZklXZkk0N01FVmJGeWp1N1ZRN1d3MnFBd3I2SFAxdUtpT18wWV8wa19COHZObFVIc0lqTjJMRHNnSzhKX09VV20wX09mbEFFa0JNa25oMmgyczVyRDNYZnFVakJBV2hhTExoVnlqbG5CUkVvR21xWVliNUtxZTl6YnlxZ3VjZmxkakIwNE1Ud3hNUV9ENXU4OEhGTFpNWmplNHZ6ZkliNUxtSDZDdS1KSVhaSlU5TmJwSDhwSEhrTHBON0NrOGd4NUZucHhVbDJ3?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUld3MElHamxJOF9zQWJsUnZLUXFLTEpsQVp2WXdoLWZuNGtJS3QtYVBwMXZNYV9CSkhBQ0htNE1BLTRuYVhJR3VCd3NGeklwWnA5S3JCZWl3MGNnYVV4aWpoRTEyWktaV1FveDQ2aU1fRnc2X3BESnVLVUF6d3VBd0V0RTZQbFFVZzVzTE1iZmwzTEw0VjhvVE1YQWkxOWJINjBCbFlXMnVsN2Z1a1RzUFE0enJtcnM1VVl6NXVrRFNCUGd6Uk8wX1dkdzRJVnM0QkFBaTRWUlNpVjNiN2xoeU11Y2kwd1hyZkNZRGhjbHNqcGlxbER4V21GeThCdEk?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-12T00:49:00Z",
-      "likes": 39
+      "publishedAt": "2026-12-12T05:24:00Z",
+      "likes": 18
     },
     {
-      "id": "p_sports_news_3134069300",
-      "title": "Тарасенко набрал первое очко в НХЛ после возвращения в «Рейнджерс» - StavkiPrognozy.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
+      "id": "p_sports_news_3600758263",
+      "title": "«Рейнджерс» победил «Детройт», Тарасенко и Гавриков набрали по два очка - Советский спорт",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Советский спорт.",
       "emoji": "⚽",
-      "sourceName": "StavkiPrognozy.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT3QxeklSZTcyeGNvbnQwUEhZLWRuT1VMb1N6VDE2XzBaaDNEV1VJeHI1bHNnbFlKSjdSWkxSRzFLcXJVRktNbnBnZTFMLTdRM0NQRi1sR3lBOXloZkdYeWlUOTNwSlk3bGZycUlKTm1GNUQ5aVR0dTVNZENnSFdyMVJKamEwcjNCTkotQ28zSDF2ZHNvTVRpT3FNanFyUktPUGtvSmRiZWZsVnZjdWJqMFZ3?oc=5",
+      "sourceName": "Советский спорт",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZlZqWjVTZVo5SVZ6ZTZaNl9YeXRCb3pkUWxLdXFPSlZZUHBoZk41RjlzREREWExrU0U3UXhuV1lGWTA3Sm1teUJZMi13a2ZoRk5iX09uSW1GNnVBOGQxX0xYNER5aTRyQmdMOWxGY3VlRTBpenlyNXgyN0I3U2JiZXZpaVNyenRRWmZmRFdldWJaS3BPRlAxajF4M0hSaVBfUEZaRUZxRQ?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-12T00:46:30Z",
-      "likes": 43
+      "publishedAt": "2026-12-12T05:23:00Z",
+      "likes": 81
     },
     {
-      "id": "p_sports_news_4098205639",
-      "title": "Евгений Малкин ответил критикам на фоне яркой результативности в НХЛ - StavkiPrognozy.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
+      "id": "p_sports_news_887498532",
+      "title": "\"Калгари\" Шаранговича на выезде всухую уступил \"Филадельфии\" Колосова в матче НХЛ - Sport5.by",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport5.by.",
       "emoji": "⚽",
-      "sourceName": "StavkiPrognozy.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWHpKckQ2TERLcVlrX19PdVpKejVXR2RCblM4d1VBazlkZVd4Vlp6UVJIUWk3YlFETHN0NFJDWmtxbURfbjBwbXk0U3ZHcENQWUtadWtCOVVZQjhxZVBldGh0QU9jU0ZZQUJ2RS1BV2hyMFM1TkNvUklIMzNmX0xQdEt5Zjc3NnBVNG5qWjBVVGFyWjAyNkh6dF9CR3U2emVLd3VSb0pkSXVhNVJGbVBn?oc=5",
+      "sourceName": "Sport5.by",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWE5lejJ2NHNnSjA4VUdlRTlCcHRZRFN3RWEyUEdSQmtkbTBpRGhvc2J4WFdxX215VW40dkp1eG1oWGxCRndUTFRuNGJDMXQ3TlpXekNiYnpJWmxpVVNvNml3end6eWNCM19XYmRXaDhaZGp5OUZhNjMyWHBsckVYbUVkaVMxWTIxWlpLMGxQQVd1dElXcG5MbWpwVUhiODdnMHBfcF9LeDFlTDcy?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-12T00:06:36Z",
-      "likes": 79
+      "publishedAt": "2026-12-12T05:22:08Z",
+      "likes": 21
     },
     {
-      "id": "p_sports_news_2271797644",
-      "title": "«Сан-Хосе» — «Лос-Анджелес»: во сколько начало матча НХЛ - The World Inform",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: The World Inform.",
+      "id": "p_sports_news_3200158484",
+      "title": "Шайба Свечникова помогла «Каролине» обыграть «Айлендерс» - Советский спорт",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Советский спорт.",
       "emoji": "⚽",
-      "sourceName": "The World Inform",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWkxHZlBURlRMMk9wM3N4RGtLOF9mWDNiQ291MWQtQk9HNXNFWnRYenZvdzg3LVJnM3hTRFhIbDNHbHBZdWx3VEQ0d1RrLU5vX3JqUzh3Y01wd3c0U05zaFlIcUdVOGp3YUcwaWQxajM1MVN2M0JsWmlKS2R3bzZhZ24tNmxkazdlc1FPY3hpUTlybDM3Tmc?oc=5",
+      "sourceName": "Советский спорт",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU1Q5bkhLQnFCX3hmaWhYNzhCa3dxUUJteXZ5LWdzd252MHdNOVdpbFh4QThRellzUmktVE90Vlc4VW42SXI3bDB1b2lyS2JmRXIzcE1xOTBqZi1lQWRITFctdmUzMTYtaHBTc1NOdXBTV2VxYmNNNktRSC10dWRMUTdRSVctZGpQYUxvSlpRSWcyNkE?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-12T00:05:21Z",
-      "likes": 91
-    },
-    {
-      "id": "p_sports_news_3208866131",
-      "title": "Джексон Лакомб и оборона «Анахайма» переписали историю в НХЛ - StavkiPrognozy.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
-      "emoji": "⚽",
-      "sourceName": "StavkiPrognozy.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVlZHTER2VGpiWXdpWjlvVTZZR2IzdDE0N01PQy05NlRzTEJzY0t5QzJZOV8zMWlXUlJwcTZZbEVrUWRzVGltOVVlUjl4N3BubDVWSWJtM3RnZ0FkZ1dJX1pfQVl2ckJtRzBTZmRXZGMwNzlPZUFyRXJ2SXJiS3JXcWVBaXdKaDN3cjNjVmtiNHBRX1VKVU1jVFpiMnVUNjNKX0ZvaVp3?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-11T22:51:36Z",
-      "likes": 42
+      "publishedAt": "2026-12-12T05:14:00Z",
+      "likes": 84
     }
   ]
 }

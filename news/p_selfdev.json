@@ -1,9 +1,20 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-12T01:28:51.985417Z",
+  "updatedAt": "2026-12-12T05:49:29.918790Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_selfdev_news_4257166146",
+      "title": "Одна привычка выдает человека с низким доходом: проверьте себя, чтобы не совершать эту ошибку ежедн…",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: РИА Твои Новости.",
+      "emoji": "🚀",
+      "sourceName": "РИА Твои Новости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qcTNFbVRRaVZYaXd1OHNzdUxSbjNPT1RxLVp4Y0JQQk9SN2V5T3FKZFVqUUZ3ZHlTelJoQnF6RUVRaWU2b2JQOU5mcXlxT2c?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-12T02:35:12Z",
+      "likes": 29
+    },
     {
       "id": "p_selfdev_news_4086548664",
       "title": "Краткий гид по саморазвитию с ИИ: как превратить чат-бота в коуча - Cursorinfo",
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-11T09:45:10Z",
       "likes": 73
-    },
-    {
-      "id": "p_selfdev_news_3367828140",
-      "title": "Tarun Shridhar: Индии следует сосредоточиться на продуктивности молочного скота и прибыльности ферм…",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Dairynews.today.",
-      "emoji": "🚀",
-      "sourceName": "Dairynews.today",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbmNhekZ1Ty1GQUZOclRqWjl2bXozQ3JpQUJyVU8ydmFfSUJEekxPajhaMkF0RER3a1Y5NXFkTmZsNGdYTnpJZUwwMEJJSzIwWTl4NHdmeFlYMnNjVTBPUjV5OWVCUkIwOGRKMzl5bDdETnAzRV9MNWVWeWRxdlRxRTBvb05qcVlSMlBmbDJnQkJ1RGt1WFV6bnJ5YjRWdDE0emp3NjByQmx0TlgtckVrM1d2c2dtdG9EZVV4WWpR?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-11T09:27:24Z",
-      "likes": 65
     }
   ]
 }
