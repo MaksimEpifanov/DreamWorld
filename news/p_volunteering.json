@@ -1,9 +1,20 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-12T10:30:52.231884Z",
+  "updatedAt": "2026-12-12T14:45:40.539546Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_volunteering_news_2154941265",
+      "title": "В Череповце прошла добрая акция в поддержку приютских животных - Официальный сайт Череповца",
+      "summary": "Помощь людям, приютам и природе. Источник: Официальный сайт Череповца.",
+      "emoji": "🤝",
+      "sourceName": "Официальный сайт Череповца",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcm5QVXUtZzhZaFpaczk2WEFUNy1sTDJFZUtmMXJIRzctam50RUZyMENvbDhIYVM0Y1hwb0FGOV82LXNQM040ZFFaaVpOZnNMb2Y2cTR2VkVQR3Y1Y1FVNWVYSUZHRmFvLXpzVEpJTTA0XzMxR1Z3Zy1Nck9GcF9sUnBtQXdzNFI4YXU2UnFLQmhpM19mQ1Z6Vjd3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T12:01:04Z",
+      "likes": 30
+    },
     {
       "id": "p_volunteering_news_2752868917",
       "title": "Тверская область представила опыт поддержки волонтёров - Твериград",
@@ -27,6 +38,17 @@
       "likes": 19
     },
     {
+      "id": "p_volunteering_news_67154621",
+      "title": "Пример волонтеров сосновоборского храма вовлек заключенных следственного изолятора в помощь бойцам…",
+      "summary": "Помощь людям, приютам и природе. Источник: Приходы.",
+      "emoji": "🤝",
+      "sourceName": "Приходы",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdEFJaS1XYlQtOWtSZkJUMzhKY1NndEdFQ1RsMmVhbnpDNlBmejVXWEpJOVBSYlRXS3U3dDhSVnVHclI5YVFQakh0WllGdDJNcHhfRV9RZUI3bDJOemlVMk1pVGZVSnp4NmlNWmxqVGEzRXBBbE1TclVPQWRNZ0N4SFVvZC1pVWc5NF81Mk1QSS1QeTFxaUFsWUtMQ0dHTHVGY0wxZlpoN1lrNEgwTkw2cFRKOXg5am9GaDlCZ1UyUm01YmQ4TU1xZlgzTzZjRDVsdlpaalZtTQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-11T23:47:00Z",
+      "likes": 45
+    },
+    {
       "id": "p_volunteering_news_896080657",
       "title": "Епископ Братский Константин провел 10-дневную смену на Донбассе в качестве добровольца Патриаршей г…",
       "summary": "Помощь людям, приютам и природе. Источник: Официальный портал Московской Патриархии.",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-11T16:21:45Z",
       "likes": 16
-    },
-    {
-      "id": "p_volunteering_news_1522843742",
-      "title": "ФОТО Airējam māju kopā! В трогательной атмосфере прошло благотворительное мероприятие, организованн…",
-      "summary": "Помощь людям, приютам и природе. Источник: rus tvnet.",
-      "emoji": "🤝",
-      "sourceName": "rus tvnet",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYW53ZVk2VjBZWWdNRFEwZl9aY1U4ajZ5SVlZbzBWcXZGMW5oZ3ZHMVJxcWtSc0xwWUJkWWE2WGdoR2w3UFllNkREQUV3SXY3ZzI1NkU2Qlk4T0xhSWZpSE10NEhqOWItUEZiSlZMZUUtLWZ5XzVrc3c3U0NjYWJXZ0ZoWC03ZkFMTGFXY1Q0TmZHOVFjTnNUUHlpLTdILWtGTUF0YWZYSmFUM0tiMGhwS1RYc1FGSG11RW5vYTZBNF8wWFRGNExsRFZxeC1BNWtnZjliU1RhdnVUVEFwZm01aUg5Znp2UDdG?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T14:54:13Z",
-      "likes": 69
-    },
-    {
-      "id": "p_volunteering_news_978513892",
-      "title": "В Перми состоялся концерт ко Дню Героев Отечества и Дню добровольца - Правительство Пермского края",
-      "summary": "Помощь людям, приютам и природе. Источник: Правительство Пермского края.",
-      "emoji": "🤝",
-      "sourceName": "Правительство Пермского края",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb0xvR1F0YmNBamFPaEktMUw0UVJtY01oMlIxakJydkZIZE41QTY2TnhEQ2RPSGQ4UVpUWUlIcFNUZ0JxVmFsUjdaamN5dFZOSU00c2RTX1lhdUtSbGdpZWFKQVVMMXRvcTJNaG9rRUVsbXlYcm52d3ZONEl3LUVUMXljRGdMakEyT0pZZGxnbUxNclJvUzFDUXN2TWE2YWhv?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T12:24:49Z",
-      "likes": 60
     }
   ]
 }

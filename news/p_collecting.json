@@ -1,9 +1,20 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-12T10:30:52.231884Z",
+  "updatedAt": "2026-12-12T14:45:40.539546Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_collecting_news_3110081864",
+      "title": "JoyToy показала распаковку фигурки чумного космодесантника «Гвардии Смерти» из Warhammer 40,000 - i…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: iXBT.games.",
+      "emoji": "🧩",
+      "sourceName": "iXBT.games",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQUpVMWZpQ1NTeVR2Nm9rcG4xZXJuSE1nRUNJODUwQ1dQMFJOUGRGbjNHY1FRMHhBUTh2QTNBaU9VWWFRc0NJU2p6bzNydTlLT3lRanBDSVBPWk9mNFR1S2c0bjJ4ZDhlbDdNcmdrZ3BRQURDQTB0VGVxWWxnM09vdUo3S0gwek51eU1qYThXRzVSZE5LVl9fNTZJX2J6LXliNlRFaXM5dldZV2xHV2xBYmpoZGZuMzV2Qk1KWFB0emNrMnc3akQ1Vndtc2zSAdIBQVVfeXFMTTV3ZG1LQjVOWDRDa2FCWUIwNllielpKNHRicTJrS0JORmp1WHNidWhuVXhVVU5qNHgxd3VNT05iZlZXQ2k1djQxcVhDUDUxSURKallXYWpaOFR5MzNKbTZTUVpOcVpHUlQzYVJSZmxtODdUWExLWlFobld5N3k3c1REa05HSnpfZjNhQWx3Z0tSSkFVQV9nVk9Zdm1UVnljZjhLNmZqSXJPYy1IWmxpZmJ3T25menBUNXI4VmtCUUJTRXFEZnJEeTdBUS1MZV9PcXlR?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-12T11:14:00Z",
+      "likes": 10
+    },
     {
       "id": "p_collecting_news_1176079652",
       "title": "Есть образцы конца XIX века. В Иркутске дорого продают коллекцию марок из разных стран мира - ircit…",
@@ -14,6 +25,17 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-12T09:30:00Z",
       "likes": 38
+    },
+    {
+      "id": "p_collecting_news_3931581954",
+      "title": "В Петербурге впервые показывают крупнейшую в мире коллекцию портсигаров Фаберже - rosbalt.ru",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: rosbalt.ru.",
+      "emoji": "🧩",
+      "sourceName": "rosbalt.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbElTZElxMlBtNTdvWXRSb1lKejVtYjJPZ3UyYUJXaWZkZDRfbUVEc1AxclhKRGM2eUdsWV9lVGd2aDhFcEJEaU9hMXhzZFR1NG84dE54Z0R4NW94VWRjOFRhczQyOWNEdTJRbUpTdk1vdHNGMFJ1MkNXcG41Q2ZfQ0ZXLU5PN3ltU0lTWEFrMll5ZndVTEFnVVk4bmNQS29SYThveUV1T3FFT0wtMkI3TEFNbEdQdkZfX2d2RFp4Qml2SWhObTd0NFg3Sm4?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-12T09:28:00Z",
+      "likes": 82
     },
     {
       "id": "p_collecting_news_423018537",
@@ -36,28 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-12T06:13:00Z",
       "likes": 39
-    },
-    {
-      "id": "p_collecting_news_1556913222",
-      "title": "В Серове коллекционеры обсудят советские новогодние открытки на встрече - Newsroom24",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Newsroom24.",
-      "emoji": "🧩",
-      "sourceName": "Newsroom24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xeDBCWlhnRF9zZW0wX0lDWHlQSE9hRDgxb1c4UTFDOGJGamFkb1VKa0VLNFhWR2oxbnpPcWYwNzItS1ZMM0ZJeWpMOW1MRlhldHB6a0tZVlBsMHpUa1NpTkpsUEhwcHZmV3YyeXJR?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-12T05:40:10Z",
-      "likes": 6
-    },
-    {
-      "id": "p_collecting_news_3487024343",
-      "title": "Ёлки, гирлянды и игрушки. Новогодняя выставка в зале «На Покровской» подарит воспоминания детства -…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Улправда.",
-      "emoji": "🧩",
-      "sourceName": "Улправда",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYlR2cDVvUjRZUEF5OHAxb081RS1ZS2M4V25PVlpZQ0lIQkd6aG84ZGUxd0dxdUxHekJrdWZ6YkRrUE1KLWxSQXVwWHFBYlVXUUZEbHdsZWZlcDNoY20xYXRsMExfWWZ5SjFHdkF3VG04RUMyOVBxN1l2eUFZdmUzR3VrVHZzNGtZMUYzM3VtaXhxR3BtR3ZkZ1VWd0ZpNGppVDI4Ymhja0ViZ2xHaHhjRTFpQ1FsM3Jva0tOUTl4dXVFRjdCbl92VUswcHM2dHU3bm5HY0tZMHA?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-12T05:00:00Z",
-      "likes": 84
     }
   ]
 }

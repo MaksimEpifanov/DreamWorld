@@ -1,52 +1,19 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-12T10:30:52.231884Z",
+  "updatedAt": "2026-12-12T14:45:40.539546Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_art_news_3377796793",
-      "title": "С 19 декабря в Музее Выксы пройдет выставка «В некотором царстве» - ART Узел",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: ART Узел.",
+      "id": "p_art_news_4014992946",
+      "title": "Выставка «Китайский зодиак: диалог со временем» художника Фам Ань Хая. - Vietnam.vn",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Vietnam.vn.",
       "emoji": "🎨",
-      "sourceName": "ART Узел",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY2VmNWxSdlpacmJXenp1MlZqXzhKWWtHZ1gxbUJvNVpFQ2thSmFxcmJjOGUxYmQtSTlFazlaanFsR1pXM01haFR6dUU4NEZtNkpZUjlnNzJCV0M2WVRKNnZBOC1oXzVFTzdEdjRZRXNKUVMxME1FUmV4QThGenFMUktTcGdwRjE1NjlSNGFfT0tyLVkxbGhN?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLWo2dk02STRKYU1YenpaOEFYRE16cldkU2Y1aFpFMjhKSFZ3UGdXNk8wWUlWQlh5ZjhfZDF5RDlxMVBkZF9KdzI2cEswblV0T2xSMDlhTGZNaDg3OGxXdkVSNklVcUFYVzZuQV9sdE5mU1RQX01PTHQ3bE5lR29iaW5Bc0ZBVlY3UHBkY3lYaHBKX0RCVEJ6ZDlvemw?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-12T10:32:58Z",
-      "likes": 23
-    },
-    {
-      "id": "p_art_news_2765967773",
-      "title": "Берлинский музей ищет носителей крымскотатарской культуры для резиденции в рамках подготовки выстав…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Крым.Реалии.",
-      "emoji": "🎨",
-      "sourceName": "Крым.Реалии",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80NUMyZGNnWUFXcUNYZ090SUQ4bG9hLXVSMV9XVWFLYnV0RGxhV0g1UmRUVzh5a0hia25pUGJoaXlTRmdaTG93YlNuaVk4V2Q0elQ1LVJ4RVR1dEl2MDRLek53dFBXWXhXN29pSUNSc9IBckFVX3lxTE1SX0d5dFlSX3RHNF9BRDhVcGU5SThuVWZSYW4tZXdkdnJfT2RoQXFFbHJ1TFIzZXByUWk0TFRNSHZzQ1NHaHhEd0JSZUpFTG1fcXU0QTE5WGx2QlVXR2l1SW55OWFXQmp5R0QtUUdCODRodw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-12T10:00:00Z",
-      "likes": 28
-    },
-    {
-      "id": "p_art_news_224616744",
-      "title": "Выставка «Сначала был город» - Куда сходить в Санкт-Петербурге",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Куда сходить в Санкт-Петербурге.",
-      "emoji": "🎨",
-      "sourceName": "Куда сходить в Санкт-Петербурге",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QZUNKaHNyb0p2al9ZcC1nTW1TeFk5NU9sQnhZNk1xaTMzT3VwbUdRZFg5dmtGNWZFajd0Wm1KM0Iyc29jUVBsSlRlend6QmNRdDJwd3NGU3JiYkFIaDJOVWZ5YzQ?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-12T09:27:02Z",
-      "likes": 43
-    },
-    {
-      "id": "p_art_news_1242014321",
-      "title": "Новгородский музей-заповедник запланировал 60 выставок на 2027 год - The World Inform",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: The World Inform.",
-      "emoji": "🎨",
-      "sourceName": "The World Inform",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdF9ZT0hwdEZWNlotb3hHZGdLZnZhSTRXdmtwVkJzX08tT095SHNmS1lXTG9HZnFUeGhFTGszMHcxWlBBa1NGc3ZYWW13UlhxX0J0SFphN1hMZnZObXFabE1YUGRTV2hqaFZoMXpNaXBkcEh3NUZHTlpOdDA5d1U5TFFSYlRPTWI3NlowOXhRekp5M0xBNm02bEpwS0U5eEFMVGxJZXRCNk5tQQ?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-12T09:06:18Z",
-      "likes": 49
+      "publishedAt": "2026-12-12T13:17:43Z",
+      "likes": 14
     },
     {
       "id": "p_art_news_969118997",
@@ -56,8 +23,41 @@
       "sourceName": "Куда сходить в Москве",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeFVLNHItVWNPSFlUOFFBTFpOdFJOS2k5V1dIQ3RBMVBBQzgyaDhJVk5nc0tWN2ZnUnVsaVRfY1NZNmV6WFVyYW9mZ0p1a2k3THdpVi1OZENMQnJ4UUdJVjBuWHBJU3RJRnJiRTVLTnhZTTNpT3g3TmUxWXQ0LS04aF9NNkdJUzAy?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-12T08:53:47Z",
+      "publishedAt": "2026-12-12T11:21:25Z",
       "likes": 36
+    },
+    {
+      "id": "p_art_news_3311915716",
+      "title": "«Что есть истина?»: Русский музей – Калуге - Знамя Калуга",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Знамя Калуга.",
+      "emoji": "🎨",
+      "sourceName": "Знамя Калуга",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiU0p5VG11dzhhNjc1elZTOEg2ZjRpUVVKMy1CSkYtV214QjZiQUZ2YVRTb1U1SS05ckhPa1I2M1pYWWRYY3huQVA3eFd3LXFWa2tGaHRxQ0lYVTNhRmJNbl9YaEhJaklvU19GME4wR04zNEd4cWdlME5n?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-12T11:08:52Z",
+      "likes": 69
+    },
+    {
+      "id": "p_art_news_2322284504",
+      "title": "Работа самарского художника-графика и дизайнера Михаила Головачева представлена в Санкт-Петербурге…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: НИА Самара.",
+      "emoji": "🎨",
+      "sourceName": "НИА Самара",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYzB4NUxZcV92bHNpOTlqVjFmMEdCc0pLWjN4Y1lqSl9hSUJyVjZaWk8yeDZhM0lEUUxzOHZHZFJBNmEybTcwcVdXN2Y2azJRN0RuS1pENmJSZl80MDZQM2d1TVBHbVNoNVJSTnQ3c2FkOFl3X3E3c0FsQmI5bGh0a0t4QzFiN1A5NU1IaTBSRnFNcmZ2WVpNOE0xYTNXNGVIMXA0VFRvdGExWXl0bTBGM25nWVBVeFNEUnRaUE1IMkF6TkR4dWNtRDM1TDAxLXBXbGpCS1U2dy01VHI3ZUE?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-12T11:05:00Z",
+      "likes": 17
+    },
+    {
+      "id": "p_art_news_1437372738",
+      "title": "В Вятском художественном музее открылась выставка «сурового стиля», посвященная 100-летию Андрея Ва…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Киров.ру.",
+      "emoji": "🎨",
+      "sourceName": "Киров.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWGt5U3NrUUlJRmJ1a2JTejJuTGhicm5CWklrV1VHUUZkXzJic3hGcUVSQUp4RGpHQ2xCZDN2VWEydUlqaHVmeWRTbU9jd0xNcV9IVlBfVElUWUtiTjgxMEtkbUF5VmxtVHNBaWVIMTlvVDlGU05IMzZPVkJJZXgyZUxrQ0ktNzRCbHFiUktoYVFCNE9sZTJCNkNRZVc4Wl9GTkVwc0tKV3JSVUpOTkNhWGRXNk8xQnpKcl9LWG5sUnY2VVl4WXVNM2N0aTRlOHlmNWtnb0VaNnZ6ZnN1U192NVh3?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-12T11:01:41Z",
+      "likes": 29
     }
   ]
 }

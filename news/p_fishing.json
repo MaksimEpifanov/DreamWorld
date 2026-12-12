@@ -1,6 +1,6 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-12T10:30:52.231884Z",
+  "updatedAt": "2026-12-12T14:45:40.539546Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
@@ -16,48 +16,37 @@
       "likes": 52
     },
     {
-      "id": "p_fishing_news_2994304242",
-      "title": "В Кашире до апреля запретили рыбалку на зимовальных ямах, грозит до 5 лет - https://jurisora.ru/",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: https://jurisora.ru/.",
+      "id": "p_fishing_news_2538369097",
+      "title": "Зимняя рыбалка в Волгоградской области: где ловить, снасти и правила",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Высота 102.",
       "emoji": "🎣",
-      "sourceName": "https://jurisora.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xX0p5aXJiUXJnU096RERBaU1RWXlJLVNRV0E1b2JwalotUC1fNGlLMGthcWRXSmpyMmZ1REFobXhmYWVkVEVaRFgwRFBqcDE0MHhndWtZcGoxck4zZ1UtLUJWSWxyVjBlRlNYRXVzTHRLN0NndEJNTUJJb1R0ZWM?oc=5",
+      "sourceName": "Высота 102",
+      "sourceUrl": "https://v102.ru/news/167358.html",
       "tag": "Природа",
-      "publishedAt": "2026-12-11T14:14:23Z",
+      "publishedAt": "2026-12-05T12:49:00Z",
+      "likes": 12
+    },
+    {
+      "id": "p_fishing_news_1715632460",
+      "title": "Рыба пойдёт косяком: выставьте приманку на эту глубину, и зимняя рыбалка станет удачной",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Правда.Ру.",
+      "emoji": "🎣",
+      "sourceName": "Правда.Ру",
+      "sourceUrl": "https://www.pravda.ru/news/society/2453120-winter-fishing-depth-strategy/",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T08:54:00Z",
+      "likes": 35
+    },
+    {
+      "id": "p_fishing_news_3619924162",
+      "title": "Чем больше корма, тем меньше улов: зимой рыбаки сами распугивают рыбу — вот в чём подвох",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Правда.Ру.",
+      "emoji": "🎣",
+      "sourceName": "Правда.Ру",
+      "sourceUrl": "https://www.pravda.ru/news/society/2452068-winter-fishing-no-groundbait-strategy/",
+      "tag": "Природа",
+      "publishedAt": "2026-12-01T08:19:00Z",
       "likes": 70
-    },
-    {
-      "id": "p_fishing_news_31747855",
-      "title": "Трофейный налим на стук — простая снасть: ловим ночью, пока другие спят - prospect.com.ru",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: prospect.com.ru.",
-      "emoji": "🎣",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUUZSMDZCc3c2NFNXekhuaUROMjduX0NIbVpSck5EY2xvOXJNMUNnbXhPeFFOTkg0a2J6X1Etc0FYOHNQRmlsZG8yb0lBandFcTBWaXNNT0RMNHVPenFqSEZRdzlabE9YY09rZThVWjQtRlhpaXBXZW5nRXdVeUZhYmlQR1QwSlZGRnFtZUxvYVVDQlBaUmdzMXVTQXlBNmE0SnpldGYwU0pHUnJJLXhUaQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T12:54:47Z",
-      "likes": 33
-    },
-    {
-      "id": "p_fishing_news_139244559",
-      "title": "Судак, окунь и налим: какая рыба клюет зимой в Новосибирской области и куда ехать за хорошим уловом",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: НГС.",
-      "emoji": "🎣",
-      "sourceName": "НГС",
-      "sourceUrl": "https://ngs.ru/text/winter/2026/12/05/76809475/",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T01:16:00Z",
-      "likes": 53
-    },
-    {
-      "id": "p_fishing_news_3152479653",
-      "title": "Зимняя рыбалка в Беларуси: какую рыбу ловить, снасти, водоемы и правила на льду",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: kopyl.",
-      "emoji": "🎣",
-      "sourceName": "kopyl",
-      "sourceUrl": "https://kopyl.by/svezhie-novosti/item/45572-zimnyaya-rybalka-v-belarusi-kakuyu-rybu-lovit-snasti-vodoemy-i-pravila-na-ldu",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T21:10:00Z",
-      "likes": 21
     }
   ]
 }

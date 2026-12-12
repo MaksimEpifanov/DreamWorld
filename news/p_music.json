@@ -1,6 +1,6 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-12T10:30:52.231884Z",
+  "updatedAt": "2026-12-12T14:45:40.539546Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -14,6 +14,28 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-12T04:22:19Z",
       "likes": 8
+    },
+    {
+      "id": "p_music_news_317438858",
+      "title": "Подлинная история Тейлор Свифт: биография и личная жизнь американской звезды поп-музыки - muz-tv.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: muz-tv.ru.",
+      "emoji": "🎵",
+      "sourceName": "muz-tv.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajlkWnRCMzFvTE15bW0yWnZfTFQ2SDd3M2EwQkNHbERjaWJQUXAwU1NqQW9vZmw1NG4wZHRRcGFHQjFpR1RDc0lyU0lpMWJoa2g3R0hyUjVXNDlBdkNyeDNFMmhRT2xMVldPaThNMDdCaXVEZE02dHlSeWRING5BblJxcHBKUFF0eGFEWnhJZGhkNnp0eUZOTUQtbmFsaUhxQU9NRHVQbXJPSXIxREZjay1xM3JtUQ?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-12T04:00:00Z",
+      "likes": 62
+    },
+    {
+      "id": "p_music_news_264210500",
+      "title": "Три часа музыки из Вайс-Сити: Justice выпустили саундтрек GTA 6 с The Weeknd, SZA и Tame Impala - V…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: VGTimes.",
+      "emoji": "🎵",
+      "sourceName": "VGTimes",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNekxBQXE0cmdHT0Z5eUhWWGFJVzRYTWg1ZE5lREhfcHFvMnJQNnBkc1pMUFNfbXNnZERLd2R3NU1lSk9TeDNxV0xlZmVodG5vUEhWc1hlVmJVLUlYUmhaZ1FtX1FlZDNvRkI2dVQ3ekJvb3dMQ1RGY2NEUWw1QTdFa1hlZWFUMHZ1eTBQNFl2R3VQdzdla1B4dUNXQ3ZKdnZnNkloTHgtcDFzcy0wdGUzRWVtanpYbTBLbTR5S0U3dUNsX3ZyUlE?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-11T20:54:38Z",
+      "likes": 37
     },
     {
       "id": "p_music_news_2569537665",
@@ -36,28 +58,6 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-11T16:34:30Z",
       "likes": 54
-    },
-    {
-      "id": "p_music_news_3080954605",
-      "title": "Kehlani выпустила концертный альбом Live from Blue Note LA из 23 композиций - Fraza.ua",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Fraza.ua.",
-      "emoji": "🎵",
-      "sourceName": "Fraza.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc3VaYXNZTVFSdERXVnBKY2JSeDNIRDBpcGVIVnpLbDFOb1FpeGo3TGR2Vk16UVdKRlduNE1LYlJ4ZnBURnpNc0x4Q2VWakRHSW5uYkZlMEFpdFRqTDdhalRxSERXclgtaHFUZUxSTy0tNUh0bUtqeFVXdEFVYV9yV2lhalFwS2lxcW0tbUo3cGRscXJsRXdJbF9Kb3JlMFBibHQyYWdlUU0zZ9IBqAFBVV95cUxNTG4tRllWUjF6MV9DeXFsd3cyRVJBdVZ4ak54WV9mSXpCS2VoWE5palNGWjBudXdKcnpnajExODd0QS1uQXBLdldPVUV0ZzU4ZThBS05ETDQzd2hucnhRLUJyU1Z3bmJSdDBlY2JMZnk1azJrZVNTYXYyZk9JVlFuOEIyOUxPUHdMaFQ4VGpCczVZWXROQUc4d3hJX3UxU0p4a2UwUnFzVXA?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-11T16:00:12Z",
-      "likes": 92
-    },
-    {
-      "id": "p_music_news_2808726483",
-      "title": "В Софии Киевской презентуют альбом современной украинской духовной музыки \"Посеред неї\" - DSNews",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: DSNews.",
-      "emoji": "🎵",
-      "sourceName": "DSNews",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZktXd3owRVNvMFN5b1RJaXpvTzE0Z2ZnVnRhN2dFZ1V6YWxFcTM4dEVWNlRVM3l6bHAyS2Z5MWR0VWptM2E0MUtwVkRjcGVyOXhOYUVhcVBvckVaQ3Joak5jTy03eno2MWthRm9qM1BPcEo5RXJwaGVoYTVKUWt1N29RcHdGNmpXV0piTEQ2Z1F5dzE3QXh6aHV6YlRsQnEzSXY2OE8zZFJWbm02MEtyYWRlRXhyQXVaODIyMnBsd1VJdkZuX0V5dlpFbWVQMWJRUGfSAdcBQVVfeXFMTmJqX1NOS2tmS1pFOTJoSk9SeGhSOERtTFhZNHZ3eE9uWFRTRTlvbHVINjdHSVFLczdHMnlLbVJnSWFfT0NHYV9CVW1BSTZzMzRCdS1qUUt1aEFDc2ppME02NUw1RzVzaXFfaEZtM0dDTThHelNaVVdfV1NqcmlXa1Z4S1V1T0w3ZDNFLWhrdkVseGUzTHBYUDV6RmQ2ajU1eTV4VHVzTGpGMFBxZFJNUlV1ZTAzNjJZMGFqQWI2cFJIREJIclQ0R3czQy1nRksyVUhKRmRtV2M?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-11T15:27:08Z",
-      "likes": 59
     }
   ]
 }

@@ -1,9 +1,20 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-12T10:30:52.231884Z",
+  "updatedAt": "2026-12-12T14:45:40.539546Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_selfdev_news_2640634772",
+      "title": "Российские удобрения должны повышать продуктивность сельского хозяйства Африки - Капитал страны",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Капитал страны.",
+      "emoji": "🚀",
+      "sourceName": "Капитал страны",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZnQyMks5S1diRUlfaDVpTFUtN0Y4S0U5Zjg5THBCbVBqUkVTNEFpZHpsYVpvdV9zV2dzMnd0VU1lZnlQUnMySWhjNHpTVGJtT0FhMXRNVXdjbjZNNkZVVHpnTmNfaUpGRnRmNVlqc3FrMXhGQURQSlZDeGNreEtOUWJzRlZSTEVHZmtsX1M3QnRnNGNpdzJIeXNwbEFJVU1DNm1BaTVSZ3k5LUtqTm1ocVlnQ0NmcFk?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-12T12:43:55Z",
+      "likes": 27
+    },
     {
       "id": "p_selfdev_news_2609702822",
       "title": "Устойчивое сокращение бедности: от политики к мотивации к улучшению. - Vietnam.vn",
@@ -38,26 +49,15 @@
       "likes": 70
     },
     {
-      "id": "p_selfdev_news_4086548664",
+      "id": "p_selfdev_news_2243324019",
       "title": "Краткий гид по саморазвитию с ИИ: как превратить чат-бота в коуча - Cursorinfo",
       "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Cursorinfo.",
       "emoji": "🚀",
       "sourceName": "Cursorinfo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM1htWWYxY0lXMlpLcGxsc1BrM05Rc3hNclYzNDllZHFKaXR5V0FjdXdQMjRydzlhMDd5aWRwM3JWZG4zVU4wWTI4UGFWRl8wUktXUjg0eFFFQWRTZHVCYVdiS29KM2JWXzhsd09JVjVnRTh2Snd5dDhsS0JBZEo0YXVIX1BmeFpMZjlGTjF4cDdWTmdpX3c5UzYtSkgxeWVzTmIw0gH3AkFVX3lxTFBuSDFBS3FZLU5aakVnVnFjUjlRQzF5S29Cd2xYRnIyZlo5VDJDRGtGVTZlUkRNOW1FLUU2eVBfOWhTcXh3ZVQtYml2YUh0c2dVWnFzWVhwQmpabGpZTGRHeEpmVVZkaUlwWnFZYnpJSW1BelV6TjVkaWpTRVp2eHNzVDJTV1NjbGdGWW1RTllsOWZ0VXpXWVZkb2xqUnFWalFiOHhwUGtMbWU0cklQaHMxelVENDNQbkdvU1ZOLXVFSXY0d2pQMG1vZzI2ZnVNRFdtcGFKcUVDa0dTaFdFWjZCZFZkVGRjNnRQUXhveF9EdEZha3F1T0YxTVY4YlRwSjdSWlFyRXVHd3hydHd5TWF6ZUc3U3Rzdi1pR0doRnhiTTZDdW5nVU9LZVVEamNGdEF3bzhsdHVQZWplSlF3WDNfelU0dGtxZzhyVWFQNmdvcThwMVdkT2dEYTREQkllTl9yVEo4emxnSlR0YkZBa2NoQ2JDMS1QVQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM1htWWYxY0lXMlpLcGxsc1BrM05Rc3hNclYzNDllZHFKaXR5V0FjdXdQMjRydzlhMDd5aWRwM3JWZG4zVU4wWTI4UGFWRl8wUktXUjg0eFFFQWRTZHVCYVdiS29KM2JWXzhsd09JVjVnRTh2Snd5dDhsS0JBZEo0YXVIX1BmeFpMZjlGTjF4cDdWTmdpX3c5UzYtSkgxeWVzTmIw0gGoAUFVX3lxTE9jZS10MHVxVWtyZ2M4aFlUcEMtY3BpeUJCWE1uN282Z213Mk5kbURWU2dtUzVqbUYzVEd1VC14OWY2eWNhZURIc3hCTURCbTlkLW9fUGdwQ2hsLXdHMnNVSFNWQ3BERWZlVi1fdEo3c3NDNHFjY0YzcXRvRnNvdmdtX2tsaXVqRVJFaG5ZeVozXzhtVHFfeE1CSkgyNnNnVmxWa0dsRFhtRg?oc=5",
       "tag": "Книги",
       "publishedAt": "2026-12-11T18:17:27Z",
-      "likes": 90
-    },
-    {
-      "id": "p_selfdev_news_4121050726",
-      "title": "Привычку, которая истощает организм и вредит психике, назвала психолог - Cursorinfo",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Cursorinfo.",
-      "emoji": "🚀",
-      "sourceName": "Cursorinfo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX0RUSFhIQkttdEZpUTBUcTl4TGxmNmhONWNTQmhNOXZ1UTlJdkczUkY2ekVrZll2bEJxUFdHMnZOUkdaU1hfaW9PclZfZ2pXc0xUR2wzb2p2bG1tUHhkOTRtVGFUd1JhbGtTaDdCMUJlZUVxTzRRMlpCczhxMDJfNHdPeHR0dndCRDBaN2FjZ1NGSDM3V0VNb05iU05STWczaEU1UjJ6Vjl5aUZkUHN1Z9IBsAFBVV95cUxOX0RUSFhIQkttdEZpUTBUcTl4TGxmNmhONWNTQmhNOXZ1UTlJdkczUkY2ekVrZll2bEJxUFdHMnZOUkdaU1hfaW9PclZfZ2pXc0xUR2wzb2p2bG1tUHhkOTRtVGFUd1JhbGtTaDdCMUJlZUVxTzRRMlpCczhxMDJfNHdPeHR0dndCRDBaN2FjZ1NGSDM3V0VNb05iU05STWczaEU1UjJ6Vjl5aUZkUHN1Zw?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-11T13:33:45Z",
-      "likes": 45
+      "likes": 15
     }
   ]
 }

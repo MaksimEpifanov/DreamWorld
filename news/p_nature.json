@@ -1,9 +1,31 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-12T10:30:52.231884Z",
-  "source": "google-rss",
+  "updatedAt": "2026-12-12T14:45:40.539546Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_nature_news_703792084",
+      "title": "Дикая природа онлайн: 12 мест, где можно наблюдать за животными в прямом эфире - НИА «Экология",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: НИА «Экология.",
+      "emoji": "🌲",
+      "sourceName": "НИА «Экология",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5JUm9IM0lkYUs0SjgxSFU1RGlIRWJmeGYzZkJXQkZlTWp6UXctYlFOTVdEd2dJUV9zaF9QR3M0QTBPRDk4T0NwYTRR?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T14:10:29Z",
+      "likes": 75
+    },
+    {
+      "id": "p_nature_news_1102027382",
+      "title": "Дыхание дикой природы: в Чернобыльской зоне заметили табун редких коней (фото) - ФАКТЫ",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: ФАКТЫ.",
+      "emoji": "🌲",
+      "sourceName": "ФАКТЫ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdGRfdWJQTzJqUkl5Ry1oRzlWODMwZXRoeFRkY2EweTMzcjZZTzhCekpxR3pxb3MydEZqdjZSVHRnSzhPcHhTaXJId3V2dDF3NnRremhPN3VvNmVLM2hoQTFLYUhMRzNha09UNlJhRmRBajlKdE5aaVZZelZGTGgtUk1aV2gwemJSUVdGVnZTT011MU5nY0t1WlN1UE1HQzFoMUd0YdIBqgFBVV95cUxOVThtNl9VdEF5S1laSnFueWZEaElRbW5NMGRDLXdWQmFJUzhMWkVIeWxIOGpRYkN1RG1xRE45eG5sU0JpT1VJWWptMTJNcWlXZV9EeUlBdVFkMTRULXQ4alp0cW4xTmd5T1hmWXNoYXJleHk5a212aDhxTnhEVW5hWnpwdkViUURRdnBERTh0eWV4M1ppcjdhMEs4WTVJWVpWQ2NfalI4clFvUQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T12:45:00Z",
+      "likes": 71
+    },
     {
       "id": "p_nature_news_2962829215",
       "title": "Усилия по защите дикой природы - Vietnam.vn",
@@ -16,48 +38,26 @@
       "likes": 84
     },
     {
-      "id": "p_nature_news_293594075",
+      "id": "p_nature_news_1143868667",
       "title": "Фотоловушки показали скрытую жизнь диких животных в Рязанской области - Про Город Рязань",
       "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Про Город Рязань.",
       "emoji": "🌲",
       "sourceName": "Про Город Рязань",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBfTnF3bjhuOG1xXzk4bWZHRXZXdXM0UWF6eDNkcVJCTHlGVUJ4LUttbmgyU0t3SjB3YjlOYXE3ZVB1R1VLTFpUNTMyWS0?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WOEE5c2FsQVFObEpFQjVOS3pGZDNVcnpDcnJvaGt6R3pSQklJbk1YLTVCMmRNTUtIaklYOUNWYmtha0I4OHQ4?oc=5",
       "tag": "Природа",
       "publishedAt": "2026-12-12T06:09:00Z",
-      "likes": 6
+      "likes": 28
     },
     {
-      "id": "p_nature_news_2110384590",
-      "title": "Редкий случай: у слонихи в индийском заповеднике родились близнецы - Моя Планета",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Моя Планета.",
+      "id": "p_nature_news_2432185389",
+      "title": "На страже природы: как экологические добровольцы помогают сохранять окружающую среду",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: nia.",
       "emoji": "🌲",
-      "sourceName": "Моя Планета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSzF5OGwtTkhBVGM3SWgxYnlFTVBRbjJEUEx2S05wTFZLbmRhM0JfQmIyMV92dnZFdDM4bVdvV1Zlei1fTW9Ma1p2M2o0bjVmRE5IQ0ZocTdhTmtGNzlUazFQczd5UnVzbjJzRGJIeGJyckZyWUJqMVRWdjlwZ2pTZjMydGswb1J6dzd1SWRPcnVBQ3l0cDIydUlvLVpRQ0JiYU5B?oc=5",
+      "sourceName": "nia",
+      "sourceUrl": "https://nia.eco/2026/12/05/154670/",
       "tag": "Природа",
-      "publishedAt": "2026-12-11T14:33:13Z",
-      "likes": 20
-    },
-    {
-      "id": "p_nature_news_859270794",
-      "title": "Следы снегоходов в заповедниках: нарушения выявили в Истре и Наро-Фоминске - REGIONS.ru",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: REGIONS.ru.",
-      "emoji": "🌲",
-      "sourceName": "REGIONS.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTXpKaW5wcXhfdm83ejk3R3hsZWNNZWJMWnN6bEE2OF9seGprYkdJM3NGWE1yd3htVnpRMVVibW1qUFZEQWRkREtSX1F4dUt3R1dGTGdUZmpFQjhTUnFnT1RMejN0YWczdnNPOURiN2JDVTF4MkNTdkNvOUFBbzJ2ZlYtMGhXQXVYRmpPRmxkbjZTcFBwOGZxLXNfNExZOWpmdGRycWxEaldhUQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T13:25:00Z",
-      "likes": 22
-    },
-    {
-      "id": "p_nature_news_3798361265",
-      "title": "От ледников Кавказа до Ай-Петри: что можно увидеть на заповедных горных маршрутах России - НИА «Экология",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: НИА «Экология.",
-      "emoji": "🌲",
-      "sourceName": "НИА «Экология",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5FcF96UHhTazgyVzFWNm1hSE5WU3hCSjc4VTRjRW90T1VzNExNYkVyQXBzMjBCUE84RnZhbHFzazNNUWdTSjVoWkJn?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T11:26:59Z",
-      "likes": 66
+      "publishedAt": "2026-12-05T02:43:00Z",
+      "likes": 84
     }
   ]
 }

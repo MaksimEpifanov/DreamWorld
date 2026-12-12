@@ -1,9 +1,20 @@
 {
   "planetId": "p_esoteric",
-  "updatedAt": "2026-12-12T10:30:52.231884Z",
+  "updatedAt": "2026-12-12T14:45:40.539546Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_esoteric_news_880138740",
+      "title": "Три знака Зодиака, которым нельзя рассказывать о своих планах заранее - Cursorinfo",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Cursorinfo.",
+      "emoji": "🔮",
+      "sourceName": "Cursorinfo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQkFrazNVRVhGdUJ1MHVVU2RncGtPaER4aUM3Q3dMZTdYZDV1Wk9WM25WZ202b2xneGdpcGYxWkJCNGFrUnN5MmllcXJWczU3Tkl0ekhxS2s1NmJlOEstRUZGRUxkSmd6NklsTkxxdXN1eVJYd2xGVWRvNnROVEdEdVJJbDdjOVNmR2ZnckNBOHNLbmRJMGQwUHdMSDFFS2JLa2dJZFBzanh1dHfSAasBQVVfeXFMUEJBa2szVUVYRnVCdTB1VVNkZ3BrT2hEeGlDN0N3TGU3WGQ1dVpPVjNuVmdtNm9sZ3hnaXBmMVpCQjRha1JzeTJpZXFyVnM1N05JdHpIcUtrNTZiZThLLUVGRkVMZEpnejZJbE5McXVzdXlSWHdsRlVkbzZ0TlRHRHVSSWw3YzlTZkdmZ3JDQThzS25kSTBkMFB3TEgxRUtiS2tnSWRQc2p4dXR3?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-12T10:02:15Z",
+      "likes": 58
+    },
     {
       "id": "p_esoteric_news_4224106068",
       "title": "Гороскоп Таро на 12 декабря: Стрельцы приблизятся к мечте, а Львы наконец почувствуют облегчение -…",
@@ -47,17 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-11T15:30:00Z",
       "likes": 34
-    },
-    {
-      "id": "p_esoteric_news_3190308144",
-      "title": "Гороскоп по картам Таро на конец 2026: все знаки Зодиака - Cursorinfo",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Cursorinfo.",
-      "emoji": "🔮",
-      "sourceName": "Cursorinfo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONERoRi1fc0lXV2IzbEdUdmhhVE8xVDZkMkFId3VaYndQSjFPRUpaaUNkOUNwSFVHUnlpVTRlQm1NM0VWTTlhQkEtRU0yd3V1WFg2Q1kxUnYtNnd0NWFUa2hiaWJXS1htOXJldDZ5Vy1kTXQ5WC00R0dXVnFDSmhhbWVIM0dmTEtoUzZPNzNBalA2UGlkemhB0gGcAUFVX3lxTE1wTDF2VTg1b1p5RElpNDdGTDQ0WkxHejBpRlFxV19NVlhZaDNad0N3b19yX1RuLUZOV2VIeE5jNmF0Yk9qNVZxUGpkVHBPek50Tm1MY2FhemxhZU02bmNOVkY0cTBpd3hGTmtPaXkycWJPdXFTX00zV3plMlNsVXp1cjJxb2dEZDE4akd0dXRJQjV2NDl1VTJwUFp3Qg?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-11T13:01:36Z",
-      "likes": 41
     }
   ]
 }

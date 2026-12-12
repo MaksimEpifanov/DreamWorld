@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-12T10:30:52.231884Z",
+  "updatedAt": "2026-12-12T14:45:40.539546Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_429831642",
-      "title": "Хоккеисты «Калгари» уступили «Филадельфии» в матче чемпионата НХЛ - СБ. Беларусь сегодня",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: СБ. Беларусь сегодня.",
-      "emoji": "⚽",
-      "sourceName": "СБ. Беларусь сегодня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb3FXS3dab0hMS1NXS3Z0WFJ4OXFGd2s3Vnlpc3ZnRWthUnc3d0N1bHAwN2xyOW1PWnloX0h0REZ1bEl1LTd1dmZ0RnRpX2JhSXVFS1lreHkyRUFKSXN2bHpLS1pTZkZ4ZE1ldi1BNUxyX05OcVprMTlvU2RiSHhLV3ZVMmRCcElYUWdZSTAzQWVFOTZHMEdWSGZ2M1HSAaQBQVVfeXFMTUJwX2hwcW8wT1E2Y2JCc2dNV092R3k0YjVzeXM5UW4xOWYxM2gxZHN4SUdqY01ENk9nT1l5bS1haG1FdVVDNGZjTkpWSEJGdXpVZk9oN29YWUpFdFRsTGFMUjdXXzA1UGJOUGhaN0xxdTFSOUEtRjBLMjZodkdLVFZybXhFaXB2TWNXVlM3b1paeGJWM1BrNzFwMnVqb2xWQWVTYXA?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-12T09:33:56Z",
-      "likes": 61
-    },
-    {
-      "id": "p_sports_news_3711984000",
-      "title": "Национальная хоккейная лига, Декабрь - Матч ТВ",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
-      "emoji": "⚽",
-      "sourceName": "Матч ТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdXhRSHFXTFlPSzdyMmlYVnhyVGM2UlRRZzRQLU11QnVSc2E2X0FZRlpCbTZaaHhaa3ZRUGl1RmI0RXR0c196N2xsVm9qWlhxajBJSTk0NDVwdzluWk5seEQ1UklKV0JCaVhpSjc0Y1hVM09JdzdHQXJTUUZVcDR6dXktVUNxMTJydmNqSVRfWmI5SVU?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-12T09:02:20Z",
-      "likes": 16
-    },
-    {
-      "id": "p_sports_news_1579648293",
-      "title": "Форвард «Филадельфии» Форстер назван первой звездой игрового дня в НХЛ - LiveResult",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: LiveResult.",
-      "emoji": "⚽",
-      "sourceName": "LiveResult",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPenNLNXRlVUpZSGNqR05TbzBHQWtZVVNqaDZyQ0RKMVVKam9GckdaaWVkajZkdGdIYUw3c1h2Y1BNU0tkcE82OGVyUG1NbzFrbDBVem9ZdkczN2FSX3dueUIyRFhrbmJGLWtvMzVEVnJjc1R5VjEzaHFQQlg4c193Z0dpeUNmbUExSDZ1WjdzUk1IWWpyWGZhbGNWaTI5MC1rU0ZsVmxPR1FfOHhoTlRxc0k3aw?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-12T08:42:04Z",
-      "likes": 9
-    },
-    {
-      "id": "p_sports_news_1685180687",
-      "title": "Лукашенко заявил, что не ощущает радости от результатов минского «Динамо» в КХЛ - Sportbox",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sportbox.",
-      "emoji": "⚽",
-      "sourceName": "Sportbox",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcWthWFNmdXI2dnBHR09qR0Yzbjk1dGhSQ0h0emg5WUZ5VUMzVS01elY4RHMwOEsxSV9zdllReWFwYi1wN2lqRDRxS3NHRUZ5WFJBb0V1OVJUbmhmNnRjTXZnYzdFTmc3UEpiY0Z5WGRDUUlrTGVwR1ZMNzgwbGtBTEd5eEJYU3A3RlVKNl95Nmh6RU8zS3k3bEJKRVlJNDdjWXVjbFFPVFBEVHVZRVdmZS1nS0pmR3JSNGZJaHJJazI5N2FYVEhuX09QQUdNUzlwYndfdGNtajVpRlRvWVN4MWVwemI?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-12T08:26:31Z",
-      "likes": 71
-    },
-    {
-      "id": "p_sports_news_3910166684",
-      "title": "Как минимум 28% хоккеистов НХЛ употребляют жевательный табак: итоги опроса игроков - Sport5.by",
+      "id": "p_sports_news_1559455773",
+      "title": "Брэндон Басси одержал 40 побед быстрее всех в истории НХЛ - Sport5.by",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport5.by.",
       "emoji": "⚽",
       "sourceName": "Sport5.by",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQlhEYmxmSzNDWV9qRmRhRmRxUlFEOW45ZGNOX1FOWUZNR2tPYnNyUjBuRFgzSUZiYzhocFVuaVBSNG5QRHdVNlhwWkhpVGNGU05ZU1F1M0xUMWMxek9JUlJNSGp3MGsyNEFPbFozOExjS1FvX0tnYTBUN3JETmRmbmlONnQ3bldoRFBzQkNWRkd3alV0cmhzR3ItV0Z0Mm9hMjBBd1ZPNWRCVE5kU3p0dnJB?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcjJPOE50NFZEbVZUSXczMkZxZ19VaHNhRzNFTTh1WThrdF9ZRFM4aVpUVFRaYklrUzNJQnZvaF8ya0RKbHg4bWZyWUNUejctX0d6NnEwUWJBSHhyRUdNSmJwVzdhYXZkS253aWhZUlRwQXJtclhPYXBiQkljcnN1dE95ZEd3OVJVVnZmNmRlaEZFUQ?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-12T08:22:00Z",
+      "publishedAt": "2026-12-12T13:02:51Z",
+      "likes": 8
+    },
+    {
+      "id": "p_sports_news_3213552252",
+      "title": "Дэйли сообщил об обсуждении матчей НХЛ против клубов из Европы - StavkiPrognozy.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
+      "emoji": "⚽",
+      "sourceName": "StavkiPrognozy.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd3dlX2VWUUVHZXZETVFjT0FxS2RkMWE1NlNKRTlEbnNxd2MzZERyVGY3NXZ0SjVFMTJnUnpkbEdUdnZwd1F1U3ZVYVRZUVN4WWUtd3NSbVNiSG02bWo0UjVoakx4UGpQcnJXYWJtcnlfYUlkYVZ3bW9DSTZIWVZIMFRvMlV5YWNIZXJENlVvbXFxbDBDVmFYZEowZ21wcF9Sc1hnTEN2SE9GVkM3M1E?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-12T12:41:35Z",
       "likes": 75
+    },
+    {
+      "id": "p_sports_news_3550145281",
+      "title": "Болельщики «Сиэтла» овациями проводили Александра Овечкина с арены «Кракен» - Newsroom24",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Newsroom24.",
+      "emoji": "⚽",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81b0pTSzlpay1UTzluTmt3cXQ1SE9IX3h4RThJM2J1Z1l0c1hjRGFyWm5oekpZWXpSM0E0ckNkejJrME8yS0xwSlVPYm9tRGh0LTlNTFBxcmhiYUdNQmdEVVR4OUdrN3R2Yl9aMTlB?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-12T12:36:28Z",
+      "likes": 92
+    },
+    {
+      "id": "p_sports_news_4036122244",
+      "title": "НХЛ, расписание и результаты 12-13 декабря: «Миннесота» — «Виннипег», «Колорадо» — «Вашингтон». Все…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
+      "emoji": "⚽",
+      "sourceName": "sport-express.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNNFN0SER3UkxGWXpwVjZTQlFkMHh2Tm40RDMtajM1eGNFeVpZQVlOTU9za1IxckQ2V0tCRWxMYldrY3NGU1pLWnAzQ0Vna001SGpQX2Y5bVRaTTU4R0xhNVJJU0FzYkJtS2IyWHBLTXEwX3U1blNwQzNFeHlGUmV5a2FPaGlEQnJmMk9YSEp2YjY4MDgxZ3lKRlJfRXdEb0hHdWkzNnh0YWswWFNzbm1DYUZ2NVQzcVJZbFJ3aHZTaTRmc0N3YVk5RlVsWXdadDFKYWlKUkRoeEJFai04SFhDQ3JmZjhSN0JPLUhIQlhhRmVUdFRoSl9lYl9VX0c?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-12T12:00:00Z",
+      "likes": 65
+    },
+    {
+      "id": "p_sports_news_1023107132",
+      "title": "«Они и сами все жуют». Игроки НХЛ рассказали об употреблении никотина - Новости Хоккея Беларуси",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Новости Хоккея Беларуси.",
+      "emoji": "⚽",
+      "sourceName": "Новости Хоккея Беларуси",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVUpZV3JUZUgxT25tTnV6V0lTbk5uSUlSQU9TeFNPZEJ1STh4QWl0SkhyNktjazJXcEF2emxMdi1DbVRTSG1nbFI0eFNoTkVTdEFraWgwcWU3ejBreUpsRHlTRzVxTzNEX0l6aGE4X2pPbWxsVFZSeXo4a1lTN01TVHNvOEg3TVJVYjJHUUdIamtfaUdVS0Etc0tFd05qdklIZDR1ai1FRWtjRG5hbzJkRUg0bG1YTC1XUmo3Rg?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-12T11:44:08Z",
+      "likes": 29
     }
   ]
 }

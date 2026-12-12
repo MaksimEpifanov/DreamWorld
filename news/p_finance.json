@@ -1,9 +1,31 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-12T10:30:52.231884Z",
+  "updatedAt": "2026-12-12T14:45:40.539546Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_1778728051",
+      "title": "Дать или не дать, а если дать, то как? - О выделении бюджетных денег частнику спорили депутаты обла…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Наша Газета.",
+      "emoji": "💰",
+      "sourceName": "Наша Газета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSmZjaUZVWTh4RGl0R0NUc2ozMkc4Z1lxUGRsQXliM2dyV0YyNlNabXExazc0ZGpMa0JYMERDNGx5TW9aeWpCSjk2NldjMlJ5QjNIc0xhSWxvc3doRTRPMkl0SzBySnNhT1RJTEstRFBGQ2wzVUI3NGpwRHU4S1BGTEhqXzlEWnF4ZGdiX3RuUmJEMHpRdmQ5SmNFX0NBV1JtS0VXSUFTekhhTHFCd3hoaTZBeVlTUkxRNWFmVFVib2RfNUdiVTYyNQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-12T11:42:38Z",
+      "likes": 7
+    },
+    {
+      "id": "p_finance_news_3435952156",
+      "title": "Экономика и инвестиции: Тарбагатайский район переходит к новым точкам роста - GOV.KZ",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: GOV.KZ.",
+      "emoji": "💰",
+      "sourceName": "GOV.KZ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpUEZERl9vWDh4Z19YNG0weWFFVFFrbDJNcC04RXlobVpFNUJLZnhoeXljaEtWSFRJZWJZMXRXS2pGNng4OXpIa256NWhqR0VOWUh3MklYV01DaWxfckxrUHRtUUhHSHlTaHBrR0ktWlFEdm8?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-12T11:21:31Z",
+      "likes": 91
+    },
     {
       "id": "p_finance_news_586910831",
       "title": "Народное собрание Болгарии утвердило бюджет на 2027 год - InvestFuture",
@@ -12,7 +34,7 @@
       "sourceName": "InvestFuture",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU3dLTG1EV19Iam9PMGxjZGxONm9PZ3RRMlVOUVhNRktqTUU0a2N1M1VWQkEwdktiYTJsTUZRdkcwcmtSTzM3UTByaHhYV2xwVDJ2Z2U3VnBhN29IVTAxVjB2SzNXZ3JweW4yODV4MEpQLWFETG94eDZYekNJMGhfLXJRVjFFVXlzclhnaHZDbTJhcUltWFBqOV8wV2ZHNklFNVJmUnJaUkFPVGM?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-12T07:44:44Z",
+      "publishedAt": "2026-12-12T07:48:05Z",
       "likes": 6
     },
     {
@@ -36,28 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-12T05:00:26Z",
       "likes": 46
-    },
-    {
-      "id": "p_finance_news_2117018326",
-      "title": "Парламент Болгарии принял бюджет на 2027 год с дефицитом 3,5% ВВП - InvestFuture",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: InvestFuture.",
-      "emoji": "💰",
-      "sourceName": "InvestFuture",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSzFuc3Z3Z1RBYWJ0QVBHZ2RHOTB0REw4NzQyY2E3OGc2eXZ4aUJlMlBNcnRJRVpLemEtdVQ5ZHZHWG5nU01IZWNTYjl6ZWlfakYwWVhYZjcxX0ZFbm01dExQd0Q1cTN4bmlWM21FaGpabkRzcGFQM1JGRC0zczhvSGJBdDZFNUJhQ3o2UTZxYkd0cmIwanhDem1JUThZRGhiQXBQd1g2ZWRZZlU3eEJMMmtwMWwtZnZy?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-11T22:17:21Z",
-      "likes": 69
-    },
-    {
-      "id": "p_finance_news_1149418978",
-      "title": "Закон о республиканском бюджете на 2027 год подписан - InvestFuture",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: InvestFuture.",
-      "emoji": "💰",
-      "sourceName": "InvestFuture",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSEhHUWhCOXM1WnYzc3FvN3NkVmw1QWJtWHVtNkdvMEJqRGhtQUV2Vl9JY0VraklVRDdGXzVxenh0eWozcTVMVVZ5OWhCbkZMZ3h4eW44SGoyNXFCN0FRU1NNVkFmQzlGZG82SGVldjFhR0VGUkh1R3IxQXdFTFM2akpnYzJCemJrNl9NRWZJUTlyeHZ3THpmQVpUekY5MHQxNkx1VkhLOA?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-11T18:51:10Z",
-      "likes": 56
     }
   ]
 }

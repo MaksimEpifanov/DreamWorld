@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-12T10:30:52.231884Z",
+  "updatedAt": "2026-12-12T14:45:40.539546Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_1578548395",
-      "title": "Samsung запатентовала гибридную рамку из титана и алюминия для смартфонов - prospect.com.ru",
+      "id": "p_tech_news_487449959",
+      "title": "Семинар «Автономные системы беспилотных летательных аппаратов — применение встроенных систем, сочетающих искусственный…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
+      "emoji": "💻",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY00xckhKa0JRQVdxU0R1d0xxNHRBUEs2QWFHWThBVGZGa1ZlVFVfWDRjb3dJQXo5MzREY1lRVDQwdF9MQzF3M2RiQnA4ZjdPamRyemFRbV9MT28wZUZ3QzVoTmhPZzI1b2JCTkJ0SDd2TWgwQkdkUzZybm9qSk0zODA5aGlpYjBuLWpJUFo0UWhwdFNiRF82TkM2X0haaGNxYmRV?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-12T13:22:46Z",
+      "likes": 81
+    },
+    {
+      "id": "p_tech_news_2942261511",
+      "title": "«Наше время истекает»: Microsoft предупредила о масштабной AI-катастрофе уже через 60 дней - Root-N…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Root-Nation.com.",
+      "emoji": "💻",
+      "sourceName": "Root-Nation.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX2VVdy0zLUc4WG9vemdQWVBLQnB0VXVhSG9KLU1vS0dFV3FhdGIzdnNTVmE1RWhhaENkaE1Ya2trQnkxajB2NUdROWw2X1JXNm1pb1hzRkNURFdpRlE4WWVOSUlfdE5GUlBXeHp4RDUtMFJSMm9iRTFfVFlySjh3REZHMnc2YjBIYnlaVUZiSzdDbTZEbmNOZnBIM3FxSTg?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-12T12:39:53Z",
+      "likes": 20
+    },
+    {
+      "id": "p_tech_news_2149446189",
+      "title": "Google представила ИИ-модели для точной расшифровки речи - prospect.com.ru",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
       "emoji": "💻",
       "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNjRkS2s0bWFnd1VrYi1ZYzRmWEdGMmJGT0tfQ1E3X2k2a0RGdDBONmFpM25fTlRIU0FTYWo3SzBrVGxNWUNNR21OM09VaVJ6UU90WjdvMUd1bWp4VU1ZZDVkcF9SYWhCR2pYR1p6RUNCcEplcE9kV3ByWmZCTmNMMHFLT2FvMjZncXBZUTh1Q1YycXZNbmNLUnVLNFFhakFTUHNFQ3RidTg2VVdGZXhYVFBBeWN6aWtWckI0?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSUNWZ0l2Sko5OW5tbUwzc0NhNTBZLWNSS0hMbEFuX255aTgzVG9OemNmYk41MWpzZzZNY24yZ1Z4eDRBTE84MmtCSnBvcC11cVEyYzBjRnhhSS1Fd29xOGpJdXlCdnBjbUZEbWhGZDUxUGNxREpmOWxidmx3UEhKOGtBOHIzcmVqYWV5ZHIyazNfRG1CX3hDOFVjWkpmOTRmaXRj?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-12T09:14:03Z",
-      "likes": 49
+      "publishedAt": "2026-12-12T12:35:24Z",
+      "likes": 47
     },
     {
-      "id": "p_tech_news_2645937324",
-      "title": "Motorola готовит наушники с камерами для работы с искусственным интеллектом - prospect.com.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
-      "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ2R3WC03NXdiLWxzb2FQUFZ2RTlTaGJudVVBd192ajlEc09CYnkyVENpaWQzaFZPbmhOYVRQVmNUaHowRWJUTkh2TnByRWtaWExUOW05QmN3dFB4TkctZkR3eHhDT3pnaGN6MHRrLWIxRmlvdmZKZWxCei10bGlaZXRTZE5FVGthNzh4ZHpROThFaktvYWpuUUNYYktlX3RPTkpQak5OZUdtbk5uVXItZHo5bHBROTZSYVA4?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T09:13:57Z",
-      "likes": 56
-    },
-    {
-      "id": "p_tech_news_407219843",
-      "title": "ИИ ускорил разработку Российской орбитальной станции - prospect.com.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
-      "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSjVvOFVnZmdSVng5dk1TRjc1UU1YV21vTFBGWE9QT1JkdGp4RTFQWXZkVlRMSS0waFIxVUR1NEx1bUV2RHlMY0tGcHNhNkVseDBvbUpMNS1DRk1RMDdNZjJxUThSMTk0aDZXZndURmc2eFlnSXdJbjdIeHllbVEwQkdjUTNvNEs5RFVDbmt0NEVTWEJYdUFsM2Nn?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T08:53:37Z",
-      "likes": 39
-    },
-    {
-      "id": "p_tech_news_3715304190",
-      "title": "ИИ рассказал Би-би-си, как сделать и взорвать бомбу. Что показала проверка его инструкций? - BBC",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: BBC.",
-      "emoji": "💻",
-      "sourceName": "BBC",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94ZWxQVnd2NVdMS0p2QXVINllYUEZKeVpXNDNPOFQ3bFlJZk9GTV9KbVJkVVhDMG5qSkJ5ZzljUGpuY2gtTktPRExscENpQ1ROaWFNcDdjY3BReU9LbnU00gFkQVVfeXFMT1N6VnBweXoxQkRUbG5OZEJZNzk3WG9QTVVteVBXMVgxWTBKejFzX0VfRlBaazRVV3Mzdzk3QUtiUURRbjM5ZDlnMzVmWGtsWVloemRuTjBjMVROd3Y3MXBxSzhZSw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T08:41:07Z",
-      "likes": 69
-    },
-    {
-      "id": "p_tech_news_3043670964",
-      "title": "Зарядка, которая ремонтирует батарею. Новая технология вдвое увеличила срок службы литий-металличес…",
+      "id": "p_tech_news_2841849912",
+      "title": "Samsung готовит новые функции для камеры и обработки фотографий: в One UI 9.5 появится возможность.…",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
       "emoji": "💻",
       "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNLUxKbEE5OUpNaHp6UVFscHBGZFFTSDVyWGdxWUJUdktfM0piRGdoZGhUdkNETEZrZVcybFF5MnRnSnFsOVI3dnZKU0UwRHVZLVRqOGpRa3FjRGFUdU1SN2FoS3BTbFcxMDdTcXY1d05QcWVuT2tDQlJ5Wl9DaVYyMF94OW45cTJseVVLT0tzNG9ubmpfLXNldU5rRWJQWFQ1VlZFSGlyWkxlckpmRnI4OTZBRFRrY00xNHFvSy0ta1VFTnhpNGlKMUt1eUd0R1J4ZGRBSWR3a0VyUGRpRG9jQWFIcXRoUTlmaUR4SUZycURrQWN6R2tLdDN30gH6AUFVX3lxTE0tTEpsQTk5Sk1oenpRUWxwcEZkUVNINXJYZ3FZQlR2S18zSmJEZ2hkaFR2Q0RMRmtlVzJsUXkydGdKcWw5Ujd2dkpTRTBEdVktVGo4alFrcWNEYVR1TVI3YWhLcFNsVzEwN1NxdjV3TlBxZW5Pa0NCUnlaX0NpVjIwX3g5bjlxMmx5VUtPS3M0b25ual8tc2V1TmtFYlBYVDVWVkVIaXJaTGVySmZGcjg5NkFEVGtjTTE0cW9LLS1rVUVOeGk0aUoxS3V5R3RHUnhkZEFJZHdrRXJQZGlEb2NBYUhxdGhROWZpRHhJRnJxRGtBY3pHa0t0M3c?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQRWlCemhlTFVDaS02OEZ1em01YVh0ekQ5VE4ydHlMbURybUlFZk1vVVc3RDYwRkVpLS1JQlE3SF9jWTMtRTcxUVdtZ1d3U1RQTnJXLUJOb1VPX2w1TUxPX0F3WkYxekNvZTlGVzB6Z1ZiTHpvenpfOFp6b2J5SWw5QlhFRW5qZ2JzVHFpaldaVF9QQkt2OXBKOVpqQ0NHWG1HRzN4emF1c0RiRWNSUGNKcFdwUE8tbUlSR2g3UlhseTBRZWNjZjBfY3RUaWNxRDJTWktFeDhfZUtEalJNODZlY1I5N2tabUs3UVlwc3lzTlVaZEdYRzAxelIyWkVJT1BWWHBPWW1kS3pyZS03OFVHTlFSZXVTOHRxOTdUQThFRlVKUdIBogJBVV95cUxQRWlCemhlTFVDaS02OEZ1em01YVh0ekQ5VE4ydHlMbURybUlFZk1vVVc3RDYwRkVpLS1JQlE3SF9jWTMtRTcxUVdtZ1d3U1RQTnJXLUJOb1VPX2w1TUxPX0F3WkYxekNvZTlGVzB6Z1ZiTHpvenpfOFp6b2J5SWw5QlhFRW5qZ2JzVHFpaldaVF9QQkt2OXBKOVpqQ0NHWG1HRzN4emF1c0RiRWNSUGNKcFdwUE8tbUlSR2g3UlhseTBRZWNjZjBfY3RUaWNxRDJTWktFeDhfZUtEalJNODZlY1I5N2tabUs3UVlwc3lzTlVaZEdYRzAxelIyWkVJT1BWWHBPWW1kS3pyZS03OFVHTlFSZXVTOHRxOTdUQThFRlVKUQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-12T08:12:00Z",
-      "likes": 38
+      "publishedAt": "2026-12-12T12:25:27Z",
+      "likes": 11
+    },
+    {
+      "id": "p_tech_news_78225827",
+      "title": "Новое умное кольцо с ИИ записывает разговоры и расшифровывает их без подписки - Notebookcheck-ru.com",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Notebookcheck-ru.com.",
+      "emoji": "💻",
+      "sourceName": "Notebookcheck-ru.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT1RIcWRwOTVYLW1Memd3cHdPVGZmczdCdUpWU2Q2YmlKR1kxcEFsQzBXT1RYZEhocTR1WFNzdnMwYmZBaDljUkhkUUNTOEZteEJGb2JkSDN6SHZ5NE1xYWFneGxSOHpEa3Jja3NZSTgzbG1MRWg5Tkt5WHUtcGphdDRTQ2t5NGJJTW96aGZreEp3UXZta18ySW9qQVE0ZTlqZ3VYaE5HZWE0d0RiNTB0OEF1Z1ZDSkNEN01mNTFGTWU5QjRf?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-12T11:14:00Z",
+      "likes": 29
     }
   ]
 }

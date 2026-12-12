@@ -1,19 +1,30 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-12T10:30:52.231884Z",
+  "updatedAt": "2026-12-12T14:45:40.539546Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cinema_news_1407721340",
-      "title": "Инструкция по избеганию развода: Александр Яценко, Виктор Вержбицкий и Кирилл Кяро - Кино-Театр.Ру",
+      "id": "p_cinema_news_4264733315",
+      "title": "От \"Одиссеи\" до \"Дюна: Третья часть\": 25 самых популярных фильмов 2026 года - 24 Канал",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: 24 Канал.",
+      "emoji": "🎬",
+      "sourceName": "24 Канал",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbWhkdFdOc0xpaHZZYWVuOG03TV95UVBLOFhqN3A3QV9kSmsxZUZIQ1RkQjZkbnpHRGRHVWxiT1dLQlpBRW14eFNJNkZkLVY0QlBaelZTOWllZTktRmdKeXpaUkI3M2wwY0h1LVhlYWxSNFNlaUc0bHgxeXAxbXlxV2xPSW4ybTdOQlZ6WXJiU1FnVVRGZWd30gGcAUFVX3lxTFBva0ppRnR0UndsTkE2emE4U0RBU3A3R0hrdnNCbnJ2SWFWdjdjbEpZXzZwR3M0bjk4RkgyME5xZFhKY3NwSWEwMkJqT2VibFN5OEtPbGtMSTNwWUppaDBScHFLd01jNkVPNnJFQjFfVkxGejBnS2FxbTRyRzFiMWtjUzh0cnI1SWY1Tkt0UVlXdVItQXo3S2RBUC1SaA?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-12T14:20:00Z",
+      "likes": 81
+    },
+    {
+      "id": "p_cinema_news_1965857539",
+      "title": "В театре «Санктъ-Петербургъ Опера» поставили «Макбета» Джузеппе Верди - новости театра - 12 декабря 2026 - Кино-Театр.Ру",
       "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
       "emoji": "🎬",
       "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1va0d1UlFGVmloNnAxLV9kdUQ0WnduXzhLYmwwMlV5eXZpTnVtNTVfZWpBWmVvdFRieFJHalg5QV9zMmhLejBUWTlnY0daTmczcWtMT1pZNy1hTVdyR1BhNVZRYjY5eFFENEpR?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MaUhSR0s2eHRGckNva09ocVU5UVpxZnhxZDZZOU45RlI2amVRT0lUT09JS2lTdnRPNFVMWlBHVkxMaUxGQWRzYUZhYWNRLXltcXhKb3c1cmx3NHdFaE5zOU1LTlBmZw?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-12T09:40:41Z",
-      "likes": 11
+      "publishedAt": "2026-12-12T13:15:15Z",
+      "likes": 16
     },
     {
       "id": "p_cinema_news_244162573",
@@ -23,41 +34,30 @@
       "sourceName": "Film.ru",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVE5T0dGSHFEejVobnBHUVc2T3A2SG1hMF81V05ZWVdfN1Q2Tzg3VjFZMjhBUGZrN2Q3QVFSTnM3VUV1RlVTRHA2Mkk3M3pERVBSdVNxVkc3RDB6eExheFlIbFZ6TEZPV1VkOFYycUwtaWstdktEZWhKYXRxcE5iZ0loN21WV3Bu?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-12T09:29:40Z",
+      "publishedAt": "2026-12-12T13:13:54Z",
       "likes": 75
     },
     {
-      "id": "p_cinema_news_3286016010",
-      "title": "«Призрак Цусимы: Легенды». Трейлер на японском языке - Кино-Театр.Ру",
+      "id": "p_cinema_news_317974115",
+      "title": "По образу и подобию: «Падший» — психологический триллер про жестокого генетика - Кино-Театр.Ру",
       "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
       "emoji": "🎬",
       "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OSXRKbW1RT2VkU21aMmkwR0RfaXNrU2VIWGxGY3pUQkFUZ0d4QUgtR2JpejdjWkNwbDFtb0hWMktxcXhBMXJ6RnlVTTF4Tm8?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jeU5vdjFVaC1aZXpfZGl6ZUdrbXhCOXdPU1liSkpJMExJRnY4cTZyTUY1ZldsNFpPbjV5NlNwbUxTVmxCZFpsR3YzeUw5M1owaFZNOFJB?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-12T09:21:42Z",
-      "likes": 29
+      "publishedAt": "2026-12-12T12:36:57Z",
+      "likes": 61
     },
     {
-      "id": "p_cinema_news_1635679289",
-      "title": "«Семья шпиона». 4 сезон. Трейлер с английскими субтитрами - Кино-Театр.Ру",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
+      "id": "p_cinema_news_2852767269",
+      "title": "Джоан Роулинг не придет на мировую премьеру сериала \"Гарри Поттер\" от HBO в Лондоне - NEWSru.co.il…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: NEWSru.co.il.",
       "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1M2ItZ2FmQ3JKZGlQR1RlUENreVVsNW9GRzB4SFNYWEFCeXlXeG1LZlZ4NzExWmtmTXJqMTR4ZkNBX3dMVEtDdjdLX1FOMWhia1VzNURkaw?oc=5",
+      "sourceName": "NEWSru.co.il",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wT2xkcUVLVmZZc2tmSThtZkFoeFZoOVExYk1KaklxWXp5ZFB1bnpBZjNrUjgyZ3RUMjZKOXg3TDJiX01yWXU0b1VVMlMyQnFMN1c2MEh4YU5vY25kQ2EtVVdkQnrSAWtBVV95cUxOMjNWUlpEY3lqMWRMSktuMU14Q2ptS2NKTVBhMDhXZ191ZlBuSFRMMnhQMXJvMHFxc0szRUhQZy02MzJTV3BLd3lESE5xbm02a05iR2xGQnNCcXFadi1QX0xKenJUOG5TZGtxQQ?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-12T09:07:21Z",
-      "likes": 78
-    },
-    {
-      "id": "p_cinema_news_1430429043",
-      "title": "«Кольцо духов». Трейлер №2 на японском языке - Кино-Театр.Ру",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
-      "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95dS1NQjU2ZW1uWTB0Q015aHFSNUEtSDRsZmpld0lna0dUOFJMYUxxVmpRM25lNkRoWW55Y2pCVVQ1VFVyTVZwemw3c2lvSGxMYWFPeXZBVQ?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-12T09:04:57Z",
-      "likes": 72
+      "publishedAt": "2026-12-12T12:28:20Z",
+      "likes": 36
     }
   ]
 }

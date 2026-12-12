@@ -1,9 +1,31 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-12T10:30:52.231884Z",
+  "updatedAt": "2026-12-12T14:45:40.539546Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_2154941265",
+      "title": "В Череповце прошла добрая акция в поддержку приютских животных - Официальный сайт Череповца",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Официальный сайт Череповца.",
+      "emoji": "🐾",
+      "sourceName": "Официальный сайт Череповца",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcm5QVXUtZzhZaFpaczk2WEFUNy1sTDJFZUtmMXJIRzctam50RUZyMENvbDhIYVM0Y1hwb0FGOV82LXNQM040ZFFaaVpOZnNMb2Y2cTR2VkVQR3Y1Y1FVNWVYSUZHRmFvLXpzVEpJTTA0XzMxR1Z3Zy1Nck9GcF9sUnBtQXdzNFI4YXU2UnFLQmhpM19mQ1Z6Vjd3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T12:01:04Z",
+      "likes": 11
+    },
+    {
+      "id": "p_animals_news_1522546191",
+      "title": "С заботой о братьях меньших. В МЖКХ разъяснили новые подходы к отлову животных - Газета «Березинска…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Газета «Березинская панорама.",
+      "emoji": "🐾",
+      "sourceName": "Газета «Березинская панорама",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa3piZVNJakhlUXZPeFAzZHhwcEN3bHV5M0tIdjc2U1JDWmF3RGh3T0hieVNzMmZjTTVodnlodzNEVWhsaTJ1clM0Mklac3R0Q1RZaEpDRUFDb0pLVlJNS0NuRVVlNnE5ZkZDemk1N2toa256cFhnRURBVXV2YlZIMWdGZjdtal9qZVFMNV9SNDFma1ozcnhxR3Z2aktleGVkTi04amxvRHc2eGdWNVcxOUY1dXVFWFNHcG5Yb2JkeVNIMXd0a1h5dXNLYkt6Q1gxWTFn?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T09:10:58Z",
+      "likes": 84
+    },
     {
       "id": "p_animals_news_1607170561",
       "title": "Доклад студентов UIT о подсчете диких животных с использованием БПЛА, представленный на конференции…",
@@ -16,6 +38,17 @@
       "likes": 44
     },
     {
+      "id": "p_animals_news_1201665356",
+      "title": "60 кошек и собак будут искать дом на новогоднем Зоофесте в Мытищах - Питомцы Mail",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Питомцы Mail.",
+      "emoji": "🐾",
+      "sourceName": "Питомцы Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWGFjaXp6LWVOM3ZkY3F3ckd4dnhmWE1meEdLSW5zcU5oTFJrV3hsd29kSEVkQTZVQXJzTVNocWxVeWNaNV9INzNpWWxIYUUxN01QMklsX3U1bkU0U01fTDZ0ZERnWWhVQXdfMllhdjhTSlBMLVVER1BMVks0NWpEaU93dC1BaDBnSmtrbFJWOWdmM0UzNlRINURR?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T06:00:00Z",
+      "likes": 52
+    },
+    {
       "id": "p_animals_news_2158465021",
       "title": "В Югре проходит акция «Зимняя неделя добра»: как помочь ветеранам, детям и приютам - UGRA.RU",
       "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: UGRA.RU.",
@@ -25,39 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-12T05:33:28Z",
       "likes": 63
-    },
-    {
-      "id": "p_animals_news_1238295202",
-      "title": "Туляки смогут подарить новогодние подарки животным из приютов - Первый Тульский",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Первый Тульский.",
-      "emoji": "🐾",
-      "sourceName": "Первый Тульский",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQTVTbnhVUFR0NUozd2JQT1RXSDloazNLb1BpYkNHVG1DaUgtYnRLMWx3SUJMeGcyNFdKc3NIeVNMLVM2ajJZdks5ZU9rMUhfTjlMQ0MzbVFqOE54bzg1VHJnaFZOS1ZEMEwyR1h2SW1WSmpqbGRlWWhvWFNLMDRRUV91Zjc4U2Vxa0ZISy1ZRWV2YTVpQjdpb0ZyaTAxTjktM1NredIBqgFBVV95cUxPaGlvZmxobjNGa2F2Q2VzbUJadkFiZ3pjSUhybnZwUE53Z0xTSURJNmxFMFRBX2pNRGoxQmxXVElvVVlfNG9WYThVN1cxYTM1QlhJc3lkTEZFcUptaF9nb1g2YkpELS1EYjdTTlJFZ2w1cm5oMDJhZmJKRFpiTXdESFhHdnlfWnNYdDB5ZEE2ajc4bmVyRXNlNF9ud3FQT2phdVpVLXBxUy04QQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T21:45:00Z",
-      "likes": 61
-    },
-    {
-      "id": "p_animals_news_183553423",
-      "title": "Бойцы «Хартии» спасли двух котят с помощью дрона под Купянском (видео) - objectiv.tv",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: objectiv.tv.",
-      "emoji": "🐾",
-      "sourceName": "objectiv.tv",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYzA3NC1oNjFTQVFjR1Q3Z2xkbU5rbVdGS0RIQmw2ek0tTy1mY1FOZndUbzduZVpwbkFtZ2h3ZkxObC0tS2xvVS03UjlFdFN5WFdTQmtCTXpqcjZ6dU1CNDE5OVJHaUg3NnJldmNURHJtM0lDVzY5a0d4Njk0VFRGR1RKMlFrVzN6RXQ0QWowWkhMWXVOR2FlSU9odEhaZDkyUElfTkVidGUzNHlHZzZuZ29oUHlrSTlNS2ZF?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T16:57:00Z",
-      "likes": 50
-    },
-    {
-      "id": "p_animals_news_141876973",
-      "title": "Впервые в Израиле заметили редкое животное из Южной Азии (ВИДЕО) - Cursorinfo",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Cursorinfo.",
-      "emoji": "🐾",
-      "sourceName": "Cursorinfo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRnlOci1CMWxNR21yMkhWcUJBZkhBVEpnczRCX3FMMEFyTTVjdTEzWkp3Q3ZEb1FUSHJzQVlTQXdtcTRxQWtQeUhfMVVQcFRuM3dJSnI3RXlBekN1V19VTkFzY3hlX0oxdXBxS1VnYnlsVGp0SlRjaFRkb2VSYVhJVzVwUFVpMktsODY1TzlNa1ZEWlVqdXhBMkdOYmJaWjc4OGVqY1ZiUGU2TFHSAasBQVVfeXFMTUZ5TnItQjFsTUdtcjJIVnFCQWZIQVRKZ3M0Ql9xTDBBck01Y3UxM1pKd0N2RG9RVEhyc0FZU0F3bXE0cUFrUHlIXzFVUHBUbjN3SUpyN0V5QXpDdVdfVU5Bc2N4ZV9KMXVwcUtVZ2J5bFRqdEpUY2hUZG9lUmFYSVc1cFBVaTJLbDg2NU85TWtWRFpVanV4QTJHTmJiWlo3ODhlamNWYlBlNkxR?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T15:11:56Z",
-      "likes": 45
     }
   ]
 }

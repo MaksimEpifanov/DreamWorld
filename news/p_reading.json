@@ -1,9 +1,42 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-12T10:30:52.231884Z",
+  "updatedAt": "2026-12-12T14:45:40.539546Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_reading_news_2586677588",
+      "title": "Книга «Родина в моем сердце» привлекла внимание юных читателей. - Vietnam.vn",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
+      "emoji": "📖",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVVlLWUNJaXBZZFNuNW5tUXdJcmNYVFl4VDJxekNCS3VYSWtEWVd3N0V5SldIaFRGWVc4SlNkRElwNHhndWJPYjNlYUJ6bXdRRGtreWlRSmh2WVh2UGttZnVmczdXb1J2Ulc4YV9DSEdNeHRzRTBPMHBUc0NsUWdNZk5HWnpRaXN6?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-12T13:17:43Z",
+      "likes": 20
+    },
+    {
+      "id": "p_reading_news_2883799476",
+      "title": "Новая история «Худлита» - Литературная газета",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Литературная газета.",
+      "emoji": "📖",
+      "sourceName": "Литературная газета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5ZXpQQ2gwRDhLX3hJMkQ1WXFzMDFrVjNJVUxCemZyeG41YTNOSnJRRk41OUFicTlsRm5rSmFFak1PZVAwLWpDLVY3UTR2S1R1V0FMUFlEdw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-12T11:25:48Z",
+      "likes": 74
+    },
+    {
+      "id": "p_reading_news_2736901287",
+      "title": "В библиотеку Мунтпунт в самом центре Брюсселя поступили книги на вьетнамскую тематику. - Vietnam.vn",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
+      "emoji": "📖",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbGIybUFKRzF4Zl9EcE1ZeHVOTGV6SE43elJpam9vREhIZzg1WDB4M3Y3OGU1VVRkUF9NR2FWdFJZNEMzWTJYamRzdVlnUzFmWE9yZHgwNnpMSnVrNnc5QUlZb1A4dS13YlhhTE1mRDNDTEFYRGVUUkp6VHo2TTFrZ3VmcWRNWm8?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-12T11:21:59Z",
+      "likes": 7
+    },
     {
       "id": "p_reading_news_3453004153",
       "title": "В Бурятии состоялся конкурс профмастерства среди библиотекарей - Национальные проекты России",
@@ -16,48 +49,15 @@
       "likes": 65
     },
     {
-      "id": "p_reading_news_4136052777",
-      "title": "Конкур – парный спорт - Литературная газета",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Литературная газета.",
+      "id": "p_reading_news_3305503965",
+      "title": "Состоялось вручение премии «Читатель года-2026» - Новый Качканар",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Новый Качканар.",
       "emoji": "📖",
-      "sourceName": "Литературная газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DYVFQLTNFQWJ1TVRycVlfM3ZDYTNETVR4SWo1OGxILVZxZ0hqdmZPd2ZSSGRPc0p4dGNZTkFkVlNhbFltazRnaEhRTUlMdmZOUUdkUUZB?oc=5",
+      "sourceName": "Новый Качканар",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOdUdsUkNIaXJCeXB2bGU1TDMzUWZ0WTIyZUZGYmljR2hDWEVYcEZJYnpBVm5LSHkzT0RZbUF4VHM4cEp0ZWoxV3lDYzR4MkNrbW1xbE04NmpQNDNxYmFNT2R3aTVJLWN6M3FKX19XMFZEMGlSZUZqX3VuaW42UHVUWWs5QnNIYVhTTjdmb3o1TDR2TTZ2RUFpejVNVmpUdGw3S3ZjejZwZU1ydk5SQWFZenNDRnFSQkV5YXJTZHJIZ0VUaFViNG9wRkduUlNVeF9lclZ4NGRfYU1YNFBfV29NRXNFR1UtSU8wcUxNdnBiMGdOMDRjNVozQTNOdWlnZnhCbU9PU0Nzcm8zR3pzTGItcmozdXBGTUsyN2xKNXFraTBPUWZpOXFOZm4xNS1XeDF1LUdwN3l5SXpwY3hpbEh2N0E2dGRhMmhKZk41TTU1b0U?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-12T05:43:21Z",
+      "publishedAt": "2026-12-12T06:54:12Z",
       "likes": 53
-    },
-    {
-      "id": "p_reading_news_4247430772",
-      "title": "Книга «Бродячая черепаха» и её путешествие через Вьетнам закладывают основы культуры чтения. - Viet…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
-      "emoji": "📖",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU1dETDNGSWVGemQ1b1N2ak9pMEozOVhHYVRBaVF4V3pPb1RPdkZ1RzY1bVFMeFJkdV94bmRWd2dZRUNQX21JWk1FS0JVV1Y5amc0VW13UHRISXZzNjlfVUtsN3hOLVktdjNLQU1od09ieG9YVVg0M1I0a2VMMnJrenlzdTh0TnVBMUdiYg?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-11T21:59:03Z",
-      "likes": 87
-    },
-    {
-      "id": "p_reading_news_461585210",
-      "title": "YouTube запустил в США страницу с бесплатными аудиокнигами и видео о книгах - mediasat.info",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: mediasat.info.",
-      "emoji": "📖",
-      "sourceName": "mediasat.info",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS1hwUHl0T09UWTBwRk5mZjdHYXp6ZjlmTmZYajZQOHV4NVRCMGlTNExLZFRwejB3QVFDMHViVXhpNW12bndMNEZyVGNKdmFybEZPUFRFZ2oyZEoyX1Jqa3JfM21ibkdmMkZQTm1lMHlLZFo2NEdackRyQ2d5OENXM2NYMDNRLUc1RFZaZGRrZWZMcFBHaVd3QmhjaGtPcmpFR2xseC1rdFlweGpRRGRoUXhwaHk?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-11T16:47:04Z",
-      "likes": 40
-    },
-    {
-      "id": "p_reading_news_1336478095",
-      "title": "Сон фюрера кончается по-русски. О чём на самом деле скандальный роман Владимира Сорокина «Берлин, А…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: ZIMA Magazine.",
-      "emoji": "📖",
-      "sourceName": "ZIMA Magazine",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPendxSjRWWkhHelM0UnNwTUJxbHR0TE9GUzkxMEc4MDJFVlgzQU5wZVdQd0M0ZXJSdlVuemd2djNmd2pQQnp0eGFWekVrUk1zNmNkc1JObkYzQ2NpVlhROHRvaUd5eHk2eEpJazFlMF9NMlZvQzRGT3VOV2ozcVp4YzhsUFlHdTNzVkt4UkJhbFRpckdFeVpaZEhtVW4wTnZhaDk1WWVqMExldGhKeUVwOFVB?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-11T16:25:02Z",
-      "likes": 42
     }
   ]
 }
