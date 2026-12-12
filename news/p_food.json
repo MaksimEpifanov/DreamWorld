@@ -1,9 +1,20 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-11T20:57:51.075648Z",
+  "updatedAt": "2026-12-12T01:28:51.985417Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_2605530920",
+      "title": "Готовые новогодние блюда из супермаркета: можно ли доверить праздничный стол ретейлерам - 78.ru",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: 78.ru.",
+      "emoji": "🍜",
+      "sourceName": "78.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPXzJnWWpETElPbDN6ZXB6WWJMbzV0MExkVUFhbmpRdzcteWQ2YWFDZERaanUyYzJjSjAxQWJUSkcxdDhOaUdLbnRrM0huWEcwNGlVM1lEUXZ3Yk51aURVYXJxdzc3Z2dYSXdqRVpKcXRuZ19fbUxhQ0xOeTk2LTBXb3k0bF9hN0I1M3hCTklYajY2SFVSQ1lmWWpITWZkTmlmVHJIdi00SUlVOVFQRGhVbU1hQ3VtWGhMOVY00gHAAUFVX3lxTE1BYlMxVEdtbU9fdTE4Unh6Tmxndy14RHJSNW8yYWVlRklTaGt4YlR6d1lmei1zQmlLRDN3QWNPTi1mLTJCV3VvVVdUMmRYQzRSWkt3dDVheFZvYzhuYnJGZnF0eUd4TUR2bXR1NUxreUZTd09yanpPZmRvZVpFeWwxVThVbnA2aGlIWlo0bWNBZUhvZWdwY0t1RHNhSER2Q1NkOHY4bVRhWGlTQlhBeEd1SWM0UlJTR0VKQ2RRcGZHZg?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-11T21:36:40Z",
+      "likes": 32
+    },
     {
       "id": "p_food_news_2484934332",
       "title": "Год Огненной Козы-2027: салат с красной рыбой и гранатом, который, по поверьям, «притягивает» деньг…",
@@ -38,26 +49,15 @@
       "likes": 83
     },
     {
-      "id": "p_food_news_3527992453",
-      "title": "Оригинальная закуска к праздничному столу на Новый год: рецепт от шеф-повара (фото) - ФОКУС",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: ФОКУС.",
+      "id": "p_food_news_620725748",
+      "title": "Голубцы с грибами и блины с тунцом. Какие еще блюда будут на праздничном столе у Оксаны Вояж - Горд…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Гордон.",
       "emoji": "🍜",
-      "sourceName": "ФОКУС",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYVJ5cm9kN1Zmb1BKS3hBUjY4WWliVXRmazhoMUhNbTUtVUpXLUhHWVRNRWNYMFZvZU53cVVLU2I0THRWaUNZeFg5WGhaMXl1Z21PXzd1eFFwMkMwMGhXaHNfdkxpY2h4a3JCQm9La2kwdEhmOVd2bXRqYUQzVDdGWkQtRVphSDVyN2ZsTzlOX1MteUxncjlpNWVzSWtRdklBSDBvZzN4b2l6elUwSG1TMU9jaUcyQ1nSAbwBQVVfeXFMTUxOcDl3Zzc3VGl4bV95Qkl6Z0E0V0lVZ18zeUlhMkg3bEdDaUQ1UElGeTJYWDdvb0ozTHFjWm5ONDFzSzU1bUxpVWR5b25nOElmT2VoLURVUVQtbmRFNWs2T3FrQm81UmVJOEVlZ0lEMUUzLUx0U1R6YXNMdFdrM1lUZlNxN3pKNmF2R2pTSG5vUTlHbDZVSDdBNmRsM3pubUhMcGgxT1lHVFp2NWRJVlJuMFlmY0o2OW9qTXo?oc=5",
+      "sourceName": "Гордон",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVTUxa0RWdGU0TTVXamN1dEQzWmtBdFdPZkVnZktSZUswa2RuTUk4dVkzMkk1R0xpV3d6RHZMbUlvSVhFTjlaRnVEYkhkbmZXbzh6Wllzb1NCME1KTXFLSFpPaFlTYk5GS29oZHpKY3BZMGI4U3daOHJ2bUFWaTVTOC1SQ3ZYRE9EcTZZSFFoaW1ndDBWUXNTdElvUndvaXlEMXUwZ2t6MzN0MmZfNTJnbmZWS0ZlTEFrZlNoZV9FZTJabFRLWXpqYmVod0x3a05aaTVKQ0VnM0RVZF8yLVJGb2VzNlJqbGxBOWtrUlpR0gHyAUFVX3lxTE5kRmRmajNDLWN6aVhmRHRTNFZacFZDQmN5XzZUN29EVlpGUXhUWjlOU2hvMVhaSVdOODFUaUVKMDZyNk9qYUtxZ240OFpvZlRLbmxnZHR6SER0RkNGLWlqQVZ2TUtRNDU0MmFSLXo4b1FNV0RmRkVZRjJ3S2R0M3FkNnFudWt3Y3dvclNPbEFXd0U3UkRKVTBneE1fQzVXNThDYXRORVNfZ3EyYVN4RExuR0JaTTBsbUp4VjJISktuRldQNmQ5NUwzcmZ3cGI0OFNNejhsY2wyR3p5bUNBaG1JWENpUFNVQzhxYTNsSTBzVFVR?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-11T13:40:37Z",
-      "likes": 42
-    },
-    {
-      "id": "p_food_news_2373513248",
-      "title": "Торчин® и украинская кухня: как бренд помогает готовить классические блюда – от борща до оливье - i…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: informator.ua.",
-      "emoji": "🍜",
-      "sourceName": "informator.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY0dPSnVDdWdCOWVrcUtKc0drQ1NQbE9sRTVBbTZMdy1jZDBmSTlGUEQyaU1zOUtvN2RCNFNrSUl5SmRGaHpoclBjMlM2UDlSUW1McTRiSER0OFdqQWlWTy04WkF4SmdtWDNuS1AyZlZwYUhRaWhhMkExVG5RUnpPWlFNT3ZWU1pKMUNQaWtXWkFKLW5iNVdvOU9UNS01RGJkTDBUTEhUN0ZJQkZqMjNIdmxnTHRkaTFXSm9pT0lpZw?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-11T12:49:26Z",
-      "likes": 20
+      "publishedAt": "2026-12-11T14:35:31Z",
+      "likes": 16
     }
   ]
 }

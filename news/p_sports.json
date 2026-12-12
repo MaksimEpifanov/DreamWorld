@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-11T20:57:51.075648Z",
+  "updatedAt": "2026-12-12T01:28:51.985417Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_2002799123",
-      "title": "Игроки НХЛ назвали «Монреаль» лучшим по качеству льда в анонимном опросе - StavkiPrognozy.ru",
+      "id": "p_sports_news_1717582507",
+      "title": "Защитник «Рейнджерс» Гавриков забил «Детройту» третий гол в сезоне, Тарасенко отдал второй голевой пас в матче - sport-…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
+      "emoji": "⚽",
+      "sourceName": "sport-express.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQN1Y0RkJFbXI5SFlKWm85UUhXWTVsSE1QQWE0bUtPMnZ1MEpqQ3hsZklXZkk0N01FVmJGeWp1N1ZRN1d3MnFBd3I2SFAxdUtpT18wWV8wa19COHZObFVIc0lqTjJMRHNnSzhKX09VV20wX09mbEFFa0JNa25oMmgyczVyRDNYZnFVakJBV2hhTExoVnlqbG5CUkVvR21xWVliNUtxZTl6YnlxZ3VjZmxkakIwNE1Ud3hNUV9ENXU4OEhGTFpNWmplNHZ6ZkliNUxtSDZDdS1KSVhaSlU5TmJwSDhwSEhrTHBON0NrOGd4NUZucHhVbDJ3?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-12T00:49:00Z",
+      "likes": 39
+    },
+    {
+      "id": "p_sports_news_3134069300",
+      "title": "Тарасенко набрал первое очко в НХЛ после возвращения в «Рейнджерс» - StavkiPrognozy.ru",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
       "emoji": "⚽",
       "sourceName": "StavkiPrognozy.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVVI0Wl9XZ1F3MHZPQ2tBZzdMbjk2UmRSMXVCRVo0YmxISTFfb0hZQzFBSDNhV0FYMHcyX0NncTR4ZnJ1QWR0VkZINkJDd1M3VnhOb0QyekhObHJyUU16ZjBnOXY3emdBeVRRRnNYSlJWTEVhX3NsUDJYemhtYTVJUUN0b2FkWEJrdFZhMXZsUE9ZMjh0TTZKai1WX1otdHRZdENOYl9FVkd1WEtNamdVeG5rUQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT3QxeklSZTcyeGNvbnQwUEhZLWRuT1VMb1N6VDE2XzBaaDNEV1VJeHI1bHNnbFlKSjdSWkxSRzFLcXJVRktNbnBnZTFMLTdRM0NQRi1sR3lBOXloZkdYeWlUOTNwSlk3bGZycUlKTm1GNUQ5aVR0dTVNZENnSFdyMVJKamEwcjNCTkotQ28zSDF2ZHNvTVRpT3FNanFyUktPUGtvSmRiZWZsVnZjdWJqMFZ3?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-11T20:46:21Z",
-      "likes": 81
+      "publishedAt": "2026-12-12T00:46:30Z",
+      "likes": 43
     },
     {
-      "id": "p_sports_news_1174523246",
-      "title": "Владелец «Вашингтона»: «Овечкин хочет уйти победителем. Не думаю, что он бросит начатое» - Матч ТВ",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
+      "id": "p_sports_news_4098205639",
+      "title": "Евгений Малкин ответил критикам на фоне яркой результативности в НХЛ - StavkiPrognozy.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
       "emoji": "⚽",
-      "sourceName": "Матч ТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMHBQZG9EYlM2TFpKM1Z0b21aOXIyQ3p0ME1MdkJYYS1RTjZHN3hqQldhbXY2cDNrSUd0WURZRHFISDZVTHBvR2lHN2w3YW9HZmlfdHlpWUVCWWd4bHUyWXJ3YVJkWThybmNzXzJqR3FEelpCRklZWWxRN25aMURfeno2YjhiMkphVnJ3YlRkMExfY0Jrb1pkQ0pSQTBHRXlMbmxjTU1vRkRsUHBfdm1RQkNTVHdZc09OUE5qNmI3NmEwbjY5N0cxY1IwaGEySnAyM05v?oc=5",
+      "sourceName": "StavkiPrognozy.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWHpKckQ2TERLcVlrX19PdVpKejVXR2RCblM4d1VBazlkZVd4Vlp6UVJIUWk3YlFETHN0NFJDWmtxbURfbjBwbXk0U3ZHcENQWUtadWtCOVVZQjhxZVBldGh0QU9jU0ZZQUJ2RS1BV2hyMFM1TkNvUklIMzNmX0xQdEt5Zjc3NnBVNG5qWjBVVGFyWjAyNkh6dF9CR3U2emVLd3VSb0pkSXVhNVJGbVBn?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-11T20:22:36Z",
-      "likes": 84
+      "publishedAt": "2026-12-12T00:06:36Z",
+      "likes": 79
     },
     {
-      "id": "p_sports_news_2591899247",
-      "title": "Кучеров пропустит матч «Тампы» с «Питтсбургом» - Рейтинг Букмекеров",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
+      "id": "p_sports_news_2271797644",
+      "title": "«Сан-Хосе» — «Лос-Анджелес»: во сколько начало матча НХЛ - The World Inform",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: The World Inform.",
       "emoji": "⚽",
-      "sourceName": "Рейтинг Букмекеров",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbDJnQUJpRU9VWGEza3VpUDcxQ280WE9GNERQWXJLcjhPTHhoYzFnZl9QRVp2bEtIcTVURkNhYjZieklqdkcyejBraW1TSzdtV2R0Q0ZvQm5SMzNXNDRFeEdhTGZ5SEVlZFVPVThTNmFVQXJ5UnZHLXIzT28tZVJNVW1zNF85QQ?oc=5",
+      "sourceName": "The World Inform",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWkxHZlBURlRMMk9wM3N4RGtLOF9mWDNiQ291MWQtQk9HNXNFWnRYenZvdzg3LVJnM3hTRFhIbDNHbHBZdWx3VEQ0d1RrLU5vX3JqUzh3Y01wd3c0U05zaFlIcUdVOGp3YUcwaWQxajM1MVN2M0JsWmlKS2R3bzZhZ24tNmxkazdlc1FPY3hpUTlybDM3Tmc?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-11T19:57:03Z",
-      "likes": 78
+      "publishedAt": "2026-12-12T00:05:21Z",
+      "likes": 91
     },
     {
-      "id": "p_sports_news_1250398615",
-      "title": "НХЛ может установить вступительный взнос в размере 3,5 млрд долларов - Новости Хоккея Беларуси",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Новости Хоккея Беларуси.",
+      "id": "p_sports_news_3208866131",
+      "title": "Джексон Лакомб и оборона «Анахайма» переписали историю в НХЛ - StavkiPrognozy.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
       "emoji": "⚽",
-      "sourceName": "Новости Хоккея Беларуси",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRlhIakxBa0tHMFRwV1hXNlFicFUtY0lROTRNb2ZQLVJmTUFZNUpGSzBBMnZYNlVXNmVsTnlNSnU2NHJHYU14cFEwbjBpTzF5WEJ0OGg1OGxpVzRJc0kzS1Bka3dzOENQY2poTUFBb2ozVjlJTkxUZ1VxMmZoUVhFSGNjVS1YXzcxVElxUkZ2aVU4cGR4Q2E3bmhqY24wNEVpUndSM01XbTRVZFBJdW9vUXRLZFRJcTA4MWc?oc=5",
+      "sourceName": "StavkiPrognozy.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVlZHTER2VGpiWXdpWjlvVTZZR2IzdDE0N01PQy05NlRzTEJzY0t5QzJZOV8zMWlXUlJwcTZZbEVrUWRzVGltOVVlUjl4N3BubDVWSWJtM3RnZ0FkZ1dJX1pfQVl2ckJtRzBTZmRXZGMwNzlPZUFyRXJ2SXJiS3JXcWVBaXdKaDN3cjNjVmtiNHBRX1VKVU1jVFpiMnVUNjNKX0ZvaVp3?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-11T19:53:16Z",
-      "likes": 87
-    },
-    {
-      "id": "p_sports_news_1734166489",
-      "title": "Кучеров не поможет «Тампе» в пятой игре подряд - Советский спорт",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Советский спорт.",
-      "emoji": "⚽",
-      "sourceName": "Советский спорт",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOTN0bWsxc3hGRlByZXI5aHR1UmFBejVLSE1GZEJJMmlzbGRyY0NJVl9uel9TX1UyaG5sWVkxWFNpbGFMU3FvVE51cjR0amtGQ0k2aVdzX0dLMG5ORmJBYTdGSmR2REdLNDloZm1CTUxVSUQ0SVB3d3BZd200S1JGaXdMaWlWMG9OQ2JkVw?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-11T19:29:00Z",
-      "likes": 53
+      "publishedAt": "2026-12-11T22:51:36Z",
+      "likes": 42
     }
   ]
 }

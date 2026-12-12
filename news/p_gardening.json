@@ -1,9 +1,20 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-11T20:57:51.075648Z",
+  "updatedAt": "2026-12-12T01:28:51.985417Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_259498357",
+      "title": "Эти 2 сорта огурцов сажаю каждый год — урожай прёт даже в Подмосковье, а зеленцы собирают ведрами -…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Про Город Киров.",
+      "emoji": "🌱",
+      "sourceName": "Про Город Киров",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1zbENrQy1vZVUyUnZ1LUJWUTZfLTRSaVY1bWl1RnhHUl8tcGtkcFQwX0FZS0xELU9pUHpueTNSaUl5NW5ycWZOWg?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T00:31:01Z",
+      "likes": 31
+    },
     {
       "id": "p_gardening_news_712883152",
       "title": "Важно не пропустить даты: когда сеять томаты на рассаду в 2027 для рекордного урожая – Лунный кален…",
@@ -39,7 +50,7 @@
     },
     {
       "id": "p_gardening_news_3002515142",
-      "title": "Как метеоданные помогают сохранить урожай и снизить затраты - Kursiv Media Узбекистан",
+      "title": "Цена правильного момента: как метеоданные помогают сохранить урожай и деньги - Kursiv Media Узбекис…",
       "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Kursiv Media Узбекистан.",
       "emoji": "🌱",
       "sourceName": "Kursiv Media Узбекистан",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-11T06:27:21Z",
       "likes": 57
-    },
-    {
-      "id": "p_gardening_news_826478028",
-      "title": "Лунный календарь садовода и огородника на 11 декабря 2026 года - Погода Mail",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Погода Mail.",
-      "emoji": "🌱",
-      "sourceName": "Погода Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XTVVBMUxvajJLakJ3UXU4TEQ2ZmM0bTRpcWVaMHEwcjNIX3RPYkFtQVo3Xy1jekp0eDUxU19lVVhxTTRwUUlBME1kZFJZZw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T03:00:04Z",
-      "likes": 84
     }
   ]
 }

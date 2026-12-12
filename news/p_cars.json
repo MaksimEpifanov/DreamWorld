@@ -1,6 +1,6 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-11T20:57:51.075648Z",
+  "updatedAt": "2026-12-12T01:28:51.985417Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -38,6 +38,17 @@
       "likes": 17
     },
     {
+      "id": "p_cars_news_4138958496",
+      "title": "Mercedes-AMG CLE 646 побил рекорд BMW M4 CSL на Нюрбургринге - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "emoji": "🚗",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVEhzR2E2aFVhOHM1a2ZIR2paWGg2c0lhU1pZSzNIaVdaOEZDb1E4UThidHpIVzVEMEZSbDVCS3FieGhKX0JFckZZUzFyc1c0ZnpsUjJFOUFkZ3ctVnk0NWNXMDd5N1hlOEpjSDUxMng1RHpueThZTmlTcjQxeGkybHRZczdidzNYcVBWbUV1V2JSZURRRXRtNEtPSS11Z9IBogFBVV95cUxOTm1iYmdQbG45UEJfSmJKTmdjQXZPYVR3cUFXck15bFN1ZXNSLVF4bVhrb1V3WnNjdkJYb1NlVWZDY0hMR1lSZ3B0cVlkdDljYktmX3pldmRMWlRmZ29UN2hNUTYtMUI3cVRmalZzZVZIX2wxRmVtcmxFNTlCWWkwTGlHNk1nS2liVDYwZklVMUNkVTc5LUhmUVAtMmo2eW5ucGc?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-11T09:16:58Z",
+      "likes": 68
+    },
+    {
       "id": "p_cars_news_4091818630",
       "title": "«Авито Авто»: средняя цена электрокаров и гибридов с пробегом достигла 3,9 млн рублей - Тарантас Нь…",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
@@ -47,17 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-11T08:34:39Z",
       "likes": 75
-    },
-    {
-      "id": "p_cars_news_182135456",
-      "title": "Корейские автомобили утратили преимущество перед европейскими по цене запчастей - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
-      "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaXRmUC1tUFd6SFNwcmxIS2xHemxLLU1GeUo1Um1jN0R0LThMZ1FBLWxFZE5vTXdBSFBWNy1pX0VhS3UydHIySWRhdW91WUw4YVk0ZnV2ZVdRcU1HWkZtQWt6X2tnaGFfTU1fR2xFQzdjUVpOeURtTFZjSmI4dkRFVnFFd3FKMkRZMGlleVNjUnRISkdnZmhmMFZFSnNHdWY5QVQ0REwtMkVHWUxtNi1sR1RVOVFwNmRKWDN30gG_AUFVX3lxTE5BYXUwUmZmX1lWT3E1Z0l2R0FVYjhMN2JWSGd4V0h6ZklEQzRpcTBWQmQtZkFTRExwZkdwdWZZUFV2Z3FibjFCUVU4cDRRU0ZYbHNHVzFJQllMYXRFV083M3FpSXNudlFIMUkxNnNxY1dVNFVQR3l4Szl5el9GSjZ1bmVCRk1sRFp5UFo1ZjNKTUx1LUVpMEt5VkhPcXpuZlEyTVRIVS1Qd1F3Wl83UG1VeDd2bTZlcFJOb283VHIw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-11T07:33:15Z",
-      "likes": 9
     }
   ]
 }

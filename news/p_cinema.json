@@ -1,9 +1,20 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-11T20:57:51.075648Z",
+  "updatedAt": "2026-12-12T01:28:51.985417Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cinema_news_967355175",
+      "title": "Вьетнамские фильмы 2026: Гонка за премию Green Star Awards набирает обороты. - Vietnam.vn",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Vietnam.vn.",
+      "emoji": "🎬",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jZWZSOFlmOXF6ZmVWSktYWkJOVUV1TkVjd3NfWEV5VXpndWd5cmJFSjVuQVMtNmppWE9tVzZYRWUxQ3VGbDVDYUFtZHlwOTRqQndYLUZiOUI5cEpFVjBTM3ZkMjI2d3NMLXBTekVoV1lqeXNTaGFHNmtoMnA?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-11T21:59:03Z",
+      "likes": 49
+    },
     {
       "id": "p_cinema_news_4276492156",
       "title": "Джоан Роулинг проигнорирует мировую премьеру сериала «Гарри Поттер» - Эхо Москвы",
@@ -38,26 +49,15 @@
       "likes": 79
     },
     {
-      "id": "p_cinema_news_1989626965",
+      "id": "p_cinema_news_2827767484",
       "title": "Это 20 лучших фильмов 2026 года – и Роберт Паттинсон повсюду - Люкс ФМ",
       "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Люкс ФМ.",
       "emoji": "🎬",
       "sourceName": "Люкс ФМ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQmQ0cmZkdXVBNVhVOVA2Rjg3NDlfbWlmOUhvRkFFZkU5WkdfV3oyV0RqQWY3R19RZVJGNl9jYkd3U1g0R0Z1V09xWUNqTGdsa1ZaZlR2dnZEUWxUbk91RWItMUpjaGFUaXlsTUVKN0NPcktNUHNHWnRYeGNRaWVRU2d6VEx2NTBjb2tmQ2xSMlZPQTjSAZgBQVVfeXFMTWdDMHJ0XzhIUlluWGNHYUhYR0lGOWRpbURTYWxjRnpZY0ZWaE8yVDllWTdMYjNHeHJ2cTRyMWRKcUxRSnJLTjZXNVNqV1NnS1gxOVk3X2NpblRWQnZTX2Y4YkdhWGllSVJPeU1mTHVLamR5NkpCLTVWVEtrM1I4Q2JhMTZ4Q1hlNndSanpxU0R2WHNhTUpPbVY?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ0MwcnRfOEhSWW5YY0dhSFhHSUY5ZGltRFNhbGNGelljRlZoTzJUOWVZN0xiM0d4cnZxNHIxZEpxTFFKcktONlc1U2pXU2dLWDE5WTdfY2luVFZCdlNfZjhiR2FYaWVJUk95TWZMdUtqZHk2SkItNVZUS2szUjhDYmExNnhDWGU2d1JqenFTRHZYc2FNSk9tVtIBmAFBVV95cUxNZ0MwcnRfOEhSWW5YY0dhSFhHSUY5ZGltRFNhbGNGelljRlZoTzJUOWVZN0xiM0d4cnZxNHIxZEpxTFFKcktONlc1U2pXU2dLWDE5WTdfY2luVFZCdlNfZjhiR2FYaWVJUk95TWZMdUtqZHk2SkItNVZUS2szUjhDYmExNnhDWGU2d1JqenFTRHZYc2FNSk9tVg?oc=5",
       "tag": "Кино",
       "publishedAt": "2026-12-11T16:33:00Z",
-      "likes": 68
-    },
-    {
-      "id": "p_cinema_news_938172439",
-      "title": "Укрытие 4 сезон: когда выйдет финальная часть сериала-антиутопии - Вікна-новини",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Вікна-новини.",
-      "emoji": "🎬",
-      "sourceName": "Вікна-новини",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZmxiNGtsd3RtX1NzR3lzWUxGUWVaeW44YUlPdTQxQ0Q4YzhoTTk5R0Frbm5nbW1uUDREVWpwTVBqRklxY0c1emJmOUN2SnI3RjZNTzdnNWtYdFpaQVlWbk5PSVRpSGJuTzFUNVFKci01STdNYjFFRF95eFMwZS15YWhUTzkySUV0SERsNdIBkgFBVV95cUxOR19fWlB5NkNkQjFTa3FueVlzYk1YSTRsS1ptTGF6aWpPT192OFNXdGpONjRCeUtCT2pjTU1qOEhnNWJIWjBveWhxOXFiS0ZFU1RfWlI3bTZxQ1BYWU92MDRCWWJLR0VqRDNqOHpBUlRXVE05Q1hQSkxFSDdBMVJ0LXdFQ2tfNXdhRER1ZmZnSHVVdw?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-11T16:30:50Z",
-      "likes": 4
+      "likes": 23
     }
   ]
 }

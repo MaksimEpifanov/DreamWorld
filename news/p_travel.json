@@ -1,9 +1,31 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-11T20:57:51.075648Z",
+  "updatedAt": "2026-12-12T01:28:51.985417Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_travel_news_3277240029",
+      "title": "Почему Сапа возглавит тренд поисковых запросов по путешествиям во Вьетнам в 2026 году? - Vietnam.vn",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
+      "emoji": "✈️",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbzBPdkEtVkZJM2FfUTJkLXRRMHFBSXltV1VkbVNEMVNxVWxUY3AtOGx0WXhOOXhIOG8yeF9kT2lCMk5lMnM0YVJTNUpqNU5PcXpsNnFlbXR0cFQ2VVlvQ2JLU2lfQWNsbmUxNkVWXzJtdzdMcUpoeUVvcUhDazdVTkNYdnlUWlZ6MkFsQW93U3dYd0U0?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-12T00:50:35Z",
+      "likes": 71
+    },
+    {
+      "id": "p_travel_news_2503406636",
+      "title": "Новый автобусный маршрут свяжет станцию метро «ВДНХ» и Мытищи с 19 декабря - prospect.com.ru",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: prospect.com.ru.",
+      "emoji": "✈️",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVUdXNmtWb0hZWmlIdkFzaTNHblcycl9hbEVZOWFOdlV1b2lJVnNBaFliU0VNMVFtajRFT0taYzRQaWVIYWNQamdwdFR4MlR6WHlFM3B1S05ubS1zbmxTa3Q1eFBSWkk5SDhqYVpqWDJCTTNLMWNqSEt4cXRzNFJ4OHJxVFVTYlhFaTBDV3VJdE5hQ1MwLTZqWDdCTVVKc2t0YlFodE5hY01OWjVyNWVFSmxPRmRYZEFhNmZhSHpn?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-11T23:51:57Z",
+      "likes": 28
+    },
     {
       "id": "p_travel_news_1042374757",
       "title": "Калининград за 3–5 дней: что посмотреть, куда поехать и как спланировать отдых - ОмскПресс",
@@ -36,28 +58,6 @@
       "tag": "Путешествия",
       "publishedAt": "2026-12-11T14:02:00Z",
       "likes": 40
-    },
-    {
-      "id": "p_travel_news_3898408750",
-      "title": "Макао для туристов: как добраться, что посмотреть и с чем совместить поездку - Полис 812",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Полис 812.",
-      "emoji": "✈️",
-      "sourceName": "Полис 812",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWXhLV1NKN2U2X2NoNnlrWmY4aGdFd0NZdFMzd2ZBRjFNUy1aSWFxeTdPcWo0WENnRm1UVGhjUXN2RE1QeWxTMWJNRzJ0Q1FpdHZuSVBHUHdPeWVVMXZqUFJPME9odTRqbTJHOVVNT3ZOa1VmT0UxWkh3LUlFb0lLTTJ2WVBGX3RiSGVqNkJnZHhuWjJkeUJ0MmVBN0l4UzVsWjE0?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-11T13:27:50Z",
-      "likes": 88
-    },
-    {
-      "id": "p_travel_news_2824702482",
-      "title": "Горнолыжный отдых на Камчатке: курорты, фрирайд, хели-ски и цены 2026/2027 - Полис 812",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Полис 812.",
-      "emoji": "✈️",
-      "sourceName": "Полис 812",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQklLdXZZa3ZadkJrVjNFLWtlSmQyMm5tbEJtOWdIME1aLWtBQjA5alFqQ0dDMFBYVWlraEJzVmRzMmY5QmwyWS1VZVI3YzAxb2NvQ2pWSl9XVnBqSVJTcmNSeThYSFljZzI5eFlGTkFpdVczSFhPRzJyTVFnVnFWR1pEaFBTczNCSWxhQnZwRVdKbDFNRjA2Y0NiOGJ1dVRvMkE?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-11T13:27:50Z",
-      "likes": 6
     }
   ]
 }

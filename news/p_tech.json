@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-11T20:57:51.075648Z",
+  "updatedAt": "2026-12-12T01:28:51.985417Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_1851336523",
-      "title": "Doogee представила смартфон B20 Power с двумя AMOLED-экранами - prospect.com.ru",
+      "id": "p_tech_news_2185150093",
+      "title": "Технологический сбор: вырастут ли цены на ноутбуки и смартфоны и что учесть производителям и импорт…",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
       "emoji": "💻",
       "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZUd0Yk1SQ2t0M0JvX05yQzFlamt4NjZjMlM2cjJ6RGNCZjdWTkliZDZWaWQteGRwdWJTLU1KcGM2WElWM18wVVN2c3dtSE96UGR1ZUFkRy13YUxiZWRFT25BdGZ0ZkNwYW5SRm8zT09LVjBwcWNjZjl6N1Q0WnY2bF9leTU5R2pkQXJPM0hjc3NlV242Q3dBNm1xZ0RVX0lqWWNvVklB?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdWwwSVFkR1RfMVl5ZzBfYjlGVV85UFI4M29qSmQ2d1hwdnRMd0xQa25zREh3Z2dXVUdCOXdmdXQ2U05JOUktNW41MUFaS2YwUEc2TUliSDVpM0w3QmtnS0k2RUIyYUpjdzh1X3V3ZUQ1T0ZkZU9DUnhqZmRSRDFQZ25PLXRvU3B2bFM3aXUtQUZodVZWbkFpejJlTDFRakFwanNFVFJxZGhOZWd2dlRha1Zha09mcklLbXhLei1VRzgwTHN3bUhGdjdRem9KRGlqOHMtcWRHN0RnZw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-11T16:05:29Z",
-      "likes": 87
+      "publishedAt": "2026-12-12T00:01:47Z",
+      "likes": 21
     },
     {
-      "id": "p_tech_news_4224388063",
-      "title": "Apple сократила сроки доставки складного смартфона iPhone Duo - prospect.com.ru",
+      "id": "p_tech_news_234890199",
+      "title": "На новогодней елке «Яндекса» можно создать и оживить игрушки с «Алисой AI» - prospect.com.ru",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
       "emoji": "💻",
       "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOUxwNHhwSHc3d1dZMm9QaGN0RGd6R1NjYjJjV2pXb0pLRVA2VHRRWi1kMHg3R2FnYjM5cW9KNWNQMTNsbWFaMTBkZjgxMDJCakwyNjhkQUVuUE1xaVpUYW0tUFlVYU1DMjFJT3JZWXhUZXppVGRUOFh6RnhBZzRicjJFTnM5WlpiSVlueGJRZXdkZ0d5Vnl2WlR0dTh5NWxna1g2QThB?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWHJPNEhfc3R4M1lsYmg2WjNwcV8zUUZzRmZLU2xDVUdpWkp4Ymw2NzZQUUNnUS05SUpvZlFkUFBMWm04SXVBTTlOcmNSQjJMQUZBS3MwZ3FPbmh3YjlzOFVHNnZoU3EwWWxKazV3VWd2d2hzc3oydktneDBieFEtc3dZcm9PeHBOOGNYSnduTVN3ZDlRM1RWdFFsMm00ckhzMTZ1elAxcXBnZm5QSXFWbGZ3?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-11T16:05:02Z",
-      "likes": 63
+      "publishedAt": "2026-12-11T23:53:24Z",
+      "likes": 11
     },
     {
-      "id": "p_tech_news_70417482",
-      "title": "В Китае представили боевого \"Робота-тигра\", оснащенного гранатометом - prospect.com.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "id": "p_tech_news_67044119",
+      "title": "ОВЕН выпустил контроллер ПЛК110-ALTA с российской средой разработки AltaIDE - RUБЕЖ",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: RUБЕЖ.",
       "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOG5xV01NY05XUVZHaTh0SEZIVm9YYm9GQTdCbEQ3cVliazJ1TnJZdEdWOHFKQUppbXBJUFVLS1gwWXZMNVQzVVVVbUJUTjRUNlllRElYd3ViMGhRc0E3bU1NLTNMUXdvdG0zVFI2UGpfMlVETVFDZmtIZ1djc2FxWnNBZEN3d3B5VVFfWHdFdWdpRWF5anR0VWRBY2QxUHUwTW93RHp6QjFZcHFs?oc=5",
+      "sourceName": "RUБЕЖ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMVZIWXU0UGx5UkVmeHUzMWt2OHhFQ3dxc1RaYUwzT05qMVVmLVJmaFlkYTNBMEZEcHhIaThKbHliQzNJaWVSNmFMbENBQ0dENHV5REZ2eW13cjJkRDRYVHZYeFBCOG5zMnVmMGQyTHFXX3IybXlERFY1Yl9VOWxXS01PVVAtM0doOWItTVl0UDd1aW9yMDhHNFhrOVhWU2JKTlhwR016ME5LVV85ZXRubEhOSnVSQQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-11T15:17:04Z",
-      "likes": 13
-    },
-    {
-      "id": "p_tech_news_794156269",
-      "title": "Huawei вывезла за пределы Китая складной смартфон Pura X Max с двумя широкими экранами - prospect.c…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
-      "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSWRqZlgwMVN3ZUNjci1uMGZtTmFRVFFGaXJ6UHRtTFJrSUZZSndlal83Q1NVVnA4aDBjMHM4dEowRjZuX0FkMEVhY0hBMTNpTFBqejF2OFlPaTZGbE1oaVNJR214YVNOcUJWNVZLSERoSW1QTjdnWjFZWXF3cWd2SDNuSGtjUkdTVjRJM2c2SXdxaTdfQkJTMGtGenZuNnUtRlVpTVdMOERnX0Z3NTl4NVZlaXlfNHgyeVY1RklKRzZZMjh2bWRHT09Bcw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-11T14:44:48Z",
+      "publishedAt": "2026-12-11T22:56:26Z",
       "likes": 48
     },
     {
-      "id": "p_tech_news_408916114",
-      "title": "Huawei представила планшет MatePad Air Z с матовым 12-дюймовым экраном на 144 Гц - prospect.com.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "id": "p_tech_news_884081347",
+      "title": "«Роскосмос»: ИИ ускорит создание Российской орбитальной станции - TelecomDaily",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: TelecomDaily.",
       "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbFEtb0VJMERES05zSzF6d0RhV0Z2clNxQnNIWjVPOTU2aHBwcDVuWkJtVXRFU2JzVkFPUmlFbld0WUpyS3I0Z3dHaFBob0xxS0RwSFBqTkU5QkNsd2xINlBOMUN5SVhDYi1ZOUxtd3g0cl9IYV9vU1FhSjZDa2t6RmhxZVpUeUdmNnBiN1VYQWtHZzJQbUZBcUJLeWNxMjJ3WkJ3YnI1dkJVMXd5dmpkYktyMjVZRnpETW83dEZzNUl1dw?oc=5",
+      "sourceName": "TelecomDaily",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNU9WTVh6dUlhX3hyOTJGMWRTOFZ5cG5FNk1lRVVwbHFRV0ZoZGFWdHI1TGNmNEhPZ3FCa211YWpLQWJUclhra01nV3RvdUp6eGhIaTk3RXdOWDhaVUFUQWZnY08zd1J3YW5HbVJmbTNscjVYNUJtVEhOaWJUWFJVeFRsbkJDM1ZDQ1FTNGpfOU0tbjlfV1RFVjFvNm9JUjBN?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-11T13:44:48Z",
-      "likes": 40
+      "publishedAt": "2026-12-11T22:21:08Z",
+      "likes": 84
+    },
+    {
+      "id": "p_tech_news_1601014939",
+      "title": "Xiaomi может первой выпустить смартфон с новым ИИ-сопроцессором Qualcomm Firewheel - DGL.RU",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: DGL.RU.",
+      "emoji": "💻",
+      "sourceName": "DGL.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5OUVh4aDloamFNRmJRN2R3TXphcnFWcHhpcVh2UzUzUFVmMU1MXzRvN3VwSGxTa3BhLURRcnlMSDJ1TmtXdF9zc01yaEZPUjZkRDM4VXdMV3VvTUdkQUV2QUhJNGxza0pzYmF6c0VtODlkV3ljdXktRHhKMA?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-11T21:47:50Z",
+      "likes": 5
     }
   ]
 }
