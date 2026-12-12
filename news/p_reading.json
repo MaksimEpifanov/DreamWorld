@@ -1,9 +1,20 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-12T05:49:29.918790Z",
+  "updatedAt": "2026-12-12T08:15:45.725405Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_reading_news_4136052777",
+      "title": "Конкур – парный спорт - Литературная газета",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Литературная газета.",
+      "emoji": "📖",
+      "sourceName": "Литературная газета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DYVFQLTNFQWJ1TVRycVlfM3ZDYTNETVR4SWo1OGxILVZxZ0hqdmZPd2ZSSGRPc0p4dGNZTkFkVlNhbFltazRnaEhRTUlMdmZOUUdkUUZB?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-12T05:43:21Z",
+      "likes": 53
+    },
     {
       "id": "p_reading_news_4247430772",
       "title": "Книга «Бродячая черепаха» и её путешествие через Вьетнам закладывают основы культуры чтения. - Viet…",
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-11T15:54:03Z",
       "likes": 46
-    },
-    {
-      "id": "p_reading_news_354075059",
-      "title": "Читатель Толстов: книжные новинки недели с 7 по 13 декабря - Вся Тверь",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Вся Тверь.",
-      "emoji": "📖",
-      "sourceName": "Вся Тверь",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUUdHQXVCVkZmbzc2VDBjUlBkR1BaZEVKb2JEYUdYWXlmVVF2QWF1RENNRUZPTDV0eFVWOFRXaGZUTzg5SHZGenJGQU9HaFluWXM4R3BzT3lsNlVzUU9KZllwTTExbl9ZbW9ubDJvZHRJTF9PRFlCcGdRdlJlZVd6Wmt3UXFfeU9PYlhVYk5lVWI4cFJWYWZ3ajctaHJqNzY1cDlEUy1XUVBJbTVLOXdCS0sweG9ySjdLY19neDhsa2pGdw?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-11T15:11:28Z",
-      "likes": 77
     }
   ]
 }

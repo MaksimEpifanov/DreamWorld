@@ -1,9 +1,20 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-12T05:49:29.918790Z",
+  "updatedAt": "2026-12-12T08:15:45.725405Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_1607170561",
+      "title": "Доклад студентов UIT о подсчете диких животных с использованием БПЛА, представленный на конференции…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Vietnam.vn.",
+      "emoji": "🐾",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObGtXTFdqaDlZaEtiOC1oM09UalA4VHRfdDhWNjZuUGU1M2FYMjFHRWZHdEN3VUM2QzdCV3Iyb004WGFfQUlfMUpWOFZ4RlVmUGtrbmYtZ1VGd21PWUhwSGFXc05aSE1Vb1lWdnZSOTVnZEdPbTF5RndwdU9fa2JOV2NiYXdMaXVORnhQdW1jYW51dXRVZ2VjMW9fdXY0aGVfY2c?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T07:59:58Z",
+      "likes": 44
+    },
     {
       "id": "p_animals_news_2158465021",
       "title": "В Югре проходит акция «Зимняя неделя добра»: как помочь ветеранам, детям и приютам - UGRA.RU",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-11T16:57:00Z",
       "likes": 50
-    },
-    {
-      "id": "p_animals_news_141876973",
-      "title": "Впервые в Израиле заметили редкое животное из Южной Азии (ВИДЕО) - Cursorinfo",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Cursorinfo.",
-      "emoji": "🐾",
-      "sourceName": "Cursorinfo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRnlOci1CMWxNR21yMkhWcUJBZkhBVEpnczRCX3FMMEFyTTVjdTEzWkp3Q3ZEb1FUSHJzQVlTQXdtcTRxQWtQeUhfMVVQcFRuM3dJSnI3RXlBekN1V19VTkFzY3hlX0oxdXBxS1VnYnlsVGp0SlRjaFRkb2VSYVhJVzVwUFVpMktsODY1TzlNa1ZEWlVqdXhBMkdOYmJaWjc4OGVqY1ZiUGU2TFHSAasBQVVfeXFMTUZ5TnItQjFsTUdtcjJIVnFCQWZIQVRKZ3M0Ql9xTDBBck01Y3UxM1pKd0N2RG9RVEhyc0FZU0F3bXE0cUFrUHlIXzFVUHBUbjN3SUpyN0V5QXpDdVdfVU5Bc2N4ZV9KMXVwcUtVZ2J5bFRqdEpUY2hUZG9lUmFYSVc1cFBVaTJLbDg2NU85TWtWRFpVanV4QTJHTmJiWlo3ODhlamNWYlBlNkxR?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T15:11:56Z",
-      "likes": 45
     }
   ]
 }

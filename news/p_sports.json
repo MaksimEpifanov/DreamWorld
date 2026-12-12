@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-12T05:49:29.918790Z",
+  "updatedAt": "2026-12-12T08:15:45.725405Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_1501143237",
-      "title": "Себастьян Ахо обошёл Яри Курри по победным шайбам в НХЛ - StavkiPrognozy.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
+      "id": "p_sports_news_3538676673",
+      "title": "новости: Бусси побил рекорд НХЛ 1944 года по скорости достижения 40 побед - NHL.RU",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: NHL.RU.",
       "emoji": "⚽",
-      "sourceName": "StavkiPrognozy.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZWFKMEVjNWRHT2RnY1ppTDhaZWwzQXd6ZlY4blJ4RjN6ZmJNeWYySThuWUxXbXotalQxN0xhRkJ0VTFBZXNScHVKRHU5dVk4WXctTnoyLUN4d0VONGRGMU1pVEJIOC1wb280SmNheEZNU29CZl9ITThmOUxybmdfUnpkNU43Y0NSRWFIRmtNaGtjeXp4Z0tIMDAyZzRIZVF3RDFqVw?oc=5",
+      "sourceName": "NHL.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNN2puLW85NTdsVkhmcHNObWNMZFVaZ0RaS2pYb09yb3E5SVdQMFhYdkRWRG1OUWFQa19PVXZaVC1wZ2t4dWtacksyS0U?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-12T05:31:48Z",
-      "likes": 88
+      "publishedAt": "2026-12-12T07:58:17Z",
+      "likes": 36
     },
     {
-      "id": "p_sports_news_2178399438",
-      "title": "Ахо обошел Курри и поднялся на второе место по количеству победных голов среди финских хоккеистов в…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
+      "id": "p_sports_news_2986225595",
+      "title": "новости: Нэйтан Маккиннон вернулся к тренировкам с «Колорадо» - NHL.RU",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: NHL.RU.",
       "emoji": "⚽",
-      "sourceName": "sport-express.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUld3MElHamxJOF9zQWJsUnZLUXFLTEpsQVp2WXdoLWZuNGtJS3QtYVBwMXZNYV9CSkhBQ0htNE1BLTRuYVhJR3VCd3NGeklwWnA5S3JCZWl3MGNnYVV4aWpoRTEyWktaV1FveDQ2aU1fRnc2X3BESnVLVUF6d3VBd0V0RTZQbFFVZzVzTE1iZmwzTEw0VjhvVE1YQWkxOWJINjBCbFlXMnVsN2Z1a1RzUFE0enJtcnM1VVl6NXVrRFNCUGd6Uk8wX1dkdzRJVnM0QkFBaTRWUlNpVjNiN2xoeU11Y2kwd1hyZkNZRGhjbHNqcGlxbER4V21GeThCdEk?oc=5",
+      "sourceName": "NHL.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sQ2k3Wkl0cHl1U3RYNU1rMkpBUFIzeWxrN09ueDJMQ2xWTEpjMWw4dGVQeDYxaXFQejBOM2JKNkNuY2xXR0RsaUpnc2k?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-12T05:24:00Z",
-      "likes": 18
+      "publishedAt": "2026-12-12T07:39:31Z",
+      "likes": 24
     },
     {
-      "id": "p_sports_news_3600758263",
-      "title": "«Рейнджерс» победил «Детройт», Тарасенко и Гавриков набрали по два очка - Советский спорт",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Советский спорт.",
-      "emoji": "⚽",
-      "sourceName": "Советский спорт",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZlZqWjVTZVo5SVZ6ZTZaNl9YeXRCb3pkUWxLdXFPSlZZUHBoZk41RjlzREREWExrU0U3UXhuV1lGWTA3Sm1teUJZMi13a2ZoRk5iX09uSW1GNnVBOGQxX0xYNER5aTRyQmdMOWxGY3VlRTBpenlyNXgyN0I3U2JiZXZpaVNyenRRWmZmRFdldWJaS3BPRlAxajF4M0hSaVBfUEZaRUZxRQ?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-12T05:23:00Z",
-      "likes": 81
-    },
-    {
-      "id": "p_sports_news_887498532",
-      "title": "\"Калгари\" Шаранговича на выезде всухую уступил \"Филадельфии\" Колосова в матче НХЛ - Sport5.by",
+      "id": "p_sports_news_818991116",
+      "title": "Одноклубник Колосова установил уникальное достижение в матче против \"Калгари\" Егора Шаранговича - S…",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport5.by.",
       "emoji": "⚽",
       "sourceName": "Sport5.by",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWE5lejJ2NHNnSjA4VUdlRTlCcHRZRFN3RWEyUEdSQmtkbTBpRGhvc2J4WFdxX215VW40dkp1eG1oWGxCRndUTFRuNGJDMXQ3TlpXekNiYnpJWmxpVVNvNml3end6eWNCM19XYmRXaDhaZGp5OUZhNjMyWHBsckVYbUVkaVMxWTIxWlpLMGxQQVd1dElXcG5MbWpwVUhiODdnMHBfcF9LeDFlTDcy?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU1dBT1hZbjdvLTRkZUVrTTZ3SEY1M1FqcWJlUl95U1BYbU9FVUlGRHRoTWlHQXBsUHAxTW9CdDVZQWd1RGxYQmprUU9UaWZpTEVvdk5QYThhdVQ5YjN5MVJGVnFnUndQbTBJTGNMMHl2UUstcVl6MTZaTnVtaGpsMXh0ZTFsbVowOUFmbjJPYzBYU1VzdXEycHgtdm9TNzVNRGdrT2hHYzNvMjlXcFVPVUQ5OWZxemhzcDZabVdTRmJtUWFN?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-12T05:22:08Z",
-      "likes": 21
+      "publishedAt": "2026-12-12T07:37:53Z",
+      "likes": 50
     },
     {
-      "id": "p_sports_news_3200158484",
-      "title": "Шайба Свечникова помогла «Каролине» обыграть «Айлендерс» - Советский спорт",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Советский спорт.",
+      "id": "p_sports_news_1438279735",
+      "title": "НХЛ. Рейнджерс в непростом матче обыграл Детройт, победы Филадельфии и Сан-Хосе - Sportarena.ua",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sportarena.ua.",
       "emoji": "⚽",
-      "sourceName": "Советский спорт",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU1Q5bkhLQnFCX3hmaWhYNzhCa3dxUUJteXZ5LWdzd252MHdNOVdpbFh4QThRellzUmktVE90Vlc4VW42SXI3bDB1b2lyS2JmRXIzcE1xOTBqZi1lQWRITFctdmUzMTYtaHBTc1NOdXBTV2VxYmNNNktRSC10dWRMUTdRSVctZGpQYUxvSlpRSWcyNkE?oc=5",
+      "sourceName": "Sportarena.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSnFzczc4cWhnRTJyNzZTVlJyTDFxVk15dnZHNjJRa2h4ZmlIN1NBMTl3cy1rclJQeHdZbUdZVW93NXFMdE51b3V6SWZrT1pJTk92aHQ3S0laSHdEenM4SEhDX2hNdTd3amhHSHJWZTRHbkJVT3VKSXRMVjJBZ24zNVN3WXFvNFQzQ2Vn?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-12T05:14:00Z",
-      "likes": 84
+      "publishedAt": "2026-12-12T07:30:06Z",
+      "likes": 75
+    },
+    {
+      "id": "p_sports_news_1477432611",
+      "title": "Селебрини сравнялся с Макдэвидом по числу матчей в НХЛ с двумя и более голевыми передачами до 21 го…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
+      "emoji": "⚽",
+      "sourceName": "sport-express.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTmJXMzJnb0lWQXo2Z0VnZmdTMVBKMTVKcjFNbEYwblg5YzNxSTV2NU1GdEk2WDdYTUdRMDNXWXpzWnpPRURaZ0ktTzJQajNIVld6RS10ZFhHUzM4MEtxS1BhdWo0empnUFFKQldPUUNSUWdWQ2FrR1FseGV5WGhrVkJSc1N0WVM2dTdqM3JUYWh4VFd2dDRsX1h1cHpLQ250bEttMmp2alVpZ2tTS1YyVmN6UTNpVm5pcUpyNXhuZE5pNmdXVG5GaV9yZEQ2a0VPemZDWmZGdEZCMFZfMERnM0xfT1FZZ3h2Vy1zX2pqa2xMQml0?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-12T07:18:00Z",
+      "likes": 41
     }
   ]
 }

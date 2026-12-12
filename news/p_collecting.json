@@ -1,9 +1,31 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-12T05:49:29.918790Z",
+  "updatedAt": "2026-12-12T08:15:45.725405Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_collecting_news_423018537",
+      "title": "McLaren продала с аукциона машину Формулы-1 2027 года - Мир Формулы-1",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Мир Формулы-1.",
+      "emoji": "🧩",
+      "sourceName": "Мир Формулы-1",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FOFRqMGZZVDY3bEhMUUN2eUFuWTdKbHIxSFlybnZ5SER0clIxdlRaMlF3bG9jMWZVU2p3NUZJZnR4UWxKVEdGU1NfbkMtWE9wWWptUmVPWWRWcEJyQ016WnNwLUpVVVU?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-12T07:02:13Z",
+      "likes": 52
+    },
+    {
+      "id": "p_collecting_news_2405599828",
+      "title": "Эти монеты принесут тысячи гривен: что продать для заработка - Novyny.LIVE",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Novyny.LIVE.",
+      "emoji": "🧩",
+      "sourceName": "Novyny.LIVE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObE1oV1hnbENzQ01pTk4ybUotOFNjZWIzMVctTU03YjdDNTRWRXBNeldzSzZNLThsZi03eXgtd1BEWW11TjJnYnlJM3JvUGF0M1ZNdWxoUGg2LWVid2JUWVlDbGFBSWYxczZhXzhQa2l5eGFkdy1MZjZLWU9CUDFuMWxKVDNubWFIbWxDdnZkcE1vTUhGRllMZmdmOURaSmNvZWJvTTZzRWvSAa4BQVVfeXFMUDNWU2UwTmk5aFZmeV9pQ2VGNmROc1pZN1BnMnZPZTU1X2tCUEdNZDVHRHdhMUtNSU9pWWJuSExCYm01S2d2bTZjT1pndlNCdm81UUtLS3UteEo3UjRBWVlXeTRub0tKU0E3NUxENmp3eXl1cHNidFJ4bUJXWEc2OG0xdk9DNE5WX3ZyejI1X2F3X3B4M0xWRDZ1WjZGUWdkVFFiT0l1dXVDYXJhclhR?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-12T06:13:00Z",
+      "likes": 39
+    },
     {
       "id": "p_collecting_news_1556913222",
       "title": "В Серове коллекционеры обсудят советские новогодние открытки на встрече - Newsroom24",
@@ -36,28 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-12T01:27:25Z",
       "likes": 82
-    },
-    {
-      "id": "p_collecting_news_3071341205",
-      "title": "Коллекционный азарт в Формуле-1: продан болид McLaren MCL41 за 9 миллионов долларов - futbolpressa.…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: futbolpressa.ru.",
-      "emoji": "🧩",
-      "sourceName": "futbolpressa.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRC1INDhNMmcwcXNWMExwRjVWX19BYWpVWGdFN0p0MTlSZmJmRGQ3c2oyVGN4cU5wRXBiU0ljdnBWWDNKSGJfOHlDbC1uZ1hER0U3NTNrRjVVdzY1N0cwdmg1eGJnOWdEdXRmcU9WbnRqVVNCWDJxU0l5T193T2tSMHRUNVQ?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-11T23:02:33Z",
-      "likes": 55
-    },
-    {
-      "id": "p_collecting_news_60865635",
-      "title": "Миф о коллекционных карточках: от Пиццабаллы до Больчи, до обмена личной информацией. - L'Unione Sa…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: L'Unione Sarda.",
-      "emoji": "🧩",
-      "sourceName": "L'Unione Sarda",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwVBVV95cUxPZTFtcUJkdUZsSWtUbmJ4SEJGUE1CZkszcDByM3hWTk5nY2lLS3NVUUVXMFJZX29ZazQyVy1mNkF3TUE1UnNKeUxSNFNrUmstZFBaenE4M3dVYUwzUHd3UXNvSW8yQjNjNU9QSzdzZ0ZaNnJwQWRxUTJZYnZPeFJfRk80V1R3OWhnOWxOaER1QjdLTWU0QzJyc21oMV9Sd0FEdTFmSC1vX2F4SG9iQWNLUkI1dWpQM2RpcGhTQUlOMXZTMENJY0MzNWJGY2pHcVFmdmVNVkpYRWJLYk14OUhRTjRhcS1CQlZaSDRTUkNNVXQ5c2FvZVNhWEx6ZWNJRmpKaWxWSmFCMlRFVHZ3ZFI1bG1DbkNrX09IN0xGUFFvMEpxWi1OYnJqTWh0X0xYVU45emtTanExcl9IVjMyV3FkNkZYUEMxbHE4ZVpfU1RFaENhZVZkTDA2NnFrbHBtdDU4d0ROS3FnWkt6SUljUWw5SW5JN29pTVh2NHFTN3RTNC1JM3F3cXJMc1VWdVdLbU5KV2tJUnk5V3ZESTdIVl9zdUN4cERiUVh4SFVzaUtRYWZleUJMSWpZM1doVlRiSVNLa3dqV3BWbUt2OXoyajFJQm04ZzN2bjB3TEZTZk5ZR0dhWG5lUmRnMlRkaTBWVjJhd1UtamJRZ010VFREYm5HU2xEOWNCRWstRnNqUHhONXpWTHBXWlhMaW1qM0JWMEJKQkd3dmUxZC1vZGdwZkJhRkFGUzdMaTdqRzVYSnM2QlBXeUduVldTVTlVRGFMUmtydHZmbzVDRXJVb3NnY3pGSUlXd2Fhc2tJOGYyQ2hTXzlwYUVEX1V1eFhrSUgzWTNCUWpkT1dDSkRLQkVoTXB4dW9DeFRyb3fSAZ8FQVVfeXFMTmhRd0R5ZS1UQkRYVmFWam9xUEZVaS1tS3YwYXBoMVRaWXlaMmVCbG8tMW9KQlAzREJuUWxkdGFlSDNyclhKckN6ckllcUFVRUVmNXEyUkFtR09MS0MzNndpNXl1cnA1Q0dXaHdsUW0zZ0dXYTkyYXNLeUVBelpjMDlsVU5BVHB4dFV2NkJNSjU5ak9aVWNIRjEwbmNkUldDUGRHc19Ndk9zaFNsWE5OS2pOSHNLVE1RRE5SNjRCclNlZ1dOanZjRzNfQVBMUHdJUGJieFAxVUptVk5jdzQzSXFweWt2OUFwSnhfSnJMRnFudUwyV1VFS2NqZVd3cWhYQmNua1ctcGdkQVBxT0dReloxT2F0ZWVEUnp2Z0gzTTBLWjZrVmhmVTgtbWloQTZ1cGVtdzFDb1llelA0UDhoTnFMZlVBeDM2TzlZUFlrTGJzbDhMWGdLd3VETEp4Y1ZXcGxJVmEtT0hESXRpb2hqbGhmOFBPYU10RkRkdWZHYVVhcl9HZkcwcWF3QUZLdWxIdmdtQ212RzRrTXp3c2dVbUh3eDhuSENmSmthbmVfRk0tekJPbzE5b1pDNUtFRi1IT2R6eTZsTkN6TlhHd2FOTE0xdU85LV81RzNsMnEyc2tYUTQ2QmkyTm1FX19Nbm13Q3gzVlFfYjlNLURlcFB3NEUtSmdmaXFQUG1YaVFYeDFfamRYa3M0UzJDUVdkV0k0Rm9jMEdKYjNfNXFWWmQ2SGIxeFlxZlpJZHl2RU1ldTE2ZEgtaVl4QjU3SkhCQ1BOY3Fyb0ZVbEdMZ2otLWhrUGZWT1ltbmNpbmRQXzgzQUNLUzhCWTMxczEyQ29ZbkdaS0E2clFJSnNyNUltazl3b3hLNWJLNnctc2s2NjNNQlk?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-11T19:18:56Z",
-      "likes": 11
     }
   ]
 }

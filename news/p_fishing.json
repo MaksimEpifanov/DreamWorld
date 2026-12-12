@@ -1,7 +1,7 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-12T05:49:29.918790Z",
-  "source": "google-rss",
+  "updatedAt": "2026-12-12T08:15:45.725405Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
     {
@@ -27,17 +27,6 @@
       "likes": 70
     },
     {
-      "id": "p_fishing_news_31747855",
-      "title": "Трофейный налим на стук — простая снасть: ловим ночью, пока другие спят - prospect.com.ru",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: prospect.com.ru.",
-      "emoji": "🎣",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUUZSMDZCc3c2NFNXekhuaUROMjduX0NIbVpSck5EY2xvOXJNMUNnbXhPeFFOTkg0a2J6X1Etc0FYOHNQRmlsZG8yb0lBandFcTBWaXNNT0RMNHVPenFqSEZRdzlabE9YY09rZThVWjQtRlhpaXBXZW5nRXdVeUZhYmlQR1QwSlZGRnFtZUxvYVVDQlBaUmdzMXVTQXlBNmE0SnpldGYwU0pHUnJJLXhUaQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T12:54:47Z",
-      "likes": 33
-    },
-    {
       "id": "p_fishing_news_100355129",
       "title": "В Астраханской области начал действовать запрет на вылов щуки - https://yugrf.ru/",
       "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: https://yugrf.ru/.",
@@ -49,15 +38,26 @@
       "likes": 49
     },
     {
-      "id": "p_fishing_news_1300544688",
-      "title": "Нижегородские рыболовы празднуют открытие сезона «твердой воды» - Открытый Нижний",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Открытый Нижний.",
+      "id": "p_fishing_news_139244559",
+      "title": "Судак, окунь и налим: какая рыба клюет зимой в Новосибирской области и куда ехать за хорошим уловом",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: НГС.",
       "emoji": "🎣",
-      "sourceName": "Открытый Нижний",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTUt5NWpjLUtfMmF6S09RNTY0cmtPQVZreHFFSHVKVkltamhLUVk1Rkh3dU13WWw0MENQc0Fvd25VdnpfeTZ3bnpsMG1lajJwV25wMzFTWUotb2FLNGZWV2dmQktkTlUzRnBEY2RYdldrcTZCX0h0MWE2NnZ1QkEzSHV3UGxUMHdscUY4RkU0OGpsQ0R4QXRsWktSR2JlZC0tcGM3SVB3ZnlRVmhXMEVocTd3?oc=5",
+      "sourceName": "НГС",
+      "sourceUrl": "https://ngs.ru/text/winter/2026/12/05/76809475/",
       "tag": "Природа",
-      "publishedAt": "2026-12-11T07:50:00Z",
-      "likes": 25
+      "publishedAt": "2026-12-05T01:16:00Z",
+      "likes": 53
+    },
+    {
+      "id": "p_fishing_news_3152479653",
+      "title": "Зимняя рыбалка в Беларуси: какую рыбу ловить, снасти, водоемы и правила на льду",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: kopyl.",
+      "emoji": "🎣",
+      "sourceName": "kopyl",
+      "sourceUrl": "https://kopyl.by/svezhie-novosti/item/45572-zimnyaya-rybalka-v-belarusi-kakuyu-rybu-lovit-snasti-vodoemy-i-pravila-na-ldu",
+      "tag": "Природа",
+      "publishedAt": "2026-12-03T21:10:00Z",
+      "likes": 21
     }
   ]
 }

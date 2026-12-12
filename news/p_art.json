@@ -1,9 +1,53 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-12T05:49:29.918790Z",
+  "updatedAt": "2026-12-12T08:15:45.725405Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_art_news_4244489656",
+      "title": "Сёстры-художницы представили в Абакане выставку «Тандем»: живопись, музыка и диалог поколений - Aba…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Abakan.ru.",
+      "emoji": "🎨",
+      "sourceName": "Abakan.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOS1lMS3dXU0xVd2prOTRoSUNIUlk0MVZQdHRaMTNLU0hHMVhoNjhLekJjbEtzYl90YVBweTlxZmpsNEEtM1p5QUlBYzJ6b3dSb0xqV1ZWaG1jNnB1VkJQSGwxZWFkS3B4MXRKOWJ6b3l0bWdBa3R3UlpucWRZNlBqVTBNVV9DR3ZxakpvVXViM01ZQm9WZE9oU1NHS3E3MWhneHY2NUJHS2VzdkhWazFmOUZSSExJZzRfMTU5blFMTUJMSU5jd3B2eVpwVEtXcnhSZHVrTC1TdlE3NjVLN1lmbUlYTS1JcTJNQ0V5bkNOWQ?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-12T07:54:24Z",
+      "likes": 56
+    },
+    {
+      "id": "p_art_news_3879112419",
+      "title": "«Архитектура сна»: чем удивляет первая выставка Алана Иманбаева - SteppeNews.kz",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: SteppeNews.kz.",
+      "emoji": "🎨",
+      "sourceName": "SteppeNews.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTGljdmNuSlJuLWJrYllrS3AtTW1QODVmb29rbk03NXEyNXJ0RllGV1lyWUlqb3FQUWowSnZYYmtZelowYlBTUHpEUWRpVjh4MnR2R2VfeElhREpRVWRTeVFiWldEc2Z1aHJyclVsT1VhcHBiR1BId2RvWlJlWi1QcFJoS3dSdEhZNjFZOTBNUnU3eUZzdEVjSlRpR20?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-12T07:29:16Z",
+      "likes": 31
+    },
+    {
+      "id": "p_art_news_3871343067",
+      "title": "Из столиц — в провинцию: зачем художники переезжают в маленькие города - Нож — Интеллектуальный жур…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Нож — Интеллектуальный журнал о культуре и обществе..",
+      "emoji": "🎨",
+      "sourceName": "Нож — Интеллектуальный журнал о культуре и обществе.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUFF2UklNTVF4eExidkRZSTRCbnZhQ1lPXzNuS1lhUXltZ3lLUkUzeEhiVFR4OURPZmRrQkhGdmk4LV9GM2ViaU80QUcwUnBoMzJFaE9JMDZEVVdKMmN6ZnZ5MHNVYnFIQU5rYnlRQWpYSU10azZGY0xGc2J6WXY2TVk3ZTRadDZEb0pEX3BubVlPRGxmMlpCbExnMA?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-12T07:00:45Z",
+      "likes": 60
+    },
+    {
+      "id": "p_art_news_2724229577",
+      "title": "\"Тени свободы\": выставку оригинальных произведений Тараса Шевченко открыли в Вильнюсе (ФОТО) - Теле…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Телеканал Дім.",
+      "emoji": "🎨",
+      "sourceName": "Телеканал Дім",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd0xZaWhYVTJTWWlWQjdYV3BTanFqeUpJMDBCUzNycFdHcXpzTnBXNEE1Z1pVVHRJN3dVcHdXUUtvcVNzRUFBQ0xKMjBOUGE4WGJJOElGeGp4eDRQM3BZclVqNGRDOU9EY3ZoSkV3SjRZcWdKWEkza3VPaG9zemVpZGl6RHZVTHl3ZFAya2hfdEdSeC1QQmZwajZBRk01OG5MU3VkRTZjM0ZMRmwwakw1bWln?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-12T06:37:49Z",
+      "likes": 50
+    },
     {
       "id": "p_art_news_1481468928",
       "title": "В Якутске открылась выставка Дьулустана Бойтунова, посвященная якутской лошади - SakhaDay",
@@ -14,50 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-12T05:49:50Z",
       "likes": 6
-    },
-    {
-      "id": "p_art_news_2703181005",
-      "title": "«Быт или не быт?»: в Барнауле откроется выставка о повседневной жизни советских людей - Вечерний Ба…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Вечерний Барнаул.",
-      "emoji": "🎨",
-      "sourceName": "Вечерний Барнаул",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZVV4OXlTOGN5YWZ3SHV4Mmp4amt1bFEyYWZjUXFYME1LYWw4eWlReWFUSlN4U1hmWGxVcEczbkhubFFlWG5DZ051aEZ2clczZ0FHRUhEeWNSQTdvdnN2bzRqX2ZiM2ZfR2J3RW13TW5SYmZNV2ZaWlp0cmcwNjU3QWlhY2hOWnllVVZsQ09xNzgwRVZFaDRNWjNtSExmUmNWdG9xXzV1N2pyOFAxME1VVlc4UGxqWU9n?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-12T04:16:59Z",
-      "likes": 20
-    },
-    {
-      "id": "p_art_news_130759018",
-      "title": "Расширение пространства для международных связей в сфере искусства. - Vietnam.vn",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Vietnam.vn.",
-      "emoji": "🎨",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VR1FRaFhwckE3XzZQWDFjd2NibjkzdlZqbU50NkxPMUZhY2Fjck9iOTA0UFo5d1dTOS1rZTR6WjlCcnY1OWItcUo0M3lzRDduUUNDTlNMOS1CdVhuM1FvaE5YTHVLWlNQa0RGSUF2bUYtUVlyeElSQg?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-12T03:57:13Z",
-      "likes": 14
-    },
-    {
-      "id": "p_art_news_132359314",
-      "title": "В Петербурге открылась выставка, посвящённая ордену Святого Георгия - prospect.com.ru",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: prospect.com.ru.",
-      "emoji": "🎨",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdnoyNVdEQ1o0ZE95ZXpENkZCbTRIYkVuTUItYVh1YmZNbHF3Qjl4OUU5OENPMFR3cmx0akVmTTBEOFJqZ0FYSEpKRFVxSTZDZTJwRkFaT3JYTFRKSVdhZUJMQV9xYTBlaUpQQVViVkJjZUFjekZrZ3J1dUVaX05jTDk4cjIyRzVUX1VkZU04ekVsYnE1WUlSeWszZVNqZE9kNUNsSDNrTFNhc0FYY0YtWUhtSQ?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-12T03:23:24Z",
-      "likes": 10
-    },
-    {
-      "id": "p_art_news_2235058660",
-      "title": "В Якутске откроют выставку скульптуры по законам музыки - ЯСИА",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: ЯСИА.",
-      "emoji": "🎨",
-      "sourceName": "ЯСИА",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE15OUJEbnhFcUl5OFdHOWlpMF9lWnh5aGR1SnhxN05LQllpS1UwZWJlck1iU0Y5bTg3d3hJaW4xZWJjMmhSUWZHaVN0MmF2aDBkbEYybDlob3dHdFMwRzllY0Z4Nk9nWFFKbzlxVk5OVjhvaGxvWkJnbkd4aUs4dw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-12T00:37:25Z",
-      "likes": 42
     }
   ]
 }

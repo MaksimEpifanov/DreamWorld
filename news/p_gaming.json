@@ -1,63 +1,63 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-12-12T05:49:29.918790Z",
+  "updatedAt": "2026-12-12T08:15:45.725405Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gaming_news_3099961619",
-      "title": "Отец собрал для своих детей ретро-консоль, решающую проблему с поиском точек сохранения в играх - i…",
+      "id": "p_gaming_news_2130465337",
+      "title": "Nafany: «Karrigan способен играть на уровне apEX — ему просто нужна хорошая команда» - Esports.ru",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Esports.ru.",
+      "emoji": "🎮",
+      "sourceName": "Esports.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQWt0WnpKSHEtQ1NYa2RkSEw1cFpXRHFOUmJpeGJ6Q1JWazlIRzhTSnk0NEJDOWg4MXFfdDk2YkRNQzBVR2g2TVRoWml5YTl4QVo2bDI0eV9aWlNEa2E0VDdnYUdUdERRN1J4UGYwSEdfb2VrNURXSm9NV2M0R3VkazhHY1JtM0JvRlRzYVYtQ1ZrdEJNUXc?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-12T07:57:21Z",
+      "likes": 7
+    },
+    {
+      "id": "p_gaming_news_3889970570",
+      "title": "DeepSeek: как китайский стартап изменил правила игры на рынке ИИ От Frankmedia - Investing.com",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Investing.com.",
+      "emoji": "🎮",
+      "sourceName": "Investing.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2NmJvLXFvQkhlQkVyMEtqYjh6ODdWQkl6eUNlQnZtOGc3Qk15am9vSmVudWZkekZfOG9iTm91UHhoSkRNOGI0bkdRdGcxOWhJV0ctYTVTZEd0N3d1MnFlR1NiOEp5dk9RVXo2a3l1RzI?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-12T07:57:00Z",
+      "likes": 39
+    },
+    {
+      "id": "p_gaming_news_2854286039",
+      "title": "Epic Games выпустила Unreal Engine 5.9. Что изменилось в игровом движке - iXBT.games",
       "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
       "emoji": "🎮",
       "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVkZNWFc5bGVWLW9IYUUxRnl1bnQydC1pa2pHdFBUNUpfNlNXWWNfQjI0ajlyNU9sVFp3VUJqa1dTV0hoakFrLVhyWTY2ZFR0SzIxZTQtbmdZdVNuc0NjaVZaOVh2X2xzR25HV254amM2RUIzOHozTmlIODU0elBwaGVvQUFSWkdXc0lnQW5yM3l0UENRRVNSUGxocFM4SFpTNVMzS0gyTEgxQ3FsVXBncFV6MVFJV0R6U3FVZG02alZkb2pDeWkyYWdKeGpCcFM1QU1RT2hn0gHbAUFVX3lxTE1WSnMtclp3UWlHMlh5aG9BMnlQZ2VtQW9HM25DenMtZFI2LV83NDRsbVdMVl9LemhMdWJZV1F6U05mN3dqVmlFc1R4LW51RlZianJQcFJHcHRLTjN4YTFUMW1lZXp5Y09uVXBHR0tSWHJuOHlfVFBnOWhyekVJc1Y1Sk1vY2JMd1lyMjdKV2s0T0o2WmVPZTE5UmppTUlMVlZ2NTFIMDVWMFk1bDY0MEowMGNrVVJucXcxS1ZXTWYya2N4Tnk4eGNkTUpFU2N4WHdFWl9rZ1pqYmk5bw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdlRhVzE2bVVIbDZDZmlWTkFuOHFNSUN0clhUNUpGUkFWcjN0QkpQRVFOQkMwbFJ5NHJvbkpaTkJZcDdXbUs3eDRLWVlFZkNVZEt4OFNfV3d5RXY0aWJKNmRVWjJETFJtOURadXVSR2FiVXRjWjdla3F2dlVZV1NQSDRBdm53VWdwTDFuSS1oRGJaN2FjVTdFak9MTUNGNmFLQWhpSkFNbm9GRU9K0gGyAUFVX3lxTFB0NkgzaGlzR2dTV2E1c1ZzeE00VkVvZ3lJMXBtX1EyZDV3RlFpUHN3TUVVRmw4bEdzVmt6aG1vemdmdk5BTXQxcDMtRFNxalNGTm5MYUM2MlpOdGxVYnhkNTc2WDBNc0VQN0pfSERjR2Y2ZGhPYXFxZXBjdnRiN0NUSThZa083cTVHaENXWEVsdl9CeGhWSTZRMWhFcWxFeHJnOXRUa2YyVkg2cUZXRVZaSGc?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-12T05:42:00Z",
-      "likes": 27
-    },
-    {
-      "id": "p_gaming_news_1234405033",
-      "title": "Фанаты «Манчестер Юнайтед» впечатлены игрой Онаны - Евро-Футбол",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Евро-Футбол.",
-      "emoji": "🎮",
-      "sourceName": "Евро-Футбол",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZzBDUndTclBuaWxBQ3ZzSlp4SjhtcGs0bDFPOFVUNXduRGZWNjJ4NmxkTC10OU9MVGpDOTNmTUVWeGlEQVNCWF85T0JWSmVNWU9zNy1xY1dxREpCd0VMVEhvbE1COXU0VVhjdGhmMHU2dDlKM2dFWVNDRG5GZnE5bGc4Ql91MXRGT2Ewczd1S2dERXlKbjVqcFNQS0RlM2RLcDdhVV9jaw?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-12T05:41:26Z",
-      "likes": 24
-    },
-    {
-      "id": "p_gaming_news_281794680",
-      "title": "Sony приобрела 23% акций японского игрового гиганта. PlayStation ждут перемены? - iXBT.games",
-      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
-      "emoji": "🎮",
-      "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWkhWcXRvOWZ3aTE3cFU1U19pQ3NRYVRhMzhGSXZ2YmxmanBDYy1WSDBOUVRLTjVGM2o3SjY0cjdfOV9KR2tfaXh4N05QNDVlSm10dGZpZHhBRkdnR0NWMnNTZEgwOS1CWVl4ODcwVWE1RXZMTFF2RzNVZmpzMzJQY0d4QjZmOGg1bE5PU2xQeGdZYUp3TEhHSFBaQURROUhydEstZy1RcHpnMUxoaFVmb0lvbDFJU0Z50gG-AUFVX3lxTE12Y1lhOFZhR1l1RmNldjVfMVV3MFpDclhyeURab0ZXNkdfb3ZoNjJFVnpKekRKd0ZXamJoMWdCRFpmc3Z4cHd4ZWFaN1Nkc2pkM05ZSktGSjRNZF9iRmRjTmcyN2wycDBRUGxfVWJhZ0Rwd1FkSnAxTW5GMU5NelZQcUJOVEJhMTBWYTQ0Ny1FTWRjMVNGLUpzSzN6RDdIRXQweWp0UXhGVnprVGYxbEdHNU8zeEpIWV92VnhOUFE?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-12T05:35:00Z",
+      "publishedAt": "2026-12-12T07:53:00Z",
       "likes": 88
     },
     {
-      "id": "p_gaming_news_3891357852",
-      "title": "Sony acquired a 23% stake in a Japanese gaming giant. Are changes ahead for PlayStation? - iXBT.gam…",
+      "id": "p_gaming_news_3327941061",
+      "title": "Warhammer 40,000: Dawn of War IV получила первый крупный патч. Разработчики исправили множество про…",
       "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
       "emoji": "🎮",
       "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZlZMQXlKRHJWbzBIQXM0UU1PeDNBQTF2TU5tbTJRMDktNGdWd3VCNGR0ZUwyOG0xdkZ5WXJBWGZwakJNVTQ1WTF0ckU3bkJsQkZwTkFza05OWG9YNDY3SnlrUXY2VWo4Vl9scjQ4MHBQV3E2N2dGdGRrLTI5ZEc0ZE1CS281YlRVY2RCalc1a3NTOC1YZkVnNWpYYVAwTEhUN0NvV2VwYkhXR0dpeTFPVlp1ekVRd0pCWFpCYWxTcTNydVdLZWFv0gHMAUFVX3lxTFAwa3hFeThWVVQ3NDh0NzdXOFFkTlRoM05NVHgwbUJ5QmhDLWFDek1qRnZwSWVkNnNFQzlES0VHNWhLcndrS1pKeUU5MXhaUUpQWUdWRW9RbldUdnBXVjdJakZPT1Bma0dPSDQzWG5aUHExQ3cxbkFrVGJHWlpxSW9nM29TZ0prZHRWcGk1bHdjbE1uUWdLLXp5MUpZR2hUNEZKQ1VDZl9qSFpfY192OFNEWm5iZjBFMFJkN3EtdUIySEVTRmFLc3RzTUJhQQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQ3FuNy1vSWdQZUJlZmd6YUpRU0syaWpEVVE5ekEtOFItenQzNFFXcHZHZ1E3b3R0SG5VcnlQV1JKeVZQV3NhdjBmTjFNN2tRVFVWZ2FfVkRTLVFobzhQbDlsWlp1YXRtM1Z4RWs0ZGVMclVzYkRQSjFEM29jbEstUnRNTklXWmlvMlNyUFVCOEh2RE1iT29SRllMell4eWhad3dVWlVpRktpWWpBSzU2a09uakNKekJrcVhmaWU4NEpwMzQ2NE5YUklLVGtSQXFWZ0QwSU9qRdIB3AFBVV95cUxQNnA0VFlNckxqcjRZVjhMZzBjaDVhMTVIWWVPeEVDOGhlWnJ0d0diZnVfN0I3dnloOFp4MF9wckxOZk5XdG1mYnh1anl1LUJxUEU0VXEzdmFQM3dROXVXOGN1dWp6dkdiTUJFRHJ0N1haR1FkUzFWMXRmM2JrWjlOeGJVOWdWWGhXNHExREdHdTh6M0RiQ2duVEdxVkJELVZZTVI0Z004a1dfX2pkQUJfMjR3X0RTeDlHVHEwM0FoX0JkUnc5eGFoUmtCX0NkZlVOOGVObHpYdWdWZ0FP?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-12T05:35:00Z",
-      "likes": 11
+      "publishedAt": "2026-12-12T07:27:00Z",
+      "likes": 39
     },
     {
-      "id": "p_gaming_news_2342276227",
-      "title": "Лусия из GTA VI покорила The Game Awards 2026. Её речь называют лучшим моментом вечера - iXBT.games",
-      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
+      "id": "p_gaming_news_297281982",
+      "title": "Всего пять минут вместо нескольких часов. GPT-6.3 очень быстро создала целую игру, в отличие от Fab…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.com.",
       "emoji": "🎮",
-      "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcF9zdW1qNGs5TEUwbzl6cTM4Z1F1Qk56aFlpUkxsbDBHQWZxbVBpWVBnSks2dU5DSGRzR0IybFRYaVpsVzBMb3JpdVpqV3loS3QwYWN3c2NSYjNxYTI2aUE5Uk94dDhOWnItNUJmNk95a2ZvNkZFT2NzS2ZpV1c4NTMyTDdKcjA1bWtXdjNnQnUxQ2pvT0NWRDV6c0NfZi1PRUo5T2p0cmVWeEN1anVZeDh1c0lGUGJWWF9Db3dRektzcl9H0gHKAUFVX3lxTFBjWE1nT1FMSXJOaW1IQzUwZ1R0NU1VX1BJbVBoLWZfWXdlZ1JLMTM2X3dINEpyZm5mdVlTNllIcS1HaXQ0RUtZelZKM2swSVZwZElRX01MQ2FzUnN4REtGM0xWRnI4RFF0M3ZfenY2Z2wweUVRTzRMMUxGMDJ5RkpuLU9vOE0wT185dUV5UEN5aHBSRnllZTZkT0lVMzNJYTc0RWtoaUhNMkpjWVg2RjE0R1pOSmFhVkp6bGFSU1ZOSWEySGV2bUxOdnc?oc=5",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZUdnSzRVbVpLaE5JdUppVE5hT282OW1uUW9oNVozMVZab2V3ZkliTzhHVmRsbUFhSlhpN2ZfTmNQdlJjTWVabTQ5Rnk2US1LVVVvLUJlWENFYXNkd2VyUXNXdVUtWnd6SlJ1UHpYLV83VzlTX3FYNUNTOXhwTjBFTFdDYUFCTEs2Z2x6bWRBSE1VTzVFUWp5YVZkMWlDOHV3dWdnZmxManlXb1ZYVU40R3FVNjdiV25pYUlRbHo3dlN5QUk5Nk9nSjZfYXhZTl9FYmhYX3o0dzE2Z9IB3wFBVV95cUxQYjQ0Z1B4TG9JV0tYbnNRY1RJbXo2aUg1ekZ0VFVJM25URDJxMWtUWlhyd1N5TUxXTzNJOUhhY3pZZm9pb2xYUkNJc1RueTBaZlZOblRWNE51VU53b2U4N3pNc3Nfb2hPSTI4YjVHeXFsVzJSQUFsRGVPZnpQMmxBbUdvMTFHVVhBbWlJRjRUUUQ3aU1Ody0xUFVmRkN3T0YzcG1URWpIaURkb19pRmpfZUpGenRwU2gzNEs1d1N3LUtKT2RsRDB1R3BIRnZTUDlCSGo0dlFwdE0wN0hXOFJZ?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-12T04:53:00Z",
-      "likes": 24
+      "publishedAt": "2026-12-12T07:24:00Z",
+      "likes": 23
     }
   ]
 }

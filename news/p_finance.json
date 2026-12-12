@@ -1,9 +1,31 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-12T05:49:29.918790Z",
+  "updatedAt": "2026-12-12T08:15:45.725405Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_586910831",
+      "title": "Народное собрание Болгарии утвердило бюджет на 2027 год - InvestFuture",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: InvestFuture.",
+      "emoji": "💰",
+      "sourceName": "InvestFuture",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU3dLTG1EV19Iam9PMGxjZGxONm9PZ3RRMlVOUVhNRktqTUU0a2N1M1VWQkEwdktiYTJsTUZRdkcwcmtSTzM3UTByaHhYV2xwVDJ2Z2U3VnBhN29IVTAxVjB2SzNXZ3JweW4yODV4MEpQLWFETG94eDZYekNJMGhfLXJRVjFFVXlzclhnaHZDbTJhcUltWFBqOV8wV2ZHNklFNVJmUnJaUkFPVGM?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-12T07:44:44Z",
+      "likes": 6
+    },
+    {
+      "id": "p_finance_news_1971041181",
+      "title": "Финансовый гороскоп на неделю: Ракам навести порядок в документах, Львам отложить вложения - Irkuts…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: IrkutskMedia.",
+      "emoji": "💰",
+      "sourceName": "IrkutskMedia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mY2Y5US16OHYzNlozTjR1a0FmN09uN1Z3bkI3T0xaQm83bF81aW5HYUk3UHkxWm00aGMxOGdDcm5FdGZxTFY5Vl9fRGJBQQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-12T06:30:00Z",
+      "likes": 10
+    },
     {
       "id": "p_finance_news_342157012",
       "title": "«Главная ошибка — пытаться сильно увеличить сбережения». Финансовый аналитик рассказала, как убереч…",
@@ -36,28 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-11T18:51:10Z",
       "likes": 56
-    },
-    {
-      "id": "p_finance_news_3042866766",
-      "title": "Самолеты, вертолеты и железные дороги: Румыния перетряхнула бюджет ради европейских миллиардов - Пр…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Правда.Ру.",
-      "emoji": "💰",
-      "sourceName": "Правда.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVnd4QmxSVGtQdUNyaFZaMGlPb0hiMU9IdXZDVkV2LVo0V0JnWDlJMUJmNWo5bzV4V29HY2s0VUVHcFYyZktmb01vYklJOGxUZ2hBVVFlM0hvbjhUMFVSbl93UGlhSk9DaTdzQWZYOHBBejRIU2ljUlVzOWs5N19tM3NNWW1TZGs4XzBhM3FzX0k4RHJMQWtYTw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-11T17:40:00Z",
-      "likes": 34
-    },
-    {
-      "id": "p_finance_news_514748042",
-      "title": "Финансовый чек-лист перед Новым годом: 10 важных проверок личных финансов - Финансы Mail",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Финансы Mail.",
-      "emoji": "💰",
-      "sourceName": "Финансы Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWUJuZ1ZPZnZaNjFhRk9SM2VLT1NINmpJbW9MTGpuTklYd3Z6ZlA4MFZwYnYwNXFyQ3NXQU5aZUZMWDZlZjlDMjV5eFFseTNOMmJLMTVwckYyaXUyUHV2S0lQZy1Mb2VYU2RwZUZ3b2wtaXNVUGh5SVFZck5URDdKeVVOMWdkbHdkOUc0dWRJUG5nbExadzFaZGVCM0pxaDE4a1ZBLTlfVkVCOGd0UFViRVNSbw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-11T13:30:00Z",
-      "likes": 77
     }
   ]
 }

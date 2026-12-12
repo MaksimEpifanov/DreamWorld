@@ -1,9 +1,20 @@
 {
   "planetId": "p_esoteric",
-  "updatedAt": "2026-12-12T05:49:29.918790Z",
+  "updatedAt": "2026-12-12T08:15:45.725405Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_esoteric_news_4224106068",
+      "title": "Гороскоп Таро на 12 декабря: Стрельцы приблизятся к мечте, а Львы наконец почувствуют облегчение -…",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Meta.ua.",
+      "emoji": "🔮",
+      "sourceName": "Meta.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQVR1ZFg5Zlp4ODJNYzRXQm0wOEU1TG9OdXJ2MXpsTzRycEJTMHB1LWw1VVctY2twVm1qS2dHSjF6MTlXWGdYNUI1QWZ4bFhocXZqeGlUMWdlQ2J3T2F1Y3owYkJ5VW91TmJ6enllVlN2bmRVU1F5cE04YlBLQ25LMzJTUXh0dDVpNWltZTlnTDJoemhXTWdxaGR1YmhweUxZcGxxaThtZDU1TlJtM2loLVlaaTJUUjJpZktQXzJyM0VScFNoSFVNLVFRLWg2N3dzQ3pUbw?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-12T07:00:00Z",
+      "likes": 43
+    },
     {
       "id": "p_esoteric_news_2057493832",
       "title": "Гороскоп на 12 декабря по картам Таро: Весам - приятная встреча, Скорпионам - совет - УНИАН",
@@ -12,8 +23,19 @@
       "sourceName": "УНИАН",
       "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT3ZNS2QyMndiZ3VtVTdTd2JPemU4TWRUZzh6b3FkelptR29jUEIxSW4xMmtvaGg3Z0JLQnRlc2xfcFdIb194cnY5bjRiVUJBV0hTeDAyOWhjc2VsdTdON3QzWGlVUm4tb1BqUkJnemV2SXBkaGtBSEx4b3pFMGo0VmRGUkx2bUZuVk8zc0pIamZkY0V4WFZPR0l3cldVQmxyVkNheHdMdXNCSWpqUDExLW1qaVdhVFpaLUMxUGFR0gHDAUFVX3lxTFBlNjZKb2JyY3VVeEZ2eWU0cmVUTm1zWVI5ZFlsVlVYZzZpOGJQdkN3dTZUbTY5a0ZwcV9sQzNiMGl3RDJWWXd4U3ctWWhubExnMndKZzZGdWJnR2sxVFJPcEtROWtScURQb2FUZlpxdzhLQjI2TjhHaVNfeEplMWFDdXR1UVV4em5qY0lKWWF2MDBVM1pVdGlXLUgzTWFXS21YV2NkaU1Kb0I4Rkd1bHRxNGpRNGxCeC1GN0laYk1pTWtYQQ?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-11T16:00:00Z",
+      "publishedAt": "2026-12-12T06:20:00Z",
       "likes": 47
+    },
+    {
+      "id": "p_esoteric_news_896994895",
+      "title": "Три знака Зодиака, которые не держатся за прошлое - Cursorinfo",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Cursorinfo.",
+      "emoji": "🔮",
+      "sourceName": "Cursorinfo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX2lZallFd3B4ejlUSWFjXzRrekR0bllqaU01bVpQeVpRbFNfS1k5cU54UmhFRC1SWDVvTjFUbDF3VkdFTm9iUFFPeUZLVmU4TWVRZkxrbEZ3dHZtcFRvU1VYWG5aTUw0LVN2bEZHcG1XanF5UVhkaUhkWEtENGdObW1HcVk0bzllWE1VZXlxRUl5dFRKOEHSAZYBQVVfeXFMT19pWWpZRXdweHo5VElhY180a3pEdG5ZamlNNW1aUHlaUWxTX0tZOXFOeFJoRUQtUlg1b04xVGwxd1ZHRU5vYlBRT3lGS1ZlOE1lUWZMa2xGd3R2bXBUb1NVWFhuWk1MNC1TdmxGR3BtV2pxeVFYZGlIZFhLRDRnTm1tR3FZNG85ZVhNVWV5cUVJeXRUSjhB?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-12T05:01:39Z",
+      "likes": 45
     },
     {
       "id": "p_esoteric_news_1407198809",
@@ -36,28 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-11T13:01:36Z",
       "likes": 41
-    },
-    {
-      "id": "p_esoteric_news_280850471",
-      "title": "Гороскоп Таро на 11 декабря 2026 г. Овнам — действовать, Тельцам — гордиться собой - Meta.ua",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Meta.ua.",
-      "emoji": "🔮",
-      "sourceName": "Meta.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWlFvQlFNTXVyQ1NtWWd0UEZqYmlEMWVZTWJlMFRNeHdxc05NeUtvRDVWQlhVSGt3UlFqdWtMV3lfaHBINEhaYndrS1dEQVFNWlpzX0VRU0NRTFNaTy02V29HUHlzMkFidHQ1S2ZHRGgwdlVnZ1ZmcGdUZFRYV3hlejdneUVyTURQNkFwRXc0MEJhclV2dkZlZWFCMXJHTFZZTGpYd2NnbXFsazJLT1k0NEFRTQ?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-11T07:48:00Z",
-      "likes": 16
-    },
-    {
-      "id": "p_esoteric_news_2649027360",
-      "title": "Гороскоп на 11 декабря по картам Таро: Близнецам — нагрузка, Девам — предложение - nordnews.md",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: nordnews.md.",
-      "emoji": "🔮",
-      "sourceName": "nordnews.md",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb0VDNF9oUlh3RmZnOEJaWmp0NnkxMGpkYmRKbVowbzBUdVc0YXUyc3VBWE9BaWNfM0I2aGM2blp6X0ZoczJEeEwyQlY3empDMHhVZVQyOG5kWjNkbFZSaHA1cy04eVRoMEprMUxhb0c3bVdwOEJjUmNWZkN1MUM2WFZCM21fQ2FmeDlkZ1dkQlpKS2diVGtsM2k5bjhxMGJFYmJoS0FZNlpTRm1RelZhVUpnSFJsckJFX1A1a1U2WDNZZ3BKTnBnNDlXNA?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-11T07:13:49Z",
-      "likes": 33
     }
   ]
 }

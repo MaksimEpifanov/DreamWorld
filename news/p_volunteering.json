@@ -1,9 +1,31 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-12T05:49:29.918790Z",
+  "updatedAt": "2026-12-12T08:15:45.725405Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_volunteering_news_2752868917",
+      "title": "Тверская область представила опыт поддержки волонтёров - Твериград",
+      "summary": "Помощь людям, приютам и природе. Источник: Твериград.",
+      "emoji": "🤝",
+      "sourceName": "Твериград",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRXltRk9nQnNFVGZrYzd3UWVNLXpjYjJlRHJTNU1LeV9mOWlZUF9ZZjdVaWllVTJlV0tfRGdFRDEzTFE3Wm5JNjRGNFJ4YzRJNW9pVExFYzBHbzU0Q1AxUDdyQWNSY25lZTl1LXJLaDdJZ3NDOVlGSnNhZTZqSEJyN2ZSUk1nR1gwbEJTd2xrWlRzNE9aUE1hYW9NbnZmNXZmMlNjMmRKR1FLWktTeklSdjRnSlhBNDc4QWc?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T07:05:12Z",
+      "likes": 89
+    },
+    {
+      "id": "p_volunteering_news_2158465021",
+      "title": "В Югре проходит акция «Зимняя неделя добра»: как помочь ветеранам, детям и приютам - UGRA.RU",
+      "summary": "Помощь людям, приютам и природе. Источник: UGRA.RU.",
+      "emoji": "🤝",
+      "sourceName": "UGRA.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQWtuWUEybXpCTnd2N2N4OXdMV2NSa1hWaTk1c25GSW1YeHd5LUJGeWFHRlg2b3ZuLUZGclFmVTBqNEhnek83Mng1UEFaWGlhNWE2LVgwQWhWSlMtS3haRFZ0RHZPYVV4VUZPS1BBVDdEZm9yellwX2ZSX3dfM1lWZVhCMUN2VVY4cGdCQUdCN1BXWXZrdmVsTHBjQWEyS25LLTFCS2N1elFMSTVMZTJZaHViWGdCV3hkUjBKSFZVTQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T05:33:28Z",
+      "likes": 19
+    },
     {
       "id": "p_volunteering_news_1466659848",
       "title": "Житель Мамадышского района получил республиканскую премию добровольцев - Телеканал Татарстан 24",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-11T10:28:24Z",
       "likes": 37
-    },
-    {
-      "id": "p_volunteering_news_1009818600",
-      "title": "В городской библиотеке имени Горького состоялся «Форум добрых дел» - Газета \"Город и горожане\"",
-      "summary": "Помощь людям, приютам и природе. Источник: Газета \"Город и горожане\".",
-      "emoji": "🤝",
-      "sourceName": "Газета \"Город и горожане\"",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVEpreGZpcWJGY20xM0RMdWdvWlhZWG14WlRUb0R5UFlzQ082YmdkdW9GeXBzX0RIZGRpQy1mVjVmN3V3cVZoTHRTMTk1Q1U4RGd5R3VUemlrSGlJMk1zM0t3S3M5eGlFekQzMlp5U0d4d1pYZXl3NnhZOTJBRDVUWXg0TGZNQlNlM3pDMGdUZGNiajVCek5v?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T09:36:51Z",
-      "likes": 64
-    },
-    {
-      "id": "p_volunteering_news_1998162291",
-      "title": "От добрых идей – к реальным делам - Главные новости Рудного",
-      "summary": "Помощь людям, приютам и природе. Источник: Главные новости Рудного.",
-      "emoji": "🤝",
-      "sourceName": "Главные новости Рудного",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LVjVoSm1vNjk0SkRtVnhTZklMZ1dHSld0bXY2YlROTGpmTWQxUzRkcjB2S19JeXFuY19BQWVnNXFlS0xHaXgtMGxValExYnFnX3hXemVOUlFET3dnVFNPMHFKSEc?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T09:09:59Z",
-      "likes": 73
     }
   ]
 }

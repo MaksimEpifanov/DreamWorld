@@ -1,9 +1,20 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-12T05:49:29.918790Z",
+  "updatedAt": "2026-12-12T08:15:45.725405Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cinema_news_2335106506",
+      "title": "Сэмюэль Л. Джексон в сериале «Король Фриско» и другие новинки с 14 декабря - open.kg",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: open.kg.",
+      "emoji": "🎬",
+      "sourceName": "open.kg",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaFcyRTJTaXJWanRhN053OVJPTmxMNllRNjRCa3NaMnNEN2g4c2M5NTVmZk9uS2p4UzVjdG5hSzNDWkJ6eFk4MkhLZ0xidlB5UjJZTWlmSVFORHhXSzUzMEppVWZQUk04SjhTNjA2NGxwZ0NQZ25zU1plaGFxLUNsOWVDcmkwTlhZSkwyWk1NaVN0czR2WEVVTU1TcWJCOTVNaTlCdVowLVNiYW90ZEJIdU01bjMzYTlLQVE?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-12T06:05:33Z",
+      "likes": 52
+    },
     {
       "id": "p_cinema_news_967355175",
       "title": "Вьетнамские фильмы 2026: Гонка за премию Green Star Awards набирает обороты. - Vietnam.vn",
@@ -38,26 +49,15 @@
       "likes": 51
     },
     {
-      "id": "p_cinema_news_3411746965",
+      "id": "p_cinema_news_3910458746",
       "title": "«Бортко, а вы тонкий тролль». Потомок семьи, где троих расстреляли и еще 18 репрессировали, ответил режиссеру сериала «…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Е1.ру.",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: 76.ru.",
       "emoji": "🎬",
-      "sourceName": "Е1.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIWGFfR1pQdWpWV1p1d2FHX251SHphWW9uNjdMT21RY2RXV2JjR2t2clNMWnFPeUNBWlBYbUFOb0VEVkM3MDF4SVYxby1lLXc2YjBsMTRaSGE3WUxweEdqeA?oc=5",
+      "sourceName": "76.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wNVNmdk9DWlRGVk5Tc3VvanhMdWJMcDBJUE1NcHpZQUx0T2JsUjYtV0h0Z0g4dDdkYUZqNGswSnlLb2JrT3FOdk96Y0dEM3locWU1clJaakNFUGc?oc=5",
       "tag": "Кино",
       "publishedAt": "2026-12-11T17:30:26Z",
-      "likes": 79
-    },
-    {
-      "id": "p_cinema_news_2827767484",
-      "title": "Это 20 лучших фильмов 2026 года – и Роберт Паттинсон повсюду - Люкс ФМ",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Люкс ФМ.",
-      "emoji": "🎬",
-      "sourceName": "Люкс ФМ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ0MwcnRfOEhSWW5YY0dhSFhHSUY5ZGltRFNhbGNGelljRlZoTzJUOWVZN0xiM0d4cnZxNHIxZEpxTFFKcktONlc1U2pXU2dLWDE5WTdfY2luVFZCdlNfZjhiR2FYaWVJUk95TWZMdUtqZHk2SkItNVZUS2szUjhDYmExNnhDWGU2d1JqenFTRHZYc2FNSk9tVtIBmAFBVV95cUxNZ0MwcnRfOEhSWW5YY0dhSFhHSUY5ZGltRFNhbGNGelljRlZoTzJUOWVZN0xiM0d4cnZxNHIxZEpxTFFKcktONlc1U2pXU2dLWDE5WTdfY2luVFZCdlNfZjhiR2FYaWVJUk95TWZMdUtqZHk2SkItNVZUS2szUjhDYmExNnhDWGU2d1JqenFTRHZYc2FNSk9tVg?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-11T16:33:00Z",
-      "likes": 23
+      "likes": 40
     }
   ]
 }
