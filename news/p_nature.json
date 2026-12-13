@@ -1,6 +1,6 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-13T19:08:21.450236Z",
+  "updatedAt": "2026-12-13T23:44:24.753396Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -13,6 +13,17 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNy04bUUtN20zRE1pTno2RnNwU0pjUFV1MDFOOVdqekM0TkZVRHlROENBZkstVGJnS2tMX0ZPZnlFX0hsQ2V2VWJrMGF0eFFyUUgycFhkVGJuX2tMRjQyT0Fybi1PbU5QVGhDeno4T1pRWlV3RjRYY05TZkszckNDSUc0eTlQUVdiejlIZXVlcTlQaE1WemFpY0swYWxWMk40ZTlTcVpSYXNWd3Q4?oc=5",
       "tag": "Природа",
       "publishedAt": "2026-12-13T17:17:27Z",
+      "likes": 82
+    },
+    {
+      "id": "p_nature_news_2238395719",
+      "title": "Что делать при встрече с медведем: рекомендации Керженского заповедника - https://zur-nn.ru/",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: https://zur-nn.ru/.",
+      "emoji": "🌲",
+      "sourceName": "https://zur-nn.ru/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRXhvVXhEWF9DanJTVmRvTnhSS1doMTEwNWNyLTNjaFBua2h0SnhuVG40MDA3OExQZ0g5U0VmSmRiTjZMM1NEUEZ5c2g3Y1hsamRZTWtsM3Ytc3l4MXZYWjg5YXdXVnRzSVJJek9tOGpVOENfOGh4N3Y2bFpJLVpHUGxFVVQ2UmpNTWN3LVd4VFlkUHZxUmtpc3RYZ29ZRTZtNEExQWJRdDlRWUNwb3J3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-13T13:48:16Z",
       "likes": 82
     },
     {
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-13T09:01:02Z",
       "likes": 51
-    },
-    {
-      "id": "p_nature_news_3781685269",
-      "title": "Сохранение «зеленых легких» Муонг Ла за счет сохранения его естественных лесов. - Vietnam.vn",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Vietnam.vn.",
-      "emoji": "🌲",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYVJrZUgtS0dJQjlTcW9Zd3JWYktyclYtSXBUYkdYNGhkdGdJRXNvalJicXRrcXVhTmFPakhWZDJ0VGZJdE1WQmNVLUxETFZmSTh1VTRaWGJKVUpSSGZHSlpDdGVMWUo1N0cteUtsbDFFSjJPbzQ2cUdpUHQ3OFVLdjI1eGZzUQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-13T06:49:51Z",
-      "likes": 19
     }
   ]
 }

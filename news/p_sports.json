@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-13T19:08:21.450236Z",
+  "updatedAt": "2026-12-13T23:44:24.753396Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_2466221067",
-      "title": "Помощники Капризова и уральский гений. Рейтинг российских открытий в НХЛ - Советский спорт",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Советский спорт.",
+      "id": "p_sports_news_235625743",
+      "title": "Кому и когда забьёт Александр Овечкин: расписание матчей «Вашингтона» на сезон-2026/2027 - Metarati…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Metaratings.",
       "emoji": "⚽",
-      "sourceName": "Советский спорт",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNDh5a0VmQzVzT2ZaQ1F5T1JGR2Y0ak4yLXhaRnJoYTdwS3RNQm9ER1NCbnpvcnRiUzU5Y1ZlNVVjS3pfODZiamtudkw5NHRrVzRNOHFSUkE5aVEzem1qNkhoQlRaMDhjQ2Vaenl6T09ReThGLTN6dHBNdDFxT3dWUmVJYzZqajNPYWV4NHFDSXNtc2x5VVhJMmZidmVEc3ZVc1UydXIxaVQxeGswXzZJVE9R?oc=5",
+      "sourceName": "Metaratings",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeVRaeXNsWkNDb19YNUVoTVlobHN2cFRBTllUOUQtb2JFVjNkTzluNml6MEtKN3lsNFpxTXBFOEdNamJiM1lRcmRlZzRWcEdhR2lSTmltTHljZEpzMXdFc0FMd3JhOWw4VS1kdy1GN2F0d2U4aVdiQWdlWWFGQl9yaXY5ZDFrWDNSRzFsbUktbk1GeDMzV01IYW5uTkFzNDQ3WGFNTlFMb0Q3Wl9CWnFLT3RELU9tR05VWlNacTNSN29PUEoxb1JOejYteFlEQkpMNnhQU2t3?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-13T19:00:00Z",
-      "likes": 76
+      "publishedAt": "2026-12-13T22:23:07Z",
+      "likes": 59
     },
     {
-      "id": "p_sports_news_2613376254",
-      "title": "Белов о Коромыслове: попытка закрепиться в НХЛ выглядела перспективно - Allhockey.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Allhockey.ru.",
+      "id": "p_sports_news_3082740713",
+      "title": "Хуснутдинов забил 5-й гол в сезоне НХЛ - StavkiPrognozy.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
       "emoji": "⚽",
-      "sourceName": "Allhockey.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRVdyamlkc05iR1Jfb21ySXZLWEcweGMzNkhJdVZ6MFdablhtbld6REhKcFA2VzVuaWh4Z0ctYk8wLXppdk1LQzhmcG93c091MnF4ZW1WaEp4QVVka0R5QmJrN3NndUxyTC1pUWd1LTZDUFZEUlVMXy00dmJHdzdUazhLaUpxa2oyWWFFMVItRC04VkRMcGoxcEtSZWlMb0tYQXBMaHZPLTF1U1M50gGrAUFVX3lxTFB0OWFFWF9mWlJlRVZOLVlQOW45YTE2cUduaXpTYmlKMzRkRGtndHU0YlozbXoyS2tGS1B1V25FbWZxLWRocVBPNlhEVHctTDdtR3VGcWdXekxQNExBWWcyQ09kUU1PTzZPS1pUY1VrQ2Y1X1YyaGxIWFBYRXFSVHhTd1AyTmNaTGtMRlRjQ1ZSWTFhM0pEMUFja19uY0F2MG43WEhkd0ppVkxiZw?oc=5",
+      "sourceName": "StavkiPrognozy.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUHpINWQwWG5KMklFY004VGd1T0w0Smg0aTJUR3U1OS1ybS03aXdTYjYzWmVRdnQwQUZGQkNoWExudDg2SWo4SEZyVWVQaXBldWF5Q3lYd2JsWjJmTk54ZlhReUtuTi13dUllb21XN2hPV2pENTlmTkFicEdCM04xMFhJcTVuTWhDTGUw?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-13T18:51:00Z",
-      "likes": 56
-    },
-    {
-      "id": "p_sports_news_334158935",
-      "title": "НХЛ: расписание матчей 13-14 декабря 2026 года - Allhockey.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Allhockey.ru.",
-      "emoji": "⚽",
-      "sourceName": "Allhockey.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS0V4YjVRSGRjU1A1TXZfOVotQkRMcngzUk1mSlpja1NfWGZUZWpIbzZ2a0RsSmFFQnc5dUlxRFlmaXlibDZnVGo0dE5WN1phX1dHNzkxZ1hYbWd4dlJrblhYNnFZbUVqcFFHZmVraVlrR3ZFV0JNUmFsZE5mWG9KZktYU0xWd1ZTY0tzMlBB0gGMAUFVX3lxTE1sOXdfWTFYMHZqbXZhY2ctaU5qd2tlVjRlbTRZSG1jNUw5OF9xMWNKS3JDSkx4NDFiSW9oMXNVV2ozeFBSTXNDZlo4UHlfeU9QU3pYRjB6Q2lwWXV1ZkNXbGZreV9SQVJUU2dsMTU3VXc3ZFIxYjdDeVk5T1FfVnVwMTRHa3JMYk8wenNw?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-13T17:29:00Z",
-      "likes": 19
-    },
-    {
-      "id": "p_sports_news_3766374855",
-      "title": "Буцаев о шансах Кузнецова вернуться в НХЛ: чудеса случаются - Allhockey.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Allhockey.ru.",
-      "emoji": "⚽",
-      "sourceName": "Allhockey.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ2E2ZERXaVB4RFZNSHVpQTlBWEdLRmZGM2QyZTlMVWNZYUR3akpxM2c5T25Tc19tN2tqY2kwV2ZURGFvaFBXUXUxZm9OS3g1QlpyZWI0VXVpSjl0QWFzWW82bWpsaVVCcjBiWlpzZEM1VUY1SUxWamUyTVM4elRnTDNWU3lHMDN5MGNFeXl5Nm0yS01qc1h3TXA1bmYzZmQ4a1U2U9IBowFBVV95cUxQNVhYaGhkOW9rX0tMQ2Q0TUh5VWJOUDBnVW0ySjNlcnFQTzQ2b2U2UkFyX21yb3VjeTVRYVBKUnJyUm9McVVvVlV2QzlPTndmZUFXbFU3MzRjQTdueUZ0cTc5ZFQ3YXF2YUVqd2RtdmMxZVFCMEF2QmlCVzNXYklSRGxlX1hTdEQ1Y2FLOHNoNWZtZzJvY241UDZ5LXAzS2JhSmNr?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-13T16:43:00Z",
+      "publishedAt": "2026-12-13T21:37:46Z",
       "likes": 7
     },
     {
-      "id": "p_sports_news_1500805808",
-      "title": "Егор Сурин признан лучшим игроком Кубка Первого канала по хоккею - Спорт Mail",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Спорт Mail.",
+      "id": "p_sports_news_684033699",
+      "title": "Белорусский форвард Егор Сидоров сменил клуб в НХЛ в результате обмена - Sport5.by",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport5.by.",
       "emoji": "⚽",
-      "sourceName": "Спорт Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yaHZvTUxVMnNqWndVZjBpLWE3LWxHWEtuZWdYeEdScHFGOTdkV0l6czdNZXFSSVczNjJvVWFlNTlDMUZBREYxV3cwSTdFN24zQjB0Qw?oc=5",
+      "sourceName": "Sport5.by",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbnd2ZXctd0pCblJlRzBveXVYdy0zUWhlVHUxQlM2RnVSeE9uLUtpRnBZNnBNU0pMM2RRMWFibFFEa3dDc2Q3cXVHQ1c4R1BEa0U1Zmt5VUxtX0ttd3lNUmxOaHoybVlPdVRSRXJEeXFKWW1oci1LdTBpckVLSTFORmV6QWFhaktpcG1LS0hPSG4?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-13T16:03:59Z",
-      "likes": 77
+      "publishedAt": "2026-12-13T21:24:47Z",
+      "likes": 34
+    },
+    {
+      "id": "p_sports_news_730921183",
+      "title": "Каролина Харрикейнз — Бостон Брюинз | Сезон НХЛ 2026/27 | 13.12.2026 - Rusbiathlon",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Rusbiathlon.",
+      "emoji": "⚽",
+      "sourceName": "Rusbiathlon",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZT2VaWF9QZDJCWkF6RkZ1ZzREQUlTNm1oeW5Da3J5SlBDWlZoRHktTGloUldpYjVna0tYRlNmRzlaR2RhVXNmQUVUbUI0QVdoNHdEVXQ5Q24?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-13T21:22:30Z",
+      "likes": 62
+    },
+    {
+      "id": "p_sports_news_3163113171",
+      "title": "Белорусский форвард стал участником обмена в НХЛ - Новости Хоккея Беларуси",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Новости Хоккея Беларуси.",
+      "emoji": "⚽",
+      "sourceName": "Новости Хоккея Беларуси",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQanFHZFhaUE5qOE1QN3NiZUJGOHlNWDhVN0lKNklCUzJvNFo2c2hwX25TZTRKWVJlUDBqUTNySVBmeEhrdHlKNUVQZER2a1hCTWdacTZQQTJDTW1VRUFkdHJTZEpxcURGdkZYRXFsQmJGZ2R4bEJ2UnhaOG8zX3V2R1N3R1dfTHhabU5ZWnNjZWxOa2c3aS1qZFpqbjg2djVNQmc?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-13T21:06:12Z",
+      "likes": 44
     }
   ]
 }

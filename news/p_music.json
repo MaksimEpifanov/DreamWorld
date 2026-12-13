@@ -1,9 +1,31 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-13T19:08:21.450236Z",
+  "updatedAt": "2026-12-13T23:44:24.753396Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_music_news_3592905766",
+      "title": "«Организм не выдержал»: В Кургане снова сорвался концерт Сергея Лазарева - prospect.com.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: prospect.com.ru.",
+      "emoji": "🎵",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONWg1OXhicUZVUEdsM21qeHJtYmV5emdpNFM3QmRialdYV2VRUFdURURMc2xiaWl6R2ZrUWlHekRQMmNmMElhN0syeU5rdUJtX1d4cWN2MmZOVFljczg5aGlXNVBlZnp4YUdoZ1puZXFvXzlZS3ozZ2E1RzlKbGVRSDBORXV2ZTRFSnFmYjVxWlo3d1puVy16dDFiZXhJUGJ6RUJ0S0NxWjN3Tmp6SU43OE9VYm8?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-13T23:21:31Z",
+      "likes": 8
+    },
+    {
+      "id": "p_music_news_93048811",
+      "title": "«Певец года» отменил концерты сразу в двух городах России - EADaily",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: EADaily.",
+      "emoji": "🎵",
+      "sourceName": "EADaily",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQzNQM2JNZ2VONTBYOHEzM3V5THAwTU9nX0FBUXhYQWZ5UE5YOEtscWRXODZ0bzBwYWNwT3JnOV9TNWp2aXRvSFJwSHp5RW4xS0pwc0VJX0NHWTdaMVloOXFHbXhWY1pXNVBYaUdpYkdJWm1lcmM0bXFiUVJyRk0wZWtYZTVtOVhpeUhjMnktR1hMWE1WMUF2eDRn0gGeAUFVX3lxTFA5QVJYRUJRQTFacnNiMXpDTG9IaHFmempNOUNkZnNEWnBGVm1QUzVPRnRLN041TmlRVklaNlJ5V2hRVTdKNjVBdGxNZXkwcmcyTzJab1JNcU52TzB3Wm1lVFpNb0FJNE1oR2szVWlnWU9sbXJBdi1KaEJmV3ZOVlROMG85T3lMTWwxYmtmcEtWckZrUmdaVUJXWTNmVC1R?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-13T22:03:00Z",
+      "likes": 84
+    },
     {
       "id": "p_music_news_3784705405",
       "title": "Ваня Дмитриенко дал сольный концерт на стадионе в Петербурге - Newsroom24",
@@ -16,48 +38,26 @@
       "likes": 5
     },
     {
-      "id": "p_music_news_3654731624",
-      "title": "Джаз и романская музыка в Кварту в исполнении трио Фавата, Пегин и Мальтана. - L'Unione Sarda",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: L'Unione Sarda.",
+      "id": "p_music_news_3355089657",
+      "title": "Легендарный белорусский вокальный ансамбль выступит с концертом в Минске - Tochka.by",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Tochka.by.",
       "emoji": "🎵",
-      "sourceName": "L'Unione Sarda",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2ARBVV95cUxOSHhqeFBwbWl2OHZ1TE9FQTNmMjRUUk5aSGh3QzJDMno0YlcxQzFZSDBnc3U4cWpkNTFIdkZiVDRJVmphV2lSLVlkb2N5eUtHaTZiVDNoekctSWdOenRNUEZYUkJ4OEVVcEpEVkhDdTItbEp5MUpRa19Pb1hzVGZ3eTl0VWNVc1FrNnhhVGJla1NQSGNHVmRfcGVnNlpySWhuX0FwS25OWWpqQ2MyUjJPUXZaOE5QNjFGZEpOa2luOEJTQXJXczkxY1hvYlNkZzhtaTVnN1JyOEMzbVplYnl5Zi1jcnZyRVpKSEQ5WlRyZlJTMXJIT291SUh0eTBaSDg0eExlUnpVWEVBT3AtdV9Cc3c3VnVuZ25FLVRIOEpUVF8wcFdSbnRaa1hLQ1c1SlpSNmhhLW5YVnJoX1l6M2M0amtkUkM4blRSWFVyZUZvWl9URkV1Q3RqMnpEbW4yNmhESEVhSzlGc1FEeXRhREFiUTRzZy1TR25PNnVOU0hMMERxdDhDTnNSeW01VEVRUl9IYjhEYzhZUi16bmFDWEFSeFdFNU1uTDI1TWswa1l5XzZ1NFdCYVd6NjRPR2xYeGRVM1FoZHo0azByMnZfUV9Mblh0bmVVaGg2VDZaWVRsUHJrTk9ScnFsejMxRHB1b3kyaEhxclE4RE9YcXhvXzBYV0szUXBBbjRaRjdLU282SUpMS1JDQTZOZC1DT3pYWjlPajNHWkhXZFRjXzV2M1hBUWpyaktnWm1PZHV0Q1pUcFdtU2JtNTJRck1IOWc2OU5XYTZhVzJha0HSAdgEQVVfeXFMTkh4anhQcG1pdjh2dUxPRUEzZjI0VFJOWkhod0MyQzJ6NGJXMUMxWUgwZ3N1OHFqZDUxSHZGYlQ0SVZqYVdpUi1ZZG9jeXlLR2k2YlQzaHpHLUlnTnp0TVBGWFJCeDhFVXBKRFZIQ3UyLWxKeTFKUWtfT29Yc1Rmd3k5dFVjVXNRazZ4YVRiZWtTUEhjR1ZkX3BlZzZacklobl9BcEtuTllqakNjMlIyT1F2WjhOUDYxRmRKTmtpbjhCU0FyV3M5MWNYb2JTZGc4bWk1ZzdScjhDM21aZWJ5eWYtY3J2ckVaSkhEOVpUcmZSUzFySE9vdUlIdHkwWkg4NHhMZVJ6VVhFQU9wLXVfQnN3N1Z1bmduRS1USDhKVFRfMHBXUm50WmtYS0NXNUpaUjZoYS1uWFZyaF9ZejNjNGprZFJDOG5UUlhVcmVGb1pfVEZFdUN0ajJ6RG1uMjZoREhFYUs5RnNRRHl0YURBYlE0c2ctU0duTzZ1TlNITDBEcXQ4Q05zUnltNVRFUVJfSGI4RGM4WVItem5hQ1hBUnhXRTVNbkwyNU1rMGtZeV82dTRXQmFXejY0T0dsWHhkVTNRaGR6NGswcjJ2X1FfTG5YdG5lVWhoNlQ2WllUbFBya05PUnJxbHozMURwdW95MmhIcXJROERPWHF4b18wWFdLM1FwQW40WkY3S1NvNklKTEtSQ0E2TmQtQ096WFo5T2ozR1pIV2RUY181djNYQVFqcmpLZ1ptT2R1dENaVHBXbVNibTUyUXJNSDlnNjlOV2E2YVcyYWtB?oc=5",
+      "sourceName": "Tochka.by",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSE8tMk1CaUp1T0pwWHRLVU1LM2ZrQU4xSWl4Z0pEQlN1aDI2ZEVzWEJOdWdGakZHOVdmZnNkQjcyRUFSWGw2dEtBNHZmMXVrN19wemVKQmd4NlpGX29FcW1qQVJtSHAxaUYwTkNfRldmajFKUHBKUEl1UThMU2cyNUl5Wk5CZWlZV2R6OWZMaDJ1OGlXeWJEWWVMc1B3MlZ2TXVuYk04OExQZlk?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-13T15:12:41Z",
-      "likes": 14
+      "publishedAt": "2026-12-13T17:46:53Z",
+      "likes": 18
     },
     {
-      "id": "p_music_news_3646999370",
-      "title": "Основатель «Агаты Кристи» Самойлов приехал к бойцам СВО с концертом - Life.ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Life.ru.",
+      "id": "p_music_news_473287552",
+      "title": "Ретроформат и актуальные песни: концерт \"Телевизора\" в Таллинне вышел на кассетах - ERR",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: ERR.",
       "emoji": "🎵",
-      "sourceName": "Life.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWWhXc3dkVEd3Ti1rREJscWNXOXFSaFVnNUhIR29qZU03aFNuQWNZU2tUQVJCZmxaRV9GZ25vQVpMMVZ6RFJ0R1lFejFNblJNdXVfaXlpNjEtNk13NWF4bEdrNkRHaHl1YzczT2ltRVJfbmdjZm85eEZJU1YxYWk0ZGNCemt5TE85UE9ZQw?oc=5",
+      "sourceName": "ERR",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT1lrSmdtT3JOM1NQbzF4X0pjQjR2QUhuZEdlQllwNHBMVldWTGo3TERzd0lMdkR1UnpUclFXS0NDSkI4RXBGZE12ZVBrblRSaHFsY3ZLOS1ZelVVX2VmUnh3LWtUeDlhZE00X0loNGdLLXVTOFFtZUsxR2lFSUQ5QjdkSGlFRl9mcVh4SmdMR3JmektpYm5lZmhBYUVhWTBsUFVibkJOM0Z1MTJM?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-13T14:19:14Z",
-      "likes": 25
-    },
-    {
-      "id": "p_music_news_2779943059",
-      "title": "«У меня зима в сердце»: группа «Моя Мишель» собрала толпу в Новосибирске — видео - нгс.новости",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: нгс.новости.",
-      "emoji": "🎵",
-      "sourceName": "нгс.новости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90a2E0OS1kWnd1T0syM01YSkdfbHhHRUU5TlNQNzJRbHRINHZTLTBkdW5Ra3dnMGtJUW84emlJS1hULVl3STNDQkZWQmtoaV9tMWVLUWVWVzFXZUU1M2Z2SWdlQmM?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-13T13:45:00Z",
-      "likes": 73
-    },
-    {
-      "id": "p_music_news_2678796859",
-      "title": "Николай Дроздов восстановился после перелома ребер: квартирник, советы врачей и запись песни - ТВ M…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: ТВ Mail.",
-      "emoji": "🎵",
-      "sourceName": "ТВ Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcmsxMTk4Q1FXVmlpR3Nod0dOTmRiMHVvdlA4NlFIQ0ZaNDRBbWZTX2FEdGx6bXpmT0g0ZjdjdS1TTmNDUzRRT2h6TldXckVCWlJqakNhcDdtZjh3WkE5NmRPS1Y3WEdlcjBNbWs1R0FiWTJTM3kxVkwwTHpacG5uNWI4Yy1WYTNXZzVjMzB6Tjc2S1Jxc1BTX1dUQmlfdjBGVVdHbDhuZ1BGZG8?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-13T13:08:00Z",
-      "likes": 28
+      "publishedAt": "2026-12-13T17:19:00Z",
+      "likes": 42
     }
   ]
 }

@@ -1,9 +1,42 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-13T19:08:21.450236Z",
+  "updatedAt": "2026-12-13T23:44:24.753396Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_tech_news_2475986578",
+      "title": "Бирюльки №933. Как в Турции добились таких цен на электронику - Mobile-review.com",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Mobile-review.com.",
+      "emoji": "💻",
+      "sourceName": "Mobile-review.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY0VWRTJic1ZScnl1aFhBSmpBSXRZbHQ3NzBWb2NRVl9KT3d2RE8zc1QwWjlVbC1FVExWSGFUNVNyVTJQajdwV1BmeWdFYVktWThhUE93MDV5XzB6T24weWx2WVlPUTZaT0NYNWdCRVQ5QmtoZFB0LVdEbjJFSV81N3YyY2FaRHdHR056QjlkYWw0anNRWkNLSzV5UThMWVRVZFdGZFVDaURNaUFLVlE?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T21:04:00Z",
+      "likes": 6
+    },
+    {
+      "id": "p_tech_news_1483664777",
+      "title": "OpenAI перенесла презентацию первого устройства на 2027 год - prospect.com.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "emoji": "💻",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYzFpOXE5amVfVTU0VGt5R2lpWWk0TXd2LXI2MmMyejBDMFFSZzJtMEhfVnNBWGhKQnlsSjQ2dVc3aDhIbXRmTFk5Zm12cWJYU2V4WkRaMVp4emVab3MtazBVOUVlUWliRE01SDBSUXR1R1pFSXJkTW9hRnFpcE9qWEk5NmdIU0QxWHhmdnJQQU54YXQzVk9vUGp5aWZwMWF1OWo2T21B?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T19:50:41Z",
+      "likes": 73
+    },
+    {
+      "id": "p_tech_news_3257590292",
+      "title": "Российские студенты победили на первой Международной студенческой олимпиаде по искусственному интел…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
+      "emoji": "💻",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNeFlheWNoUDJQZmZQMGcxdER2TTVzZG9PQ2tCSHZqY25ETi1ya2VZaE9HT2VxOTNKUUJVLVRYY3lSODZXU2tUNWsyampmbWtpMFBlNy1LQ2xTQ2x5cTVzaWsycDZ5bTYyU2JTdkJkTVdkTU9sRnBFc3N1YWJsV21qd2VTS0JsMkJNdTBOVkRlMGY0WU9OWmJkc3lnaU9OM2ZPTGk0Y2FsbklaWkFQTnppSGFPWFkxdVp4OUstbVBNUWI2NUdJajlrV21wNkxZSnRDUFotaDh4bDc5NTZkLVI0dVVETkhTaXdWZi1jbzd3bnF4TkRCblhn0gH8AUFVX3lxTFBfSGRZX1JTV3pCLXg1S09zbVpYVXZUSWVNODhTcGZoTjNiM0JrLXZ1RU9kQUNqbFpBUEhUXzI4LWotWU5TQWlSQV8ycFZRTWliRGJmck90OEpBQW83eEdVODlib2Z0cTE5dm41UHVidHAwc08za01LMFU5OVVQUm5DNTIzcjh0UVVLSHl0OURzTElBSzNFMWFDYzYwUDNFeTFxbVpVVEtKYlFHd05sanhSX1RHZE9zQ2lMcHRBN1pJTUZhT1NQM3Zmc1VSUGl3UXVxaUZRRzF1d3d1X2E3UFVGZHI5bkg3dHN1ZFQ1WHo1U0FzeF9OSTR0eEFLMg?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T19:43:00Z",
+      "likes": 42
+    },
     {
       "id": "p_tech_news_2234257936",
       "title": "Почти два года ожидания: Huawei начала испытания EMUI 16 на международных смартфонах - iXBT.com",
@@ -16,48 +49,15 @@
       "likes": 60
     },
     {
-      "id": "p_tech_news_2918074243",
-      "title": "Теренс Тао: человек больше не центр интеллектуальной Вселенной - DKNews.kz",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: DKNews.kz.",
+      "id": "p_tech_news_1015349295",
+      "title": "Россия нашла способ обходить защиту Киева: во Франции рассказали о новой угрозе - ТСН",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: ТСН.",
       "emoji": "💻",
-      "sourceName": "DKNews.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaDZQam1qVzR5ald1eWFEVEZoekszSzV3X2pVamg0T0pHTGVmQ2F4WmJzYmRUeEhSQWg3VFJjLUFvRjhUVmpjd0V3SG5HVjhGX0h0dE1GN1Q0eXRDN3lrWVpXSW02T1JSaTZpbFNWNEh6MVI0ZkltdGhBNTFpOERoVm9TcV9zQWRIa0pGWGJn?oc=5",
+      "sourceName": "ТСН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNkdqSnIzcnRpekFWajdOVGNSVC1JcW5ET3pwOUd4Q2pNOE9TUU8xU3hHd2tpY0hzbXVza2FrVFNVaHdtRzE4VlVWdl8xbGxCNnp6LXdnTlFnN1VydjVNS0xlS3kxV19leW1lVzVrS3JzOEdIZGxKTWFmbGRWRmpjRkxzVVBKdk16d1hORHFvdkVxa0JZRW9BcmtESzg3ZnVhd3c0R19TV2MzaWVNdFJyNXJLcDM4ZmRJ0gG-AUFVX3lxTE5WSDVEal9WS09fODJ2YkFnQUk1T0dMdGNnOG1VS2FoVmJzQXg5NVpJOUtsVWZtVUNFQzdsRnBrbkNvQ2Q2WldPQk9rZHhHUll4SnNsRDFiZWRMTS11Ui1JRWR2U1dVelJ2NU5PSU1FdkpWdGNONjJlZlU1blJhaWlIV2h4MkhvekVzTzg5dkRKaEZHSE93UjUzUDF0eFVqaFkxbVFBSWNKV3NXLXZiOHQxT0lwMlYxdUk1UnJZNEE?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-13T18:27:00Z",
-      "likes": 69
-    },
-    {
-      "id": "p_tech_news_1807190494",
-      "title": "Интеллектуальный потенциал молодёжи – надёжный фундамент процветания Отчизны - Türkmenistan: Altyn…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Türkmenistan: Altyn Asyr.",
-      "emoji": "💻",
-      "sourceName": "Türkmenistan: Altyn Asyr",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQVNNM2dVekR0bHBLVVdjTnFKMUltMzdSMXBWb1FZZXVreVdFTVhRRlJZWU5ROEt6TjE4T3VRV0hfdXN6VEtIZWNDQnBnNm5Tay1wb2p1azRiS1BvY3pDOUJfYUhKQXJDWEg2OVVDaTIzVUxTeFBzaXYxTUpIRnFac1c0MmY0Q0hMTTI4a2FoNnFMbEJiNU01aUpQeko3anpPX003SjZCTS0tZEU0WHp3LWk2Q3gyYlktclFNdHdldw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T16:40:18Z",
-      "likes": 76
-    },
-    {
-      "id": "p_tech_news_1272991058",
-      "title": "Новые приложения для смартфона: от борьбы со стрессом до поиска пропавших питомцев - Vesty.co.il",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vesty.co.il.",
-      "emoji": "💻",
-      "sourceName": "Vesty.co.il",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xTFdPZm9TZ3FmWnVocG1ybzhpd3F2UFBYRFhIcmVPdXVacERPQmJNaUxjUWI0N09obWtXYlFhVDVGdmtTaGhaQ29fRU10ZVlXRDB0RTE0amxLTGM?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T16:39:50Z",
-      "likes": 19
-    },
-    {
-      "id": "p_tech_news_2347454213",
-      "title": "Ulefone представила защищенный смартфон Armor 35 Pro с лазерным дальномером на 1,2 км - Meta.ua",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Meta.ua.",
-      "emoji": "💻",
-      "sourceName": "Meta.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNXzFXS1JJVElFX0F6dXJYeENjTllZQ1cxSlkzYXdSTm1fcldnUi1YREVGclFoOUJfT1lNS2x5ZkZjM0ZXNGFZZFFPZEE0OEppdnBDSUg3V2FPcVE4bjUxZ1plZ0FHdGlDUUZCMFAtWkp5UVVKcFdnNDFQb0tmNWlJZ0NNdHZIdm9FMkVTNXlBQmllNW1CT21HM2tnWldJaW5RWUk4dnRuMlV0TjFQMnN5V0JyWmljYnpCdG55MmRLeENkbVBJMjdhcjRMN3JHV3Jx?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T15:54:00Z",
-      "likes": 22
+      "publishedAt": "2026-12-13T17:57:42Z",
+      "likes": 23
     }
   ]
 }

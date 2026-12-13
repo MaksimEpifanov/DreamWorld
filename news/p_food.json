@@ -1,9 +1,31 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-13T19:08:21.450236Z",
+  "updatedAt": "2026-12-13T23:44:24.753396Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_483229033",
+      "title": "Ведра новых салатов предложат камышанам в гипермаркете перед 31 декабря - Блокнот Камышин",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Блокнот Камышин.",
+      "emoji": "🍜",
+      "sourceName": "Блокнот Камышин",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWHdYbWswVnBub2pNLTRUYWw5dVV0bGN5TXM3ODN1WmVPYUJlLUtrTTZsRWtPVTNWaHRXRWdrSkNvaVU0amtfMUZic3FnY2dPWHVyLVhZUnlpemNCdERzSUtDRk5zdDcybjJ3Rkoxa2VJbGhCQ3drT1RqaDJOVUxtTHJMTHJZd0ZxQUpTaEFIcW0xVldhZFE?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-13T20:03:35Z",
+      "likes": 63
+    },
+    {
+      "id": "p_food_news_2020204509",
+      "title": "Не оливье и не холодец — вот главное блюдо Нового года-2027: Огненная Коза скажет «спасибо» - Vluki…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Vluki.ru.",
+      "emoji": "🍜",
+      "sourceName": "Vluki.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB0bEZacjNiVENFdl9zWEYxcEhwQk5NdVVybTdYb2pzaXplcVlXOVFRTEU2QklFN2puTUNIWS1KalVnZw?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-13T18:30:00Z",
+      "likes": 78
+    },
     {
       "id": "p_food_news_2136134073",
       "title": "Не вздумайте поставить это на стол Огненной Козы: 6 типов блюд, которые будут не по душе символу 20…",
@@ -23,19 +45,8 @@
       "sourceName": "Новороссийский рабочий",
       "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYWpMRkMxeU5GLUl0MERVaUc4aDdnZVpRV3FEenRVc255YVBFU0ZaZmNZTEdGcEkyRXE2NXRMa21iVFdaX3VxRTU0MUVtVE5UUkt3eGs0OGdQTkxfelBjbUQ3WllDeFRmbXFzYm43cFVnaFVucHR5R2h6WVNyTW81ZzdoQnIzZlFNZjljcG9STGtlMUVnWUpUUnlNMHoyTzBjUGJDeEFsZmU3Zmt4NVlmNzJB?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-13T16:30:00Z",
+      "publishedAt": "2026-12-13T16:35:38Z",
       "likes": 7
-    },
-    {
-      "id": "p_food_news_483229033",
-      "title": "Ведра новых салатов предложат камышанам в гипермаркете перед 31 декабря - Блокнот Камышин",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Блокнот Камышин.",
-      "emoji": "🍜",
-      "sourceName": "Блокнот Камышин",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWHdYbWswVnBub2pNLTRUYWw5dVV0bGN5TXM3ODN1WmVPYUJlLUtrTTZsRWtPVTNWaHRXRWdrSkNvaVU0amtfMUZic3FnY2dPWHVyLVhZUnlpemNCdERzSUtDRk5zdDcybjJ3Rkoxa2VJbGhCQ3drT1RqaDJOVUxtTHJMTHJZd0ZxQUpTaEFIcW0xVldhZFE?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-13T14:47:35Z",
-      "likes": 63
     },
     {
       "id": "p_food_news_1549994516",
@@ -47,17 +58,6 @@
       "tag": "Кулинария",
       "publishedAt": "2026-12-13T13:56:00Z",
       "likes": 14
-    },
-    {
-      "id": "p_food_news_4010255452",
-      "title": "Кулинарно-этнографический атлас «Пять еврейских общин за одним столом» представят в Еврейском музее…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: STMEGI.",
-      "emoji": "🍜",
-      "sourceName": "STMEGI",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbXl6dmlCMDhEak1aQXFXS2w5aG1tNmxHN1psUXFTeHN0UFNieEQ4OG42YWFpNnBQWF9raFBMYlRySVFWb2lTUTYyY2J4U0ZmQ3lOMWxIN0gwVHU4Z2VvRkstNjd2NHpYbnNvdFZ5dUEtdEtpTzR3NUxhVnVhdjF5SlJjdTc5bU5Jc0JRWUd2YkNnX3Y5TVpEdkZvZUp3dFZfazFERmMxTFpGdDl5ZmxsS3lZZUhlMWF6U09VX2F5d19ZZU5UN3Vr?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-13T12:30:00Z",
-      "likes": 32
     }
   ]
 }

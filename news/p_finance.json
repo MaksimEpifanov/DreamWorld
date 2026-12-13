@@ -1,9 +1,20 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-13T19:08:21.450236Z",
+  "updatedAt": "2026-12-13T23:44:24.753396Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_2064045365",
+      "title": "Советы репатриантам в Израиле: как создать хорошую кредитную историю - Cursorinfo",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Cursorinfo.",
+      "emoji": "💰",
+      "sourceName": "Cursorinfo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd0lVamY0blJBYmZ4MXdYUkhfN3NTYlEzYjUzZEhDZlJPRmxVcVBfdEhuVkRkUGZNRXFzdTVOdmU5OXRYZzhtTFNwaVo2U0pRclpHNzRKaURjVkp3YVBHMmlyY0hCUU1jLXM1NE5FZ0tBOGthYThQQlZLRDFNSWEwYTFnUGdQWmI1dEFKdjQ5Sy04WFVjZk5lVE1PUFNRLUFnOFM0bVpLcjJDc1pLdmVR0gGvAUFVX3lxTFB3SVVqZjRuUkFiZngxd1hSSF83c1NiUTNiNTNkSENmUk9GbFVxUF90SG5WRGRQZk1FcXN1NU52ZTk5dFhnOG1MU3BpWjZTSlFyWkc3NEppRGNWSndhUEcyaXJjSEJRTWMtczU0TkVnS0E4a2FhOFBCVktEMU1JYTBhMWdQZ1BaYjV0QUp2NDlLLThYVWNmTmVUTU9QU1EtQWc4UzRtWktyMkNzWkt2ZVE?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T19:37:17Z",
+      "likes": 13
+    },
     {
       "id": "p_finance_news_1016899329",
       "title": "Кинолекторий «Письмо деду морозу. Финансовая грамотность на большом экране» в Москве - Мои Финансы",
@@ -47,17 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-13T11:15:00Z",
       "likes": 33
-    },
-    {
-      "id": "p_finance_news_3151085122",
-      "title": "Володин дал россиянам практичный финансовый совет перед Новым годом - newizv.ru",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: newizv.ru.",
-      "emoji": "💰",
-      "sourceName": "newizv.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWFF2RmsyRUZaenpDV0FXdnhqbC14aWUwVzdOR25zay1oakNmNDZVNDF2WTN5VG9PRmJ5TmQ4TzREdFlFQWxBUEVLbzVsTjBRWmRfdE03MFZEV0I2LTR3Mm0xNnpuTjBHd0NBRFRRQWduQnVZQnYzYmNXVlZhemMtd2xaU0oyeGlGWTMzSXdkWWtmYlROMmNkekV2dldpNU53S2VNR19pazJLY2FrZmhB?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T07:52:43Z",
-      "likes": 56
     }
   ]
 }

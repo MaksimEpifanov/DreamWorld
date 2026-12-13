@@ -1,19 +1,30 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-13T19:08:21.450236Z",
+  "updatedAt": "2026-12-13T23:44:24.753396Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_psychology_news_3437070597",
+      "id": "p_psychology_news_1116632976",
+      "title": "Кто такой равный консультант и почему сегодня ему доверяют больше, чем психологу? - Психологическая…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Психологическая газета.",
+      "emoji": "🧠",
+      "sourceName": "Психологическая газета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9OMGNiQWI1MDdmTXl4Z2Z0X0ZTbXZFckhDTjhYMDBrQkVmMXgzdXdXUU1HaVgtM0xUZGhhVlNXWQ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-13T21:00:21Z",
+      "likes": 78
+    },
+    {
+      "id": "p_psychology_news_1906267560",
       "title": "Семь скрытых проблем людей с высоким эмоциональным интеллектом - Cursorinfo",
       "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Cursorinfo.",
       "emoji": "🧠",
       "sourceName": "Cursorinfo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY0NXaWczbkdEODFMdUlDdkU0N2pVYkp0RUxrMzhRTXB1Z3FLREtxNnVzQXYwYkFUemtocEhTRGlDZnpCdDEzeVhSR0tRcExnTk5qME9nRms5LTgwVDJLMTRHMm1pWlRyLWhTY0p4UjN6R09KMGZvX2ZqV21sVEEtWkN0aEdwU0ZzY2FfczlpdHVvckR2LXktczhMTG9KZ9IB8gJBVV95cUxPS0ZSWGowQnl1azhjd21EUjNpdHFvZVY2VGxXRmhiR0dlMW5FUDVqUXhzU3FmeWJDUkdNQTZWY19KRDZVWFBaOGNabnhRUFluNHYtRnN2ZC13bHMwX21YOVpudHU2SEExOXJhVUJLTmlZeDZCMWdzOXNsRTJBVjhMemxvdmRMdGVkdGxycmFtQzU0UHNIT1N6OTlqcVJNM0U3N0pzblM1dENWcXF5SmxBZW8wdHg3aEVrMWNkODF0VXZhanJ0YU1oNk9lWXdOWEoyQmczdVpvR3FQLWJUR0ROOGhUaU9uWUxNUzhGVGthdTY2NmpjSXRCVUs4WnFWUFNGbXJ3U1R1ekRCTXV1NXRLQ25LZ1lWVWVyYjVEOGd0ZHN6UFYtUEJJbmpmUVpISldqRl9KOG9jWGY3N3htU3Z5NERhS0kxaV9maUl5aGFsdURfZ2k1ZlFnWlJqQm9DTG8xX0RRWWZhVGx2Mk5QZFE2Y213?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY0NXaWczbkdEODFMdUlDdkU0N2pVYkp0RUxrMzhRTXB1Z3FLREtxNnVzQXYwYkFUemtocEhTRGlDZnpCdDEzeVhSR0tRcExnTk5qME9nRms5LTgwVDJLMTRHMm1pWlRyLWhTY0p4UjN6R09KMGZvX2ZqV21sVEEtWkN0aEdwU0ZzY2FfczlpdHVvckR2LXktczhMTG9KZ9IBowFBVV95cUxPekVxY0Z4UTdpMlFJeUhrSGxSQ3p1bmNBVU8ybjNrMjFpSXAxT3N3YU9ad2RyOFgtQ3FQSkhUSHJXUGFpdmtCQVU1YlNXbWtxVEpVYnlfaGd4VGVDbDJTam1HU3oyLXVzMU9UaFVmTDdGSmYwdEdhSUhuRWUxdlR1Q1hpajFHejlpMHYxaTVaZWI4MWtITTJaNFlKaC1WZ0dNRVdz?oc=5",
       "tag": "Книги",
       "publishedAt": "2026-12-13T16:02:53Z",
-      "likes": 14
+      "likes": 92
     },
     {
       "id": "p_psychology_news_3166191686",
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-13T00:33:13Z",
       "likes": 23
-    },
-    {
-      "id": "p_psychology_news_4224660748",
-      "title": "Абьюзера не исправить. Как закончить отношения? Советы психолога. - Телеканал «Дождь»",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Телеканал «Дождь».",
-      "emoji": "🧠",
-      "sourceName": "Телеканал «Дождь»",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaU12WDZURHVrQUQ0X005bi1EVnI0LVU5NWNkLTg3MDFqdXFHSnIxWjgxMnBTRGhKcHlQQVYxQkhoU01lUVNxLXE5eF96b1pUYXc1ME42Vk9JanZ0bEE0aVdpUnJuMGVUMVBVczFLNUJtN2hXQ3VtY3lUTEN1aUl6aDVLRkFOZ3NkX3R0aXFmQ0JKVzM1RExuQWNSN2p2Qm81M1VXd0IzOEQwNU55OG1yektXRjVURjBIcHNEddIBQ0FVX3lxTE1JZG4zdjFKRldHbkpBb1A3Wm1Odjkwd3lLWXExNDgzemRIZ2h3Q1RvZW1sdzA0NjFRcTBvVW52WDJlUFU?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-12T20:39:53Z",
-      "likes": 10
     }
   ]
 }

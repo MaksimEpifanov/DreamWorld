@@ -1,9 +1,20 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-13T19:08:21.450236Z",
+  "updatedAt": "2026-12-13T23:44:24.753396Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_1436886760",
+      "title": "Кот Мостик отправился на позиции крымских бойцов СВО встречать зиму - Южный федеральный",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Южный федеральный.",
+      "emoji": "🐾",
+      "sourceName": "Южный федеральный",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YQUYxbUNQamVaa0JyTUhnUjBWcEwxTFRHWVF6UlBXXzRBUlNsU0hFbmVRNXc2VERJaDJlOVNLZzRXOFFCLUtBWXh4X1EtVTFURUNuUFlHeG9NM0hX0gFiQVVfeXFMTnZHdXRhWkRDcjA1S0drWEhScHJlVHZDQzRBMUllNU5KQ18ta3BBdUxaVVQtMnNGZmcwU1gweDZUQXozdWZJdmUtZE92MTJ0Nk5kc25WZEhHMk9MZmR0by0zWEE?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-13T18:35:34Z",
+      "likes": 33
+    },
     {
       "id": "p_animals_news_3604038737",
       "title": "Спокойная жизнь для братьев наших меньших: история саратовского приюта «Верность» - novosti-saratov…",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-13T11:20:10Z",
       "likes": 70
-    },
-    {
-      "id": "p_animals_news_951831406",
-      "title": "У собак выявили пять типов личности - BB.LV",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: BB.LV.",
-      "emoji": "🐾",
-      "sourceName": "BB.LV",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOGVCd0tTcXA3bVhFdzc5aU9LV2o1YmR6QmhkMDFjdGk4M0xJVHhxa0lsNW93azVVbVRjZFZxc3VVeVg4R2xJald0MFNJUElLd0dYSjdybjhSdklvWWZEcHFMUXVra3N2cGFUZWxrT3A3ZVlaNldscnRxTmo0Z0dkUHVmQdIBiAFBVV95cUxNelIwcDFyS0d5ZUNLazU2S05qbmNaN3pwSHZpT0VmWjFDT0t1aUxJZV9QZmdtRmlxc3hRRmt5RXdMcklnYjJMV0JCNUNSMGk2UUhVbzNORWRrb3d5LW9RazBmM1BVazJRMVBISGVOanFtZ0tmeXdxZXp6c3UySE5UazAxZlZWV3lx?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-13T09:22:21Z",
-      "likes": 76
     }
   ]
 }

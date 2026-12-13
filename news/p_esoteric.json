@@ -1,6 +1,6 @@
 {
   "planetId": "p_esoteric",
-  "updatedAt": "2026-12-13T19:08:21.450236Z",
+  "updatedAt": "2026-12-13T23:44:24.753396Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -14,6 +14,17 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-13T16:00:00Z",
       "likes": 13
+    },
+    {
+      "id": "p_esoteric_news_921740787",
+      "title": "Гороскоп на 14 декабря 2026 г. Весам пора избавиться от сомнений, Стрельцам — не отвлекаться - Meta…",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Meta.ua.",
+      "emoji": "🔮",
+      "sourceName": "Meta.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdkZseEc2bUN0dEdfeWxOVzQ5NHBEYUpqSEVNc1d2Ul84TlNHLTZFazN6c0huWlM1Skk1LWZRX01IQWdvREhJMDQtU21jcm40ZFVMbzZRX0hRRk9MOGRMQW15Z25oTU9pSXkwRWEtRkVEemdvcVVTcnBGdUZxUEpacUtuQjJUekw2bTBFTXNqaHR4RVNSVkdDODR3dTFDRWxuVGJNa0hEMzI0azVXS1UxeWctbk5kYUVWZC1VdjdSZk4tTlJ3dFlWcG9xbw?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-13T15:30:00Z",
+      "likes": 92
     },
     {
       "id": "p_esoteric_news_799597116",
@@ -46,17 +57,6 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDh0WHVGSngwNDg4NHo3RkFFVEJOemgySkxfVG9yOTZjdEpuM0lPVXVGT0lza3poMzMxel9USW5pMjdZdUt3b2twT2JaWTliRjFIUmRxOHJuWEhLNzlUSzJuVGEySWRES2l1TXpRdmYyQ0RVdHBsdEFNSGVzbUdYWVJKbWtnZDZwalNPd2Z2a1U3Ukh4MUl5UDBNM2lUUnhuazBsQ0lXbWJZODNUSTNGSktOZ2kzQndoTnp2UVFacWxHLW5qVnd3?oc=5",
       "tag": "Искусство",
       "publishedAt": "2026-12-13T07:10:00Z",
-      "likes": 57
-    },
-    {
-      "id": "p_esoteric_news_3190764338",
-      "title": "Гороскоп Таро на завтра 14 декабря: Близнецам - яркая идея, Львам - волшебство - Главред",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Главред.",
-      "emoji": "🔮",
-      "sourceName": "Главред",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeTM3eTRpWHZQcktRUDZ3cG5GWGxxVU81S0RjYlVfRTlOaC1pbUQ2endvQ0R2WTIyN0Z5UUpWQkczSF9od0NkbDB5NUlEOVZNeGtLQmJkT2lIYlh6RXo1d2ZzQlJZU0VuWmlxaHdReDZDQXl2VHg1TTlpT2tHMkowaHJaeEpnTUtzdTRSLUt4dndGUmFmZ1VlYWt4VC1PRk5BZ3V5RHhjNUFHYzdxdU42ZXJfNk9vVnROYnA3b1RfX252Z9IBwgFBVV95cUxPeTM3eTRpWHZQcktRUDZ3cG5GWGxxVU81S0RjYlVfRTlOaC1pbUQ2endvQ0R2WTIyN0Z5UUpWQkczSF9od0NkbDB5NUlEOVZNeGtLQmJkT2lIYlh6RXo1d2ZzQlJZU0VuWmlxaHdReDZDQXl2VHg1TTlpT2tHMkowaHJaeEpnTUtzdTRSLUt4dndGUmFmZ1VlYWt4VC1PRk5BZ3V5RHhjNUFHYzdxdU42ZXJfNk9vVnROYnA3b1RfX252Zw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-13T06:53:00Z",
       "likes": 57
     }
   ]

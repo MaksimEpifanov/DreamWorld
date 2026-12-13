@@ -1,9 +1,31 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-13T19:08:21.450236Z",
+  "updatedAt": "2026-12-13T23:44:24.753396Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_art_news_468712345",
+      "title": "100 000 посетителей на выставке \"Академическая живопись. Искусство сцены\" - Мой Головинский",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Мой Головинский.",
+      "emoji": "🎨",
+      "sourceName": "Мой Головинский",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbThBbmFvYmZMMV9FYWdDX3F1ZHlRdGx0WHFXbHZSam51MG1qQkxka202UHIzMW00ZGc4NWF2X2t6bHlWejNHSXVfTEFuRkE5MVp3NTRxaVpacVg1WW5nQjd6LWZQdnR3RDNYODVNV1U3R2VYQnkySWlZTlpVQ2RmVmRlanY0eXp4d1Z0SERFN2t2MVNaNGthckk1d2thX2p1Q0R0WnR3?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-13T20:08:15Z",
+      "likes": 45
+    },
+    {
+      "id": "p_art_news_288695533",
+      "title": "В Одесском художественном музее открылась выставка, посвященная творчеству Василия Стуса - Наблюдат…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Наблюдатель.",
+      "emoji": "🎨",
+      "sourceName": "Наблюдатель",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNc0tVUnZhR0xkdFNJR3lBVWp1bnhNbmxZdHNFV19XWFRDT2ZaSlNYSERabzlBM1U1Rlp0c2VabUhrYzlGVkxvSkIzWlRMNHVaZ1piM0Q1UGpOcE9uU2ozLTlfNUlqVVlUZG9zNkhCaTVoSEp1b3prVXZETkxRN1BGV0ZDNHdlSUp1LXNLQkZXb3dwNHZRYkR3TmNOX1B1Z3p6OWU3a0dvXzRSZzMxaFc5VVpRZnNBclVHRTU3SDBJZlJCOXpBMjZDREdxUHoyaXVyT1VsQUR0cmlpdzQzMHVpYkdac2tlUkp0YUVwX25pcG9raGx4TXk4NUhYNzV2c0tSQjhVWVpGV3BlUndRVTIyUWZzUnVrMHpsZXFRNXNLNkxPRF9NeXBEdlZXY0h0aEo3V0R0OFhwaVR0dmlJY0MxSmZUdzRJVDFyMmNpT0ZB?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-13T19:00:08Z",
+      "likes": 83
+    },
     {
       "id": "p_art_news_2448473159",
       "title": "Игорь Новиков. Человек будущего или художник своего времени? - РЕВИЗОР.РУ",
@@ -16,15 +38,15 @@
       "likes": 65
     },
     {
-      "id": "p_art_news_3931330286",
-      "title": "При проектировании школы искусств в Куркине применили технологии информационного моделирования - pr…",
+      "id": "p_art_news_4232795849",
+      "title": "Чему учат экологические программы московских музеев - prospect.com.ru",
       "summary": "Краски, свет, вдохновение и новые работы. Источник: prospect.com.ru.",
       "emoji": "🎨",
       "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOLTVPWFZDZ24zMEFseC1wVjJXajVKekZ6MzhpVkFhSE5CdnB6bmtHWFloU3NkMXQwTjNSU1lrcm8yaTlEVjVVNzV1dlM2UHFXQTluUGMwMUxCcWRFRWViR0llOTVGSkIzaE41eTU2eW13M3N1UldPVlppLXpfNVdieWFWc0ZDcDBZbThZWTBEQWVqRnpQcUlXUEVSeGVhcEd1V0xka1d5eVI3eF9OZ3AwaHdrZV9XR180ejNqbjNhZzVPcHQwaUVqODRKQjdOTS1KUlI2b1ZB?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdEc3R2g5YXJoYVotZEVSTEtySzhackZfQ3NpZWY0d21CWXp2cWI5RHdaZHdYeWdCZ2JhLWNlaVFuYXl4ZFFGTng5OWtUQl9iTlMyeWVjZ3pfS21vY3N5QXlJcU1Qa3pNQlM3azFIOU9sMEZDdml2SG5VQXA2VHRFYWhIakFFb2hlQkZQd3ZfYnFrWlNTRUNKa0pJMEQ?oc=5",
       "tag": "Искусство",
       "publishedAt": "2026-12-13T17:20:37Z",
-      "likes": 45
+      "likes": 25
     },
     {
       "id": "p_art_news_4122058400",
@@ -34,30 +56,8 @@
       "sourceName": "ART Узел",
       "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYVVvd2JFZkRDRV9wSzJneFg2U1MyVzd3akFEQ0V2cHFkaUtoSUNrU0phMnZHQ0IwWjJQS0poU0FyR1Q5dFA2blVFXzJTVXp0d3JEMy1nYU1zY1pGOVhJdUNZcm1Qb0l3WmpaTXhyUHlqdV9WZXlQVUpETW9ZMTIyTlc2MkxHd3JKU2ZiaF9QaUsyUG8zZFZZaUFxZV9UTGpaaURCSHlKS3czNjMzajI3bnVIMElHSFU4Q3ptUg?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-13T16:31:41Z",
+      "publishedAt": "2026-12-13T16:31:25Z",
       "likes": 46
-    },
-    {
-      "id": "p_art_news_1051001180",
-      "title": "В Санкт-Петербурге открылась выставка «Христианская традиция. Наши дни» - Официальный портал Москов…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Официальный портал Московской Патриархии.",
-      "emoji": "🎨",
-      "sourceName": "Официальный портал Московской Патриархии",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wUjF1cVdXR2dlTExjdVFPbmk4UTJZSnBxaWxHOHZEcE1WNEQzTUhkOFBHODNxUndIS2g3d1JyMFl2c2xTSkJPamFPcGdjUQ?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-13T15:12:54Z",
-      "likes": 20
-    },
-    {
-      "id": "p_art_news_2561870440",
-      "title": "Шевченко вернулся в Вильнюс спустя почти 200 лет: в Литве открылась выставка его оригинальных работ…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Rubryka.",
-      "emoji": "🎨",
-      "sourceName": "Rubryka",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tT0xYYV82Wi1aZS00ZkZKV2JIbVFZWEdfNUVsTl80SUxpZ1l5U2lNS0dxaFNHUmpaZGl2dGRTQXByalM5ZkkyN2lDQWx3cXVON0tLRHlfOURQeV9MSXVSZlB3UkR4VmFSS1E3TTdnOTJxal9UV1pfODBGMA?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-13T15:05:12Z",
-      "likes": 7
     }
   ]
 }

@@ -1,19 +1,19 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-13T19:08:21.450236Z",
+  "updatedAt": "2026-12-13T23:44:24.753396Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_travel_news_1190704207",
-      "title": "Казань вошла в число популярных направлений для новогодних путешествий - KazanFirst",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: KazanFirst.",
+      "id": "p_travel_news_1618612249",
+      "title": "Дайвинг и религиозный туризм: Саудовская Аравия расширяет туристические возможности - Mail.KZ",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Mail.KZ.",
       "emoji": "✈️",
-      "sourceName": "KazanFirst",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYnVfZEpwcEhwZW9RVmZubmtVMks3OUs2YmlFRjFTMW5SMU9ySk1nNEVwRjVJUm9qRUxUWFJuNWZnZXBHc1RZNldfLVZnRENRUXJqZk5NMU9nZjl5R2VtdGMyY2VhTEdDNzFnYW04ZzJuTmVtUUNHUHNidHFlajVOVjJwSmtCajlQY2xRQWNBYmZxTWM1M1dxcVE1dl9SMlVqbkhF0gGrAUFVX3lxTE4yUGF0TUlFUm9PNkVaaUpfck5yaGJ0UmFxa0JrWF9IMVp3M0RpOVkzLUFxMk9nc3E1Vk9hLVRDNGdWWVJ6MDlfWGhTWDFfZmRKWXRrZHJJWEdXRGRYNEhpTjE4U2lVLURwRzhYX1BpWnJVRmNpelNnUkNMREh6MkxMSVNYWF9NM1daanBvdGdhYjhaNGY4VHpuWG9PTG1XWmRxRVVLdnR3b1pZWQ?oc=5",
+      "sourceName": "Mail.KZ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdnoxemdFemVadi1YMU5uSF9VOTAxSmQwTkpBSGtLUlZ6ZWtTWTNCbktIV3JITF83cWtRVWhBSUF2VGo4TzVLdU5USzNEbEtYcnB0dkVNWUg4ZW9UM1FIbHRIMXoxT21RQ2t3QW1JZDIzeks1N1JIY1M3SDdtbEM2eXQ2bEZIV21oRjVFdlNIRjRIUzBGblM5REQxSnNBU3BUUzdBMzctcl96VGtsRkJtdmJ3b0ZCc3NkNGd3bw?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-13T17:26:15Z",
-      "likes": 21
+      "publishedAt": "2026-12-13T19:50:00Z",
+      "likes": 80
     },
     {
       "id": "p_travel_news_1316329355",
@@ -27,6 +27,28 @@
       "likes": 77
     },
     {
+      "id": "p_travel_news_3744710268",
+      "title": "В Му Канг Чай инвестируют 18 миллиардов донгов в строительство дороги, соединяющей город с туристич…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
+      "emoji": "✈️",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRWVmN3o5N0dZUk1iS2JLakVtSHhXb29XQkh0c18tb1ZUYV83MktkWlZmYzRoak1pd29xT1BpQU13Qy1GdWZGUjNyU0FtQ29LUFpsLW9zbENqY2NvWmU0Y09XY0J3MXpuVVpjb21MbG5SNUJLWk9URmlaRldfcWgzdS1xTm81TlVF?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-13T15:16:37Z",
+      "likes": 32
+    },
+    {
+      "id": "p_travel_news_459194777",
+      "title": "Волгоградцам назвали популярные направления для новогоднего отдыха - МТВ.онлайн",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: МТВ.онлайн.",
+      "emoji": "✈️",
+      "sourceName": "МТВ.онлайн",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQXF4R3hxRkoyemZqNGp3aVpOUmhJZUpqdVdQU2N1bk52dGRPcG9lcEpFeWxhQ0FXTGJFYjdBeFQ5bjJRSHIweW9YalhkYjRWRjlUTTNVX2VEMnRKaTFnTkpYcW1QcmsycEhmSnlhR3hHRWZJekV5dzNCVVpsbHpqWU5pX1dIalNDQ2ctODdqNDhvZ0w1VTlKVC1pZk1zM3daQUxnN0FUZEpmS0VuQ0g5aXNaaHdlRWRDM0RxUC12eTlQZnJPWDllQ1U4ZW9Td0xB?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-13T14:01:26Z",
+      "likes": 26
+    },
+    {
       "id": "p_travel_news_2239308852",
       "title": "Заблудиться можно за 10 минут: зачем туристам в Заполярье регистрировать маршрут - Вечерний Мурманск",
       "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Вечерний Мурманск.",
@@ -36,28 +58,6 @@
       "tag": "Путешествия",
       "publishedAt": "2026-12-13T13:40:00Z",
       "likes": 7
-    },
-    {
-      "id": "p_travel_news_522342990",
-      "title": "Россиянам рассказали, как выбрать в стране город для поездки на новогодние каникулы - RTVI",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: RTVI.",
-      "emoji": "✈️",
-      "sourceName": "RTVI",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObGEzbE9TMU9kNFhuQTZkcUVqcUFud3cyR1E0WWwzSzdrbkpFYnNSVENaRVR0OGI4SW1qRDgtVlY0clVMTDRySkVTM1hrdkJlbG1uYXNobkdPMUp4NE5SRzhRX25YVzZwTkJDMy1KWUpaUl9yVG5iREY0TkVQeFgtVVd1TmVJdVlvNXBMSE11UVBtTUdNRjBoOXAyVHNUR2hzY2VyYnZvTkN3UFlIX3dz?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-13T13:24:46Z",
-      "likes": 24
-    },
-    {
-      "id": "p_travel_news_3459770621",
-      "title": "Куда смещается туристический спрос в конце 2026 года: Азия усиливает позиции, а вторые города расту…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: prospect.com.ru.",
-      "emoji": "✈️",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdF9fX25HSEJpdG1IWWpESklSOFludzhuREhZbVR0MUh6NV9zWXEyeG81M1pNbzdHRDdiVEZhYUpwZXFsNk1oMkFVaDNYVm9TaWh1czc4TEdwRkJwUV9taDV3Sk1LeUhmYUZmQnFJeWpCZ0lNM1FPSjA4MV9kbDhCSnBZRHE3eEkzLU5DbzRpVDlZd29Ea3I3MFpWekQ3aU1aR2hzZzF6ZVFjZlZxN1lpNkJZVkJ5Q2FHUFZRb0lqUElfQkdCLXFBczBJMEM2cUtwOVVTWklwUXpMZw?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-13T12:40:33Z",
-      "likes": 35
     }
   ]
 }

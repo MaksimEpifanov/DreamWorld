@@ -1,9 +1,42 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-13T19:08:21.450236Z",
+  "updatedAt": "2026-12-13T23:44:24.753396Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_reading_news_2634059749",
+      "title": "Продюсер Рудченко: выпуск книги вряд ли вернет Долиной расположение аудитории - Дзен",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Дзен.",
+      "emoji": "📖",
+      "sourceName": "Дзен",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAtMFZfRGYySXpYQk9OMVBQbTBNSnJWZlJZcVpWc2M1aEhzOWZiQWM2ekR3cEJpRS1kTFZJa1BMbWF2cGQtbmNzRUhR?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-13T20:00:31Z",
+      "likes": 32
+    },
+    {
+      "id": "p_reading_news_3359550403",
+      "title": "В Запорожье состоялась презентация пяти новых книг местных авторов, изданных за счет города, — ФОТО…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Перший Запорізький.",
+      "emoji": "📖",
+      "sourceName": "Перший Запорізький",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNC1xVGZmYjQzbnhBejRaZXRrRTJnZlo0aTN1V19keEs3cGw5WUMtdkd4THNrT2xLZ1k4RWh5cmlaNE42VnZ4d05XMV9jSk55OXhpUE5JLXV5Q29wd29kZm4yeU1DMXhGbmxLYmJhaTRjajlhVndTWThCZFA5ekJWWVdzbk1vY1pSaWV1WHJ5aV85cWlUcGNLNkVwNUlWcl92QjV4VjdfU1hybkFxNVYwakxLeExNYzBacEHSAb8BQVVfeXFMTWZLZ3h6NFJFMzBmMThONTdQN3BPRXkyd3JUQzJCemhGRkt6SGRfeFozMGNKM2x6ZUNGRWhnYUQ3TXhRaXdFMHc2ZGYtcTJrYlBPdUJxODV0aDBIYkhmV05UWXBFQVZ6QTlIQkpvSTk5VE9IOG5FdmlwaFl5X1ViOUpZaXp4b0xlT3dnRlFlUkp0Q1RqWEpqRWp1TlplelRoLTZXeWNqQVFfM1VFcndZTEVKamxOYVdHZk5qSjByZlk?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-13T15:15:10Z",
+      "likes": 67
+    },
+    {
+      "id": "p_reading_news_113458630",
+      "title": "Библиотека Лао Кай ускоряет цифровую трансформацию. - Vietnam.vn",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
+      "emoji": "📖",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XUHpBcXIzZFFVWjA3RlBGTmN2Y3l4LUdFR2wwXzYxU3V2NTJIb3ZrcnZpRG9Zc3BmaGp0cHNCdW5fanVObWZDV0hOamFVUDVRcHZQNWJEajIxR0o0NEVEWlo5cUtkMHQ1b2xZZGhYQ2VRUFE?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-13T15:00:04Z",
+      "likes": 83
+    },
     {
       "id": "p_reading_news_1296790157",
       "title": "ТОП-15 Telegram-каналы о книгах, литературе, бизнесе и саморазвитии - Inventure.com.ua.",
@@ -25,39 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-13T11:52:00Z",
       "likes": 76
-    },
-    {
-      "id": "p_reading_news_1185079069",
-      "title": "«Запоздавшее решение»: продюсер о планах Долиной выпустить книгу - NEWS.ru",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: NEWS.ru.",
-      "emoji": "📖",
-      "sourceName": "NEWS.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdnFyUE5NNHlNWnBYc1NNb1c3M1dlcV84WFpLSG9yTE5jTTZZYkxueUlIeW5DVVFFaWRhNzlRcjBLWDNqQkZNTTVraENpT2FrME9yMXBjZzRkVnZqWjBFTTg1c0JraXFnWi1oTXZzY0gwYTZtLWIyNG8telBqcTJDcG0wVF8yRWhSQUpiSmVnMnl2R05QV3pCcdIBngFBVV95cUxOYmdnZ3dPdWxjSXhsWjFDUVdXU2hzVG1Ea1lPd0JROXdFNnN2Vm5MUTNPNTZhMXRJNDZCakFtcW9xbTJjaXlBOElYMS03a1NYaVpiNXJPcmJEbUVVT2VkRDVIYUVsTVlyZTZzSzdHLUFjT2tOVkJpT3BoN1hQaFVUdGhPbUlrbThpVlZrRUJNb3NDd245OThPZ2hLbUo5QQ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-13T10:31:00Z",
-      "likes": 14
-    },
-    {
-      "id": "p_reading_news_3981094258",
-      "title": "Свет и собрание любителей книг - Vietnam.vn",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
-      "emoji": "📖",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1aZlFLb3pYNGNyekg3Z2pJbWtnd016NFJCdTdYaWNubVlrR0RXVFQwdTBueGFrWG5CYmpWNUF0SDBRY2R3WXNjWUxpa0JnVlBDX3JrcVBFODU2SjVCd1ItWHdlMUMwWGtvYTRHTFNRaG5KWVo0OXZXWEY3VFBtZw?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-13T08:04:03Z",
-      "likes": 18
-    },
-    {
-      "id": "p_reading_news_1643666508",
-      "title": "Забытая классика: 9 сильных книг, о которых знают немногие - Лайфхакер",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Лайфхакер.",
-      "emoji": "📖",
-      "sourceName": "Лайфхакер",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15RVVUeldZSy1QWkk2MHE4dUQ0TTFYa21jVEhDTC10YjcwbGdseUpYVUFIOWNZa1pFRzhZT3FxM0tOTDEzanlKcS1CbUExM1dCN1ZYYWNud9IBV0FVX3lxTE15RVVUeldZSy1QWkk2MHE4dUQ0TTFYa21jVEhDTC10YjcwbGdseUpYVUFIOWNZa1pFRzhZT3FxM0tOTDEzanlKcS1CbUExM1dCN1ZYYWNudw?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-13T07:00:00Z",
-      "likes": 29
     }
   ]
 }

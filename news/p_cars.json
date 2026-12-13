@@ -1,9 +1,53 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-13T19:08:21.450236Z",
+  "updatedAt": "2026-12-13T23:44:24.753396Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cars_news_1038131845",
+      "title": "Смотрите, какая машина: Honda Freed II Freed+ 2018 года за 1 880 000 рублей на Авто.ру! - Авто.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "emoji": "🚗",
+      "sourceName": "Авто.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iLXVJVF80czZxeDVBMnhPeHV2UEFvTmd6bEhRWUVWMlRiTG5mdy1uSGFmUDZ3RENSdjV5ZVhxVHhadVBCLXlnZl96UkZ2V2lNQm05RTNHVVJJcUI5M19QOWRQbm5Vd2FENjg1NXUyVmM?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T19:31:57Z",
+      "likes": 55
+    },
+    {
+      "id": "p_cars_news_1163942418",
+      "title": "Hyundai Getz I Рестайлинг, 2006 - Авто.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "emoji": "🚗",
+      "sourceName": "Авто.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1UzU0enhSdEtzU1ZINHViS0RaOTA3bTNVdHpEOUJsVFVFRXBGelNRd0VGaURPMnBqcTVTOGMwTml0V2RvVVVNdUQtRmhwdXMwOU5ZVXdwcFROdE0wSlRxdHNQS1d2Tnp1UVlCUmFVMHRKdw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T18:37:47Z",
+      "likes": 58
+    },
+    {
+      "id": "p_cars_news_3615528241",
+      "title": "Ford готовит три новых модели на 2027 год - Твоя МАШИНА",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Твоя МАШИНА.",
+      "emoji": "🚗",
+      "sourceName": "Твоя МАШИНА",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yVGZrWDNjU0puRmx6aHBMaWJoSVpDdnh4YWF2LU92NDNMcU44OXdsVTlBVFNDTG1FaWRoamJxeWhGX2lPa2FCM1ZRMV9CanR3Mlpsa0dzVGQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T18:09:37Z",
+      "likes": 47
+    },
+    {
+      "id": "p_cars_news_776594372",
+      "title": "Kia Rio II Рестайлинг, 2010 - Авто.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "emoji": "🚗",
+      "sourceName": "Авто.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41MGFVSC1TOTJQM1JCNHhaN3puVmd1UXRrYmhnNlVPeExnQ3d2QkdNUGtXZTBOZmR1RENjSll1aUNYeUlWRE84dlo4eTFtdDdsN0taaUl0OURtVmFCRWkzRjBYNGJucDFrSjZJ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T18:02:26Z",
+      "likes": 57
+    },
     {
       "id": "p_cars_news_3374038946",
       "title": "Более 1000 км на одном заряде: какие электромобили имеют самый большой запас хода в мире - 24 Канал",
@@ -14,50 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-13T16:11:00Z",
       "likes": 21
-    },
-    {
-      "id": "p_cars_news_4267462736",
-      "title": "Esteo MX петербургской сборки стал доступнее для россиян: какой цвет кузова позволит сэкономить - Автоновости дня",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
-      "emoji": "🚗",
-      "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5ZnNzSUdYOUNKTHZVUmk4X01Kc3BfYUV6ZDcwR2FCZXNNYzlxWVNHOURnN3gxR1ppdUkzcTdjZ0w2UXh2bFFJb1FlNFhDS0Q3bFhPbTk1TDI1YThCbE1NTdIBYEFVX3lxTFB5ZnNzSUdYOUNKTHZVUmk4X01Kc3BfYUV6ZDcwR2FCZXNNYzlxWVNHOURnN3gxR1ppdUkzcTdjZ0w2UXh2bFFJb1FlNFhDS0Q3bFhPbTk1TDI1YThCbE1NTQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T15:34:13Z",
-      "likes": 6
-    },
-    {
-      "id": "p_cars_news_4138436258",
-      "title": "Флагманский внедорожник Tank 700 стал доступнее в России: сколько стоит «рамник» с V6 теперь - Авто…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
-      "emoji": "🚗",
-      "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Pa2Y5dGQyMVI4T0EwNFl0RnNfMlB6M21EVzM4bEJ6SEx5NUl4YUpyTW9OdHp6YVp5TkhmNnRHdDlLNVFTTUg2QUtRRkRrRHo3Uk9RN0JB0gFbQVVfeXFMTWtyZnFEZTM5MXF4UkJXeTJHV19kWUk4bTFzeXVrV0I2dkNkSVlwQVR3bEtJaEktUE1YRTQ3WDVMNkhqdWhzUURPdHZJdnF2dlNjTWR4eDl0NmxTOA?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T15:13:21Z",
-      "likes": 13
-    },
-    {
-      "id": "p_cars_news_897074451",
-      "title": "Проехал почти 232 км и сохранил 38% заряда. Тест-драйв электро... - Китайские автомобили",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Китайские автомобили.",
-      "emoji": "🚗",
-      "sourceName": "Китайские автомобили",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1rLTZKWHV5eWw3Z2xMQUc2ZFRyWm5zZmJBX05rZDdZWHF6bWJFWkgwUmNQaFdMdk5vT01qYlBGS0NyYmpkeHc5WWhna2hVSkNEUG4zUGphSGpiVEtlejh2TUh6WUw4RXl1cHdZajFmTmlzdnBGNFN3TW1VNGLSAXxBVV95cUxNay02Slh1eXlsN2dsTEFHNmRUclpuc2ZiQV9Oa2Q3WVhxem1iRVpIMFJjUGhXTHZOb09NamJQRktDcmJqZHh3OVloZ2toVUpDRFBuM1BqYUhqYlRLZXo4dk1IellMOEV5dXB3WWoxZk5pc3ZwRjRTd01tVTRi?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T14:49:24Z",
-      "likes": 77
-    },
-    {
-      "id": "p_cars_news_403076004",
-      "title": "Li Auto L8 Livis растрогал немецкого автообозревателя до слёз - Pasquale Pillitteri",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Pasquale Pillitteri.",
-      "emoji": "🚗",
-      "sourceName": "Pasquale Pillitteri",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT0ViS3k1MWRybjlqcWQ2ZkhVSG1FVG9oOHEzZjRVTkdvLVlaT094aC1kanQ2ZGYxeTJsNjRKM3dJOVVsTGM1WGtadk9FLVpoYlRqcVBlbk9US25qRTZCTTM3cDZRYmNSTmpEQUlmOTRySnlKVTA4V3dGY1lJMC01R0JHaFhvd2JlLXZVcldCSTFWemNqcTdMOERR?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T14:21:45Z",
-      "likes": 34
     }
   ]
 }

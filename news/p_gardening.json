@@ -1,9 +1,42 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-13T19:08:21.450236Z",
+  "updatedAt": "2026-12-13T23:44:24.753396Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_4255607350",
+      "title": "После провального лета перехожу на эти сорта томатов: созревают за 100 дней и не боятся прохлады -…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: PG21.RU.",
+      "emoji": "🌱",
+      "sourceName": "PG21.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBFaXE4dmt4SE9BWVlRS25MSHJrbWE0NEllRE1pc3BBM09TZE5VWWJCSnpCM3V6M2tGNWcwOEI0bw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-13T22:45:31Z",
+      "likes": 8
+    },
+    {
+      "id": "p_gardening_news_1608457525",
+      "title": "Какой озимый чеснок посадить, чтобы собрать крупный урожай и сохранить его до следующего сезона - s…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: socportal.info.",
+      "emoji": "🌱",
+      "sourceName": "socportal.info",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa2dSQ2M2b2tHX3NaODJzaVJ3bmVZUzliMzBUTjZ2RWd0SWt6REJjcUN3LVVOX0d3M2syWnVPcm5QcEZZaFg4YU16LTVCR19VNmZIUXVqWVZybXFiNmN0YmRfcHJjMjJreUVzSXFCOVlSMHRTSGgyTnBHN1pCcGdXcWdJd3ZSeE1RYVkwRDZfcXBhNkxuTXdTMm9QU2VVUDZZZXNTZ29uZG1uRUFseE1BNmE5VXdhZ9IBtgFBVV95cUxPa2dSQ2M2b2tHX3NaODJzaVJ3bmVZUzliMzBUTjZ2RWd0SWt6REJjcUN3LVVOX0d3M2syWnVPcm5QcEZZaFg4YU16LTVCR19VNmZIUXVqWVZybXFiNmN0YmRfcHJjMjJreUVzSXFCOVlSMHRTSGgyTnBHN1pCcGdXcWdJd3ZSeE1RYVkwRDZfcXBhNkxuTXdTMm9QU2VVUDZZZXNTZ29uZG1uRUFseE1BNmE5VXdhZw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-13T17:30:00Z",
+      "likes": 91
+    },
+    {
+      "id": "p_gardening_news_1753248383",
+      "title": "Кумкваты, оливковые деревья и гигантские фикусы: какие комнатные растения будут в моде в 2027 году…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: socportal.info.",
+      "emoji": "🌱",
+      "sourceName": "socportal.info",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU0FGUlZ3UVVCaTJ0YzRzYnVaWUhOZ1R2eTJ5WW93R3NRRXExMkwzNDZVcWI2cGFBazhPaGZoWjRrUGV1dWQxRHF3cXh0LXdMWDhYcUhXbmpPU2h6dHUwaHgzeWV6anFKdzdmWUJYc0IxWmJPbC1KNllNcFhiQTJkdG94cEU3RHNjaGpETlE1SVljXzloV0HSAZsBQVVfeXFMT1ZCRXE2cUNBVU16NmRfNGRsRlJ0SmhKM1ZHdXZKUWpXa0hrNlZHZ0JNT01rU2hjWmNidDd2bW9SXzdHY3F2WkJodzBjcE4wbV9INVVQM25oQVZWSHM0ZjF2MWFCQ2tjVG15TzVfQ1NLcmxPS3poSXVmcVhqSDEyYXpvdm5hZjZEX2NNLW9tUzF3eUFQZXhjdmVzQ2c?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-13T11:00:00Z",
+      "likes": 19
+    },
     {
       "id": "p_gardening_news_2461518229",
       "title": "Забота об урожае начинается зимой: садовник Кастрицкий назвал три продукта с кухни, которые спасут…",
@@ -25,39 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-13T03:13:42Z",
       "likes": 44
-    },
-    {
-      "id": "p_gardening_news_3450442310",
-      "title": "Капризный водохлеб: как спасти урожай капусты от дальневосточных суховеев и тайфунов - Новости Хаба…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Новости Хабаровска.",
-      "emoji": "🌱",
-      "sourceName": "Новости Хабаровска",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tMmVtRGRCNWZTUHZDdU1fUDVrbVFuWHZBbFRnVWNPY29KaEtpUkMyVzNqMUo4cmw5Wkk2Njl2SVc3dUdWeVoyLVkyOXRaR3B4Z1UtMDMyWHVoc01i?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-13T00:00:00Z",
-      "likes": 42
-    },
-    {
-      "id": "p_gardening_news_260107081",
-      "title": "Декабрь на даче не пауза, а перезагрузка: как превратить подоконник в мини‑огород - Правда.Ру",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Правда.Ру.",
-      "emoji": "🌱",
-      "sourceName": "Правда.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UY2pyLVJ5cEU2aVlnU21aY2prR3BFQVJPeXFpWC0wNTlvWXl6VC1adGx3WWxIVmloRFBfbEdYekMwTWN3eTl3QWhJUzA5WUdINnJzQkIyXzc5d1RHSkxyTkJVU25iZF84dF8zY1ZoM1NEYzVpanc?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-12T21:22:50Z",
-      "likes": 92
-    },
-    {
-      "id": "p_gardening_news_936854365",
-      "title": "Урожай ведрами — 6 лучших сортов перца для теплицы: толстые стенки, сахарный вкус - EAOMedia",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: EAOMedia.",
-      "emoji": "🌱",
-      "sourceName": "EAOMedia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE16OWhYLXBPWFA2a1p6bFluUEdSbFloYUZkcF9UWndfU3ViSEJCV3ZkbGQ1dlJLbkxja3NDcUR5dzBoWXlqd1lLRg?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-12T19:15:00Z",
-      "likes": 59
     }
   ]
 }

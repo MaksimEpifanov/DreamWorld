@@ -1,9 +1,31 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-13T19:08:21.450236Z",
+  "updatedAt": "2026-12-13T23:44:24.753396Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cinema_news_3785029380",
+      "title": "Лучшие фильмы и сериалы 2026 года. Выбор TIME, The New Yorker и Variety - Телеканал «Дождь»",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Телеканал «Дождь».",
+      "emoji": "🎬",
+      "sourceName": "Телеканал «Дождь»",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNXhTQ0VEdzlnQmxaaUN3Vm1pQjJkdDJBNHd0Rkd5NXJkXzJHcDRYczFCR1p0ZTJBM2MxWVA0ZHpJR0Utc1lFVXNuMU9PUlJDSmNQMlBtWUtjWTJ5Qk5kQmNvay11NHkwclNDNTNsXzRqMEQwQXFMMS1tWjk2cWZtM0V6bXhjd3VBbWtOWDdEaFpWZmFSRlZuR1h0eDY5eUQ4c3lB0gFDQVVfeXFMUFJlUktNLU9EbV81MkVWQWw4QlU5SWlST0JEU2dlbWNNM0VJWmFvaENIbnRQbm9TeWIxT0l1MW96em1Idw?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-13T19:27:55Z",
+      "likes": 4
+    },
+    {
+      "id": "p_cinema_news_3217428669",
+      "title": "Проклятие неваляшки: «Родная кровь» — (не)настоящий хоррор о (не)настоящей семье - Кино-Театр.Ру",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
+      "emoji": "🎬",
+      "sourceName": "Кино-Театр.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XMnl5dlFjaHJpdFBuNWZlcHlvODUwT2NEVi1WanllZWNqWkRGNl81QWZuUHJuMEZIRC0zdW9jODUyLWJMYnZaV19sNWlJT1lqR1psWjZB?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-13T19:09:39Z",
+      "likes": 71
+    },
     {
       "id": "p_cinema_news_1947020799",
       "title": "Как рязанские женщины мужей выручали: «Авдотья» — спектакль-бродилка в Боярских палатах - Кино-Теат…",
@@ -36,28 +58,6 @@
       "tag": "Кино",
       "publishedAt": "2026-12-13T15:53:43Z",
       "likes": 39
-    },
-    {
-      "id": "p_cinema_news_159767229",
-      "title": "Variety назвал фильмы, разочаровавшие критиков в 2026 году - Парламент.UA",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Парламент.UA.",
-      "emoji": "🎬",
-      "sourceName": "Парламент.UA",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeF9FMnNsWnJ5Ui1iTlV1ZUlFMkgxbVRDVnYtazJUZjZOc1Zpek5VdEQ3bm5GVjRJaDlpUzYyNHVSdzM1eE1CZG1vY3gwdEhyMnp1STJhNG81cGdiRjhfdFhsNWZZQ1JSODZBNjNHcjBRYWFUdVZMWGloYkluR1lXLXJndzhhaFdZN2JZckJLZ1o5d9IBmgFBVV95cUxOWFRBVkRiaGp1dW5VM2p6aEpMS2ZxZWVTTTRLVlJqVFhlNUtZdXoxcXY1dEhzSzM4ZlRpb2xLQUtmZmVBbzRFVjkxeldabUthT29TdDMyT25yaTg3YUxlZjU5RVRzRFRfajZ1OUNhMG9GaGljZmtNZjFOX1lFY0xvcFpQTU40Y19jRmFJQjVqUVV4RTU4R1VpeUd3?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-13T15:04:00Z",
-      "likes": 57
-    },
-    {
-      "id": "p_cinema_news_3242455106",
-      "title": "Фильмы «Мстители: Судный день» и «Дюна 3» вызвали настоящий ажиотаж на рынке билетов во вьетнамских…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Vietnam.vn.",
-      "emoji": "🎬",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQODNyQk9qLU45OXdMdEJXNlV0MS1tQ3NfZXRUMkpzLXRFbEI1dVhCbWdXRDVlOFBuY1l2ZXp0UVBNbkVGTU5XZnhHbVBkVl9HSnJya0NSVldZd0EzeE9IMnZNVDBfRGVnZjRjeHhlckxwZXZXM1pJV19wTzFOeUhiOEs3RldXUmZVRnpQd1Fhd2J2UExlR21ncG9VYw?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-13T14:47:56Z",
-      "likes": 79
     }
   ]
 }
