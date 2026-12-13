@@ -1,9 +1,31 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-13T00:00:42.488465Z",
+  "updatedAt": "2026-12-13T04:20:42.316830Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_art_news_3013651647",
+      "title": "Новости - Галерея MYTH назвала 14 участников первой триеннале «Мифологема» - РЕВИЗОР.РУ",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: РЕВИЗОР.РУ.",
+      "emoji": "🎨",
+      "sourceName": "РЕВИЗОР.РУ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOEtvMDlLVV9aTVh3dEtEMnZOamRtWlllWXRtbjVnNWIwUHRQa1BPNmdtNVFGMGNUX3ZyXzI1bnlfUktkdnFraW41Wk9aWVp3VVFmUm02ZW8wTXZOQ3BfOHE2R1d6Um9fbG9WYVlRWVBLZnkxTEExZ2tZWmtCNDg1bnpONndPRE1SemdqeVhGN0pEWUdoNlBvWDc3bmx5NmkxZmpJWVFwU1BxUkE?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-12T22:51:43Z",
+      "likes": 67
+    },
+    {
+      "id": "p_art_news_2157441636",
+      "title": "В Якутске откроют выставку скульптуры по законам музыки - The World Inform",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: The World Inform.",
+      "emoji": "🎨",
+      "sourceName": "The World Inform",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT0N5YnpoZ2hpLXY1cEt5LWg3dW5oWlIwN0RkZzc0OE9YMnFXRUtDNU93OEo3Z1Z0U0gwYVFhRkplMWFIa1BOUVE1ZUQ1ek9udVllTHFWdWlib2dlS3NOTnJiZ0NlT0s2SDNYXzJPWV9FdWlkTEJLd09LbG5yZ0xsdXBRTE5iMU9VRHc3RkZDeU1uT2FQY1hDWEtYOEo?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-12T21:43:27Z",
+      "likes": 38
+    },
     {
       "id": "p_art_news_1418339446",
       "title": "Вход через ювелирную лавку: как клиент ювелирного дома неожиданно попал на выставку - ART Узел",
@@ -36,28 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-12T17:01:42Z",
       "likes": 82
-    },
-    {
-      "id": "p_art_news_3413127814",
-      "title": "Вместе с Музеем Коваленко выбираем картины для арт-проекта «Галерея «Локо» - ПБК Локомотив-Кубань",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: ПБК Локомотив-Кубань.",
-      "emoji": "🎨",
-      "sourceName": "ПБК Локомотив-Кубань",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XQzRMaElUaWdETjNvYjZ0c1NhTXU2aU5Mb2NpVzgwd2xFM3NoNmNFeTRqSFRjRmY3S01jdWpSWnRUWThVejJZaVFiZw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-12T16:41:26Z",
-      "likes": 45
-    },
-    {
-      "id": "p_art_news_3337518269",
-      "title": "В Мстере Владимирской области открылась выставка «Русский импрессионизм» - Национальные проекты Рос…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Национальные проекты России.",
-      "emoji": "🎨",
-      "sourceName": "Национальные проекты России",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX0hMOFJpSW5RT0dDSl9GQjI4Mm1Wb0VaaENiWmZ1TTg1dFJ2NjBCY0dRMER1V0xxaWNJQzhNSVVtaHpDWDlnX0stdTl6Ti04ck9SdEo3MTNNZkExR0F3NGVIYVVJNGNBd2pDSXhWQ284a1dpdDhieTAyMnhQOGFmOWpLbXVteENPTEk4UzBwSWlEaU1icWdPOFdqemRiSmViRk13TWJvSXJxMVB6ZlpDMUR5WFV0QnFGX1FRcmJ3?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-12T16:30:00Z",
-      "likes": 86
     }
   ]
 }

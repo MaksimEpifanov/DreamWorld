@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-13T00:00:42.488465Z",
+  "updatedAt": "2026-12-13T04:20:42.316830Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_297285915",
-      "title": "Колорадо – Вашингтон: смотреть онлайн трансляцию матча НХЛ в прямом эфире 13 декабря 2026 - Metarat…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Metaratings.",
-      "emoji": "⚽",
-      "sourceName": "Metaratings",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN3NLTVBFcEhhZVdhbjFpaHZaX29FZG5BejJyNDJJWkdUeWM4cXF3ZDA4RTF0dk5qOFRjUjdncDZEcnBIdHp6emJSeHQ1U1EtbHdFYWpwWlFrbmw0cjhvRXFSaFU2dGlvVzQxaWJWUTNiMFE5WGRYLUIyQlktX1RDejJpTFYydXBHWGN3c0J3eUtVWGNjYnN0NzdrenFEN1VwaVI0QlZ5bXpOSFNrbVcwTDFlbEVTZTkyZzJUVjdR?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-13T00:00:00Z",
-      "likes": 46
-    },
-    {
-      "id": "p_sports_news_3233089798",
-      "title": "«Питтсбург» обыграл «Тампу» в матче НХЛ - Матч ТВ",
+      "id": "p_sports_news_70174769",
+      "title": "«Колорадо» провел церемонию чествования Овечкина по ходу матча с «Вашингтоном» - Матч ТВ",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
       "emoji": "⚽",
       "sourceName": "Матч ТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT000SThhaVpwMXJPMlRra05WMVJfaW42aWRuTmlhcmZETE56UjRraEliUjZNVzh4elB1SlAzUXFkWFpBRksyUV82elpzdWlrUV9VY0dYOWZjVXREMDVjRlVwMDVZUEJkX3dqbDJNWTJxb3dGRkx4UnRwa3ljZnVYLVhqRUVTR29CNjJWalNR?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWDNEZ01YVHdqWS11eENpbF9VQ3htekhTLXRhNi1uLWVDYTVlZ3h3el8zalU1dnplRDZNaWdGS3BBTGxLeDNjTG5HZ3djeUU4S1V2bUM2NHZjX21FLTU3NTZZV0xkWDR1WGNRak1JcmRoWGt3YWZjVjFxRnNiMEM4LTM0MVhGZEMwYkRJRFVyMlpoeWRDMUNteUZOcGlFRjkzYzlrTGtDdUpuRzQ0dTV5R1poajRmenJzektNakZNd1lWSDMwOER1Sg?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-12T23:57:42Z",
-      "likes": 14
+      "publishedAt": "2026-12-13T04:09:41Z",
+      "likes": 12
     },
     {
-      "id": "p_sports_news_3342730886",
-      "title": "Сидни Кросби обошёл Горди Хоу по числу шайб, открывших счёт в НХЛ - StavkiPrognozy.ru",
+      "id": "p_sports_news_3969427967",
+      "title": "«Торонто» обыграл «Вегас» в матче НХЛ, Марченко набрал два очка - Матч ТВ",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
+      "emoji": "⚽",
+      "sourceName": "Матч ТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWXBKVFlXalI1Nk12UmZ6SjJOdFhPR3I3aDRJUkFDT3RhaWsxVGhCdG5GY3N5YnhVeDdNTmZndUUxVFM2cW15VmxUYWFmLXhRblZfRHRRVUJNWXhUSFhlbmkzRzR0WDZobmJUM2dmcE0tU1ZTenZRSFA5MUszS2hSNVRZMHJVaERrbU1OaVo2Tk0zZnZ1MWE1dVRncURCSWF3X2JrdEw4NXhwdldvM2Nr?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-13T03:54:18Z",
+      "likes": 35
+    },
+    {
+      "id": "p_sports_news_142993885",
+      "title": "«Даллас» обыграл «Сент-Луис» со счётом 8:4 в матче регулярного чемпионата НХЛ - StavkiPrognozy.ru",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
       "emoji": "⚽",
       "sourceName": "StavkiPrognozy.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS0pOYXNabllyN2dIbUF5cHVaaVRIRFhYMnRpbkNoY2NEOGNtUTNRNVV0THFCZVJ2REhXaTd4azhSbm9kODdlNVA1NzduRGlsWXE1WGJNdlloX1YxZk9sRkJNalJETzdhMWlCNUNhRjhqb1R4MDlnanlIczZiTEFIWVMxYXV6RTR3YUVWdlY2blBGLVFJSjhNOTV6X2g2ek9xT0JfNkI4RWViVWo3a3BMa0pqMEh0dw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRkhaRU5Yak1LMC14ekRsOTVCZVhTb0gtaXJUbFBqNHo3VnVjSFJVS1VEX1NBbVhpT3cyM0ZJZHZURmF2R3k4X0FkcF94QTRCcTlrT2l4LU0td0ROLUI0RGhjWDV6bnpqUUVuMDQwMXdjeW5xTDhvS3hUV1RYeGZpWFB1N2k2REo2UVdVSWFad05xYmctblZaTUZpQ1BxdFpacE05VGNSQjBuUDVValN1THRtRW44QTY4b1M2REEzc0pmQQ?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-12T23:51:30Z",
-      "likes": 40
+      "publishedAt": "2026-12-13T03:49:02Z",
+      "likes": 52
     },
     {
-      "id": "p_sports_news_1615514852",
-      "title": "Гол Шабанова помог «Миннесоте» победить «Виннипег» в матче НХЛ - Матч ТВ",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
+      "id": "p_sports_news_246042180",
+      "title": "«Коламбус» — «Монреаль»: видеообзор матча - sport-express.net",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
       "emoji": "⚽",
-      "sourceName": "Матч ТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTN2eUVIUHJPb0tBWHRuQkNNYTdQRlc0NUJid0J4MlJJczJfbVBZOFA2NU00WjZoT0pBbkhhUXlRSkZCT3o4U2l2WTRpN1JJSkRDbU9taDk1WXE2eVhxbEtYRVNiUk1hODFnVVZWVW1yaDJQUmNlMTlMNEd0cDR2d0xWYUtlaDFqQk4wZnNpOTV1VU1TRmw5c2g2dGMzTm9YeE1oSjY4MXY5bzV3?oc=5",
+      "sourceName": "sport-express.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVWhaQUN5LVV5NHlsVFF3Si1HOTEtZks4cVFXbF8xS29jTVVfd2xiTk1ZLW5lU0hvQjBHQWd5MlQ2eF9mMDktUXQ1akN6WFZEZTAzcFk3SUtNNjBDTWZtNEFndE5tWU9tWndvOWFXRERaN191UlF6QzRrV1Yyajd2ZTdDamsyMTZta1pLYkhaUUF6bWpiSkhHb1ZDZVNWWjhnV3JpX1BuTTRtQnlwMjY0?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-12T23:28:08Z",
+      "publishedAt": "2026-12-13T03:30:00Z",
+      "likes": 80
+    },
+    {
+      "id": "p_sports_news_1333489464",
+      "title": "Кросби сравнялся с Овечкиным по сезонам с 10 и более голами в НХЛ - sport-express.net",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
+      "emoji": "⚽",
+      "sourceName": "sport-express.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZXU0VC1mQXhUME9KVVVOTEpqOEdKbzExX1h4UUxrYm5JN2J1S3VfakdyUmVFSGI3eDZlQ2xIS1IzaW9pNUJweWs3X0FYdGUtMEJORWNwMzQ2Vk1JMDdjbERiV3Q3UHF1QkQwUm1VVVBDMU1Rd0oxQmMyZTYtcTBUTkNkWENHMHR6UGx6VE1OZk8zV2V2c1FxWHhhb2pudHpkc3hqeVlYUzBPOFN6NF9xRmNJcVZyb0lDd1FteVVPQnM?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-13T03:23:00Z",
       "likes": 89
-    },
-    {
-      "id": "p_sports_news_2267053764",
-      "title": "«Питтсбург» обыграл «Тампу» по буллитам в матче НХЛ - StavkiPrognozy.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
-      "emoji": "⚽",
-      "sourceName": "StavkiPrognozy.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTkhNWXhOaklyR2FrSW82MmN2WmVKczNWdTRDOG5BSUJwNWl4SGJOMTViaUFBbFNKT1dWeUItSjRqWFpBSlVTS0Q4Y1hTalVUZkhNTnFFMFdwWXNvVmVsNS1qTm80WTIxM0xITkhjZEV4V1hCVzZGaEZhbGUyRzJDYVk2RzgwOU53SjRqbDk0MG15eGN0cHYzUGhSMA?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-12T23:24:50Z",
-      "likes": 9
     }
   ]
 }

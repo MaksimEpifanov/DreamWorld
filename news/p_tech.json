@@ -1,9 +1,42 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-13T00:00:42.488465Z",
+  "updatedAt": "2026-12-13T04:20:42.316830Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_tech_news_309252189",
+      "title": "Прогуляйтесь по пешеходной улице Хо Гуом и осмотрите 400 стендов с технологическими товарами. - Vie…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
+      "emoji": "💻",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd2EzX3pVQzBoMVExdmJCbWl3Q2xyQ1RtaDhKNnlGZF82bkJFVjVpRHRnc1hfZGN6VzE2eUpYOGlXUTZ6cTVDZ3VEd3IwdEY0OFAyN09pcnloZ3Z6YU8wWVI5ekRpQTAxUWdrX0d0elpfdlA3MHJPY292aWhLZlJHb1NpTTdNNWs?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T03:33:04Z",
+      "likes": 19
+    },
+    {
+      "id": "p_tech_news_1501469213",
+      "title": "Алмаз Шарман: как «живой интеллект» меняет жизнь казахстанцев - 365Info.kz",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: 365Info.kz.",
+      "emoji": "💻",
+      "sourceName": "365Info.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLRTVhdDNsQ2cwaXdlSWtrWFFZbHdINmdzQVRHRGg2RVo5N19YY0tLN2NkWTB3N2JzOWlXc0lpd1RONy1BcWRxRDNYc2ZNRmlJd3ByQngwMjVobTJ5Snpwdmh3SWFYWENy?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T03:24:53Z",
+      "likes": 39
+    },
+    {
+      "id": "p_tech_news_472751021",
+      "title": "ИИ и новые технологии в медицине — колонка Алмаза Шармана - tengrihealth.kz",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: tengrihealth.kz.",
+      "emoji": "💻",
+      "sourceName": "tengrihealth.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSTNUNUVQUUJFb2VVVkhwcHVwTHBoOHE5RVhyRG9kM2dJaWRLYWZzTmhXNW1DTnZ0VVFMcDJZcHlMU251eEZneXZpSHhCZGduMmk4bDBsN0JRaUQ0VE8ycHB6WUdDamgzR3ZnMXBEckUtcnlXZEw4YU90b3ZLQkZWaGMteVZyeTdNTk9HbUhkYlRZaUd1V1dmaA?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T03:15:00Z",
+      "likes": 79
+    },
     {
       "id": "p_tech_news_2882540638",
       "title": "Новая беспроводная зарядка Samsung сможет заряжать смартфон, умные часы и наушники одновременно, но…",
@@ -16,48 +49,15 @@
       "likes": 19
     },
     {
-      "id": "p_tech_news_118524313",
-      "title": "Поставки ИИ-ускорителей Huawei Ascend превысили 1 млн единиц - prospect.com.ru",
+      "id": "p_tech_news_4268576441",
+      "title": "В МФТИ создали искусственный нейрон с тремя способами передачи данных - prospect.com.ru",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
       "emoji": "💻",
       "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSDhNSTl1OXdFb09FdUNrVjIxems5RGVrZVl1c0x2TDA2cl9RMWlDWldVeTZEakN2ZE01c29MbC0xRFhhMlJ6VjJXS2xXcks0MmU4U0xpNGgwSEFrUHlGUnVQa3R6VDFmMGRYZnF3NUxMYTNpOXZKM2pIZDJ5R2RhTjFmejMwXzJsOHpObE9ma3dXWEZHbnpvLXJmVkg3SDhWb2thdQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc0Z2Mll6ZFBGYlJnbUNadXoza0RYczlaVVhoM3IxNmdLWmgwRWsxNUtBM1hITlcwMks0VmFQX1pJc2FwT0VlNHhhMDZmT3d0THF0alJQZ2Y5c3NCckhhR2VaX3U1VldQVjZKdEx3aGMteDYyLWpzZjNEN2pQd01RemNQSlhsdHN6eFA3c1RSN3FoRHNJMEptbmNuYVNxWjFzTVFEVWhrcWlrR18tSXN5em5sVQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-12T22:22:04Z",
-      "likes": 17
-    },
-    {
-      "id": "p_tech_news_2875045338",
-      "title": "Котилевец назвал доверие ключевым дефицитом в эпоху ИИ - Самара онлайн 24",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Самара онлайн 24.",
-      "emoji": "💻",
-      "sourceName": "Самара онлайн 24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVzBtWDVaS2FBbGNmSmwwbjl0enFHZDZjUkZKY2pkTDIxcF9kcnBlbDNidm9nM1dIZm10Um51YXBNNnlyQUlBWXV1Z3B5MS1faDk5c21sMnNONXZwNUNKbG05TzY0Z2ZpNElCOTh6NlJValQzRk9zeGpha0ROYkRMMjBpMVlGVzlrT0t3SUxPZHdSa1dGXzFrTTRDd1VZa0k?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T21:47:14Z",
-      "likes": 55
-    },
-    {
-      "id": "p_tech_news_2215820709",
-      "title": "Сравнение процессоров Snapdragon 8 Elite Gen 6 и Snapdragon 8 Elite Extreme Gen 6: охлаждение решае…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Mobile-review.com.",
-      "emoji": "💻",
-      "sourceName": "Mobile-review.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPekhiN2FqRWU5TmdCc3FRNGt0U0hucFQyeEZvSDlFUEtaSnZRVmpGZk1fZ2M1QkFBMTBXbmtVSXMzOFhsUmlNcktLSkZQTHg3VUN5YmFYUUJBVWMzZHc3OG1EUWN0WTNHbGdjUm9GX215TmxYVmtMWm9DbFBDNGMzMXFiYmV3czJzYkQ2QWliV1BsZFphYUZrRGNZbXM2Mlo5ZE1GNW1DY3VMZ3dUSmRpUEd3bVI0TmhKcmRkRm1Ka1E0TFRvbXE0N3oxWW5sZjl3NXJMV2RfZWY1Z2VKWUxBYQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T21:43:52Z",
-      "likes": 25
-    },
-    {
-      "id": "p_tech_news_3893411088",
-      "title": "Samsung разрабатывает моторизованный шарнир для автоматического открытия складных смартфонов - pros…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
-      "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTEFOeUROeEpXcU5aM25GVlVnQ0xmSy16T2FxanFKOWw4RE1vTEJPbWJoS0FTckVtQlRmamZxbXVtVDI1R0Vsa20xNTY3YzE1WmlsNW5pbTZ0eWMzWXZrWXQ4dV9CNnZfOVlnZWhza25GWVBRS2lzMElPc2dTNHpLWDVmMmF5N2JqRlgtbzJTNmRxZEdQS0NybU50bXdrS05rLUVKU3E1YlZuYWpiSFJPTlVIVC01VGJrY1gwYXZJNVZWYm1aenhQODdyZmJGaC1hWDJSaw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T20:32:03Z",
-      "likes": 5
+      "publishedAt": "2026-12-12T23:28:44Z",
+      "likes": 12
     }
   ]
 }

@@ -1,19 +1,19 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-13T00:00:42.488465Z",
+  "updatedAt": "2026-12-13T04:20:42.316830Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_nature_news_1333056020",
-      "title": "В «Брянском лесу» попросили не поздравлять обитателей с Днём прав животных - РИА «Стрела",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: РИА «Стрела.",
+      "id": "p_nature_news_1860978825",
+      "title": "В оренбургском заповеднике звери стали заметнее на снегу - Новости Оренбурга Orenday.ru",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Новости Оренбурга Orenday.ru.",
       "emoji": "🌲",
-      "sourceName": "РИА «Стрела",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1pSC1rLXlFdDZNMnZCWWxiR2s3bVd2UFk5a2hpTFF5WndkRjF3N1UzcmJrbmtVcVo2VVBQemdJYlpGXy1x?oc=5",
+      "sourceName": "Новости Оренбурга Orenday.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uSVdaaHF2NEplTnBLdXBjQlhoaURXTXMwLWpXY1Jfc3RhVEhSX0pWc2VzQWoxVFk0dzk3N1JJdDJkU3FpaEhFWDdXeHE?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-12T18:45:34Z",
-      "likes": 19
+      "publishedAt": "2026-12-13T02:42:52Z",
+      "likes": 24
     },
     {
       "id": "p_nature_news_703792084",

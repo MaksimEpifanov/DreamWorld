@@ -1,9 +1,20 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-13T00:00:42.488465Z",
+  "updatedAt": "2026-12-13T04:20:42.316830Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_reading_news_447167042",
+      "title": "Неизменная любовь к польской литературе. - Vietnam.vn",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
+      "emoji": "📖",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YYlRFM0lOdUNJQms1VGp3SW1GZ3RRTHBhTjh3akdScDJqRVNHWmZpeWNSeDhqY1ZhVVlYdkpXNlo0UFROMFlDd0NUTkpGV1UzLU5rbUViRGZKbGxyZWt4N3V3ajNfbFlWVEw2ZzIxZ1hlZw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-13T00:44:41Z",
+      "likes": 55
+    },
     {
       "id": "p_reading_news_2586677588",
       "title": "Книга «Родина в моем сердце» привлекла внимание юных читателей. - Vietnam.vn",
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-12T08:54:43Z",
       "likes": 65
-    },
-    {
-      "id": "p_reading_news_2854049078",
-      "title": "Салим Бабуллаоглу: Превращение литературы в товар подавляет художественный вкус - crossmedia.az",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: crossmedia.az.",
-      "emoji": "📖",
-      "sourceName": "crossmedia.az",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2eC1fY1Z4S19PUWtWWEE2em5ZbzFhVWlHdDQ3MERnOE43U1R5RHhwaUlhZUwxZldRWEZsOGJQYk4xTmJaYmVKazBZNldKd3lk?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-12T08:10:00Z",
-      "likes": 44
     }
   ]
 }

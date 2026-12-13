@@ -1,9 +1,20 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-13T00:00:42.488465Z",
+  "updatedAt": "2026-12-13T04:20:42.316830Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_psychology_news_8662490",
+      "title": "Что означает, когда человек слушает одну и ту же песню на повторе: объяснение психологов - News Tel…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: News Telegraf.",
+      "emoji": "🧠",
+      "sourceName": "News Telegraf",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWi1UaG5kWHVWR2hqUWZJUS1EMV9IbUozd0VnalRlNkRSMzFFUnNtZzhjRmNlUEJ3RFRaamlDQ3N6U0VzTGJETEZCV1NkU2I5Rnp3d0ZhVU1LZnZqQ1ZfRFdrVlNOU1hjVjNHN0VkR285b20tbVBZLWNNSTlzVm9JVGI0Y29mOE05UkhaZ2tpVG0zcXV1NU5mV3ptMXJsN3lxc3lJdWUtZ1lEeWFXUXM1RUdXci1SRGFUT3pOZkRtSzdVMkdXeHB6dW93?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-13T00:33:13Z",
+      "likes": 9
+    },
     {
       "id": "p_psychology_news_4224660748",
       "title": "Абьюзера не исправить. Как закончить отношения? Советы психолога. - Телеканал «Дождь»",
@@ -14,6 +25,17 @@
       "tag": "Книги",
       "publishedAt": "2026-12-12T20:39:53Z",
       "likes": 10
+    },
+    {
+      "id": "p_psychology_news_1694446645",
+      "title": "Популярные продукты связали с усилением симптомов депрессии - Наука Mail",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Наука Mail.",
+      "emoji": "🧠",
+      "sourceName": "Наука Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc0REQ3ptSkdQUWs5RG1SaEtjWmFHQlhwM1JCV0Zla0ZwblcxcWYwWUVIb1VDN19VMXl5LUJrbzg0Yk5wR0xDTm5CUXdQdlJFVW93NWhJLU5QaHRkNENGeVhZTlFSc1B5NHotZlVwbjRENFNaSWtaaVZpTEo3MlZTNktuMUx2Q2huRzhvV2NXNXlLZG9oUmMyTV9CRjJZVjA2?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-12T14:01:22Z",
+      "likes": 11
     },
     {
       "id": "p_psychology_news_2991458023",
@@ -36,28 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-12T07:35:56Z",
       "likes": 52
-    },
-    {
-      "id": "p_psychology_news_2571987175",
-      "title": "Психологи выяснили, какие черты характера связаны со здоровыми привычками - Газета",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Газета.",
-      "emoji": "🧠",
-      "sourceName": "Газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JNnB0cDR6ZW5rcFlRYTk2WXhXVUlWVzlCNVVwdEJRSTZYM1gzdmJpSG5kTnMzdEg5aVZxTi1hMmdfWWlpcHFWTkVuX0JRbHdZSjRwUjZvQnZVSDZLaktWV0k1ZXZGZDhmTmM1cmo0d0PSAXZBVV95cUxQTDVDMFFLeWtQUTQ0eXZGSk9NZkQ3Q3hyZlJiM3ZJYWlVYktGR1dCODlvNXIwQTdUUnIyQWl5VFVSVDRsRlRwWm5pUWJpYlJnMVlkWFphd3ZGUVhFS3ZzZG5RMUVMazZFNFFHQUd2cTd0U0c0Xzl3?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-12T07:27:21Z",
-      "likes": 61
-    },
-    {
-      "id": "p_psychology_news_455532150",
-      "title": "Ребенок просит \"еще десять минут\" в игре и так постепенно наступает зависимость - Знай.ua",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Знай.ua.",
-      "emoji": "🧠",
-      "sourceName": "Знай.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNnlmaVpnR1JBYWxzVzBSbWh1cDNFRzdmVldOUGtoOHdQQ0Z6dG51dXdld1J5WGR6MUNzOGhEY2dJcXhtVlNrWlBIVXFyeGhoNDAxaVBQNXRHZkNlb1pTRFZWNjg5QWFkaTFrQzN0eGlUbEJETzNjbmtLQk1semdpcy01Ni00MmV2R0NIc2kwNTVVWGNLN2l5OVdCaUxYZUxoMlNYOUk1TFDSAa4BQVVfeXFMUF8wcjYzUDdNYXdwa3o2OGZZV1duUXhWLUdhdjk3OWtyd1FCRHZrVTBnMENuMGVxcER2cXFFQ2Z2R2NBdEtXNjlONDJFam9SeXdYc2FDVXVhQXR4a29idFFoZzB6YnBwWFRMQW5wb3dtYTVnTEtLSU5nejAxVnQxZHVkSVAxRWRPS0NPZldiMGZpVndRcFlEOHc1eDRkbkNneVg4Ym10aUhBZW5aaHpn?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-12T03:20:00Z",
-      "likes": 73
     }
   ]
 }

@@ -1,9 +1,53 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-13T00:00:42.488465Z",
+  "updatedAt": "2026-12-13T04:20:42.316830Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_travel_news_362897287",
+      "title": "Женщина более двух лет \"носит мусор\", очищая альпинистский маршрут на горе Ба Ден. - Vietnam.vn",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
+      "emoji": "✈️",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWEdlLUVXSnJqQzdISm5hQ0Z4THVKSm9WQUdYd05CMUh0VUNqTk1CZG5mRGtZbl9WRGFqQzBNdGd2cUhFcTNPckV2YU4xUjVYYkItYnp5RjRjYnZnbzRUcVdVeDExeFFOUnk5bFhqdWJuMmozaThWZWpOOXVZXzBaa3dtcnJ6T3ZOSl9ERWdDak4?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-13T04:18:09Z",
+      "likes": 18
+    },
+    {
+      "id": "p_travel_news_345134089",
+      "title": "Офисы вымирают, туры продают из дома: как меняется рынок турагентств и чего ждать туристам - Tourpr…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Tourprom.",
+      "emoji": "✈️",
+      "sourceName": "Tourprom",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE41ZDlqdy11aU90SnFCbDcxaFFtcGtxVTUxMDhLMjV4d293VEN0SDJqVkpxd2dMSHcxYnc4ck1kb1l3TmJYNVg4d3BB?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-13T04:04:44Z",
+      "likes": 18
+    },
+    {
+      "id": "p_travel_news_3111290229",
+      "title": "Замена переполненному Эфесу: с курортов Турции запускают экскурсии в открытый античный город - Tour…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Tourprom.",
+      "emoji": "✈️",
+      "sourceName": "Tourprom",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3M2JsZUdrbFkzV0k1ZDVNTFg1RmQ5bTdjcXVwYzloT3RPMklvejVjcnd3dW5HeXUwWDJvYlJzMEJJV2E2Z29oQU5pMA?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-13T02:03:20Z",
+      "likes": 12
+    },
+    {
+      "id": "p_travel_news_2139470945",
+      "title": "«Больше, чем путешествие»: как программа меняет молодёжный туризм в России и чем она полезна турбиз…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Profi.Travel.",
+      "emoji": "✈️",
+      "sourceName": "Profi.Travel",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TWE1YVXd4SnhFYk9PV055SDN6bGRJQVV6X08yWEhjN0t4Tm8xNWhfejByb1dnWlNRa19OdG5iQjNjYTBvU3laS0lNblBFVm9ESWhZY1BB?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-13T01:47:31Z",
+      "likes": 52
+    },
     {
       "id": "p_travel_news_3523722730",
       "title": "Семья бизнесмена из Хошимина потратила 1,5 миллиарда донгов на поездку, чтобы отпраздновать Новый 2…",
@@ -14,50 +58,6 @@
       "tag": "Путешествия",
       "publishedAt": "2026-12-12T23:36:02Z",
       "likes": 89
-    },
-    {
-      "id": "p_travel_news_3132814504",
-      "title": "В Приморье хотят запустить туристические визиты на остров Большой Пелис - VladNews",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: VladNews.",
-      "emoji": "✈️",
-      "sourceName": "VladNews",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2cGYtTTZpNFVhZEtMV3h6SUtwcnZoVlBtYlhrTlhGWVpFaGliaUxzVDJNV1RSZnMwN1ZEc3dmN0NPYWVFTVY3Rjl1VFFSOEZfRVV0VS1pZmZnQTBleDdTM1Z30gFnQVVfeXFMTldjc3lqZ3dBSTFZVmx0Wnh3T1o1aTc5NWV1bmhjS09Lc3c3cnBOelViWjRfWjFIR2pkc3FTU1lQTWF3TDVvNHJPOGIzZVNDZG5xeGxpRWZrYWlsMW1wOHp2Vnd0RXFfQQ?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-12T23:25:00Z",
-      "likes": 74
-    },
-    {
-      "id": "p_travel_news_3416757062",
-      "title": "В Волгоградской области организовали новый водный экомаршрут - Волгоградская Правда",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Волгоградская Правда.",
-      "emoji": "✈️",
-      "sourceName": "Волгоградская Правда",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWFd2MTZ4Ml9Zakw1LUp0enByNVNKLXBENG14U2J3WlNneU5YYTVBdE1zTVliaEdMdENLNXFUUlBxMUQ2SjVTN21uSXNhYW1KTnVQTG5qYUozMURKcEZJcmo4RURQY0xNc0NlSndUYjBqZndBRnhEaHkwbUhEYlBOTTNnaXFJSnQybFVCcGpQa2cxWkdIT3YyRW16M0I4QlJOU0E?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-12T19:06:35Z",
-      "likes": 16
-    },
-    {
-      "id": "p_travel_news_729036382",
-      "title": "Парадокс туризма 2027: туристы планируют отдых с ИИ, но деньги ему не доверяют — почему? - Tourprom",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Tourprom.",
-      "emoji": "✈️",
-      "sourceName": "Tourprom",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5naER4b21mX0VlVzFFQk9aT29uelEwY2JaOTNLSVBuN094SEZzcEMwWWtUZGxsNTZIbXNGVVJFTjdCSFNTZVNya2tidw?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-12T17:00:09Z",
-      "likes": 71
-    },
-    {
-      "id": "p_travel_news_2854171828",
-      "title": "Запуск пакета мер стимулирования для повышения операционной эффективности авиамаршрута Донг Хой — К…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
-      "emoji": "✈️",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTkVGMDh4cVpobklyaXBpc1ZSVUZnN2pRVkcwQVg2QW43dUR5dzZNZDhWMElRVU40X2t4eHZfdTVQbVhSemEzcTZ4T0JaZWRfSmkweUNJbDRxNjJpZFNpQjRNSnZmWC1PZWhRbVZKOGJSbEx1OUFJX1JZdW5jZHlfNUpfT3hCRFdlQ3ZWVXhpYUIxZGQxbDNPbUtR?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-12T16:50:53Z",
-      "likes": 47
     }
   ]
 }

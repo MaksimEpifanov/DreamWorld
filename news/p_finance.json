@@ -1,20 +1,9 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-13T00:00:42.488465Z",
+  "updatedAt": "2026-12-13T04:20:42.316830Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
-    {
-      "id": "p_finance_news_2823561024",
-      "title": "Россияне назвали главные финансовые цели на 2027 год: сбережения, инвестиции, экономия - Финансы Ma…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Финансы Mail.",
-      "emoji": "💰",
-      "sourceName": "Финансы Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX2dWSkFfN0dxU1MwT0w4bnhNLWt1MGEzZ2p0QjJmQU55SkxFc0NWWHpJWGlYY2l4dkx1UVd3UTBaVk9Va193R0U2cC1DYWxoaWpsNFF2ekZ1SFhUbXNSa2w1QUoyNjBiR05FTHY5WEJha1BCNnhqYUFyQWJQblJSZTgxSGVUZTZvWXpVSm9CTnUtZWJYLVdSSDdDbnVhWEpWU1dBeGd1a01iNU5KcGhMV3NvLVVBVk5Nci1Qb2VLeHdBejFOWERxanBnbw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T14:28:34Z",
-      "likes": 70
-    },
     {
       "id": "p_finance_news_1778728051",
       "title": "Дать или не дать, а если дать, то как? - О выделении бюджетных денег частнику спорили депутаты обла…",
@@ -25,6 +14,17 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-12T11:43:09Z",
       "likes": 7
+    },
+    {
+      "id": "p_finance_news_3435952156",
+      "title": "Экономика и инвестиции: Тарбагатайский район переходит к новым точкам роста - GOV.KZ",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: GOV.KZ.",
+      "emoji": "💰",
+      "sourceName": "GOV.KZ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpUEZERl9vWDh4Z19YNG0weWFFVFFrbDJNcC04RXlobVpFNUJLZnhoeXljaEtWSFRJZWJZMXRXS2pGNng4OXpIa256NWhqR0VOWUh3MklYV01DaWxfckxrUHRtUUhHSHlTaHBrR0ktWlFEdm8?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-12T11:21:31Z",
+      "likes": 91
     },
     {
       "id": "p_finance_news_586910831",

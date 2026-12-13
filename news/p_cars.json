@@ -1,9 +1,42 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-13T00:00:42.488465Z",
+  "updatedAt": "2026-12-13T04:20:42.316830Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cars_news_4255162736",
+      "title": "Медиасистему Lada Azimut переведут на российскую операционную систему «Аврора» - prospect.com.ru",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: prospect.com.ru.",
+      "emoji": "🚗",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd25WR2p5bVh2dXVuOGtQV0p3aXZkTVA5bVFfU09CS1lLQ1FITXM0TENHZFRNWjltM1lFenMyaHJKakstWXdQMkQ4Z1ZPeDNqOEpTa1M1Z0ZCaU13T09Fa2gwa2kzRS1PTDZwamltSHJHSkFWZEVjbmc4NHFNWGpZaHZQbXRhWVlKc0VjalJuWHF0NkVKc0daRnNWYmszQ3YybURZQzV4a1lCd0Z0QTc2QzVqZW81ZmZfeV82U3Bn?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T03:43:55Z",
+      "likes": 80
+    },
+    {
+      "id": "p_cars_news_2899461404",
+      "title": "На рынок вышел новый российский кроссовер, хорошо подготовленный к нашим зимам - За рулем",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: За рулем.",
+      "emoji": "🚗",
+      "sourceName": "За рулем",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93cUtjSjEwbjRHLXg5Zm50MkhQZTc3VENtYTRGenJqOTgwS1o1X1ZPS3htNm95b1dEazIzaG1pZzJ5LW5XNmhKbFdzc3I1M1daN0h3elBxaTVMQW1yX1pDWFNYS2hTMzZYVlhfaXN2V1lHdG1CMUF1d2R1dlVLUdIBgwFBVV95cUxOOS1HdDlKdkFSdDMtaW9CNWt2SlNaSW5tWmFXNndnOG5NVlEySnMycGlRdWp1X2F2MWpITVViZkprTk0zZWNXYnQ1ZENvX2VmQmgxRVVRRzdzajdCZ0RLWHdJNlZmdE51MWVuQXZKRXRzSFYxWXl1RVRIaEJFWERwWHZURQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T03:25:16Z",
+      "likes": 46
+    },
+    {
+      "id": "p_cars_news_3459528063",
+      "title": "Geely Coolray I Рестайлинг 2, 2026 - Авто.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "emoji": "🚗",
+      "sourceName": "Авто.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdU5oWUdHN09IQmpnUW82bUljTC1kS21CYUFRelVzYUFNb3F2TF9RMV8zUFVoLWw5NnRkOVIwV19UM3ZnZTRWSzRyNExIMGQyOVYtTTk1b0RaOTRvaDhoRlJaSWJveldGanlmSUdIaXpqMHI2c0tZOW00UUNzOExKNUl5dER0RWxwc3I4?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T00:21:27Z",
+      "likes": 14
+    },
     {
       "id": "p_cars_news_3667205523",
       "title": "Подержанные автомобили в ЕС подешевели до уровня 2021 года: что это значит для украинцев - Твоя МАШ…",
@@ -25,39 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-12T19:54:43Z",
       "likes": 55
-    },
-    {
-      "id": "p_cars_news_527885194",
-      "title": "В России переписали цены на популярные кроссоверы Omoda. Сколько стоят Omoda C5 и C7 теперь - Автон…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
-      "emoji": "🚗",
-      "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSM2xsWW1JdVFyVnBPNlc1MTNVS1hKRHhNQ3QxWlFHd0NQd3JyNUFPdG90cU1wdGdGRkVKcW43a2FiOUwwUUhWYUhTb1ZtNzdIR0Y2bGZCU2NUdnNPQm5fei1lMkjSAWRBVV95cUxQUjNsbFltSXVRclZwTzZXNTEzVUtYSkR4TUN0MVpRR3dDUHdycjVBT3RvdHFNcHRnRkZFSnFuN2thYjlMMFFIVmFIU29WbTc3SEdGNmxmQlNjVHZzT0JuX3otZTJI?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T17:42:47Z",
-      "likes": 69
-    },
-    {
-      "id": "p_cars_news_897696129",
-      "title": "Самый эмоциональный тест-драйв. Почему Li Auto L8 Livis довел до с... - Китайские автомобили",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Китайские автомобили.",
-      "emoji": "🚗",
-      "sourceName": "Китайские автомобили",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZ0RvV3dLTEhWT0czRG4zX2RiLW1BQ214NzhtcDkyMk9vNWZvYm9aamNwWmRnQUozcG1HVTRncnFoWEl1TzN1TEEtZFVGLXVNaDVGRUM5VHFaUlBPZjBOM3ZXVE94TEE2RXlVbVVDVUdQLVlFM19pXzdzUUhFMW9oRTJtcjLSAYQBQVVfeXFMT2dEb1d3S0xIVk9HM0RuM19kYi1tQUNteDc4bXA5MjJPbzVmb2JvWmpjcFpkZ0FKM3BtR1U0Z3JxaFhJdU8zdUxBLWRVRi11TWg1RkVDOVRxWlJQT2YwTjN2V1RPeExBNkV5VW1VQ1VHUC1ZRTNfaV83c1FIRTFvaEUybXIy?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T17:13:51Z",
-      "likes": 60
-    },
-    {
-      "id": "p_cars_news_2213034725",
-      "title": "Смотрите, какая машина: Ravon R2 2016-2020 2017 года за 619 000 рублей на Авто.ру! - Авто.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
-      "emoji": "🚗",
-      "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fZ25yb181NzFkMVpvZm1oUjUtSkl3ZTlBelBBeElTMXBqMUJYd3JFY09uclJEcG5OU3pMVDcxYl92RHJ5WGFtVVFOQUpVNVNpV0xBRmtPNXRjanc4Z1d6UnRfekhyVi1yUm1RMg?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T17:10:26Z",
-      "likes": 40
     }
   ]
 }

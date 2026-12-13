@@ -1,9 +1,31 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-13T00:00:42.488465Z",
+  "updatedAt": "2026-12-13T04:20:42.316830Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_volunteering_news_3532780770",
+      "title": "В Семее собрались тысячи волонтеров на международный форум - Optimism.kz",
+      "summary": "Помощь людям, приютам и природе. Источник: Optimism.kz.",
+      "emoji": "🤝",
+      "sourceName": "Optimism.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTzRUS3Q4cjVtM3ZSZjN3RDNvbFFnb0tHRlEyWDZrbU9CVlUxckstVUFUZk5TUTVZS0VVeVk1UzRiU2tjTFE1RlByTHpyNjlFUVdyeU55SXhwTU1VZVRUQk4zSGl6bFhGYVlkeTJlWjdtc0ZDSmZteFdxVnEzOTE1WjljVkd2ODVrNHJES1NBZF8yTjFUMnJj?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-13T04:11:46Z",
+      "likes": 34
+    },
+    {
+      "id": "p_volunteering_news_948736941",
+      "title": "Банк Уралсиб получил почетную грамоту Национального Совета по корпоративному волонтерству - Re-port…",
+      "summary": "Помощь людям, приютам и природе. Источник: Re-port.ru.",
+      "emoji": "🤝",
+      "sourceName": "Re-port.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM3hBQ2RORFp4Q1JyZkV5aG1uYzJBQWJCNEQySGY1Y3QxTm5sRnVnMk5qbWVIMWRUVXFvTC1RZXlFbUtkRllqa3BMWXJvM2d6YS1YSi1Hb09TREpfTDB4RnFaYldsWHRJOXdheVdiUHVCNjR6eDdXdkRROE1ZSzF6NElYWmJXZGVZM25ELXhfZGIybkFSZnZQSHJuOTFYY1Q5RWJteEJNdlpJcHkwZGRDT1ZaN0VVc3dnS2RyVHh6cDE3RUk?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T22:49:20Z",
+      "likes": 76
+    },
     {
       "id": "p_volunteering_news_3141550793",
       "title": "В Смоленске на форуме добровольцев подвели итоги работы за 2026 год - Newsroom24",
@@ -27,17 +49,6 @@
       "likes": 7
     },
     {
-      "id": "p_volunteering_news_2154941265",
-      "title": "В Череповце прошла добрая акция в поддержку приютских животных - Официальный сайт Череповца",
-      "summary": "Помощь людям, приютам и природе. Источник: Официальный сайт Череповца.",
-      "emoji": "🤝",
-      "sourceName": "Официальный сайт Череповца",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcm5QVXUtZzhZaFpaczk2WEFUNy1sTDJFZUtmMXJIRzctam50RUZyMENvbDhIYVM0Y1hwb0FGOV82LXNQM040ZFFaaVpOZnNMb2Y2cTR2VkVQR3Y1Y1FVNWVYSUZHRmFvLXpzVEpJTTA0XzMxR1Z3Zy1Nck9GcF9sUnBtQXdzNFI4YXU2UnFLQmhpM19mQ1Z6Vjd3?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-12T12:02:14Z",
-      "likes": 30
-    },
-    {
       "id": "p_volunteering_news_2752868917",
       "title": "Тверская область представила опыт поддержки волонтёров - Твериград",
       "summary": "Помощь людям, приютам и природе. Источник: Твериград.",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-12T07:05:12Z",
       "likes": 89
-    },
-    {
-      "id": "p_volunteering_news_4140930946",
-      "title": "Волонтёры Победы подвели итоги года на международном форуме в Москве - Ruposters.ru",
-      "summary": "Помощь людям, приютам и природе. Источник: Ruposters.ru.",
-      "emoji": "🤝",
-      "sourceName": "Ruposters.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQk55ZUFFNDNFLXB2dDNhSDdOYWVlRlU0WXVkaGdaaDlTNTFNdzllSE1SUHVTZFlINjR2M1YwRDJ2Zi0yYmRWaFk0MnVQcnFzU1VSN0NWYkZQNEU1ek5zUUNtdExQbGNTWjktZGhUQ2hyenB0bVE3VjFWZG5yUXBpSEJtcnNCaWpXWlRnNmk2QlBqb0FMM2xVYlZsbE5Jdw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-12T06:28:00Z",
-      "likes": 21
     }
   ]
 }

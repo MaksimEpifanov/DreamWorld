@@ -1,9 +1,42 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-13T00:00:42.488465Z",
+  "updatedAt": "2026-12-13T04:20:42.316830Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_collecting_news_2798845490",
+      "title": "Почта России посвятила юбилейный конверт 440-летию Тюмени - Наша Газета - Тюмень",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Наша Газета - Тюмень.",
+      "emoji": "🧩",
+      "sourceName": "Наша Газета - Тюмень",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaG81TWZyS0Fwbmp1Tkd6R3ZHeTlUY0dSS2dmcG1FUXpsc0NacHBqWWcyckhwN2xIbERON0FfMDhHVzNhaEtwaHdJOVE5TWhwNmh5WjhleU4yT05qNThlTEozRVJNVnhnMmdiNkhFSWxXLXdyQ3QtREpDYXBuOWtZelFSWEk5Q1h1bk0tWUVNMVZiTzF3LTdvYy1B?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-13T04:12:33Z",
+      "likes": 19
+    },
+    {
+      "id": "p_collecting_news_943195261",
+      "title": "Житель Хошимина потратил почти 1 миллиард донгов, купив за месяц 3 телефона Vertu. - Vietnam.vn",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Vietnam.vn.",
+      "emoji": "🧩",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZElHOTNSZVFMbUtRZHNkdVNYd2dnazkwU0hLUk5LWlZLUldQX2Q2S3cyYzNBejBLbWQxNGtKN2VLMEtWLUVMeEtKN2s5RS02SVlCNFk1N0ExdjJmZGIwazRMOWkzRHdTMEhoT1RCOFhJb1ZVc01admd2clRuSEE5LXNuVWplRTkwRkk4VnlCYWgxa280emc?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-13T01:20:40Z",
+      "likes": 47
+    },
+    {
+      "id": "p_collecting_news_3894694273",
+      "title": "Почти 600 часов работы и узор как у ткани: Ducati и лондонский модельер сделали уникальный мотоцикл…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: iXBT.com.",
+      "emoji": "🧩",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTk40S0IyWmJHTXhPTWZrNnhGT09NSXlvRGtWcS1oZGVHR2FSa3phNDJaQy1NSDNScWhYNmJjN1RDR21GcTJOREtrWGstU0RoOXRLSXFKd25GVjBWbWswYWZOck0wUzFOb3BCV3lvM0VxLXRzYVFaakJfUWlWYVc4SVB6ZnZLWVU4dktvSmpoMHJld0VSemNmQ2hVcHRDM29wTC11ZmxvWTBHcGxoZXhCM01EZTVFSi1nWkJDYzZFeWFZa0J6VkFrOXFMUFJzdzNDYmtn0gHTAUFVX3lxTFBOTjRLQjJaYkdNeE9NZms2eEZPT01JeW9Ea1ZxLWhkZUdHYVJremE0MlpDLU1IM1JxaFg2YmM3VENHbUZxMk5ES2tYay1TRGg5dEtJcUp3bkZWMFZtazBhZk5yTTBTMU5vcEJXeW8zRXEtdHNhUVpqQl9RaVZhVzhJUHpmdktZVTh2S29KamgwcmV3RVJ6Y2ZDaFVwdEMzb3BMLXVmbG9ZMEdwbGhleEIzTURlNUVKLWdaQkNjNkV5YVlrQnpWQWs5cUxQUnN3M0Nia2c?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-12T22:58:46Z",
+      "likes": 82
+    },
     {
       "id": "p_collecting_news_1177422319",
       "title": "В Музее Фаберже показали возвращённую в Россию коллекцию портсигаров - dp.ru",
@@ -16,48 +49,15 @@
       "likes": 44
     },
     {
-      "id": "p_collecting_news_53511581",
-      "title": "Немецкие коллекционеры и меценаты - кто они? - DW.com",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: DW.com.",
+      "id": "p_collecting_news_1518912250",
+      "title": "Одевала Эвелину Хромченко и создала коллекцию для «Барби». Как российский дизайнер стала звездой ми…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Е1.ру.",
       "emoji": "🧩",
-      "sourceName": "DW.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoUk5QY3F3UkFGeGVRRVUyNFNLREhIb3R4U1o2alYwVWd1ZVhOZ1g1amZfQVNBS283ZDNaSWZUZWNrRzU5WGMzTkxaTy1Fbm1hRjBYbTlhMXJJWmVOSVl5MG5nb2YtYXRGdzhieXItMWdrU1ZNSzVMQnhZLVpIeHc?oc=5",
+      "sourceName": "Е1.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54Z1F1RjlLcDE3ZGlxMzU3dU4yQWwxZVIyeGVQUF8zOGpDaXlZSVFKSHhPeE5ES0NXaUdFajFrTWpTekw4RFZ2RHdDdENyQ2d2TU5qdVdubjFxdkctUzl6NA?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-12T15:18:57Z",
-      "likes": 24
-    },
-    {
-      "id": "p_collecting_news_3110081864",
-      "title": "JoyToy показала распаковку фигурки чумного космодесантника «Гвардии Смерти» из Warhammer 40,000 - i…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: iXBT.games.",
-      "emoji": "🧩",
-      "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQUpVMWZpQ1NTeVR2Nm9rcG4xZXJuSE1nRUNJODUwQ1dQMFJOUGRGbjNHY1FRMHhBUTh2QTNBaU9VWWFRc0NJU2p6bzNydTlLT3lRanBDSVBPWk9mNFR1S2c0bjJ4ZDhlbDdNcmdrZ3BRQURDQTB0VGVxWWxnM09vdUo3S0gwek51eU1qYThXRzVSZE5LVl9fNTZJX2J6LXliNlRFaXM5dldZV2xHV2xBYmpoZGZuMzV2Qk1KWFB0emNrMnc3akQ1Vndtc2zSAdIBQVVfeXFMTTV3ZG1LQjVOWDRDa2FCWUIwNllielpKNHRicTJrS0JORmp1WHNidWhuVXhVVU5qNHgxd3VNT05iZlZXQ2k1djQxcVhDUDUxSURKallXYWpaOFR5MzNKbTZTUVpOcVpHUlQzYVJSZmxtODdUWExLWlFobld5N3k3c1REa05HSnpfZjNhQWx3Z0tSSkFVQV9nVk9Zdm1UVnljZjhLNmZqSXJPYy1IWmxpZmJ3T25menBUNXI4VmtCUUJTRXFEZnJEeTdBUS1MZV9PcXlR?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-12T11:14:00Z",
-      "likes": 10
-    },
-    {
-      "id": "p_collecting_news_1176079652",
-      "title": "Есть образцы конца XIX века. В Иркутске дорого продают коллекцию марок из разных стран мира - ircit…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: ircity.ru.",
-      "emoji": "🧩",
-      "sourceName": "ircity.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOdXQ5YzhlV3UxcU1yTzUtOEswVDdLdE1LWm9wSzVpVGg3LXNNU3g4VGo2S0R1aGx5WkpuZGdzeU1qTERNTm1vYl80eUl4bzNkZDhpYjVaV1lhcEZ5cENuMA?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-12T09:30:00Z",
-      "likes": 38
-    },
-    {
-      "id": "p_collecting_news_3931581954",
-      "title": "В Петербурге впервые показывают крупнейшую в мире коллекцию портсигаров Фаберже - rosbalt.ru",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: rosbalt.ru.",
-      "emoji": "🧩",
-      "sourceName": "rosbalt.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbElTZElxMlBtNTdvWXRSb1lKejVtYjJPZ3UyYUJXaWZkZDRfbUVEc1AxclhKRGM2eUdsWV9lVGd2aDhFcEJEaU9hMXhzZFR1NG84dE54Z0R4NW94VWRjOFRhczQyOWNEdTJRbUpTdk1vdHNGMFJ1MkNXcG41Q2ZfQ0ZXLU5PN3ltU0lTWEFrMll5ZndVTEFnVVk4bmNQS29SYThveUV1T3FFT0wtMkI3TEFNbEdQdkZfX2d2RFp4Qml2SWhObTd0NFg3Sm4?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-12T09:28:00Z",
-      "likes": 82
+      "publishedAt": "2026-12-12T16:00:27Z",
+      "likes": 72
     }
   ]
 }

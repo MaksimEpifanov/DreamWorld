@@ -1,63 +1,63 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-13T00:00:42.488465Z",
+  "updatedAt": "2026-12-13T04:20:42.316830Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_music_news_1012463181",
-      "title": "Ханбин впервые представит свой сольный концерт во Вьетнаме, выбрав в качестве места проведения фест…",
+      "id": "p_music_news_1649054588",
+      "title": "Более 3000 зрителей взорвались от эмоций, когда Бык Тыонг и ведущий Ань Туан выступили с концертом.…",
       "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Vietnam.vn.",
       "emoji": "🎵",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQazVFZzA3c0wxMFpZbnNFOUZyaG5DQmwzaTdyd0xnb19xbXpYT1ZZdUJneFVKdTJ4U21zNnRlTkZPV1I5QjR0Z3NMYXVaLU5tT0RGYk03OV8tU1Fmb29LUHB1cmx0Z0pEWVNlTGFwWUROY3pPaUdTMWt2NkZCYjZGRUNwbDFHVTItY3hLUVlyY01VVkNpOFl0bFdFZTYtMEo2?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZGFWeGpXSkZzZzBWYkI1TFRmSGJOM255eVNTYnNhNGtUV3Z1WkdGMmItTGhyRjRFNXJQallfY0pHTWFkTW5uQWlSLUVNXzRiUGJVZ2JCMW5mQnhDS0pqTGp2OWhfa1hRM2FrZzQ0ajZGYnAwTGZvUG04Sk5nc3p1bU9oZWZrREdqa1VVQ3hRX0xiVEtf?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-12T21:38:33Z",
-      "likes": 18
+      "publishedAt": "2026-12-13T03:48:49Z",
+      "likes": 28
     },
     {
-      "id": "p_music_news_399654448",
-      "title": "Группа Dabro выступила в Вологде в честь открытия программы «Вологда - Новогодняя столица России» -…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: СеверИнфо.",
+      "id": "p_music_news_4133094622",
+      "title": "Тысячи поклонников спели Тран Лапу песню «С днем ​​рождения». - Vietnam.vn",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Vietnam.vn.",
       "emoji": "🎵",
-      "sourceName": "СеверИнфо",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNm9hcXlCb1JDb1J4WjBaZnN0SkNoSWN3S0d4YS1pXzZNblA1VkhDZHNpVlJvYVJ5cm5JWVBzWDY4WVlVN3VjVnZyLWJDU1p3Q3k3OGtIZUMxOEdKUXlnNUxWX1kxSl84RVdkY1VoMk4yUDA5ckhxUWE3WngxdTVqVjh2RWxpWlh0UE5sTEkxTWpzTTdERTd6eGlpbzZiY2ZCV3g4d0N1OV9aNmRfNlowUW10aDFHZkVDZElfQmVBOEFENmd3N2ItdUo0TVBCdEIzSUNQallqQQ?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ZOGhPMWNhcmxNdnhtX1QwbV9uRUxOOGg5Y1JHOEdSV3BVMVRZZzJuOEU1Vlc4eHdRaGE3VEhQRDJXcVJKdlJvTnFhMUpGeVlSU1NoZDhDWmtNdG1jOWU3SzR6UEhYMHAwUjZLbjZIdG1kUjR0NHNTeUpR?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-12T19:50:52Z",
-      "likes": 90
+      "publishedAt": "2026-12-13T03:48:49Z",
+      "likes": 91
     },
     {
-      "id": "p_music_news_3274819303",
-      "title": "Концерт группы Dabro собрал 11 тысяч зрителей на Кремлевской площади Вологды - Onlinevologda.ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Onlinevologda.ru.",
+      "id": "p_music_news_2927637268",
+      "title": "Вадим Самойлов дал концерт в зоне СВО - URA.RU",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: URA.RU.",
       "emoji": "🎵",
-      "sourceName": "Onlinevologda.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMng2dGRDWndnX0JzNldNODdoc1NWTDJ5eUZ3emd5dVVKN081V3RlYTVORGQ4STRyN180dnAxUVpKTDFjWEItODd3b0J2bUhSdjNIbjFZNzNaRW1JNk9yOWNzVHl1Y2N0ZDN2eW5hRDlGaXhjV2pSNDdIN2tnU0tFdXdZWmgtZlo0M3BqMTNlZ3R1UmZiX3V2LVJNSUNiMm5pXzlESVlqNWhSdkdRcjJnRHNYMi0yWEhnY2dR?oc=5",
+      "sourceName": "URA.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ESDMtYU9DOHU2S0U3M1RxSzh4WFJHQ2NKNGp3SXpOVW1CeHI2aTJxMGFhN2dQc3RnNXdTLUpDeU85MEs4VW5J?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-12T18:55:03Z",
-      "likes": 45
+      "publishedAt": "2026-12-13T02:30:00Z",
+      "likes": 39
     },
     {
-      "id": "p_music_news_1018872756",
-      "title": "Какие спектакли и концерты пройдут в рамках фестиваля \"Путешествие в Рождество\" - Ruposters.ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Ruposters.ru.",
+      "id": "p_music_news_2272239725",
+      "title": "Певец Вадим Самойлов выступил перед бойцами Южной группировки войск – ОСН - Общественная служба нов…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Общественная служба новостей.",
       "emoji": "🎵",
-      "sourceName": "Ruposters.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGFScmZtMzFpU0ZHVndia2d3MUJoUl9fZ1RQdjF0QlhsQmxJTVk1UkdXa2tHUlJCc2ZqTHctLUJXYVNYV0J5Y1o0VUN2Z25pbWdYN0xOVWFNVkc0UnA4dUV6dGxhN3pRRkp6czJienlyaXNBZUxWR01KRXp1SDJzR19xWWlVUG92MVdUbjl0Q1haSEJna2tEb1lpaVNfTWZ2d2VQY1RHVXg4OVRrbFVFblhn?oc=5",
+      "sourceName": "Общественная служба новостей",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdEtBcTRxNzEyTVlfYVk5aTBsaG1sbjd2cHVVT19ZWERjRWNZMDdEaHJKbnNJZ0RrYjJabVpNanIwc1lyUlM2YTR6TC1DZlBZZXR6Z2JpMmlsZVN4RWI3QjA4MUxhclItYjIzRzRSZjVIekZLc1FPSm1vWHRqV1l5ckpEcHpTQTJmOEVKQ1o1VDRJUUJmdTFUQ09ORjdCNnBucjdEeUlpRQ?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-12T18:08:21Z",
-      "likes": 18
+      "publishedAt": "2026-12-13T02:25:45Z",
+      "likes": 37
     },
     {
-      "id": "p_music_news_2487500142",
-      "title": "В Алматы состоялся праздничный концерт «Жаса, Қазақстан!», посвящённый 35-летию Независимости - GOV…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: GOV.KZ.",
+      "id": "p_music_news_2853349495",
+      "title": "Chicago TCE объявили о концертах в Бургасе и Варне в 2027 году - BurgasMedia",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: BurgasMedia.",
       "emoji": "🎵",
-      "sourceName": "GOV.KZ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE4teGlPY3pENm9VSmZibFdCOThCTnVzNUJoX2lJNnh6MHRpMHAzMHNuMXJWR01WYThiMVZqam92aVl6TklRLWttYmt4UHAwSGlpbnlNSDJfZjhKckNMYTljMUxjcVVNMTVRQ0FJcExUY2ptZw?oc=5",
+      "sourceName": "BurgasMedia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWjFiSHRmUm44cVN6ODlxOURUMXhxc3VFbXhkYTdENDZodXdVNzItMDdEUGRtR0lWN2xmb3B1bElVOUhaRnlJR3dXdkwwMHQ0WG9wQ3FfN0NyY1pfQzZrTjdPM3NUVFZUTnV5YllNWm55MjlIeUR6M2JUdm5qSG1TYkxBSDJsdE9PLUpFQzhLeDRPaEV6aHhRVdIBngFBVV95cUxQODBDNjM5QU50aFFjVDhLZ3NMaml0X3lRenViUlBleFFMOHM4cE5YRmVnWG1iYUZOTXkxeENfWVQxTDFUcllkYjV6dTNxaDZ6N05xTklMNkVycTFTdUNkM0x5RHZGUjFTTFVsQnR6QS1faTRkN0lSTW5EWTJKYXFqQVgxc1hpTF9EYlM2bkR5Ympodzg1TmpFNTVkRGZvdw?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-12T17:37:04Z",
-      "likes": 81
+      "publishedAt": "2026-12-13T00:00:05Z",
+      "likes": 13
     }
   ]
 }

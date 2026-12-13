@@ -1,6 +1,6 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-13T00:00:42.488465Z",
+  "updatedAt": "2026-12-13T04:20:42.316830Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
@@ -36,17 +36,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-12T09:25:46Z",
       "likes": 59
-    },
-    {
-      "id": "p_selfdev_news_4257166146",
-      "title": "Одна привычка выдает человека с низким доходом: проверьте себя, чтобы не совершать эту ошибку ежедн…",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: РИА Твои Новости.",
-      "emoji": "🚀",
-      "sourceName": "РИА Твои Новости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qcTNFbVRRaVZYaXd1OHNzdUxSbjNPT1RxLVp4Y0JQQk9SN2V5T3FKZFVqUUZ3ZHlTelJoQnF6RUVRaWU2b2JQOU5mcXlxT2c?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-12T02:44:21Z",
-      "likes": 29
     },
     {
       "id": "p_selfdev_news_4034042400",

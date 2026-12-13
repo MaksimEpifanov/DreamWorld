@@ -1,6 +1,6 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-13T00:00:42.488465Z",
+  "updatedAt": "2026-12-13T04:20:42.316830Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -49,15 +49,15 @@
       "likes": 81
     },
     {
-      "id": "p_animals_news_2154941265",
-      "title": "В Череповце прошла добрая акция в поддержку приютских животных - Официальный сайт Череповца",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Официальный сайт Череповца.",
+      "id": "p_animals_news_1522546191",
+      "title": "С заботой о братьях меньших. В МЖКХ разъяснили новые подходы к отлову животных - Газета «Березинска…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Газета «Березинская панорама.",
       "emoji": "🐾",
-      "sourceName": "Официальный сайт Череповца",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcm5QVXUtZzhZaFpaczk2WEFUNy1sTDJFZUtmMXJIRzctam50RUZyMENvbDhIYVM0Y1hwb0FGOV82LXNQM040ZFFaaVpOZnNMb2Y2cTR2VkVQR3Y1Y1FVNWVYSUZHRmFvLXpzVEpJTTA0XzMxR1Z3Zy1Nck9GcF9sUnBtQXdzNFI4YXU2UnFLQmhpM19mQ1Z6Vjd3?oc=5",
+      "sourceName": "Газета «Березинская панорама",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa3piZVNJakhlUXZPeFAzZHhwcEN3bHV5M0tIdjc2U1JDWmF3RGh3T0hieVNzMmZjTTVodnlodzNEVWhsaTJ1clM0Mklac3R0Q1RZaEpDRUFDb0pLVlJNS0NuRVVlNnE5ZkZDemk1N2toa256cFhnRURBVXV2YlZIMWdGZjdtal9qZVFMNV9SNDFma1ozcnhxR3Z2aktleGVkTi04amxvRHc2eGdWNVcxOUY1dXVFWFNHcG5Yb2JkeVNIMXd0a1h5dXNLYkt6Q1gxWTFn?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-12T12:02:14Z",
-      "likes": 11
+      "publishedAt": "2026-12-12T09:10:58Z",
+      "likes": 84
     }
   ]
 }
