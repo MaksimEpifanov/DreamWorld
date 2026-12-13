@@ -1,9 +1,42 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-13T06:29:13.006738Z",
+  "updatedAt": "2026-12-13T08:33:34.019324Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_reading_news_3981094258",
+      "title": "Свет и собрание любителей книг - Vietnam.vn",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
+      "emoji": "📖",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1aZlFLb3pYNGNyekg3Z2pJbWtnd016NFJCdTdYaWNubVlrR0RXVFQwdTBueGFrWG5CYmpWNUF0SDBRY2R3WXNjWUxpa0JnVlBDX3JrcVBFODU2SjVCd1ItWHdlMUMwWGtvYTRHTFNRaG5KWVo0OXZXWEY3VFBtZw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-13T08:04:03Z",
+      "likes": 18
+    },
+    {
+      "id": "p_reading_news_1643666508",
+      "title": "Забытая классика: 9 сильных книг, о которых знают немногие - Лайфхакер",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Лайфхакер.",
+      "emoji": "📖",
+      "sourceName": "Лайфхакер",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15RVVUeldZSy1QWkk2MHE4dUQ0TTFYa21jVEhDTC10YjcwbGdseUpYVUFIOWNZa1pFRzhZT3FxM0tOTDEzanlKcS1CbUExM1dCN1ZYYWNud9IBV0FVX3lxTE15RVVUeldZSy1QWkk2MHE4dUQ0TTFYa21jVEhDTC10YjcwbGdseUpYVUFIOWNZa1pFRzhZT3FxM0tOTDEzanlKcS1CbUExM1dCN1ZYYWNudw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-13T07:00:00Z",
+      "likes": 29
+    },
+    {
+      "id": "p_reading_news_1886940738",
+      "title": "В Национальной библиотеке Ингушетии прошла литературная гостиная - Газета \"Ингушетия\"",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Газета \"Ингушетия\".",
+      "emoji": "📖",
+      "sourceName": "Газета \"Ингушетия\"",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbk02TEpKNG1jNEpoVDVKZTg0alllOXJRZXVGT1FHejYwNi00OHN1UDllN2NwM0hoMFZrajhPZVQzcHNIeHVraFJHa0pVUy03S1BMQ3MwX1ktX2d6MnZQYW51R1lydDJicnhVTENuQ0hlRG9nLTRmNlRFU2pWS0FqNHk4a0ttQVJ6clNjQVlNQXJYM2NxTGc?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-13T06:38:14Z",
+      "likes": 32
+    },
     {
       "id": "p_reading_news_1318947528",
       "title": "Лекция о судьбе автора «Дракона» и «Обыкновенного чуда» пройдёт в Архангельске - region29",
@@ -25,39 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-13T05:00:00Z",
       "likes": 61
-    },
-    {
-      "id": "p_reading_news_447167042",
-      "title": "Неизменная любовь к польской литературе. - Vietnam.vn",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
-      "emoji": "📖",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YYlRFM0lOdUNJQms1VGp3SW1GZ3RRTHBhTjh3akdScDJqRVNHWmZpeWNSeDhqY1ZhVVlYdkpXNlo0UFROMFlDd0NUTkpGV1UzLU5rbUViRGZKbGxyZWt4N3V3ajNfbFlWVEw2ZzIxZ1hlZw?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-13T00:44:41Z",
-      "likes": 55
-    },
-    {
-      "id": "p_reading_news_2586677588",
-      "title": "Книга «Родина в моем сердце» привлекла внимание юных читателей. - Vietnam.vn",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
-      "emoji": "📖",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVVlLWUNJaXBZZFNuNW5tUXdJcmNYVFl4VDJxekNCS3VYSWtEWVd3N0V5SldIaFRGWVc4SlNkRElwNHhndWJPYjNlYUJ6bXdRRGtreWlRSmh2WVh2UGttZnVmczdXb1J2Ulc4YV9DSEdNeHRzRTBPMHBUc0NsUWdNZk5HWnpRaXN6?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-12T13:17:43Z",
-      "likes": 20
-    },
-    {
-      "id": "p_reading_news_2883799476",
-      "title": "Новая история «Худлита» - Литературная газета",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Литературная газета.",
-      "emoji": "📖",
-      "sourceName": "Литературная газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5ZXpQQ2gwRDhLX3hJMkQ1WXFzMDFrVjNJVUxCemZyeG41YTNOSnJRRk41OUFicTlsRm5rSmFFak1PZVAwLWpDLVY3UTR2S1R1V0FMUFlEdw?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-12T11:25:48Z",
-      "likes": 74
     }
   ]
 }

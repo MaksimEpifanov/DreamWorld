@@ -1,9 +1,20 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-13T06:29:13.006738Z",
+  "updatedAt": "2026-12-13T08:33:34.019324Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_travel_news_436747869",
+      "title": "В Вологодской области выпустили новогодний номер туристического журнала «Баско» - Onlinevologda.ru",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Onlinevologda.ru.",
+      "emoji": "✈️",
+      "sourceName": "Onlinevologda.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa3FEalRVeTdzYjRQa1FmdFdpdmY5M0h3LUxyLWJDLWZob1pNVEZNOFUxaXk4UXo2TVU1WHVrVXExUHZseXpScUVmNGxRZHZRZGpia0hLNS0tUlBDRkxwM2dzVW9pYTBtOGZRTkxQb3FhWjhYODV2eFhMQjVfQXpFSUVwWGVnMWs5MFV1WUY4MzJVeTIzMGF0NXpObTlDUjNuVUswUFNBTXl4Q2paanRiOW5IOWF2ZmxIQVE?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-13T07:34:18Z",
+      "likes": 36
+    },
     {
       "id": "p_travel_news_394193340",
       "title": "Сыроварни и фермы Подмосковья: куда поехать на экскурсии и дегустацию - Ведомости",
@@ -47,17 +58,6 @@
       "tag": "Путешествия",
       "publishedAt": "2026-12-13T02:03:20Z",
       "likes": 12
-    },
-    {
-      "id": "p_travel_news_2139470945",
-      "title": "«Больше, чем путешествие»: как программа меняет молодёжный туризм в России и чем она полезна турбиз…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Profi.Travel.",
-      "emoji": "✈️",
-      "sourceName": "Profi.Travel",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TWE1YVXd4SnhFYk9PV055SDN6bGRJQVV6X08yWEhjN0t4Tm8xNWhfejByb1dnWlNRa19OdG5iQjNjYTBvU3laS0lNblBFVm9ESWhZY1BB?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-13T01:47:31Z",
-      "likes": 52
     }
   ]
 }

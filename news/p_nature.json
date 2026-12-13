@@ -1,19 +1,19 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-13T06:29:13.006738Z",
+  "updatedAt": "2026-12-13T08:33:34.019324Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_nature_news_1860978825",
-      "title": "В оренбургском заповеднике звери стали заметнее на снегу - Новости Оренбурга Orenday.ru",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Новости Оренбурга Orenday.ru.",
+      "id": "p_nature_news_3781685269",
+      "title": "Сохранение «зеленых легких» Муонг Ла за счет сохранения его естественных лесов. - Vietnam.vn",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Vietnam.vn.",
       "emoji": "🌲",
-      "sourceName": "Новости Оренбурга Orenday.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uSVdaaHF2NEplTnBLdXBjQlhoaURXTXMwLWpXY1Jfc3RhVEhSX0pWc2VzQWoxVFk0dzk3N1JJdDJkU3FpaEhFWDdXeHE?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYVJrZUgtS0dJQjlTcW9Zd3JWYktyclYtSXBUYkdYNGhkdGdJRXNvalJicXRrcXVhTmFPakhWZDJ0VGZJdE1WQmNVLUxETFZmSTh1VTRaWGJKVUpSSGZHSlpDdGVMWUo1N0cteUtsbDFFSjJPbzQ2cUdpUHQ3OFVLdjI1eGZzUQ?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-13T02:42:52Z",
-      "likes": 24
+      "publishedAt": "2026-12-13T06:49:51Z",
+      "likes": 19
     },
     {
       "id": "p_nature_news_1333056020",

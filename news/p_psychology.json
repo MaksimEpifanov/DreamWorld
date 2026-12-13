@@ -1,19 +1,30 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-13T06:29:13.006738Z",
+  "updatedAt": "2026-12-13T08:33:34.019324Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_psychology_news_1754944834",
-      "title": "Врач Махова сняла вопрос о том, когда покупки становятся зависимостью - Брянская Губерния",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Брянская Губерния.",
+      "id": "p_psychology_news_3166191686",
+      "title": "Как достучаться до близкого человека, у которого есть зависимость и он не видит в этом проблемы - Р…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: РБК-Україна.",
       "emoji": "🧠",
-      "sourceName": "Брянская Губерния",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE50UGpIYmRuYVlXWUlFQlQ0ZEQtTUpzVDF4RGZhb0xONl9lNDZjTkRqVDJqQlYtUEFBblFXd2U4VkZzV09ONm13NGVjMTVPRkE?oc=5",
+      "sourceName": "РБК-Україна",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQlNZVjFXLXdnMV92ejBZUnVmeGVjdkl2eGhEQUN0YTZhcE1mYXNCYTJVdlRnU2RfcTVud3E0STFvVGYwdWw4NkpFeXVzeF8yNkR2NGRGRk9JLWREOVFyam42QzFRZVhyRUNtN0M5SVpsMjBFNW5mR2Q0THBwYW1kMjQtaGJ4Z2hESTJsb3ZCdlZQU1lPeXgyaWZpSlJTWTDSAaQBQVVfeXFMTUxuVVEwbnUzOWhwaUpOSEp0VUIwYk50NjRfYTktbjZ0S1BBc01KQUk4dkQtcS1CalFzbkZUTmcxVHBWMXFoTjhUSjlRc2czX29uRTJuYnpSRVdldDVodnB3NGtoMUZjVk9RelhjUElTT2s1OGNuamNsUE04Vkp5QXNJR2Y0NV9kX2tHbVQ2enE1Ym5pNjVhOHBfMHlhUlRRbWtpR2g?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-13T05:06:34Z",
-      "likes": 62
+      "publishedAt": "2026-12-13T08:12:00Z",
+      "likes": 60
+    },
+    {
+      "id": "p_psychology_news_644491649",
+      "title": "Психолог объяснила, чем опасно сдерживать эмоции ради гладкой кожи - ВФокусе Mail",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: ВФокусе Mail.",
+      "emoji": "🧠",
+      "sourceName": "ВФокусе Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSWJWQVB3R1d5a21XZlBRcmVZUFZyYmJLOG9aQ0ozdk50UHdPVGRwVnN2bUtTRGk1eUFDam9QOUhtSUtTUUtyQ25VQ0ZpMWhKc3diNllTQW12cTctTURSUDFkN3hJcEUyaHM5UWJ2UFFBdC12VS1saGpJdi1VNnJ5Zmhka1psa3NiQXl2eVc5ZEJGSS1qd0p1R0J0WWh4aDNIRl9fWA?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-13T07:43:51Z",
+      "likes": 5
     },
     {
       "id": "p_psychology_news_3109749805",
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-12T10:42:03Z",
       "likes": 69
-    },
-    {
-      "id": "p_psychology_news_2204174045",
-      "title": "Ребенок не хочет целовать бабушку: Психолог объяснил, чем опасно принуждение к нежности - Дети Mail",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Дети Mail.",
-      "emoji": "🧠",
-      "sourceName": "Дети Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWWY0WkdnblhubkJXLWdldWRSbGdZNWxVZGtzMktFSzZpanN5ZGR6NlFlMXh2YTZoZlNrelFmWkxEYV9rY3FvNkItZDdLaUlDR1N4X3ZHWG81WTFZNTFSaUoyR0U1eUw3UTNBVmtCaVE5TTU0M0ZOUHZYZndwZWFEVUx0WU0?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-12T07:35:56Z",
-      "likes": 52
     }
   ]
 }

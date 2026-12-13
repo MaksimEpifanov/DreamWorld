@@ -1,9 +1,53 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-13T06:29:13.006738Z",
+  "updatedAt": "2026-12-13T08:33:34.019324Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_art_news_2606549006",
+      "title": "Можно ли соединить бизнес и современное искусство, не превратив коллаборацию в модный сувенир? - AR…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: ART Узел.",
+      "emoji": "🎨",
+      "sourceName": "ART Узел",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLUN6UGZlQzYxcEVnR2dYcWNRZnNSX3hFYm4zRmdWSU9iS1BlRU9wMEVFREtqWWxnbk54RVFzdC1NN3d2N1RHTjBIaFhkd1hoMlBLNV9pMVNkTFd2S3hwbVowNmpHcFQ4WlZMa0RlWGgzdzV3YURudHluUkp6WU5zd182VW9GbVAyNlhkczgzRDh6T3JNTEFaY3pfOXhZbGhiT0ZLZU9NdW1NaVhWTDFMR0hRRQ?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-13T08:35:09Z",
+      "likes": 70
+    },
+    {
+      "id": "p_art_news_908501452",
+      "title": "В Мурманске художники писали картины на территории рыбного порта - Newsroom24",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Newsroom24.",
+      "emoji": "🎨",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XSVk0TlJ2dDJlV19KREpaZDAyR05uSHFxeGwzWTFHQ0xiY1QtYTIxZ2NNaTktNzc4Snp5b3lFeVp2UHZqRTU2RVprWnFMTDdyMldBMG9lSk45RjFjM1dnOXNsZWpmMF8y?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-13T08:30:49Z",
+      "likes": 14
+    },
+    {
+      "id": "p_art_news_2708792363",
+      "title": "Искусство за рамками: новый арт центр открыл двери в Панагюриште - БНР Новини",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: БНР Новини.",
+      "emoji": "🎨",
+      "sourceName": "БНР Новини",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc3I1T2ZvVjhEblpZOEMyVy1qVGFpSXlNaDU1eDRyT3JwYlhicnBFT0x2VXhrTFkwWGJueDF4MDJyaEtmRGFDakJjZTlUeWtvdzhwNElmVHdaNXVnQjNFTEltUUdRYTFWYi1hSHhUWXNTU0U0b1lGRFYxUW55NkdWMDlPdDN3VzdKTW9xOXgtM29jbWJRb19BeFdpUXNGVEEwbzZJ?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-13T08:29:12Z",
+      "likes": 39
+    },
+    {
+      "id": "p_art_news_2704693651",
+      "title": "«Увидеть» картины на ощупь: в ярославских музеях помогают незрячим почувствовать искусство - Яросла…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Ярославский регион.",
+      "emoji": "🎨",
+      "sourceName": "Ярославский регион",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWjUwMy1HRVVoM0w0UVd2RTdLU1pmaXRJbEx5dFNFNkFjQzRfVXpVNXVtWHdfZWtKQm9FVHhQY3EzZi1sUmJoMHNMTDM1TS05bjRjVW50MURkXzZpb2trQjRHYkJxNkdqWHdiZDg0SmdxN0lKclRWWGd1WVdCV0U0UkRzMDRnR01xMDhrdXE1bklLXzhJZERJMjhwVVl3aGlTZUNWSnRTS3VwNC1BY2pIWDJaLUEtR2lZYTRoWXpR?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-13T06:38:38Z",
+      "likes": 92
+    },
     {
       "id": "p_art_news_3698142010",
       "title": "Основоположник омского археоарта. 100 лет назад родился художник Николай Третьяков - Медиа «Трамплин",
@@ -14,50 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-13T06:30:12Z",
       "likes": 74
-    },
-    {
-      "id": "p_art_news_1587363415",
-      "title": "Гертруда Дюби-Мюллер и её коллекция на выставке в Базеле - SWI swissinfo.ch",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: SWI swissinfo.ch.",
-      "emoji": "🎨",
-      "sourceName": "SWI swissinfo.ch",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAVBVV95cUxNbkxEUU82VzdJTlFfcjljdzFpVVhjTERMVjFEVWJjdTNqNHlYNHpOUDdhem9GM2I1WTFOTXZEbkhFS3ZfTVBnUC1Rbld6b1ZGbTZERmFKY18wZTBWcUZ3ZUNDVnN6QVFBdWZ1VDhPelBlbEVUa2xjQWl5YnQtSlQ4SWp3b3Q2TEt5b3BYbnJtV2w5azVaMG9JTW93Vmh6X1V4X3BielVFcWl2eDBDODJ4SmNPRUdYcURfcmxjcUo4a1ZCaFdGakhVcFNoZGVGUHRMeVZURzBjclpJQmFLRjZYR1MySVZBQUNndWo5ejIwRjB4UnlBZTE2dVhNa0lZZ2thOXduYW45QTJDS0I4WWRNeThqRkpYby1rUUF2Y1hNV3ZzRG1UczdrbnpySVNuUWVsbHI2ZVJoSXVqTWE0dElsQnhNdF9jUkRnamktRDZaeXJTSFdkX2FJZVRQQ01MT1FrQm5PWWJYZk1obXZCVlhYOVo2VlQ2blhZRHV5UjNiT19mdW5aUS1xSi1WMEJ5ZklidmJSQ3FiVTM1bGw4OFBlczByWWxqM0NLcXdQLVBUdF9vQ2JjS1FHN0ktWktVOHQwWmFIQ1hFeFIwQy1CZ0xBNktER0k5Z3V1R1NMSTlUUE1jY3lnVUc1RTJEdlNmYWdPM21wbTZPZVJyU0pUUkRrbzhMR3d4WERibzNSdzJCUFhDeml3V3RSbktacjFUc09GR2dJZ2RMU1dfTW5CSHBkcWRkM29yM011U3U3OE5Da3ZjUUI2X3ViZkRJaFhGYVJFNVVLclplZGFwSi1ockl4bDBhX21leDVUY2JTY3E1bzFJTnQ0S1FTMy1GWW12dXdaNmVZdg?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-13T06:00:00Z",
-      "likes": 55
-    },
-    {
-      "id": "p_art_news_353474243",
-      "title": "В Крымском краеведческом музее состоялась презентация выставки картин педагогов-художников - Призыв",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Призыв.",
-      "emoji": "🎨",
-      "sourceName": "Призыв",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU2tES0l5TnItOEV3U1lPcXVzU1hOSHRiQlRoVzJyZURNeWJ4UFd0X1BrWGxTVjQ4dDJsOUtkVzBFNm9BTFc1alEtaDlvRFYzbUNPR18yeklIY1QxY2k3TjZiSDctb010UlZnRHJCYTNWLTBMMHE4aUtDcWdqcHdfc1h3WldYeGg3MzlNMTdfaDdBdERCbDBzc3FubXlpeEQ3SmlibG0xRzdGeERrb2dKVmdsbFZHaUlGZVNmWWhDTXlTRnlMeEJicW80WXlIendTaG5GZUh0aGdtQQ?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-13T05:51:51Z",
-      "likes": 40
-    },
-    {
-      "id": "p_art_news_3013651647",
-      "title": "Новости - Галерея MYTH назвала 14 участников первой триеннале «Мифологема» - РЕВИЗОР.РУ",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: РЕВИЗОР.РУ.",
-      "emoji": "🎨",
-      "sourceName": "РЕВИЗОР.РУ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOEtvMDlLVV9aTVh3dEtEMnZOamRtWlllWXRtbjVnNWIwUHRQa1BPNmdtNVFGMGNUX3ZyXzI1bnlfUktkdnFraW41Wk9aWVp3VVFmUm02ZW8wTXZOQ3BfOHE2R1d6Um9fbG9WYVlRWVBLZnkxTEExZ2tZWmtCNDg1bnpONndPRE1SemdqeVhGN0pEWUdoNlBvWDc3bmx5NmkxZmpJWVFwU1BxUkE?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-12T22:51:43Z",
-      "likes": 67
-    },
-    {
-      "id": "p_art_news_2157441636",
-      "title": "В Якутске откроют выставку скульптуры по законам музыки - The World Inform",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: The World Inform.",
-      "emoji": "🎨",
-      "sourceName": "The World Inform",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT0N5YnpoZ2hpLXY1cEt5LWg3dW5oWlIwN0RkZzc0OE9YMnFXRUtDNU93OEo3Z1Z0U0gwYVFhRkplMWFIa1BOUVE1ZUQ1ek9udVllTHFWdWlib2dlS3NOTnJiZ0NlT0s2SDNYXzJPWV9FdWlkTEJLd09LbG5yZ0xsdXBRTE5iMU9VRHc3RkZDeU1uT2FQY1hDWEtYOEo?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-12T21:43:27Z",
-      "likes": 38
     }
   ]
 }

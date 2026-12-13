@@ -1,9 +1,31 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-13T06:29:13.006738Z",
+  "updatedAt": "2026-12-13T08:33:34.019324Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_2305462508",
+      "title": "Конкурс «В поисках лучшего повара, готовящего фо»: восхищение безграничной креативностью, но в коне…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Vietnam.vn.",
+      "emoji": "🍜",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaS1JbklPQkcxZFhfZ0FFSEo4V3pIRzQxSmloQ0FReG1QdDgxUWV2dXFVU1pYNzJBUy11WjlSY0NsNml3R0pBOUZhdTF1OXhtTTFNQ2NaQ0lpbEc3T3h0ajE5YzlzdFBNTzZLRnNpUG9wSm1nelo4YThBWUJQU1NNM2xjbk1iYUMtQVh0VFMzYzkyUjdkcThoQzRvakZpNE5Rd2RGcGV1cGh2c0JJcmFxVmwwNG5yNTJHNkdwbnJyTEVTdjFuWWdNdUtB?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-13T08:08:25Z",
+      "likes": 8
+    },
+    {
+      "id": "p_food_news_225465804",
+      "title": "Люди разных профессий раскроют свои кулинарные таланты в новом сезоне «Народного повара» - ОНТ",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: ОНТ.",
+      "emoji": "🍜",
+      "sourceName": "ОНТ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWmRhaFNNWC15SWlfNVQwYjkyMkJJQXRpWjI0enRKWVJJbV8tSDVGUUdfVFcwckFSV0xnWVhmblJQSF9kY3FfcVZmRW9ObnRHTkZaNU5iRkc1S3BiWkZzRmp2cVZ4Q3lfN0FkYklZcXRzSUh2QjVJckQyWVczVy04Tl9GNWd0Zzh4eUtsR2wtQnBvdmN6dTRPTDlvOS1hbzNvSlJNc2o1cXFubDg5OTZTaU9OT0pyWlN1MU5ZbXhzR19LTXd5TFQzRDd5M2QteVkw?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-13T07:49:09Z",
+      "likes": 84
+    },
     {
       "id": "p_food_news_2975980540",
       "title": "Новогодний стол 2027: что приготовить, как красиво сервировать и украсить — читать на Gastronom.ru…",
@@ -16,6 +38,17 @@
       "likes": 13
     },
     {
+      "id": "p_food_news_1076373733",
+      "title": "Вкусные блюда в ресторане Kiin Thai | The Happy Restaurant - Vietnam.vn",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Vietnam.vn.",
+      "emoji": "🍜",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83UU9ycGtOYXlrdHBVbmhwWGMwXzBJTWl6ZURWNXJuVl9HRXpGb3ZLeVpZSXA3NEc3bU9NR3hIcTdKbDl0bkVROWptQlVtYm1UT3k0aVM5elMzbGtHUjk4cjBKdWlFRUNuN2VhM2pIemZyemQ5SHNGZDR3QQ?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-13T05:56:21Z",
+      "likes": 58
+    },
+    {
       "id": "p_food_news_3291439384",
       "title": "Девушка рассказывает истории о традиционных блюдах в видеороликах, которые набрали миллионы просмоб…",
       "summary": "Рецепты, вкусы и уютные ужины. Источник: Vietnam.vn.",
@@ -25,39 +58,6 @@
       "tag": "Кулинария",
       "publishedAt": "2026-12-13T03:41:08Z",
       "likes": 13
-    },
-    {
-      "id": "p_food_news_904434083",
-      "title": "Сочная домашняя шаурма без майонеза: шеф-повар раскрыла секрет приготовления - Оскол Сити",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Оскол Сити.",
-      "emoji": "🍜",
-      "sourceName": "Оскол Сити",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcHRPTlFKME5jc1c2UEhISzlyWWE1MWtFanc1bnowWTZtWU1LWnFEMGUxV09TN0J2OGRIc3k4R0hBSzBqWlpia09qbUxUZXJYUC1LZXI0eE9GSXlEcjQ3YW9iM0N5YnU4N3NsSnQtMW9kMHRIaE1FYmo3UFlCSld0bnZMdkhvSmlueGl3UHlPdmNhNHhEYmJRVkFwbHdTNmRIR1VWWjN5bk9SalNDTnc?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-12T22:04:25Z",
-      "likes": 8
-    },
-    {
-      "id": "p_food_news_1107475160",
-      "title": "Битва черных: Глеб, Екатерина и Артур переосмыслили блюда бывших участников \"МастерШеф любители\" -…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Meta.ua.",
-      "emoji": "🍜",
-      "sourceName": "Meta.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWWJ3cjBlR2VWbDVLR0xmWkpRMWN0c1RWNXZ0THBVdVZmRm1zMEdzM1hheWk0WUxIM2lrOHJMaWRHdlZadmRZYk95LXI4NjJPX2NfV1p2S1diVzBhT3F1NEVkWm50VncwUmUxa215V1NxVHFBUmlyMVV0UC14cFBWSjZIVnlGbl9fbHFOZV83dXJuWnU2anBmMlU3UFhCUk50cHNiZ2VRRXUtN3I5bGNxLUpfeUlNaVdUWFg5UUsxMnBmM1IycVNpTEZ4OGluNTQ?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-12T21:20:00Z",
-      "likes": 44
-    },
-    {
-      "id": "p_food_news_3939431451",
-      "title": "Вкус Катуни на тарелке: Алтай решил превратить тайгу и горы в высокую кухню - Правда.Ру",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Правда.Ру.",
-      "emoji": "🍜",
-      "sourceName": "Правда.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CN1RhaDhuaS14eldhclNzMjhRMnpTVTUyeUV5c0daRm9HdnNQWXhpZHgyTDNSZEZDZ3Z0WXJqQ0I1RDJGSEZHTXNjeWxhdnFjTkU4Y0Z0MGZLY0J0NWpUSVVHX1BzcEJsZEZxNVp1X2pTUHc?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-12T20:34:00Z",
-      "likes": 73
     }
   ]
 }

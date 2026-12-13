@@ -1,9 +1,42 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-13T06:29:13.006738Z",
+  "updatedAt": "2026-12-13T08:33:34.019324Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cinema_news_1918735064",
+      "title": "Джоан Роулинг пропустит премьеру сериала «Гарри Поттер» - Caliber.Az",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Caliber.Az.",
+      "emoji": "🎬",
+      "sourceName": "Caliber.Az",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOUdNRUR0bW1QeUljR3o3cHpMMFdtNDFaUFNLVmpkNGZJc0JtYm5WWXgxaWZJal80TDhXb04zb20xdlpiV2tQNXpfd2NQM294OGUweHhQR2R4MFpYSWdaSzBqcTBtZlBsOHVXeVk3MUJJcVRUTFNoLTB3R2lJb1hacUNnOA?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-13T07:47:59Z",
+      "likes": 33
+    },
+    {
+      "id": "p_cinema_news_244162573",
+      "title": "Новые фильмы, которые уже можно посмотреть онлайн - Film.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Film.ru.",
+      "emoji": "🎬",
+      "sourceName": "Film.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVE5T0dGSHFEejVobnBHUVc2T3A2SG1hMF81V05ZWVdfN1Q2Tzg3VjFZMjhBUGZrN2Q3QVFSTnM3VUV1RlVTRHA2Mkk3M3pERVBSdVNxVkc3RDB6eExheFlIbFZ6TEZPV1VkOFYycUwtaWstdktEZWhKYXRxcE5iZ0loN21WV3Bu?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-13T06:32:00Z",
+      "likes": 75
+    },
+    {
+      "id": "p_cinema_news_4288307493",
+      "title": "Блеск и нищета красных дорожек: Ксения Алфёрова, Екатерина Климова и Иван Ургант - Кино-Театр.Ру",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
+      "emoji": "🎬",
+      "sourceName": "Кино-Театр.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pcW13YW90aU94ZWZJZHhiRWhGcFg3Z1U1THNpaGtHRGRKOWJHb3kxdF9pb3M2Ni13NVdHYlh6YXZORXRsbENWdVN4b2RoRXgzREFiZ1JURjlxdHd5YUtFNmFmTHJNbV9ERGs4?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-13T06:22:30Z",
+      "likes": 56
+    },
     {
       "id": "p_cinema_news_579322036",
       "title": "Джоан Роулинг не посетит премьеру сериала «Гарри Поттер» - Газета",
@@ -25,39 +58,6 @@
       "tag": "Кино",
       "publishedAt": "2026-12-13T04:03:00Z",
       "likes": 14
-    },
-    {
-      "id": "p_cinema_news_244162573",
-      "title": "Новые фильмы, которые уже можно посмотреть онлайн - Film.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Film.ru.",
-      "emoji": "🎬",
-      "sourceName": "Film.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVE5T0dGSHFEejVobnBHUVc2T3A2SG1hMF81V05ZWVdfN1Q2Tzg3VjFZMjhBUGZrN2Q3QVFSTnM3VUV1RlVTRHA2Mkk3M3pERVBSdVNxVkc3RDB6eExheFlIbFZ6TEZPV1VkOFYycUwtaWstdktEZWhKYXRxcE5iZ0loN21WV3Bu?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-13T03:31:21Z",
-      "likes": 75
-    },
-    {
-      "id": "p_cinema_news_4288307493",
-      "title": "Блеск и нищета красных дорожек: Ксения Алфёрова, Екатерина Климова и Иван Ургант - Кино-Театр.Ру",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
-      "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pcW13YW90aU94ZWZJZHhiRWhGcFg3Z1U1THNpaGtHRGRKOWJHb3kxdF9pb3M2Ni13NVdHYlh6YXZORXRsbENWdVN4b2RoRXgzREFiZ1JURjlxdHd5YUtFNmFmTHJNbV9ERGs4?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-13T03:14:00Z",
-      "likes": 56
-    },
-    {
-      "id": "p_cinema_news_3773461254",
-      "title": "Сталин (2026), Илья Громыко (адмирал Кузнецов): кадр 1 из 1 - Кино-Театр.Ру",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
-      "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sZzJDN01VeU1uOWx5d1NWakhhZVVMamVIZlhNVWdKVVFQbE5kdFE3bWYtcjdoWGhHN2Zic2hxNkk2enl5U2hCUE9zQzJ3WFZ1ZXN4dmw0WXlUc1JTSDJKOGVLNHd6d3RsbGw4d3MyOTNqMmVZbHNGTg?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-12T23:25:41Z",
-      "likes": 7
     }
   ]
 }

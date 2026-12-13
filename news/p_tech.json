@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-13T06:29:13.006738Z",
+  "updatedAt": "2026-12-13T08:33:34.019324Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_660678089",
-      "title": "Российские ученые создали прототип искусственной сетчатки глаза - prospect.com.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "id": "p_tech_news_1276039577",
+      "title": "Samsung готовит новую возможность для смартфонов Galaxy: запись разговоров в мессенджерах с автомат…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
       "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWVNNQi1EbjhYclNqWTFBQWk3SVBPblN1dTNwX0F1bHo3MUdLOFlFWjBvZEg3TTJpSVZBcjlCZjJ5TGM5dFFFYnMtU1lQRzJ5blY0ZEJoUGhxYjhEeDV5RG02UHB3ckNyMzVnWi1YRTVOXzVsN0k2U2FYcTdycjdFc1FSMzNrQ3RHazU2eFNxeFA2N0tKQll0RXVPX29YQTNQaWlodXotZWxlNTA?oc=5",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQYnFXbmdmTHIwSkgyQzBZV2tSX21WQlFUekxoVnJkYXN5aTRYbUZhdlZUOXg3X1dtcEd6ejN6TmJmRFZRODJ5S25NYlBMQjk5aDU0elJSTy1FOFY5LWdJR3owUjlNbWhaUW5KazdZS1FlRjhnQlFlMWVBdUl5VGEtdXpUZ2E4eTZ5bVFJc0VLNnNnZmk1NW1aNV9Lc2tBTmxnZzJJRWJ6NWR5Nm56N3hzVm15OHVxajN3UFIzVTNKemlOdW9hcld3QmNfdG9sdElXa0hQc2NjSGNJLVdWTUZMUF9kaFk2UWV6eC01aWFPSWFtRUM5a1d3b09zUzRvbldya2tTa2x5WdIBhwJBVV95cUxQYnFXbmdmTHIwSkgyQzBZV2tSX21WQlFUekxoVnJkYXN5aTRYbUZhdlZUOXg3X1dtcEd6ejN6TmJmRFZRODJ5S25NYlBMQjk5aDU0elJSTy1FOFY5LWdJR3owUjlNbWhaUW5KazdZS1FlRjhnQlFlMWVBdUl5VGEtdXpUZ2E4eTZ5bVFJc0VLNnNnZmk1NW1aNV9Lc2tBTmxnZzJJRWJ6NWR5Nm56N3hzVm15OHVxajN3UFIzVTNKemlOdW9hcld3QmNfdG9sdElXa0hQc2NjSGNJLVdWTUZMUF9kaFk2UWV6eC01aWFPSWFtRUM5a1d3b09zUzRvbldya2tTa2x5WQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-13T05:24:08Z",
-      "likes": 66
+      "publishedAt": "2026-12-13T08:23:07Z",
+      "likes": 45
     },
     {
-      "id": "p_tech_news_3189990768",
-      "title": "Освоение ключевых технологий во имя мира людей. - Vietnam.vn",
+      "id": "p_tech_news_3279865246",
+      "title": "США ужесточают блокаду производства чипов: под запрет попали технологии питания для 2-нм техпроцесс…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
+      "emoji": "💻",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONVhCVmt3SlV6ejcydWx0enE1Ukloc1VUU2IybkE3dmxEeWtOOTJ6QjRuM1pIUnFtN2VacEZTeVhzM1NIREkyTDJxd0s0UWZzTXE4cE56MDJhM3hreGJMcXNOblp4X3hNemZWOTN6a2sxY29rcGUzb0Jkd3BxcGJIYWNYT3daV2NJcjBSMlg0cExldU9jNEl5R0RHblk3ajRubTFVZFFiMmxnNGZXR1phb0pIWDBURXdYVWowYXp6NG1nNE9PZ0RfRzlWNHlyYVRYZFByOUx3c2ZvMDI5Wm83M2x30gHiAUFVX3lxTE41WEJWa3dKVXp6NzJ1bHR6cTVSSWhzVVRTYjJuQTd2bER5a045MnpCNG4zWkhScW03ZVpwRlN5WHMzU0hESTJMMnF3SzRRZnNNcThwTnowMmEzeGt4Ykxxc05uWnhfeE16ZlY5M3prazFjb2twZTNvQmR3cHFwYkhhY1hPd1pXY0lyMFIyWDRwTGV1T2M0SXlHREduWTdqNG5tMVVkUWIybGc0ZldHWmFvSkhYMFRFd1hVajBheno0bWc0T09nRF9HOVY0eXJhVFhkUHI5THdzZm8wMjlabzczbHc?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T06:51:00Z",
+      "likes": 67
+    },
+    {
+      "id": "p_tech_news_4092698250",
+      "title": "Вьетнам постепенно осваивает технологию беспилотных морских аппаратов. - Vietnam.vn",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
       "emoji": "💻",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0MGpWdVp4dG1XdnRQWGtxTWxySkl0MlFaVDhQTklyVEQ3M3VTZGlKMWxHZTdJQWFnM3pfajRIaHNBem5UOFhhYUZKT1VySkNMMWtBQUZwT1NUUmtlZ01Jdko3dE4yaFUxaHM4QWZEbm81dzF2TkZySlJSbXk?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ1Zzemk0Rlh4WHZQLWd5QkhpQUhVdnFWTFBsZEFhUk9vV05TeHE4dS1TX0k0VEhnaVJqckF2S2tCOHBRNU9ja1lPR0Vta1FtdUZlNk51S1VlMW8zdjJkSmxtUVg2S0ZTb3Bqc0pZQlRPTGtxT1ZHcmpqcmE1SkIwWElwVUFMREdTanAzdWRTT29kYnYtQ0RacDVrUDNoTTZUS1E?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-13T05:13:29Z",
-      "likes": 37
+      "publishedAt": "2026-12-13T06:33:46Z",
+      "likes": 53
     },
     {
-      "id": "p_tech_news_469261268",
-      "title": "Лонг Сон, «король кешью», говорит: «Технологии искусственного интеллекта оказывают огромное влияние…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
+      "id": "p_tech_news_2659369966",
+      "title": "Прорыв в беспилотных технологиях: производство вычислительного блока «Яснор» запустят в России - ww…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: www1.ru.",
       "emoji": "💻",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQUpfWmdZVUJ3Y2JNTk9GbnlncFlwWHBDSWRNbElTbTItVGlwV2tjYmNJNWhaS2N3RER1VWFacllTTUxRTDV3Smtwb1loMmxsOVZoT1JaaUpmX2N2Y3JSVWRWbnZhZU5xcUdCODZWSE41aWR4NEFNT3A0WmZ1SkVHZEM3SUVSUFZpSmI2amdNTjUxR3NkVS13UDkyTC1BQ0U?oc=5",
+      "sourceName": "www1.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMHFtZnE0VHBaVE01Y1ZDNGN4RmFlLXMtZTc1bWlpMm5zN1lOeFpoY3V2Z1FKalZselR5RWs3S1FEeGs1bURteUpMdVNZSXNobk5oM0hTWUliZ3pFcDRjS1JoQTBrZ0xvY3M3bG15dHV3ZG5qXzRuVHBnRWhJWU9VbjNmTzZfVy02QjhiRkZwUUJaVU1qVktLazJ4MnJndFpoVHM2cGRLVzJxT29DalBiYXlUb2I3dThBWlNHYzA3M2lkd1JNbG5UMTlB0gHPAUFVX3lxTE9xTWxCVVJLcld4aGNNTjM2ODgzdndfSTZUSkVuTEhneEJkTlQ0dXlmSGpWZ2N2cFVNZklnMW5QYTFZUmRpZWhGZzFSV3VFbmlBLU9rcjVXTWZqWWVBblZmLVNkV3BMM0Y4WVBVdFA4ZzA0X0otR05oZWpwVXBrZ1FmWDFpVi12T0xlb2ZSbVQ2TFNMWVUtdndIZ3ZzSlNjSGkxelVpbktlYnNZeTBlMHZGV21BU1JGVE1JZWZ6dWJlb1VKSFA3UEl2NjBSY2t3NA?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-13T05:05:35Z",
-      "likes": 85
+      "publishedAt": "2026-12-13T06:02:00Z",
+      "likes": 36
     },
     {
-      "id": "p_tech_news_1908136585",
-      "title": "Владимир Овчинский: ИИ, квантовые технологии и киберугрозы - газета Завтра",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: газета Завтра.",
+      "id": "p_tech_news_2483204471",
+      "title": "Спутники «Рассвет»: в чем заключается новый космический план России? (видео) - Zamin.uz",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Zamin.uz.",
       "emoji": "💻",
-      "sourceName": "газета Завтра",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KWERUNXRYZzJ3ZkczQ2NJUks1dmgwNFVQcU5lOUwxc3cyV1lsdTdWR2dObFNuc3RzZ1IxMzBYMGFBNzR1bWNVYUhOUmhfVFEzWElTcEYzUHEyZ0p6S09tQ083a2YzbWRzMGV5elJB?oc=5",
+      "sourceName": "Zamin.uz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSGs5Qml2OUtOTTlVcGk1OVpia1Jvc0EwemZtN2VPZ1RURGxZU19ib1JNYm1ieERHU2tVYjdsOER6OWFNYVNrS0RUM1FzN3BObFpVNW1iYlVKNW1zU3RWU2kzOEpsVGlSNHFjcUJaTzN1UUI1em9JZWV5N3B3dnNFSDhLbVNpVUNOdVNhME11aEFaU3ZULUtLZUxKUHhQSmgzMDNBY0JVRW5SVjhuT1NMNC1jdGhhVGtQWGZB?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-13T03:51:15Z",
-      "likes": 25
-    },
-    {
-      "id": "p_tech_news_309252189",
-      "title": "Прогуляйтесь по пешеходной улице Хо Гуом и осмотрите 400 стендов с технологическими товарами. - Vie…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
-      "emoji": "💻",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd2EzX3pVQzBoMVExdmJCbWl3Q2xyQ1RtaDhKNnlGZF82bkJFVjVpRHRnc1hfZGN6VzE2eUpYOGlXUTZ6cTVDZ3VEd3IwdEY0OFAyN09pcnloZ3Z6YU8wWVI5ekRpQTAxUWdrX0d0elpfdlA3MHJPY292aWhLZlJHb1NpTTdNNWs?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T03:33:04Z",
-      "likes": 19
+      "publishedAt": "2026-12-13T05:52:00Z",
+      "likes": 49
     }
   ]
 }

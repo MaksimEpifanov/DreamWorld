@@ -1,6 +1,6 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-13T06:29:13.006738Z",
+  "updatedAt": "2026-12-13T08:33:34.019324Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -38,6 +38,17 @@
       "likes": 86
     },
     {
+      "id": "p_volunteering_news_3468800746",
+      "title": "«Человеку всегда важно ощущать себя нужным»: волгоградский волонтер – о служении, грандиозных проек…",
+      "summary": "Помощь людям, приютам и природе. Источник: V102.ru.",
+      "emoji": "🤝",
+      "sourceName": "V102.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBOai15X2N3eV9PejBUQVhmN2hvcFkwVEF6Nk02ZllQak5IRVBueEVRWDF0UHI5bGQ5aVJKaHpMNVRHUUpkT0V30gFGQVVfeXFMT3c4NG5WRzBOM1NSdHAzME5EVVd2Z2ViaXRIb19WeDc4ZXE2ZC1fLUQxTEFwaG5FUHFCSVFiSzFJanJ1Z0Z4UQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T15:53:46Z",
+      "likes": 10
+    },
+    {
       "id": "p_volunteering_news_1231653345",
       "title": "«Добро — моя профессия»: орчанка Ксения Лапузина о волонтерстве и премии «Служение» - 56orb.ru",
       "summary": "Помощь людям, приютам и природе. Источник: 56orb.ru.",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-12T15:29:00Z",
       "likes": 7
-    },
-    {
-      "id": "p_volunteering_news_2752868917",
-      "title": "Тверская область представила опыт поддержки волонтёров - Твериград",
-      "summary": "Помощь людям, приютам и природе. Источник: Твериград.",
-      "emoji": "🤝",
-      "sourceName": "Твериград",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRXltRk9nQnNFVGZrYzd3UWVNLXpjYjJlRHJTNU1LeV9mOWlZUF9ZZjdVaWllVTJlV0tfRGdFRDEzTFE3Wm5JNjRGNFJ4YzRJNW9pVExFYzBHbzU0Q1AxUDdyQWNSY25lZTl1LXJLaDdJZ3NDOVlGSnNhZTZqSEJyN2ZSUk1nR1gwbEJTd2xrWlRzNE9aUE1hYW9NbnZmNXZmMlNjMmRKR1FLWktTeklSdjRnSlhBNDc4QWc?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-12T07:05:12Z",
-      "likes": 89
     }
   ]
 }

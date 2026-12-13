@@ -1,9 +1,20 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-13T06:29:13.006738Z",
+  "updatedAt": "2026-12-13T08:33:34.019324Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_268453295",
+      "title": "Первые нынешней зимой столовые для диких животных «открылись» в таёжных урочищах в ЕАО - РИА Бироби…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: РИА Биробиджан.",
+      "emoji": "🐾",
+      "sourceName": "РИА Биробиджан",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5NcEZVbjNKTDZGX2VwcWlMQmR0MlRBM0o4UGZKbzlfVjlXTkZMZnlnWV9RaXRjczNxYUxFVHR3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-13T07:03:16Z",
+      "likes": 19
+    },
     {
       "id": "p_animals_news_2814412107",
       "title": "Чтобы стать счастливыми, этим людям просто необходимо завести домашнее животное - Доктор Питер",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-12T14:59:43Z",
       "likes": 31
-    },
-    {
-      "id": "p_animals_news_430013298",
-      "title": "Кошкин дом в законе и отказ от графиков отлова: что изменится в отношении безнадзорных животных - С…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: СБ. Беларусь сегодня.",
-      "emoji": "🐾",
-      "sourceName": "СБ. Беларусь сегодня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMGtCZHdhazFoR2Y2MHR2bXN5OUZrTm9CcmZ3RE4zRHAyYzUwRXJMTTRrQnpXN0djNEItdFBWTHdXZWZ6UTl2c1VlM2IzVUljOEpVbER2aUhzdHRpckZEMGZ4UVhtYjROcnZIWkY1Q2FjMllfeWt2NnJoVzk5akJqU3dlQ3F2TERERlRPM1Y2WG5HODc3ZFQwZEwwemNmbnFFZGtoNkQtVEs1dnhBOHVQZkNhVk51bzJPLUJZdEhSWjZfWDRaUXZXQjhiWGFiTHdfWHV6VTVR0gHWAUFVX3lxTE0wa0Jkd2FrMWhHZjYwdHZtc3k5RmtOb0JyZndETjNEcDJjNTBFckxNNGtCelc3R2M0Qi10UFZMd1dlZnpROXZzVWUzYjNVSWM4SlVsRHZpSHN0dGlyRkQwZnhRWG1iNE5ydkhaRjVDYWMyWV95a3Y2cmhXOTlqQmpTd2VDcXZMRERGVE8zVjZYbkc4NzdkVDBkTDB6Y2ZucUVka2g2RC1USzV2eEE4dVBmQ2FWTnVvMk8tQll0SFJaNl9YNFpRdldCOGJYYWJMd19YdXpVNVE?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-12T13:51:20Z",
-      "likes": 82
     }
   ]
 }

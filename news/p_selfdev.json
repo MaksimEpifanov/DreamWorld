@@ -1,6 +1,6 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-13T06:29:13.006738Z",
+  "updatedAt": "2026-12-13T08:33:34.019324Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
@@ -36,6 +36,17 @@
       "tag": "Книги",
       "publishedAt": "2026-12-12T09:25:46Z",
       "likes": 59
+    },
+    {
+      "id": "p_selfdev_news_4034042400",
+      "title": "5 признаков того, что ваше саморазвитие стало побегом от реальности",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: vfokuse.mail.",
+      "emoji": "🚀",
+      "sourceName": "vfokuse.mail",
+      "sourceUrl": "https://vfokuse.mail.ru/news/69653773-5-priznakov-togo-chto-vashe-samorazvitie-stalo-pobegom-ot-realnosti/",
+      "tag": "Книги",
+      "publishedAt": "2026-12-01T05:13:00Z",
+      "likes": 46
     }
   ]
 }

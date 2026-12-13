@@ -1,9 +1,20 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-13T06:29:13.006738Z",
+  "updatedAt": "2026-12-13T08:33:34.019324Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_music_news_593885452",
+      "title": "Певица Катя Кищук: биография и личная жизнь экс-солистки группы SEREBRO - StarHit",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: StarHit.",
+      "emoji": "🎵",
+      "sourceName": "StarHit",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYVV1Y1hJTExPbXlSV2lENDgwY1dZWnNJVUJBLUc1cWphQnY3dW1RZU9pSXQ5NmYwWXNjOXBYcEJuOHhMMFBnRXNGNFRlQUszcjFrMFZKdUhIakRNWnBPWi1mVVJHdXNlUU81bnkwMmlQOXd2ck9IYXlYdjRpWVVjdTlqWkRHcTl3a0VpWnhaaDZBWmRPQWwtWTJYNGpsWmI1My0zWEw1cnVXYkNzNEowU3pvWkJiY2NNUjZnUWFwcHdtSFZUV3E1cjVqMXNpWU1qOTQ0QmNyV21ZNm4zc0Zwa2dVNA?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-13T07:00:00Z",
+      "likes": 31
+    },
     {
       "id": "p_music_news_3085450638",
       "title": "В Кирове для детей из детдомов прошел благотворительный концерт - kirov-portal.ru",
@@ -47,17 +58,6 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-13T02:30:00Z",
       "likes": 39
-    },
-    {
-      "id": "p_music_news_2272239725",
-      "title": "Певец Вадим Самойлов выступил перед бойцами Южной группировки войск – ОСН - Общественная служба нов…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Общественная служба новостей.",
-      "emoji": "🎵",
-      "sourceName": "Общественная служба новостей",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdEtBcTRxNzEyTVlfYVk5aTBsaG1sbjd2cHVVT19ZWERjRWNZMDdEaHJKbnNJZ0RrYjJabVpNanIwc1lyUlM2YTR6TC1DZlBZZXR6Z2JpMmlsZVN4RWI3QjA4MUxhclItYjIzRzRSZjVIekZLc1FPSm1vWHRqV1l5ckpEcHpTQTJmOEVKQ1o1VDRJUUJmdTFUQ09ORjdCNnBucjdEeUlpRQ?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-13T02:25:45Z",
-      "likes": 37
     }
   ]
 }

@@ -1,9 +1,42 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-13T06:29:13.006738Z",
+  "updatedAt": "2026-12-13T08:33:34.019324Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cars_news_785801281",
+      "title": "В России начали продавать новый семейный кроссовер Mazda с полным приводом. Сколько стоит аналог «М…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
+      "emoji": "🚗",
+      "sourceName": "Автоновости дня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tZnlsUGYxRGZWSmJoVnYzcFNoMGFSZXBpZDhRTHlxWDBCU3E1TkN3QzJUVmpWcTIwYTZsMXZFMmdXOFU1d29lQlU3NWYtWndNX2FINGtLeUhEQWPSAWBBVV95cUxPTEVwQkN4Q0RJZ01aRnJwN0NTbGRFQ0FrZWVFYVFVNEJkQzhkRzRnWHNfbHZaZEE5ZUZDZ3Z0dUx5Y3VPdldDd1NYUVdjMEVJeXQ1SUFEVktoV2wwOGg3ai0?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T08:19:56Z",
+      "likes": 23
+    },
+    {
+      "id": "p_cars_news_1039451859",
+      "title": "АВТОВАЗ раскрыл особенности шумоизоляции LADA Azimut - Лада.Онлайн",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Лада.Онлайн.",
+      "emoji": "🚗",
+      "sourceName": "Лада.Онлайн",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQzdkSVJCbVZmSGEyZ0piWjgtQ3FJcVphQnR3OFlpcTVJMDFHTGlvRWNHWE1IblNaVm1WdERSLWNNV0VBT1pnVlRIZS1CSG5TQV83V21RaEdRWnZLWHpac0RYY3dqNmJkbEFSY3lzai1zcEU1Z2dya0tMWlZ6aDlTLU1FdzJhRWNjaERTMzZnUm5KczhJUGI1VS05QnVFdVExVlZVX2U2QWtydGdaYjJObm1PbGhaR1U?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T07:17:32Z",
+      "likes": 32
+    },
+    {
+      "id": "p_cars_news_1030236476",
+      "title": "Тест-драйв LADA Azimut в горах: чем кроссовер удивил и какие вопросы остались - Новости Тольятти",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Новости Тольятти.",
+      "emoji": "🚗",
+      "sourceName": "Новости Тольятти",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMl9sSjM2UjJpVFFsMFU3S3lkZFFMNGw1Rk95eWkycXFuUHZwSTdKb21GSVJfd3ZVR05YNjJteENwWHJoQ0xxUThWSDNVNk5KM1E2dThWY1BXOXp0dDFHRmljRGUwN0RaMm1MaEdxUzhMRTd5V0REZGJjSm1JbmtYWkhrSUd2U1dMbEUyYUdnU0FmUkF4QVpQZGZ6dkZGVkZL?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T07:00:55Z",
+      "likes": 84
+    },
     {
       "id": "p_cars_news_1742182033",
       "title": "Москвич 5 до сих пор продают: что это за кроссовер и стоит ли брать - Carexpo.ru_ все авто на одном…",
@@ -25,39 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-13T03:43:55Z",
       "likes": 80
-    },
-    {
-      "id": "p_cars_news_2899461404",
-      "title": "На рынок вышел новый российский кроссовер, хорошо подготовленный к нашим зимам - За рулем",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: За рулем.",
-      "emoji": "🚗",
-      "sourceName": "За рулем",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93cUtjSjEwbjRHLXg5Zm50MkhQZTc3VENtYTRGenJqOTgwS1o1X1ZPS3htNm95b1dEazIzaG1pZzJ5LW5XNmhKbFdzc3I1M1daN0h3elBxaTVMQW1yX1pDWFNYS2hTMzZYVlhfaXN2V1lHdG1CMUF1d2R1dlVLUdIBgwFBVV95cUxOOS1HdDlKdkFSdDMtaW9CNWt2SlNaSW5tWmFXNndnOG5NVlEySnMycGlRdWp1X2F2MWpITVViZkprTk0zZWNXYnQ1ZENvX2VmQmgxRVVRRzdzajdCZ0RLWHdJNlZmdE51MWVuQXZKRXRzSFYxWXl1RVRIaEJFWERwWHZURQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T03:25:16Z",
-      "likes": 46
-    },
-    {
-      "id": "p_cars_news_3459528063",
-      "title": "Geely Coolray I Рестайлинг 2, 2026 - Авто.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
-      "emoji": "🚗",
-      "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdU5oWUdHN09IQmpnUW82bUljTC1kS21CYUFRelVzYUFNb3F2TF9RMV8zUFVoLWw5NnRkOVIwV19UM3ZnZTRWSzRyNExIMGQyOVYtTTk1b0RaOTRvaDhoRlJaSWJveldGanlmSUdIaXpqMHI2c0tZOW00UUNzOExKNUl5dER0RWxwc3I4?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T00:21:27Z",
-      "likes": 14
-    },
-    {
-      "id": "p_cars_news_3667205523",
-      "title": "Подержанные автомобили в ЕС подешевели до уровня 2021 года: что это значит для украинцев - Твоя МАШ…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Твоя МАШИНА.",
-      "emoji": "🚗",
-      "sourceName": "Твоя МАШИНА",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JRzZzT05OUnFnOW1ZVWxILURFbTRqTlU0ZVNGNzhlWDZkRHI0amdWNzAyOW9yU0lBaWdQdEdDenpJY2o4aHVOaTRzRkdSejJvTTRKNDZ1MjQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T20:09:33Z",
-      "likes": 27
     }
   ]
 }

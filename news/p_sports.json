@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-13T06:29:13.006738Z",
+  "updatedAt": "2026-12-13T08:33:34.019324Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_649007482",
-      "title": "НХЛ. Даллас забросил восемь шайб и разгромил Сент-Луис, победы Эдмонтона, Баффало, Миннесоты и Питт…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sportarena.ua.",
+      "id": "p_sports_news_3712417314",
+      "title": "НХЛ объявила даты голосования болельщиков за участников Матча звезд-2027 - StavkiPrognozy.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
       "emoji": "⚽",
-      "sourceName": "Sportarena.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaFFyVF85cmpoWGdNd2NpZl9tVWRELWVCY2tZbHJMZ0tfa2stcGZXeEV2dmVJb3NULU01TnRobkk0cGFrSy1jNlZQejJpV242RGVzOUFFTXpsN0FDVkpncy1oS251ZllSM3hETUVyem5wVHFSTmYwMHJwc015cWJRU3VLVWE5R2RoVkY1Yk5iT0g?oc=5",
+      "sourceName": "StavkiPrognozy.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZllfbkJITE9kMXpENW1Lc3RkVmMxT2lidFhTVFBBd2dNT3VXWnAzTjVkbXp4dkJxRi1GbTMwekZJejFZd1R2Z3pPck5pZldqelRTcGRiNk5PVkJVaTE4NmJOUUxYdXJzMTctV3RqMVhQRUd2UlR6QlJjUHZCN3dJUHBFd0VQNzZva1JfallJeWZkX25nZjBRdE9kbU04U0t3UWZUVzRQV2VVZ0hkb3UzeFBrSnRWeHlwa3lJQW5R?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-13T06:29:38Z",
-      "likes": 73
+      "publishedAt": "2026-12-13T08:29:53Z",
+      "likes": 19
     },
     {
-      "id": "p_sports_news_1047834554",
-      "title": "\"Талант быть лучшим\": Александр Овечкин снялся для обложки журнала VOICE - Sport5.by",
+      "id": "p_sports_news_2392311933",
+      "title": "НХЛ зафиксировала редкий шаг Виктора Хедмана в матче с «Питтсбургом» - StavkiPrognozy.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
+      "emoji": "⚽",
+      "sourceName": "StavkiPrognozy.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWTdxUFQ2bUJKbl9uZk9TWE5GQXFSM3BNWnptRU1qdmtCN2dKb3lGVVIyaDFrOGtCYnhoWjYxU0tacFQyYXRCRTJId0plTHhRZk5SVnVmelp4OHlGa2VnWVQ5clpYX0JxbS1IYlM2MVRWby11U2hrdlMzaUsycXJyTGlreEhPemlxV0JDWVlPb08zM1BONGxkVkZyeDNiYmZ0Zno0MGpGUW41M002TjJVX2wzaHdnVUsxQzNBLVU1WXQ?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-13T08:26:57Z",
+      "likes": 46
+    },
+    {
+      "id": "p_sports_news_4263189057",
+      "title": "Кросби вышел на третье место в НХЛ по реализованным послематчевым буллитам - Metaratings",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Metaratings.",
+      "emoji": "⚽",
+      "sourceName": "Metaratings",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYXFvN2xibkQ2NWZ0bEpJWGZBNGt2cEp0OW44aGM5eWNJbXMxVGEyUldCM090YUtSdXdaQVZMVFZxeS1wNlRhS1dXQVBnWWhPUHpIR1hJRmc5RXBmZjVrRC1LS2c2VkRyS3g1Ym8zVGhuN2FKdk43MFp5clI0V2kwTTdJTGdEMXplaUJ6TklhR2U4Z1F5d2xKSjMxZDVFc3N4V0xEbkZDcVo3dUNyTFV6RlpR?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-13T08:22:09Z",
+      "likes": 22
+    },
+    {
+      "id": "p_sports_news_1334319975",
+      "title": "Илья Протас забросил первую победную шайбу в регулярном чемпионате НХЛ и стал 11-м белорусом с таки…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Хоккей Беларуси.",
+      "emoji": "⚽",
+      "sourceName": "Хоккей Беларуси",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3ZXJMV0M0UzJ5UldXSU50c2JPX1doSkotRVV5MVFyWlA0YldFY1llZHRKenBNRGp2S0FnLTVaWlR0bGZ3WWJHbVpVUGxyN1dmWXY2dW0xSVBLZw?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-13T08:19:33Z",
+      "likes": 43
+    },
+    {
+      "id": "p_sports_news_388523077",
+      "title": "Павел Сучков оценил изменения в игре команды Сергея Брылина и выделил наиболее интересных хоккеисто…",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport5.by.",
       "emoji": "⚽",
       "sourceName": "Sport5.by",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeFRtb1BOSVRUWEVDeS1OT0p4T0JlYzhuNXUzcGFrVVBJaFBUS0NwSElsbTFLRW5TTU4tRkp5cHhKYnZXQTFqekMxaXZvOWNmekJ2ZG9uVUNhYXdUM0p0SHVSa2xnRDRXek1hMmlrYW5VaDRoX1lwYVJlS1F4a2Z6Vl9wZ2xzZ1JzX09wTGNENV9kSTFxYmQ4UFEwTVphOHhMTUpucA?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdFZpM0M5VEpYM2U3STJTaUhDdGM3ZERKRzlITWx6b1FCZWlWZUl6elEweG51Q3BzYTRIc21Rcm9Id3dvZmwwMDRYRlREejJsRUNhS01UeU9oZXlibFlYQXBINEdQSUR4WFlXUWppWWdQeDhSdElkRGZNTDRXUmpRajYyVWF2a0hmSDJGdjRnNVVXOV96U1lySC1NU1E4MEhDN2cxcTJTX1dRUXpUYzd1YUdBVQ?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-13T06:29:26Z",
-      "likes": 85
-    },
-    {
-      "id": "p_sports_news_659125856",
-      "title": "«Торонто» одолел «Вегас» в овертайме. У Марченко — две передачи - Советский спорт",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Советский спорт.",
-      "emoji": "⚽",
-      "sourceName": "Советский спорт",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaC1vSnk5QjRKVkdJbjNiTlM5UjV5YTU4bnNnMFlmc3hpZndKdGFWR2psRjh3d1pxdUNSMmQ5OGJaXzNiekFneU9lRXBxM1UyQTFOS2pKbmxQTkxEckNxakxxVzRxczBRT1VvcXJqUEdpWEVpdlBTdHZ2M19ucy1LM1J6RFprYUIzRExZTHNMaThrRjRaWTduNE1n?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-13T06:25:00Z",
-      "likes": 66
-    },
-    {
-      "id": "p_sports_news_3660921062",
-      "title": "Лучшие снайперы НХЛ на 13 декабря: Драйзайтль — первый, Капризов делит четвертое место с Макдэвидом…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
-      "emoji": "⚽",
-      "sourceName": "sport-express.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWWY3cnhmUzNFeDhtajFLc1NyZmJHUWV5SVVfM3UxUE9RT1RUbm9nUS1IdDI4cDJXS01IN3Z1clJJZ0ZyM21waGt2WWJpcmVEOU5oYXhMa1A5cTloWkZ6ZC10d0szX3I3U1VtM1FRWTNBdGNBT1phcmZTWVhWdGZKUVFYZEplNGVTbktwSlQzNUhXM0xZSHJ4OHF1X3d6T0tDT0RBaVdRTHQ0UnNXRHJlbHRyeWtlZ1FKdnI0TEY5LWZEOXJHYXQxeUVPYUZCNGRzY1hYRzRwOU1kLTBBdGlqOGZ1Wk9FTTZFZVRpN1g3elVZeW1MUmNUWk04YllaUQ?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-13T06:20:01Z",
-      "likes": 30
-    },
-    {
-      "id": "p_sports_news_4128986683",
-      "title": "Таблица бомбардиров НХЛ на 13 декабря 2026 года - Allhockey.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Allhockey.ru.",
-      "emoji": "⚽",
-      "sourceName": "Allhockey.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOak5sTGZscnVRREw2NWJ4OXhmQnNjODhUbE1pVm1TSlYtR0xZTzFxVXp1SWt3TzBuTlFQajc0c2ZVUDVrdHFqYTJCanNoVURHNnk5cVRHRktocVBPaG93QlpOYnRnZlotLXpCcXI2ODhTNWUzMkh6Rmd5MDdqZVhRcGd5MW1tUkZXWk1sQ0diQdIBjgFBVV95cUxNSHFlYzZyV1ptaVhGR1BOODl1NkJ1MkdUVWpxQURQYkpKRWd4TTlVX3NlWlhuRHFsM01UXzI0UnhMZ3VaT3NEakhCeDJxM2RGaDZ6SmdKbHR4OTZLX2NtUXZYbjJlNW9ja1ZSeVFmR1ZJMElWdmM4Sy1wZ05leDZtU2ZTV0hsaER0VEh1d2VR?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-13T06:10:00Z",
-      "likes": 90
+      "publishedAt": "2026-12-13T08:18:51Z",
+      "likes": 15
     }
   ]
 }
