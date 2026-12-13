@@ -1,6 +1,6 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-13T04:20:42.316830Z",
+  "updatedAt": "2026-12-13T06:29:13.006738Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -14,6 +14,17 @@
       "tag": "Природа",
       "publishedAt": "2026-12-13T02:42:52Z",
       "likes": 24
+    },
+    {
+      "id": "p_nature_news_1333056020",
+      "title": "В «Брянском лесу» попросили не поздравлять обитателей с Днём прав животных - РИА «Стрела",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: РИА «Стрела.",
+      "emoji": "🌲",
+      "sourceName": "РИА «Стрела",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1pSC1rLXlFdDZNMnZCWWxiR2s3bVd2UFk5a2hpTFF5WndkRjF3N1UzcmJrbmtVcVo2VVBQemdJYlpGXy1x?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T19:36:58Z",
+      "likes": 19
     },
     {
       "id": "p_nature_news_703792084",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-12T12:33:54Z",
       "likes": 16
-    },
-    {
-      "id": "p_nature_news_2962829215",
-      "title": "Усилия по защите дикой природы - Vietnam.vn",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Vietnam.vn.",
-      "emoji": "🌲",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yakZqRElITmY1RUhEV0Q0YTYzeGJSYm85c1lzU2hDSmdaZ294Yy0ydmprU0NoUGUxLVF6M2RWY2RjMGFSVXFkNXFXS0pwdk40R2lfTW13eUFONDJ5M0R1eEprVXNMbC1J?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-12T07:25:44Z",
-      "likes": 84
     }
   ]
 }

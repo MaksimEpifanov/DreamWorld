@@ -1,9 +1,20 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-13T04:20:42.316830Z",
+  "updatedAt": "2026-12-13T06:29:13.006738Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_music_news_3085450638",
+      "title": "В Кирове для детей из детдомов прошел благотворительный концерт - kirov-portal.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: kirov-portal.ru.",
+      "emoji": "🎵",
+      "sourceName": "kirov-portal.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb3lQRGRVU2U5M2lkRTJTWkdLZWhWUmJuLW5tY3RNYmJBQ0ZkdHZocVB0OGtxN3RKRzM5RHBRR3IxdlZSR2ppeUprTlFyUFVsbmFzNWUxRkhRdVR6Nl9jcGFMUDlmRkhkLU9ERmdwWHZ5RklOcDQ1SjdKSGx1b2drdks3LTFUZ0VJVV9MUVdCNkFIMER0aUhXa2l4SU5VQWV6ampvcmhvWHlaNkF4RFF1bVhB?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-13T04:49:00Z",
+      "likes": 6
+    },
     {
       "id": "p_music_news_1649054588",
       "title": "Более 3000 зрителей взорвались от эмоций, когда Бык Тыонг и ведущий Ань Туан выступили с концертом.…",
@@ -47,17 +58,6 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-13T02:25:45Z",
       "likes": 37
-    },
-    {
-      "id": "p_music_news_2853349495",
-      "title": "Chicago TCE объявили о концертах в Бургасе и Варне в 2027 году - BurgasMedia",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: BurgasMedia.",
-      "emoji": "🎵",
-      "sourceName": "BurgasMedia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWjFiSHRmUm44cVN6ODlxOURUMXhxc3VFbXhkYTdENDZodXdVNzItMDdEUGRtR0lWN2xmb3B1bElVOUhaRnlJR3dXdkwwMHQ0WG9wQ3FfN0NyY1pfQzZrTjdPM3NUVFZUTnV5YllNWm55MjlIeUR6M2JUdm5qSG1TYkxBSDJsdE9PLUpFQzhLeDRPaEV6aHhRVdIBngFBVV95cUxQODBDNjM5QU50aFFjVDhLZ3NMaml0X3lRenViUlBleFFMOHM4cE5YRmVnWG1iYUZOTXkxeENfWVQxTDFUcllkYjV6dTNxaDZ6N05xTklMNkVycTFTdUNkM0x5RHZGUjFTTFVsQnR6QS1faTRkN0lSTW5EWTJKYXFqQVgxc1hpTF9EYlM2bkR5Ympodzg1TmpFNTVkRGZvdw?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-13T00:00:05Z",
-      "likes": 13
     }
   ]
 }

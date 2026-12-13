@@ -1,7 +1,7 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-13T04:20:42.316830Z",
-  "source": "google-rss+bing-rss",
+  "updatedAt": "2026-12-13T06:29:13.006738Z",
+  "source": "google-rss",
   "mode": "template",
   "news": [
     {
@@ -14,28 +14,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-12T15:39:17Z",
       "likes": 90
-    },
-    {
-      "id": "p_fishing_news_139244559",
-      "title": "Судак, окунь и налим: какая рыба клюет зимой в Новосибирской области и куда ехать за хорошим уловом",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: НГС.",
-      "emoji": "🎣",
-      "sourceName": "НГС",
-      "sourceUrl": "https://ngs.ru/text/winter/2026/12/05/76809475/",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T01:16:00Z",
-      "likes": 53
-    },
-    {
-      "id": "p_fishing_news_3152479653",
-      "title": "Зимняя рыбалка в Беларуси: какую рыбу ловить, снасти, водоемы и правила на льду",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: kopyl.",
-      "emoji": "🎣",
-      "sourceName": "kopyl",
-      "sourceUrl": "https://kopyl.by/svezhie-novosti/item/45572-zimnyaya-rybalka-v-belarusi-kakuyu-rybu-lovit-snasti-vodoemy-i-pravila-na-ldu",
-      "tag": "Природа",
-      "publishedAt": "2026-12-03T21:10:00Z",
-      "likes": 21
     }
   ]
 }

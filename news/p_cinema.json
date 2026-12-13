@@ -1,9 +1,20 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-13T04:20:42.316830Z",
+  "updatedAt": "2026-12-13T06:29:13.006738Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cinema_news_579322036",
+      "title": "Джоан Роулинг не посетит премьеру сериала «Гарри Поттер» - Газета",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Газета.",
+      "emoji": "🎬",
+      "sourceName": "Газета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FV1ZQSS1vOWZCN3NOcS05WlRPVzU1UktReTdjTXpxS3kxYXFRbDFKTG9YYzNIbVQ2bWZtZGlWOHJ2Q3c2cE1MQ0hpNmJyLUhmWV9ET3RzaFRqMFVWUTg1VVpYcjZrTXFwTWV0ZWRlOEXSAXZBVV95cUxNdHJfVVI4dENoMi0wa09wWUJOR2E5RzVxRV9VV2tZeU41V2Jta3ZsZzFFMnF5c2VxZ3Axa3ptS0FMbFRmUkNxRUc2Zms3QTYyWXZmdXBOa2U4LVh1eTNWdXRrWjRIbmhoMkF2Qnh3blZ2QXFnM3VB?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-13T05:35:13Z",
+      "likes": 14
+    },
     {
       "id": "p_cinema_news_4055780194",
       "title": "#вТренде: премьеры сериала по Гарри Поттеру ждут хабаровские миллениалы - Новости Хабаровска",
@@ -47,17 +58,6 @@
       "tag": "Кино",
       "publishedAt": "2026-12-12T23:25:41Z",
       "likes": 7
-    },
-    {
-      "id": "p_cinema_news_4217151331",
-      "title": "Вышел финальный трейлер Astartes 2 — премьера 18 декабря - Esports.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Esports.ru.",
-      "emoji": "🎬",
-      "sourceName": "Esports.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbXd3QW5kU2xmR2xpdVo1RldiODRVaTJBcVQ3ZlBDb194T0J1TW1sQm8ycXI5dUkwRUtoYm9YVnpHYVpwU0txWTZ3SjhYLU5rS0kwaVFRWDcwNmhfc1dQbHA4cy1KNHZCRTQyMGQ3UGlLQ1dMM200UnJBT1JxZ2RHTQ?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-12T20:46:37Z",
-      "likes": 22
     }
   ]
 }

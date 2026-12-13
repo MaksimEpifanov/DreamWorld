@@ -1,6 +1,6 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-13T04:20:42.316830Z",
+  "updatedAt": "2026-12-13T06:29:13.006738Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -16,6 +16,17 @@
       "likes": 19
     },
     {
+      "id": "p_collecting_news_1718210991",
+      "title": "Коллекционеры охотятся за «неизвестными» часами стоимостью в миллион долларов. - Vietnam.vn",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Vietnam.vn.",
+      "emoji": "🧩",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91RS1ETUhmcFhtZllZN1Rpamh3SUdUSkVBYkRFN3lKa0tSX0l4Y0ZQSHZJOGpjRkZqcTZ6c0l6ZHpqMGJ0VF9GUFI5Q1pfeXFkeEwwZi1kUlpZVTl0bkF1YXN4d2xwa29IYmo4UXdGYmJJM3RWZ0M0djZVNWg?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-13T02:39:03Z",
+      "likes": 84
+    },
+    {
       "id": "p_collecting_news_943195261",
       "title": "Житель Хошимина потратил почти 1 миллиард донгов, купив за месяц 3 телефона Vertu. - Vietnam.vn",
       "summary": "Редкости, обмен и полки сокровищ. Источник: Vietnam.vn.",
@@ -25,17 +36,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-13T01:20:40Z",
       "likes": 47
-    },
-    {
-      "id": "p_collecting_news_3894694273",
-      "title": "Почти 600 часов работы и узор как у ткани: Ducati и лондонский модельер сделали уникальный мотоцикл…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: iXBT.com.",
-      "emoji": "🧩",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTk40S0IyWmJHTXhPTWZrNnhGT09NSXlvRGtWcS1oZGVHR2FSa3phNDJaQy1NSDNScWhYNmJjN1RDR21GcTJOREtrWGstU0RoOXRLSXFKd25GVjBWbWswYWZOck0wUzFOb3BCV3lvM0VxLXRzYVFaakJfUWlWYVc4SVB6ZnZLWVU4dktvSmpoMHJld0VSemNmQ2hVcHRDM29wTC11ZmxvWTBHcGxoZXhCM01EZTVFSi1nWkJDYzZFeWFZa0J6VkFrOXFMUFJzdzNDYmtn0gHTAUFVX3lxTFBOTjRLQjJaYkdNeE9NZms2eEZPT01JeW9Ea1ZxLWhkZUdHYVJremE0MlpDLU1IM1JxaFg2YmM3VENHbUZxMk5ES2tYay1TRGg5dEtJcUp3bkZWMFZtazBhZk5yTTBTMU5vcEJXeW8zRXEtdHNhUVpqQl9RaVZhVzhJUHpmdktZVTh2S29KamgwcmV3RVJ6Y2ZDaFVwdEMzb3BMLXVmbG9ZMEdwbGhleEIzTURlNUVKLWdaQkNjNkV5YVlrQnpWQWs5cUxQUnN3M0Nia2c?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-12T22:58:46Z",
-      "likes": 82
     },
     {
       "id": "p_collecting_news_1177422319",
@@ -49,15 +49,15 @@
       "likes": 44
     },
     {
-      "id": "p_collecting_news_1518912250",
-      "title": "Одевала Эвелину Хромченко и создала коллекцию для «Барби». Как российский дизайнер стала звездой ми…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Е1.ру.",
+      "id": "p_collecting_news_53511581",
+      "title": "Немецкие коллекционеры и меценаты - кто они? - DW.com",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: DW.com.",
       "emoji": "🧩",
-      "sourceName": "Е1.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54Z1F1RjlLcDE3ZGlxMzU3dU4yQWwxZVIyeGVQUF8zOGpDaXlZSVFKSHhPeE5ES0NXaUdFajFrTWpTekw4RFZ2RHdDdENyQ2d2TU5qdVdubjFxdkctUzl6NA?oc=5",
+      "sourceName": "DW.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoUk5QY3F3UkFGeGVRRVUyNFNLREhIb3R4U1o2alYwVWd1ZVhOZ1g1amZfQVNBS283ZDNaSWZUZWNrRzU5WGMzTkxaTy1Fbm1hRjBYbTlhMXJJWmVOSVl5MG5nb2YtYXRGdzhieXItMWdrU1ZNSzVMQnhZLVpIeHc?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-12T16:00:27Z",
-      "likes": 72
+      "publishedAt": "2026-12-12T15:18:57Z",
+      "likes": 24
     }
   ]
 }

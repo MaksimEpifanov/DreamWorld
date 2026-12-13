@@ -1,9 +1,31 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-13T04:20:42.316830Z",
+  "updatedAt": "2026-12-13T06:29:13.006738Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_reading_news_1318947528",
+      "title": "Лекция о судьбе автора «Дракона» и «Обыкновенного чуда» пройдёт в Архангельске - region29",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: region29.",
+      "emoji": "📖",
+      "sourceName": "region29",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQMUVudnpla3pNai1WVTd2OUNHblhWRFFKelJPdjhpUWFzcmZKaTQ1S3JReExGWGZLWGRrZWVYZEMyeXF6TVpNZkdpbUgyMl9qd19FeXNTY0JSNHY2Yl9XNG0wMmdHR2doam5mRg?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-13T06:02:09Z",
+      "likes": 17
+    },
+    {
+      "id": "p_reading_news_2192607187",
+      "title": "Библиотека — ключ к знаниям: в Шымкенте прошла литературная встреча - OTYRAR",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: OTYRAR.",
+      "emoji": "📖",
+      "sourceName": "OTYRAR",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oTGM4TDkyM1I1MXBMWWhINlc0anZ4SUtweUF5UGJSNVExWnZ6amFBZV8zUzl6RmxNMmwtRmluUnZkTGJUb1h4TldHcVEwVnNKU2ZrcEowbmhmeF9CZ3hTSndtX1V3LW9EUWMtRWxHVWtpeFNwVTB5Qw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-13T05:00:00Z",
+      "likes": 61
+    },
     {
       "id": "p_reading_news_447167042",
       "title": "Неизменная любовь к польской литературе. - Vietnam.vn",
@@ -36,28 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-12T11:25:48Z",
       "likes": 74
-    },
-    {
-      "id": "p_reading_news_2736901287",
-      "title": "В библиотеку Мунтпунт в самом центре Брюсселя поступили книги на вьетнамскую тематику. - Vietnam.vn",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
-      "emoji": "📖",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbGIybUFKRzF4Zl9EcE1ZeHVOTGV6SE43elJpam9vREhIZzg1WDB4M3Y3OGU1VVRkUF9NR2FWdFJZNEMzWTJYamRzdVlnUzFmWE9yZHgwNnpMSnVrNnc5QUlZb1A4dS13YlhhTE1mRDNDTEFYRGVUUkp6VHo2TTFrZ3VmcWRNWm8?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-12T11:21:59Z",
-      "likes": 7
-    },
-    {
-      "id": "p_reading_news_3453004153",
-      "title": "В Бурятии состоялся конкурс профмастерства среди библиотекарей - Национальные проекты России",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Национальные проекты России.",
-      "emoji": "📖",
-      "sourceName": "Национальные проекты России",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNamxQWG10clhiaG9aV0F5X1dsdlJsODRBRnYtanFuXzBaRlhNRXpfcnV4V1R2SzViNXFjMDh6YVVGWmg3WEFSekZubU54MmlSVXZaVmpfSzJNOHRwZlBRSG1KX2VqSm9EaGUwMVNSRnVCU2M3T1o1Rk16WmV2OWF4UXJGaHNJSWF4RlZHZl9LOUNHNFp3d3BYZmh1T0xOT295YWJlUk1wMWQ2R091RWFidUJWa3czYnEx?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-12T08:54:43Z",
-      "likes": 65
     }
   ]
 }

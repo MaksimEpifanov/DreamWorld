@@ -1,9 +1,20 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-13T04:20:42.316830Z",
+  "updatedAt": "2026-12-13T06:29:13.006738Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_2975980540",
+      "title": "Новогодний стол 2027: что приготовить, как красиво сервировать и украсить — читать на Gastronom.ru…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Gastronom.ru.",
+      "emoji": "🍜",
+      "sourceName": "Gastronom.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb0VjTzRwV1pkS1o2N0JINllrU0MzM0cyZ2xncFc2SjJvak9mc3RDdXQycVZ0YTVkLW5Wd29scXd4Y3ctUTl6Skp6SnlSVnZHeThBU2tEVS1WLXRTLXp4c3gycnlOS09OMS1TNUJEZ3dPOENoYjVBejIwMTI4cFJkUTdBc0xSc3FhWFN0WGNQQk1tUmVxWVVjMlhJUlhmVjJlODV4TEdXS2ttTjQ?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-13T06:00:00Z",
+      "likes": 13
+    },
     {
       "id": "p_food_news_3291439384",
       "title": "Девушка рассказывает истории о традиционных блюдах в видеороликах, которые набрали миллионы просмоб…",
@@ -47,17 +58,6 @@
       "tag": "Кулинария",
       "publishedAt": "2026-12-12T20:34:00Z",
       "likes": 73
-    },
-    {
-      "id": "p_food_news_1551526631",
-      "title": "Старинные техники, цветы в блюдах и борьба: что подготовили участникам МастерШеф Профессионалы-5 -…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Meta.ua.",
-      "emoji": "🍜",
-      "sourceName": "Meta.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYkxNZFBwVkVoc3FJd1VfdDFyb0gzZDNHSVNYOHlmM3h6MEZUNlNyZE5QNVoyZW4wZ2hCODdmUndBRzBtQ01wZ0pTejNrU1RDM1BFbEJUeHRDMTBtRVp0MlIxZEpmTElVTnAzQWpNRjV1UHd0X3h1UGtvN0hLdjVTOTF1clFWc25FUDY4QmRKRHJnWURvczB2eWhZV1JGa0pmblE5NHlLejdvRUs5elFpVTZ6RGFPTklKb1k2ZWhmOWVIcDd4V09JNHpLLURmU2c?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-12T19:35:00Z",
-      "likes": 89
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-12-13T04:20:42.316830Z",
+  "updatedAt": "2026-12-13T06:29:13.006738Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gaming_news_2303266960",
-      "title": "«Это конец для CDPR»: Авторов The Witcher 4 раскритиковали за появление Леди Гаги в игре — фанаты «…",
+      "id": "p_gaming_news_3635030991",
+      "title": "Atomic Heart The CUBE получит поддержку DLSS 5 и трассировки лучей на релизе - GameGPU",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GameGPU.",
+      "emoji": "🎮",
+      "sourceName": "GameGPU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONWVsMG15WUFvOWQyc0hSMkktRkl0c0EwSmYtQUU4UldMNXNsUHJqVGU2dHhqVnlhNVZPR3pvVGpqMjkzTXFFRkZkcDRKT29lNXljLUJCS01QQnpOUU5xdktzZW1kY19lSVU3enFhbkdoc0d6dW90bVhxSDhDX0tLcUgwVFNmYnlXN2pHVXdUU0x4TjM1NlI3MXRTcHRtVld2WXJoMGJzZ0Y2NmJUdVE?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-13T06:23:34Z",
+      "likes": 69
+    },
+    {
+      "id": "p_gaming_news_69139527",
+      "title": "Создатель Ace Attorney вернулся к серии, новую игру с Фениксом Райтом показали в финале The Game Aw…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
+      "emoji": "🎮",
+      "sourceName": "Shazoo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLS1lRWpSWFVZUlJQU2lrQmJEWWZfN3hxMFhad2h4UDEyeHBfeDM0SE53RTA2LWFDX0RPZkFsZ3laazJSaWpVYkltS0k1b2ZqcjNyTlVGZmNOQjlWUjNOTGpLUmxic0JyMmdUenlOazdjYVQ1RnN5R2c3MFZTUEJrOUhzY3FMNDA0U3VHTk9EdnN0M0NyZWNaNllfX1E0OUNUdlBLOWNWN2s1d05EWEQ0OXJHaGNOUy14TVUzNWVVM0ZFa3NUVk9rNWVjSWpQdlplNGFVc0lB?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-13T06:00:00Z",
+      "likes": 77
+    },
+    {
+      "id": "p_gaming_news_2777529444",
+      "title": "Silver Palace: разработчики рассказали об изменениях после тестов и планах на развитие игры - GoHa.…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
+      "emoji": "🎮",
+      "sourceName": "GoHa.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYmhqNWF3YzR2eEFBUkxoRnlBckFXcUVadTdPWXNBMlRBWEtCSjVJZnZkNUdUYjVBbnBHbk1UUnNKSy03amo5ZS1CaW13cFpPSDFnN2RQTnY0WkJtbE8ybk94eTl4T09NMzZmWW51bkdNUld1QTlsbmhPRlBuUWQwbHBNVENBSFlVcDhHV3RUdGNYUGhpMlhKMnMzX0t1ZFY4dlZmWjJYMTh5a3F6S1RBZEZoREhOU3pONnZV?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-13T05:41:30Z",
+      "likes": 69
+    },
+    {
+      "id": "p_gaming_news_1561587871",
+      "title": "Энтузиаст запустил современные игры на миниатюрном ЭЛТ телевизоре Jensen с частотой 85 Гц - GameGPU",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GameGPU.",
+      "emoji": "🎮",
+      "sourceName": "GameGPU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU2RHVEhIcW5vR3dfelo2QUtYS0hZSlYxQXpFYWNoV3JjamhVWWNBMlBmN0o4eERwRUpqMmVQdUo1NFpKYk54bVNPcHJteWNOdTgwOWRoSmlKdG1nR1pyeDFSdVdiREtFTFFfVjdSc1dIcW8zQ3VmU1dKVE5tQVBMd0V1ZE9ibGl0QzhMcUw0YURuMU42TEU2Mmw3LTBSYUtzMXEzS0ljeG1tMUw5dlNCRTdaNjZaRjktbnNlTWFBc3IwRkE?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-13T05:38:55Z",
+      "likes": 88
+    },
+    {
+      "id": "p_gaming_news_3657267378",
+      "title": "20 минут игрового процесса Until Dawn 2 – игрокам понравилась новинка Sony - iXBT.games",
       "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
       "emoji": "🎮",
       "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTTBSVFVKN2VEcVdBa2dDRkozeFU0em9xUkxaeDQwdHVnWEZpSml6RmFZUjBZdXc2SEhIVnU5Z2RLZUd2YTQ1N2FJa3pxcHlUT0p2d3FwVVdQQWt0TzhqUlhwbXFBRkNBZDZJamNJY0dfR0U2dVpiMkZoa3pybjRfaHpKT3piOWxBalZCemZwanRIeGtad0FkNXItdnpvbnBhOUd4Y1pmTmRFLTFIOVNCc0txUVcxdnp2LUJlb3phTDZJbEh3Sk1oNmgwNE41US10bkZEWTl6S19mQkp6N2Y5SEJwMTAzemFya1HSAe8BQVVfeXFMT0Y4cGdsTW5lbkd6aHByT0JaR1ZEM25RV1FNQWd1RHp5WjYwclNDdEUzV1Z2WTJjVXdEdVgwVndWY3h2aDhjN1VpR3FqWmExV28yU3k4Y3p3RDkzQ0JXVGF1UXNiVzhPUnFCQnJSMXBiN2dPRGdCSlN3T2doZldpOUIyMEFqcDQ4Z0xmaXJBNkl2NmpJR2dLU0NtZGxZRnlWVkJ5SlMycWx1UXV4ZW9xSnZFTTgwdkRYR1NFUHY0THAyQjdUNTNXcm1nZWdIVmpOemI3ZDgxUHE3LXFkbjh5b25kbnNFSnZkQnZVOTVTTWs?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU1o3b3B1WWtIQzJNV3RKVFlVRlBnQ1NGYzdMeUxlSEdCZlZiejUyRE9wSWNZSGYtS3puR0dpb3VoVE5oakZFcWRUcEhnNjJSNmVWZkxMYW1lSVgwVkFESmtRczFlMmllLUYzbUtCa21DaWVVX3UxS2hVcW9tQmV1ZDRmSDM3ODA1WV9pcnZGWTVfY1htald1Ym1RcURKekljZmliUmx3bVU3NmMxVnl0b9IBtgFBVV95cUxOMkQ0M3FzMnhMWUVPdDRVaWNidFdqcTZaNHRXUGdNSFdVMnJIcGZvX1VwSUlEM2N2OHB5cmp5Rmtra2NVNXRWZXVEY0pDVkZ0NmhCR2RJOTV0N29XajFrUThLUkVPb2lZMUhUNl9RdTR2U1ZLeTEya09NU2NIWGRxWVpCQVc5NkRCdzd0RXRrN3NjQk0xNmpLdmEwZndSWGRMbDBwVmZ1SzNNSC1hLXhxaTFkLU1pUQ?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-13T03:36:00Z",
-      "likes": 17
-    },
-    {
-      "id": "p_gaming_news_442303731",
-      "title": "Звезда GTA VI хочет вернуть своего персонажа в DLC — многие игроки с ним согласны - iXBT.games",
-      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
-      "emoji": "🎮",
-      "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ3hWY2FfTERxeHpiQk4tSFhuT1hORV9sSXY2QjdFRzBPNENvc29ubGI5QlN2ZVFFd29KbDJDLWFKSGVPcXJRdU5YWk1aZVVqeEdoc0p6dmNQeHV6WkVKcUF3QzlXbUxtUnFMcXJUYmxwQXJ0WFVGV0ZZRk1MSFhjUlpZMlhKdURtNGZpV2NybDAxTWZOVnVUVlFxR3V3RFpieWRnUExBZHZLY08ydkhkSlVZTDUzZ1RCTUHSAb8BQVVfeXFMTk5Qb0hGZFZuUDU1LVRuVlFZeUJRMnZUVEQwV01aQUI3VFJEemJyUEdJUnU1R3NFV1owS2J4Yk9JSFlTR3BzcUQ3Rlg4RG4yeHBrQ25KeUttRmt6QTRNTFNGV2RLdWZZY1dOenRxdmNRZ01UcVk1YzVkV0FMOWowd0ZNTHBIUTNKMlNLNkpvVVhRbm15eGZtM1FIdlo1dk5TemliMFUzMndVVDlQQ0Q5ejBXdC1NVDQyTWhXcGhabjQ?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-13T02:52:00Z",
-      "likes": 9
-    },
-    {
-      "id": "p_gaming_news_2087939175",
-      "title": "Скандал с Cyberpunk 2077 не забыт — игроки не верят что графика The Witcher 4 будет выглядеть так ж…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
-      "emoji": "🎮",
-      "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNmJnMFJxWXBlTTR5MWxzOGVOQzlEd0h4WXdSeklIY2lRVDJ3Uk1lZkYwLTROOWdyYndOOWctWnVaOVZSMmtxckthM2M0M0FnaEdnTzBzdjVzWi1OcTNKNzFNLVBmYjJjZDNqbVBtaDdOS0tqWXpsa2xkbTUzSndza1NRTEEzUWN3LUxrMFMzcTA5REM3SWQ5SmhuNVlJQVBjN0Jmczh5S3d5ODB1blFnNXhET3lqeWxnSW1aMXVjdW9CNWItOThCMTVYMDYwTEpyNmViN19CazFqT1pDekZjTjJ3TkhwREkwTEJoSmQ5clJwcjdmb1HSAfsBQVVfeXFMTWJGVWR4TFhVb2FPQkJQSm1YSmVVcGFDbzctOVUyMUJmUnItek5BUmJPVURGSTZXV0ZwNGE0UWRHRG1GZG83c2pPdUU2U05VdldfTDZhNEtlMmcxa3JtaWE1ZHUwVERGaVNjVGt5aVI0dmlfVGtQM3g2Zkd0a18yZ2JMZWlveEZBR0JyOWotSTEyRVRnTFlLakU0Y2w3Qnh1V1B1dVRoUFlBU3JvaXZlSXBKZ3otU09pWGFoQlFVQ05maXVxSzhxbG56azd1SF9jeWx1bWEtY2EwOUtFZmhGTjJUamI3b04xN1JBbmtzOGhuTC1BRWNfMzFIWEU?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-13T02:46:00Z",
-      "likes": 46
-    },
-    {
-      "id": "p_gaming_news_144952643",
-      "title": "Упоминание Xbox Game Pass в трейлере ремейка Star Wars: Knights of the Old Republic оказалось ошибк…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: GameMAG.",
-      "emoji": "🎮",
-      "sourceName": "GameMAG",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPLXp5U2hUMWFpQzNEZlVoSlc5dGxxRU54RUp1UjZvSWtQSXgwVUlDeDl0VTQ3LWlSNy1udW9JWi1VQUlraEJyMGd5LW1xMzU2aFFaXzFtWFRVaE9mMGszT1pTVW9TTjU5UFlGRmZ0Vjh6ZGFtX3owb3AwMlRWOW1SNXM2cDNhSDA0cDlvak5pdGFPM1ZWQjhHU1paS19HYWEwOFRsZHZscmlHdTFXS0dNZ04tMVRiTEplMjRGMmZVYVdoWEZwS1VJeGZ0Zw?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-13T02:36:45Z",
-      "likes": 50
-    },
-    {
-      "id": "p_gaming_news_259278760",
-      "title": "Бесплатная Path of Exile 2 стартовала слабее премиальной версии в Steam, но затем полная версия ARP…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
-      "emoji": "🎮",
-      "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVHFqdGtnS09IeklVTmxZZW9sNVVzSzRVOFRma2E3Z3oyUV9wRWxPb0pzZ3ljYVJ6Q1U0dG0tV2lKZUgwSEhtQl9PYi1ZbnNrcVUxYXh1Z2lsUE1GLTZjeVBxMW5zb3BwWllOZy1tdzF1bDlENVVpalNhckJJS1V3allCNGxnSXJRV2s4anhnZ1l2OExYd0xiMmxJNDluR3BDVmdSbC1qaW9nSzhlczdGdm50R3g2NHlMRGFwYUhsdHhlOENVUkJuVUZRVFBhMTJUaHpWd19aNTJEalcwV0xYVzVSbXNLVWwwaTBUQ0FEU0zSAfYBQVVfeXFMTkNiLU9JU3gtRHdYaFBXUmhMX1Jyc2gtUVJOcmYxOXREcjQ2cjNlaTN1cEpKaUJzZlZVQlR5TXdGaXZVVnlLR1ZFSVZvQnlmU2poejJsYjdzYlNrSnVEQ2R5MGZrRG9zV19hd3NvaDYtUWF1cGpzYk82Sm94QTZVMWJzcDZEZ0Y1TXdaeThBc0NJVFd1enJEZWhnVU01RnUtLWM2NHp2X2FreW1FZTRldWh3eWJMX3RiSklwQWx1alFEd2duRTA3OG51Ym5SNDlKaE5jVk5vWWl0dDNfTWZ2N3A4aXNyTUpKTTdXRUhkZlVaV21KZ1B3?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-13T02:31:00Z",
-      "likes": 39
+      "publishedAt": "2026-12-13T05:32:00Z",
+      "likes": 88
     }
   ]
 }

@@ -1,9 +1,20 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-13T04:20:42.316830Z",
+  "updatedAt": "2026-12-13T06:29:13.006738Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cars_news_1742182033",
+      "title": "Москвич 5 до сих пор продают: что это за кроссовер и стоит ли брать - Carexpo.ru_ все авто на одном…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Carexpo.ru_ все авто на одном сайте.",
+      "emoji": "🚗",
+      "sourceName": "Carexpo.ru_ все авто на одном сайте",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVjFHM3pLanRQSkNycUU2Wmg0OGM1enIwYk1xaUJYQXhKWWZ3Q0VxQzhmYTNWWTl3YjRXeFB1UTROUnBWTV9BeXdNc19wQ3hkUFRyYmRHMGlnVWZaZ3RoM2xfZHlJb3I4OFZoZlFtNDNaWmZ4YkZRUnBMOXpaVHUzUWlJRVo1ZVFJ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T05:32:00Z",
+      "likes": 76
+    },
     {
       "id": "p_cars_news_4255162736",
       "title": "Медиасистему Lada Azimut переведут на российскую операционную систему «Аврора» - prospect.com.ru",
@@ -47,17 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-12T20:09:33Z",
       "likes": 27
-    },
-    {
-      "id": "p_cars_news_197704820",
-      "title": "Nissan X-Trail II Рестайлинг, 2014 - Авто.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
-      "emoji": "🚗",
-      "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iUC1fSVkxLVJyVmlNSjg4dmZQRkdKc3J4Vk9taU9DMHZWWFgtbkw0QWJubDl4MERoVXNseVZ5M2hld1l3S0p1TVlvVlI4Y3djd2FCSzFjUmlYX3YzaVBFdGxWV3RVUkROVzBMUEtOYmZBTzNE?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T19:54:43Z",
-      "likes": 55
     }
   ]
 }

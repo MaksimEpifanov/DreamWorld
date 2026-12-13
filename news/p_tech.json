@@ -1,9 +1,53 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-13T04:20:42.316830Z",
+  "updatedAt": "2026-12-13T06:29:13.006738Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_tech_news_660678089",
+      "title": "Российские ученые создали прототип искусственной сетчатки глаза - prospect.com.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "emoji": "💻",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWVNNQi1EbjhYclNqWTFBQWk3SVBPblN1dTNwX0F1bHo3MUdLOFlFWjBvZEg3TTJpSVZBcjlCZjJ5TGM5dFFFYnMtU1lQRzJ5blY0ZEJoUGhxYjhEeDV5RG02UHB3ckNyMzVnWi1YRTVOXzVsN0k2U2FYcTdycjdFc1FSMzNrQ3RHazU2eFNxeFA2N0tKQll0RXVPX29YQTNQaWlodXotZWxlNTA?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T05:24:08Z",
+      "likes": 66
+    },
+    {
+      "id": "p_tech_news_3189990768",
+      "title": "Освоение ключевых технологий во имя мира людей. - Vietnam.vn",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
+      "emoji": "💻",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0MGpWdVp4dG1XdnRQWGtxTWxySkl0MlFaVDhQTklyVEQ3M3VTZGlKMWxHZTdJQWFnM3pfajRIaHNBem5UOFhhYUZKT1VySkNMMWtBQUZwT1NUUmtlZ01Jdko3dE4yaFUxaHM4QWZEbm81dzF2TkZySlJSbXk?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T05:13:29Z",
+      "likes": 37
+    },
+    {
+      "id": "p_tech_news_469261268",
+      "title": "Лонг Сон, «король кешью», говорит: «Технологии искусственного интеллекта оказывают огромное влияние…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
+      "emoji": "💻",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQUpfWmdZVUJ3Y2JNTk9GbnlncFlwWHBDSWRNbElTbTItVGlwV2tjYmNJNWhaS2N3RER1VWFacllTTUxRTDV3Smtwb1loMmxsOVZoT1JaaUpmX2N2Y3JSVWRWbnZhZU5xcUdCODZWSE41aWR4NEFNT3A0WmZ1SkVHZEM3SUVSUFZpSmI2amdNTjUxR3NkVS13UDkyTC1BQ0U?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T05:05:35Z",
+      "likes": 85
+    },
+    {
+      "id": "p_tech_news_1908136585",
+      "title": "Владимир Овчинский: ИИ, квантовые технологии и киберугрозы - газета Завтра",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: газета Завтра.",
+      "emoji": "💻",
+      "sourceName": "газета Завтра",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KWERUNXRYZzJ3ZkczQ2NJUks1dmgwNFVQcU5lOUwxc3cyV1lsdTdWR2dObFNuc3RzZ1IxMzBYMGFBNzR1bWNVYUhOUmhfVFEzWElTcEYzUHEyZ0p6S09tQ083a2YzbWRzMGV5elJB?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T03:51:15Z",
+      "likes": 25
+    },
     {
       "id": "p_tech_news_309252189",
       "title": "Прогуляйтесь по пешеходной улице Хо Гуом и осмотрите 400 стендов с технологическими товарами. - Vie…",
@@ -14,50 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-13T03:33:04Z",
       "likes": 19
-    },
-    {
-      "id": "p_tech_news_1501469213",
-      "title": "Алмаз Шарман: как «живой интеллект» меняет жизнь казахстанцев - 365Info.kz",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: 365Info.kz.",
-      "emoji": "💻",
-      "sourceName": "365Info.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLRTVhdDNsQ2cwaXdlSWtrWFFZbHdINmdzQVRHRGg2RVo5N19YY0tLN2NkWTB3N2JzOWlXc0lpd1RONy1BcWRxRDNYc2ZNRmlJd3ByQngwMjVobTJ5Snpwdmh3SWFYWENy?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T03:24:53Z",
-      "likes": 39
-    },
-    {
-      "id": "p_tech_news_472751021",
-      "title": "ИИ и новые технологии в медицине — колонка Алмаза Шармана - tengrihealth.kz",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: tengrihealth.kz.",
-      "emoji": "💻",
-      "sourceName": "tengrihealth.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSTNUNUVQUUJFb2VVVkhwcHVwTHBoOHE5RVhyRG9kM2dJaWRLYWZzTmhXNW1DTnZ0VVFMcDJZcHlMU251eEZneXZpSHhCZGduMmk4bDBsN0JRaUQ0VE8ycHB6WUdDamgzR3ZnMXBEckUtcnlXZEw4YU90b3ZLQkZWaGMteVZyeTdNTk9HbUhkYlRZaUd1V1dmaA?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T03:15:00Z",
-      "likes": 79
-    },
-    {
-      "id": "p_tech_news_2882540638",
-      "title": "Новая беспроводная зарядка Samsung сможет заряжать смартфон, умные часы и наушники одновременно, но…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
-      "emoji": "💻",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVmFkbGcyVHNJMUVabWRRX2twRWl1SkludWdyZGpvZU5hMXgtMlVtY1BkcHo3V1dkVkM1aVQ0MmJCMHVudWdtdEtBUGp1U2tYR2YxYXd4dnRydUc4d2pJR3hBem45Y1FHaDU4VW5RWk12ZW5BR3Jxbmw3NXlYRm5obGxrZTBTR3BoZWIzTnp4NmtqTWdBUEVVckpvZlZqOExEc3hDZm9aeGp4RXlRN3J5VWpPblJBWUFibmtjWXZieDQzYW9YVWpaUnRFNXE1YzZsUUNoRmcyU1R3X01HTExPbzRMbGtETVRZV2VqbDNlS2VDY2tSdnU3b0o5Z9IBgAJBVV95cUxPeW83Mk41Z3JSTW9aYjNDemU1UnNOQ0dzdWh0bFdkT0ptdDQ3bGQ5OG1mZnRTRVBXV1MzR2FvTW80YTJuclJUNzFZU3I4OUhvcTZPTXpNZjlWNmNVQTEtQ0JiVTNsV3hLWERwLWRqa0RnTWtOcXI4dFYtalRxMGNESnNiR0p1NUhha0FGeUFWZm1NeGVpTDEtbGNMMmNDb3RFc0llQkNpcE84eTB0MVNRM0hjQW1mNnkyOUtrQkVQWlhVVXBhMExjMjQ5SlNFUGRreU9fYWlmWHpSWmtFTHl6bHVNbm45ejMzT2s5bFNZSXBsMF9XekRzb1lWeVZReGRX?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T23:54:00Z",
-      "likes": 19
-    },
-    {
-      "id": "p_tech_news_4268576441",
-      "title": "В МФТИ создали искусственный нейрон с тремя способами передачи данных - prospect.com.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
-      "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc0Z2Mll6ZFBGYlJnbUNadXoza0RYczlaVVhoM3IxNmdLWmgwRWsxNUtBM1hITlcwMks0VmFQX1pJc2FwT0VlNHhhMDZmT3d0THF0alJQZ2Y5c3NCckhhR2VaX3U1VldQVjZKdEx3aGMteDYyLWpzZjNEN2pQd01RemNQSlhsdHN6eFA3c1RSN3FoRHNJMEptbmNuYVNxWjFzTVFEVWhrcWlrR18tSXN5em5sVQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T23:28:44Z",
-      "likes": 12
     }
   ]
 }

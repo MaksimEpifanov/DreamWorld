@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-13T04:20:42.316830Z",
+  "updatedAt": "2026-12-13T06:29:13.006738Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_70174769",
-      "title": "«Колорадо» провел церемонию чествования Овечкина по ходу матча с «Вашингтоном» - Матч ТВ",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
+      "id": "p_sports_news_649007482",
+      "title": "НХЛ. Даллас забросил восемь шайб и разгромил Сент-Луис, победы Эдмонтона, Баффало, Миннесоты и Питт…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sportarena.ua.",
       "emoji": "⚽",
-      "sourceName": "Матч ТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWDNEZ01YVHdqWS11eENpbF9VQ3htekhTLXRhNi1uLWVDYTVlZ3h3el8zalU1dnplRDZNaWdGS3BBTGxLeDNjTG5HZ3djeUU4S1V2bUM2NHZjX21FLTU3NTZZV0xkWDR1WGNRak1JcmRoWGt3YWZjVjFxRnNiMEM4LTM0MVhGZEMwYkRJRFVyMlpoeWRDMUNteUZOcGlFRjkzYzlrTGtDdUpuRzQ0dTV5R1poajRmenJzektNakZNd1lWSDMwOER1Sg?oc=5",
+      "sourceName": "Sportarena.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaFFyVF85cmpoWGdNd2NpZl9tVWRELWVCY2tZbHJMZ0tfa2stcGZXeEV2dmVJb3NULU01TnRobkk0cGFrSy1jNlZQejJpV242RGVzOUFFTXpsN0FDVkpncy1oS251ZllSM3hETUVyem5wVHFSTmYwMHJwc015cWJRU3VLVWE5R2RoVkY1Yk5iT0g?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-13T04:09:41Z",
-      "likes": 12
+      "publishedAt": "2026-12-13T06:29:38Z",
+      "likes": 73
     },
     {
-      "id": "p_sports_news_3969427967",
-      "title": "«Торонто» обыграл «Вегас» в матче НХЛ, Марченко набрал два очка - Матч ТВ",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
+      "id": "p_sports_news_1047834554",
+      "title": "\"Талант быть лучшим\": Александр Овечкин снялся для обложки журнала VOICE - Sport5.by",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport5.by.",
       "emoji": "⚽",
-      "sourceName": "Матч ТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWXBKVFlXalI1Nk12UmZ6SjJOdFhPR3I3aDRJUkFDT3RhaWsxVGhCdG5GY3N5YnhVeDdNTmZndUUxVFM2cW15VmxUYWFmLXhRblZfRHRRVUJNWXhUSFhlbmkzRzR0WDZobmJUM2dmcE0tU1ZTenZRSFA5MUszS2hSNVRZMHJVaERrbU1OaVo2Tk0zZnZ1MWE1dVRncURCSWF3X2JrdEw4NXhwdldvM2Nr?oc=5",
+      "sourceName": "Sport5.by",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeFRtb1BOSVRUWEVDeS1OT0p4T0JlYzhuNXUzcGFrVVBJaFBUS0NwSElsbTFLRW5TTU4tRkp5cHhKYnZXQTFqekMxaXZvOWNmekJ2ZG9uVUNhYXdUM0p0SHVSa2xnRDRXek1hMmlrYW5VaDRoX1lwYVJlS1F4a2Z6Vl9wZ2xzZ1JzX09wTGNENV9kSTFxYmQ4UFEwTVphOHhMTUpucA?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-13T03:54:18Z",
-      "likes": 35
+      "publishedAt": "2026-12-13T06:29:26Z",
+      "likes": 85
     },
     {
-      "id": "p_sports_news_142993885",
-      "title": "«Даллас» обыграл «Сент-Луис» со счётом 8:4 в матче регулярного чемпионата НХЛ - StavkiPrognozy.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
+      "id": "p_sports_news_659125856",
+      "title": "«Торонто» одолел «Вегас» в овертайме. У Марченко — две передачи - Советский спорт",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Советский спорт.",
       "emoji": "⚽",
-      "sourceName": "StavkiPrognozy.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRkhaRU5Yak1LMC14ekRsOTVCZVhTb0gtaXJUbFBqNHo3VnVjSFJVS1VEX1NBbVhpT3cyM0ZJZHZURmF2R3k4X0FkcF94QTRCcTlrT2l4LU0td0ROLUI0RGhjWDV6bnpqUUVuMDQwMXdjeW5xTDhvS3hUV1RYeGZpWFB1N2k2REo2UVdVSWFad05xYmctblZaTUZpQ1BxdFpacE05VGNSQjBuUDVValN1THRtRW44QTY4b1M2REEzc0pmQQ?oc=5",
+      "sourceName": "Советский спорт",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaC1vSnk5QjRKVkdJbjNiTlM5UjV5YTU4bnNnMFlmc3hpZndKdGFWR2psRjh3d1pxdUNSMmQ5OGJaXzNiekFneU9lRXBxM1UyQTFOS2pKbmxQTkxEckNxakxxVzRxczBRT1VvcXJqUEdpWEVpdlBTdHZ2M19ucy1LM1J6RFprYUIzRExZTHNMaThrRjRaWTduNE1n?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-13T03:49:02Z",
-      "likes": 52
+      "publishedAt": "2026-12-13T06:25:00Z",
+      "likes": 66
     },
     {
-      "id": "p_sports_news_246042180",
-      "title": "«Коламбус» — «Монреаль»: видеообзор матча - sport-express.net",
+      "id": "p_sports_news_3660921062",
+      "title": "Лучшие снайперы НХЛ на 13 декабря: Драйзайтль — первый, Капризов делит четвертое место с Макдэвидом…",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
       "emoji": "⚽",
       "sourceName": "sport-express.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVWhaQUN5LVV5NHlsVFF3Si1HOTEtZks4cVFXbF8xS29jTVVfd2xiTk1ZLW5lU0hvQjBHQWd5MlQ2eF9mMDktUXQ1akN6WFZEZTAzcFk3SUtNNjBDTWZtNEFndE5tWU9tWndvOWFXRERaN191UlF6QzRrV1Yyajd2ZTdDamsyMTZta1pLYkhaUUF6bWpiSkhHb1ZDZVNWWjhnV3JpX1BuTTRtQnlwMjY0?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWWY3cnhmUzNFeDhtajFLc1NyZmJHUWV5SVVfM3UxUE9RT1RUbm9nUS1IdDI4cDJXS01IN3Z1clJJZ0ZyM21waGt2WWJpcmVEOU5oYXhMa1A5cTloWkZ6ZC10d0szX3I3U1VtM1FRWTNBdGNBT1phcmZTWVhWdGZKUVFYZEplNGVTbktwSlQzNUhXM0xZSHJ4OHF1X3d6T0tDT0RBaVdRTHQ0UnNXRHJlbHRyeWtlZ1FKdnI0TEY5LWZEOXJHYXQxeUVPYUZCNGRzY1hYRzRwOU1kLTBBdGlqOGZ1Wk9FTTZFZVRpN1g3elVZeW1MUmNUWk04YllaUQ?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-13T03:30:00Z",
-      "likes": 80
+      "publishedAt": "2026-12-13T06:20:01Z",
+      "likes": 30
     },
     {
-      "id": "p_sports_news_1333489464",
-      "title": "Кросби сравнялся с Овечкиным по сезонам с 10 и более голами в НХЛ - sport-express.net",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
+      "id": "p_sports_news_4128986683",
+      "title": "Таблица бомбардиров НХЛ на 13 декабря 2026 года - Allhockey.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Allhockey.ru.",
       "emoji": "⚽",
-      "sourceName": "sport-express.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZXU0VC1mQXhUME9KVVVOTEpqOEdKbzExX1h4UUxrYm5JN2J1S3VfakdyUmVFSGI3eDZlQ2xIS1IzaW9pNUJweWs3X0FYdGUtMEJORWNwMzQ2Vk1JMDdjbERiV3Q3UHF1QkQwUm1VVVBDMU1Rd0oxQmMyZTYtcTBUTkNkWENHMHR6UGx6VE1OZk8zV2V2c1FxWHhhb2pudHpkc3hqeVlYUzBPOFN6NF9xRmNJcVZyb0lDd1FteVVPQnM?oc=5",
+      "sourceName": "Allhockey.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOak5sTGZscnVRREw2NWJ4OXhmQnNjODhUbE1pVm1TSlYtR0xZTzFxVXp1SWt3TzBuTlFQajc0c2ZVUDVrdHFqYTJCanNoVURHNnk5cVRHRktocVBPaG93QlpOYnRnZlotLXpCcXI2ODhTNWUzMkh6Rmd5MDdqZVhRcGd5MW1tUkZXWk1sQ0diQdIBjgFBVV95cUxNSHFlYzZyV1ptaVhGR1BOODl1NkJ1MkdUVWpxQURQYkpKRWd4TTlVX3NlWlhuRHFsM01UXzI0UnhMZ3VaT3NEakhCeDJxM2RGaDZ6SmdKbHR4OTZLX2NtUXZYbjJlNW9ja1ZSeVFmR1ZJMElWdmM4Sy1wZ05leDZtU2ZTV0hsaER0VEh1d2VR?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-13T03:23:00Z",
-      "likes": 89
+      "publishedAt": "2026-12-13T06:10:00Z",
+      "likes": 90
     }
   ]
 }

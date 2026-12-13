@@ -1,9 +1,20 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-13T04:20:42.316830Z",
+  "updatedAt": "2026-12-13T06:29:13.006738Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_3525185328",
+      "title": "Fitch повысило прогноз роста мировой экономики до 2,8% в 2026 году - ЕвроСМИ",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: ЕвроСМИ.",
+      "emoji": "💰",
+      "sourceName": "ЕвроСМИ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa1VDQ0wwMmhjdmhmcVpuVjF2UFNHZW9wZ0RjWG4yQ252TXp0d0M3V21vak9wVlZ0SWQ1eF9Ba1R4UWRzaTFPRDFBS2hqVDlKY2w3TklkRVoyWXZtMFNJMUhrSG1ySm5oaFlsTnpfZWhFQ3N5OU9Gb0lJRzBUUjRnbkhBM2hKTF9sSk9mSXFFRm5WMVV0S29hXzBTVGhWcEgyQkxZQklSNA?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T04:00:00Z",
+      "likes": 14
+    },
     {
       "id": "p_finance_news_1778728051",
       "title": "Дать или не дать, а если дать, то как? - О выделении бюджетных денег частнику спорили депутаты обла…",
@@ -27,6 +38,17 @@
       "likes": 91
     },
     {
+      "id": "p_finance_news_2823954939",
+      "title": "Для достижения целевого показателя доходов бюджета на 2026 год провинции Ниньбинь необходимо собрат…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
+      "emoji": "💰",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMlhvSHRZajZCVFBlM0t6SlRqNm9wY0ctTzluSnhKOWxteFluM1FYOFI2aDhDMkZzMmp1TE02TFdRSTQ0eUdGX2RBMTFvZG5VaURwVHY0dWp6UEo3dnhwZzFLZnNXN1RhOFo1RExZMUY1X0h5T2w1NHdyQU9GanNqOXl6N2VaU3hWd1dwbUROVXN4R1IwZGFKcmxNODhYUVhx?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-12T09:19:43Z",
+      "likes": 70
+    },
+    {
       "id": "p_finance_news_586910831",
       "title": "Народное собрание Болгарии утвердило бюджет на 2027 год - InvestFuture",
       "summary": "Бюджет, накопления и инвестиции без воды. Источник: InvestFuture.",
@@ -36,28 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-12T07:48:05Z",
       "likes": 6
-    },
-    {
-      "id": "p_finance_news_1971041181",
-      "title": "Финансовый гороскоп на неделю: Ракам навести порядок в документах, Львам отложить вложения - Irkuts…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: IrkutskMedia.",
-      "emoji": "💰",
-      "sourceName": "IrkutskMedia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mY2Y5US16OHYzNlozTjR1a0FmN09uN1Z3bkI3T0xaQm83bF81aW5HYUk3UHkxWm00aGMxOGdDcm5FdGZxTFY5Vl9fRGJBQQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T06:30:00Z",
-      "likes": 10
-    },
-    {
-      "id": "p_finance_news_342157012",
-      "title": "«Главная ошибка — пытаться сильно увеличить сбережения». Финансовый аналитик рассказала, как убереч…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: 86.ру.",
-      "emoji": "💰",
-      "sourceName": "86.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wUWJxNkRnNkZfY2k0b3pDUW42N2RhRkp0MXYwcUxxcEdrMFd5cnRzVUcxem0yUWpTenBYYkhZVmRpU2VLYS1jTTJTVWl3LV85UmM5VVZxU2RMcHFfeWc?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T05:00:26Z",
-      "likes": 46
     }
   ]
 }

@@ -1,19 +1,30 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-13T04:20:42.316830Z",
+  "updatedAt": "2026-12-13T06:29:13.006738Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_psychology_news_8662490",
+      "id": "p_psychology_news_1754944834",
+      "title": "Врач Махова сняла вопрос о том, когда покупки становятся зависимостью - Брянская Губерния",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Брянская Губерния.",
+      "emoji": "🧠",
+      "sourceName": "Брянская Губерния",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE50UGpIYmRuYVlXWUlFQlQ0ZEQtTUpzVDF4RGZhb0xONl9lNDZjTkRqVDJqQlYtUEFBblFXd2U4VkZzV09ONm13NGVjMTVPRkE?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-13T05:06:34Z",
+      "likes": 62
+    },
+    {
+      "id": "p_psychology_news_3109749805",
       "title": "Что означает, когда человек слушает одну и ту же песню на повторе: объяснение психологов - News Tel…",
       "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: News Telegraf.",
       "emoji": "🧠",
       "sourceName": "News Telegraf",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWi1UaG5kWHVWR2hqUWZJUS1EMV9IbUozd0VnalRlNkRSMzFFUnNtZzhjRmNlUEJ3RFRaamlDQ3N6U0VzTGJETEZCV1NkU2I5Rnp3d0ZhVU1LZnZqQ1ZfRFdrVlNOU1hjVjNHN0VkR285b20tbVBZLWNNSTlzVm9JVGI0Y29mOE05UkhaZ2tpVG0zcXV1NU5mV3ptMXJsN3lxc3lJdWUtZ1lEeWFXUXM1RUdXci1SRGFUT3pOZkRtSzdVMkdXeHB6dW93?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWi1UaG5kWHVWR2hqUWZJUS1EMV9IbUozd0VnalRlNkRSMzFFUnNtZzhjRmNlUEJ3RFRaamlDQ3N6U0VzTGJETEZCV1NkU2I5Rnp3d0ZhVU1LZnZqQ1ZfRFdrVlNOU1hjVjNHN0VkR285b20tbVBZLWNNSTlzVm9JVGI0Y29mOE05UkhaZ2tpVG0zcXV1NU5mV3ptMXJsN3lxc3lJdWUtZ1lEeWFXUXM1RUdXci1SRGFUT3pOZkRtSzdVMkdXeHB6dW930gHPAUFVX3lxTE1iQ3Z3NUdZYWdXOUxmQXVjcXVqa2FVV21RWXFLMTBQejcwekR0NXIxNzI1TWx4Q3Bwa0MxelpRZzM0U2xZREstbG5mcU9rMFlockN5MGVyaXZUazlEWVgtb3h0bWk4UW9GR3VjSUpTM3NOSFNzalZUYVh5aVBoN01ZdFNYbVp0TmdfZWZkWm5iUF9DUDNJSVlza1JEbU1DZ0pCR2FLTGxXaU1wR1ZibW5CUUswX0FNQmV1MzdzNlJrejhXMDVyaDJDOF9nbk50aw?oc=5",
       "tag": "Книги",
       "publishedAt": "2026-12-13T00:33:13Z",
-      "likes": 9
+      "likes": 23
     },
     {
       "id": "p_psychology_news_4224660748",
@@ -25,17 +36,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-12T20:39:53Z",
       "likes": 10
-    },
-    {
-      "id": "p_psychology_news_1694446645",
-      "title": "Популярные продукты связали с усилением симптомов депрессии - Наука Mail",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Наука Mail.",
-      "emoji": "🧠",
-      "sourceName": "Наука Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc0REQ3ptSkdQUWs5RG1SaEtjWmFHQlhwM1JCV0Zla0ZwblcxcWYwWUVIb1VDN19VMXl5LUJrbzg0Yk5wR0xDTm5CUXdQdlJFVW93NWhJLU5QaHRkNENGeVhZTlFSc1B5NHotZlVwbjRENFNaSWtaaVZpTEo3MlZTNktuMUx2Q2huRzhvV2NXNXlLZG9oUmMyTV9CRjJZVjA2?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-12T14:01:22Z",
-      "likes": 11
     },
     {
       "id": "p_psychology_news_2991458023",

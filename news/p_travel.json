@@ -1,9 +1,20 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-13T04:20:42.316830Z",
+  "updatedAt": "2026-12-13T06:29:13.006738Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_travel_news_394193340",
+      "title": "Сыроварни и фермы Подмосковья: куда поехать на экскурсии и дегустацию - Ведомости",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Ведомости.",
+      "emoji": "✈️",
+      "sourceName": "Ведомости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Db1VaSUVncWFfcDVoaDNXQy1hTXE1NUxzMG8zMVdrQjBqRzN6Q2dVY2pCN2FLcnc1SVlXRXdzSUl6SUozaVRUY25yMXZmZ05FSVRTZmVVUlRGOEtBVDg1WWp6Z293WEdDU1E3eDZzZjlyZlk?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-13T06:23:26Z",
+      "likes": 59
+    },
     {
       "id": "p_travel_news_362897287",
       "title": "Женщина более двух лет \"носит мусор\", очищая альпинистский маршрут на горе Ба Ден. - Vietnam.vn",
@@ -16,15 +27,15 @@
       "likes": 18
     },
     {
-      "id": "p_travel_news_345134089",
+      "id": "p_travel_news_1515945612",
       "title": "Офисы вымирают, туры продают из дома: как меняется рынок турагентств и чего ждать туристам - Tourpr…",
       "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Tourprom.",
       "emoji": "✈️",
       "sourceName": "Tourprom",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE41ZDlqdy11aU90SnFCbDcxaFFtcGtxVTUxMDhLMjV4d293VEN0SDJqVkpxd2dMSHcxYnc4ck1kb1l3TmJYNVg4d3BB?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50MGpYOUpyaHFyV0FqN3M0bTFLMTBNSTY2bXA1UkZpQ0NrTkdRVzloYWNpanhyanZMZGRHSmFnLUQwX1NhSGVLSkY2OA?oc=5",
       "tag": "Путешествия",
       "publishedAt": "2026-12-13T04:04:44Z",
-      "likes": 18
+      "likes": 71
     },
     {
       "id": "p_travel_news_3111290229",
@@ -47,17 +58,6 @@
       "tag": "Путешествия",
       "publishedAt": "2026-12-13T01:47:31Z",
       "likes": 52
-    },
-    {
-      "id": "p_travel_news_3523722730",
-      "title": "Семья бизнесмена из Хошимина потратила 1,5 миллиарда донгов на поездку, чтобы отпраздновать Новый 2…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
-      "emoji": "✈️",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOXp5MHp0VkNVWjNScDdWWUIyMlZfRjczTUNVOTRLU05uZDRWOVg2amNSbWVhTWV5a3R2eVBNVHFFeGpzR0tJYlhySkpuaTJMdjBMY0RIeHZpWHdQMVplNmdCZlJWcUp0MlhiZ1pGdlZ3M1JIcmd5TXhIVTBzaHp4eTI2bWh1SEJuQ0hlRzJXOVVOQm1nMTZEQzZB?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-12T23:36:02Z",
-      "likes": 89
     }
   ]
 }

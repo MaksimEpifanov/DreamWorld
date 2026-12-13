@@ -1,9 +1,31 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-13T04:20:42.316830Z",
+  "updatedAt": "2026-12-13T06:29:13.006738Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_2814412107",
+      "title": "Чтобы стать счастливыми, этим людям просто необходимо завести домашнее животное - Доктор Питер",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Доктор Питер.",
+      "emoji": "🐾",
+      "sourceName": "Доктор Питер",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZTI0eS1GOHFiZTRkUm81RHRydTdEQWVoeGxveG9vZks0UmdBYlFmelBEaEpiX1BpckM2b0JFZ3pDQnVWSG9yTVlkNEFqSDkzbWhRT1JvUnc3b296cEZQdHY3ZTJWOXZPTDhpdktXc1dBOTZWd0ZXZzVuc2dpV1VJX3ZiVGhiNElTQ2NpZ0lWcHJfRzI0ZlVyY3RpWkdsTXczSUttNG56NV9oalU0UGVvc1FuWHFnR2s5T2p2cEFMVkVIRzFQYk5qeVB6Y0c?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-13T06:03:38Z",
+      "likes": 5
+    },
+    {
+      "id": "p_animals_news_1621254166",
+      "title": "Samsung выпустила Galaxy SmartTag3 для отслеживания активности и сна домашних животных - Optimism.kz",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Optimism.kz.",
+      "emoji": "🐾",
+      "sourceName": "Optimism.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSGEwb3VQd0hkSDIwTFpyd3AwWXp2YTV3bG5kOEJuWklKdjlKd0d0WGNPNG1GNzk1Vjd6QUNiemU0RTNTbHhlWTItdno0R2JPMFdEY1FXbXRpTE5ROEt0UFhwQmdjdUdQLTF3eElvT3ZFWnRUVG53QTZ4bHBad3hRdjNTOVhRT2c2eWwzTHQyTURkN3RPemh4Yzc1aGNfaFZBMDYxOVd6d2p0Nm01VDBMaS1vZGFpMXpIbW51TlNmNkc?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-13T05:17:03Z",
+      "likes": 87
+    },
     {
       "id": "p_animals_news_1433173767",
       "title": "В Саранске стартует акция «Снежный Гав» в помощь бездомным животным - Инфо РМ",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-12T13:51:20Z",
       "likes": 82
-    },
-    {
-      "id": "p_animals_news_4270494760",
-      "title": "Как защитить домашних питомцев от зимних холодов: опыт служебных собак пограничников - Inkorr",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Inkorr.",
-      "emoji": "🐾",
-      "sourceName": "Inkorr",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQR0Y5Tkd6Zmw5bWo5ZU00a1hSOGI4SWxEY3ZZeW9TbG1sd05NaVgwdkdndUtvRnFndWlUcGhSbjlSM3haRHRlRy1Tek4tdF9BX29qQjlCdFZOajRpQXd6emh1VFpia3RHSkFQeC1ud3VHbjI0c0lNZHVOdWhsTmtvZ0tFTHo0eEhTdS1ycmk5OEN0SjRsSXdpcU1lV2l3a2pSUGQ1VUFxR0hzdlg3d3pHQlNzd0VQUm5rNS1OY0xtY3RWTDhzYWfSAcsBQVVfeXFMUEUyZWlvNXNWb2xTMFAyVUZ5alVaQmNoa3VpbjNtTnZQT2U5alNtc1UtMktEYW1sUVVHSmIxamVIVi1qLV8xUFBqYmRkYVMxZVp3ejdWU21WUnluczZQQ2psaGVIZHJkalVVY0pLUjhIeWNGZ3dOMVJFUG5VUk5RMEFJOUhkclZlbWhhb1VvZXpBeVhSQmZoQVR4dW1yRVVESGZEd2NTUy10Z2ZYaTQyRENiYkRVZDVjMmZkM2d6Um12ZzVTRll3ODZnVjQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-12T12:28:22Z",
-      "likes": 81
-    },
-    {
-      "id": "p_animals_news_1522546191",
-      "title": "С заботой о братьях меньших. В МЖКХ разъяснили новые подходы к отлову животных - Газета «Березинска…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Газета «Березинская панорама.",
-      "emoji": "🐾",
-      "sourceName": "Газета «Березинская панорама",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa3piZVNJakhlUXZPeFAzZHhwcEN3bHV5M0tIdjc2U1JDWmF3RGh3T0hieVNzMmZjTTVodnlodzNEVWhsaTJ1clM0Mklac3R0Q1RZaEpDRUFDb0pLVlJNS0NuRVVlNnE5ZkZDemk1N2toa256cFhnRURBVXV2YlZIMWdGZjdtal9qZVFMNV9SNDFma1ozcnhxR3Z2aktleGVkTi04amxvRHc2eGdWNVcxOUY1dXVFWFNHcG5Yb2JkeVNIMXd0a1h5dXNLYkt6Q1gxWTFn?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-12T09:10:58Z",
-      "likes": 84
     }
   ]
 }

@@ -1,9 +1,42 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-13T04:20:42.316830Z",
+  "updatedAt": "2026-12-13T06:29:13.006738Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_art_news_3698142010",
+      "title": "Основоположник омского археоарта. 100 лет назад родился художник Николай Третьяков - Медиа «Трамплин",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Медиа «Трамплин.",
+      "emoji": "🎨",
+      "sourceName": "Медиа «Трамплин",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBGbmJIZm1DelI5eUNxOV82alVfNEVkQTQzNUZpTUxpTkZmNlhBMjhzd3dYN2lPSmVNWUZjTHFsT1RsNmc2cXkxSXln?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-13T06:30:12Z",
+      "likes": 74
+    },
+    {
+      "id": "p_art_news_1587363415",
+      "title": "Гертруда Дюби-Мюллер и её коллекция на выставке в Базеле - SWI swissinfo.ch",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: SWI swissinfo.ch.",
+      "emoji": "🎨",
+      "sourceName": "SWI swissinfo.ch",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAVBVV95cUxNbkxEUU82VzdJTlFfcjljdzFpVVhjTERMVjFEVWJjdTNqNHlYNHpOUDdhem9GM2I1WTFOTXZEbkhFS3ZfTVBnUC1Rbld6b1ZGbTZERmFKY18wZTBWcUZ3ZUNDVnN6QVFBdWZ1VDhPelBlbEVUa2xjQWl5YnQtSlQ4SWp3b3Q2TEt5b3BYbnJtV2w5azVaMG9JTW93Vmh6X1V4X3BielVFcWl2eDBDODJ4SmNPRUdYcURfcmxjcUo4a1ZCaFdGakhVcFNoZGVGUHRMeVZURzBjclpJQmFLRjZYR1MySVZBQUNndWo5ejIwRjB4UnlBZTE2dVhNa0lZZ2thOXduYW45QTJDS0I4WWRNeThqRkpYby1rUUF2Y1hNV3ZzRG1UczdrbnpySVNuUWVsbHI2ZVJoSXVqTWE0dElsQnhNdF9jUkRnamktRDZaeXJTSFdkX2FJZVRQQ01MT1FrQm5PWWJYZk1obXZCVlhYOVo2VlQ2blhZRHV5UjNiT19mdW5aUS1xSi1WMEJ5ZklidmJSQ3FiVTM1bGw4OFBlczByWWxqM0NLcXdQLVBUdF9vQ2JjS1FHN0ktWktVOHQwWmFIQ1hFeFIwQy1CZ0xBNktER0k5Z3V1R1NMSTlUUE1jY3lnVUc1RTJEdlNmYWdPM21wbTZPZVJyU0pUUkRrbzhMR3d4WERibzNSdzJCUFhDeml3V3RSbktacjFUc09GR2dJZ2RMU1dfTW5CSHBkcWRkM29yM011U3U3OE5Da3ZjUUI2X3ViZkRJaFhGYVJFNVVLclplZGFwSi1ockl4bDBhX21leDVUY2JTY3E1bzFJTnQ0S1FTMy1GWW12dXdaNmVZdg?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-13T06:00:00Z",
+      "likes": 55
+    },
+    {
+      "id": "p_art_news_353474243",
+      "title": "В Крымском краеведческом музее состоялась презентация выставки картин педагогов-художников - Призыв",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Призыв.",
+      "emoji": "🎨",
+      "sourceName": "Призыв",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU2tES0l5TnItOEV3U1lPcXVzU1hOSHRiQlRoVzJyZURNeWJ4UFd0X1BrWGxTVjQ4dDJsOUtkVzBFNm9BTFc1alEtaDlvRFYzbUNPR18yeklIY1QxY2k3TjZiSDctb010UlZnRHJCYTNWLTBMMHE4aUtDcWdqcHdfc1h3WldYeGg3MzlNMTdfaDdBdERCbDBzc3FubXlpeEQ3SmlibG0xRzdGeERrb2dKVmdsbFZHaUlGZVNmWWhDTXlTRnlMeEJicW80WXlIendTaG5GZUh0aGdtQQ?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-13T05:51:51Z",
+      "likes": 40
+    },
     {
       "id": "p_art_news_3013651647",
       "title": "Новости - Галерея MYTH назвала 14 участников первой триеннале «Мифологема» - РЕВИЗОР.РУ",
@@ -25,39 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-12T21:43:27Z",
       "likes": 38
-    },
-    {
-      "id": "p_art_news_1418339446",
-      "title": "Вход через ювелирную лавку: как клиент ювелирного дома неожиданно попал на выставку - ART Узел",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: ART Узел.",
-      "emoji": "🎨",
-      "sourceName": "ART Узел",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLWpaYXlZTUkxWVhNMTRzWHhMVXlObGhxSGd4MkVCSmFuNGhVZlZjOTl2YzRuNFFPX2ZiemVHNnlkcGJ6X0ZvcnJ1Rk1uczlUc01kVk1rVHZ6OTVqYS1mTzQycmE4c2FIVFBnMFZzcFNjamxaR1duZnE5ZFFsenVlSUZVOVdKUDRsV2dtcFhlcVhzVmg2WlE0Mi1oZlowa2t5QS1IVndXLVhKWlBEcy1idUxlSHN5Zw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-12T21:07:49Z",
-      "likes": 15
-    },
-    {
-      "id": "p_art_news_1177422319",
-      "title": "В Музее Фаберже показали возвращённую в Россию коллекцию портсигаров - dp.ru",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: dp.ru.",
-      "emoji": "🎨",
-      "sourceName": "dp.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFcWpDZjE4Ti1BazQ4aEJYM1VKeXlpcHg3V0RNeEtfNldMTWlqUHZvc2lXZFJCTHFrNGk0STA4dFdVWUZyc3k5WHFnTkVIaGc2MTdhZEllbEhOeXBLQ29vY1E1X05rbElsQUlGQlJ4RXVvc0ozWENMZEtwWkxoZ9IBiAFBVV95cUxPRE5xbmx2bGtTdkp5bWluY0ZaLWdGTFlyUXJxOXZ1VXJtd1Q0WjU4VUdiVGV0RHpZODQtcC1nSWVHc3NvQ0tvd005a1BOSWo3bndaQ0wzSUJXVTRiOGY0czV2cXVNSnA1ajRhVmZpUEhnOEdrdDlnX19hWkZ3UDJTYmFDRE4xNE94?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-12T17:57:00Z",
-      "likes": 71
-    },
-    {
-      "id": "p_art_news_17466305",
-      "title": "Умер известный алтайский художник Николай Острицов - prospect.com.ru",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: prospect.com.ru.",
-      "emoji": "🎨",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUDdNZzBsWG5DUFpiYjhIbHZVVTVJMjNNeVNKSXdKeklsTVJwNDN3dTZGZW05LW1iMEN2dThoenFIREFKaFZFdWFBNXlKUWFBNm80YmktaTZ6aHlHcHlhOGJXclItVjdnalQwWVo1MmFlQ0xvMFpzejB0MjB2OS1TQndYeGMxNUY3NUZ1YUphRGZEcllZbENlVQ?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-12T17:01:42Z",
-      "likes": 82
     }
   ]
 }
