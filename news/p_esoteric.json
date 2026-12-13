@@ -1,6 +1,6 @@
 {
   "planetId": "p_esoteric",
-  "updatedAt": "2026-12-12T19:41:56.568749Z",
+  "updatedAt": "2026-12-13T00:00:42.488465Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -14,6 +14,17 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-12T16:00:00Z",
       "likes": 29
+    },
+    {
+      "id": "p_esoteric_news_2135801673",
+      "title": "Гороскоп на 13 декабря 2026 г. Скорпионам пора отпустить переживания, Львам — завершить дела - Meta…",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Meta.ua.",
+      "emoji": "🔮",
+      "sourceName": "Meta.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON1l3M29Tekh4QVNlckV3b2dpUXJsUXA3VlFkd1VSMmNTNGdNWExzVDUyOHJPMzk2LUxqaXdXZ2VZRHlCQkFNdnBjN0xVYmxxcTNSS2UtZkZwYkFQaDhzYVJ2a1k4c19Zc25KYXVZLXdfNFFuZWw2THJnanZRdGNfNUxNdGtjV2pXZk53bUFHTkpMTkFSNk9SX3JDSDY0QV9MZlRRNldvRjM0X2t1a05KQVA4RWZMcklwRFhhQmVXckdJN0ItQk5rVTNsbw?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-12T15:30:00Z",
+      "likes": 64
     },
     {
       "id": "p_esoteric_news_880138740",
@@ -47,17 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-12T06:20:00Z",
       "likes": 47
-    },
-    {
-      "id": "p_esoteric_news_896994895",
-      "title": "Три знака Зодиака, которые не держатся за прошлое - Cursorinfo",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Cursorinfo.",
-      "emoji": "🔮",
-      "sourceName": "Cursorinfo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX2lZallFd3B4ejlUSWFjXzRrekR0bllqaU01bVpQeVpRbFNfS1k5cU54UmhFRC1SWDVvTjFUbDF3VkdFTm9iUFFPeUZLVmU4TWVRZkxrbEZ3dHZtcFRvU1VYWG5aTUw0LVN2bEZHcG1XanF5UVhkaUhkWEtENGdObW1HcVk0bzllWE1VZXlxRUl5dFRKOEHSAZYBQVVfeXFMT19pWWpZRXdweHo5VElhY180a3pEdG5ZamlNNW1aUHlaUWxTX0tZOXFOeFJoRUQtUlg1b04xVGwxd1ZHRU5vYlBRT3lGS1ZlOE1lUWZMa2xGd3R2bXBUb1NVWFhuWk1MNC1TdmxGR3BtV2pxeVFYZGlIZFhLRDRnTm1tR3FZNG85ZVhNVWV5cUVJeXRUSjhB?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-12T05:01:39Z",
-      "likes": 45
     }
   ]
 }

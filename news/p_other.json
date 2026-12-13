@@ -1,9 +1,20 @@
 {
   "planetId": "p_other",
-  "updatedAt": "2026-12-12T19:41:56.568749Z",
-  "source": "bing-rss",
+  "updatedAt": "2026-12-13T00:00:42.488465Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_other_news_3779475377",
+      "title": "Макарошки и таракашки: бийчанка рассказала о своих необычных увлечениях - Бийский рабочий",
+      "summary": "Необычные увлечения и темы вне списка. Источник: Бийский рабочий.",
+      "emoji": "✨",
+      "sourceName": "Бийский рабочий",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWHVxcTdyVzhMY2lDX3RhYzZtRjBRT3N6MkhlUXlZZS1JSURzVnN2SEp5VWoxYnB5WnAyRzRWbWlnaHNZU19xUjJZTVdGTTF3WDJUX1loSmFOMGcxenBlSkUydFBTN011a3BnYWdYRGF6bUh4MjdyN0tCZ0JoTjBBaWFhZWt1M1o2X3NraGVnaDZDMFZqR3pLS3dCVndNTHVhU1ltdzVMaHdZeFRUTGNVb1ZtbnNpeFgw0gGmAUFVX3lxTE1HLWNUSm1nU1prazdTa3R3MTNaNnRIVEtHQ3VUX2JReGl5aVhBZnE2YVZCa0drSnJXVGg0V21ENmt1dkJtMzFXOEI5MmliZlZ3cDc1V0hFUU1pZTJDWDkwSXoxaTc2NnhSNkEwNXdYOFBueFhHMHg1QjFzcnpuRDJQSEZ4RVZ0VjJhSUpJc3hKc3ltVHNFSDlnSmN1MlhmOVJzNnVvYWc?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-13T00:05:14Z",
+      "likes": 74
+    },
     {
       "id": "p_other_news_533308097",
       "title": "Забота о кирпичах. Какие необычные хобби появляются у молодежи в мире",
@@ -47,17 +58,6 @@
       "tag": "Игры",
       "publishedAt": "2025-09-22T01:00:00Z",
       "likes": 17
-    },
-    {
-      "id": "p_other_news_2063185312",
-      "title": "Лера Кудрявцева показала необычное увлечение 6-летней дочери",
-      "summary": "Необычные увлечения и темы вне списка. Источник: muz-tv.",
-      "emoji": "✨",
-      "sourceName": "muz-tv",
-      "sourceUrl": "https://muz-tv.ru/news/lera-kudryavceva-pokazala-neobychnoe-uvlechenie-6-letney-docheri/",
-      "tag": "Игры",
-      "publishedAt": "2025-07-18T23:49:00Z",
-      "likes": 11
     }
   ]
 }

@@ -1,9 +1,20 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-12T19:41:56.568749Z",
+  "updatedAt": "2026-12-13T00:00:42.488465Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_260107081",
+      "title": "Декабрь на даче не пауза, а перезагрузка: как превратить подоконник в мини‑огород - Правда.Ру",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Правда.Ру.",
+      "emoji": "🌱",
+      "sourceName": "Правда.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UY2pyLVJ5cEU2aVlnU21aY2prR3BFQVJPeXFpWC0wNTlvWXl6VC1adGx3WWxIVmloRFBfbEdYekMwTWN3eTl3QWhJUzA5WUdINnJzQkIyXzc5d1RHSkxyTkJVU25iZF84dF8zY1ZoM1NEYzVpanc?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-12T21:22:50Z",
+      "likes": 92
+    },
     {
       "id": "p_gardening_news_936854365",
       "title": "Урожай ведрами — 6 лучших сортов перца для теплицы: толстые стенки, сахарный вкус - EAOMedia",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-12T04:20:00Z",
       "likes": 10
-    },
-    {
-      "id": "p_gardening_news_982665926",
-      "title": "Лунный календарь садовода и огородника на 12 декабря 2026 года - Погода Mail",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Погода Mail.",
-      "emoji": "🌱",
-      "sourceName": "Погода Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4cGF3eGhGYUZwM243OG5hT1pPN1N6RXlTM1RLUFdJLW1ITHA3RGhzaTkzeElOOUtGNzdYdldzRFdrVXU4SU5JS1hoRXA2QQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-12T03:00:04Z",
-      "likes": 28
     }
   ]
 }

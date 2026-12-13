@@ -1,9 +1,31 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-12T19:41:56.568749Z",
+  "updatedAt": "2026-12-13T00:00:42.488465Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_travel_news_3523722730",
+      "title": "Семья бизнесмена из Хошимина потратила 1,5 миллиарда донгов на поездку, чтобы отпраздновать Новый 2…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
+      "emoji": "✈️",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOXp5MHp0VkNVWjNScDdWWUIyMlZfRjczTUNVOTRLU05uZDRWOVg2amNSbWVhTWV5a3R2eVBNVHFFeGpzR0tJYlhySkpuaTJMdjBMY0RIeHZpWHdQMVplNmdCZlJWcUp0MlhiZ1pGdlZ3M1JIcmd5TXhIVTBzaHp4eTI2bWh1SEJuQ0hlRzJXOVVOQm1nMTZEQzZB?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-12T23:36:02Z",
+      "likes": 89
+    },
+    {
+      "id": "p_travel_news_3132814504",
+      "title": "В Приморье хотят запустить туристические визиты на остров Большой Пелис - VladNews",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: VladNews.",
+      "emoji": "✈️",
+      "sourceName": "VladNews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2cGYtTTZpNFVhZEtMV3h6SUtwcnZoVlBtYlhrTlhGWVpFaGliaUxzVDJNV1RSZnMwN1ZEc3dmN0NPYWVFTVY3Rjl1VFFSOEZfRVV0VS1pZmZnQTBleDdTM1Z30gFnQVVfeXFMTldjc3lqZ3dBSTFZVmx0Wnh3T1o1aTc5NWV1bmhjS09Lc3c3cnBOelViWjRfWjFIR2pkc3FTU1lQTWF3TDVvNHJPOGIzZVNDZG5xeGxpRWZrYWlsMW1wOHp2Vnd0RXFfQQ?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-12T23:25:00Z",
+      "likes": 74
+    },
     {
       "id": "p_travel_news_3416757062",
       "title": "В Волгоградской области организовали новый водный экомаршрут - Волгоградская Правда",
@@ -16,6 +38,17 @@
       "likes": 16
     },
     {
+      "id": "p_travel_news_729036382",
+      "title": "Парадокс туризма 2027: туристы планируют отдых с ИИ, но деньги ему не доверяют — почему? - Tourprom",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Tourprom.",
+      "emoji": "✈️",
+      "sourceName": "Tourprom",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5naER4b21mX0VlVzFFQk9aT29uelEwY2JaOTNLSVBuN094SEZzcEMwWWtUZGxsNTZIbXNGVVJFTjdCSFNTZVNya2tidw?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-12T17:00:09Z",
+      "likes": 71
+    },
+    {
       "id": "p_travel_news_2854171828",
       "title": "Запуск пакета мер стимулирования для повышения операционной эффективности авиамаршрута Донг Хой — К…",
       "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
@@ -25,39 +58,6 @@
       "tag": "Путешествия",
       "publishedAt": "2026-12-12T16:50:53Z",
       "likes": 47
-    },
-    {
-      "id": "p_travel_news_1659805350",
-      "title": "Из Варшавы открыт новый прямой авиамаршрут. И это отличная новость для любителей дальних путешестви…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Delfi.",
-      "emoji": "✈️",
-      "sourceName": "Delfi",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNnZZMnByT3hCUVRyVU1ZdnlBQi1qaW5ZaExzZXNTX2tzUGFjM3hCc0xXS0ctZVNMTzNIMGc4MU9KV2EtWE9BZERzX21ma1dybWVHWmNyaGxKQmJHdHl3NUhLQkg4NmtGbF8taVlUdFYzM2JkRkdqY1gzV3BZX2VVQl9lalFLcUVMeklPNGxjemhtZlZOZVdPSXZ1RGptME9zOHdOekM2RFpwYjNiSG50QzVOMklWXzhOM1VMLVNwUWtrRnNJbFBIZFp0c255X0pWS3VvT0N6TGxNbW9hQ0lHV1pqbU1GaGs?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-12T16:42:47Z",
-      "likes": 83
-    },
-    {
-      "id": "p_travel_news_2642684420",
-      "title": "Конференция по развитию туристического продукта Куангчи-Кханьхоа - Vietnam.vn",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
-      "emoji": "✈️",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcE5oS09DaVZwZnBNV2Z3eHVtZlVxTklkY3lTRGZONjJ3SF9tUXBDZ2dKVEdKVUxPeTV3b2Z1WW16MVdPS0xjbFg4VzhscXlVcHJRTEZJUWZmYzc5MW1fUFJoMFJybFoyX2dtRVRhcU05Mm9DMEl3ZEhzZjdIanU1ZGhxVnJUdVpuQmc?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-12T14:07:18Z",
-      "likes": 76
-    },
-    {
-      "id": "p_travel_news_3658477133",
-      "title": "Объявлены европейские туристические столицы 2027 года: чем они особенны - УНИАН",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: УНИАН.",
-      "emoji": "✈️",
-      "sourceName": "УНИАН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSzdiUDVab3ZxQXNOLUszQ2ZqdTVqWEU3alk0eU9rWWNVN3hyMl81T3ptU3ZjSDBCNzdOU3RkVUlJOWhsbTFZZnRfdEdJYkF3REhQRFIxUjFaZFpMQ1pwaUVETUJHOGZxRzQzUjByUmJIaE1FZ29GZ2Raa0h1MGgxWVl5U3RxaEF3ck5MWGQ4MlVpQWY1SlB5ZEdXM2pSVW5tV0hLRGU2T0Nmb0xzWGxlVUxNOEFmYjFGa1JsTWk4djlpekJOeFVyMtIB2AFBVV95cUxPZjQ5SzJZS1VpNlpPcWtBMDZiOXRKUlAyOXdJQ292LTFTcWVMYklQUlpMWVhaQmZhbFBhMWJrRmxQMjJEakdGZnFSX0hrYzJtMjBGZEpVbUhJSUs2R2ppOU5tWG1kX1lLQXh0azFVakxhZGV0N3RkRWt0VThEZF9BMVkwbHNkRklYejlkOF9kX1hrYldQNEpxeVRWZHlyeEZjalQyUGNGUDVZS0ZSQ2pjbUg4ZWYwd3I5Zm8xWVlraXUxaVZjQ1dsYXhSS0FVX1EwYmstMmxfQU4?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-12T14:04:00Z",
-      "likes": 80
     }
   ]
 }

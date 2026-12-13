@@ -1,19 +1,41 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-12T19:41:56.568749Z",
+  "updatedAt": "2026-12-13T00:00:42.488465Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cars_news_2027189244",
+      "id": "p_cars_news_3667205523",
+      "title": "Подержанные автомобили в ЕС подешевели до уровня 2021 года: что это значит для украинцев - Твоя МАШ…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Твоя МАШИНА.",
+      "emoji": "🚗",
+      "sourceName": "Твоя МАШИНА",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JRzZzT05OUnFnOW1ZVWxILURFbTRqTlU0ZVNGNzhlWDZkRHI0amdWNzAyOW9yU0lBaWdQdEdDenpJY2o4aHVOaTRzRkdSejJvTTRKNDZ1MjQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-12T20:09:33Z",
+      "likes": 27
+    },
+    {
+      "id": "p_cars_news_197704820",
+      "title": "Nissan X-Trail II Рестайлинг, 2014 - Авто.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "emoji": "🚗",
+      "sourceName": "Авто.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iUC1fSVkxLVJyVmlNSjg4dmZQRkdKc3J4Vk9taU9DMHZWWFgtbkw0QWJubDl4MERoVXNseVZ5M2hld1l3S0p1TVlvVlI4Y3djd2FCSzFjUmlYX3YzaVBFdGxWV3RVUkROVzBMUEtOYmZBTzNE?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-12T19:54:43Z",
+      "likes": 55
+    },
+    {
+      "id": "p_cars_news_527885194",
       "title": "В России переписали цены на популярные кроссоверы Omoda. Сколько стоят Omoda C5 и C7 теперь - Автон…",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
       "emoji": "🚗",
       "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zLWp4UnhIS2xMazB3QzNBNG9PNWp4LThIcnBWMTh2NzZSMnNIdFNFNXNGNTg4Z0hNTTF2QktIQnF5RnQwOGVvV0kyTVpHR2JaRldtZDI3ejFxZUZWa1VR0gFkQVVfeXFMUFIzbGxZbUl1UXJWcE82VzUxM1VLWEpEeE1DdDFaUUd3Q1B3cnI1QU90b3RxTXB0Z0ZGRUpxbjdrYWI5TDBRSFZhSFNvVm03N0hHRjZsZkJTY1R2c09Cbl96LWUySA?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSM2xsWW1JdVFyVnBPNlc1MTNVS1hKRHhNQ3QxWlFHd0NQd3JyNUFPdG90cU1wdGdGRkVKcW43a2FiOUwwUUhWYUhTb1ZtNzdIR0Y2bGZCU2NUdnNPQm5fei1lMkjSAWRBVV95cUxQUjNsbFltSXVRclZwTzZXNTEzVUtYSkR4TUN0MVpRR3dDUHdycjVBT3RvdHFNcHRnRkZFSnFuN2thYjlMMFFIVmFIU29WbTc3SEdGNmxmQlNjVHZzT0JuX3otZTJI?oc=5",
       "tag": "Технологии",
       "publishedAt": "2026-12-12T17:42:47Z",
-      "likes": 57
+      "likes": 69
     },
     {
       "id": "p_cars_news_897696129",
@@ -36,28 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-12T17:10:26Z",
       "likes": 40
-    },
-    {
-      "id": "p_cars_news_2266020213",
-      "title": "Смотрите, какая машина: Lada (ВАЗ) 2115 1997-2012 2007 года за 99 000 рублей на Авто.ру! - Авто.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
-      "emoji": "🚗",
-      "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1c3lidVdxYmY4UVVaZ0ZTNDNHM1c4c2NjRnRyQmRFVWQtMFVMUlUwMEFqMVlCdm1YZ1V1cENsMEZwWmZJUUluUEkwUHh1d2hmN21FeXVrdGsyNnhjVENHYm5ZU1VFc1UyRXcxMw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T15:10:50Z",
-      "likes": 36
-    },
-    {
-      "id": "p_cars_news_3835270838",
-      "title": "AUDI E7X: немецко-китайское детище появилось в московских автосалонах - iXBT.com",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: iXBT.com.",
-      "emoji": "🚗",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaVc4ZXJUTDMtS1lKVnZpWk0tTmhPN1htR19PeW5qRXh2aWRzZDRVZzVFeUxmdXNBSHpHRUI0MDJCeFI2QUZSR0Z0bHJzUzBPRWJWSU5wWFhyZ0ZITlV0S00zUTNBWUZaSHI2TjRPcllqTE5zZi1oWlpTdWNxRmFpa2tFeG9BSUZEZDhxUDBYU2EzMFFhTzB2enZ6SXdOZFp3RkZRLUdTOV8zVDJYTUHSAa4BQVVfeXFMT2lXOGVyVEwzLUtZSlZ2aVpNLU5oTzdYbUdfT3luakV4dmlkc2Q0VWc1RXlMZnVzQUh6R0VCNDAyQnhSNkFGUkdGdGxyc1MwT0ViVklOcFhYcmdGSE5VdEtNM1EzQVlGWkhyNk40T3JZakxOc2YtaFpaU3VjcUZhaWtrRXhvQUlGRGQ4cVAwWFNhMzBRYU8wdnp2ekl3TmRad0ZGUS1HUzlfM1QyWE1B?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T14:05:45Z",
-      "likes": 35
     }
   ]
 }

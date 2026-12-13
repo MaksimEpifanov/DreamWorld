@@ -1,63 +1,63 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-12T19:41:56.568749Z",
+  "updatedAt": "2026-12-13T00:00:42.488465Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_music_news_3552767153",
-      "title": "Готовится к релизу ремастированный сборник старых альбомов CANDLEMASS - castlerock.ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: castlerock.ru.",
-      "emoji": "🎵",
-      "sourceName": "castlerock.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYTQtSmt6b0lDcWZlNlBfOGhtTjRNVmRrY2o0aXNkUFJ0em9QNWtaOE9pMUV0TjZEMDhyc0ZZeXhEWF9jcWNQcXRvMjhsTlc3VENPYUcxTVBQV0dfbV9aMTZ5YnJWNllvdGJueG9lZU1VN29NUXBlRFFpbmZHS05oU01VY09xdXZreHRJanljMElZLXp1OVpjak4xeDd5ai1JWU5icW9HTE13bmJ3U0xQRFozME9WQ01uNVZkTg?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-12T18:17:21Z",
-      "likes": 82
-    },
-    {
-      "id": "p_music_news_2460348895",
-      "title": "Бывший гитарист группы Focus Ян Аккерман выпускает новый альбом - Hi-Fi.ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Hi-Fi.ru.",
-      "emoji": "🎵",
-      "sourceName": "Hi-Fi.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9iMWQ0YXB0SUYtWnVoWGwzMk9lUzFTQ3N3SkhDZU5MdHozbEp5QXFzaTFnYWFLdkY5Q01zOVFsdUdkRm1rRnFzZktndGcxTUExVGdMbUs4aUtNT1NNUmRPOXBqeGw1SHV2WGp3eDRROTYtZVU?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-12T16:04:12Z",
-      "likes": 23
-    },
-    {
-      "id": "p_music_news_2231994556",
-      "title": "Hotel California. 50 лет альбому, который сделал Eagles легендами - DSNews",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: DSNews.",
-      "emoji": "🎵",
-      "sourceName": "DSNews",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX3BqR1FwSDhTRlZBNkJWaFVIcXd5b1A1NS1vaWlkQjA2a3otaS1mZEJTSWRJZDdCaGNIUUZsMUljTHVzVWNaQkw4SGw5SkhYZ3RZU0NqZ3BoOURlVE5ucEVFV3JYRi16eGVfRVY5WTd2MTk0Nmh5ODZWajdqbEc0emJWdTVhekJER1ctc2tEQWtBZ2hHV0hWWHFtR3JJbVlxM25hNTJTTFg4OUloVGpTbVdR0gGyAUFVX3lxTE1fcGpHUXBIOFNGVkE2QlZoVUhxd3lvUDU1LW9paWRCMDZrei1pLWZkQlNJZElkN0JoY0hRRmwxSWNMdXNVY1pCTDhIbDlKSFhndFlTQ2pncGg5RGVUTm5wRUVXclhGLXp4ZV9FVjlZN3YxOTQ2aHk4NlZqN2psRzR6YlZ1NWF6QkRHVy1za0RBa0FnaEdXSFZYcW1HckltWXEzbmE1MlNMWDg5SWhUalNtV1E?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-12T10:00:00Z",
-      "likes": 90
-    },
-    {
-      "id": "p_music_news_1420359315",
-      "title": "IU неожиданно удалила свой аккаунт в Instagram, намекнув на возвращение на музыкальную сцену. - Vie…",
+      "id": "p_music_news_1012463181",
+      "title": "Ханбин впервые представит свой сольный концерт во Вьетнаме, выбрав в качестве места проведения фест…",
       "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Vietnam.vn.",
       "emoji": "🎵",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb0hHdGpnTlI3eUxTNU1fTUU2V0llSkZJS1FLM1RnX0xacW9EN2NYTVZQQ3JoUFF3aHc0T3BQSVJua1ZTNlhkSzR2NnhqOElvV0diX0tONGJ4Mms5TW11YVdSa0lpRU9ZdW4zTkxpVWJ5amRZZmc0VjNnQ1hNdk45M1VWTUhnWDVGUi1fR3pERkRwcE1hSW5rb01pMTY?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQazVFZzA3c0wxMFpZbnNFOUZyaG5DQmwzaTdyd0xnb19xbXpYT1ZZdUJneFVKdTJ4U21zNnRlTkZPV1I5QjR0Z3NMYXVaLU5tT0RGYk03OV8tU1Fmb29LUHB1cmx0Z0pEWVNlTGFwWUROY3pPaUdTMWt2NkZCYjZGRUNwbDFHVTItY3hLUVlyY01VVkNpOFl0bFdFZTYtMEo2?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-12T04:22:19Z",
-      "likes": 8
+      "publishedAt": "2026-12-12T21:38:33Z",
+      "likes": 18
     },
     {
-      "id": "p_music_news_317438858",
-      "title": "Подлинная история Тейлор Свифт: биография и личная жизнь американской звезды поп-музыки - muz-tv.ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: muz-tv.ru.",
+      "id": "p_music_news_399654448",
+      "title": "Группа Dabro выступила в Вологде в честь открытия программы «Вологда - Новогодняя столица России» -…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: СеверИнфо.",
       "emoji": "🎵",
-      "sourceName": "muz-tv.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajlkWnRCMzFvTE15bW0yWnZfTFQ2SDd3M2EwQkNHbERjaWJQUXAwU1NqQW9vZmw1NG4wZHRRcGFHQjFpR1RDc0lyU0lpMWJoa2g3R0hyUjVXNDlBdkNyeDNFMmhRT2xMVldPaThNMDdCaXVEZE02dHlSeWRING5BblJxcHBKUFF0eGFEWnhJZGhkNnp0eUZOTUQtbmFsaUhxQU9NRHVQbXJPSXIxREZjay1xM3JtUQ?oc=5",
+      "sourceName": "СеверИнфо",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNm9hcXlCb1JDb1J4WjBaZnN0SkNoSWN3S0d4YS1pXzZNblA1VkhDZHNpVlJvYVJ5cm5JWVBzWDY4WVlVN3VjVnZyLWJDU1p3Q3k3OGtIZUMxOEdKUXlnNUxWX1kxSl84RVdkY1VoMk4yUDA5ckhxUWE3WngxdTVqVjh2RWxpWlh0UE5sTEkxTWpzTTdERTd6eGlpbzZiY2ZCV3g4d0N1OV9aNmRfNlowUW10aDFHZkVDZElfQmVBOEFENmd3N2ItdUo0TVBCdEIzSUNQallqQQ?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-12T04:00:00Z",
-      "likes": 62
+      "publishedAt": "2026-12-12T19:50:52Z",
+      "likes": 90
+    },
+    {
+      "id": "p_music_news_3274819303",
+      "title": "Концерт группы Dabro собрал 11 тысяч зрителей на Кремлевской площади Вологды - Onlinevologda.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Onlinevologda.ru.",
+      "emoji": "🎵",
+      "sourceName": "Onlinevologda.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMng2dGRDWndnX0JzNldNODdoc1NWTDJ5eUZ3emd5dVVKN081V3RlYTVORGQ4STRyN180dnAxUVpKTDFjWEItODd3b0J2bUhSdjNIbjFZNzNaRW1JNk9yOWNzVHl1Y2N0ZDN2eW5hRDlGaXhjV2pSNDdIN2tnU0tFdXdZWmgtZlo0M3BqMTNlZ3R1UmZiX3V2LVJNSUNiMm5pXzlESVlqNWhSdkdRcjJnRHNYMi0yWEhnY2dR?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-12T18:55:03Z",
+      "likes": 45
+    },
+    {
+      "id": "p_music_news_1018872756",
+      "title": "Какие спектакли и концерты пройдут в рамках фестиваля \"Путешествие в Рождество\" - Ruposters.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Ruposters.ru.",
+      "emoji": "🎵",
+      "sourceName": "Ruposters.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGFScmZtMzFpU0ZHVndia2d3MUJoUl9fZ1RQdjF0QlhsQmxJTVk1UkdXa2tHUlJCc2ZqTHctLUJXYVNYV0J5Y1o0VUN2Z25pbWdYN0xOVWFNVkc0UnA4dUV6dGxhN3pRRkp6czJienlyaXNBZUxWR01KRXp1SDJzR19xWWlVUG92MVdUbjl0Q1haSEJna2tEb1lpaVNfTWZ2d2VQY1RHVXg4OVRrbFVFblhn?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-12T18:08:21Z",
+      "likes": 18
+    },
+    {
+      "id": "p_music_news_2487500142",
+      "title": "В Алматы состоялся праздничный концерт «Жаса, Қазақстан!», посвящённый 35-летию Независимости - GOV…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: GOV.KZ.",
+      "emoji": "🎵",
+      "sourceName": "GOV.KZ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE4teGlPY3pENm9VSmZibFdCOThCTnVzNUJoX2lJNnh6MHRpMHAzMHNuMXJWR01WYThiMVZqam92aVl6TklRLWttYmt4UHAwSGlpbnlNSDJfZjhKckNMYTljMUxjcVVNMTVRQ0FJcExUY2ptZw?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-12T17:37:04Z",
+      "likes": 81
     }
   ]
 }

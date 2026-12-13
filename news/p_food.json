@@ -1,9 +1,20 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-12T19:41:56.568749Z",
+  "updatedAt": "2026-12-13T00:00:42.488465Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_3939431451",
+      "title": "Вкус Катуни на тарелке: Алтай решил превратить тайгу и горы в высокую кухню - Правда.Ру",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Правда.Ру.",
+      "emoji": "🍜",
+      "sourceName": "Правда.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CN1RhaDhuaS14eldhclNzMjhRMnpTVTUyeUV5c0daRm9HdnNQWXhpZHgyTDNSZEZDZ3Z0WXJqQ0I1RDJGSEZHTXNjeWxhdnFjTkU4Y0Z0MGZLY0J0NWpUSVVHX1BzcEJsZEZxNVp1X2pTUHc?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-12T20:34:00Z",
+      "likes": 73
+    },
     {
       "id": "p_food_news_1551526631",
       "title": "Старинные техники, цветы в блюдах и борьба: что подготовили участникам МастерШеф Профессионалы-5 -…",
@@ -14,6 +25,17 @@
       "tag": "Кулинария",
       "publishedAt": "2026-12-12T19:35:00Z",
       "likes": 89
+    },
+    {
+      "id": "p_food_news_381230096",
+      "title": "Новогодний стол за 200 рублей: мастер фуршетного дела из Гатово поделилась рецептами - Пристоличье",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Пристоличье.",
+      "emoji": "🍜",
+      "sourceName": "Пристоличье",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQc3dMeUFKUHlvVWJzcTNHTWo2SWFxdUNaNjhmVXh1cUJ4LXlwQ091alYwSWJ4V0VtX2lDeFA0S3htbFFsMmQyWWIxYm1KNE9hZkgxd1hsSlVib3ZMMUlVdmVQekUyRVp3WDBjM3hzRHNzUV8wNzUwdlhfVjhhaDVGZDI1XzV2emc1djR6Q1hLM0xFQzhpTzdWT2RvazRIWDd2WGZJT0N1N1gtdlRUUjZFWUU2cFU1XzQ?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-12T15:56:36Z",
+      "likes": 13
     },
     {
       "id": "p_food_news_375938657",
@@ -27,17 +49,6 @@
       "likes": 84
     },
     {
-      "id": "p_food_news_381230096",
-      "title": "Новогодний стол за 200 рублей: мастер фуршетного дела из Гатово поделилась рецептами - Пристоличье",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Пристоличье.",
-      "emoji": "🍜",
-      "sourceName": "Пристоличье",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQc3dMeUFKUHlvVWJzcTNHTWo2SWFxdUNaNjhmVXh1cUJ4LXlwQ091alYwSWJ4V0VtX2lDeFA0S3htbFFsMmQyWWIxYm1KNE9hZkgxd1hsSlVib3ZMMUlVdmVQekUyRVp3WDBjM3hzRHNzUV8wNzUwdlhfVjhhaDVGZDI1XzV2emc1djR6Q1hLM0xFQzhpTzdWT2RvazRIWDd2WGZJT0N1N1gtdlRUUjZFWUU2cFU1XzQ?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-12T15:53:07Z",
-      "likes": 13
-    },
-    {
       "id": "p_food_news_1719629517",
       "title": "В Мурманске на фестивале национальной кухни представили арктическую кухню - Newsroom24",
       "summary": "Рецепты, вкусы и уютные ужины. Источник: Newsroom24.",
@@ -47,17 +58,6 @@
       "tag": "Кулинария",
       "publishedAt": "2026-12-12T15:43:48Z",
       "likes": 49
-    },
-    {
-      "id": "p_food_news_1375850525",
-      "title": "Чем удивить гостей на Новый год: 4 легких салата с необычными сочетаниями - 5.ua",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: 5.ua.",
-      "emoji": "🍜",
-      "sourceName": "5.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9FcDg4WlZCdHV6czVOS2xSa0N4aHRDZzltanVPNkFoUTlzTVpYR3RzeDdJQjJJZ0x3b2hDekpsTlp5eURTT0QwcjlB?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-12T15:18:00Z",
-      "likes": 82
     }
   ]
 }

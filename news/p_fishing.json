@@ -1,6 +1,6 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-12T19:41:56.568749Z",
+  "updatedAt": "2026-12-13T00:00:42.488465Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
@@ -14,17 +14,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-12T15:39:17Z",
       "likes": 90
-    },
-    {
-      "id": "p_fishing_news_1160885233",
-      "title": "Зимняя рыбалка: ограничения и правила ночного лова - neg.by",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: neg.by.",
-      "emoji": "🎣",
-      "sourceName": "neg.by",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRTNDOE9lUVRiRmlBdFBkdXFGazk1Y3hkSGRwVlhTSThJYzFjMXo4ZG0wZHhJU1RfUC1wRTRNemhPeUJIUkhoUWN4ZzVVWFZlbU91MF9FUTBRckwyY3NaeUU5M1BmamlqOVJudEtJZHkxU3JrRjh0Q1FNU0hkZ0N4ay13dUVXeG1UY1ItMVFJZw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T21:00:00Z",
-      "likes": 52
     },
     {
       "id": "p_fishing_news_139244559",

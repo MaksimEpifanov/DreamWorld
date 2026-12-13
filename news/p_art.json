@@ -1,9 +1,20 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-12T19:41:56.568749Z",
+  "updatedAt": "2026-12-13T00:00:42.488465Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_art_news_1418339446",
+      "title": "Вход через ювелирную лавку: как клиент ювелирного дома неожиданно попал на выставку - ART Узел",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: ART Узел.",
+      "emoji": "🎨",
+      "sourceName": "ART Узел",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLWpaYXlZTUkxWVhNMTRzWHhMVXlObGhxSGd4MkVCSmFuNGhVZlZjOTl2YzRuNFFPX2ZiemVHNnlkcGJ6X0ZvcnJ1Rk1uczlUc01kVk1rVHZ6OTVqYS1mTzQycmE4c2FIVFBnMFZzcFNjamxaR1duZnE5ZFFsenVlSUZVOVdKUDRsV2dtcFhlcVhzVmg2WlE0Mi1oZlowa2t5QS1IVndXLVhKWlBEcy1idUxlSHN5Zw?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-12T21:07:49Z",
+      "likes": 15
+    },
     {
       "id": "p_art_news_1177422319",
       "title": "В Музее Фаберже показали возвращённую в Россию коллекцию портсигаров - dp.ru",
@@ -14,6 +25,17 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-12T17:57:00Z",
       "likes": 71
+    },
+    {
+      "id": "p_art_news_17466305",
+      "title": "Умер известный алтайский художник Николай Острицов - prospect.com.ru",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: prospect.com.ru.",
+      "emoji": "🎨",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUDdNZzBsWG5DUFpiYjhIbHZVVTVJMjNNeVNKSXdKeklsTVJwNDN3dTZGZW05LW1iMEN2dThoenFIREFKaFZFdWFBNXlKUWFBNm80YmktaTZ6aHlHcHlhOGJXclItVjdnalQwWVo1MmFlQ0xvMFpzejB0MjB2OS1TQndYeGMxNUY3NUZ1YUphRGZEcllZbENlVQ?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-12T17:01:42Z",
+      "likes": 82
     },
     {
       "id": "p_art_news_3413127814",
@@ -36,28 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-12T16:30:00Z",
       "likes": 86
-    },
-    {
-      "id": "p_art_news_324059367",
-      "title": "В Смоленске в фойе Дворца культуры профсоюзов открылась выставка - Newsroom24",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Newsroom24.",
-      "emoji": "🎨",
-      "sourceName": "Newsroom24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNQ1ZXakJEbVhLMDZ4cWNHUEhPTlhzekVoWV9kZ2dtRHpNNFNMUlZ2TTFjLXdRTE9ud2lKMEY0cXlVcXJVSzRSREJTZXpxZ1J0MVp4cGZvNlZfY0xLWFZQQ1NYa1dLaDlY?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-12T16:28:10Z",
-      "likes": 63
-    },
-    {
-      "id": "p_art_news_17466305",
-      "title": "Умер известный алтайский художник Николай Острицов - prospect.com.ru",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: prospect.com.ru.",
-      "emoji": "🎨",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUDdNZzBsWG5DUFpiYjhIbHZVVTVJMjNNeVNKSXdKeklsTVJwNDN3dTZGZW05LW1iMEN2dThoenFIREFKaFZFdWFBNXlKUWFBNm80YmktaTZ6aHlHcHlhOGJXclItVjdnalQwWVo1MmFlQ0xvMFpzejB0MjB2OS1TQndYeGMxNUY3NUZ1YUphRGZEcllZbENlVQ?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-12T16:01:42Z",
-      "likes": 82
     }
   ]
 }

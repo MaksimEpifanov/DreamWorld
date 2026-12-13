@@ -1,6 +1,6 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-12T19:41:56.568749Z",
+  "updatedAt": "2026-12-13T00:00:42.488465Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -14,6 +14,17 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-12T17:57:00Z",
       "likes": 44
+    },
+    {
+      "id": "p_collecting_news_53511581",
+      "title": "Немецкие коллекционеры и меценаты - кто они? - DW.com",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: DW.com.",
+      "emoji": "🧩",
+      "sourceName": "DW.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoUk5QY3F3UkFGeGVRRVUyNFNLREhIb3R4U1o2alYwVWd1ZVhOZ1g1amZfQVNBS283ZDNaSWZUZWNrRzU5WGMzTkxaTy1Fbm1hRjBYbTlhMXJJWmVOSVl5MG5nb2YtYXRGdzhieXItMWdrU1ZNSzVMQnhZLVpIeHc?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-12T15:18:57Z",
+      "likes": 24
     },
     {
       "id": "p_collecting_news_3110081864",
@@ -47,17 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-12T09:28:00Z",
       "likes": 82
-    },
-    {
-      "id": "p_collecting_news_423018537",
-      "title": "McLaren продала с аукциона машину Формулы-1 2027 года - Мир Формулы-1",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Мир Формулы-1.",
-      "emoji": "🧩",
-      "sourceName": "Мир Формулы-1",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FOFRqMGZZVDY3bEhMUUN2eUFuWTdKbHIxSFlybnZ5SER0clIxdlRaMlF3bG9jMWZVU2p3NUZJZnR4UWxKVEdGU1NfbkMtWE9wWWptUmVPWWRWcEJyQ016WnNwLUpVVVU?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-12T07:02:13Z",
-      "likes": 52
     }
   ]
 }

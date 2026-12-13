@@ -1,7 +1,7 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-12T19:41:56.568749Z",
-  "source": "google-rss",
+  "updatedAt": "2026-12-13T00:00:42.488465Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
     {
@@ -49,15 +49,15 @@
       "likes": 29
     },
     {
-      "id": "p_selfdev_news_1195375351",
-      "title": "«У детей нет мотивации». Что происходит, когда родители с детства ставят цели за ребенка - Мел",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Мел.",
+      "id": "p_selfdev_news_4034042400",
+      "title": "5 признаков того, что ваше саморазвитие стало побегом от реальности",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: vfokuse.mail.",
       "emoji": "🚀",
-      "sourceName": "Мел",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWWhCSlJwVkloUTJVMjFCUGlpQldIYWpyVDY2UUZlZHAwVmZ2ZDdjSndBcUlTcWFod2hJTjB0OVRWWmhBenJHbXJLdmJfQ2NyQUMtTDVNVUpmUEFGX2FEMWdVYXpYVm4yMFZMTzMwVjRwTl9NdXhBTU1KbmhISGhOTWdCYk9ybnZGS2haZ2lwai1tVkNDM2EtY0hyOGp3dlRNdTV1WVpJYmc5LUhNUmVjV01Rd1o0VkZuQVdQOG5iMk1KdnFabHdRQTRGMzhDZ9IB0wFBVV95cUxOS0VOb25lYi1hZGNEeS1GTW91MFNIbnBLRmJQbTg5OXYzRDdrRmVFREQzX1hFRXRKTERCSlNXTGtscWd5YXNhUksySVhrWF9jdXpxUVRiVkFrcWdrRFBFMzluMnFLSXlHUURMR3NtVklUYlhORDFMeWRWRDcyZG92OTloc010a19LdUtONlNvNWdVNWdxMVc0QUVmVkRQVXhDekdRSkJoYlN6Q3VQd1lEVW92QWN2RERuM2xOem41bUJUcm5aODNQeTZXRkRjN0JaWHUw?oc=5",
+      "sourceName": "vfokuse.mail",
+      "sourceUrl": "https://vfokuse.mail.ru/news/69653773-5-priznakov-togo-chto-vashe-samorazvitie-stalo-pobegom-ot-realnosti/",
       "tag": "Книги",
-      "publishedAt": "2026-12-11T21:18:26Z",
-      "likes": 70
+      "publishedAt": "2026-12-01T05:13:00Z",
+      "likes": 46
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-12T19:41:56.568749Z",
+  "updatedAt": "2026-12-13T00:00:42.488465Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -12,52 +12,52 @@
       "sourceName": "Film.ru",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVE5T0dGSHFEejVobnBHUVc2T3A2SG1hMF81V05ZWVdfN1Q2Tzg3VjFZMjhBUGZrN2Q3QVFSTnM3VUV1RlVTRHA2Mkk3M3pERVBSdVNxVkc3RDB6eExheFlIbFZ6TEZPV1VkOFYycUwtaWstdktEZWhKYXRxcE5iZ0loN21WV3Bu?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-12T19:13:54Z",
+      "publishedAt": "2026-12-12T21:31:01Z",
       "likes": 75
     },
     {
-      "id": "p_cinema_news_2610563918",
-      "title": "Худшие фильмы 2026 года назвали известные критики Variety – вот антитоп - Tochka.by",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Tochka.by.",
+      "id": "p_cinema_news_3874080447",
+      "title": "Константин Эрнст, Фёдор Бондарчук и Виктория Исакова провели премьер-министру Армении Николу Пашиня…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: prospect.com.ru.",
       "emoji": "🎬",
-      "sourceName": "Tochka.by",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVnI1UHVoYmlHa0poSDFIcTNrSkhNOWpLNEY1ZGxuY0o2RlFzd2hNSUpXRXJoR0k1MlNvT2U4ZjROSkcxYm5HNHJiVFp6dmMtdUpIWjc5cENNSUV6cy1BX085dE1HZll0ZndHLTNIWEFqQ3VQVFhWWDNiSWlWMzBZaVUzOGNYQ3ppZlBsWThtdGF1ZlF1OHBUdFA1S3ZJWS1LRHl5SWVvX1FNQQ?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeHRodVl2QVhBMm92MUpPZ1Y2c0lwRGFwUUZiVTlTSDY3ZWlUeGNNZHJDS3NLbDlPTFN4b2xhOU9TUV9fN1NBS0c2VWRaNDl6RUdmOUN5eU5uMmlUWHpHTUZmM2lZTERSQkRROENST2I0WjBXdXI4OUxlN01WXzY5WUdHdU45YXNVdWg3WXVBa3Y4ME9yaUM1SV9mbWp1VFI5WlljSUNjOHVEVG9wYVllZlZrYTVuUkFZVGtiZjEzdnh5T0ZWTmM3Vms2bUFRdUhhZC14d1lIeXV1dw?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-12T18:49:35Z",
-      "likes": 13
+      "publishedAt": "2026-12-12T21:22:03Z",
+      "likes": 12
     },
     {
-      "id": "p_cinema_news_4217151331",
-      "title": "Вышел финальный трейлер Astartes 2 — премьера 18 декабря - Esports.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Esports.ru.",
+      "id": "p_cinema_news_2120181480",
+      "title": "Джоан Роулинг пропустит премьеру нового «Гарри Поттера» - Iznanka.news",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Iznanka.news.",
       "emoji": "🎬",
-      "sourceName": "Esports.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbXd3QW5kU2xmR2xpdVo1RldiODRVaTJBcVQ3ZlBDb194T0J1TW1sQm8ycXI5dUkwRUtoYm9YVnpHYVpwU0txWTZ3SjhYLU5rS0kwaVFRWDcwNmhfc1dQbHA4cy1KNHZCRTQyMGQ3UGlLQ1dMM200UnJBT1JxZ2RHTQ?oc=5",
+      "sourceName": "Iznanka.news",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYTRoZW0zX2VIXzhYb3BZeENWdENVN2lkb0J0dTNwWnZZZDRqV0FqWW90LWtfVUd2cUctTC1INXh1RmNjOF9DcWZfUi1VNVFxbVNGUnZrRjg2Tm5aQl9mZzVzVjZtbUpzZDhFWlZTZHhoaUpkTVlZQXk0T2lrZVl5MmVsSzNoTG9ZWk1pQld6YmNiMnZ6N2hJWVZfY0c?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-12T16:19:50Z",
-      "likes": 22
+      "publishedAt": "2026-12-12T19:30:00Z",
+      "likes": 66
     },
     {
-      "id": "p_cinema_news_3795996359",
-      "title": "Джоан Роулинг не хочет смотреть премьеру сериала «Гарри Поттер» от HBO - GoHa.Ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: GoHa.Ru.",
+      "id": "p_cinema_news_2519560822",
+      "title": "Восемь новых фильмов декабря, которые уже можно посмотреть дома - Новости Zakon.kz",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Новости Zakon.kz.",
       "emoji": "🎬",
-      "sourceName": "GoHa.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS3p0bmZzaDRLTUpMY3JpLW9famRxelRockhzRU82QlhUSERjVDFxTDRBZDlMMFJyaHdGc3pVLUlhYmY3eVlUUWZXd0lEOGY3anMwTjNwcXdtUWFEbWYxX0Q4em5zVk95Mnl1VjBycnRTT1RPTWZPQ2xuMnR4QlBuN2hGRS1zUTdKZ3pwNHJ5LV9jaWpOcnNUNkxoSQ?oc=5",
+      "sourceName": "Новости Zakon.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOajUwTmFkcHZfWnJmWWZKaC1wNFNacWNsYlJpV09ZZlcxRklzVS1PSGJJWGNWZmE4X2UySEZCTWZybjRKbWVaNkIyY1U2QkJxN2lHbWRrNEpXVVZrZTRBTU5Fa05YaUNKUEpuQkpNMm5FMElPWEsyQmYzTEo4TEh3NlBEbF9PQW5vNFR6bHZWTG5pUE8tcFVsWTQzLWN4U3pvTzBXR1JvVdIBrAFBVV95cUxPa3Z1Qjhjc2M5MEZQNzRLSDE5N3JNMzByekh1eGZ4OFhPd1JGNmJSODNqelY2YTBmamRJREEyZGJHNUtnT2N5R0J5VmpTaUxqaXB5TVN6QnNOTVM2ZGR2a0ppMEkyaEt4c0lOWHM3NVhJVGdaM05QV3lQUGpQNjRMUHFFdVpYZUxudW5QRmZUa05kZXVSR3A0bndjUVhreGg3QTh2XzVxSEM5dDI5?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-12T14:53:56Z",
-      "likes": 70
+      "publishedAt": "2026-12-12T19:22:00Z",
+      "likes": 54
     },
     {
-      "id": "p_cinema_news_1254970824",
-      "title": "Команда «Золотого ворона» посетила Восьмой Хайнаньский кинофестиваль в Китае - Кино-Театр.Ру",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
+      "id": "p_cinema_news_2353186759",
+      "title": "«Сохранили фирменный юмор и сатиру Остин». На Netflix вышел шестисерийный мини-сериал Гордость и пр…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: NV.",
       "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sZ0xhUVdkek9pWDdFZVRuTlRhTEFMTVM3R3hPTHRpcW5NeXlaZFVSOF9oTlV1WW5pQk44TURJRFRxRmNsQTZYWElRRW1ObHFoM3lqRV9HVTl6Z0VKV1lFX0tkWGs?oc=5",
+      "sourceName": "NV",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMjhNZVIySmlkT0hVTnNjNDV1NF9wWVpQc2V5SktzNTFQOHRxbHMwdDBRaE5lUFJnOHVjaXQ5Q1pXNF9DSkt0UTNuZjhpMnQwTG8xOWtJR0p4YUNKem9jczNUZXF4QUFKQ25zQXdJM1BUMy1HT1FYd3RiZmtuTVAwU1FRTmp6Y3Y4cmFWS3RQWnNZLTNFamlVV0E4dkRxcXZMV05WTE5DdGJxNVZVd3YzVTFEamFmZGZIMllkX25Pc3hWUWgxRUU3SGhMRmnSAccBQVVfeXFMTjU4RUN0WW1WUmk0djhDYlVIT1JsRzQwdjg2VGVHWFYwM3M0MzJtT1djNmVqWWh5R29xUDJ2WVFPWk5uWmhwVGJ6ZEtmUFk5X1BmQ2lsZm4zMFJCQVdvaDVvel9FMHEwUzNBMTN0aG1GUXhXaHRWU0NKdHp3NG9DTDFOQWdrUHhwdkJ5UUUxVUp2dGFrZTVjSTJqRlY3bUNVY2NkZmRuVkIyYS1lckp6M3dVdHR0R1d4dVdFX25nb0NxTV9ycnVyZw?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-12T14:45:15Z",
-      "likes": 47
+      "publishedAt": "2026-12-12T18:57:46Z",
+      "likes": 18
     }
   ]
 }
