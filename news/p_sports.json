@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-13T08:33:34.019324Z",
+  "updatedAt": "2026-12-13T13:26:33.978312Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_3712417314",
-      "title": "НХЛ объявила даты голосования болельщиков за участников Матча звезд-2027 - StavkiPrognozy.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
+      "id": "p_sports_news_1826380861",
+      "title": "Малински: всегда выбирал \"Кэпиталз\" на Xbox, чтобы Овечкин был в моей команде - Allhockey.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Allhockey.ru.",
       "emoji": "⚽",
-      "sourceName": "StavkiPrognozy.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZllfbkJITE9kMXpENW1Lc3RkVmMxT2lidFhTVFBBd2dNT3VXWnAzTjVkbXp4dkJxRi1GbTMwekZJejFZd1R2Z3pPck5pZldqelRTcGRiNk5PVkJVaTE4NmJOUUxYdXJzMTctV3RqMVhQRUd2UlR6QlJjUHZCN3dJUHBFd0VQNzZva1JfallJeWZkX25nZjBRdE9kbU04U0t3UWZUVzRQV2VVZ0hkb3UzeFBrSnRWeHlwa3lJQW5R?oc=5",
+      "sourceName": "Allhockey.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWXpaSVNNcDRPajhkcHpVOU0zYWJZM09CRGp2NngxQm95VHFIcXpDUjJPRU9Jc01TMFhUNDlEVUlGbnhTZGZGeEdFbTNfWWdTZzdISzBJZ0pVZ1JrODJxTkdEazJRaDlXdDUxMGxqM1hkSHV1RW5GOUYzMlQ5U0pWTkNTbmFBcHRQeU83RU5jWUk3VU04aXREaHZRZlZsS3MxUmZFLXVzOVV0LXd2Snk3WHJUTdIBsgFBVV95cUxONUl2R2xWeEN5UjJzMnlXcU43eGE3OGRlM1ZDMzBtSkFDMUdIOVJzcXNPYTNqZW1ZYUREYTlYSUVtV015X05GQlAxR1d0OHRrTkNXYkg3RDJDbHlsNnk4TkZiU3NzWUwyZkhkRk9RVGlhZzQ0UWVnWkNTUm9RTjB4d2syRFdjQmhuTW5yN0pNWnlsWk0tcDI4SDNHTmtsQl9IUFlJUkNUaHFrWEwyV1l4cHN3?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-13T08:29:53Z",
-      "likes": 19
+      "publishedAt": "2026-12-13T12:47:00Z",
+      "likes": 14
     },
     {
-      "id": "p_sports_news_2392311933",
-      "title": "НХЛ зафиксировала редкий шаг Виктора Хедмана в матче с «Питтсбургом» - StavkiPrognozy.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
+      "id": "p_sports_news_4130706290",
+      "title": "Болельщики «Колорадо» призывали выпустить Овечкина на лед при пустых воротах - Рейтинг Букмекеров",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
       "emoji": "⚽",
-      "sourceName": "StavkiPrognozy.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWTdxUFQ2bUJKbl9uZk9TWE5GQXFSM3BNWnptRU1qdmtCN2dKb3lGVVIyaDFrOGtCYnhoWjYxU0tacFQyYXRCRTJId0plTHhRZk5SVnVmelp4OHlGa2VnWVQ5clpYX0JxbS1IYlM2MVRWby11U2hrdlMzaUsycXJyTGlreEhPemlxV0JDWVlPb08zM1BONGxkVkZyeDNiYmZ0Zno0MGpGUW41M002TjJVX2wzaHdnVUsxQzNBLVU1WXQ?oc=5",
+      "sourceName": "Рейтинг Букмекеров",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVE1NS3BfbUF0STNTOV8tUzhmczR6ajhXcUpaRjJrMndLWmp4RlZYN3FNb1JXbGlRcVktVGkwNGhKTWlqTHZYWFZrQzZobjNqX1ZjdGQ1U1lFYm9BYWpFWC1FZ3luWS1TQTdzTzl0eFd2MThqYU9pZlVEaXJ0dGl6QlRoSXZTaml2VG9DeTh5VmE3WFd0ZkVpZjc0eEhVa25mMUFNTDBwVVo0UUJNZXZZ?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-13T08:26:57Z",
-      "likes": 46
+      "publishedAt": "2026-12-13T12:16:57Z",
+      "likes": 48
     },
     {
-      "id": "p_sports_news_4263189057",
-      "title": "Кросби вышел на третье место в НХЛ по реализованным послематчевым буллитам - Metaratings",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Metaratings.",
+      "id": "p_sports_news_2619946612",
+      "title": "Овечкин забросил лишь 2 шайбы в 30 играх текущего сезона НХЛ - Sport.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport.ru.",
       "emoji": "⚽",
-      "sourceName": "Metaratings",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYXFvN2xibkQ2NWZ0bEpJWGZBNGt2cEp0OW44aGM5eWNJbXMxVGEyUldCM090YUtSdXdaQVZMVFZxeS1wNlRhS1dXQVBnWWhPUHpIR1hJRmc5RXBmZjVrRC1LS2c2VkRyS3g1Ym8zVGhuN2FKdk43MFp5clI0V2kwTTdJTGdEMXplaUJ6TklhR2U4Z1F5d2xKSjMxZDVFc3N4V0xEbkZDcVo3dUNyTFV6RlpR?oc=5",
+      "sourceName": "Sport.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZzl2RUFUODVUQkl1S3JhbndtWjQ1bFFQNEMxRlRsdFVjT1dUOGtyUlJCTGNWc2QtQ3hWdEd2SW1CTGdEdW8xYURkOHBCSUt4Q3JPb2pSVnZSMFMyNVRWbW16TzZzQjhSYmhma0FDbVIzcG9BMTRxTU02bFVCelAwRW5wc0EtR3dkUVFMQXpqZ1JUeG5lYzVmbC1nNEJiNng0cUh3TUh6SlVtZGs?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-13T08:22:09Z",
-      "likes": 22
+      "publishedAt": "2026-12-13T12:12:52Z",
+      "likes": 70
     },
     {
-      "id": "p_sports_news_1334319975",
-      "title": "Илья Протас забросил первую победную шайбу в регулярном чемпионате НХЛ и стал 11-м белорусом с таки…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Хоккей Беларуси.",
+      "id": "p_sports_news_424984876",
+      "title": "Защитник ЦСКА Егор Замула заявил, что в НХЛ молодых игроков не развивают - Newsroom24",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Newsroom24.",
       "emoji": "⚽",
-      "sourceName": "Хоккей Беларуси",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3ZXJMV0M0UzJ5UldXSU50c2JPX1doSkotRVV5MVFyWlA0YldFY1llZHRKenBNRGp2S0FnLTVaWlR0bGZ3WWJHbVpVUGxyN1dmWXY2dW0xSVBLZw?oc=5",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtVno2NEhLZFIwamx0eTAwenpON3A5UWhpSFlwSlBvckFqSDA0dmpGWFVXbGJLSVZlVHVHTGJvM08wOUlRQlk2SHY0enBnVTdDY2QxSTN3Qm5hWXp6NlYybzN5ekFOaDVRbHEyOWpmRFk?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-13T08:19:33Z",
-      "likes": 43
+      "publishedAt": "2026-12-13T12:08:07Z",
+      "likes": 8
     },
     {
-      "id": "p_sports_news_388523077",
-      "title": "Павел Сучков оценил изменения в игре команды Сергея Брылина и выделил наиболее интересных хоккеисто…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport5.by.",
+      "id": "p_sports_news_616440773",
+      "title": "Хоккеист ЦСКА Замула: «Если бы еще раз вернулся в НХЛ, то играл бы уже совершенно по‑другому» - Мат…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
       "emoji": "⚽",
-      "sourceName": "Sport5.by",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdFZpM0M5VEpYM2U3STJTaUhDdGM3ZERKRzlITWx6b1FCZWlWZUl6elEweG51Q3BzYTRIc21Rcm9Id3dvZmwwMDRYRlREejJsRUNhS01UeU9oZXlibFlYQXBINEdQSUR4WFlXUWppWWdQeDhSdElkRGZNTDRXUmpRajYyVWF2a0hmSDJGdjRnNVVXOV96U1lySC1NU1E4MEhDN2cxcTJTX1dRUXpUYzd1YUdBVQ?oc=5",
+      "sourceName": "Матч ТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaGRTeEFCZ29ZalZhbGV4WVdZMVBSQWsxZTNBVmdDN1NiQWc0aTJqOE9JQTJHX2U3bG90M2RPNnpKejVISEZCZ0JOaDhSai0xX01rYnBlTEc2aXI3MmJ1R0d6NW5qYlpPdUZEcU1sTHRadjRTdWRWNW10aVZOa1FHcWtsUUpSdlAtTldoSFFrWDk3ZlktclgtSERaMHd5cDJxNVBkemlPQV96Yy1FZS1tei1aRkFDbExRWnJrT0Q3VUNFY0MwTHltdVpqVDNhcldnaWRrV3B6cjlkUEU?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-13T08:18:51Z",
-      "likes": 15
+      "publishedAt": "2026-12-13T12:00:06Z",
+      "likes": 65
     }
   ]
 }

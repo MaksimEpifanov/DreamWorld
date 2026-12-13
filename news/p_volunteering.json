@@ -1,9 +1,31 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-13T08:33:34.019324Z",
+  "updatedAt": "2026-12-13T13:26:33.978312Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_volunteering_news_3622928652",
+      "title": "Команда ЮАО отправила гуманитарную помощь детским домам ЛНР - Единая Россия",
+      "summary": "Помощь людям, приютам и природе. Источник: Единая Россия.",
+      "emoji": "🤝",
+      "sourceName": "Единая Россия",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVHN4ejZROWxCa0M2cEpOX0ExNlJteXFOQkpfSnY0QkdzRmhrUEtPNmdTRDNrc2IwZ2R1dU9jM3ptQ2h4UGdDOHVuS2N0OWI3TTdoMXg3YVVHY1A5T29oQ1dVY1JoU3RHaVpteDZOM1FGNEstUHQ5Y1hyZDhuRUR2VFpBaHpTM3RlbXQ5cDlkTl9BRHcyVTd2ZUhwV2Y?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-13T12:07:34Z",
+      "likes": 4
+    },
+    {
+      "id": "p_volunteering_news_4115793245",
+      "title": "Спасти бездомную собаку или восстановить старинный дом: где стать волонтёром в Нижнем Новгороде - Д…",
+      "summary": "Помощь людям, приютам и природе. Источник: Добро.Медиа.",
+      "emoji": "🤝",
+      "sourceName": "Добро.Медиа",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRWhESUlYanN4d28tcHFYNS1uSjhRWFFrM1pQTTcxdDNfRlFEMHdVNkVFQ3NNZTR2c29ENUxHYlFFX0dNMzVqQUNWMXFIdnA5R19DRnc4anRERWdkV3lEZHhmZFFaYUVVTkNORTFEZll6ZEY0UXdsTXFUX1ZfZXp5eWpwYlFkR3ViSWJRM2dDRQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-13T07:02:27Z",
+      "likes": 27
+    },
     {
       "id": "p_volunteering_news_3532780770",
       "title": "В Семее собрались тысячи волонтеров на международный форум - Optimism.kz",
@@ -12,7 +34,7 @@
       "sourceName": "Optimism.kz",
       "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTzRUS3Q4cjVtM3ZSZjN3RDNvbFFnb0tHRlEyWDZrbU9CVlUxckstVUFUZk5TUTVZS0VVeVk1UzRiU2tjTFE1RlByTHpyNjlFUVdyeU55SXhwTU1VZVRUQk4zSGl6bFhGYVlkeTJlWjdtc0ZDSmZteFdxVnEzOTE1WjljVkd2ODVrNHJES1NBZF8yTjFUMnJj?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-13T04:11:46Z",
+      "publishedAt": "2026-12-13T04:56:54Z",
       "likes": 34
     },
     {
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-12T18:58:57Z",
       "likes": 86
-    },
-    {
-      "id": "p_volunteering_news_3468800746",
-      "title": "«Человеку всегда важно ощущать себя нужным»: волгоградский волонтер – о служении, грандиозных проек…",
-      "summary": "Помощь людям, приютам и природе. Источник: V102.ru.",
-      "emoji": "🤝",
-      "sourceName": "V102.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBOai15X2N3eV9PejBUQVhmN2hvcFkwVEF6Nk02ZllQak5IRVBueEVRWDF0UHI5bGQ5aVJKaHpMNVRHUUpkT0V30gFGQVVfeXFMT3c4NG5WRzBOM1NSdHAzME5EVVd2Z2ViaXRIb19WeDc4ZXE2ZC1fLUQxTEFwaG5FUHFCSVFiSzFJanJ1Z0Z4UQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-12T15:53:46Z",
-      "likes": 10
-    },
-    {
-      "id": "p_volunteering_news_1231653345",
-      "title": "«Добро — моя профессия»: орчанка Ксения Лапузина о волонтерстве и премии «Служение» - 56orb.ru",
-      "summary": "Помощь людям, приютам и природе. Источник: 56orb.ru.",
-      "emoji": "🤝",
-      "sourceName": "56orb.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc0NtSnVBOEVVcl9wVmt1SkVsTVpkNmtRc0gwVDJOYWpsLXRhd0I2eHRIUnhwTjE4QjZmZUt0NEdzbWh1czVPNXFaRm1fcGNneGtZeG5LSGs3d0NuV1cybkhPcHZjNUF4T0U3Wl81VXozYmg4ZzBaMzRFSHFBSUZTUmp0WGxTSmNWMTJtWEE2N2RWaGJPUVMyU0FYTG5ncGk0NWd0YjZ5aHppNnQ2dG8yM3ZIdGlzTjhHdk1wNmtlMA?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-12T15:29:00Z",
-      "likes": 7
     }
   ]
 }

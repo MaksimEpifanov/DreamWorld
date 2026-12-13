@@ -1,63 +1,63 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-13T08:33:34.019324Z",
+  "updatedAt": "2026-12-13T13:26:33.978312Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_food_news_2305462508",
-      "title": "Конкурс «В поисках лучшего повара, готовящего фо»: восхищение безграничной креативностью, но в коне…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Vietnam.vn.",
+      "id": "p_food_news_4010255452",
+      "title": "Кулинарно-этнографический атлас «Пять еврейских общин за одним столом» представят в Еврейском музее…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: STMEGI.",
       "emoji": "🍜",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaS1JbklPQkcxZFhfZ0FFSEo4V3pIRzQxSmloQ0FReG1QdDgxUWV2dXFVU1pYNzJBUy11WjlSY0NsNml3R0pBOUZhdTF1OXhtTTFNQ2NaQ0lpbEc3T3h0ajE5YzlzdFBNTzZLRnNpUG9wSm1nelo4YThBWUJQU1NNM2xjbk1iYUMtQVh0VFMzYzkyUjdkcThoQzRvakZpNE5Rd2RGcGV1cGh2c0JJcmFxVmwwNG5yNTJHNkdwbnJyTEVTdjFuWWdNdUtB?oc=5",
+      "sourceName": "STMEGI",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbXl6dmlCMDhEak1aQXFXS2w5aG1tNmxHN1psUXFTeHN0UFNieEQ4OG42YWFpNnBQWF9raFBMYlRySVFWb2lTUTYyY2J4U0ZmQ3lOMWxIN0gwVHU4Z2VvRkstNjd2NHpYbnNvdFZ5dUEtdEtpTzR3NUxhVnVhdjF5SlJjdTc5bU5Jc0JRWUd2YkNnX3Y5TVpEdkZvZUp3dFZfazFERmMxTFpGdDl5ZmxsS3lZZUhlMWF6U09VX2F5d19ZZU5UN3Vr?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-13T08:08:25Z",
-      "likes": 8
+      "publishedAt": "2026-12-13T12:30:00Z",
+      "likes": 32
     },
     {
-      "id": "p_food_news_225465804",
-      "title": "Люди разных профессий раскроют свои кулинарные таланты в новом сезоне «Народного повара» - ОНТ",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: ОНТ.",
+      "id": "p_food_news_2280555826",
+      "title": "Креветки под шубой: новогодние рецепты от «Московского долголетия» - newizv.ru",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: newizv.ru.",
       "emoji": "🍜",
-      "sourceName": "ОНТ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWmRhaFNNWC15SWlfNVQwYjkyMkJJQXRpWjI0enRKWVJJbV8tSDVGUUdfVFcwckFSV0xnWVhmblJQSF9kY3FfcVZmRW9ObnRHTkZaNU5iRkc1S3BiWkZzRmp2cVZ4Q3lfN0FkYklZcXRzSUh2QjVJckQyWVczVy04Tl9GNWd0Zzh4eUtsR2wtQnBvdmN6dTRPTDlvOS1hbzNvSlJNc2o1cXFubDg5OTZTaU9OT0pyWlN1MU5ZbXhzR19LTXd5TFQzRDd5M2QteVkw?oc=5",
+      "sourceName": "newizv.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY1JGN1RZYkQtNXVEdzNvNGQ4a2ZpazVmZHBlQldpOVV3WUo5alo3NWVlWG41dnJmdlYyM2FEc05sUmF3bFEzNDY0SEFfb1BRVW85SFlOc1EwVDB3UzVuZGF0a01BTmRlNFloWlpEbHVidjN5ZDZYTXkwaEJZLXdUMGM5c2pzSy02TlpYbTFPZ2VSY3cwbFNXZW1NdjVUVXV6MHNKVHRRaWgxOGM?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-13T07:49:09Z",
-      "likes": 84
+      "publishedAt": "2026-12-13T11:38:42Z",
+      "likes": 9
     },
     {
-      "id": "p_food_news_2975980540",
-      "title": "Новогодний стол 2027: что приготовить, как красиво сервировать и украсить — читать на Gastronom.ru…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Gastronom.ru.",
+      "id": "p_food_news_2763244775",
+      "title": "Строганина! Как национальное блюдо стало общенародно любимым у северян - Новости Якутии и Якутска |…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Новости Якутии и Якутска | SakhaNews.",
       "emoji": "🍜",
-      "sourceName": "Gastronom.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb0VjTzRwV1pkS1o2N0JINllrU0MzM0cyZ2xncFc2SjJvak9mc3RDdXQycVZ0YTVkLW5Wd29scXd4Y3ctUTl6Skp6SnlSVnZHeThBU2tEVS1WLXRTLXp4c3gycnlOS09OMS1TNUJEZ3dPOENoYjVBejIwMTI4cFJkUTdBc0xSc3FhWFN0WGNQQk1tUmVxWVVjMlhJUlhmVjJlODV4TEdXS2ttTjQ?oc=5",
+      "sourceName": "Новости Якутии и Якутска | SakhaNews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRFhUTjNXdWZpQ1FkeHpGZ3RSUnVIYU45QVVVam14d3hHVy1QZEF1dXVZOHBvSG55eWNZclZEbTBiQjR6WU5fTkx1UWUtNm8ybm5SM1d5RlNoZl9zZjhua253UF9Mc0NwOEN6c1BrYTlNZXFFcFU1eVVzLWZacE44NkdScU1Ja2p3Wm8zdDZ2NTZ1dw?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-13T06:00:00Z",
-      "likes": 13
+      "publishedAt": "2026-12-13T10:41:00Z",
+      "likes": 67
     },
     {
-      "id": "p_food_news_1076373733",
-      "title": "Вкусные блюда в ресторане Kiin Thai | The Happy Restaurant - Vietnam.vn",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Vietnam.vn.",
+      "id": "p_food_news_1693017723",
+      "title": "Удивите всех на Новый 2027 год: «богатый» салат «Оливье» от шефа Ивлева — быстро, вкусно и без карт…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Стерлеград.",
       "emoji": "🍜",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83UU9ycGtOYXlrdHBVbmhwWGMwXzBJTWl6ZURWNXJuVl9HRXpGb3ZLeVpZSXA3NEc3bU9NR3hIcTdKbDl0bkVROWptQlVtYm1UT3k0aVM5elMzbGtHUjk4cjBKdWlFRUNuN2VhM2pIemZyemQ5SHNGZDR3QQ?oc=5",
+      "sourceName": "Стерлеград",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNUFhRFBJRnNqa1VZN0V6NnliQ1JTR3hMTlBQbW9ibXc0cnFCenJGREI5UVl1bzVwTjFkN0hJckNDNmJ6WlVBZDdDd3hwQkxhRzNpMy1tckZjX0d2RHdFVjFpQXU1SGFKZkhWT0tYOHZjVUhLZF9XOEpkNW5zQmpmMDNnSVFzZmN1dVhLQnZSOF81cTQ1cGN4dVE0emQtdUhNZ09QRV92SnZxYU5PbVVRVlFjQW9LRHFXWUVyLW0wTVU5TGtfSFAwRUVBZWRHc09YVVJkaHVESEtZSzlHQ2c?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-13T05:56:21Z",
-      "likes": 58
+      "publishedAt": "2026-12-13T10:04:16Z",
+      "likes": 24
     },
     {
-      "id": "p_food_news_3291439384",
-      "title": "Девушка рассказывает истории о традиционных блюдах в видеороликах, которые набрали миллионы просмоб…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Vietnam.vn.",
+      "id": "p_food_news_229953642",
+      "title": "В Севастополе превратили вкус детства в высокую кухню - ForPost",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: ForPost.",
       "emoji": "🍜",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZzd6UndUNHNuaHFGNDRGc2hzSUduYllpYl81ZlA0SURZSnVlTlFHWjFmUDdNNFlzVWMyODA0VHVQX19jX1ZvVGllLTlOWFJaQUlOUG9DRFBieWZyN3BIc0V2U1JCVFk3SkxkV2toQi1mM3ZCUGRqWXU5VUdLN0NJTTB5NE1PbUhuS0E?oc=5",
+      "sourceName": "ForPost",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUlQyX0VWM3EwWHlWLUM2dVpLZTk5dkZfQW9NdEFsUFRKMDF5TGFGOEZURkhkVDk2NHFNWDc4NnNEcXR3Z2dwbHN3U2JqM2ZNSGtxbHd3SHR1YXltbnQ5NGlraUl4Q0dXYnBGVzhjOExDYjJ3TlFRVUtqNjJPUF9DQkg5a2k5ZUlnd2g0?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-13T03:41:08Z",
-      "likes": 13
+      "publishedAt": "2026-12-13T09:01:02Z",
+      "likes": 83
     }
   ]
 }

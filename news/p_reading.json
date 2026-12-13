@@ -1,9 +1,42 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-13T08:33:34.019324Z",
+  "updatedAt": "2026-12-13T13:26:33.978312Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_reading_news_1296790157",
+      "title": "ТОП-15 Telegram-каналы о книгах, литературе, бизнесе и саморазвитии - Inventure.com.ua.",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Inventure.com.ua..",
+      "emoji": "📖",
+      "sourceName": "Inventure.com.ua.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMjlOU0NrWFQ5eHpUSzRFTkFUQ1U1WXNFTF9uaFpBcl9zNzhsVUc2aEhZWVZQa21MNGJtOGY4Qzh6QjNzSkpiUzdvYnFkTHJ1M1dzcDZnblFab0VyVDNaYUFtY2w1aEs3bmlWdVFfai12UW9NdExOVlRCc3VCaWtxV1hXdWs5dUM3TGhYVUhFNGF1TkxQQTVTeFNVRHl2V0pVRGFHVHYyRTlKSWhIZkJBWkNR?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-13T13:02:00Z",
+      "likes": 4
+    },
+    {
+      "id": "p_reading_news_584947671",
+      "title": "На Западе писателей, пойманных на работе с ИИ, отменяют. А в России ИИ-книги стали нормой - Meduza",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Meduza.",
+      "emoji": "📖",
+      "sourceName": "Meduza",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZHBldTV6WnJNRjhMa1E1SWFiT041ektXcndzdlRKd3lOLXBoblpyZkhJa2hjUzhvdWpMZmYxb25KQXFyMTRZaFIwMUxyY0lrSVVOU3V5RElXZkE3ZkJIdWhYZFdWbEtrWHVobFRxRlJJTndGSjgzaExjWmpxanZta19GSGdpMUVMeTZBN3c1RkhoS0VMb2NFWFpmVWlPSzlLNG41UXVWX1JjYXhzN0E0Wk1QV2RqOHB5bFc2VWtpcU5rTDjSAcgBQVVfeXFMTkdXb2ZfMWZ6S2ZobmtTX3ItazJWOEpLQ3czNWhMRTJkcW1mYXNhblB6bDdxOElDZ19mRmo4aG4xNU50NktNNTJKNmlHVmYwM0w1YTNUS1FaaUVTYXQtQjdKeU5rQzNfbzI2RkdhTExCNG1wdGpwMGtEa2xUVlJDZWFTdnpPLVA1b1U5bDBMbFNiYlppdkljMWNfMVFFZ1BiWUNwTEw1dW9OWnVEWVJFOFdvSmJfSE1BdEtpcFlMWEhwYUlJRm5ELVY?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-13T11:52:00Z",
+      "likes": 76
+    },
+    {
+      "id": "p_reading_news_1185079069",
+      "title": "«Запоздавшее решение»: продюсер о планах Долиной выпустить книгу - NEWS.ru",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: NEWS.ru.",
+      "emoji": "📖",
+      "sourceName": "NEWS.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdnFyUE5NNHlNWnBYc1NNb1c3M1dlcV84WFpLSG9yTE5jTTZZYkxueUlIeW5DVVFFaWRhNzlRcjBLWDNqQkZNTTVraENpT2FrME9yMXBjZzRkVnZqWjBFTTg1c0JraXFnWi1oTXZzY0gwYTZtLWIyNG8telBqcTJDcG0wVF8yRWhSQUpiSmVnMnl2R05QV3pCcdIBngFBVV95cUxOYmdnZ3dPdWxjSXhsWjFDUVdXU2hzVG1Ea1lPd0JROXdFNnN2Vm5MUTNPNTZhMXRJNDZCakFtcW9xbTJjaXlBOElYMS03a1NYaVpiNXJPcmJEbUVVT2VkRDVIYUVsTVlyZTZzSzdHLUFjT2tOVkJpT3BoN1hQaFVUdGhPbUlrbThpVlZrRUJNb3NDd245OThPZ2hLbUo5QQ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-13T10:31:00Z",
+      "likes": 14
+    },
     {
       "id": "p_reading_news_3981094258",
       "title": "Свет и собрание любителей книг - Vietnam.vn",
@@ -25,39 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-13T07:00:00Z",
       "likes": 29
-    },
-    {
-      "id": "p_reading_news_1886940738",
-      "title": "В Национальной библиотеке Ингушетии прошла литературная гостиная - Газета \"Ингушетия\"",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Газета \"Ингушетия\".",
-      "emoji": "📖",
-      "sourceName": "Газета \"Ингушетия\"",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbk02TEpKNG1jNEpoVDVKZTg0alllOXJRZXVGT1FHejYwNi00OHN1UDllN2NwM0hoMFZrajhPZVQzcHNIeHVraFJHa0pVUy03S1BMQ3MwX1ktX2d6MnZQYW51R1lydDJicnhVTENuQ0hlRG9nLTRmNlRFU2pWS0FqNHk4a0ttQVJ6clNjQVlNQXJYM2NxTGc?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-13T06:38:14Z",
-      "likes": 32
-    },
-    {
-      "id": "p_reading_news_1318947528",
-      "title": "Лекция о судьбе автора «Дракона» и «Обыкновенного чуда» пройдёт в Архангельске - region29",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: region29.",
-      "emoji": "📖",
-      "sourceName": "region29",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQMUVudnpla3pNai1WVTd2OUNHblhWRFFKelJPdjhpUWFzcmZKaTQ1S3JReExGWGZLWGRrZWVYZEMyeXF6TVpNZkdpbUgyMl9qd19FeXNTY0JSNHY2Yl9XNG0wMmdHR2doam5mRg?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-13T06:02:09Z",
-      "likes": 17
-    },
-    {
-      "id": "p_reading_news_2192607187",
-      "title": "Библиотека — ключ к знаниям: в Шымкенте прошла литературная встреча - OTYRAR",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: OTYRAR.",
-      "emoji": "📖",
-      "sourceName": "OTYRAR",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oTGM4TDkyM1I1MXBMWWhINlc0anZ4SUtweUF5UGJSNVExWnZ6amFBZV8zUzl6RmxNMmwtRmluUnZkTGJUb1h4TldHcVEwVnNKU2ZrcEowbmhmeF9CZ3hTSndtX1V3LW9EUWMtRWxHVWtpeFNwVTB5Qw?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-13T05:00:00Z",
-      "likes": 61
     }
   ]
 }

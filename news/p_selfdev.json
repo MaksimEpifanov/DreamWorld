@@ -1,6 +1,6 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-13T08:33:34.019324Z",
+  "updatedAt": "2026-12-13T13:26:33.978312Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
@@ -16,28 +16,6 @@
       "likes": 87
     },
     {
-      "id": "p_selfdev_news_2640634772",
-      "title": "Российские удобрения должны повышать продуктивность сельского хозяйства Африки - Капитал страны",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Капитал страны.",
-      "emoji": "🚀",
-      "sourceName": "Капитал страны",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZnQyMks5S1diRUlfaDVpTFUtN0Y4S0U5Zjg5THBCbVBqUkVTNEFpZHpsYVpvdV9zV2dzMnd0VU1lZnlQUnMySWhjNHpTVGJtT0FhMXRNVXdjbjZNNkZVVHpnTmNfaUpGRnRmNVlqc3FrMXhGQURQSlZDeGNreEtOUWJzRlZSTEVHZmtsX1M3QnRnNGNpdzJIeXNwbEFJVU1DNm1BaTVSZ3k5LUtqTm1ocVlnQ0NmcFk?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-12T12:43:55Z",
-      "likes": 27
-    },
-    {
-      "id": "p_selfdev_news_2609702822",
-      "title": "Устойчивое сокращение бедности: от политики к мотивации к улучшению. - Vietnam.vn",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Vietnam.vn.",
-      "emoji": "🚀",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZDRMMnRBeFJOV2paWnJSaXhkUnYydTZpS1E0aG1yRHFuckotWXhaazhmeXZJQ1dCR1BjNlJLQzRuVHZsNDZsalhFVmxoWnRsX0lHTVl3WjczQnl5R2hrZEJtWlNWcFVrVk1QUUhTczljcXpoT3FsbGJoLXM2TjFEV1BxbVpLMFgy?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-12T09:25:46Z",
-      "likes": 59
-    },
-    {
       "id": "p_selfdev_news_4034042400",
       "title": "5 признаков того, что ваше саморазвитие стало побегом от реальности",
       "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: vfokuse.mail.",
@@ -47,6 +25,39 @@
       "tag": "Книги",
       "publishedAt": "2026-12-01T05:13:00Z",
       "likes": 46
+    },
+    {
+      "id": "p_selfdev_news_2288468143",
+      "title": "Саморазвитие: Почему оно важнее, чем когда-либо⁠⁠",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: pikabu.",
+      "emoji": "🚀",
+      "sourceName": "pikabu",
+      "sourceUrl": "https://pikabu.ru/story/samorazvitie_pochemu_ono_vazhnee_chem_kogdalibo_12302659",
+      "tag": "Книги",
+      "publishedAt": "2025-01-26T22:51:00Z",
+      "likes": 85
+    },
+    {
+      "id": "p_selfdev_news_2561145541",
+      "title": "Саморазвитие не работает",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: habr.",
+      "emoji": "🚀",
+      "sourceName": "habr",
+      "sourceUrl": "https://habr.com/ru/articles/868722/",
+      "tag": "Книги",
+      "publishedAt": "2024-12-22T03:37:00Z",
+      "likes": 46
+    },
+    {
+      "id": "p_selfdev_news_4197845330",
+      "title": "Саморазвитие: пять способов инвестировать в себя",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Учительская Газета.",
+      "emoji": "🚀",
+      "sourceName": "Учительская Газета",
+      "sourceUrl": "https://ug.ru/samorazvitie-pyat-sposobov-investirovat-v-sebya/",
+      "tag": "Книги",
+      "publishedAt": "2023-11-26T07:32:00Z",
+      "likes": 84
     }
   ]
 }

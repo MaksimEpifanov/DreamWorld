@@ -1,9 +1,53 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-13T08:33:34.019324Z",
+  "updatedAt": "2026-12-13T13:26:33.978312Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_1003364668",
+      "title": "Владелица приюта для животных на юге Волгограда заявила об угрозах друга дяди Яши - 13 декабря 2026…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Новости Волгограда и Волгоградской области.",
+      "emoji": "🐾",
+      "sourceName": "Новости Волгограда и Волгоградской области",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81NUdvWXR4cGdXX0JTRDZ4bHNDT0RjdDFKY0NnbDVHVU5yMzQ4MXZQdEVXRmMySmR3Q0JlZ2NkbGx4d1JCM0tBeGxtWktoR09JQklFd1lRMVo?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-13T13:17:00Z",
+      "likes": 72
+    },
+    {
+      "id": "p_animals_news_129708014",
+      "title": "В Индии поймали сбежавшего из зоопарка тигра, которого искали восемь дней - Tizgin kz",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Tizgin kz.",
+      "emoji": "🐾",
+      "sourceName": "Tizgin kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZUp2SldvNFZpS1RDVHRXb1htbmxaWTRULUpwWG9YRnY5V2FGRS02amJlSWl4ZUJ0RVlqaVVHbHlnVHd6MjFtMEFGSGM1TXl2YzNqdTdsLTZxSWVVQ0RaWU1aUXNrbk9ROWVUX1IwYlBsRFMwQTZnQzhESFcyN1NpdWRFWXlVdFVFTWNVYS00bDh5UG1Nc0E?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-13T11:20:10Z",
+      "likes": 70
+    },
+    {
+      "id": "p_animals_news_3216713077",
+      "title": "У собак выявили пять типов личности - BB.LV",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: BB.LV.",
+      "emoji": "🐾",
+      "sourceName": "BB.LV",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNelIwcDFyS0d5ZUNLazU2S05qbmNaN3pwSHZpT0VmWjFDT0t1aUxJZV9QZmdtRmlxc3hRRmt5RXdMcklnYjJMV0JCNUNSMGk2UUhVbzNORWRrb3d5LW9RazBmM1BVazJRMVBISGVOanFtZ0tmeXdxZXp6c3UySE5UazAxZlZWV3lx0gGIAUFVX3lxTE16UjBwMXJLR3llQ0trNTZLTmpuY1o3enBIdmlPRWZaMUNPS3VpTEllX1BmZ21GaXFzeFFGa3lFd0xySWdiMkxXQkI1Q1IwaTZRSFVvM05FZGtvd3ktb1FrMGYzUFVrMlExUEhIZU5qcW1nS2Z5d3FlenpzdTJITlRrMDFmVlZXeXE?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-13T09:26:37Z",
+      "likes": 87
+    },
+    {
+      "id": "p_animals_news_345396613",
+      "title": "В Бельгии создали музей котов с огромным игровым пространством для животных из приютов - Головне в…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Головне в Україні.",
+      "emoji": "🐾",
+      "sourceName": "Головне в Україні",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWVhtaU50b3hZeWZKY1dTVkZMX2hzN2t0cm9IY1RYSVNpZDNyVkxMbnhpN2FhckctMHJHb0hVcTBtNmpqWVgzbUdkdHhWa2l3RHlmT09sNWdQb0RRTHhuZ05YQ0JrZmNrMVlxWW9tVS1iWmU1UjhNY0I3WkhiZkJKVmJXUTRqUk8tZzAyUEEwb0hMQ0VWXzlQMVpkOG9LVXlhT014c2Q5S3RPdE5zNmNFbUw4aUpOQm40amNhMFl30gHDAUFVX3lxTE9VXzVzdDhPSlVzc3AtaTdLOVdKU29uNzBBWEJDd01CcXRvdjZ1RjRDMGViNFVFNjlnZG9xZjBxUjFXdTFyaEVkRjhOU2s2QXozQlVsOTdST1RvbWlkZEtBX29kZmtESl84WXpjOTJaajJxVDZGWXAwM1ByWFFZbTlwak9vVXhLU3J3bXg4TV85cXpONXZWeTBzMHAyWUNabTJHZkdYR2F2Tk93MHUyVnJmRmF1UTJ6VUk5am5BVGtmZFlIOA?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-13T07:48:00Z",
+      "likes": 52
+    },
     {
       "id": "p_animals_news_268453295",
       "title": "Первые нынешней зимой столовые для диких животных «открылись» в таёжных урочищах в ЕАО - РИА Бироби…",
@@ -12,52 +56,8 @@
       "sourceName": "РИА Биробиджан",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5NcEZVbjNKTDZGX2VwcWlMQmR0MlRBM0o4UGZKbzlfVjlXTkZMZnlnWV9RaXRjczNxYUxFVHR3?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-13T07:03:16Z",
+      "publishedAt": "2026-12-13T07:04:03Z",
       "likes": 19
-    },
-    {
-      "id": "p_animals_news_2814412107",
-      "title": "Чтобы стать счастливыми, этим людям просто необходимо завести домашнее животное - Доктор Питер",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Доктор Питер.",
-      "emoji": "🐾",
-      "sourceName": "Доктор Питер",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZTI0eS1GOHFiZTRkUm81RHRydTdEQWVoeGxveG9vZks0UmdBYlFmelBEaEpiX1BpckM2b0JFZ3pDQnVWSG9yTVlkNEFqSDkzbWhRT1JvUnc3b296cEZQdHY3ZTJWOXZPTDhpdktXc1dBOTZWd0ZXZzVuc2dpV1VJX3ZiVGhiNElTQ2NpZ0lWcHJfRzI0ZlVyY3RpWkdsTXczSUttNG56NV9oalU0UGVvc1FuWHFnR2s5T2p2cEFMVkVIRzFQYk5qeVB6Y0c?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-13T06:03:38Z",
-      "likes": 5
-    },
-    {
-      "id": "p_animals_news_1621254166",
-      "title": "Samsung выпустила Galaxy SmartTag3 для отслеживания активности и сна домашних животных - Optimism.kz",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Optimism.kz.",
-      "emoji": "🐾",
-      "sourceName": "Optimism.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSGEwb3VQd0hkSDIwTFpyd3AwWXp2YTV3bG5kOEJuWklKdjlKd0d0WGNPNG1GNzk1Vjd6QUNiemU0RTNTbHhlWTItdno0R2JPMFdEY1FXbXRpTE5ROEt0UFhwQmdjdUdQLTF3eElvT3ZFWnRUVG53QTZ4bHBad3hRdjNTOVhRT2c2eWwzTHQyTURkN3RPemh4Yzc1aGNfaFZBMDYxOVd6d2p0Nm01VDBMaS1vZGFpMXpIbW51TlNmNkc?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-13T05:17:03Z",
-      "likes": 87
-    },
-    {
-      "id": "p_animals_news_1433173767",
-      "title": "В Саранске стартует акция «Снежный Гав» в помощь бездомным животным - Инфо РМ",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Инфо РМ.",
-      "emoji": "🐾",
-      "sourceName": "Инфо РМ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaUR5TkpHQWdjS203UjBXcEEtRW9iWWNwbFB4Nk1yR3FHTlg5MmFsSHJQY0QtZXgwN3NvVkNLSkZuajBiZXRTNjVhRXpzS25TMEN6T0JXdXhQYmNsS2RxeV92S1hBMFJIZFVNRjhNN0tnUWtnMEo4Q3JjUERBQ041b09oOVZzYlNVNEl3OC16UUpUeVZsV1NKRFVCYWxOUS1UWXRjM0tDZ3luck80?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-12T17:30:59Z",
-      "likes": 60
-    },
-    {
-      "id": "p_animals_news_3689491145",
-      "title": "В Бронницах прошла акция «Добрая покупка» в поддержку приюта животных - radio1.ru",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: radio1.ru.",
-      "emoji": "🐾",
-      "sourceName": "radio1.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd3VQbDV5c0dsSi1FTDFpaVluZlh0RzVPeGxaWHh4SnpKQkdDUWVyR0o5MUpTSk5MTVBXR254RkQwSndoWFQwVU1Jb0tUdGJoM3B3VVpzWWU4M2JfNHFWY0tiYlNGdUJZcVRUNWZLWXdGVU5GY1NUa2ktT3BEM2lNTXFFNE9wenZhNmk3NnJtQldDaHZUcl9mSHZFOVpvc0xXc0FVb0J4b1FBTGlqbVF3?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-12T14:59:43Z",
-      "likes": 31
     }
   ]
 }

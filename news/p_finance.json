@@ -1,9 +1,31 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-13T08:33:34.019324Z",
+  "updatedAt": "2026-12-13T13:26:33.978312Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_3279179822",
+      "title": "Кучкаров и Чакрабарти рассмотрели развитие финансовых рынков и вступление Узбекистана в ВТО - UzDai…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: UzDaily.uz.",
+      "emoji": "💰",
+      "sourceName": "UzDaily.uz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOUNIU2RCYWFkWmpqX0JCYm9yNFJoQ2JzdU50Z0Q1VHc4NnpJX3c2OWJPN3BFaWZlbTgxZU10bEV1M2lKZk1GUzRDU2ZEMExqRVg0aXdvLVhDN0REWXIzQlVNb1J3clB6YmdHd0RTZEFyR0ptblJLX3drdDZMTjZCLVVfV0NzcFBGVmE3REN6OFlmNnUtam14UnVXbExsdjdFaHh5NEZXeHNRekg5MklEdG1FYlRsaThGeHpiYm1R?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T09:00:00Z",
+      "likes": 71
+    },
+    {
+      "id": "p_finance_news_3151085122",
+      "title": "Володин дал россиянам практичный финансовый совет перед Новым годом - newizv.ru",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: newizv.ru.",
+      "emoji": "💰",
+      "sourceName": "newizv.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWFF2RmsyRUZaenpDV0FXdnhqbC14aWUwVzdOR25zay1oakNmNDZVNDF2WTN5VG9PRmJ5TmQ4TzREdFlFQWxBUEVLbzVsTjBRWmRfdE03MFZEV0I2LTR3Mm0xNnpuTjBHd0NBRFRRQWduQnVZQnYzYmNXVlZhemMtd2xaU0oyeGlGWTMzSXdkWWtmYlROMmNkekV2dldpNU53S2VNR19pazJLY2FrZmhB?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T07:52:43Z",
+      "likes": 56
+    },
     {
       "id": "p_finance_news_3525185328",
       "title": "Fitch повысило прогноз роста мировой экономики до 2,8% в 2026 году - ЕвроСМИ",
@@ -16,6 +38,17 @@
       "likes": 14
     },
     {
+      "id": "p_finance_news_813114770",
+      "title": "Накопительные пенсии собираются перевести в ПДС: что это значит и не испарятся ли деньги - 56.ру",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: 56.ру.",
+      "emoji": "💰",
+      "sourceName": "56.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FUXY5eUM0U3lwMFZfdnNUZGNSZmtxNm92QVc4OFVZQ2lQcHZvcHNjRmVyREkyN29RZHY3LXg4bWNXQ1VKeHp6elprVEVVQ3dmVjNfTHdib2YzamcwWFE?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T03:00:00Z",
+      "likes": 38
+    },
+    {
       "id": "p_finance_news_3435952156",
       "title": "Экономика и инвестиции: Тарбагатайский район переходит к новым точкам роста - GOV.KZ",
       "summary": "Бюджет, накопления и инвестиции без воды. Источник: GOV.KZ.",
@@ -25,39 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-12T14:51:18Z",
       "likes": 91
-    },
-    {
-      "id": "p_finance_news_2823561024",
-      "title": "Россияне назвали главные финансовые цели на 2027 год: сбережения, инвестиции, экономия - Финансы Ma…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Финансы Mail.",
-      "emoji": "💰",
-      "sourceName": "Финансы Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX2dWSkFfN0dxU1MwT0w4bnhNLWt1MGEzZ2p0QjJmQU55SkxFc0NWWHpJWGlYY2l4dkx1UVd3UTBaVk9Va193R0U2cC1DYWxoaWpsNFF2ekZ1SFhUbXNSa2w1QUoyNjBiR05FTHY5WEJha1BCNnhqYUFyQWJQblJSZTgxSGVUZTZvWXpVSm9CTnUtZWJYLVdSSDdDbnVhWEpWU1dBeGd1a01iNU5KcGhMV3NvLVVBVk5Nci1Qb2VLeHdBejFOWERxanBnbw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T14:28:34Z",
-      "likes": 70
-    },
-    {
-      "id": "p_finance_news_1778728051",
-      "title": "Дать или не дать, а если дать, то как? - О выделении бюджетных денег частнику спорили депутаты обла…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Наша Газета.",
-      "emoji": "💰",
-      "sourceName": "Наша Газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSmZjaUZVWTh4RGl0R0NUc2ozMkc4Z1lxUGRsQXliM2dyV0YyNlNabXExazc0ZGpMa0JYMERDNGx5TW9aeWpCSjk2NldjMlJ5QjNIc0xhSWxvc3doRTRPMkl0SzBySnNhT1RJTEstRFBGQ2wzVUI3NGpwRHU4S1BGTEhqXzlEWnF4ZGdiX3RuUmJEMHpRdmQ5SmNFX0NBV1JtS0VXSUFTekhhTHFCd3hoaTZBeVlTUkxRNWFmVFVib2RfNUdiVTYyNQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T11:43:09Z",
-      "likes": 7
-    },
-    {
-      "id": "p_finance_news_2823954939",
-      "title": "Для достижения целевого показателя доходов бюджета на 2026 год провинции Ниньбинь необходимо собрат…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
-      "emoji": "💰",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMlhvSHRZajZCVFBlM0t6SlRqNm9wY0ctTzluSnhKOWxteFluM1FYOFI2aDhDMkZzMmp1TE02TFdRSTQ0eUdGX2RBMTFvZG5VaURwVHY0dWp6UEo3dnhwZzFLZnNXN1RhOFo1RExZMUY1X0h5T2w1NHdyQU9GanNqOXl6N2VaU3hWd1dwbUROVXN4R1IwZGFKcmxNODhYUVhx?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T09:19:43Z",
-      "likes": 70
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-13T08:33:34.019324Z",
-  "source": "google-rss",
+  "updatedAt": "2026-12-13T13:26:33.978312Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gardening_news_2461518229",
-      "title": "Забота об урожае начинается зимой: садовник Кастрицкий назвал три продукта с кухни, которые спасут…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Газета «Березинская панорама.",
+      "id": "p_gardening_news_3894832919",
+      "title": "Лунный посевной календарь на декабрь 2026 года: благоприятные дни для посадки - Узнай Всё",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Узнай Всё.",
       "emoji": "🌱",
-      "sourceName": "Газета «Березинская панорама",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNYnA5NTlaaG10N0lEelA5eE5fY2pKNTRkUFNLYkhhWW9ndlBERlh5dkxBRGpZcnJ5Y05IN19EQ21salNMVnhwRkRma1FwQkZiNXY4allabnoxOWhfM0FTbnBmSmRpbVBTa3h3WmdsMHhLTGp5SzRPT1Q4ZWVmbkNGRzlhd19CVmdfX0NyTGdBUV9NZDV4RmMzMjd2aERlMWE3Q0pmQ2lyQ0tOQjRyeHpaTlhSN01rdWZKNFAxczNHWjRUam9XZ1NMY013VWhidENWWHhzMTVvREs5SkhxTDE5eXF2aHZ2WEVtdkNjRXBFOGNhb1NJRnlnaEJzQUswb3BMRjE5eVlka0RXYVd6UktVMF9aN0w?oc=5",
+      "sourceName": "Узнай Всё",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0M2tDMmlNNFE2SGxJNkYtQXpXTmJPYzVOUWUyZG55aHJQdnlyMjhGaUJhLUs4YlN3OTdyOVdOTjRUTEkzN3YzbzB3WWV2TFdHOUlNbW9vNlBRR1djdGdvYkNsaFhFWFFUbmtxZlVkQ08?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-13T06:34:07Z",
-      "likes": 51
+      "publishedAt": "2026-12-12T22:09:44Z",
+      "likes": 56
     },
     {
-      "id": "p_gardening_news_260107081",
-      "title": "Декабрь на даче не пауза, а перезагрузка: как превратить подоконник в мини‑огород - Правда.Ру",
+      "id": "p_gardening_news_4263492792",
+      "title": "Не помидор, а красная машина времени: один укус вернёт тот самый вкус лета из детства - Правда.Ру",
       "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Правда.Ру.",
       "emoji": "🌱",
       "sourceName": "Правда.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UY2pyLVJ5cEU2aVlnU21aY2prR3BFQVJPeXFpWC0wNTlvWXl6VC1adGx3WWxIVmloRFBfbEdYekMwTWN3eTl3QWhJUzA5WUdINnJzQkIyXzc5d1RHSkxyTkJVU25iZF84dF8zY1ZoM1NEYzVpanc?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNVZuSXA0WVA3VlljTlBRVWhjREw1bWRER1pzUUhPU19yNi16MFp1N21xSFE1OXFFcmVoY0FKZnpmcmNFRkxKblZOOUMwNTlEUGxvbE9oNHBXQ3BkQ3dScHJWWVVfRTN4c1dYMWRjYXM4QkZzZFlCcFZfVE5aUGE1RENqeUk0bXdQ?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-12T21:22:50Z",
-      "likes": 92
+      "publishedAt": "2026-12-12T18:44:00Z",
+      "likes": 29
     },
     {
-      "id": "p_gardening_news_936854365",
-      "title": "Урожай ведрами — 6 лучших сортов перца для теплицы: толстые стенки, сахарный вкус - EAOMedia",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: EAOMedia.",
+      "id": "p_gardening_news_404611623",
+      "title": "Декабрь на даче не пауза, а перезагрузка: как превратить подоконник в мини‑огород",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Правда.Ру.",
       "emoji": "🌱",
-      "sourceName": "EAOMedia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE16OWhYLXBPWFA2a1p6bFluUEdSbFloYUZkcF9UWndfU3ViSEJCV3ZkbGQ1dlJLbkxja3NDcUR5dzBoWXlqd1lLRg?oc=5",
+      "sourceName": "Правда.Ру",
+      "sourceUrl": "https://www.pravda.ru/news/gardening/2458425-winter-gardening-tips/",
       "tag": "Природа",
-      "publishedAt": "2026-12-12T19:15:00Z",
+      "publishedAt": "2026-12-12T13:18:00Z",
       "likes": 59
     },
     {
-      "id": "p_gardening_news_1134895235",
-      "title": "Лучших садоводов и фермеров определили в Чечне - Чечня Сегодня",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Чечня Сегодня.",
+      "id": "p_gardening_news_2384140733",
+      "title": "Огород без дачи: жителям Удмуртии назвали топ-5 растений для создания зимнего огорода прямо в ...",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: IZHLIFE.",
       "emoji": "🌱",
-      "sourceName": "Чечня Сегодня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE12ZWYxSmVZQ21IWk5KZ2w0QXVELUpzZERDcHk3UzhOUUpDWFNSN2loMG1WOXVJUl9aMHY5em01dVFKd3ZYQVFKQ29Wb3NrQQ?oc=5",
+      "sourceName": "IZHLIFE",
+      "sourceUrl": "https://izhlife.ru/dosug/ogorod-bez-dachi-zhitelyam-udmurtii-nazvali-top-5-rasteniy-dlya-sozdaniya-zimnego-ogoroda-pryamo-v-k.html",
       "tag": "Природа",
-      "publishedAt": "2026-12-12T14:08:00Z",
-      "likes": 43
+      "publishedAt": "2026-12-12T06:30:00Z",
+      "likes": 5
     },
     {
-      "id": "p_gardening_news_2792766350",
-      "title": "Грибы на даче — не сказка: 2 простых способа вырастить лесной урожай на участке - EAOMedia",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: EAOMedia.",
+      "id": "p_gardening_news_1876902886",
+      "title": "Дачники оставляют часть огорода пустой, сами того не замечая: где скрывается резерв для новых ...",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Правда.Ру.",
       "emoji": "🌱",
-      "sourceName": "EAOMedia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA2S3RPa0d5U0J5cTM5UHE4cnpqbmJSblItSzctQVlwQ0lVSkh6TS0weGZEbXI2OUVFQUZSRkF2clJOS0cyaUpndw?oc=5",
+      "sourceName": "Правда.Ру",
+      "sourceUrl": "https://www.pravda.ru/news/gardening/2455081-layered-garden-interplanting/",
       "tag": "Природа",
-      "publishedAt": "2026-12-12T12:24:00Z",
-      "likes": 86
+      "publishedAt": "2026-12-07T05:39:00Z",
+      "likes": 37
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-13T08:33:34.019324Z",
+  "updatedAt": "2026-12-13T13:26:33.978312Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_art_news_2606549006",
-      "title": "Можно ли соединить бизнес и современное искусство, не превратив коллаборацию в модный сувенир? - AR…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: ART Узел.",
+      "id": "p_art_news_2181198934",
+      "title": "Картины с глубины 10 метров показывают в Херсонесе Таврическом - Kafanews",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Kafanews.",
       "emoji": "🎨",
-      "sourceName": "ART Узел",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLUN6UGZlQzYxcEVnR2dYcWNRZnNSX3hFYm4zRmdWSU9iS1BlRU9wMEVFREtqWWxnbk54RVFzdC1NN3d2N1RHTjBIaFhkd1hoMlBLNV9pMVNkTFd2S3hwbVowNmpHcFQ4WlZMa0RlWGgzdzV3YURudHluUkp6WU5zd182VW9GbVAyNlhkczgzRDh6T3JNTEFaY3pfOXhZbGhiT0ZLZU9NdW1NaVhWTDFMR0hRRQ?oc=5",
+      "sourceName": "Kafanews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd2NWUWNlXzZ6cUNWMUxvaDdJNUFDbkNNb1huQ1lTTFBxWGg5WVlKbzR0MDhjR19QZ0FXVWZxUGdqZ3poLUVRN3lWWTlPT2hDbjJMUGhvV1BVY1Q4MHRJQl9qN2xhekZQRnd5azVkV29ZQzVxQ3Z5NVM4WHl1REpVeWxWZ0pTdENVcWFLZHctOEFZSVFyRkpSdnZZSF93VWtjRUxsb1pOUG40U1hrMW9QcThB?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-13T08:35:09Z",
-      "likes": 70
+      "publishedAt": "2026-12-13T13:26:45Z",
+      "likes": 51
     },
     {
-      "id": "p_art_news_908501452",
-      "title": "В Мурманске художники писали картины на территории рыбного порта - Newsroom24",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Newsroom24.",
+      "id": "p_art_news_3294962302",
+      "title": "В Горках Ленинских открылась выставка «Мечта. Пространство возможного» - ПроГород Ульяновск",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: ПроГород Ульяновск.",
       "emoji": "🎨",
-      "sourceName": "Newsroom24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XSVk0TlJ2dDJlV19KREpaZDAyR05uSHFxeGwzWTFHQ0xiY1QtYTIxZ2NNaTktNzc4Snp5b3lFeVp2UHZqRTU2RVprWnFMTDdyMldBMG9lSk45RjFjM1dnOXNsZWpmMF8y?oc=5",
+      "sourceName": "ПроГород Ульяновск",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOXB3dHlSYllvZTRFVUVTQUdHRXpqTkszbEhxaFlHRUFIdUdiZklsaDMtaEZjZDB5dGp2eFlhSllIeW1nNHpJcl93Z1h3aTN4MlBCR3JBTVk1MXc2QVJ5QmF6ejlULXJ4b0c5eEl2MGs5cHNkaWUyRFJFNW0xaEttaW5uOWgwT3ptMjlESUF0QTZLSVpGZk50Y3lNSWhRUlJtVVVOVkRR?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-13T08:30:49Z",
-      "likes": 14
+      "publishedAt": "2026-12-13T13:14:44Z",
+      "likes": 60
     },
     {
-      "id": "p_art_news_2708792363",
-      "title": "Искусство за рамками: новый арт центр открыл двери в Панагюриште - БНР Новини",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: БНР Новини.",
+      "id": "p_art_news_3918313137",
+      "title": "Новости - В «Горках Ленинских» открылась выставка «Мечта. Пространство возможного» - РЕВИЗОР.РУ",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: РЕВИЗОР.РУ.",
       "emoji": "🎨",
-      "sourceName": "БНР Новини",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc3I1T2ZvVjhEblpZOEMyVy1qVGFpSXlNaDU1eDRyT3JwYlhicnBFT0x2VXhrTFkwWGJueDF4MDJyaEtmRGFDakJjZTlUeWtvdzhwNElmVHdaNXVnQjNFTEltUUdRYTFWYi1hSHhUWXNTU0U0b1lGRFYxUW55NkdWMDlPdDN3VzdKTW9xOXgtM29jbWJRb19BeFdpUXNGVEEwbzZJ?oc=5",
+      "sourceName": "РЕВИЗОР.РУ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMF9aaWFHZmV4VkNmM09HbEhKNlVvcV9mZ2RTQVA3VkFKNkp5RFhkVERadm9DTmNYNFpaUVpUeUtWYTJXOXN5cG9oanJ1eE1nX0Z2eTV6ZHJFb3ZaZFc0aldMOWZOeGdUZkpabVh0Y3h6aUdRS2tCOGhNeWRPdzg5VkhZRlBkZnlGOG9HMnFpdUNjLXBrVWNwcHFsY1lWaEVtMnhVMWhlcDFGZ1pKS3I1X0JR?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-13T08:29:12Z",
-      "likes": 39
+      "publishedAt": "2026-12-13T13:00:35Z",
+      "likes": 90
     },
     {
-      "id": "p_art_news_2704693651",
-      "title": "«Увидеть» картины на ощупь: в ярославских музеях помогают незрячим почувствовать искусство - Яросла…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Ярославский регион.",
+      "id": "p_art_news_3445504219",
+      "title": "Картины с глубины 10 метров показывают в Херсонесе Таврическом - Туристический портал Республики Кр…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Туристический портал Республики Крым.",
       "emoji": "🎨",
-      "sourceName": "Ярославский регион",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWjUwMy1HRVVoM0w0UVd2RTdLU1pmaXRJbEx5dFNFNkFjQzRfVXpVNXVtWHdfZWtKQm9FVHhQY3EzZi1sUmJoMHNMTDM1TS05bjRjVW50MURkXzZpb2trQjRHYkJxNkdqWHdiZDg0SmdxN0lKclRWWGd1WVdCV0U0UkRzMDRnR01xMDhrdXE1bklLXzhJZERJMjhwVVl3aGlTZUNWSnRTS3VwNC1BY2pIWDJaLUEtR2lZYTRoWXpR?oc=5",
+      "sourceName": "Туристический портал Республики Крым",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lcUt3bDF3cnl0cWV0X0lWUDc5LURRd012YlZ5cFh4dW9VMUhQLXJEdllianVBZ3pwVFRWTDJCc3BtUDdXZUROVGdvR3hBYVpMVWk5NUdlWW9IUDZENHcxbzdhVkU?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-13T06:38:38Z",
-      "likes": 92
+      "publishedAt": "2026-12-13T12:56:00Z",
+      "likes": 68
     },
     {
-      "id": "p_art_news_3698142010",
-      "title": "Основоположник омского археоарта. 100 лет назад родился художник Николай Третьяков - Медиа «Трамплин",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Медиа «Трамплин.",
+      "id": "p_art_news_1282640673",
+      "title": "Венгерское искусство в Латвии — галерея Asni приглашает на выставку Mithraeum / Статья - LSM",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: LSM.",
       "emoji": "🎨",
-      "sourceName": "Медиа «Трамплин",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBGbmJIZm1DelI5eUNxOV82alVfNEVkQTQzNUZpTUxpTkZmNlhBMjhzd3dYN2lPSmVNWUZjTHFsT1RsNmc2cXkxSXln?oc=5",
+      "sourceName": "LSM",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQb2lqQXRqMHpNSlFGS2xTTG5ieWl3d2dac1MtbG1DeEFlcGZ3OGg5ay1fcGczVnFCMFRTTWhjcnFycTFuOVFGa0FpSmp6M0xKQ3ZZYm11RlhwYzFUT0N4ekFQejdDOXNmRkpleGxVcVlKemNnb3FUMUhSaWItQU50ZjF6cjdPYm1LR2Nkc0JEYTlEMkUtR3NuZVc4MXdoVzltb3UyQ0MxdFoxVExTdVRLNklNUTdwM211dmFYbWtPaFhMN19KVXZJeU9YeVhwTFl1Z0tCSnppbw?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-13T06:30:12Z",
-      "likes": 74
+      "publishedAt": "2026-12-13T12:31:27Z",
+      "likes": 89
     }
   ]
 }

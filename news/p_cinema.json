@@ -1,63 +1,63 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-13T08:33:34.019324Z",
+  "updatedAt": "2026-12-13T13:26:33.978312Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cinema_news_1918735064",
-      "title": "Джоан Роулинг пропустит премьеру сериала «Гарри Поттер» - Caliber.Az",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Caliber.Az.",
-      "emoji": "🎬",
-      "sourceName": "Caliber.Az",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOUdNRUR0bW1QeUljR3o3cHpMMFdtNDFaUFNLVmpkNGZJc0JtYm5WWXgxaWZJal80TDhXb04zb20xdlpiV2tQNXpfd2NQM294OGUweHhQR2R4MFpYSWdaSzBqcTBtZlBsOHVXeVk3MUJJcVRUTFNoLTB3R2lJb1hacUNnOA?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-13T07:47:59Z",
-      "likes": 33
-    },
-    {
-      "id": "p_cinema_news_244162573",
-      "title": "Новые фильмы, которые уже можно посмотреть онлайн - Film.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Film.ru.",
-      "emoji": "🎬",
-      "sourceName": "Film.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVE5T0dGSHFEejVobnBHUVc2T3A2SG1hMF81V05ZWVdfN1Q2Tzg3VjFZMjhBUGZrN2Q3QVFSTnM3VUV1RlVTRHA2Mkk3M3pERVBSdVNxVkc3RDB6eExheFlIbFZ6TEZPV1VkOFYycUwtaWstdktEZWhKYXRxcE5iZ0loN21WV3Bu?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-13T06:32:00Z",
-      "likes": 75
-    },
-    {
-      "id": "p_cinema_news_4288307493",
-      "title": "Блеск и нищета красных дорожек: Ксения Алфёрова, Екатерина Климова и Иван Ургант - Кино-Театр.Ру",
+      "id": "p_cinema_news_3562346186",
+      "title": "Дэвид Харбор появится в хорроре Карри Баркера «Всё, кроме призраков» - Кино-Театр.Ру",
       "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
       "emoji": "🎬",
       "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pcW13YW90aU94ZWZJZHhiRWhGcFg3Z1U1THNpaGtHRGRKOWJHb3kxdF9pb3M2Ni13NVdHYlh6YXZORXRsbENWdVN4b2RoRXgzREFiZ1JURjlxdHd5YUtFNmFmTHJNbV9ERGs4?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oTlgtWjhUVmtpVGNkdzZnRTRlTUF3d2pudlRjeDdpODJlQVNKelpKWmw3WnpFb2hKbTFESk8zMVBLMS1zVk4tQ1pYTDhGLVVVcC0zMDR5Vk5VWDI4Unp1NWZEb0E?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-13T06:22:30Z",
-      "likes": 56
+      "publishedAt": "2026-12-13T13:15:15Z",
+      "likes": 11
     },
     {
-      "id": "p_cinema_news_579322036",
-      "title": "Джоан Роулинг не посетит премьеру сериала «Гарри Поттер» - Газета",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Газета.",
+      "id": "p_cinema_news_3552413349",
+      "title": "«Майкл», «Мелания», «Супергерл»: Критики назвали худшие фильмы-2026 - Национальная Служба Новостей",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Национальная Служба Новостей.",
       "emoji": "🎬",
-      "sourceName": "Газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FV1ZQSS1vOWZCN3NOcS05WlRPVzU1UktReTdjTXpxS3kxYXFRbDFKTG9YYzNIbVQ2bWZtZGlWOHJ2Q3c2cE1MQ0hpNmJyLUhmWV9ET3RzaFRqMFVWUTg1VVpYcjZrTXFwTWV0ZWRlOEXSAXZBVV95cUxNdHJfVVI4dENoMi0wa09wWUJOR2E5RzVxRV9VV2tZeU41V2Jta3ZsZzFFMnF5c2VxZ3Axa3ptS0FMbFRmUkNxRUc2Zms3QTYyWXZmdXBOa2U4LVh1eTNWdXRrWjRIbmhoMkF2Qnh3blZ2QXFnM3VB?oc=5",
+      "sourceName": "Национальная Служба Новостей",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWGNsTXVMLS1oSC12X0daNHpzOEJaOTdHRnI3aTZxU2tfVGZHLXRjRE95SXp1UmhuZGdFSWFDYXZfenFYb3FoVmpTbFpWWkgxd1UyMDRXbl9jSkt5dHI4akViU3p4ejhlRFRIYmtvaHEzTmRuQU9tU0dOSGNHeEozVUZqaExBcnZ4TVHSAY8BQVVfeXFMTTNlRUtrMVVrbV9kb2JTbmtXMEFrUGpQWE1qTERLMWNFX3VBMVd5ZHJvTkpmYTFqUmpRLTVQdW9VSmIwVFJWLUtxRE85SjdFUUE2YXRzR0JKaU16UjBNbm43QlZPbW9NQTA2V2VrbU9yOG9qSUFTT2Z3Um8xZGwtX3pZT01OdXJhdkhCWHl1bFk?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-13T05:35:13Z",
-      "likes": 14
+      "publishedAt": "2026-12-13T12:39:03Z",
+      "likes": 80
     },
     {
-      "id": "p_cinema_news_4055780194",
-      "title": "#вТренде: премьеры сериала по Гарри Поттеру ждут хабаровские миллениалы - Новости Хабаровска",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Новости Хабаровска.",
+      "id": "p_cinema_news_2131779248",
+      "title": "Вы ее не так поняли: Джоан Роулинг пояснила, почему не придет на премьеру сериала «Гарри Поттер» -…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: GoHa.Ru.",
       "emoji": "🎬",
-      "sourceName": "Новости Хабаровска",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2S2Qwa3lfbFZMbWx5cTFUS2JLSUZqTm14clBKUFFqRmp0czBQUTVfYlhUaElLckRQU1lXeDRnM3hNYmhweDh0U0R5QWNTZ0FTS2dsNkdtQUt2eUNj?oc=5",
+      "sourceName": "GoHa.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUFNxbGJjY2tPNnBIX0tscTdZWHRESE0wS0ltZjZWXzh3VUlwbml5RXBhMjFxaTZLd3ZsdF9RUlZwQ1lVWWhTbmpaMVYwa0lLZGRFUmtEOFZYbmlEYXJxUU9wVXVYNjlvNUdGVFI2N3VuVldqTGZQQnJia3BtQlloNlpvcnJSRV8yWllCYUpmYU96WVY4RWtuclZOUC02bjR0M1pQYWFpc3N2Rkwta2RZQ0hWQmtzSHBJSkVYbGowQQ?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-13T04:03:00Z",
-      "likes": 14
+      "publishedAt": "2026-12-13T12:36:53Z",
+      "likes": 13
+    },
+    {
+      "id": "p_cinema_news_3285673535",
+      "title": "От Netflix до HBO: сериалы, покорившие мир в 2026 году - 24 Канал",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: 24 Канал.",
+      "emoji": "🎬",
+      "sourceName": "24 Канал",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFl1MjBYakFKSXpHTzJyX2ZWd1VadXF2ZHJ2NDIwalpoWk5yUGVnb291YjN4V2t6WlpjZVMzeGhWQ3hCMFY2MGtLY1pYN1lMTFFadzlmNHlrVl9qczZDUnlnMFRLUnJ6V1ZCazhYSWJKOWdKZzJWWi1sTFBoYjNsanZjVXk5NjZpSGpoWDltdXBVc3VEajdsNnBRM1JYeU5fYkdxUy1sQ1c3Z1pNeTMya1dn0gG3AUFVX3lxTFBmUkJCODNRZk83T3hMM1dRVDdpRXAxNlJGTTI2YXNCdGwtTm9sWlE4U3pUd19faXJ5dWxSU0t1N2dkYXVGTVNxTW0xWjc0N1B0MUhPMHR1NW12RzBsWmxXUDhMaGR6aGQwY055S0NBaEkyeVEwWERNM1diZ2ZYMGZaTmxxWUdCRHpERm1SMXNibnd3YTRJU1UyQjdFN0hySFMxdmQ4Qzc5aUZwbEw4RDFwZ0tnWm9kVQ?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-13T12:04:00Z",
+      "likes": 81
+    },
+    {
+      "id": "p_cinema_news_1482652178",
+      "title": "«Изгой» Андрей Фролов достигнет «Рубежа» 13 декабря - Кино-Театр.Ру",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
+      "emoji": "🎬",
+      "sourceName": "Кино-Театр.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XY0h5MEtjcTd0dTk0OUVZd0hBcHNKT3FENWZmN0NtNlhPQlFlTUNwd0RXbnpJQmN4MTRkNUpwMldGS0xJa0V0SllYdlBsT1F3ejdfWlBvbC1fTzRReDJmRTkwNEU?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-13T11:45:16Z",
+      "likes": 79
     }
   ]
 }

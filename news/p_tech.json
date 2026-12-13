@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-13T08:33:34.019324Z",
+  "updatedAt": "2026-12-13T13:26:33.978312Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_1276039577",
-      "title": "Samsung готовит новую возможность для смартфонов Galaxy: запись разговоров в мессенджерах с автомат…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
+      "id": "p_tech_news_3264165750",
+      "title": "Пока Apple лишь тестирует: Motorola готовит к анонсу наушники-клипсы с камерами для ИИ - Meta.ua",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Meta.ua.",
       "emoji": "💻",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQYnFXbmdmTHIwSkgyQzBZV2tSX21WQlFUekxoVnJkYXN5aTRYbUZhdlZUOXg3X1dtcEd6ejN6TmJmRFZRODJ5S25NYlBMQjk5aDU0elJSTy1FOFY5LWdJR3owUjlNbWhaUW5KazdZS1FlRjhnQlFlMWVBdUl5VGEtdXpUZ2E4eTZ5bVFJc0VLNnNnZmk1NW1aNV9Lc2tBTmxnZzJJRWJ6NWR5Nm56N3hzVm15OHVxajN3UFIzVTNKemlOdW9hcld3QmNfdG9sdElXa0hQc2NjSGNJLVdWTUZMUF9kaFk2UWV6eC01aWFPSWFtRUM5a1d3b09zUzRvbldya2tTa2x5WdIBhwJBVV95cUxQYnFXbmdmTHIwSkgyQzBZV2tSX21WQlFUekxoVnJkYXN5aTRYbUZhdlZUOXg3X1dtcEd6ejN6TmJmRFZRODJ5S25NYlBMQjk5aDU0elJSTy1FOFY5LWdJR3owUjlNbWhaUW5KazdZS1FlRjhnQlFlMWVBdUl5VGEtdXpUZ2E4eTZ5bVFJc0VLNnNnZmk1NW1aNV9Lc2tBTmxnZzJJRWJ6NWR5Nm56N3hzVm15OHVxajN3UFIzVTNKemlOdW9hcld3QmNfdG9sdElXa0hQc2NjSGNJLVdWTUZMUF9kaFk2UWV6eC01aWFPSWFtRUM5a1d3b09zUzRvbldya2tTa2x5WQ?oc=5",
+      "sourceName": "Meta.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZDdRRGdtRS1xMHA5ZDlESE9XZTBMZFMzS1Nvd0tlWDdfdnVoYmYtVTN1Q2lqZVhmemdKUk9tTHRSREp3VGJBS2EwSGI4eFRweGRKWWNUS0JHTDA4bFU5V3NNZmdsaHBleUVKYUxlZUxWU2dPcXR6UXBMb2Fxc254TlBvWHpldUI3YXBkTTRJQXhjVllYTVdFUnYwUWlkMmxndGZHN0JOWmNrYXJ3ajNUMWN5bW1SbHV1d3UyNHFFQk5TOTU4UkFIc21KdjZqOW9K?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-13T08:23:07Z",
-      "likes": 45
+      "publishedAt": "2026-12-13T11:34:34Z",
+      "likes": 27
     },
     {
-      "id": "p_tech_news_3279865246",
-      "title": "США ужесточают блокаду производства чипов: под запрет попали технологии питания для 2-нм техпроцесс…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
+      "id": "p_tech_news_2406269564",
+      "title": "Motorola готовит наушники-клипсы с камерой и ИИ-помощником к CES 2027 - ZOOM.CNews.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: ZOOM.CNews.ru.",
       "emoji": "💻",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONVhCVmt3SlV6ejcydWx0enE1Ukloc1VUU2IybkE3dmxEeWtOOTJ6QjRuM1pIUnFtN2VacEZTeVhzM1NIREkyTDJxd0s0UWZzTXE4cE56MDJhM3hreGJMcXNOblp4X3hNemZWOTN6a2sxY29rcGUzb0Jkd3BxcGJIYWNYT3daV2NJcjBSMlg0cExldU9jNEl5R0RHblk3ajRubTFVZFFiMmxnNGZXR1phb0pIWDBURXdYVWowYXp6NG1nNE9PZ0RfRzlWNHlyYVRYZFByOUx3c2ZvMDI5Wm83M2x30gHiAUFVX3lxTE41WEJWa3dKVXp6NzJ1bHR6cTVSSWhzVVRTYjJuQTd2bER5a045MnpCNG4zWkhScW03ZVpwRlN5WHMzU0hESTJMMnF3SzRRZnNNcThwTnowMmEzeGt4Ykxxc05uWnhfeE16ZlY5M3prazFjb2twZTNvQmR3cHFwYkhhY1hPd1pXY0lyMFIyWDRwTGV1T2M0SXlHREduWTdqNG5tMVVkUWIybGc0ZldHWmFvSkhYMFRFd1hVajBheno0bWc0T09nRF9HOVY0eXJhVFhkUHI5THdzZm8wMjlabzczbHc?oc=5",
+      "sourceName": "ZOOM.CNews.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPejgwN09qVkd1LTl6WWZZWW1janFpYUh1SmdEWXI0eXppYW5mT041bFJPU28xTHVjQUdSZkxwRU5wUXZUNHF5RzB0b3gzRTVnalVFcnFFeG5kd1RfdUp5MTlwckhCVHdWSmNMWUIwS0hHd0V1V0YxUXJmWmdRZUR2TkR4elVMQVhkeTZ1S2JCY0NOMmVWMzdoOG1maEZtWFVzaUJjeg?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-13T06:51:00Z",
-      "likes": 67
+      "publishedAt": "2026-12-13T09:59:57Z",
+      "likes": 58
     },
     {
-      "id": "p_tech_news_4092698250",
-      "title": "Вьетнам постепенно осваивает технологию беспилотных морских аппаратов. - Vietnam.vn",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
+      "id": "p_tech_news_3857769211",
+      "title": "Выпущен itel A300+ — бюджетный смартфон с двумя экранами и батареей 7000 мАч - prospect.com.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
       "emoji": "💻",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ1Zzemk0Rlh4WHZQLWd5QkhpQUhVdnFWTFBsZEFhUk9vV05TeHE4dS1TX0k0VEhnaVJqckF2S2tCOHBRNU9ja1lPR0Vta1FtdUZlNk51S1VlMW8zdjJkSmxtUVg2S0ZTb3Bqc0pZQlRPTGtxT1ZHcmpqcmE1SkIwWElwVUFMREdTanAzdWRTT29kYnYtQ0RacDVrUDNoTTZUS1E?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRlBrNS11OTJvU0NjM2kzRUxqZ0FCeXRpQ1g0aEEwUnZDTlVnTWpsRVZHemlFc1lhckZBWWdaUGJKbzluRUd4cFlCQUNKNEhYTXZ0aFVpd3ZZV1ladk1zUV9yMkhrZnhXSXg5QU1fbFdMTXZMOWo3UHBzbmFvMVY3NllOODFwb3Jfbk1UYTRlYUg4b1dZSGFzNWZ1bTRuLVhVRk4xV280RG9FajNMQ2JzdXoyT3JfQnJRTXVsdw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-13T06:33:46Z",
-      "likes": 53
+      "publishedAt": "2026-12-13T09:14:31Z",
+      "likes": 35
     },
     {
-      "id": "p_tech_news_2659369966",
-      "title": "Прорыв в беспилотных технологиях: производство вычислительного блока «Яснор» запустят в России - ww…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: www1.ru.",
+      "id": "p_tech_news_1679157969",
+      "title": "В Китае появятся новые смартфоны, на которые будет непросто наклеить защитное стекло — это будут ши…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
       "emoji": "💻",
-      "sourceName": "www1.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMHFtZnE0VHBaVE01Y1ZDNGN4RmFlLXMtZTc1bWlpMm5zN1lOeFpoY3V2Z1FKalZselR5RWs3S1FEeGs1bURteUpMdVNZSXNobk5oM0hTWUliZ3pFcDRjS1JoQTBrZ0xvY3M3bG15dHV3ZG5qXzRuVHBnRWhJWU9VbjNmTzZfVy02QjhiRkZwUUJaVU1qVktLazJ4MnJndFpoVHM2cGRLVzJxT29DalBiYXlUb2I3dThBWlNHYzA3M2lkd1JNbG5UMTlB0gHPAUFVX3lxTE9xTWxCVVJLcld4aGNNTjM2ODgzdndfSTZUSkVuTEhneEJkTlQ0dXlmSGpWZ2N2cFVNZklnMW5QYTFZUmRpZWhGZzFSV3VFbmlBLU9rcjVXTWZqWWVBblZmLVNkV3BMM0Y4WVBVdFA4ZzA0X0otR05oZWpwVXBrZ1FmWDFpVi12T0xlb2ZSbVQ2TFNMWVUtdndIZ3ZzSlNjSGkxelVpbktlYnNZeTBlMHZGV21BU1JGVE1JZWZ6dWJlb1VKSFA3UEl2NjBSY2t3NA?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVXpXRXJVcWJNbFlYLTVJLTZ3V3RnS2hUU3ZPTjhhZlhPRUgySml0M3RwX1cyWHpKeS1XZ2VrdVlmcmJ0Mmd4M2xBODVFaG9Pa3RLV29nWjU1eEtDMkx3ME1uWWUzX2F2T3ppSzhsM3dKZ3JYYkhqRUpGNlNlbFdaaGF5NzNsYl9tcWNJVUpSS2FBQm43VFpEWW9Kb0c3cFc2SVhWT3RuZ05ZVk03Z2wtZHFnNTVMcVFYMzNfLWdTTFpQYkM0M2NzcFcwWFZraGdWZkxNaGs1aDhMUQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-13T06:02:00Z",
-      "likes": 36
+      "publishedAt": "2026-12-13T07:14:29Z",
+      "likes": 25
     },
     {
-      "id": "p_tech_news_2483204471",
-      "title": "Спутники «Рассвет»: в чем заключается новый космический план России? (видео) - Zamin.uz",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Zamin.uz.",
+      "id": "p_tech_news_1582666808",
+      "title": "Большой смартфон Honor X10 Note показали до анонса: он получит стилус без подзарядки и батарею на 8…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
       "emoji": "💻",
-      "sourceName": "Zamin.uz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSGs5Qml2OUtOTTlVcGk1OVpia1Jvc0EwemZtN2VPZ1RURGxZU19ib1JNYm1ieERHU2tVYjdsOER6OWFNYVNrS0RUM1FzN3BObFpVNW1iYlVKNW1zU3RWU2kzOEpsVGlSNHFjcUJaTzN1UUI1em9JZWV5N3B3dnNFSDhLbVNpVUNOdVNhME11aEFaU3ZULUtLZUxKUHhQSmgzMDNBY0JVRW5SVjhuT1NMNC1jdGhhVGtQWGZB?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbThiNE9LWXRicFZLWEdwV0QyR28wUFdFZm1oS2U2Tzl0bmYySEJxWl85cnM3akN5dk14UXNWaFJZV294RW5ZMHNYYXVmYjUxajRILWxOUmFCMGNUNG1tRm9NQWhUVVR5M19TZjFnendNeDVGb2NaSGo0Z21FWTFhYjVpZk1OYUxGWUhHQ1hhVW5CdEFxLXZBcVdDbnlqTHNQQkk5dWxVS1ZHZ09DcmtiTnFBc0w5SlRBVlFkc0xSTkhyOVpNd3E2M0tfQ3QzZ1hKeGdtZEluVmQ0QQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-13T05:52:00Z",
-      "likes": 49
+      "publishedAt": "2026-12-13T06:54:29Z",
+      "likes": 80
     }
   ]
 }
