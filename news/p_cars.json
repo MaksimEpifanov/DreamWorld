@@ -1,63 +1,63 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-13T13:26:33.978312Z",
+  "updatedAt": "2026-12-13T19:08:21.450236Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cars_news_1022467206",
-      "title": "Названы самые популярные электромобили и гибриды в РФ - За рулем",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: За рулем.",
+      "id": "p_cars_news_3374038946",
+      "title": "Более 1000 км на одном заряде: какие электромобили имеют самый большой запас хода в мире - 24 Канал",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: 24 Канал.",
       "emoji": "🚗",
-      "sourceName": "За рулем",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02Z0RrNGtfVnRIOW9hdlA4SnZLb0YzeldDR1pwWF92RjNvOUZicGN6UUsyQ0FpaFFZZ2FPdVQ5VkhyLTJ0YmJvdklKdVdjS2pNMmtkYzR4bEFMVTY3b0RtMmNnMHN5dEJ4UVRidk1sNmh5WkRxV2lwZjJwY9IBgAFBVV95cUxOcUZGcjFVRDhNa0gyYXAyOGRwdTFnSm1NQk1BT2xnZlVfYWUtQlJ0ZzlXZjNnU2VsODJkMmxZWmRJUEdfb2J6RDQtZlM1bEh0QU9XZGNkZlVrdFJIS1NmaEpUSUZBak9Wamd0UlRuUGpLOXlvZFlQdDU2NV9wRVhQcg?oc=5",
+      "sourceName": "24 Канал",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcmxubjBOQVBYc0RBUXppdlZlV3AtVThaWlNtbTVVLVdtSUx0OWFnQjlvdFlPX3NFdkpSVWRuOU5xZTNjR0ZkRXcxdC1NVS0wclZzTDFRcnB1TTJWczhCd19PRENELXNTb2NuMlplTG9SRlhfMHMxNjVVTmJRNl9FSlREU3Vxa0U5eUU3b1pDLTBXY3JtbkFGRkliUUlDUGFlZ1VBUVV2S1FIRDhIVjlLN251TTlxQVhwY3pNcE930gHDAUFVX3lxTE5kVGVfTGgtcHBqdWMtaG42WmNFWVNFR2RaMTJtSmVXYUxkUW1nMjljQjM0T1B4bGFVZjJqeGs1M0N1cTc4NE1mc2REdmpYbFJyMmFoQ0pwZGQ2Ym1nOHQ4N1djaC1UajJwN1Ayd0VoaEJHU1k4bE5tU1NidWNMMkl3NVM0MnRNX3BfVnRmMENBVHBIelRuS1R3enU5NzVER2dlUmpEWnZRZEhPSDFZdVBHMVA3WmxDQlJJNlVXSm9xazExaw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-13T12:36:46Z",
-      "likes": 14
+      "publishedAt": "2026-12-13T16:11:00Z",
+      "likes": 21
     },
     {
-      "id": "p_cars_news_4239570879",
-      "title": "Белорусы продают в России две бюджетные машины для пенсионеров: атмосферный мотор, АКПП, интересная…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто43.",
+      "id": "p_cars_news_4267462736",
+      "title": "Esteo MX петербургской сборки стал доступнее для россиян: какой цвет кузова позволит сэкономить - Автоновости дня",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
       "emoji": "🚗",
-      "sourceName": "Авто43",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUjZUbWdjLVhMTWRZVk01NV84Z0NHR1JiVXdHMVVCdkdTZ2djcDdxQWlZM011MHZ0eng3aVpibGpaRWZSOVl1elJySDlKVHQ1eVRDSFdqZVRXLW5RMjRBckZkdTBYWFpXN2J1QUNXd0h3RGdSS1RUMHJIWlBubEUzVFNMSlRwVERWOV9kaWxRU20xak56WmlsRTJBSFF0dDhTX2E2X3lkOFUydVd3NDNFTXZ6U0p6Q2t0MFRDRnh2NWJCazc4NHJtbmdB?oc=5",
+      "sourceName": "Автоновости дня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5ZnNzSUdYOUNKTHZVUmk4X01Kc3BfYUV6ZDcwR2FCZXNNYzlxWVNHOURnN3gxR1ppdUkzcTdjZ0w2UXh2bFFJb1FlNFhDS0Q3bFhPbTk1TDI1YThCbE1NTdIBYEFVX3lxTFB5ZnNzSUdYOUNKTHZVUmk4X01Kc3BfYUV6ZDcwR2FCZXNNYzlxWVNHOURnN3gxR1ppdUkzcTdjZ0w2UXh2bFFJb1FlNFhDS0Q3bFhPbTk1TDI1YThCbE1NTQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-13T12:20:02Z",
-      "likes": 86
+      "publishedAt": "2026-12-13T15:34:13Z",
+      "likes": 6
     },
     {
-      "id": "p_cars_news_390330723",
-      "title": "Рэпер Гуф открыл автосалон и продает свой Chevrolet Tahoe - Kursiv Media",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Kursiv Media.",
+      "id": "p_cars_news_4138436258",
+      "title": "Флагманский внедорожник Tank 700 стал доступнее в России: сколько стоит «рамник» с V6 теперь - Авто…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
       "emoji": "🚗",
-      "sourceName": "Kursiv Media",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeTJmNHVaY2lrQmtub0NOTlJXU3BCVW5xa0JTQVBPMG9FenFNTlFzNEpqT19RREVaZThnakxULW5CT0lZMDc1RVhGOVhOUjFOdEtmOWlQaC1jVkt6YXdNNm9XWExhLWFQbHE5c2s3N0V3cEF2TDdlUFoxMU1ISWdZQ3dCS0dGV1BleDMxT2tzUlIwVmg2X0JZTg?oc=5",
+      "sourceName": "Автоновости дня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Pa2Y5dGQyMVI4T0EwNFl0RnNfMlB6M21EVzM4bEJ6SEx5NUl4YUpyTW9OdHp6YVp5TkhmNnRHdDlLNVFTTUg2QUtRRkRrRHo3Uk9RN0JB0gFbQVVfeXFMTWtyZnFEZTM5MXF4UkJXeTJHV19kWUk4bTFzeXVrV0I2dkNkSVlwQVR3bEtJaEktUE1YRTQ3WDVMNkhqdWhzUURPdHZJdnF2dlNjTWR4eDl0NmxTOA?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-13T11:34:35Z",
-      "likes": 27
+      "publishedAt": "2026-12-13T15:13:21Z",
+      "likes": 13
     },
     {
-      "id": "p_cars_news_1181148780",
-      "title": "Скидки, трейд-ин и господдержка: рассказываем, как купить авто с максимальной выгодой - REGIONS.ru",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: REGIONS.ru.",
+      "id": "p_cars_news_897074451",
+      "title": "Проехал почти 232 км и сохранил 38% заряда. Тест-драйв электро... - Китайские автомобили",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Китайские автомобили.",
       "emoji": "🚗",
-      "sourceName": "REGIONS.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdlpIdlRUV29WTlY1TUxoeUQyMlJaa2E4QzNVWklvclhKa1hJTi1XTnhsdGZrdEx2NTU0QXZJNkNMNWdmalpyM25DM2lOdGo0YjRMS09GTHpjNFZBMmhfcDFVakEwSE1CZmsxOGFWaE9vT0xfUjdPNkpNQkFxTDBNa05oX3p2eHk0SkVRUlNMeHFnWWJoa0RORU4wNXFsOE9IN1YzVktNaWR0Y1BoRWhB?oc=5",
+      "sourceName": "Китайские автомобили",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1rLTZKWHV5eWw3Z2xMQUc2ZFRyWm5zZmJBX05rZDdZWHF6bWJFWkgwUmNQaFdMdk5vT01qYlBGS0NyYmpkeHc5WWhna2hVSkNEUG4zUGphSGpiVEtlejh2TUh6WUw4RXl1cHdZajFmTmlzdnBGNFN3TW1VNGLSAXxBVV95cUxNay02Slh1eXlsN2dsTEFHNmRUclpuc2ZiQV9Oa2Q3WVhxem1iRVpIMFJjUGhXTHZOb09NamJQRktDcmJqZHh3OVloZ2toVUpDRFBuM1BqYUhqYlRLZXo4dk1IellMOEV5dXB3WWoxZk5pc3ZwRjRTd01tVTRi?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-13T10:38:00Z",
-      "likes": 89
+      "publishedAt": "2026-12-13T14:49:24Z",
+      "likes": 77
     },
     {
-      "id": "p_cars_news_1017972066",
-      "title": "Hyundai Solaris I, 2012 - Авто.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "id": "p_cars_news_403076004",
+      "title": "Li Auto L8 Livis растрогал немецкого автообозревателя до слёз - Pasquale Pillitteri",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Pasquale Pillitteri.",
       "emoji": "🚗",
-      "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qa2tRUENtbnRTLTY1Zl9GSEhqd0Vvb2pOTmhuenBiQnpVSzB1QmlpVzdtMmRweXIyYkRFSDF6YjY4TDc4OU5Kd0dTcHJ5cG9RV2hINlBNcHFITmh0U2QyVExJa1Jyek5pRTYwZ3psWXpVT0IyMWc?oc=5",
+      "sourceName": "Pasquale Pillitteri",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT0ViS3k1MWRybjlqcWQ2ZkhVSG1FVG9oOHEzZjRVTkdvLVlaT094aC1kanQ2ZGYxeTJsNjRKM3dJOVVsTGM1WGtadk9FLVpoYlRqcVBlbk9US25qRTZCTTM3cDZRYmNSTmpEQUlmOTRySnlKVTA4V3dGY1lJMC01R0JHaFhvd2JlLXZVcldCSTFWemNqcTdMOERR?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-13T08:42:32Z",
-      "likes": 12
+      "publishedAt": "2026-12-13T14:21:45Z",
+      "likes": 34
     }
   ]
 }

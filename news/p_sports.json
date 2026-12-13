@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-13T13:26:33.978312Z",
+  "updatedAt": "2026-12-13T19:08:21.450236Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_1826380861",
-      "title": "Малински: всегда выбирал \"Кэпиталз\" на Xbox, чтобы Овечкин был в моей команде - Allhockey.ru",
+      "id": "p_sports_news_2466221067",
+      "title": "Помощники Капризова и уральский гений. Рейтинг российских открытий в НХЛ - Советский спорт",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Советский спорт.",
+      "emoji": "⚽",
+      "sourceName": "Советский спорт",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNDh5a0VmQzVzT2ZaQ1F5T1JGR2Y0ak4yLXhaRnJoYTdwS3RNQm9ER1NCbnpvcnRiUzU5Y1ZlNVVjS3pfODZiamtudkw5NHRrVzRNOHFSUkE5aVEzem1qNkhoQlRaMDhjQ2Vaenl6T09ReThGLTN6dHBNdDFxT3dWUmVJYzZqajNPYWV4NHFDSXNtc2x5VVhJMmZidmVEc3ZVc1UydXIxaVQxeGswXzZJVE9R?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-13T19:00:00Z",
+      "likes": 76
+    },
+    {
+      "id": "p_sports_news_2613376254",
+      "title": "Белов о Коромыслове: попытка закрепиться в НХЛ выглядела перспективно - Allhockey.ru",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: Allhockey.ru.",
       "emoji": "⚽",
       "sourceName": "Allhockey.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWXpaSVNNcDRPajhkcHpVOU0zYWJZM09CRGp2NngxQm95VHFIcXpDUjJPRU9Jc01TMFhUNDlEVUlGbnhTZGZGeEdFbTNfWWdTZzdISzBJZ0pVZ1JrODJxTkdEazJRaDlXdDUxMGxqM1hkSHV1RW5GOUYzMlQ5U0pWTkNTbmFBcHRQeU83RU5jWUk3VU04aXREaHZRZlZsS3MxUmZFLXVzOVV0LXd2Snk3WHJUTdIBsgFBVV95cUxONUl2R2xWeEN5UjJzMnlXcU43eGE3OGRlM1ZDMzBtSkFDMUdIOVJzcXNPYTNqZW1ZYUREYTlYSUVtV015X05GQlAxR1d0OHRrTkNXYkg3RDJDbHlsNnk4TkZiU3NzWUwyZkhkRk9RVGlhZzQ0UWVnWkNTUm9RTjB4d2syRFdjQmhuTW5yN0pNWnlsWk0tcDI4SDNHTmtsQl9IUFlJUkNUaHFrWEwyV1l4cHN3?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRVdyamlkc05iR1Jfb21ySXZLWEcweGMzNkhJdVZ6MFdablhtbld6REhKcFA2VzVuaWh4Z0ctYk8wLXppdk1LQzhmcG93c091MnF4ZW1WaEp4QVVka0R5QmJrN3NndUxyTC1pUWd1LTZDUFZEUlVMXy00dmJHdzdUazhLaUpxa2oyWWFFMVItRC04VkRMcGoxcEtSZWlMb0tYQXBMaHZPLTF1U1M50gGrAUFVX3lxTFB0OWFFWF9mWlJlRVZOLVlQOW45YTE2cUduaXpTYmlKMzRkRGtndHU0YlozbXoyS2tGS1B1V25FbWZxLWRocVBPNlhEVHctTDdtR3VGcWdXekxQNExBWWcyQ09kUU1PTzZPS1pUY1VrQ2Y1X1YyaGxIWFBYRXFSVHhTd1AyTmNaTGtMRlRjQ1ZSWTFhM0pEMUFja19uY0F2MG43WEhkd0ppVkxiZw?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-13T12:47:00Z",
-      "likes": 14
+      "publishedAt": "2026-12-13T18:51:00Z",
+      "likes": 56
     },
     {
-      "id": "p_sports_news_4130706290",
-      "title": "Болельщики «Колорадо» призывали выпустить Овечкина на лед при пустых воротах - Рейтинг Букмекеров",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
+      "id": "p_sports_news_334158935",
+      "title": "НХЛ: расписание матчей 13-14 декабря 2026 года - Allhockey.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Allhockey.ru.",
       "emoji": "⚽",
-      "sourceName": "Рейтинг Букмекеров",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVE1NS3BfbUF0STNTOV8tUzhmczR6ajhXcUpaRjJrMndLWmp4RlZYN3FNb1JXbGlRcVktVGkwNGhKTWlqTHZYWFZrQzZobjNqX1ZjdGQ1U1lFYm9BYWpFWC1FZ3luWS1TQTdzTzl0eFd2MThqYU9pZlVEaXJ0dGl6QlRoSXZTaml2VG9DeTh5VmE3WFd0ZkVpZjc0eEhVa25mMUFNTDBwVVo0UUJNZXZZ?oc=5",
+      "sourceName": "Allhockey.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS0V4YjVRSGRjU1A1TXZfOVotQkRMcngzUk1mSlpja1NfWGZUZWpIbzZ2a0RsSmFFQnc5dUlxRFlmaXlibDZnVGo0dE5WN1phX1dHNzkxZ1hYbWd4dlJrblhYNnFZbUVqcFFHZmVraVlrR3ZFV0JNUmFsZE5mWG9KZktYU0xWd1ZTY0tzMlBB0gGMAUFVX3lxTE1sOXdfWTFYMHZqbXZhY2ctaU5qd2tlVjRlbTRZSG1jNUw5OF9xMWNKS3JDSkx4NDFiSW9oMXNVV2ozeFBSTXNDZlo4UHlfeU9QU3pYRjB6Q2lwWXV1ZkNXbGZreV9SQVJUU2dsMTU3VXc3ZFIxYjdDeVk5T1FfVnVwMTRHa3JMYk8wenNw?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-13T12:16:57Z",
-      "likes": 48
+      "publishedAt": "2026-12-13T17:29:00Z",
+      "likes": 19
     },
     {
-      "id": "p_sports_news_2619946612",
-      "title": "Овечкин забросил лишь 2 шайбы в 30 играх текущего сезона НХЛ - Sport.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport.ru.",
+      "id": "p_sports_news_3766374855",
+      "title": "Буцаев о шансах Кузнецова вернуться в НХЛ: чудеса случаются - Allhockey.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Allhockey.ru.",
       "emoji": "⚽",
-      "sourceName": "Sport.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZzl2RUFUODVUQkl1S3JhbndtWjQ1bFFQNEMxRlRsdFVjT1dUOGtyUlJCTGNWc2QtQ3hWdEd2SW1CTGdEdW8xYURkOHBCSUt4Q3JPb2pSVnZSMFMyNVRWbW16TzZzQjhSYmhma0FDbVIzcG9BMTRxTU02bFVCelAwRW5wc0EtR3dkUVFMQXpqZ1JUeG5lYzVmbC1nNEJiNng0cUh3TUh6SlVtZGs?oc=5",
+      "sourceName": "Allhockey.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ2E2ZERXaVB4RFZNSHVpQTlBWEdLRmZGM2QyZTlMVWNZYUR3akpxM2c5T25Tc19tN2tqY2kwV2ZURGFvaFBXUXUxZm9OS3g1QlpyZWI0VXVpSjl0QWFzWW82bWpsaVVCcjBiWlpzZEM1VUY1SUxWamUyTVM4elRnTDNWU3lHMDN5MGNFeXl5Nm0yS01qc1h3TXA1bmYzZmQ4a1U2U9IBowFBVV95cUxQNVhYaGhkOW9rX0tMQ2Q0TUh5VWJOUDBnVW0ySjNlcnFQTzQ2b2U2UkFyX21yb3VjeTVRYVBKUnJyUm9McVVvVlV2QzlPTndmZUFXbFU3MzRjQTdueUZ0cTc5ZFQ3YXF2YUVqd2RtdmMxZVFCMEF2QmlCVzNXYklSRGxlX1hTdEQ1Y2FLOHNoNWZtZzJvY241UDZ5LXAzS2JhSmNr?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-13T12:12:52Z",
-      "likes": 70
+      "publishedAt": "2026-12-13T16:43:00Z",
+      "likes": 7
     },
     {
-      "id": "p_sports_news_424984876",
-      "title": "Защитник ЦСКА Егор Замула заявил, что в НХЛ молодых игроков не развивают - Newsroom24",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Newsroom24.",
+      "id": "p_sports_news_1500805808",
+      "title": "Егор Сурин признан лучшим игроком Кубка Первого канала по хоккею - Спорт Mail",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Спорт Mail.",
       "emoji": "⚽",
-      "sourceName": "Newsroom24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtVno2NEhLZFIwamx0eTAwenpON3A5UWhpSFlwSlBvckFqSDA0dmpGWFVXbGJLSVZlVHVHTGJvM08wOUlRQlk2SHY0enBnVTdDY2QxSTN3Qm5hWXp6NlYybzN5ekFOaDVRbHEyOWpmRFk?oc=5",
+      "sourceName": "Спорт Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yaHZvTUxVMnNqWndVZjBpLWE3LWxHWEtuZWdYeEdScHFGOTdkV0l6czdNZXFSSVczNjJvVWFlNTlDMUZBREYxV3cwSTdFN24zQjB0Qw?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-13T12:08:07Z",
-      "likes": 8
-    },
-    {
-      "id": "p_sports_news_616440773",
-      "title": "Хоккеист ЦСКА Замула: «Если бы еще раз вернулся в НХЛ, то играл бы уже совершенно по‑другому» - Мат…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
-      "emoji": "⚽",
-      "sourceName": "Матч ТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaGRTeEFCZ29ZalZhbGV4WVdZMVBSQWsxZTNBVmdDN1NiQWc0aTJqOE9JQTJHX2U3bG90M2RPNnpKejVISEZCZ0JOaDhSai0xX01rYnBlTEc2aXI3MmJ1R0d6NW5qYlpPdUZEcU1sTHRadjRTdWRWNW10aVZOa1FHcWtsUUpSdlAtTldoSFFrWDk3ZlktclgtSERaMHd5cDJxNVBkemlPQV96Yy1FZS1tei1aRkFDbExRWnJrT0Q3VUNFY0MwTHltdVpqVDNhcldnaWRrV3B6cjlkUEU?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-13T12:00:06Z",
-      "likes": 65
+      "publishedAt": "2026-12-13T16:03:59Z",
+      "likes": 77
     }
   ]
 }

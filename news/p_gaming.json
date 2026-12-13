@@ -1,63 +1,63 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-12-13T13:26:33.978312Z",
+  "updatedAt": "2026-12-13T19:08:21.450236Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gaming_news_1922744986",
-      "title": "Sony много рассказала про Until Dawn 2 — у игры будет полный русский дубляж - GoHa.Ru",
-      "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
+      "id": "p_gaming_news_3194829542",
+      "title": "Grand Theft Auto San Andreas получила нативную рекомпиляцию версии для PlayStation 2 на ПК - GameGPU",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GameGPU.",
       "emoji": "🎮",
-      "sourceName": "GoHa.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOE1Jc0dlMWx2UkV0REZTc0dvbXFOLWJ1ZWZPUGY5TXNLRWJHMkllcENkaUVPNl84dVN5TlIzSm95cE9scnRNRzBrcU1EVEJnV2pSUkxleWU2T2ZWb25aX1BJWjhqMEN1Z1RJT2tSLTMtY1hHTTZuc1NnVkV4YS1OZEpiS3NhU0ZqVHZsQXV2UEEwZUJhVUJ0RVVBRFlZdDg3emR2RA?oc=5",
+      "sourceName": "GameGPU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUUxGY0NWWWJVX2lPWG85RmtNWFRwYnVOWm9EejRnZFZhbXhZZ0t3RFl6Vjh2eG1zR0FkYXAtOGh4WFI5VTdxV1N1NFpIdTN1Q1Jycm5Na21abjRzWnlwUDBpei1wMEFjNnJPbFVLT09uVnRwRmZtYkVUbUo5WWU0bXdaQVEzel9hOWhnOGhMd21vR2lNU25ZQ1R2WFpkdkx6WUJRaTRFTUlyclY3QXVlUlRaZVVOTUlaTWNPNGM3N3pqajNk?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-13T13:00:00Z",
-      "likes": 59
+      "publishedAt": "2026-12-13T18:57:57Z",
+      "likes": 12
     },
     {
-      "id": "p_gaming_news_2738837743",
-      "title": "Какие времена, такая и киберзащита: ИИ-хакеры так увлеклись аркадными играми, что практически забыл…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.com.",
-      "emoji": "🎮",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWE5QRmh6M1hLV0VGdGdYNmYxeDc0cVA2SFQzTF9NT2k3elA5bnd0LW1uZzhlZ2xsZ3VxZ1BWY1VBQVM1ZXNhZ1dVeDhxX09telVqMTVSTDdUN3oxV2RsVjhkS05fNUFiWS1YZm9Uclg0VGtabkxBTzVXOXoxbkFhc1B6c0MxSmpBT05RQ1VuNldCQlhLaFJIV1RmS0phWVV3RFNXYklfalhuTmRZNUtfR3ZCbU1rVUE3MnFtWTc5U2d6UlF1Zzk0eXNqQ1ZnSTBtMXNIS3M5dUJGUE1zTTczU0RyWHdTTWtfc1HSAe8BQVVfeXFMTV90OUtVRGhEOUhjV3F5endzdW9DLXJ4NHduLV8zWnhOb1BnOVYwNGRGakNESXFCNVlwcklNWlVjbG1yLUlxMnMxRTFoS1hNQUZpdWJSck84aDYwaHZYbklFd3hoSGIzWEtzbzJzZy1GYVVEN1lLNURpaG9DZ0F3SC1RQ2tKZGFWZUNXbGZTa25HUi1fQW1pNG96STlUUlhTY0FnN0xLbkpGVjVVMkxPQ1ZNdHR4d3RReGFxYjFvcUZ3OGVSaWM4OFhmT1pDdlN2eF9mZFpPdGVRSnJ3X1owcTNEUmwyaGVtRWdUcVRhUmM?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-13T12:27:00Z",
-      "likes": 6
-    },
-    {
-      "id": "p_gaming_news_2224075290",
-      "title": "Неофициальный порт No Man’s Sky для Android получил крупное обновление — игра догнала официальную в…",
+      "id": "p_gaming_news_117333809",
+      "title": "The Sims 4 начала чаще вылетать после обновления — разработчики выпустили новый патч - iXBT.games",
       "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
       "emoji": "🎮",
       "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVTVYRk0tZkZjMXg2QkszejRhZVJxYnJoMHJhdVMteElGLUowRlkwODJQeDJ3cWNvLS1rNXBWaFR3Vm1rdHJmOXpVZGlqTjFlZTI3TW1xZlBuRkJIdGpqejNrTXR4X0Nvbl9LRE9MRlYyZ2x6Y29BOFVYbHZocFBHX1k2OGxtU0laY0JremlGY2JjWlN4TlpaUzczbldpNGNPemlQSGNUc3VmbmFRdjFSclRNdGFPbzhvRWwzcklGT3B3RUZ4Q0RKMG51Q3NRdWk1c21mT2FXWnNxZ9IB3wFBVV95cUxPR0hpX0xxcTZ4YXhodmZKNXpzektLZDdmX0JrM1E2bkxEazQxZG4ydjh2U1dXT1RPS1hERjRqTmRXNEJad3FGY1NvSEpyNFpHN1BTNTdqZXJaSnFzTUlCRnF5bGtpWTVmREFkeTI0dmxKZDVWVXJ5X0p1d1JYNHo5NFZzQjF4TnBUSlFYUGk0Z1BNSktSUktNeVZpQ0wyMndUZDBZc2hZQkE4SkkyalFSWmxSY0hVQlBLbElHeElUZ1ZnOWZkRS1lbzJPblBOYjFBSXZEaDVPdUZzR3BUeG1v?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdFpDN3hXOFlTWGNzanp4ZERmQjF2RWV1cXB0X0g2Sk5oVjFFVDg4ek5yWGY3U1IzQkNFNC02VnFiOC1yZi1YdFdiMnZxUG1ia2ljWnFKdVV0WE9JdEd0SHE3SkRsWC1ZRFBYRFViQURNNUdrYmRnOGEyRXdCeFhtUGlFZG90cXBHcUFheGZpN3BWZW9pRVR6cG1ROXlrQUEzNWZQcVctNmRwaTUzNlBHcU9PT2VROTBjcVo1RHJwMEJFd9IBxwFBVV95cUxOdXNleEdIUlNhd2pwekItcDk2ODdRa2JGaXFuZVVWQWM0Q0JFcFpZV3BWT3U0ZnduM1V3ckU4YnM2dTZjQ1hvZ0RXdVRhSXhkYmxfSjZUSkV4dVRINXNibUFFRjA3NGtleFlHRDR6ZEZ5aWdVWlBLYU1QU005WlhLeTFvcDl1b3FGT0R4QzlSY1ZFckhKejB0enZoUzNaYmZYSEF0UVZDNzdwaHlZSHJfVVdLNnlkdDE5dWFVWk9jSXFVZ3lOd1dN?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-13T12:25:00Z",
-      "likes": 17
+      "publishedAt": "2026-12-13T18:12:00Z",
+      "likes": 41
     },
     {
-      "id": "p_gaming_news_489484579",
-      "title": "Следующая игра серии Batman: Arkham создается на движке Unreal Engine 5, а Роджер Крейг Смит вернет…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
+      "id": "p_gaming_news_3317605921",
+      "title": "Бесплатное дополнение для Hollow Knight: Silksong привлекло более 250 тысяч игроков в Steam - Shazoo",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
       "emoji": "🎮",
-      "sourceName": "GoHa.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPN0Zqa1YzTWhxaTRLUHM5SFM5MDlpU1VJcEZiaVpHZms3YjZKTEdoWDRFcmhjSktnTDdxTV9vMGcyZ3NndnR3UGtQSzUyZkp5VHZGQ1FpVjdVazByRl8xcmZwVEtnbXlvdGhLZHNVM2dRZ0hCekJSTUNwRFU4ZzNCMkpOQnBJeHpLemNwbno5eklSQ2V0alVYTE5OdVVnMGRPczdoOUFHTHJjaXMyUnJ0WDV1cC1yeUJoSktmaGVQOVpsVXFmbnBDNm1kcDRJbUR3WTJKQVBEZU9rRGY0SmdFTXQ2SDNxeEVoM1FXMF84QXdRRnBlOEdVbVVTXzl2Njg?oc=5",
+      "sourceName": "Shazoo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUXhwUFFtX3JSZldJYm92ZGlQd1lCNnZpY2J3LUxFMFY0eTJTeVFidHVGVndlTm9zT1poZkxUUVJHMUJNU01Ed2VuS1FsZmxjUG9ETlJFRFc4YWxLWFY3UlJ3aWNrNFZSUGxjVzhPalR2VUhwa1paYUoxaDFtbWw5bnRoVV9PdS15VU41MFdFUHpXQnB2QTYybGdYSXV3NjB2dFZqVkhTMnR4MzlNRTZoMFZYUDYyWDJ4dm5tcTlNUDZyTUZoRl9z?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-13T12:11:31Z",
-      "likes": 85
+      "publishedAt": "2026-12-13T18:00:00Z",
+      "likes": 66
     },
     {
-      "id": "p_gaming_news_2559833279",
-      "title": "Инсайдер NateTheHate подтвердил, что релиз Intergalactic: The Heretic Prophet от Naughty Dog по-пре…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
+      "id": "p_gaming_news_2418551271",
+      "title": "Delta Force Black Hawk Down получила декомпиляцию для современных ПК и Steam Deck - GameGPU",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GameGPU.",
       "emoji": "🎮",
-      "sourceName": "GoHa.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaDVQNHlPTXdsZDZqclBJanJhS29tNUl1WnFoQ2pPa01KeWdmVVhleFBLTy10VWxBQkEzTlF1amp2azBjRWZialdNTWFiaF9tdWJ4QThjZUV0NTUtTVpQSGNnT3pacTJ3a1p3WnFEOENUbHM2S0hhdnozeU5pOTRSSjRlTUlyZDZQMjNqcE1iYW9VRUVvbm00cjk1N0d0ZlZSaVJ4RGdzY3hLMEJxNFFTZU54QUlOSS05NVNMaElVZ1VJYmdCZ3owM2hneGtoSUZRX3BiQzNqMVVyT184cS01bGxabjZOVzEyNXpqVFFxNEI?oc=5",
+      "sourceName": "GameGPU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZENQRTU1djZySG9zWFBUX0FmeDZ1bV9ONmlJVHNMYVllbjBCNEZzbUU1Z3RtZmlzMzcyZC1uTl9mOVBfd1M3SzFWdDc1YVRfNFNFSXM5Nm5qRFpkaU5sS0xZc1oyWUJ6bEFWWk04YnBudEVfUDk3NFdMMnEyV3gtZkd1VTdVd1lVNGVtNzh6TXdPN1dxQ2p3eUdKRmJkYTJFX2l1VTFSSXNMWjhDZHRuLXA3SDhLcDMt?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-13T12:00:16Z",
-      "likes": 89
+      "publishedAt": "2026-12-13T17:49:40Z",
+      "likes": 90
+    },
+    {
+      "id": "p_gaming_news_559305329",
+      "title": "Игра The Getaway с PlayStation 2 перенесена на новый движок с трассировкой лучей и мультиплеером -…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GameGPU.",
+      "emoji": "🎮",
+      "sourceName": "GameGPU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUzBNRWNPSnJGNmZrbGx6ZUx0YXVXeENMbUNmdTB3SndPMUdaLWpMVllaU0UxcW11UDQ2WV9pSjZqODk2Qll5RE9lRTNwa1JOOFhwcUVVQ1hjdEtJblFHc0Nma1ZFcVRETm1qSjF1RE9uYjMxMEc5SmxxOWF4NW93S0RPN3lVUkU5TVdDUHBYVEZLNkQ4cFFrUFg0ZUdzLUJnYXVuN2FGZ2RyVFBjUTh1YlVJd05BV240c3plUjNDNlRXa2pwMXc?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-13T17:25:48Z",
+      "likes": 3
     }
   ]
 }

@@ -1,12 +1,34 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-13T13:26:33.978312Z",
+  "updatedAt": "2026-12-13T19:08:21.450236Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
+      "id": "p_animals_news_3604038737",
+      "title": "Спокойная жизнь для братьев наших меньших: история саратовского приюта «Верность» - novosti-saratov…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: novosti-saratova.ru.",
+      "emoji": "🐾",
+      "sourceName": "novosti-saratova.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxONjVRWDhHTklULURteXhRbGdPT1JXUmptNS1fdWU0dWZ3MkhoNXRFRmpzXzJNdTRlVUNoek1ubkoxS2llanh2S0tOMWpnWlY4d1BaY1hpV2lOd05BN2xMSkpQN3dzeTI3anVUR0NPVVVvTjBtZG1xYk9Qb1lNY0l0NC03NHNQdVpreS0wbnJvR002Nzk5Um04QTJuWlBDZw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-13T16:37:18Z",
+      "likes": 38
+    },
+    {
+      "id": "p_animals_news_2755930631",
+      "title": "В Калужском доме архитектора соберут котов · EIA - eia.media",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: eia.media.",
+      "emoji": "🐾",
+      "sourceName": "eia.media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTjVUcmxJLVJ2UUhYcG1YM2VFdXQtU05wVXF4RFRycFpQdmJkaXQzX3ltTW1Ud1djRXZwR2NqWWpDY0RIRk9nam9sVlBNaXRoSnJoemZlbzFncFZHMnhheDRDTGxObmtSSDA0T2hFaEpYRU9kY3ZjRTZ0Z25PY1J4UXc4WTk?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-13T16:30:22Z",
+      "likes": 29
+    },
+    {
       "id": "p_animals_news_1003364668",
-      "title": "Владелица приюта для животных на юге Волгограда заявила об угрозах друга дяди Яши - 13 декабря 2026…",
+      "title": "«Я тебя собакам скормлю». Владелица приюта для животных на юге Волгограда заявила об угрозах друга…",
       "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Новости Волгограда и Волгоградской области.",
       "emoji": "🐾",
       "sourceName": "Новости Волгограда и Волгоградской области",
@@ -27,37 +49,15 @@
       "likes": 70
     },
     {
-      "id": "p_animals_news_3216713077",
+      "id": "p_animals_news_951831406",
       "title": "У собак выявили пять типов личности - BB.LV",
       "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: BB.LV.",
       "emoji": "🐾",
       "sourceName": "BB.LV",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNelIwcDFyS0d5ZUNLazU2S05qbmNaN3pwSHZpT0VmWjFDT0t1aUxJZV9QZmdtRmlxc3hRRmt5RXdMcklnYjJMV0JCNUNSMGk2UUhVbzNORWRrb3d5LW9RazBmM1BVazJRMVBISGVOanFtZ0tmeXdxZXp6c3UySE5UazAxZlZWV3lx0gGIAUFVX3lxTE16UjBwMXJLR3llQ0trNTZLTmpuY1o3enBIdmlPRWZaMUNPS3VpTEllX1BmZ21GaXFzeFFGa3lFd0xySWdiMkxXQkI1Q1IwaTZRSFVvM05FZGtvd3ktb1FrMGYzUFVrMlExUEhIZU5qcW1nS2Z5d3FlenpzdTJITlRrMDFmVlZXeXE?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOGVCd0tTcXA3bVhFdzc5aU9LV2o1YmR6QmhkMDFjdGk4M0xJVHhxa0lsNW93azVVbVRjZFZxc3VVeVg4R2xJald0MFNJUElLd0dYSjdybjhSdklvWWZEcHFMUXVra3N2cGFUZWxrT3A3ZVlaNldscnRxTmo0Z0dkUHVmQdIBiAFBVV95cUxNelIwcDFyS0d5ZUNLazU2S05qbmNaN3pwSHZpT0VmWjFDT0t1aUxJZV9QZmdtRmlxc3hRRmt5RXdMcklnYjJMV0JCNUNSMGk2UUhVbzNORWRrb3d5LW9RazBmM1BVazJRMVBISGVOanFtZ0tmeXdxZXp6c3UySE5UazAxZlZWV3lx?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-13T09:26:37Z",
-      "likes": 87
-    },
-    {
-      "id": "p_animals_news_345396613",
-      "title": "В Бельгии создали музей котов с огромным игровым пространством для животных из приютов - Головне в…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Головне в Україні.",
-      "emoji": "🐾",
-      "sourceName": "Головне в Україні",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWVhtaU50b3hZeWZKY1dTVkZMX2hzN2t0cm9IY1RYSVNpZDNyVkxMbnhpN2FhckctMHJHb0hVcTBtNmpqWVgzbUdkdHhWa2l3RHlmT09sNWdQb0RRTHhuZ05YQ0JrZmNrMVlxWW9tVS1iWmU1UjhNY0I3WkhiZkJKVmJXUTRqUk8tZzAyUEEwb0hMQ0VWXzlQMVpkOG9LVXlhT014c2Q5S3RPdE5zNmNFbUw4aUpOQm40amNhMFl30gHDAUFVX3lxTE9VXzVzdDhPSlVzc3AtaTdLOVdKU29uNzBBWEJDd01CcXRvdjZ1RjRDMGViNFVFNjlnZG9xZjBxUjFXdTFyaEVkRjhOU2s2QXozQlVsOTdST1RvbWlkZEtBX29kZmtESl84WXpjOTJaajJxVDZGWXAwM1ByWFFZbTlwak9vVXhLU3J3bXg4TV85cXpONXZWeTBzMHAyWUNabTJHZkdYR2F2Tk93MHUyVnJmRmF1UTJ6VUk5am5BVGtmZFlIOA?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-13T07:48:00Z",
-      "likes": 52
-    },
-    {
-      "id": "p_animals_news_268453295",
-      "title": "Первые нынешней зимой столовые для диких животных «открылись» в таёжных урочищах в ЕАО - РИА Бироби…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: РИА Биробиджан.",
-      "emoji": "🐾",
-      "sourceName": "РИА Биробиджан",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5NcEZVbjNKTDZGX2VwcWlMQmR0MlRBM0o4UGZKbzlfVjlXTkZMZnlnWV9RaXRjczNxYUxFVHR3?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-13T07:04:03Z",
-      "likes": 19
+      "publishedAt": "2026-12-13T09:22:21Z",
+      "likes": 76
     }
   ]
 }

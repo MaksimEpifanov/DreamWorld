@@ -1,9 +1,20 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-13T13:26:33.978312Z",
+  "updatedAt": "2026-12-13T19:08:21.450236Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_nature_news_2379195341",
+      "title": "Подтопление и изоляция животных: как польский забор губит Беловежскую пущу? - CTV.by",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: CTV.by.",
+      "emoji": "🌲",
+      "sourceName": "CTV.by",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNy04bUUtN20zRE1pTno2RnNwU0pjUFV1MDFOOVdqekM0TkZVRHlROENBZkstVGJnS2tMX0ZPZnlFX0hsQ2V2VWJrMGF0eFFyUUgycFhkVGJuX2tMRjQyT0Fybi1PbU5QVGhDeno4T1pRWlV3RjRYY05TZkszckNDSUc0eTlQUVdiejlIZXVlcTlQaE1WemFpY0swYWxWMk40ZTlTcVpSYXNWd3Q4?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-13T17:17:27Z",
+      "likes": 82
+    },
     {
       "id": "p_nature_news_1102305886",
       "title": "Сотрудники Керженского заповедника рассказали, как вести себя при встрече с медведем - Время Н",
@@ -17,13 +28,13 @@
     },
     {
       "id": "p_nature_news_2730050434",
-      "title": "В рязанских лесах усиливают охрану хвойных деревьев • TOP24 • Рязань - riazan.top24.news",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: riazan.top24.news.",
+      "title": "В рязанских лесах усиливают охрану хвойных деревьев • TOP24 • Рязань - TOP24 • Рязань",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: TOP24 • Рязань.",
       "emoji": "🌲",
-      "sourceName": "riazan.top24.news",
+      "sourceName": "TOP24 • Рязань",
       "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeHJ1WXloYks1dE0ydlU4aWJrQzRIS0x4eWlGbmtXMEYydU43SmlaU0pzRzJuXzJNcll4MEZPdzRCanpnejJabkJ1STBGQVhFaDE5WVF3OEFfNVJ2N0N1eU1sSnFJWGlkdWFhaDEtcURtNUJZWWp5TjRHUUFKQXAxcFh4MDdSckhRQzR2akpDWHlyTHROREZNUGdjUjdWSXc?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-13T09:49:40Z",
+      "publishedAt": "2026-12-13T10:39:47Z",
       "likes": 16
     },
     {
@@ -46,17 +57,6 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYVJrZUgtS0dJQjlTcW9Zd3JWYktyclYtSXBUYkdYNGhkdGdJRXNvalJicXRrcXVhTmFPakhWZDJ0VGZJdE1WQmNVLUxETFZmSTh1VTRaWGJKVUpSSGZHSlpDdGVMWUo1N0cteUtsbDFFSjJPbzQ2cUdpUHQ3OFVLdjI1eGZzUQ?oc=5",
       "tag": "Природа",
       "publishedAt": "2026-12-13T06:49:51Z",
-      "likes": 19
-    },
-    {
-      "id": "p_nature_news_1333056020",
-      "title": "В «Брянском лесу» попросили не поздравлять обитателей с Днём прав животных - РИА «Стрела",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: РИА «Стрела.",
-      "emoji": "🌲",
-      "sourceName": "РИА «Стрела",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1pSC1rLXlFdDZNMnZCWWxiR2s3bVd2UFk5a2hpTFF5WndkRjF3N1UzcmJrbmtVcVo2VVBQemdJYlpGXy1x?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-12T19:36:58Z",
       "likes": 19
     }
   ]

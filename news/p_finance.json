@@ -1,19 +1,52 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-13T13:26:33.978312Z",
+  "updatedAt": "2026-12-13T19:08:21.450236Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_finance_news_3279179822",
-      "title": "Кучкаров и Чакрабарти рассмотрели развитие финансовых рынков и вступление Узбекистана в ВТО - UzDai…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: UzDaily.uz.",
+      "id": "p_finance_news_1016899329",
+      "title": "Кинолекторий «Письмо деду морозу. Финансовая грамотность на большом экране» в Москве - Мои Финансы",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Мои Финансы.",
       "emoji": "💰",
-      "sourceName": "UzDaily.uz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOUNIU2RCYWFkWmpqX0JCYm9yNFJoQ2JzdU50Z0Q1VHc4NnpJX3c2OWJPN3BFaWZlbTgxZU10bEV1M2lKZk1GUzRDU2ZEMExqRVg0aXdvLVhDN0REWXIzQlVNb1J3clB6YmdHd0RTZEFyR0ptblJLX3drdDZMTjZCLVVfV0NzcFBGVmE3REN6OFlmNnUtam14UnVXbExsdjdFaHh5NEZXeHNRekg5MklEdG1FYlRsaThGeHpiYm1R?oc=5",
+      "sourceName": "Мои Финансы",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPam1zZkJqY2oyMjhZdFFOR2pMSWxDOHowSHV0UjMxbHJFWmpxSkNjeTVCOFBLbXAwckJqOXptc1dzTlNCTDBJVUpRSHpQbWpTNjFpTVJUazVCdDlSU0x0cEJwUkt2S2xyWmxzOWxObmtFeE92QzRqbVVLN1VvS0lUOHQtWEg3cTJNYkJXR1dCWkNiSFVQTTAxUllrNWRHYVRiUl9vRkpDS2o1NjdyaE9Sb0x4RDhENHNDWlNESVFtMFpCeHlSVGNzZHNrbklLVVZ3ZlpGUEFB?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-13T09:00:00Z",
-      "likes": 71
+      "publishedAt": "2026-12-13T16:59:49Z",
+      "likes": 81
+    },
+    {
+      "id": "p_finance_news_878498165",
+      "title": "Экономика-2027: между стагнацией и кризисом – События - Finversia",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Finversia.",
+      "emoji": "💰",
+      "sourceName": "Finversia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONWVrSWNJTjllU1piQVB0M2xpRF9IbGx4VlFWaHdKd0NzVG1YMkxxbjNJNmRERkR1NFA3X0d2R0ZrbmRXZVNBeVNmS2JncVpiLVdFa0lsVlpobVYzTjJWVWYwX1J4d0JuV0ZaR2plWmp6TU8taFppbkJnR2hWazlFeEJTTGpzR29LRXZ0UlVNNExyZw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T14:51:45Z",
+      "likes": 4
+    },
+    {
+      "id": "p_finance_news_2921266789",
+      "title": "Ипотека без банков: зачем казахстанские застройщики создают собственные финансовые компании? - Finr…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Finratings.",
+      "emoji": "💰",
+      "sourceName": "Finratings",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZTFUdDBzYkhVN2Q2UnlDNGxQZnZScUVOQlFGZlF3R2k2c05MU3NBMEFobFlJMUlNVVdVSWo5Q3hUQ2Z3RlFRNTZKMUhmM2hDOVdtWTBHNGx6VFBzRnVoMnAwMnd2UmZQQVVySk1pN1lPaUFFRGFjTTE4eGEwSUkwYW9sU1ljS196cUYtY0xmcm9TLXo0eXI4Y2lnanlfUEpLUFhabkd2T04wRzE4TkZCWnFGUnpYeFdLeHZlNHVMN1ZodXdrcVo1bTBB?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T13:16:00Z",
+      "likes": 12
+    },
+    {
+      "id": "p_finance_news_3465064412",
+      "title": "Бюджет-2027: военным, аграриям и школам увеличили финансирование — что еще изменится - Мінфін",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Мінфін.",
+      "emoji": "💰",
+      "sourceName": "Мінфін",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HVTlBa0VGV01qb1B4d1VzMVA4YnE4SDdkWnVIN1hBRGFUdTBlT0ZiX1dNUzV2ZUMxc3l1eHo1Sm1QaUxEUjVBTHd3dW5iVVRQOXd6b3Jn0gFbQVVfeXFMT3g1RXE3anczWElsLVpxU0ZIbHdWYy1vVWJKcktpVG5CcjBHbksyaWV3Xzg2SEs4a0dIMXpYQlZHUXNpMzZZRXNXa1RWX0RCWkphX2pKTmplQUNCYw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T11:15:00Z",
+      "likes": 33
     },
     {
       "id": "p_finance_news_3151085122",
@@ -25,39 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-13T07:52:43Z",
       "likes": 56
-    },
-    {
-      "id": "p_finance_news_3525185328",
-      "title": "Fitch повысило прогноз роста мировой экономики до 2,8% в 2026 году - ЕвроСМИ",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: ЕвроСМИ.",
-      "emoji": "💰",
-      "sourceName": "ЕвроСМИ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa1VDQ0wwMmhjdmhmcVpuVjF2UFNHZW9wZ0RjWG4yQ252TXp0d0M3V21vak9wVlZ0SWQ1eF9Ba1R4UWRzaTFPRDFBS2hqVDlKY2w3TklkRVoyWXZtMFNJMUhrSG1ySm5oaFlsTnpfZWhFQ3N5OU9Gb0lJRzBUUjRnbkhBM2hKTF9sSk9mSXFFRm5WMVV0S29hXzBTVGhWcEgyQkxZQklSNA?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T04:00:00Z",
-      "likes": 14
-    },
-    {
-      "id": "p_finance_news_813114770",
-      "title": "Накопительные пенсии собираются перевести в ПДС: что это значит и не испарятся ли деньги - 56.ру",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: 56.ру.",
-      "emoji": "💰",
-      "sourceName": "56.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FUXY5eUM0U3lwMFZfdnNUZGNSZmtxNm92QVc4OFVZQ2lQcHZvcHNjRmVyREkyN29RZHY3LXg4bWNXQ1VKeHp6elprVEVVQ3dmVjNfTHdib2YzamcwWFE?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T03:00:00Z",
-      "likes": 38
-    },
-    {
-      "id": "p_finance_news_3435952156",
-      "title": "Экономика и инвестиции: Тарбагатайский район переходит к новым точкам роста - GOV.KZ",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: GOV.KZ.",
-      "emoji": "💰",
-      "sourceName": "GOV.KZ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpUEZERl9vWDh4Z19YNG0weWFFVFFrbDJNcC04RXlobVpFNUJLZnhoeXljaEtWSFRJZWJZMXRXS2pGNng4OXpIa256NWhqR0VOWUh3MklYV01DaWxfckxrUHRtUUhHSHlTaHBrR0ktWlFEdm8?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-12T14:51:18Z",
-      "likes": 91
     }
   ]
 }

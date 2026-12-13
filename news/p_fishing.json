@@ -1,19 +1,30 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-13T13:26:33.978312Z",
+  "updatedAt": "2026-12-13T19:08:21.450236Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_fishing_news_2356389097",
-      "title": "В Красноярском крае с 2027 года ввели годовые лимиты на вылов рыбы для коренных народов - https://j…",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: https://jurisora.ru/.",
+      "id": "p_fishing_news_2161272824",
+      "title": "Зимняя рыбалка имеет подводные камни: за что будут штрафовать - Novyny.LIVE",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Novyny.LIVE.",
       "emoji": "🎣",
-      "sourceName": "https://jurisora.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5STW1OMlBkb3RRamttY0huSGtqNDVkT2I5YWRyUDIzczVvWHlvMGtLdjc2clVYODBKM0h1YVlqbDZNWEVmNGFDNFM5c1R4T29XVlkzVWh0V3YxWG56eGxEbE94U3o4bmEzRjVMZkIxRW9vVDY2c0JF?oc=5",
+      "sourceName": "Novyny.LIVE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNjlnSkNJY0Z0WVdseVdBUWtUUV8xQjl4Xy1FZ1B4V0Q2T29neTV4dkxRVzVqOXVBTEdBWXZ5OHpwZl9FclZKQ3Y5VTlRWnJCaFZoWWI2RzFfQmZCMW1QeHBEODM1eDhoaGtnaHlfa2pqT1ZUWDg3czRodjhfRVFSUWhYZ2ZCQzZhUGRiaWpaWG51bHdXRk56akg4SEpXSTdXeEt2U2RPNzFaUdIBrwFBVV95cUxQZWNFY0kwTHdQRlpnSzMxOVJwMVNiYkxfSVdYblZUdmphNGZiVFBkRWlkLXRWTmtxRFNEczFtRFlaMzFXREtHbHlwenp0Q0NncnkxWU5VbjBWUVZqbUNXeWg3QVZ2Q1pFaDRPNzZnNHhHM0ZsVHJmUGRKaHotSHFHQ0xmQU5QSzgteVF0RGU3UVl2ZlpUaVVOX29EY2M4YlpaMFJVbHJlbUlSTkl5Mlpj?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-12T15:39:17Z",
-      "likes": 90
+      "publishedAt": "2026-12-13T15:12:00Z",
+      "likes": 23
+    },
+    {
+      "id": "p_fishing_news_1559873951",
+      "title": "Что нужно взять на рыбалку, чтобы избежать проблем с рыбнадзором - Дзен",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Дзен.",
+      "emoji": "🎣",
+      "sourceName": "Дзен",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1jMzNRNVQwYkd0UGp6NEpzenhISGVSdW1OcXpZb29EbE0zQ1VVWnZoOHZKd1dxbGpUZHk4cUNFeElaZWNtVkhqRUdB?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-13T14:54:16Z",
+      "likes": 86
     },
     {
       "id": "p_fishing_news_139244559",
@@ -25,39 +36,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-05T01:16:00Z",
       "likes": 53
-    },
-    {
-      "id": "p_fishing_news_491504428",
-      "title": "Рыбалка в Подмосковье в 2026 году: лучшие места для ловли, запреты и штрафы",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: mosregtoday.",
-      "emoji": "🎣",
-      "sourceName": "mosregtoday",
-      "sourceUrl": "https://mosregtoday.ru/news/interesnoe/rybalka-v-podmoskove-v-2026-godu-luchshie-mesta-dlja-lovli-zaprety-i-shtrafy/",
-      "tag": "Природа",
-      "publishedAt": "2026-06-02T06:56:00Z",
-      "likes": 13
-    },
-    {
-      "id": "p_fishing_news_444326655",
-      "title": "Топ-9 самых рыбных рек и озер Свердловской области: где ловить щуку, леща, хариуса и тугуна после .…",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: ku66.",
-      "emoji": "🎣",
-      "sourceName": "ku66",
-      "sourceUrl": "https://ku66.ru/news/top_9_samykh_rybnykh_rek_i_ozer_sverdlovskoy_oblasti_gde_lovit_shchuku_leshcha_khariusa_i_tuguna_pos",
-      "tag": "Природа",
-      "publishedAt": "2026-03-21T06:15:00Z",
-      "likes": 75
-    },
-    {
-      "id": "p_fishing_news_356675265",
-      "title": "Ловим без эхолота: топ лучших мест для зимней рыбалки в Тюмени",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: nashgorod.ru.",
-      "emoji": "🎣",
-      "sourceName": "nashgorod.ru",
-      "sourceUrl": "https://nashgorod.ru/news/2025-01-21/lovim-bez-eholota-top-luchshih-mest-dlya-zimney-rybalki-v-tyumeni-5303152",
-      "tag": "Природа",
-      "publishedAt": "2025-01-21T01:04:00Z",
-      "likes": 43
     }
   ]
 }

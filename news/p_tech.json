@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-13T13:26:33.978312Z",
+  "updatedAt": "2026-12-13T19:08:21.450236Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_3264165750",
-      "title": "Пока Apple лишь тестирует: Motorola готовит к анонсу наушники-клипсы с камерами для ИИ - Meta.ua",
+      "id": "p_tech_news_2234257936",
+      "title": "Почти два года ожидания: Huawei начала испытания EMUI 16 на международных смартфонах - iXBT.com",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
+      "emoji": "💻",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObHJ2aVJyTkxYUWhuaTRVWEJTQ2o3dW16bl9ubndUU2gzNFdPZGVFQ1lVMGI0aEx1WF9ZU0lhc1dJNnNQMnQwU3BDVURqdWRuRFp4a3VHSDJTNWdWNVBmMlNGUVdQdk1QUTcwZklodlA2aHFkTGVkby1GeUpPNW1XX05tMDhxQXpmMm5MRUpJUms2S053V2I3QzVkRWFyTWhCLWpRMFBfbUhQUElZaGNlWWV3bV92YWhJQjg1ZUJEb0E2R2gwTVZDTjRnMNIBywFBVV95cUxObHJ2aVJyTkxYUWhuaTRVWEJTQ2o3dW16bl9ubndUU2gzNFdPZGVFQ1lVMGI0aEx1WF9ZU0lhc1dJNnNQMnQwU3BDVURqdWRuRFp4a3VHSDJTNWdWNVBmMlNGUVdQdk1QUTcwZklodlA2aHFkTGVkby1GeUpPNW1XX05tMDhxQXpmMm5MRUpJUms2S053V2I3QzVkRWFyTWhCLWpRMFBfbUhQUElZaGNlWWV3bV92YWhJQjg1ZUJEb0E2R2gwTVZDTjRnMA?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T19:00:13Z",
+      "likes": 60
+    },
+    {
+      "id": "p_tech_news_2918074243",
+      "title": "Теренс Тао: человек больше не центр интеллектуальной Вселенной - DKNews.kz",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: DKNews.kz.",
+      "emoji": "💻",
+      "sourceName": "DKNews.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaDZQam1qVzR5ald1eWFEVEZoekszSzV3X2pVamg0T0pHTGVmQ2F4WmJzYmRUeEhSQWg3VFJjLUFvRjhUVmpjd0V3SG5HVjhGX0h0dE1GN1Q0eXRDN3lrWVpXSW02T1JSaTZpbFNWNEh6MVI0ZkltdGhBNTFpOERoVm9TcV9zQWRIa0pGWGJn?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T18:27:00Z",
+      "likes": 69
+    },
+    {
+      "id": "p_tech_news_1807190494",
+      "title": "Интеллектуальный потенциал молодёжи – надёжный фундамент процветания Отчизны - Türkmenistan: Altyn…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Türkmenistan: Altyn Asyr.",
+      "emoji": "💻",
+      "sourceName": "Türkmenistan: Altyn Asyr",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQVNNM2dVekR0bHBLVVdjTnFKMUltMzdSMXBWb1FZZXVreVdFTVhRRlJZWU5ROEt6TjE4T3VRV0hfdXN6VEtIZWNDQnBnNm5Tay1wb2p1azRiS1BvY3pDOUJfYUhKQXJDWEg2OVVDaTIzVUxTeFBzaXYxTUpIRnFac1c0MmY0Q0hMTTI4a2FoNnFMbEJiNU01aUpQeko3anpPX003SjZCTS0tZEU0WHp3LWk2Q3gyYlktclFNdHdldw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T16:40:18Z",
+      "likes": 76
+    },
+    {
+      "id": "p_tech_news_1272991058",
+      "title": "Новые приложения для смартфона: от борьбы со стрессом до поиска пропавших питомцев - Vesty.co.il",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vesty.co.il.",
+      "emoji": "💻",
+      "sourceName": "Vesty.co.il",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xTFdPZm9TZ3FmWnVocG1ybzhpd3F2UFBYRFhIcmVPdXVacERPQmJNaUxjUWI0N09obWtXYlFhVDVGdmtTaGhaQ29fRU10ZVlXRDB0RTE0amxLTGM?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T16:39:50Z",
+      "likes": 19
+    },
+    {
+      "id": "p_tech_news_2347454213",
+      "title": "Ulefone представила защищенный смартфон Armor 35 Pro с лазерным дальномером на 1,2 км - Meta.ua",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Meta.ua.",
       "emoji": "💻",
       "sourceName": "Meta.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZDdRRGdtRS1xMHA5ZDlESE9XZTBMZFMzS1Nvd0tlWDdfdnVoYmYtVTN1Q2lqZVhmemdKUk9tTHRSREp3VGJBS2EwSGI4eFRweGRKWWNUS0JHTDA4bFU5V3NNZmdsaHBleUVKYUxlZUxWU2dPcXR6UXBMb2Fxc254TlBvWHpldUI3YXBkTTRJQXhjVllYTVdFUnYwUWlkMmxndGZHN0JOWmNrYXJ3ajNUMWN5bW1SbHV1d3UyNHFFQk5TOTU4UkFIc21KdjZqOW9K?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNXzFXS1JJVElFX0F6dXJYeENjTllZQ1cxSlkzYXdSTm1fcldnUi1YREVGclFoOUJfT1lNS2x5ZkZjM0ZXNGFZZFFPZEE0OEppdnBDSUg3V2FPcVE4bjUxZ1plZ0FHdGlDUUZCMFAtWkp5UVVKcFdnNDFQb0tmNWlJZ0NNdHZIdm9FMkVTNXlBQmllNW1CT21HM2tnWldJaW5RWUk4dnRuMlV0TjFQMnN5V0JyWmljYnpCdG55MmRLeENkbVBJMjdhcjRMN3JHV3Jx?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-13T11:34:34Z",
-      "likes": 27
-    },
-    {
-      "id": "p_tech_news_2406269564",
-      "title": "Motorola готовит наушники-клипсы с камерой и ИИ-помощником к CES 2027 - ZOOM.CNews.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: ZOOM.CNews.ru.",
-      "emoji": "💻",
-      "sourceName": "ZOOM.CNews.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPejgwN09qVkd1LTl6WWZZWW1janFpYUh1SmdEWXI0eXppYW5mT041bFJPU28xTHVjQUdSZkxwRU5wUXZUNHF5RzB0b3gzRTVnalVFcnFFeG5kd1RfdUp5MTlwckhCVHdWSmNMWUIwS0hHd0V1V0YxUXJmWmdRZUR2TkR4elVMQVhkeTZ1S2JCY0NOMmVWMzdoOG1maEZtWFVzaUJjeg?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T09:59:57Z",
-      "likes": 58
-    },
-    {
-      "id": "p_tech_news_3857769211",
-      "title": "Выпущен itel A300+ — бюджетный смартфон с двумя экранами и батареей 7000 мАч - prospect.com.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
-      "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRlBrNS11OTJvU0NjM2kzRUxqZ0FCeXRpQ1g0aEEwUnZDTlVnTWpsRVZHemlFc1lhckZBWWdaUGJKbzluRUd4cFlCQUNKNEhYTXZ0aFVpd3ZZV1ladk1zUV9yMkhrZnhXSXg5QU1fbFdMTXZMOWo3UHBzbmFvMVY3NllOODFwb3Jfbk1UYTRlYUg4b1dZSGFzNWZ1bTRuLVhVRk4xV280RG9FajNMQ2JzdXoyT3JfQnJRTXVsdw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T09:14:31Z",
-      "likes": 35
-    },
-    {
-      "id": "p_tech_news_1679157969",
-      "title": "В Китае появятся новые смартфоны, на которые будет непросто наклеить защитное стекло — это будут ши…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
-      "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVXpXRXJVcWJNbFlYLTVJLTZ3V3RnS2hUU3ZPTjhhZlhPRUgySml0M3RwX1cyWHpKeS1XZ2VrdVlmcmJ0Mmd4M2xBODVFaG9Pa3RLV29nWjU1eEtDMkx3ME1uWWUzX2F2T3ppSzhsM3dKZ3JYYkhqRUpGNlNlbFdaaGF5NzNsYl9tcWNJVUpSS2FBQm43VFpEWW9Kb0c3cFc2SVhWT3RuZ05ZVk03Z2wtZHFnNTVMcVFYMzNfLWdTTFpQYkM0M2NzcFcwWFZraGdWZkxNaGs1aDhMUQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T07:14:29Z",
-      "likes": 25
-    },
-    {
-      "id": "p_tech_news_1582666808",
-      "title": "Большой смартфон Honor X10 Note показали до анонса: он получит стилус без подзарядки и батарею на 8…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
-      "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbThiNE9LWXRicFZLWEdwV0QyR28wUFdFZm1oS2U2Tzl0bmYySEJxWl85cnM3akN5dk14UXNWaFJZV294RW5ZMHNYYXVmYjUxajRILWxOUmFCMGNUNG1tRm9NQWhUVVR5M19TZjFnendNeDVGb2NaSGo0Z21FWTFhYjVpZk1OYUxGWUhHQ1hhVW5CdEFxLXZBcVdDbnlqTHNQQkk5dWxVS1ZHZ09DcmtiTnFBc0w5SlRBVlFkc0xSTkhyOVpNd3E2M0tfQ3QzZ1hKeGdtZEluVmQ0QQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T06:54:29Z",
-      "likes": 80
+      "publishedAt": "2026-12-13T15:54:00Z",
+      "likes": 22
     }
   ]
 }

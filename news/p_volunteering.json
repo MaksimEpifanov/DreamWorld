@@ -1,9 +1,20 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-13T13:26:33.978312Z",
+  "updatedAt": "2026-12-13T19:08:21.450236Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_volunteering_news_308319545",
+      "title": "Золотой волонтёр Зильда Савченко встретилась с учениками школы №4 - Новости Высокогорского района",
+      "summary": "Помощь людям, приютам и природе. Источник: Новости Высокогорского района.",
+      "emoji": "🤝",
+      "sourceName": "Новости Высокогорского района",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEt4Vlg1cmVvQXZKdXN0cjVJOFFmZTI4SHRDVUZKaUpPVVV1MU1DaVRGV2ZWSTNIbExPa01xYklNZ2I3WXhYbWgyQllTRjJTYVRNS1hlajFkMmJsVEIzcGJYSzNRblltcEgyUFc3QUJ2YVFoV0IzR003WGlKY3JiTUluc3hXYnFOc2ZfeUhSdVRBdm0yWjhndnJCNl96MWhhZmRWV1hfdjhDR3BP?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-13T15:26:06Z",
+      "likes": 75
+    },
     {
       "id": "p_volunteering_news_3622928652",
       "title": "Команда ЮАО отправила гуманитарную помощь детским домам ЛНР - Единая Россия",
@@ -12,8 +23,19 @@
       "sourceName": "Единая Россия",
       "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVHN4ejZROWxCa0M2cEpOX0ExNlJteXFOQkpfSnY0QkdzRmhrUEtPNmdTRDNrc2IwZ2R1dU9jM3ptQ2h4UGdDOHVuS2N0OWI3TTdoMXg3YVVHY1A5T29oQ1dVY1JoU3RHaVpteDZOM1FGNEstUHQ5Y1hyZDhuRUR2VFpBaHpTM3RlbXQ5cDlkTl9BRHcyVTd2ZUhwV2Y?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-13T12:07:34Z",
+      "publishedAt": "2026-12-13T12:09:30Z",
       "likes": 4
+    },
+    {
+      "id": "p_volunteering_news_1743988846",
+      "title": "Бугульминка Анастасия Рузавина рассказала, как добровольчество укрепляет отношения в семье - новост…",
+      "summary": "Помощь людям, приютам и природе. Источник: новости бугульмы.",
+      "emoji": "🤝",
+      "sourceName": "новости бугульмы",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ3U1eWlhUWE0QkJDRTNkZ1RpM1hFeUZLNkZqd29UN0Z5WFFSclB2YXJYTFRPYjJ1aFpNclRma1d0alRFQ1hGcDRnRFFjQjRXZXkzUTVDakVXREVSaEFiUVI2bnF0NlNMUklJcnFSaEJLSGV3ODB0VTgzRUJZRHRDYklidUJYdUxNUzR6allrYUhYaTJyaHVtazd0UktWX282QnpQOTVQbEV3Sl9BUjE0ajQ3YmVTQy1vRk1DbnE1TmRJTkVFeHBB?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-13T08:31:36Z",
+      "likes": 92
     },
     {
       "id": "p_volunteering_news_4115793245",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-13T04:56:54Z",
       "likes": 34
-    },
-    {
-      "id": "p_volunteering_news_948736941",
-      "title": "Банк Уралсиб получил почетную грамоту Национального Совета по корпоративному волонтерству - Re-port…",
-      "summary": "Помощь людям, приютам и природе. Источник: Re-port.ru.",
-      "emoji": "🤝",
-      "sourceName": "Re-port.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM3hBQ2RORFp4Q1JyZkV5aG1uYzJBQWJCNEQySGY1Y3QxTm5sRnVnMk5qbWVIMWRUVXFvTC1RZXlFbUtkRllqa3BMWXJvM2d6YS1YSi1Hb09TREpfTDB4RnFaYldsWHRJOXdheVdiUHVCNjR6eDdXdkRROE1ZSzF6NElYWmJXZGVZM25ELXhfZGIybkFSZnZQSHJuOTFYY1Q5RWJteEJNdlpJcHkwZGRDT1ZaN0VVc3dnS2RyVHh6cDE3RUk?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-12T22:49:20Z",
-      "likes": 76
-    },
-    {
-      "id": "p_volunteering_news_3141550793",
-      "title": "В Смоленске на форуме добровольцев подвели итоги работы за 2026 год - Newsroom24",
-      "summary": "Помощь людям, приютам и природе. Источник: Newsroom24.",
-      "emoji": "🤝",
-      "sourceName": "Newsroom24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ncTM4RHlGMW83bE9fWkE4YkRuOGtVZ1hPTjNGMENMZXJmOF9HNzBSTnRUTm1BMmswRUlZT0VXSE12VTlJMGRUSW5ZcXMwUzFKM3J1a0hzSHRESzVkUTV4a2xidmFVQlQ2aUpN?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-12T18:58:57Z",
-      "likes": 86
     }
   ]
 }
