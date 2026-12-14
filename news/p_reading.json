@@ -1,63 +1,63 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-14T08:58:44.785116Z",
+  "updatedAt": "2026-12-14T14:00:14.081812Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_1832609554",
-      "title": "8 млн читателей и бум аудиокниг: чем запомнился год в «Яндекс Книгах» - iXBT.com",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: iXBT.com.",
+      "id": "p_reading_news_574778943",
+      "title": "Не умирают, а меняются: куда делись книги по программированию и что мы читаем вместо них - Хабр",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Хабр.",
       "emoji": "📖",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ0ljejUxZ2pOY3FJcEZ3WjR0el94YkxUbUpqbjRwdUJxODJPdHdiRGhVak50V2VoQURYNDktczBvbWtXb2NRLWZ4VWZGSFJQcmFzd0hhM0hua3U4R1RIdU40bGNkNXhNN2JMRlJnV0ZPTjBkUUZTbkJpUkU1NlBaaXc3Y0k1SUl2N2dKb2lnd2Z5Ny1UYXo1T2YxTGxRaDdxNFBVaUFTWi0weEpBc2JZ0gG0AUFVX3lxTFBpeWVRamt6cFFfdFFKRS1JbFEyVmp2bWZHZHBoRHBHQW9pa3ctWGNYS0tOQ1p5enBuRlhHeFlQazVoNmJTT0ZQU1hDNnVIQlZ1OUF5d2E5MUxHbjQzSmRUS3ZseHlmQXlGSDRQWnBfaGJzeVl2eklhbnMxWWlzWk13cTQxWS1fZ1drZFRBUXc4NVQwbUxUREZIQUkzeVJjbndqTjJRb0RWOVVJMGZKUkpYM3NNNQ?oc=5",
+      "sourceName": "Хабр",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hZmxyLWtMXzB3d1haUl9ReTg1ZUpzbHZFQjMxczFzc0gxcE13ZTJVYlNZRkpyNWtoZWdxRGFQdFRPTHh6ZlVFX3lhU3VGZ9IBWEFVX3lxTFBTdjQ1d0F2YmdJU2k4ci04QVlRdUhtclphREdMU0xJNkdvc2djZFpvN3EtQmJ2bm5icy1UenV1aklzOGYzMjFVaGExZnFHeUhieDBJYWFhWGw?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-14T08:48:00Z",
-      "likes": 57
+      "publishedAt": "2026-12-14T13:37:30Z",
+      "likes": 56
     },
     {
-      "id": "p_reading_news_3889616016",
-      "title": "В Тривандруме открылся XIX Фестиваль русского языка и литературы - ФОНД РУССКИЙ МИР",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: ФОНД РУССКИЙ МИР.",
+      "id": "p_reading_news_2455825560",
+      "title": "Спрос на книги о долголетии в России вырос почти на 50% за три года - spbdnevnik.ru",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: spbdnevnik.ru.",
       "emoji": "📖",
-      "sourceName": "ФОНД РУССКИЙ МИР",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lOE9yOGRTRHNsX2UzMjY2RzRGWWJla2RZSFBDTTdkYmtMSXltU3NkZ3Z4Q3JHME9CdG9ZMHBxRzgtMUlIRXJaRXhmdUVITm8?oc=5",
+      "sourceName": "spbdnevnik.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVngxMV8zU1VrandyZGp0SGhNYXpwQ2tjODVTblBhUGRZVm9UZGJuSG0yLXd0ajFrUGRSajJld1Z1N2g4MU5ZQlp3VlpBcmFfbFhfUVdSam1icHJjdXppN2VUSlY1S1l6OFU5eVR3ZllXQzBCZDlSZnFIbXlMWWw1X1FqMl9oMUwtUTlvOWNrV3luX3Y4Z2dUUXA2SWpaUF8tYnRvUlJCNA?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-14T08:41:59Z",
-      "likes": 32
+      "publishedAt": "2026-12-14T13:14:46Z",
+      "likes": 31
     },
     {
-      "id": "p_reading_news_2084499328",
-      "title": "В Подмосковье состоялась презентация книги «Ислам в России. Наставники Российской Уммы - IslamNews",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: IslamNews.",
+      "id": "p_reading_news_4153292989",
+      "title": "Почти 5 млн читателей: казахстанцы стали чаще ходить в библиотеки - Qumash.kz",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Qumash.kz.",
       "emoji": "📖",
-      "sourceName": "IslamNews",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYTBmTng1NGxPS1lMcmQ5LVhscTNlOVpzVGc2T3RVaTgzNm9tbDgzWWx6c2tvQ01RZlZPZTItWks4U1NWa1F1bVNrZE0teWNLNFRTZm10ZUlJNkJJb2NpYW9qWG0zXzlsUHhGdzhBNk1yWFp1ZVZzcjZxSWtoaEU5OUc0WG1ITHQ3ZklsMjRZTFBtMHByTEdNMlpJWVF4RVhZTnR1aWtwV0JnV0RIbFhZaWhUV0dvVnd0?oc=5",
+      "sourceName": "Qumash.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUXVXOF9pS2duSXlVRENaOWNzc2Rac0NVNkxPMFpwcGZwNGZ4a0JOSTlxZldnUy0ybzlHTGtUYnBqc3dSS3lqcmtMNjRGMnB3dzJnUFVNVFh1SXQ4cWdJX1g1ZjZaLXpOdE1HTnJOTkxhZ001R1MtVTBCSXpDbDN6SE5YMUttZEQ1RGJZNXhtYndMX3pCNjNiaw?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-14T08:30:09Z",
-      "likes": 58
+      "publishedAt": "2026-12-14T12:55:06Z",
+      "likes": 53
     },
     {
-      "id": "p_reading_news_3085282756",
-      "title": "День Героев Отечества отметили в РГДБ - Российская государственная детская библиотека",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Российская государственная детская библиотека.",
+      "id": "p_reading_news_120300761",
+      "title": "Число читателей библиотек Казахстана приблизилось к 5 млн - Inform.kz",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Inform.kz.",
       "emoji": "📖",
-      "sourceName": "Российская государственная детская библиотека",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGWjZneVhOMGdoY0pvTWNCTUJwS01PNFlyc0ZYalFZam9zeXJ3eGllV00ybzV0TmZVRk5sSE9QQ0x3dFpORV95RWRNRmdUVi11OEQ5NHdZQ3lDbTVCcnRDd2VRYnE3amhWelB5VGJkMEcwUDJLSFg4eg?oc=5",
+      "sourceName": "Inform.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSUpaQWU4NFd6dGFHOEdVa3l4WEtCMDY5UlVyVmwzaW5hUWJ6LWQyUDl3UmhzUWQ3d2pMNUstU2t3c3lhTkQ4MHVJSE8wV0tfSTJrd2dhNm5iSHc4SzRPLV8zRzZGQ2xrbGpmR29yQ0thWU1jOHNUYnVhRVlNb3pUT2Z4MUpITmJZNGxCNGt0TnpndTBX0gGWAUFVX3lxTE1icHB3NTFGcnRDOXQ1MkhnZFVNTmtQa1BSMUs2WGNLbzNycGJlYWJVZ3JPbUN5LTBBR2Q2amh6UHd2b2k2aFpueV9wZmo5YXYtYTVZMUt6QW9BY0JCWHYtbFVibUJHdWthNGpUTWNuT3pzZFpuX3NybWRHazhqVmp1Yk55cTlPYzhUM3JucFNteTNFcTRWQQ?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-14T08:23:29Z",
-      "likes": 68
+      "publishedAt": "2026-12-14T12:52:00Z",
+      "likes": 79
     },
     {
-      "id": "p_reading_news_1405695849",
-      "title": "Книжные выставки, посвящённые наследию персидско-таджикской и русской классической литературы, откр…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: ФОНД РУССКИЙ МИР.",
+      "id": "p_reading_news_3640204997",
+      "title": "Читатели стали чаще обращаться к «Щелкунчику»: спрос на сказку Гофмана вырос на 55% за четыре года…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Реальное время.",
       "emoji": "📖",
-      "sourceName": "ФОНД РУССКИЙ МИР",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBoMk1POW5sRFNWWkFmRDJmVklfLW1NV0kza0p1RGZZcGlDLWFjNlNEZlBPQ1JTN25yNVVfYzZ5eU1sWVdNSG8wV1Fn?oc=5",
+      "sourceName": "Реальное время",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUlYzYmYyRExEWnNRSGtWQWw3bld3T0cwU1JUTUZ2V3kxQ3p1QmNOUkxfSUlpQU5WNTlqSEh3djVlWENXSE81cHRLUXJrc2diaWdQNXBQejduZTlBS0tGOERwemVadVU1OU9rWVBiX3N6MWVYSmRnVFdHT2pROGNuUnY2bWROTF9ycVBsMG9PT0ltTF9fQWs1X25vMWppTjJBeU5Z?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-14T08:14:39Z",
-      "likes": 28
+      "publishedAt": "2026-12-14T12:50:00Z",
+      "likes": 53
     }
   ]
 }

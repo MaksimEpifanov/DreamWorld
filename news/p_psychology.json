@@ -1,9 +1,42 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-14T08:58:44.785116Z",
+  "updatedAt": "2026-12-14T14:00:14.081812Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_psychology_news_2130161295",
+      "title": "Психология родительского контроля: какие ошибки в воспитании могут отозваться спустя десятилетия -…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Politeka.",
+      "emoji": "🧠",
+      "sourceName": "Politeka",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZF93WGNfYjFDN09HcUsycEhjYWQ5VFhieml6cFlMRzJlUmpQdTk3R0gtZHJXZUR2M1RxTWNNQTVoN181dDZJQWxiNjRpRTluWHRlSXNXeEgtZjBjUkRScm5SclQ0VHIwRkFJVlpjLXliYURaNEtiSTIyVEg4TEloZlR3MkQ2ZjJOazFkb3JmUFdEWnU3R1ZIWExCcEZfaE1xVnlXVFNRWk1DaUc0dzhvVVNFcHhSenlWSTVHVkhsNHpFZUJDM05EZGVkUFhtV3FrUEHSAdcBQVVfeXFMTk1SakhVOFJmWERtcUdFNVlQeHdKLVBDWHQ4T1dkVTBOSC1rR051b1JZYnZiak80cl9YU2k4c00zeGN3NWdMZVpieDZ0dVlCUFlhb251ajJ4dUxqTnE5d19SMWd3WVZhbW5uaUFOVEdSZWNINnRBS1RQc0xZU05mR01OdjNMMFBtVUFEb0VGdTJBN0hrN0l4cGVsYnd1Rl9FUHg2Mm1YanpQeFRYSkJScFJXQm13U094YkM0VEhvMFNYeW5SM3ZrbU1GVTB3X051TFl0TWpYMjQ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-14T11:30:00Z",
+      "likes": 49
+    },
+    {
+      "id": "p_psychology_news_246998187",
+      "title": "Олег Деменчук: Как встретить Новый год комфортно и с радостью. Советы психолога - Новости Беларуси…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Новости Беларуси | БелТА.",
+      "emoji": "🧠",
+      "sourceName": "Новости Беларуси | БелТА",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdmhlbEppM0dIUmFYWVdfbFN5WkJGZFZfbkI4ZVVZZmhjMVZselg1WnBFTTRFdVhBTjd2ejdCYThMSEVvYTlHbUFKRWtsQUZiY0tVZ3R5b2RPODJPeml3eGlVR3ZPV0syUGVrR1ZFWVJfZ3NHUWlZUjUwQ2JfRmVTa1daTGUtYl84SFZ0dEZmaHducFdyYXVLTTBxOVVudG9keE9hag?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-14T10:41:15Z",
+      "likes": 7
+    },
+    {
+      "id": "p_psychology_news_513768678",
+      "title": "Психолог рассказала, как выбрать удачные подарки на Новый год - Газета",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Газета.",
+      "emoji": "🧠",
+      "sourceName": "Газета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kdnFyVWxFQ2FZdktrd3l2bkJMa1gzaGZEQVFpVUFheTRYZ1F6c3FCc1VPSVB2UDFIT1cyRFRxVld2ZmVkNFdKODBTTlFhaHAtLWowam93UWlyMWtqZGZPSFVoaFIxWU9Qbmo4NUprRdIBdEFVX3lxTFBUeklocUlQOUp0Qk83Zm5OdFE3ekFHTkdRdTZfeUVxaXdHOVY1MjdUZkRFa1l5U2t0OU14dGZfTzhYcUFhaHFXcHRKNkNwSHdrdWtwY2s1enZxZFdTTlBPSEdFdjVZZTBwd182NDJVQlBlVFEy?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-14T08:12:09Z",
+      "likes": 54
+    },
     {
       "id": "p_psychology_news_1593046882",
       "title": "Психолог рассказала, как подавление эмоций влияет на здоровье - Газета",
@@ -25,39 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-14T06:06:00Z",
       "likes": 50
-    },
-    {
-      "id": "p_psychology_news_3264891796",
-      "title": "Психологи выяснили, почему привычка откладывать дела разрушает память - EADaily",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: EADaily.",
-      "emoji": "🧠",
-      "sourceName": "EADaily",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU0YwcFU3Qm1JbWE4MWdWWHRWX1FxT0UxQVdGbk1CN1hiZFFSRHNMdl92SERqTm5VVVNWeXBRY2NwRWh1YXVQVURLZGdmMGVMZ18xNll2Q1FmekZ1UENIVlJ3dm5tWkNCaEdZb3FtVTlwMnU5RFpvU1hvZmM3SlItX1ktMnB1TVIxVnhBOXMtdTU2SXktOWpEeWYyYm5NWE5OTXRidWEydzFDVjVKN2Y40gGzAUFVX3lxTE5MczZzVmx4ZGs0SFlYMkJSVHhSS1A4QV9mb0J3Vk5PZk54VWR1Z3ZTdVctU2tVaHVQOExwYXFhVmYwVGVUR3RtLW05Ykt1TmtPMFNSeDAwcDVzVjg1SmJiWFlFSEkydklsX0wxV29ZRVJraGZEVEZ2VC11MnpSYWN2VUpRdTVWNFhGQVN1T1oxeHBNWERBejcwNEZNTVpRdFV1NzVWdDU3WjJtelV5U1pVMU5v?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-13T23:19:00Z",
-      "likes": 8
-    },
-    {
-      "id": "p_psychology_news_4022592257",
-      "title": "Психолог объяснила, как формируется коллективное настроение и почему чужая тревога заразительна - Ф…",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Oxu.Az.",
-      "emoji": "🧠",
-      "sourceName": "Oxu.Az",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNndZcFZQc0VDemJETDMyZVJEdlI2cFJaNjdPZHQ5VmhzT1BVLXZ4bndCNVFrUTRiSVpnbm5xYXlVZkI5ZzJwYTBvOU9aMnhQREhJc01STXlMQnY1SHlJdFN4eXdjNDJJekctQ3lzTXFib0xmQ3hHNjZRdWhYak5jVTNXQVMySDJyZzZydkxmSFNaeFQ3ZDNabVRoVXN6UjRZUmk5SlQwcHhTcFRTT1pLLWNEZTFYM0dOS1pncnllMGRkQldIU2l4OWV4aw?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-13T22:39:00Z",
-      "likes": 41
-    },
-    {
-      "id": "p_psychology_news_1116632976",
-      "title": "Кто такой равный консультант и почему сегодня ему доверяют больше, чем психологу? - Психологическая…",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Психологическая газета.",
-      "emoji": "🧠",
-      "sourceName": "Психологическая газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9OMGNiQWI1MDdmTXl4Z2Z0X0ZTbXZFckhDTjhYMDBrQkVmMXgzdXdXUU1HaVgtM0xUZGhhVlNXWQ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-13T21:00:21Z",
-      "likes": 78
     }
   ]
 }

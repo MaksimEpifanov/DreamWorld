@@ -1,9 +1,31 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-14T08:58:44.785116Z",
+  "updatedAt": "2026-12-14T14:00:14.081812Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_selfdev_news_3722346368",
+      "title": "Мотивация команд в концовке сезона: почему аутсайдеры побеждают фаворитов - kaliningradtoday.ru",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: kaliningradtoday.ru.",
+      "emoji": "🚀",
+      "sourceName": "kaliningradtoday.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzM3NiUW9NZkZiS3BFYnNVYzR6UXR0dnNQWEVtWXZWbDRzSGRDdkJBbXJJT3BEclRyOHZWdDZXbHB0dU9kRGhwX0c5N2tObms2c1FycGh3?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-14T11:56:49Z",
+      "likes": 48
+    },
+    {
+      "id": "p_selfdev_news_2090887835",
+      "title": "Синдаров признался в потере мотивации после исполнения мечты - Prosports.kz",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Prosports.kz.",
+      "emoji": "🚀",
+      "sourceName": "Prosports.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ3JRM2dKdEVlWF8taEd5ajNCdURhWTBMRzU2S01Yb3pjVUR2cU9IbWs4ckh5a3hDeElxbVk4TDJZNkdzQmdSd3ZScjNSSFRjUDhXZGdvUkNiU280ajFVTHdKR1VQTjZHeG1VVFF5czlKZXdOQUFwVmRoYXRDdVJLTXNNZkxDeWZIMVdMemtSZ2ZseEJGTzdEY241YjA2NHNfdGZHSUQ0U0E?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-14T10:56:15Z",
+      "likes": 77
+    },
     {
       "id": "p_selfdev_news_2000251678",
       "title": "ИИ повысил продуктивность 82% специалистов, но освободил время только 38% - Клерк.ру",
@@ -25,17 +47,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-14T01:46:34Z",
       "likes": 72
-    },
-    {
-      "id": "p_selfdev_news_1296790157",
-      "title": "ТОП-15 Telegram-каналы о книгах, литературе, бизнесе и саморазвитии - Inventure.com.ua.",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Inventure.com.ua..",
-      "emoji": "🚀",
-      "sourceName": "Inventure.com.ua.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMjlOU0NrWFQ5eHpUSzRFTkFUQ1U1WXNFTF9uaFpBcl9zNzhsVUc2aEhZWVZQa21MNGJtOGY4Qzh6QjNzSkpiUzdvYnFkTHJ1M1dzcDZnblFab0VyVDNaYUFtY2w1aEs3bmlWdVFfai12UW9NdExOVlRCc3VCaWtxV1hXdWs5dUM3TGhYVUhFNGF1TkxQQTVTeFNVRHl2V0pVRGFHVHYyRTlKSWhIZkJBWkNR?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-13T13:02:00Z",
-      "likes": 69
     },
     {
       "id": "p_selfdev_news_4034042400",

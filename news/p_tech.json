@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-14T08:58:44.785116Z",
+  "updatedAt": "2026-12-14T14:00:14.081812Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_3964786377",
-      "title": "Илон Маск предупредил о долговом кризисе в индустрии искусственного интеллекта - prospect.com.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "id": "p_tech_news_1493182595",
+      "title": "Новогодний интерактив от «Триколор»: ИИ придумывает новый сюжет киноклассики — а вы угадаете, что о…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: TelecomDaily.",
       "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTTB2WmNEdjNpeXNJd2x3RG9ESm5DMm9vWTlnWTRTdFpuZGVaQlBXb1I0NHEwajJvNzRKMFVZdFdxQVIzamRabWVmdXctZjkyeUNqbXlici1kZEEybVZQcF8yUmkwSkh6QXgwaEk2TGxQVzNlb1kxbE9JWlNuTEVRVUV2cUVUZW9oWVQzNmxRQkFMOVdtU0tsSEpROWdoQk5mVUs0M1pQcVlrLXVWckNqWFdqZmp0anlpemliMw?oc=5",
+      "sourceName": "TelecomDaily",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWmxYUF94SC0zUTgyRUs3c3ozRzFhYnNMS3hXR3dLVk9RRnliUXNxRXM5WU50ek5sYmlXWGVCdEh3TVdwcFJ3Q3BtLUtYbS0yek1OOHFSUVVFSDI4aEFsLXI3cy1kdGNnVDhsdWFFZ19HUjh0T3ZNYWlUOVVMYzlBOThoV1NfbWY2YWNGdjVVRmdKbHA0dGtrMW1OZXlJLUtkZ3BXZXF1Tmh0Y0hRN3JQTUlJa1hzSU1aa1pjN2xWUnhvNGlILUpnRDBfSVJLRHZPc3hQb3BCQzMyNmIw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T08:52:23Z",
-      "likes": 27
+      "publishedAt": "2026-12-14T13:40:13Z",
+      "likes": 34
     },
     {
-      "id": "p_tech_news_2847000359",
-      "title": "Samsung может увеличить долю процессоров Exynos из-за подорожания чипов Qualcomm и MediaTek - prosp…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "id": "p_tech_news_436504237",
+      "title": "Портативный компьютер Dots от OpenAI получит собственную ИИ-платформу - Mobile-review.com",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Mobile-review.com.",
       "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTWs4dTBKbnpjRjkzY0RZVDVGNUt5bWdTaTRSelpmeXhycUhPRWZ2R1FsYndfWGFzcnZ5bjRiaUlZR1VRY1FqcFQ0TFppSU1JR3dFSFVnajJ2bmRJSnB1NWFMTW92VkxScm1rLUxpVW53Nmtib0dicDNocGZwOFE1UG1ULW8wYmMxQW5sTmxSTmRTbEd2bWJhNmZlblN2WFlpT2RFd2pCS0wxMFZEaDBvcFJ4WDZTMXJtdTU3VzliVDBOQmU3dGh1UEljdXFydl9kc0E?oc=5",
+      "sourceName": "Mobile-review.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX0RyT1otalNKQ212ZUpGcGw3WW9YRWc3V3hsR0hRNWxPRnJmLTJ0YTlMQ250ZHVxNkNCaUJ5Y05EVzlOQS1fQVdDQ2RkN1oxQ0dSZk9lNy1DSUI3aUp1aFlpeUpjRnJGSmV2UmVPTzRpMnhIVlRoODNqSU95WjkzOUFmOFFmZ2FISm9LZ1Y5N0xqSXFxUDlsNm5tNWYybm1oRHVyS2xUbE5ibk0?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T08:52:01Z",
-      "likes": 48
+      "publishedAt": "2026-12-14T11:23:46Z",
+      "likes": 26
     },
     {
-      "id": "p_tech_news_2175206253",
-      "title": "В Иране представили подводного робота с ИИ и виртуальный тренажер для хирургов - TV BRICS",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: TV BRICS.",
+      "id": "p_tech_news_1522163017",
+      "title": "ИИ превращает хакеров в угрозу для целых государств: Microsoft бьет тревогу - РБК-Україна",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: РБК-Україна.",
       "emoji": "💻",
-      "sourceName": "TV BRICS",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaFFXUWtrX1NMb2E1N0NQeWVXVkcxaE5vSmR6SGJvbVlJcEZueVlyX1NUdXZtdTRTTkFLUEkyY0dJdXRkVXVvejBQZHlNQjVSOWxjTm00b0VZSE0wLVNYdnZfZHd2SmZveDd3cUcwaDdQLXctUzBkTDFtZUNRZ0lEMjZKREtUMXJXLWtISjZFZHdRdHNXN01mcWFCY3Nsb3prY0pabGVINElZZw?oc=5",
+      "sourceName": "РБК-Україна",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ00tTW53VDZMb3k4U3ZsT2EzQ2RpQ012NE1mRVh6YmJXZlUtYllXNmNYNHpkVWVVVExlcWlpM3I1aTk0LTE0U29GNkVvc1I5a2Q1NGhuUjROdTcxMzFBZWMzSzBLQ0Y0RWNKeVlQS3Y1QzRCWGZJalFBT2UxRHpwemR2LTdGLUdCVTdna1cwZWFLakFY0gGaAUFVX3lxTE93Qk41ckEwSVZ2RUM0TUYtdGVUckJlRXdTdkxyTDFFNVl5RUNZaE1fb2VMWnpkSmtlTlNwTEVRRFNxTUQxMTVhNkxOOUw3aTFmelpmc2NwcTZHaW5RRHMtRDlYZnlBUXFZcjN2UjAzRXN6aVBXU0NrUnlKZDlzQzh2dlFTaWw5Qk01Vjd6T1EtdGVHeEwtdzJ2a0E?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T08:45:45Z",
-      "likes": 60
+      "publishedAt": "2026-12-14T11:12:31Z",
+      "likes": 86
     },
     {
-      "id": "p_tech_news_1865223813",
-      "title": "Наушники от американского стартапа могут распознавать беззвучную речь - Наука Mail",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Наука Mail.",
+      "id": "p_tech_news_68799879",
+      "title": "25 тысяч устройств за 15 лет: как резидент ОЭЗ «Технополис Москва» проверяет микроэлектронику на пр…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Ведомости.",
       "emoji": "💻",
-      "sourceName": "Наука Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2S042MVJfdDVzdTFSd2VyZnJLRWpfeVJ6YVJPRFJ1eHhLbHptNnNKNGtQbFlUMElyVHZZVHNuWlFHSVpXR3diSnNlMGNudUE3Y0hGcjdILVFqaHlZX19tYXVTazUzcnhKUVNQd08wT0pyMEVhWVdj?oc=5",
+      "sourceName": "Ведомости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeEZEakxjWElwQWN2LWZrVTd6amJqRnY0dk9MUFBSbTlodkRYLTZBc3dIUDc2ZkczNDRseW0xbll4elJWNTZlSFVQWjM4WDZRS3dpc1lRdlBLSWZxYTJfSDJMaG5iR2VWa1NQRHpDcks4MzNUM2c1WEFuUm9vM1VsRHBYQzRkRDNlZ2Z4c3RMZDNTUjgxRHdFdnZBX1BlbTEzT3dFUXBZZG40Z2tqSkdhZDBHSndxZHJZQ1B1dlhmczdId0M2NDBEYk9ReVptdno5N25VNVFodmlTZ0FpMXBIS1FlR2lvZG5XTjdVSU13?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T08:14:27Z",
-      "likes": 76
+      "publishedAt": "2026-12-14T11:07:19Z",
+      "likes": 61
     },
     {
-      "id": "p_tech_news_716941638",
-      "title": "От диагностики до упражнений: в Яндексе разработали ИИ-логопеда для детей и взрослых - iXBT.com",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
+      "id": "p_tech_news_2155593160",
+      "title": "ИИ-воскресенье #5. Человек года по версии TIME, новый Nano Banana и зачем наушникам диктофон - Mobi…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Mobile-review.com.",
       "emoji": "💻",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUXJpQjVpT3BuVUJha3FJRFh0QVBaU2k1Mm1SOWJTLXpja1RrSk9iM0d4dGxVMnNwbmM4aE9NLUtKLXQzZEZ1aGF1dk9uZG8xMFEwNDdqMFFxMlBnMVJXRUF1MU1hX2pldzlWNUF5aTFOSk12N0FEdWxVN0JTMFM1UjUxa2RmWFBWMm55MnBJdlhUZXk3aVppaFVWbU1SXzVIOE5HRXd5a2hFXzUyYkI0SUh6ZGg0MDNkM0lJbF9KT1IwdVdTUmfSAcsBQVVfeXFMTXJUZU45eGhPMS1YN2NpZ21FTmcyczFmczVpaXhWY3dROUFTNHRsdjFOcWpCbXBacEVvRncxUkg2OXlzV3M4bFBLd3laSnNKUkRScnhTTTcwZktSTHF6NHlIVjZKcnRRU1FJYWVRMzF2bXN0NzY2UHBFVE50QUNWVmZyQlktd0xkQkNTYmZTWlNteVA5bUd6aFFxWURHSlczUHhSY2ExX3JZd0RINGxYWFJXX0tBWWVLUFBxYWFCZE5UZnZYNTM3Y3B4dVU?oc=5",
+      "sourceName": "Mobile-review.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWkV5dWU2cUhNM0RPOF9IWkZncExDalk5ZFFHOVlOWXNDRmJPUWRTQXdGcU9ROUVlM0FBdGlkVDdocmlMdW9PZ0ROVWJZNVhmTGh5cm90NnpxNm9raG95ZGVtenhGTEt0M3ZvU0VyVGxzSWJpVDZmbmlWY3hSWlF3QlIyaTNqaW1Yb1Vqa1h0eEl0TE9QeEh6RmlSRHZwOVZ4bnVycTFJVHp6NVRkVTVYRUptdHZpN0FDeUhNbGRXUkplRWtOdHpRb3FmX1BKMi1aVXc?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T08:12:00Z",
-      "likes": 43
+      "publishedAt": "2026-12-14T10:42:24Z",
+      "likes": 61
     }
   ]
 }

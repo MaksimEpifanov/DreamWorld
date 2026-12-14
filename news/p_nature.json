@@ -1,9 +1,31 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-14T08:58:44.785116Z",
-  "source": "google-rss",
+  "updatedAt": "2026-12-14T14:00:14.081812Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_nature_news_842271326",
+      "title": "В Рышканах планируют расчистить реку Копачанку и восстановить Лебединое озеро - СП - Бельцкий незав…",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: СП - Бельцкий независимый портал.",
+      "emoji": "🌲",
+      "sourceName": "СП - Бельцкий независимый портал",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPck04Ym1mTkh0Mmg3aHpWNDdZVnJZNE11bFJmNmFZZF8wTi04V2M2NVhTOUtGSzlpWG9HTHNMaENxR1BvajFEOWQtVVlJNmRSYlAwWGIxOGF2b29rMEE5LU8tSkY1U0ZjMTlocTNwZkIwYXAwNmdFT0pVTkp4RnJxUDVtLTFscmdrWk9mUDd5eDViS1F3YWNLQ0Nod1FuWWl2ZkptcUlMLTJCZ1ctX3l4dDFGV2VQMXFR?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T09:55:30Z",
+      "likes": 40
+    },
+    {
+      "id": "p_nature_news_1738821164",
+      "title": "Снегоходы разрушают памятник природы «Семь ключей» в Наро-Фоминске - REGIONS.ru",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: REGIONS.ru.",
+      "emoji": "🌲",
+      "sourceName": "REGIONS.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbjJiQXJjUUN2RnVnWjBYd29fZzh0M3pva0ktcE5KR2plWFEzamo3V1h5Ti0tRFlRdi0yc3UwVUEwMERRSnhkMlRhRjFnSS0tNHNNal85bElfd1RoWW1xeDczU3dYS0dmUUZKM3JBUEY0cFhLa2ZLLUdUMWk0bi1MNzVsYWZzeG5yZVdpU0l6QW12bkNFTkRaYnpLX2pZVElXOUpDaFl4RUZ0WkpfbVAtWHJoc3F2SXZrdkpwQ19LYmtmRUkxVjlTNEZodFVXMk92?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T06:32:00Z",
+      "likes": 36
+    },
     {
       "id": "p_nature_news_705307049",
       "title": "В Москве поблагодарили брянских лесоводов за перевыполнение годового плана - Интернет-газета «Брянс…",
@@ -16,48 +38,26 @@
       "likes": 83
     },
     {
-      "id": "p_nature_news_2379195341",
-      "title": "Подтопление и изоляция животных: как польский забор губит Беловежскую пущу? - CTV.by",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: CTV.by.",
+      "id": "p_nature_news_330995986",
+      "title": "В провинции Ламдонг развивается экотуризм, связанный с охраной природы, в районе Та Дунг. - Vietnam…",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Vietnam.vn.",
       "emoji": "🌲",
-      "sourceName": "CTV.by",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNy04bUUtN20zRE1pTno2RnNwU0pjUFV1MDFOOVdqekM0TkZVRHlROENBZkstVGJnS2tMX0ZPZnlFX0hsQ2V2VWJrMGF0eFFyUUgycFhkVGJuX2tMRjQyT0Fybi1PbU5QVGhDeno4T1pRWlV3RjRYY05TZkszckNDSUc0eTlQUVdiejlIZXVlcTlQaE1WemFpY0swYWxWMk40ZTlTcVpSYXNWd3Q4?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUE45bHptMngxRUU3ZkltNzd1X0JuZDFzTlljQmo3c3pCZ2wzSTlIS2I0RVhGLWR2b2owQmNZRjVaZVN5WFFTZFBaOHVmR1UzZ0U3RHh2Q1J6V082RGtqS1VlSmdqTnZPN19NdmdDQTM2VEduY3JibERZQVI3aWNLVC1FNzY5a3BIdjh4VUI1THd0MVFCQlAzV1lUY0JPcVl1NGw5RnNR?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-13T17:17:27Z",
-      "likes": 82
+      "publishedAt": "2026-12-14T03:15:13Z",
+      "likes": 56
     },
     {
-      "id": "p_nature_news_2238395719",
-      "title": "Что делать при встрече с медведем: рекомендации Керженского заповедника - https://zur-nn.ru/",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: https://zur-nn.ru/.",
+      "id": "p_nature_news_2432185389",
+      "title": "На страже природы: как экологические добровольцы помогают сохранять окружающую среду",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: nia.",
       "emoji": "🌲",
-      "sourceName": "https://zur-nn.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRXhvVXhEWF9DanJTVmRvTnhSS1doMTEwNWNyLTNjaFBua2h0SnhuVG40MDA3OExQZ0g5U0VmSmRiTjZMM1NEUEZ5c2g3Y1hsamRZTWtsM3Ytc3l4MXZYWjg5YXdXVnRzSVJJek9tOGpVOENfOGh4N3Y2bFpJLVpHUGxFVVQ2UmpNTWN3LVd4VFlkUHZxUmtpc3RYZ29ZRTZtNEExQWJRdDlRWUNwb3J3?oc=5",
+      "sourceName": "nia",
+      "sourceUrl": "https://nia.eco/2026/12/05/154670/",
       "tag": "Природа",
-      "publishedAt": "2026-12-13T13:48:16Z",
-      "likes": 82
-    },
-    {
-      "id": "p_nature_news_1102305886",
-      "title": "Сотрудники Керженского заповедника рассказали, как вести себя при встрече с медведем - Время Н",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Время Н.",
-      "emoji": "🌲",
-      "sourceName": "Время Н",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE44YmlTdXAxQlh1UXNhc19QejN6cklPQTRPdU1Va3RjakJwYVR3Z1c2QTJianRnN1MxMFR3RVVQYTNWX0piX1RfeDVB?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-13T13:17:00Z",
-      "likes": 77
-    },
-    {
-      "id": "p_nature_news_2730050434",
-      "title": "В рязанских лесах усиливают охрану хвойных деревьев • TOP24 • Рязань - TOP24 • Рязань",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: TOP24 • Рязань.",
-      "emoji": "🌲",
-      "sourceName": "TOP24 • Рязань",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeHJ1WXloYks1dE0ydlU4aWJrQzRIS0x4eWlGbmtXMEYydU43SmlaU0pzRzJuXzJNcll4MEZPdzRCanpnejJabkJ1STBGQVhFaDE5WVF3OEFfNVJ2N0N1eU1sSnFJWGlkdWFhaDEtcURtNUJZWWp5TjRHUUFKQXAxcFh4MDdSckhRQzR2akpDWHlyTHROREZNUGdjUjdWSXc?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-13T10:39:47Z",
-      "likes": 16
+      "publishedAt": "2026-12-05T02:43:00Z",
+      "likes": 84
     }
   ]
 }

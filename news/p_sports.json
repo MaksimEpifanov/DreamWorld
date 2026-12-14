@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-14T08:58:44.785116Z",
+  "updatedAt": "2026-12-14T14:00:14.081812Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_765874922",
-      "title": "Джон Таварес набрал 1200 очков за карьеру в регулярных матчах НХЛ - StavkiPrognozy.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
+      "id": "p_sports_news_408847579",
+      "title": "Сарагоса – Барселона. Анонс и прогноз матча Кубка Испании на 15.12.2026 - UA-Football",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: UA-Football.",
       "emoji": "⚽",
-      "sourceName": "StavkiPrognozy.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa2NGdWxVR09IZHh3T1p6QjF2UmNGV0dBanljTkN2RHZRYVJoVWhmSmRib1oyNUlvNU9IR2xmenFNVTBEVHJOM251SkQ0RmhweUZ1T3N3NmlFV2ZfeFplek55MkIzQ005Qjk2aFBZc3pQWHlUbXpNVEZaZ3JTUHh6TkVneTFjYUlDVXV4aXpCRmxSUWNXbnlYQnZRSVBzUTFBZVNaR1U5TE1SX255eWZWUjJRaUo?oc=5",
+      "sourceName": "UA-Football",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRlBQa1dsbHh4NVVtN0EwTVFhcmdBWXFva1BCVTNtS0tuS3pFZjN1dWxmNmQtaV90RHhhM2l3aU1MbFYzN29CRThocW9ubzBVOUI2UFF6NFBOZFNPV25UNE5LMEp1dUlUeHJhSzNJSUxtZnpwc28xYW50Rk13Ml96V3I1N1ppY0NROTNuM243d1Z1djJDaHZlY0pCdzgwcFhwUlNJeGtMX1ptY3oza2hjZm9uSzRYOUVfZUxmcFA1eEZTRnMxQkswaF9YaGJLZ9IB0wFBVV95cUxOeE8tNzByZWt4VjlvOHdJS2NpbExVNGRaTmNXRHFvVU9PWURWXzhUbkNWZkdxUTYtZms4a1FqN1Z6Y2ZRWFRaNjNINU9lRjRoOFY2aERpWkR6UE03Vk9ka1ZVUkQyb2pIUTR6U2lCM2hMZzI0VTFJcTMtN0IxOGZkaktIMVRKbUhWbU9iSElEUENuVTFIMVBIT29hdERiZmdFVDM0TUZFR0hydy11RjZxMlh1LVUxU0RGR3Brd1NCSDVwbFd5TUE5c18yVUh4dzhCV093?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-14T08:39:36Z",
-      "likes": 89
+      "publishedAt": "2026-12-14T13:38:14Z",
+      "likes": 83
     },
     {
-      "id": "p_sports_news_2974190421",
-      "title": "Хабибулин считает, что Овечкин способен забить девять шайб до конца сезона - Newsroom24",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Newsroom24.",
-      "emoji": "⚽",
-      "sourceName": "Newsroom24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kMnNNQ3BtZVFXZTdYbnFYTDBSZzNxZmNaRW50VE9ZMXU3REYzUjB1Nmd4OU9MckR1ZGpvcDROc3BkY2JKbG56RmFIQnhTZmlRZlNlV1dDVTBHd3cxWFdRX3JpQTJHUFBM?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-14T08:27:50Z",
-      "likes": 89
-    },
-    {
-      "id": "p_sports_news_1138082438",
-      "title": "Хабибулин: «Дальше Овечкину будет очень тяжело, но забросить девять шайб до конца сезона он сможет»…",
+      "id": "p_sports_news_4190374948",
+      "title": "Шварц умеет раскрывать таланты молодых футболистов, заявил воспитанник «Динамо» Галкин - Матч ТВ",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
       "emoji": "⚽",
       "sourceName": "Матч ТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSkR1N0NGMjV2cF9jQ1ItUHZiU2cyZUhLVEVrTVNvRXU0bUtaYTE5X1hkaGtEMUdJUU85S2FhaDNJMGhIOXc0cnJCSkROMk0wN3dTTnhqdDBXUHBTQzQxWU9RQ2JJeU9RT3k0QzRlaUpQb21leEJfR1ZUS0tCc3hHVlV1XzFjU29TWXIwWlcxYWRpemFkQnpmWDR6NmFDZGhkUHBFSFJjbjM5MWI5Y3lHZWJjNDFUM0tnYVBqNHNnblVpb2xMRVlHd1NtV2tmdjNvUHU2M0l4Zlk4WXUwTks1VDlpVzk?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVmtEZ1A5T2VuLWNlX1Aza09uYlJmRUFJM25wMjdDektJQmhGQ3Bic1Rzcmc2RzRLb2hXQ3BCRHUwNVltUTJwNENlSGlNdWZEX21JaS1mSzRDY0NKMnV0VUJNSTgtQ0hBMUs0NlMzVVZ3Q0h1TG9qY1FzRHZMd3JwV05fUGUyYmpaOGszX2NZaDd6TTllMm4zNzVsd3ZBVy03bFgwZWhqSS1oci1hOVo2QUR0WjR1VVlVMFdtQ0dIQ3BpQ0Rvem5lM3JEd1RFYzBoMFBpYW9n?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-14T08:16:29Z",
-      "likes": 62
+      "publishedAt": "2026-12-14T13:17:14Z",
+      "likes": 82
     },
     {
-      "id": "p_sports_news_373552189",
-      "title": "Бобровский потерпел десятое поражение подряд в НХЛ - Рейтинг Букмекеров",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
+      "id": "p_sports_news_1203576453",
+      "title": "«Арсенал» пропускает 7 матчей подряд – впервые с 2023 года - Tribuna.com",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Tribuna.com.",
       "emoji": "⚽",
-      "sourceName": "Рейтинг Букмекеров",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaXQwalo5YVJENHh4TEYxRkt0QTd1cEY5MnlqV3hxQW5UeHYzbEc5am1Gem5fWWYyRHFxc2huMDhYZ1dqT1ptSWZkQ0RtUF9EeXRxYUxLN2hqbVMyRi1sR3MyUmhZdWdnVnZuSk9jbVVSMUY5MmFJajRrREFMY0NVYlVaak1BM1hGbUQtR080TnhKZw?oc=5",
+      "sourceName": "Tribuna.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUjV5TndDcUYzTzNGcVItTlM5ZDBGQjdvWDBPeUw0bENPbEJUVUlpZ2I4OEFDbll3U0M2WXExNW5YOUxoN1laZ1Z3dHNCY181UVV0N0otaDczRHlVZ1lna2FUWmZuMW5CemNhMFZucnhBZ1JwQWdSNjYtNnk5d25YaWE4ZlMxZ040dGZfcDlEYjktaDlUX0ZiUnAwVTdlQXEzb1BCZdIBqgFBVV95cUxOV0RPdnVhaUZkYXJ1aE54ODhvdTg4SUtfODUxcmFpc3NXTFlhWC14QkdPdzlrMWk0YVJuRVltTkxSX0dRNUlaVE9qa05mWHBMdXRTeGpXR0xPU2xKQXBpWUs5WTl0MUk3ekdsdmRvaUVyb0VBQmtLRVc1T0lQbnNqaGpTTEtSclBDaVFZVnAxUUp1NWFFaGQwQnI3Ykh4R0thMXRBWjcyeTBuZw?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-14T07:44:52Z",
-      "likes": 90
+      "publishedAt": "2026-12-14T12:10:00Z",
+      "likes": 63
     },
     {
-      "id": "p_sports_news_2702592589",
-      "title": "Илья Проскуряков: Регулярно тренируюсь, предложений из КХЛ нет - Рейтинг Букмекеров",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
+      "id": "p_sports_news_3544784437",
+      "title": "Эрик Кантона: «Я бы не стал приезжать на Rolls-Royce на матч, парковаться возле людей, которые часа…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Tribuna.com.",
       "emoji": "⚽",
-      "sourceName": "Рейтинг Букмекеров",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaUtPVzFEY1BEbE1hNV9zYVFyd1lXSnF6Z25Ycy1WcWhaNGswNVd4OUczRzlnQ0h0TzA1WG1lQURyX2xFcFI0ZldQTmRmSFI5MmU0bW9vQ3E4NS01Rzk2U2V2T1E1OEN4S24tMF82bWNqSnlWMzBIeWZvbGdHWVl0ZXN6LUE1R25sZXBHSURCdE01OEJuVlFfblNrSW5EVkU?oc=5",
+      "sourceName": "Tribuna.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPck0xT0NET1Q0cVV1YXBXVlJ6YUdHWVhPN25wYzd4cjgzU24tWFZIbU5EdUJfX2JDZ1NKcGtpUW9zMEJLQWx6M2RMRDkwT1FxWGlVSXdnR2lGV1ozQWJMeEktVlZmSWl1VXhuMEswT0J0eGZoMGFvcEFHam0xTEg4UFBYOThnUFAwanFFdy1MNS0tbEFBWkNsdS12WXljZHJMS01mUHpB0gGrAUFVX3lxTE12RzdPOW56RnRqcDAza0pCWkhyS0p3bkY0U2pnQXJzQ1VZYjhTMWlqTS1kRVktZUZPRndCcGNQOE9DTE83RFMyNk1jdWxRZEFsZnctYlFUdmRZMjJxUXkxejB0bjRKNnZPdmdWanNFT0VNa3FFTVZ0eEt2bWtDZjYtRFRVSU5VT1pQbUZ1Ui1Vdy1oTEt1clh1MWNwVHVCQTBIeWg0Rks5eWNTaw?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-14T07:39:00Z",
-      "likes": 21
+      "publishedAt": "2026-12-14T11:25:00Z",
+      "likes": 81
+    },
+    {
+      "id": "p_sports_news_1557255696",
+      "title": "Матч легенд футбола прошел в Смоленской области - Newsroom24",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Newsroom24.",
+      "emoji": "⚽",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5cmxpV3puYzI0aFRyMGVkeFp5LU53U3pXTVdyMEhiS0RCMDNrQVI1WXBTTFo1V1dYRjBzNmcxX1JKMGNOV29ZdXVSWnVNelNFZmUxU2pJdUJ3NzdFTktHV3pOX3Q3SWg5VHFV?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-14T10:54:07Z",
+      "likes": 64
     }
   ]
 }

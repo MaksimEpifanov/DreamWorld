@@ -1,41 +1,30 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-14T08:58:44.785116Z",
+  "updatedAt": "2026-12-14T14:00:14.081812Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_volunteering_news_1799872663",
-      "title": "В Башкортостане волонтёры получили швейные машины - Панорама Башкортостана",
-      "summary": "Помощь людям, приютам и природе. Источник: Панорама Башкортостана.",
+      "id": "p_volunteering_news_2114992956",
+      "title": "Представитель филиала \"Чувашэнерго\" – на республиканском форуме по корпоративному волонтерству - Че…",
+      "summary": "Помощь людям, приютам и природе. Источник: Чебоксары.ру.",
       "emoji": "🤝",
-      "sourceName": "Панорама Башкортостана",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObk1NQ2lDQ180VnFaN21pbVF2NXNtTXFMWFk1ZUd1Nno2RjY5ZGhIWlNpRmZxTHY0VkV1MW5DdThURldZRlpNbURmQTdKaEtOSEEwcVhnZ2lIQUFuX3lIcE9iVE5RRUw3OG91MEtLSUJMREpWMkZEYXNVQnJDWXVNWFR4UzdENklpdXgtakgzVHJzLTRWclhaUnZsekowMm43UlRKeU9YUEY?oc=5",
+      "sourceName": "Чебоксары.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbVF3eGtRT09SSUVReFpZbFowT0dCMFNkODdZUnFRWjF4LTlHVDc0UFo0WmRyalI0eUF3VTB6dEs5cUtTWFE1MVR2d1ZaSTBTUVM1WkFUa29QWDkzaGdsbUxGaXdpWnJjMGVjNGttLVZmYzhjdTYwRkRiNjU1bExFN2xvSE5HcFhFdEpOYi1JNFMxY0c2SVlVZWpqNHo3YkktOXNrZkwtZU01Rm5VVmNieFM1M3p5M3RTOVFBdUdlTHV1b1lOc25yUTM2dkhsU29WN1lpdEZn?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-14T09:01:00Z",
-      "likes": 54
+      "publishedAt": "2026-12-14T13:09:40Z",
+      "likes": 33
     },
     {
-      "id": "p_volunteering_news_3431913034",
-      "title": "В городе Шахты завершился фестиваль добрых дел «ЭХО», приуроченный ко Дню добровольца - Шахтинские…",
-      "summary": "Помощь людям, приютам и природе. Источник: Шахтинские известия.",
+      "id": "p_volunteering_news_793932183",
+      "title": "В Смоленске наградили более 250 волонтеров по итогам 2026 года - Печь.Инфо",
+      "summary": "Помощь людям, приютам и природе. Источник: Печь.Инфо.",
       "emoji": "🤝",
-      "sourceName": "Шахтинские известия",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYVZvZ0VMSzFwQWpwVFowU2VHNHk1SkZxR3JmWS04di1ZVVFNRG4yaEZJOUVWNnBYaDNVUTRkVXhEMXV5b25pekx2aDV4cmIxY0ZFTTJQV0l0RjFwLWtoRTJ3MHYyUy1kSEM5Y21SbGROTjU0T2VYRVBKd0x1MDZ3VWVsbXd1alIxTzlJWFJCUVBCdUpMUl9IalRLeVlCbXRveElIQTNwd28zTW1WMHJCSEdR?oc=5",
+      "sourceName": "Печь.Инфо",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSHRLTmljRU1MU1JHMVFMelV4YjZ6SlU2U0FWeDRzV2ZCLUFrbnJ6ajI1djdLSzVmRmxqVG5yVTRiX1k5OURfN3AtYjh5M2FtM05QQUppYlFEdWpCRXViWFlmcmN1ZTF0Vml6VDNsZHVWRGdpTnp5WmhoeFBucmpOQzRwM3lZcjZHXzZnMlJvRUFJazQ?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-14T08:13:53Z",
-      "likes": 73
-    },
-    {
-      "id": "p_volunteering_news_3313294507",
-      "title": "Выгуливать собак, навещать пожилых, помогать спортсменам – где ждут добровольцев в Казани - Добро.М…",
-      "summary": "Помощь людям, приютам и природе. Источник: Добро.Медиа.",
-      "emoji": "🤝",
-      "sourceName": "Добро.Медиа",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTW5VNVBrdTl5RHpuMlFGSVZ1Ml9DcU1hQUs3VUE2SGdfbHJfNlVpcXNKdzlVSzlnYk9keEx2TUpBU3g2QUQteXJiVkZQWXhJSXNLX2s4cjlYd1o1YzdzMFZ2M2F5c1pMZ2U4WUl6Q3ZHRnRwem1XNHMyTFV1dk5BOTNIVi1ic3dERW5sVDQ0eVdYdw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T08:07:14Z",
-      "likes": 12
+      "publishedAt": "2026-12-14T13:00:00Z",
+      "likes": 45
     },
     {
       "id": "p_volunteering_news_1407788331",
@@ -45,19 +34,30 @@
       "sourceName": "Пензенская правда",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVUlJWUk2czFhNl80QUthTXJZdjdnQUo4OGdNMkxCcW9OZGlOR2FBMFNCNVdIUHlKZm5LamVMQ1JHYlF1VTlPdVVaVWZ0WVc5V1o3Sl9hdnExX3dETThHQlhWSDYxdUktZjhFM2luQk5ITmwtVm03WlhZQjBSQmxlUXhCTVU3dnBqMWItOHhLbXVfakY0R0d4R3ZmOTkydW9YWkVBOUdqd0N4ckNVTlRaWmpPOHhHa3I5ZGM5ZnZRNnRSRWl0cGNkVWFtMA?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-14T06:28:41Z",
+      "publishedAt": "2026-12-14T12:21:30Z",
       "likes": 70
     },
     {
-      "id": "p_volunteering_news_69140029",
-      "title": "Помощь рядом: Российский Красный Крест открыл на Сахалине 5 филиалов для поддержки нуждающихся - Ci…",
-      "summary": "Помощь людям, приютам и природе. Источник: Citysakh.",
+      "id": "p_volunteering_news_1412143273",
+      "title": "В «Экс Либрисе» пройдёт новогодняя гаражная распродажа в поддержку приюта «Вторая жизнь» - Выксунск…",
+      "summary": "Помощь людям, приютам и природе. Источник: Выксунский рабочий.",
       "emoji": "🤝",
-      "sourceName": "Citysakh",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBlLTFWdlExakVyZE04ckZZZ2ZOcU9UV2ZXUm1RdnhEYmFQYkZ0aGlwdjRSeEo1WEhHY2RPMUhRWmJEMHZaWFE?oc=5",
+      "sourceName": "Выксунский рабочий",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM1BDZlVILV9uUFVESXczN0dLd2hfQ0gxTko2MWp4TUNrYlN5cGdLc2xQMFhnVHRjNEdoUmZmbXY1dnhmMmlGTXVPbm9fUTNJWVMyTzRacExnTGNWd1FjUFdZX3JxSWJ6dEVLTG1ZdDFTQ2RYQllwQWNpUUNQMXltd0xhVWRacS1Vc3Y0cGNvTHdTajIzYUppOHJROF9yWE1XNzVWYzg4QVJVTkVSWUVDTW9EOWpXVC1fRTdhNG5TMA?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-14T03:30:03Z",
-      "likes": 79
+      "publishedAt": "2026-12-14T11:18:33Z",
+      "likes": 33
+    },
+    {
+      "id": "p_volunteering_news_1178492150",
+      "title": "Батайчанка Жанетта Бондарева удостоена знака «Доброволец России» - bataysk-gorod.ru",
+      "summary": "Помощь людям, приютам и природе. Источник: bataysk-gorod.ru.",
+      "emoji": "🤝",
+      "sourceName": "bataysk-gorod.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZENnWTZyRUU5SXBRajZ0YlYwUU9lQlh0UkhqejByR19uTnZRTHZ6dHloQzdKWXVNOEc2YkUtZjNhZjd0SjkyVFpfa3RJWHBwLWhacVR6MDBRZ2xyR1djX1FvUGxQSWZRMUU1bVJnSG85S2FBRl9pOUE1QVBfSlBZVE5iUDlHOEFNSDhaUlhUbktKdlQ3OHc?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T10:37:10Z",
+      "likes": 50
     }
   ]
 }

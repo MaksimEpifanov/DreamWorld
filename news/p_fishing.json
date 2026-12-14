@@ -1,9 +1,31 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-14T08:58:44.785116Z",
+  "updatedAt": "2026-12-14T14:00:14.081812Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_fishing_news_317580363",
+      "title": "Зимняя рыбалка без штрафов: какие лимиты на отлов и крючки действуют в Украине - 5.ua",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: 5.ua.",
+      "emoji": "🎣",
+      "sourceName": "5.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9mTFE5YkhheWpZOHNaMlNHcEhOdTRKaGk2am9Cb0U5Y2JDM0FpS2xDT081MzBuN0dHRk5Td1VGdXRvM1YtWm9qVkJ3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T12:02:00Z",
+      "likes": 70
+    },
+    {
+      "id": "p_fishing_news_1116387070",
+      "title": "Особый контроль на водоемах: какие правила и запреты действуют для белорусских рыболовов зимой - Го…",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Горецкие Новости.",
+      "emoji": "🎣",
+      "sourceName": "Горецкие Новости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSlpVUGpRZE0ySWlwcXQxcUtyNFNmdzM2NV9CUEJOSm15X0ZJcTZqWkhwUldXcG1sUnNJT0dDOW1kTWVNcFBXSzJ6clVUVEQxZkd3VUlGMXl0ZTNKdnd5bFpwbWJ6QXpUM3VTczkyTXozQll3VXF2eU93dGdkSURXTVpGT2JZSEpla25hU05jNjV5eUVKdXAta2VsR3UxMHZJN0dYNzlTeDBmbWh5RHBNbVlOVQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T11:03:51Z",
+      "likes": 3
+    },
     {
       "id": "p_fishing_news_2161272824",
       "title": "Зимняя рыбалка имеет подводные камни: за что будут штрафовать - Novyny.LIVE",
@@ -27,15 +49,15 @@
       "likes": 53
     },
     {
-      "id": "p_fishing_news_139244559",
-      "title": "Судак, окунь и налим: какая рыба клюет зимой в Новосибирской области и куда ехать за хорошим уловом",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: НГС.",
+      "id": "p_fishing_news_2191801460",
+      "title": "В России продлили запрет на вылов воблы до конца 2027 года",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Известия.",
       "emoji": "🎣",
-      "sourceName": "НГС",
-      "sourceUrl": "https://ngs.ru/text/winter/2026/12/05/76809475/",
+      "sourceName": "Известия",
+      "sourceUrl": "https://iz.ru/2208262/2026-11-25/v-rossii-prodlili-zapret-na-vylov-vobly-do-kontca-2027-goda",
       "tag": "Природа",
-      "publishedAt": "2026-12-05T01:16:00Z",
-      "likes": 53
+      "publishedAt": "2026-11-25T13:03:00Z",
+      "likes": 45
     }
   ]
 }

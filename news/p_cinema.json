@@ -1,63 +1,63 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-14T08:58:44.785116Z",
+  "updatedAt": "2026-12-14T14:00:14.081812Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cinema_news_2246629550",
-      "title": "Какие документальные фильмы смотреть по ТВ и на платформах с 14 по 20 декабря - doc.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: doc.ru.",
+      "id": "p_cinema_news_3153855134",
+      "title": "Кем стали Анжелика, Амели и другие красавицы французского кино: 19 актрис с удивительными судьбами…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: TVCenter.ru.",
       "emoji": "🎬",
-      "sourceName": "doc.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWkNEN2paTENKS1Yyd2FWS0dXd1YzSWRmX1lSbnlTY1lDMnNuSmJNY01pczN4cktkaHFwYlFRU203US16ajVpNXRzaFBLeVBqcm1HTU15bGdVaGZBdnlDSUxfcS1Wd2g5Q1BubWFnS3R1UFpZZUh2OWVneDJtSEhfd0NsRi03SW5SbG5QR0hxWkhPa1RDRkE?oc=5",
+      "sourceName": "TVCenter.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPckRFRVJWakdEY2xsZUtUUlFHeXZoc2NkOW1aeFJWckEyUzFwRmZzU2NFNklMc2gwT1pYa3FvMU9ldTF2UVZPUTQ3RFg3Um9BNHI5VF9TUWdEVi1qQ01oY2VxYmwxaFdYbFpmbDlRUnllSUNMZkpHVkFubFRpRkVGNFhTclFYMVA3VzI1WmpZYTl5OXVQbFp0NW9qZHdWUHZSZXA2QXFOQWdBOE03OUhyYzV3Y09jeThCX3FoZUlRVElxUzQ?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-14T07:41:15Z",
-      "likes": 28
+      "publishedAt": "2026-12-14T13:54:52Z",
+      "likes": 79
     },
     {
-      "id": "p_cinema_news_816722551",
-      "title": "\"Кохання та полум’я\" 3-й сезон: будет ли продолжение сериала - Novyny.LIVE",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Novyny.LIVE.",
+      "id": "p_cinema_news_3833509080",
+      "title": "Казахстанское кино установило новые рекорды в прокате - Inbusiness.kz",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Inbusiness.kz.",
       "emoji": "🎬",
-      "sourceName": "Novyny.LIVE",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcHZ5VURoZzBla2VpNGh5OVg2YklTUXROWUhCOVhIQVFhb3R5aDRYNUxtemhDelMxdnd6ckJkS0tBbWNmYU9wcnN1bmFTVHZGMDZWcktsbkd0eVVmOWoyRDZyVG02dkRLQWNwVU03UmJVMGsxWFBmSkQ3TjZFUkpCTmNuZVpIRHRpdDJHRFJOYUZpOVI2MUVwbFBIMVpQYzR2OEHSAacBQVVfeXFMT0RzRDNpS2paODZNTFN3LXAwVTRGTk9RQmhjN2d0ckJrVHpLTnF0ZUkxdldRQXBMQ2t5cWZFVF93eW9ZNDV1dWZ3bzk2RHppOE5zZXNMOHN2cTdXd3FTbzg0NGtpUzRGTWFGZnk0Zi05UlJNeEpjZmhOMUxQalJjb3NDQU1mb3pfZUdYTWFfLTBud0c0OER6Tm8tR0N2am5nRk81T29BSGM?oc=5",
+      "sourceName": "Inbusiness.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM3JVcEhZSm40S0Jvd2JWS2tuOVRtMWF3dXV5TS1kbWYyNEN4UDQ1M0djNk5uLV9yMnU2V0lPcnRBa1loUzdsWVNJczdtVVdrQlQwVGdfTXVKSDFOMXplaTVGZDZwWEgwUkxTQWJRNVM1RmVuTVprVk45Qjh1eHYtaHJlQ19ET0wyQTln?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-14T07:30:15Z",
-      "likes": 75
+      "publishedAt": "2026-12-14T13:31:16Z",
+      "likes": 80
     },
     {
-      "id": "p_cinema_news_1944813279",
-      "title": "Крутые повороты на службе и в личной жизни: на «России 1» стартует 26-й сезон сериала «Тайны следст…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: tvmag.ru.",
+      "id": "p_cinema_news_3633870432",
+      "title": "Кэмерон взял паузу с \"Аватаром 4\": вместо продолжения режиссёр запускает сразу два новых фильма на…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: попкорнnews.",
       "emoji": "🎬",
-      "sourceName": "tvmag.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONWlOY1ZjVy1wVkcxOHNvVWVUSzFqNlJyemp1ZUR4NGI3X1M4VmRRQUVrd2NFZk5OOXVtNTNfMDF2bFNyOWhxaGZ6ZkwwWlZFdWJpaEstNEtMYS03OXpFWGZBYUlxT21CbDlyejY4TlZLR1ZjamVzRDYzeWUtWC13amV0QWtnOHQtRUJXckFacmZNQWFMQWZqaXBvRTRhaDZhd2g1cUsxYWlkNk0?oc=5",
+      "sourceName": "попкорнnews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPa0c1VTBOazh5X2lDME5aSUtuNkppWE9WVXIyQklQZUlQbUZ1Z1pnSnNSdlBoQWNMclloTmVSVDg2T1pJS2ZrVFZCeG1uSmtqaXg0QUdud2pyV3FrLTFQTlI5dTQ2dWlGTUg3RjJNLVplaUhlU0xDbExHSUFtRkNCT1BZLXQ0TFZvakNwMVVJazRqdGFGd1VjWldENDh2Q0Z4Nk1UWm9DdjJGZHpuTE9aYlBOUmlndTZnNGYzRw?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-14T07:06:44Z",
-      "likes": 3
+      "publishedAt": "2026-12-14T13:03:31Z",
+      "likes": 15
     },
     {
-      "id": "p_cinema_news_1341252521",
-      "title": "Лучшие фильмы и сериалы 2026 года: выбор критиков TIME, The New Yorker и Variety - nokta.md",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: nokta.md.",
+      "id": "p_cinema_news_1754310876",
+      "title": "Влюбиться в домового: вышел трейлер новой украинской романтической комедии \"Хатник\" - 24 Канал",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: 24 Канал.",
       "emoji": "🎬",
-      "sourceName": "nokta.md",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZlpEODFkM09pQUw4aFY5MmhWSXVwMm1fMXZzYzRMVm1uaGpsamc0Z2hVYnpaVVZOa2RuSU82NVpLeDNwT2pNMGtJeEF5bDd0Q3FYamNEczFLd2dmMnRKY0FiVm9keXRBVm56RGg0cHFKcDhiV2wtRy1TYTJzNzdIazY3RGhDc0V1RFE3X2NZX3c4YndSNzRLTFhPMHZSUQ?oc=5",
+      "sourceName": "24 Канал",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAwSlY5T01RZy1OV2RCQ3JqYzQydV9nOF9UUmVtWEFkMDc1bDVaeVgwNGhTMFdtOUdxSS1hQWJNUkVPZU85T3JLMVhEMFN2RnhZNjVQem1XQmxGZlVkSlljRHA2LVotZ0RUMjdyREM2NDFrRW1RTnJWdDM2VUTSAYIBQVVfeXFMTmpLbEFfUGdDRlJjWnRHTXkxNHlNMzNtRDBWcnA5UnFCd05yQS1ia2dzd18yTDl0WXNtYmNUdEFIM25va1NQaHUtQzdYREFSRWFodkF3eF9qWnZ2LUxuUWx5d1VvWk9JcXRTX3JnWnpWVHFvTVpJeFFsYU9xN3JGNFdiQQ?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-14T06:33:36Z",
-      "likes": 12
+      "publishedAt": "2026-12-14T13:02:00Z",
+      "likes": 62
     },
     {
-      "id": "p_cinema_news_2203305467",
-      "title": "Казахстанские фильмы установили рекорд по кассовым сборам в 2026 году - Azattyq Ruhy",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Azattyq Ruhy.",
+      "id": "p_cinema_news_2852351746",
+      "title": "«Дюна», «Мстители», «Кармен»: фильмы, которые стоит посмотреть в кинотеатрах на этой неделе - Sorti…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Sortir à Paris.",
       "emoji": "🎬",
-      "sourceName": "Azattyq Ruhy",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN05WWjRaaE9sUzJjMXRoeEtrS0V2WXJXRndyMnI5YThtVWFKaTlOUlNDLUM2NVJLUXNxM1FYNkEtOXhXT1QzS3U4NFRULWNGZHFpQTl4OU9lcHFjZXNPYkI1VlpuWFN1aDBQLXgxcGV2Y0gyLUVKcWFCNkdQWUpvSXlJc0NfaDRVTTBPV0p5YVpVT3lQeU85UlFBckNQNEtPMEw4bnd4LXgtVC1nV0ZONWNB0gG3AUFVX3lxTFB5UlpQNWFZQklGT2xvbWJUOWduX19CcHhzY1UtUk5DbkNzWTcxd3VXeGdhOVVNbERhMk1ZVVlXdTVxWE5QOWFGMVNlc0UtNjZESVdVWUY5MEJvNWhmcXY5MWZzRXpFcWwxYWFkTFR6TXBhOV90U18zdXBRTmItVkF4ZG5TUzgzajNlUUpDTnRJMFJmTUZRRGZ1ckYyTmVVZ2I1UDg5N185ZUExZjRQcGdKeFc5Q0pxMA?oc=5",
+      "sourceName": "Sortir à Paris",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZzlOTzQ5bXBmWlBheWhJQ3hUaHlncXlOZWpDaWJOdWlXMGhWQmJJdEVFZmlqQzZ5NmlPejdyaldKeGx6SXFoWUVtam9jVDNNZ282RXl4LWZGb2lTT05hV29JS1I3OUVwTEIzWWdQMktvdlBXX2xtTVRmb0QzNm1rbzIzQ2RVN0hlZHlLTEk0YUt0Tml1WFIwQ3RsUnZWeXJmM3hLa1g3S01FUHpNSmxnQk1HQ3BfZnhIeGRNa0QxYWh5S2pKMlI2d2FBdjFXbUpFbkEyenNDc0NNQQ?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-14T06:17:00Z",
-      "likes": 39
+      "publishedAt": "2026-12-14T12:47:47Z",
+      "likes": 81
     }
   ]
 }

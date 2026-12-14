@@ -1,9 +1,53 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-14T08:58:44.785116Z",
+  "updatedAt": "2026-12-14T14:00:14.081812Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_1237687907",
+      "title": "Mak.by обновляет меню Mak.Завтрак: картофельная булочка и новые блюда с беконом на гриле - Relax.by",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Relax.by.",
+      "emoji": "🍜",
+      "sourceName": "Relax.by",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ2xjbnM4MDN6NnkzcWF2QXZjYjZodjlXd2dNbExnZXBDOWU4WklMQzMxRy1JZjNGTW00YnNKS0NoRjFDUHl3TWNiZ1I1RkJVMnNQbVdHMDZOVGdQN1RSLWVaZ0dPcTA1c2R6QTVBRVJlT2VIMVBMVE0tSW9LVUQ4U3ktaFJPcUg1emJYeThRTUNwbXQ5SnF6NU1zQjZqcjRid0F6a2ZMXzFQbng5VHctOXdBOXNvNm1Vc0o2b3JDRVNPYmVMTk5nLXRB?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-14T14:00:00Z",
+      "likes": 25
+    },
+    {
+      "id": "p_food_news_2923116549",
+      "title": "Белорусская кухня — это не только драники: 5 сытных блюд, которые давно полюбились россиянам - pros…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: prospect.com.ru.",
+      "emoji": "🍜",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUEppdEE5NWNIa19xOGQ1alNkRXZwalY2TThmSzI5RzA5S09fR20weEZqdVJ6bzJ2RTZTZnhZanNzTl9wVUtSUmlTSHhQUnZXLUNuWXJiNm13NFNXZ2MtNGw0cy1QTmhKUnR3dTdEaVlUYUM3NmFpSXNHbVp5VjJ4emVuV1I1VjlYc2xKdDNaVTNETlQ4Qk9OVGVUV2J4Yi1iZVJrc2hJZTNIdnMyRG03VThwOXViclJUMG9ObVVpcHNjSEJQVEpEc0dKYkJjdw?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-14T13:02:24Z",
+      "likes": 14
+    },
+    {
+      "id": "p_food_news_3208127070",
+      "title": "Праздник со вкусом Приморья: рестораны представили «Новогодний стол дальневосточника» - Национальны…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Национальный центр «Россия».",
+      "emoji": "🍜",
+      "sourceName": "Национальный центр «Россия»",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTi1RUGN3NnZfVDZfUUNXcjRwT3FoX2lFcEF6cW5DSU1ZbUVGYzZMTWp0NlZUNmRFZlhPZ0t6YUNxV1JHejN3N1JHQjZzOUFBV3IxZlBGaDRGdjlrU2N6M2tLd2RvQ0Nwcy02OElpV3ZPUEl3LUFpOXFTSWRpTXljMGVrZXE1TGNLQTVienIwb3l2Q3ZRdVhlTmhaSkNLMW5xeGRLNHVqYw?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-14T12:45:12Z",
+      "likes": 89
+    },
+    {
+      "id": "p_food_news_2282404214",
+      "title": "Без свеклы, зато с бараниной: где зародился рецепт винегрета и что клали в этот салат 230 лет назад…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: News Telegraf.",
+      "emoji": "🍜",
+      "sourceName": "News Telegraf",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVk4zSE5lQlNYWnB1ZkZQRFc3Y0Z5OGpNYVctVmczRDBWODBoNTVadW1wMEZqZm1EaV94d1J4Y1J0MnFUczd4cnJON1VpMFFrMFhWaFZ1dFgwakZOQjZ6VXMtX2c5Y3VHWFY2ZWFSOFhvUFZSTllEbzJ0WVdBZDFJLVFsVzYxQldCVXJCRWhwZTFBVEdHVUwtVjRlWE1pR0ZlcFo5OGN4RUpqTlBGUVlKZWdNdWVKRmdtTHI2VV9uSS12N2U0cjY1RjBCQXAzaS1LWkhla055cWRQdU4zS2FaUTlkRVpiZ9IB6wFBVV95cUxPSU9MZXZBbVc4d2NublpBWGxVdjRNd2FteW1XdUxnRlJNUTA0MzhEYTNCd3FNYW1LRGR5amdVMzZ3SUQxZWdLc2RMdTRsMlFfSXRMcXNJa0E5NVVUQ0gyZEpGZTh6Qm1SWHJqMS1hZ3g0NDZVaXpmSEwtTkNUdGFmdkRLR0E0cDgxR0RwdEhuamZkNVZxSzlPd1F6cWszWXZQRGpaMjlqZklhVEMzWVMzWmZ6Zk5QOWtBc0dTdzF5czNkVEFjQjM0ZmxEYmtidkhkOXlybDFkTUxyblo4UkNZcEsxV1FZTUEyaTQ4?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-14T09:15:00Z",
+      "likes": 19
+    },
     {
       "id": "p_food_news_3787463147",
       "title": "\"Свиньи в огороде\": рецепт необычного блюда, которое научит детей любить котлеты - АСТВ",
@@ -14,50 +58,6 @@
       "tag": "Кулинария",
       "publishedAt": "2026-12-14T08:00:00Z",
       "likes": 20
-    },
-    {
-      "id": "p_food_news_2188747256",
-      "title": "Свекольная куббе: красный суп, который в каждой семье, по её мнению, готовят правильно - חדשות באר…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: חדשות באר שבע והנגב.",
-      "emoji": "🍜",
-      "sourceName": "חדשות באר שבע והנגב",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5maVlFYmd3N05IUzRCRlAzaDQtRURwc1FubkxMZkg0Mmd6VnFZVDRST0JuLXctYllVbUduS0h1ak90Nnp3djVpeWhqVFkxalJ4LVVMNnFOWTEyMjByeDlZZA?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-14T05:00:00Z",
-      "likes": 66
-    },
-    {
-      "id": "p_food_news_1364830456",
-      "title": "Как приготовить вкусный оливье на Новый год: классический рецепт и секреты знатоков - bel.ru",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: bel.ru.",
-      "emoji": "🍜",
-      "sourceName": "bel.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV0ppUmFZUTVNV1RURS14Ujhackl6dUg1dHpjXzJhaXk0eU9zNWtCUWpEMFVmWF9TRnlYMmJ4a1hPLUF2Yk9HUnM1S0xUWTVCYUEza183b1I4WEEySXpfaUllTkg4VHlvaEdyeUl2a2MyZEl0dV9FRk1nb3Y0Zk5seUFyMmdYTXFqYmJ6UTEwb1RkeEVtVzh2VVd5Q2VOejh0VjVhWVVwWElfNTVGU2xLVzdCam9mU1pxVUJsTnBZYw?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-14T04:03:00Z",
-      "likes": 86
-    },
-    {
-      "id": "p_food_news_4030433242",
-      "title": "Недорогое меню на Новый год 2027: блюда, продукты и идеи - Pronedra.ru",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Pronedra.ru.",
-      "emoji": "🍜",
-      "sourceName": "Pronedra.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR1RZUDRZNDl3ZXlFQ2xueTBoOW9uMEZEY1pPdVRwTHR1T3ZadUdJb2xaNldvcWFhYVVJY2JuVk1nbUhmTlVVVzdhMGZyRkNGRDQ3aXVCRVNlcmFmUzFlTHJYYWJwTzVsQTkwOEg4cVlwVGlIV3VJS3lTWnFaYXV5S0hTSVlmajd4MC1jbW1HcDR5U3c?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-13T23:55:04Z",
-      "likes": 38
-    },
-    {
-      "id": "p_food_news_1678226261",
-      "title": "Ёлочка-лапушка на «Зимнем дворе»: слоёный салат — нарядный снаружи и с сюрпризом внутри - Про Город…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Про Город Ярославль.",
-      "emoji": "🍜",
-      "sourceName": "Про Город Ярославль",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE02RnZ3eTlfTEt1czZSZW8tX09JVjNxZmNURDYzeDJCUEI3dFo5bEppWHVhRGdUV1g2Vnc5MTdfbGpRZEx5ZkNIdA?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-13T23:31:00Z",
-      "likes": 64
     }
   ]
 }

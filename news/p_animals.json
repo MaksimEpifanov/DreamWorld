@@ -1,63 +1,63 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-14T08:58:44.785116Z",
+  "updatedAt": "2026-12-14T14:00:14.081812Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_animals_news_3501572834",
-      "title": "Нефтяники Нягани протянули «Лапу помощи» бездомным животным - angi.ru",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: angi.ru.",
+      "id": "p_animals_news_186809374",
+      "title": "В липецком приюте для бездомных животных открыли ветеринарный кабинет - НИА «Экология",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: НИА «Экология.",
       "emoji": "🐾",
-      "sourceName": "angi.ru",
+      "sourceName": "НИА «Экология",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5JUVNIaGJfVHVBdzJadk1EcUFoMVdJQ3ZQSF9waVVPeThaOWRCZHZ5aWd1NjFreWdjUnQxMkJGMGFWVTRYUVE4S1Fn?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T12:29:03Z",
+      "likes": 43
+    },
+    {
+      "id": "p_animals_news_3501572834",
+      "title": "Нефтяники Нягани протянули «Лапу помощи» бездомным животным - Агентство нефтегазовой информации",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Агентство нефтегазовой информации.",
+      "emoji": "🐾",
+      "sourceName": "Агентство нефтегазовой информации",
       "sourceUrl": "https://news.google.com/rss/articles/CBMigwRBVV95cUxOeXVNUmZTZWREdnNGWXlndWFfa2c0dWkxQ0c5dnliNlVNNFhoNUdCNnVOVkg1V3J0SWhUSkpVWV9XeWxxLTdaQ1FBakdYWGctT2psSkc2LVRnX0dkRkFyNU92dVVQOWV2SXBwcElBaHhPN3UzMnU2QXpzMFBYNktJWUoyQ29GT2ZBc0pWWWhuajZwcHpKU0w2M3UtcW9temYtbFBaQVNtNWlHQzVCZEVlcTBCVl8zbDdDRUxmOVZRWGxUQWFFbHV0MDA0TTZsdkFvdUloZXR6YWNfa0ltT011MG1PVmhDSzQyclExc0NZLU1XcG5UdC0tUkRrLU9JVWlMMmtQM0NOMEdyYy1zUGtkQWJ6Zzk2MGNnVnFfYXRsQUVaendSNU5DRm5KRGdEZk90ZnRTcnFTTExlYU8zbWJRX1lya3Q5d3pqakQwVUNJQ2luZEdjQVFON2J2SDJfalk4SmZubVNiOU5iRFh5R3FkOEQ1Z0dKSlV5ZWxoemUxWkJ3TWVKNEJUaV82aTA5STdIZzRaRTAwdmRtTVl0RzViNFlFdkQ2dGxIUFpFUHNsLVF2LWV1eDg3dGluNFRsaHRiR1ZRSzVBVDBkeHhvUVUxLUNRdUc4ci1vcHVfdTFDaG5MNlZnbS1UaUViV3Y1NkFvQTJUVEptVXlNcU1wTEpNOVhxSQ?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-14T06:54:42Z",
+      "publishedAt": "2026-12-14T09:59:20Z",
       "likes": 74
     },
     {
-      "id": "p_animals_news_3068347291",
-      "title": "Не только комбинезон: что поможет сделать зиму для питомца приятнее и безопаснее - IrkutskMedia",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: IrkutskMedia.",
+      "id": "p_animals_news_490567822",
+      "title": "Фонд «Милосердие» помогает волонтёрам заботиться о бездомных животных - LipetskMedia",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: LipetskMedia.",
       "emoji": "🐾",
-      "sourceName": "IrkutskMedia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rM0JyamtkOGJVY1o4RnFPYTgyXzFxMmo5RWtPNmFyV3ZqMGFkUWFPT2I0bE56V20tWTA3UVRCb1RFeTJZZE1MRHN6WllaQQ?oc=5",
+      "sourceName": "LipetskMedia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdW9ucmMxV3VRanlqT1RpLTk0QzJKWHF3bklkR3VwZkFGeDYwUGgyRno1WVJxTUtubkFvZFlmUFhIamdEMnJHR0UxMDh0R1RITlhteG9HN1V0RzRfQl9uR3JMUmdMdC1NWm9vbXJjOUhYeVJrbWNXUzFLWmJjVTF3MEptdFMwMzR0MmFxaFFkcnlzblZud09nOVhBVF9nMUxqWUNGdEVCSE5lUnNqb2c?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-14T01:36:00Z",
-      "likes": 29
+      "publishedAt": "2026-12-14T09:23:22Z",
+      "likes": 34
     },
     {
-      "id": "p_animals_news_3820296943",
-      "title": "Забери питомца из приюта домой: сахалинцам предложили подращенных щенков - Citysakh",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Citysakh.",
+      "id": "p_animals_news_1151795552",
+      "title": "В Липецке открылся ветеринарный кабинет для бездомных животных - Агентство социальной информации",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Агентство социальной информации.",
       "emoji": "🐾",
-      "sourceName": "Citysakh",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBDSk5GeFUwbG9SNFlJZ3U2WVliaFlHcE1RU08tWDVpcjVjdTNxdjdpVUR3Q3Exa2h6eDJwZzVjWC1TTDZ3Y3c?oc=5",
+      "sourceName": "Агентство социальной информации",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMU5hTEZWdVpqS291YV96TFF2T05XcVdPVlBSOFZzVkxFRkc5QWZNRUNGUHlqYVRjMFJVNUNGbTdtcHNHdTQwd1lZS2FlTUoxLVFYNWlUS1pJQ1NTR0ZuSDE1RHdDRmZFMzBwRnNPZXFqTVA0T0ppdVh5Sk9kOVd0Q2NVRy1KMmpLZ21Qa2JQdjNXdC1SSmotdFZZUnN4c2F3V1dxN01wbw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-14T00:04:14Z",
-      "likes": 37
+      "publishedAt": "2026-12-14T08:13:46Z",
+      "likes": 68
     },
     {
-      "id": "p_animals_news_1436886760",
-      "title": "Кот Мостик отправился на позиции крымских бойцов СВО встречать зиму - Южный федеральный",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Южный федеральный.",
+      "id": "p_animals_news_3445673915",
+      "title": "В Бронницах прошла акция «Добрая покупка» в поддержку приюта животных - REGIONS.ru",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: REGIONS.ru.",
       "emoji": "🐾",
-      "sourceName": "Южный федеральный",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YQUYxbUNQamVaa0JyTUhnUjBWcEwxTFRHWVF6UlBXXzRBUlNsU0hFbmVRNXc2VERJaDJlOVNLZzRXOFFCLUtBWXh4X1EtVTFURUNuUFlHeG9NM0hX0gFiQVVfeXFMTnZHdXRhWkRDcjA1S0drWEhScHJlVHZDQzRBMUllNU5KQ18ta3BBdUxaVVQtMnNGZmcwU1gweDZUQXozdWZJdmUtZE92MTJ0Nk5kc25WZEhHMk9MZmR0by0zWEE?oc=5",
+      "sourceName": "REGIONS.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWl9GYjIyNk9NbEZJTndnOW5Od2xjZVhadnE1TWwxRlBEaFJOWjRqanpicVkwZkVQUjJsQkN5R2F1c0EyUXdzZ21aYjJuOV9ONTM5d2tadVpIQV9GVjJBeUdUT2FoLTl0UldwZHFyMXZ4a0ZOaF9qNDJrQ2RzQlVmVWdFRExMeTR3TUF6RzJXNkJvY0VvUXV1ay1FMTZaR3FrVms4T2pJUlF6WHc2Y0Eycm9lUkI2dw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-13T18:35:34Z",
-      "likes": 33
-    },
-    {
-      "id": "p_animals_news_3604038737",
-      "title": "Спокойная жизнь для братьев наших меньших: история саратовского приюта «Верность» - novosti-saratov…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: novosti-saratova.ru.",
-      "emoji": "🐾",
-      "sourceName": "novosti-saratova.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxONjVRWDhHTklULURteXhRbGdPT1JXUmptNS1fdWU0dWZ3MkhoNXRFRmpzXzJNdTRlVUNoek1ubkoxS2llanh2S0tOMWpnWlY4d1BaY1hpV2lOd05BN2xMSkpQN3dzeTI3anVUR0NPVVVvTjBtZG1xYk9Qb1lNY0l0NC03NHNQdVpreS0wbnJvR002Nzk5Um04QTJuWlBDZw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-13T16:37:18Z",
-      "likes": 38
+      "publishedAt": "2026-12-14T07:15:00Z",
+      "likes": 25
     }
   ]
 }

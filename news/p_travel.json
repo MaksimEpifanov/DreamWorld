@@ -1,63 +1,63 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-14T08:58:44.785116Z",
+  "updatedAt": "2026-12-14T14:00:14.081812Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_travel_news_3146681982",
-      "title": "Американская организация по продвижению туризма хочет разработать туры, адаптированные к предпочтениям вьетнамских тури…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
+      "id": "p_travel_news_2152524976",
+      "title": "Деловые поездки являются стимулом для роста въездного туризма в России - Ведомости",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Ведомости.",
       "emoji": "✈️",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUHMzRHk0ZDExdTMtVmNWa1I4Ymc2a1JhU19BUEFTV3Vjb3cteWVVRWN1TDNVMXlkaWlrRENlRHNOdEg3dm1PUW1Ya2xDeC15ZkdLaUI2REFrMFE0OXotZUpCZlFLWm0wcnZWclBRM0N1WjVpaEJ6ZklaN0I4MTBtX1JvdkdtcDFrTGw4NnYzbWZrUmdReVE?oc=5",
+      "sourceName": "Ведомости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVXVuTWQyOHFtUFBRZ0ZiV2pNazljUk1MRGZVZi0zV2NGclV3MEpZckVDQ2owSlN2ZnpPWXg2TGZvdDVxSGRrOWJkNjlKMGZRS3oxX0EzOXlGclZKWkRDUTlSbG4wSHNpeFJ4elVINDBHdTFGNWZraUd1cTFLTDFvdkU0dEpqU3FpZ1ozUDJ5MFVwcWhHeWlTWFpHTW9DZjVMdjlFd0duYldDVmhHN005bElybFl2dnF3SVRGTGcyUUdHZ1E?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-14T08:32:43Z",
-      "likes": 17
+      "publishedAt": "2026-12-14T13:19:13Z",
+      "likes": 72
     },
     {
-      "id": "p_travel_news_20668465",
-      "title": "Казахстан глазами глобального сообщества TikTok: как растет интерес к культуре и путешествиям по ст…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: SteppeNews.kz.",
+      "id": "p_travel_news_3339484822",
+      "title": "Бюджетный новогодний отдых в России: где снять жилье дешевле всего, стоимость ночи в отелях и апарт…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Финансы Mail.",
       "emoji": "✈️",
-      "sourceName": "SteppeNews.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVEtWTUJNYzBiR1JKaENEMnBzNGktU3NiNUx5Q0RsaDlfdVlZMFdNVG5MNkZMa0pHRWJEQ1l2a2JCRFhJdGg1REhqUWUxYURsVGJaTWlScmtCT0xrY0E4WDdfQmdYSmlZcnJhZGs3cmoyZlJ5Q0x2WU9HcE5lSDJRQ3FqZTV3MEpqb0k3bVFxT3hyd3RnTkRoVldpMXdGd3diMG9DVXJzamRNcF9LbU5oN0FORzEweklUQzJySk5ZLUluWl9ibGNQMlJOZ1RvVzVkaWRZ?oc=5",
+      "sourceName": "Финансы Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTEwzWmE1OTZyYzBpVWtLcHdjSmRrLWtfMW1yQ0V5bUxxc1BmbmpCc243Q0F5aHJ2aTRSYWdXanhXX056d2dtNGdJSEhVamQ1dmM2ckxDeHRwNlljQkpqNXMzTkYtcEtKaFUyUl90MXBOSXR0TnY4RzVhLVJmdzhMOGtySy1rNGQ1MERCUFhDV1dOR3o4akVoTG1EVUExMmV5a1pyRHRiUUIydw?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-14T08:11:06Z",
-      "likes": 11
+      "publishedAt": "2026-12-14T13:10:15Z",
+      "likes": 39
     },
     {
-      "id": "p_travel_news_1295376084",
-      "title": "Маршрут «Вслед за Пушкиным: от Невы до Сороти» стал призером Всероссийской туристской премии - Санк…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Санкт-Петербургские ведомости.",
+      "id": "p_travel_news_3839422473",
+      "title": "Цифровой Петербург для туристов - spbIT",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: spbIT.",
       "emoji": "✈️",
-      "sourceName": "Санкт-Петербургские ведомости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbnhIc1UyU21SbnQ1NGljU0Y0aGpFcTQ0ZFNBY3d6WDJnYWhVTmh0bFV1aTgyVlp2czN3NUVjMUxvamkyTEpHbzJ6Nm02UXBETWR5Ujh5WElpTmJaWU1TWHduNWEtQ0doSld0c3p4VUtJa1FkNGZZdDVtSl9fYnpIelBCamppNERic1llOC16ZGIyQmY0N0Z6ZTVjOE1zNVVROXNmajVmNmdUTGJOOXhnVFoyaE8yWXM3cHhid3R6NHN1d0ppcFdidzgwdXY1ZkNDV2JVUWtn?oc=5",
+      "sourceName": "spbIT",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54Y3lsdmk1amlFd0todzYwRmxYTFFwaXdLRUVDTE5QZGswWl93a2d3dHJlUDdJNGFyWm9KY1M3N0huVUJaN0Z1RzFCbE16SGpIMWhhRXZsVUlxVF9NQmJpbkt1eUdyd01USTN6U2U4SQ?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-14T07:36:34Z",
-      "likes": 63
+      "publishedAt": "2026-12-14T12:48:31Z",
+      "likes": 41
     },
     {
-      "id": "p_travel_news_2986738019",
-      "title": "Туристическая индустрия Хошимина расширяет свою экономическую ценность за счет исторического наслед…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
+      "id": "p_travel_news_998108608",
+      "title": "Алматинский горный кластер: как внутренний туризм становится альтернативой зарубежному отдыху - Каз…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Казахстанская правда.",
       "emoji": "✈️",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV2ZleWFLNkpYTXdocmtLTFBpeDcwa2M3Z0Q3Yk5hMV9BRUN3ZmNCaG5GNElaWDV0Ul9idFhSTGcwNjZrcnBrZ3oycTZQSjhtTU52WGc4bGxNOWxnbEZFdWdYYlRjSkZ4bFg1UFBwMk9yUWtScXUzcUJ0WGlqS0ZtUmg2TW1XNDJfbDI0YnhMOWxfaUd1aENSdmdtUHNCRHV5UWc?oc=5",
+      "sourceName": "Казахстанская правда",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSC1lYVNBSTFsX1AxeU9kQkE1aUx4YXlkcTNkSVJSME9TUW9QenB3UldyWXdHMk5DZm1YcGNjZXVNc3l3eVFVUzR1Zm9KUEZ4Qm9IMldjYW5fT0xUdTFIblNrbTE5ZWoyYXF6NjdCc0lwbzltNVRKYjJ5Nl9yUWhFdWotWlhWZUkxR3lXQTN5QlFIbEpJUlJST2FFdFZYeXdsRmNvamdRT1FwamM0M28tY3VEV1dGU09t?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-14T07:14:56Z",
-      "likes": 47
+      "publishedAt": "2026-12-14T12:07:00Z",
+      "likes": 42
     },
     {
-      "id": "p_travel_news_1697843210",
-      "title": "Промышленный маршрут - Эксперт",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Эксперт.",
+      "id": "p_travel_news_1863819875",
+      "title": "Открытки из Саратова получили Гран-при премии «Туристический сувенир» - Национальные проекты России",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Национальные проекты России.",
       "emoji": "✈️",
-      "sourceName": "Эксперт",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PQjlvUWtONWNEdzB1eXJCUHk5TzU4aHlMbmx3RTRZbU5KaDJXWGJVeDMxeEdvSmY5Z25qb2ppNEJNQjNneV85V1VPSnVGc2s5MkVac2VCMWpIa0hHOEFCYVMtcGE?oc=5",
+      "sourceName": "Национальные проекты России",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa3VjYWx3Z1RGR0VqM2VOdFJOUTV3T2RTT3NfSFN6ZjczWE8xcUhPT0pHa3Vya2NIMmJSSEhhOTVVTTRjdHc4Yjd3UkNTbFg1alVVdXZIdlNiMHRqOThOTVdEcXIxaWl6MlVUNlN6eTRRY2h1Z2tvUGF4YWpRN2R0NDNZeWRnQ081dkgzNkQ5aTRuR3hLVGhRektwdWZmMVBReFNIekVCUVhXQU1jajVXMGxsQ2w0clp3VmNpSmRn?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-14T07:00:00Z",
-      "likes": 46
+      "publishedAt": "2026-12-14T11:42:29Z",
+      "likes": 75
     }
   ]
 }
