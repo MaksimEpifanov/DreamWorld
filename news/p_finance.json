@@ -1,41 +1,52 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-14T06:29:56.746114Z",
+  "updatedAt": "2026-12-14T08:58:44.785116Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_finance_news_1985846439",
-      "title": "Преодолев финансовые трудности, проект строительства скоростной автомагистрали Донг Данг - Тра Линь…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
+      "id": "p_finance_news_886066349",
+      "title": "Викторина «Загадки под елкой» в Москве 19 декабря 2026 - Мои Финансы",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Мои Финансы.",
       "emoji": "💰",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMkgzcy1YbUxfamxZWFNHc05HNmVwN0VOdl9PQWZCUm1mTE8yTHU4ZXVLX083eDA0cWpTNGlNa0VIQ3dPTlJoSExWSkQtNkNLeWl5TUgxVlhBdU8xMWN1c21rQ3J2VXg3RWpmUno2MC0wczg4b1FPSWhLTUZYamtmQUtlZm1BVU9xYmdnYzNSaWY0b1N6VFpHYUxRMXhRaFU?oc=5",
+      "sourceName": "Мои Финансы",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcDJKeWYzeE55X0NtWjA0TVZBM2VxSlotM3R1UHpkUGc3SGNkVENyamQ4VFdkSDc3VURqanVsZUJNRG1lU01fZ21HdUt1bWdlLWFBQjdqS01PWkNFWXF5Xy1Sb0VZY0ZIY0pwcFlRX2Y4Y2ZDMGtEdU9nWV9kV0pLTjIwcU9wV01LbV9zaWhQR1pLaXBDZFY0SDlYaDY?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T01:16:55Z",
-      "likes": 39
+      "publishedAt": "2026-12-14T08:26:36Z",
+      "likes": 6
     },
     {
-      "id": "p_finance_news_1648954682",
-      "title": "Россияне советуются с ИИ по финансовым вопросам - Газета",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Газета.",
+      "id": "p_finance_news_3052028082",
+      "title": "Новак: государство постепенно выйдет из роли главного инвестора в экономику - Реальное время",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Реальное время.",
       "emoji": "💰",
-      "sourceName": "Газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9LcFNQSVhteEhHRkJycDY4U1NMQUJhNjJ5M0tTQmdFbXdKanRjRTBvTlVMdC1qOFhDaThZNExuU3B5LUplZXpjcWtZNnJ5N1REZHdxUGxuc0ZzTFlMMHllZDR6cVVEVlR1bHFRR05jandxMVRKblBR0gF3QVVfeXFMT0twU1BJWG14SEdGQnJwNjhTU0xBQmE2MnkzS1NCZ0Vtd0pqdGNFMG9OVUx0LWo4WENpOFk0TG5TcHktSmVlemNxa1k2cnk3VERkd3FQbG5zRnNMWUwweWVkNHpxVURWVHVscVFHTmNqd3ExVEpuUFE?oc=5",
+      "sourceName": "Реальное время",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbXFWamNQMU8zSjFNWmNoLURwSnRzazBUbERmdVU2dWdpMmNvMWlJMUU4U3FxeE12Smd1VmdDd0NfRnpEaHcwWEhuSDczN19icmNHVHlDX051OFRHeEVvaHk4QjhTTHY1UEFDX00tZGJDNEJZWGZOaWdiZW1iTzAxTjZtMUlfeEJYOUtGeWhSZjdVUmk1Z2JPTTh2TzlQcWtacGdYRmJpT21RVXd5cElaVw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T01:00:17Z",
-      "likes": 7
+      "publishedAt": "2026-12-14T07:40:00Z",
+      "likes": 11
     },
     {
-      "id": "p_finance_news_2064045365",
-      "title": "Советы репатриантам в Израиле: как создать хорошую кредитную историю - Cursorinfo",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Cursorinfo.",
+      "id": "p_finance_news_1494504438",
+      "title": "Бюджет Иркутской области на 2027-2029 годы принят - InvestFuture",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: InvestFuture.",
       "emoji": "💰",
-      "sourceName": "Cursorinfo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd0lVamY0blJBYmZ4MXdYUkhfN3NTYlEzYjUzZEhDZlJPRmxVcVBfdEhuVkRkUGZNRXFzdTVOdmU5OXRYZzhtTFNwaVo2U0pRclpHNzRKaURjVkp3YVBHMmlyY0hCUU1jLXM1NE5FZ0tBOGthYThQQlZLRDFNSWEwYTFnUGdQWmI1dEFKdjQ5Sy04WFVjZk5lVE1PUFNRLUFnOFM0bVpLcjJDc1pLdmVR0gGvAUFVX3lxTFB3SVVqZjRuUkFiZngxd1hSSF83c1NiUTNiNTNkSENmUk9GbFVxUF90SG5WRGRQZk1FcXN1NU52ZTk5dFhnOG1MU3BpWjZTSlFyWkc3NEppRGNWSndhUEcyaXJjSEJRTWMtczU0TkVnS0E4a2FhOFBCVktEMU1JYTBhMWdQZ1BaYjV0QUp2NDlLLThYVWNmTmVUTU9QU1EtQWc4UzRtWktyMkNzWkt2ZVE?oc=5",
+      "sourceName": "InvestFuture",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN1JwNklVeGNfblZCbTN3eUsxQ0lTeUtxUGVnTWhPU05oUkNLS3dzc01hM3R1ODQxU0REaGdMMFlvQW9WZ3FFcVlXcGk1US0wWWhUbHJpSDZsMFpLSnRzTmNNeGtYUlFEMlFWT0VGQl8tVkdXTkZaUGpNME5veWlDZ2tWbldYR3pwMHJUSVdYbEk2UmktOGdOQ0Y5b3ljUnJiZlpTVQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-13T19:37:17Z",
-      "likes": 13
+      "publishedAt": "2026-12-14T06:59:23Z",
+      "likes": 68
+    },
+    {
+      "id": "p_finance_news_2887385318",
+      "title": "За счет чего доходы бюджета за 11 месяцев выросли более чем на 12% - Ведомости",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Ведомости.",
+      "emoji": "💰",
+      "sourceName": "Ведомости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZEZOaWZ2dWplWjdQVXAxUV9lb1BvSUVzZXloRUZUVUdDOUZLYWZMSmhaRXFrTDlNVkxRR1VrcXdhekM4VV9yYnp3X2JneEpfQ1U0bU0ta0tVMUZvWVdJQmxsOGRTcm5NT0pPbzREVDFHNkRNeDgyUzRSci10cWRsbUU1VlduNUVscTE2VEJnakQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T21:17:12Z",
+      "likes": 47
     },
     {
       "id": "p_finance_news_1016899329",
@@ -47,17 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-13T16:59:49Z",
       "likes": 81
-    },
-    {
-      "id": "p_finance_news_878498165",
-      "title": "Экономика-2027: между стагнацией и кризисом – События - Finversia",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Finversia.",
-      "emoji": "💰",
-      "sourceName": "Finversia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONWVrSWNJTjllU1piQVB0M2xpRF9IbGx4VlFWaHdKd0NzVG1YMkxxbjNJNmRERkR1NFA3X0d2R0ZrbmRXZVNBeVNmS2JncVpiLVdFa0lsVlpobVYzTjJWVWYwX1J4d0JuV0ZaR2plWmp6TU8taFppbkJnR2hWazlFeEJTTGpzR29LRXZ0UlVNNExyZw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T14:51:45Z",
-      "likes": 4
     }
   ]
 }

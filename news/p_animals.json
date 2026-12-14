@@ -1,9 +1,20 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-14T06:29:56.746114Z",
+  "updatedAt": "2026-12-14T08:58:44.785116Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_3501572834",
+      "title": "Нефтяники Нягани протянули «Лапу помощи» бездомным животным - angi.ru",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: angi.ru.",
+      "emoji": "🐾",
+      "sourceName": "angi.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwRBVV95cUxOeXVNUmZTZWREdnNGWXlndWFfa2c0dWkxQ0c5dnliNlVNNFhoNUdCNnVOVkg1V3J0SWhUSkpVWV9XeWxxLTdaQ1FBakdYWGctT2psSkc2LVRnX0dkRkFyNU92dVVQOWV2SXBwcElBaHhPN3UzMnU2QXpzMFBYNktJWUoyQ29GT2ZBc0pWWWhuajZwcHpKU0w2M3UtcW9temYtbFBaQVNtNWlHQzVCZEVlcTBCVl8zbDdDRUxmOVZRWGxUQWFFbHV0MDA0TTZsdkFvdUloZXR6YWNfa0ltT011MG1PVmhDSzQyclExc0NZLU1XcG5UdC0tUkRrLU9JVWlMMmtQM0NOMEdyYy1zUGtkQWJ6Zzk2MGNnVnFfYXRsQUVaendSNU5DRm5KRGdEZk90ZnRTcnFTTExlYU8zbWJRX1lya3Q5d3pqakQwVUNJQ2luZEdjQVFON2J2SDJfalk4SmZubVNiOU5iRFh5R3FkOEQ1Z0dKSlV5ZWxoemUxWkJ3TWVKNEJUaV82aTA5STdIZzRaRTAwdmRtTVl0RzViNFlFdkQ2dGxIUFpFUHNsLVF2LWV1eDg3dGluNFRsaHRiR1ZRSzVBVDBkeHhvUVUxLUNRdUc4ci1vcHVfdTFDaG5MNlZnbS1UaUViV3Y1NkFvQTJUVEptVXlNcU1wTEpNOVhxSQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T06:54:42Z",
+      "likes": 74
+    },
     {
       "id": "p_animals_news_3068347291",
       "title": "Не только комбинезон: что поможет сделать зиму для питомца приятнее и безопаснее - IrkutskMedia",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-13T16:37:18Z",
       "likes": 38
-    },
-    {
-      "id": "p_animals_news_2755930631",
-      "title": "В Калужском доме архитектора соберут котов · EIA - eia.media",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: eia.media.",
-      "emoji": "🐾",
-      "sourceName": "eia.media",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTjVUcmxJLVJ2UUhYcG1YM2VFdXQtU05wVXF4RFRycFpQdmJkaXQzX3ltTW1Ud1djRXZwR2NqWWpDY0RIRk9nam9sVlBNaXRoSnJoemZlbzFncFZHMnhheDRDTGxObmtSSDA0T2hFaEpYRU9kY3ZjRTZ0Z25PY1J4UXc4WTk?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-13T16:30:22Z",
-      "likes": 29
     }
   ]
 }

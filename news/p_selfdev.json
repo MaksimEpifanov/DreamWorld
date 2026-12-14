@@ -1,9 +1,31 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-14T06:29:56.746114Z",
+  "updatedAt": "2026-12-14T08:58:44.785116Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_selfdev_news_2000251678",
+      "title": "ИИ повысил продуктивность 82% специалистов, но освободил время только 38% - Клерк.ру",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Клерк.ру.",
+      "emoji": "🚀",
+      "sourceName": "Клерк.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9UUlJDWFE3dFVIanlnZjN3WUN5VU1hanpwcVpmaDJTaTFSc2dsS0EtUWxmTm1FTEV0MGVJSVFtV1ZUaWtaRk40WXloTUlUdw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-14T05:08:00Z",
+      "likes": 20
+    },
+    {
+      "id": "p_selfdev_news_1453894289",
+      "title": "Генеральный секретарь ЦК КПВ, Президент Вьетнама То Лам: Стимулирование роста и развитие сотрудниче…",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Thông tấn xã Việt Nam (TTXVN).",
+      "emoji": "🚀",
+      "sourceName": "Thông tấn xã Việt Nam (TTXVN)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwhBVV95cUxQSU5lWnFieGM0ZnZzdkwzZ3dVdUt0Skd3alFKa204TmRteEJPS2NsXzFSZGVUal9SQ3o1Q1dFXzNXT0c4dUdLTnhhV09OQmdCWFVPVkk2WGx0MDFIVGp3RkhMNjZwdHI4MklzekRqVkJlQ2RsMnhLM3J6Wlc2NGpBSmRrRkR0bldlaFlTSk0wSXAzVzU1alFqNWdZSWVNVUdaQTRxaEM3TFJBMWJyMzRHdTQwRkRLN1pYTko1SU5EVndtLTFKN191RHk3MnZKQlB0NGVDS3A1MXdFS2NKSm5JcjcweDgxdjhPa2o3TEpLQkEtbXFmUnV2c0FZRW1EUEg4UlA1ZndvN0dkNkRFX183a1VjYXF3YXg1V3lWVnZjMWtyNVpaWTRnSWx1a2luM0JLRmhldjlNS0JUdV9wX3JqZ0x3STZnMWpiRUJaZ2ZjSjZpaEd6X09XUmprTm5HZnprNXFuZEtKb1MyeXdOa0cyTzFzcHFITk1jVFlDdm1tckRvWk1YanV3RXk1a3VJMHFiTERSeUU3ajROSW1xTjJEMlJTeG5NamZDMExjMDR2ZDZpNXlwcnAzMlQ4YjBaUTNid1FMZTZPTWlocTJ0MEpsUjBnRl9jZUJTdjV1b2FiREVuUWdmSm1ybjMzWl9vZzNsYnU3WkNwRmxaVTJzemktNjUtemgzRFFXNk1DVmhoWWk4WHBzbDAtNEFYNHYyXzFfVFNyanJia2F3cllTakhDNnJVQnp4ZTN4b1kxajByWklodW80UjF2V3Rsb29tazdPWHNmOXJMX242eldtZ056d3h5SUpCTFZRNFNmTFNxR01hbzJFQUFNak9jUFhlUnN1QzBLMk03QWVac1ZBZ0JxWU5VU21TRE1rcDNPV1pMM0hmUzFzX3ZtYlVyczZDcGRXbUJmLXduZFBNb0NZR0VZZHlSREJzMGM2aldSLXdZTDlkSnVqWHo3clJ5aERIc0NQSFhLbDUyTHcyWE13VHJ4MFZRVDBsYThVT284R2tGZHdkNm0tcWFqbjN3ZVVmX05nN1BtRWM4cUhBZl9HUWRFRVJ5RlVlV283S1BMX2wxVnVaay1qbW0xZ1NkaWtrUk1mN1lJVHRwYmxXU1lSaVVhVENOTnpHcG5kNzhXZUNhQXc4SkRVTG9jZlpra2gwdE5jZExmSlVJaERUVEdTWXBBeW9oNXd0YVhUMWQ5WjZYVjU3dVphSzIwMHIzeFhGVnlDdW9nakd3b2p3RU5abkhvTDBfUVlKYzFmTmJlcXI4bHRoU3BkMldfTVpHMl9ZRTJMeWlfVVBndmJwQzVrbUtjYmdwWVY3T0owTHcyTG5ubnlPTU0xOWtvclhteDhIQ05NYWxJMkppb0g1SXhqZGkxTDlTdk5ZR0hYRjRsc1R6VC1lZC1iV2RkY1pXYTJLUDBKUFktRE9oUDJLdmc?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-14T01:46:34Z",
+      "likes": 72
+    },
     {
       "id": "p_selfdev_news_1296790157",
       "title": "ТОП-15 Telegram-каналы о книгах, литературе, бизнесе и саморазвитии - Inventure.com.ua.",
@@ -25,39 +47,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-01T05:13:00Z",
       "likes": 46
-    },
-    {
-      "id": "p_selfdev_news_2288468143",
-      "title": "Саморазвитие: Почему оно важнее, чем когда-либо⁠⁠",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: pikabu.",
-      "emoji": "🚀",
-      "sourceName": "pikabu",
-      "sourceUrl": "https://pikabu.ru/story/samorazvitie_pochemu_ono_vazhnee_chem_kogdalibo_12302659",
-      "tag": "Книги",
-      "publishedAt": "2025-01-26T22:51:00Z",
-      "likes": 85
-    },
-    {
-      "id": "p_selfdev_news_2561145541",
-      "title": "Саморазвитие не работает",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: habr.",
-      "emoji": "🚀",
-      "sourceName": "habr",
-      "sourceUrl": "https://habr.com/ru/articles/868722/",
-      "tag": "Книги",
-      "publishedAt": "2024-12-22T03:37:00Z",
-      "likes": 46
-    },
-    {
-      "id": "p_selfdev_news_4197845330",
-      "title": "Саморазвитие: пять способов инвестировать в себя",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Учительская Газета.",
-      "emoji": "🚀",
-      "sourceName": "Учительская Газета",
-      "sourceUrl": "https://ug.ru/samorazvitie-pyat-sposobov-investirovat-v-sebya/",
-      "tag": "Книги",
-      "publishedAt": "2023-11-26T07:32:00Z",
-      "likes": 84
     }
   ]
 }

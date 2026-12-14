@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-14T06:29:56.746114Z",
+  "updatedAt": "2026-12-14T08:58:44.785116Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_859981409",
-      "title": "Физики превратили магнитный «шум» в вычислительную технологию для ИИ - Поиск - новости науки и техн…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Поиск - новости науки и техники.",
+      "id": "p_tech_news_3964786377",
+      "title": "Илон Маск предупредил о долговом кризисе в индустрии искусственного интеллекта - prospect.com.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
       "emoji": "💻",
-      "sourceName": "Поиск - новости науки и техники",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU0c3SWpwdmtBLXoxRlhFVlZJZnR5cVZzZTRlMGc0Sld4eW9FRUFSTjQyNnFFQVdBWTZrVGlXeVR1Uk1uNFljUmtRR09QcGROZ0hSZ2NMX1ZZWGZxRjJ4b0FMb29EWGJMNzQ2VW9pVGtWMzJEVWE3dnZsbUZxdWo1TU5VX1hybnRXRDh6UGh1MzNESWV4UzNvbGtqYTFFMTIy?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTTB2WmNEdjNpeXNJd2x3RG9ESm5DMm9vWTlnWTRTdFpuZGVaQlBXb1I0NHEwajJvNzRKMFVZdFdxQVIzamRabWVmdXctZjkyeUNqbXlici1kZEEybVZQcF8yUmkwSkh6QXgwaEk2TGxQVzNlb1kxbE9JWlNuTEVRVUV2cUVUZW9oWVQzNmxRQkFMOVdtU0tsSEpROWdoQk5mVUs0M1pQcVlrLXVWckNqWFdqZmp0anlpemliMw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T05:53:20Z",
-      "likes": 8
+      "publishedAt": "2026-12-14T08:52:23Z",
+      "likes": 27
     },
     {
-      "id": "p_tech_news_2043859238",
-      "title": "9-дюймовый сенсорный экран, Wi-Fi, Bluetooth и 702 литра объема: Samsung представила флагманский холодильник Bespoke AI…",
+      "id": "p_tech_news_2847000359",
+      "title": "Samsung может увеличить долю процессоров Exynos из-за подорожания чипов Qualcomm и MediaTek - prosp…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "emoji": "💻",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTWs4dTBKbnpjRjkzY0RZVDVGNUt5bWdTaTRSelpmeXhycUhPRWZ2R1FsYndfWGFzcnZ5bjRiaUlZR1VRY1FqcFQ0TFppSU1JR3dFSFVnajJ2bmRJSnB1NWFMTW92VkxScm1rLUxpVW53Nmtib0dicDNocGZwOFE1UG1ULW8wYmMxQW5sTmxSTmRTbEd2bWJhNmZlblN2WFlpT2RFd2pCS0wxMFZEaDBvcFJ4WDZTMXJtdTU3VzliVDBOQmU3dGh1UEljdXFydl9kc0E?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-14T08:52:01Z",
+      "likes": 48
+    },
+    {
+      "id": "p_tech_news_2175206253",
+      "title": "В Иране представили подводного робота с ИИ и виртуальный тренажер для хирургов - TV BRICS",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: TV BRICS.",
+      "emoji": "💻",
+      "sourceName": "TV BRICS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaFFXUWtrX1NMb2E1N0NQeWVXVkcxaE5vSmR6SGJvbVlJcEZueVlyX1NUdXZtdTRTTkFLUEkyY0dJdXRkVXVvejBQZHlNQjVSOWxjTm00b0VZSE0wLVNYdnZfZHd2SmZveDd3cUcwaDdQLXctUzBkTDFtZUNRZ0lEMjZKREtUMXJXLWtISjZFZHdRdHNXN01mcWFCY3Nsb3prY0pabGVINElZZw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-14T08:45:45Z",
+      "likes": 60
+    },
+    {
+      "id": "p_tech_news_1865223813",
+      "title": "Наушники от американского стартапа могут распознавать беззвучную речь - Наука Mail",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Наука Mail.",
+      "emoji": "💻",
+      "sourceName": "Наука Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2S042MVJfdDVzdTFSd2VyZnJLRWpfeVJ6YVJPRFJ1eHhLbHptNnNKNGtQbFlUMElyVHZZVHNuWlFHSVpXR3diSnNlMGNudUE3Y0hGcjdILVFqaHlZX19tYXVTazUzcnhKUVNQd08wT0pyMEVhWVdj?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-14T08:14:27Z",
+      "likes": 76
+    },
+    {
+      "id": "p_tech_news_716941638",
+      "title": "От диагностики до упражнений: в Яндексе разработали ИИ-логопеда для детей и взрослых - iXBT.com",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
       "emoji": "💻",
       "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQTUxpcFp5SjFvUXNvanJtalVURlpsVHo2b0JkS01aNGw5VUhMczhzVEpGM0lNNk1OQWlwalU4V2lNcTZRRjBsVHZnNzFCZnZfSWNQRGRuUWtHUlRkaFpJMEpJTUh1UERwLU5xMWRZbHdHZlBWMzR4eWtPZlJhYjllRWVGRTlSN21FNF9fTWx0NDNONHpuc0lEQ1BfeW5mc2wtTUV4QmlRYWlFY0xUdElmMmJPUjRBWFpGQVRES2JTQ3BnaGZCM29ielhCTWlMQmhYZFV3bEx6bGQxdEhLa0pYSy1JdVJIWVhZZFVwRTV3ZlJuTXo5aDBPYk1vdzdyMlnSAYQCQVVfeXFMTy0yczU5NlU5NUJfLWxmWGprRk5aR05PYmJmWWtVbkhmclpIME5rVzBoWnJ4cUNVWVpvdUg2dzV3OE9kQ29ETUFVRHVqVnVYQ0Ewc2xHN2JES1Q2RU5qZllXWG5mQ3d5eFAzb19VYzIzLVJYcFBPZnMxVVVoMHEtMldlQ05tQVJYcm41Y25TTmpldGFHTkd4VG5YekdhemhMVGtVMV9USDVhdnp4MHJXbDBYTjRRdjhVRUhTMTRveS1xSWdKVThLcUlyYjhuYmFZQjBEMWMwQjFwWXV4aGFtbEJwSWpzdHQ4VGprN2RnVUVRcDJ0NE5lMV9uMFV5NlVLWmFrU2M?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUXJpQjVpT3BuVUJha3FJRFh0QVBaU2k1Mm1SOWJTLXpja1RrSk9iM0d4dGxVMnNwbmM4aE9NLUtKLXQzZEZ1aGF1dk9uZG8xMFEwNDdqMFFxMlBnMVJXRUF1MU1hX2pldzlWNUF5aTFOSk12N0FEdWxVN0JTMFM1UjUxa2RmWFBWMm55MnBJdlhUZXk3aVppaFVWbU1SXzVIOE5HRXd5a2hFXzUyYkI0SUh6ZGg0MDNkM0lJbF9KT1IwdVdTUmfSAcsBQVVfeXFMTXJUZU45eGhPMS1YN2NpZ21FTmcyczFmczVpaXhWY3dROUFTNHRsdjFOcWpCbXBacEVvRncxUkg2OXlzV3M4bFBLd3laSnNKUkRScnhTTTcwZktSTHF6NHlIVjZKcnRRU1FJYWVRMzF2bXN0NzY2UHBFVE50QUNWVmZyQlktd0xkQkNTYmZTWlNteVA5bUd6aFFxWURHSlczUHhSY2ExX3JZd0RINGxYWFJXX0tBWWVLUFBxYWFCZE5UZnZYNTM3Y3B4dVU?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T05:43:00Z",
-      "likes": 9
-    },
-    {
-      "id": "p_tech_news_3796181121",
-      "title": "Компания Apple готовится к самому масштабному запуску продукта в истории. - Vietnam.vn",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
-      "emoji": "💻",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSUZsS0dfa0dLeWw3aFFsTlF2WVFqcWpJTHUtUzJaUGJ1czVheUlSSDFPUzlzRU84VGVwZ2dvUmFJeG51Wm5QVlJpX20tOTN5bEFuekNTV0tldGZRSzlPQjVsUnZoRlJ3RExHazlBZjhqR3VSYXd0dFhUanhYakhnc1A5VQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-14T04:32:27Z",
-      "likes": 7
-    },
-    {
-      "id": "p_tech_news_3120610158",
-      "title": "Вьетнамско-российская международная офтальмологическая больница в Хайфоне является пионером в применении искусственного…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
-      "emoji": "💻",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOc094RlgwRm9XY3NvQkhwTDhLVHBUX1RmNzhob1M4enJudlNNR3dYeGxBb3dDWmt3RDlMbWh2dnpmaXJqa1NHUUg2cXBCVm9VMU9tT25falRjcW5HZG5ucnNRMUF4Q3FIeFFNb0pjekxIR3dMaktKU0tfY2pSNzUxR2tjanNRUjVWRy1heGc2Uk9DNGJ1R19adk5VeXRNbmlyTHFCR0I5SDJqd1BQVk1yeWxkSHlMdGxHYkdQTlQ4M2E5SktZVGd1ZGpZX2Y4V3ByWUFhTzdn?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-14T04:07:20Z",
-      "likes": 9
-    },
-    {
-      "id": "p_tech_news_3308885517",
-      "title": "Холодильник Bespoke AI KitchenFit стал вместительнее на 62 л - itzine.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: itzine.ru.",
-      "emoji": "💻",
-      "sourceName": "itzine.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYnFxZ1JidFQyWmZRM0wxcW55NWc3Tk8yRkRiOFFadTdBUDRkcFV5QW9CQmxpVGZia0hHeUp2UHV3aEJ3UG10S3FpTmp1Z2ZDdi1nYUZuSy1BVkdRdFJQUjNieUlZbGtCSm4yNjZxVms3M0wyWF9EQmI3bVc2aTFWc0Z3WWI0R3paYXFENms1Tm3SAZgBQVVfeXFMT1NfUWMzZmhwdGlHZUpkNndvbjRVTU1DMUtNQlVUUzF2ZVRwY2xYa3FRdkw5czA1Z0ROMVk2cGhaVzVwaW9XWjV1SU96N0pxTjZOMEpkUEhPN1BPbmFwUXJTangyNXlKTThyV0FvNmFOR0JlLXNxQjNpTHlPR3JfdjU5MlhZWGRlT29Oam5UNDRhb09ROFFfaDk?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-14T03:39:43Z",
-      "likes": 64
+      "publishedAt": "2026-12-14T08:12:00Z",
+      "likes": 43
     }
   ]
 }

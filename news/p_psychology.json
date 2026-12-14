@@ -1,9 +1,20 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-14T06:29:56.746114Z",
+  "updatedAt": "2026-12-14T08:58:44.785116Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_psychology_news_1593046882",
+      "title": "Психолог рассказала, как подавление эмоций влияет на здоровье - Газета",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Газета.",
+      "emoji": "🧠",
+      "sourceName": "Газета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LVF9ONG5YTjJsRFNZQXVrcUhOVkFzS2hGWW5hOXVYRWQ5WUhscUZWQUJib1FZMWtDRXNGVi03OURCem5sSWNNcFpiM3dFUEVBU21nUjJCOS0zN1JpYkZ3U2ZfeThhM3FWOVV4S3k3MNIBdEFVX3lxTE9ueXJBY3lyS1NfRW5qLUtOQl9wZTFnY0FGeUJDVU9NcXpUckVydUdwVEowSjRrVFAyVl9yU2xCdXJlMktuNG01QjAtLVYxNWNFSGZpeDNZbVY2dFd6NjcxWkQtOFdBWlZtbW1xZU5qaGhjWjdE?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-14T06:41:37Z",
+      "likes": 68
+    },
     {
       "id": "p_psychology_news_2970235813",
       "title": "Не опаснее книг и фильмов: психолог объяснил, как видеоигры влияют на поведение человека - REGIONS.…",
@@ -16,6 +27,28 @@
       "likes": 50
     },
     {
+      "id": "p_psychology_news_3264891796",
+      "title": "Психологи выяснили, почему привычка откладывать дела разрушает память - EADaily",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: EADaily.",
+      "emoji": "🧠",
+      "sourceName": "EADaily",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU0YwcFU3Qm1JbWE4MWdWWHRWX1FxT0UxQVdGbk1CN1hiZFFSRHNMdl92SERqTm5VVVNWeXBRY2NwRWh1YXVQVURLZGdmMGVMZ18xNll2Q1FmekZ1UENIVlJ3dm5tWkNCaEdZb3FtVTlwMnU5RFpvU1hvZmM3SlItX1ktMnB1TVIxVnhBOXMtdTU2SXktOWpEeWYyYm5NWE5OTXRidWEydzFDVjVKN2Y40gGzAUFVX3lxTE5MczZzVmx4ZGs0SFlYMkJSVHhSS1A4QV9mb0J3Vk5PZk54VWR1Z3ZTdVctU2tVaHVQOExwYXFhVmYwVGVUR3RtLW05Ykt1TmtPMFNSeDAwcDVzVjg1SmJiWFlFSEkydklsX0wxV29ZRVJraGZEVEZ2VC11MnpSYWN2VUpRdTVWNFhGQVN1T1oxeHBNWERBejcwNEZNTVpRdFV1NzVWdDU3WjJtelV5U1pVMU5v?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-13T23:19:00Z",
+      "likes": 8
+    },
+    {
+      "id": "p_psychology_news_4022592257",
+      "title": "Психолог объяснила, как формируется коллективное настроение и почему чужая тревога заразительна - Ф…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Oxu.Az.",
+      "emoji": "🧠",
+      "sourceName": "Oxu.Az",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNndZcFZQc0VDemJETDMyZVJEdlI2cFJaNjdPZHQ5VmhzT1BVLXZ4bndCNVFrUTRiSVpnbm5xYXlVZkI5ZzJwYTBvOU9aMnhQREhJc01STXlMQnY1SHlJdFN4eXdjNDJJekctQ3lzTXFib0xmQ3hHNjZRdWhYak5jVTNXQVMySDJyZzZydkxmSFNaeFQ3ZDNabVRoVXN6UjRZUmk5SlQwcHhTcFRTT1pLLWNEZTFYM0dOS1pncnllMGRkQldIU2l4OWV4aw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-13T22:39:00Z",
+      "likes": 41
+    },
+    {
       "id": "p_psychology_news_1116632976",
       "title": "Кто такой равный консультант и почему сегодня ему доверяют больше, чем психологу? - Психологическая…",
       "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Психологическая газета.",
@@ -25,39 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-13T21:00:21Z",
       "likes": 78
-    },
-    {
-      "id": "p_psychology_news_1906267560",
-      "title": "Семь скрытых проблем людей с высоким эмоциональным интеллектом - Cursorinfo",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Cursorinfo.",
-      "emoji": "🧠",
-      "sourceName": "Cursorinfo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY0NXaWczbkdEODFMdUlDdkU0N2pVYkp0RUxrMzhRTXB1Z3FLREtxNnVzQXYwYkFUemtocEhTRGlDZnpCdDEzeVhSR0tRcExnTk5qME9nRms5LTgwVDJLMTRHMm1pWlRyLWhTY0p4UjN6R09KMGZvX2ZqV21sVEEtWkN0aEdwU0ZzY2FfczlpdHVvckR2LXktczhMTG9KZ9IBowFBVV95cUxPekVxY0Z4UTdpMlFJeUhrSGxSQ3p1bmNBVU8ybjNrMjFpSXAxT3N3YU9ad2RyOFgtQ3FQSkhUSHJXUGFpdmtCQVU1YlNXbWtxVEpVYnlfaGd4VGVDbDJTam1HU3oyLXVzMU9UaFVmTDdGSmYwdEdhSUhuRWUxdlR1Q1hpajFHejlpMHYxaTVaZWI4MWtITTJaNFlKaC1WZ0dNRVdz?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-13T16:02:53Z",
-      "likes": 92
-    },
-    {
-      "id": "p_psychology_news_2491070743",
-      "title": "Психолог объяснила, возможны ли отношения молодых мужчин и зрелых женщин | ОТВ - Новости - obltv.ru",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: obltv.ru.",
-      "emoji": "🧠",
-      "sourceName": "obltv.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNajJiWld4a3FOY3VsVWJJdjBEdFRFdlpEcDdnQzNZdkVCeHVwNU1TaUh3ZlNvNXZrNUdyNjNxaFBTU0k5QTk2bHlNNzJTZ2dvUkpJWUJ2SjBJeEZiRzFzc1Rrc2VsbW15OE5tZlIyRExBVDFDT2ZtMnEzSEpZd1lZa0FjTjRrYzlOaGZOckFZQkQ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-13T10:14:00Z",
-      "likes": 20
-    },
-    {
-      "id": "p_psychology_news_3166191686",
-      "title": "Как достучаться до близкого человека, у которого есть зависимость и он не видит в этом проблемы - Р…",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: РБК-Україна.",
-      "emoji": "🧠",
-      "sourceName": "РБК-Україна",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQlNZVjFXLXdnMV92ejBZUnVmeGVjdkl2eGhEQUN0YTZhcE1mYXNCYTJVdlRnU2RfcTVud3E0STFvVGYwdWw4NkpFeXVzeF8yNkR2NGRGRk9JLWREOVFyam42QzFRZVhyRUNtN0M5SVpsMjBFNW5mR2Q0THBwYW1kMjQtaGJ4Z2hESTJsb3ZCdlZQU1lPeXgyaWZpSlJTWTDSAaQBQVVfeXFMTUxuVVEwbnUzOWhwaUpOSEp0VUIwYk50NjRfYTktbjZ0S1BBc01KQUk4dkQtcS1CalFzbkZUTmcxVHBWMXFoTjhUSjlRc2czX29uRTJuYnpSRVdldDVodnB3NGtoMUZjVk9RelhjUElTT2s1OGNuamNsUE04Vkp5QXNJR2Y0NV9kX2tHbVQ2enE1Ym5pNjVhOHBfMHlhUlRRbWtpR2g?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-13T08:12:00Z",
-      "likes": 60
     }
   ]
 }

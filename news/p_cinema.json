@@ -1,9 +1,53 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-14T06:29:56.746114Z",
+  "updatedAt": "2026-12-14T08:58:44.785116Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cinema_news_2246629550",
+      "title": "Какие документальные фильмы смотреть по ТВ и на платформах с 14 по 20 декабря - doc.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: doc.ru.",
+      "emoji": "🎬",
+      "sourceName": "doc.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWkNEN2paTENKS1Yyd2FWS0dXd1YzSWRmX1lSbnlTY1lDMnNuSmJNY01pczN4cktkaHFwYlFRU203US16ajVpNXRzaFBLeVBqcm1HTU15bGdVaGZBdnlDSUxfcS1Wd2g5Q1BubWFnS3R1UFpZZUh2OWVneDJtSEhfd0NsRi03SW5SbG5QR0hxWkhPa1RDRkE?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-14T07:41:15Z",
+      "likes": 28
+    },
+    {
+      "id": "p_cinema_news_816722551",
+      "title": "\"Кохання та полум’я\" 3-й сезон: будет ли продолжение сериала - Novyny.LIVE",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Novyny.LIVE.",
+      "emoji": "🎬",
+      "sourceName": "Novyny.LIVE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcHZ5VURoZzBla2VpNGh5OVg2YklTUXROWUhCOVhIQVFhb3R5aDRYNUxtemhDelMxdnd6ckJkS0tBbWNmYU9wcnN1bmFTVHZGMDZWcktsbkd0eVVmOWoyRDZyVG02dkRLQWNwVU03UmJVMGsxWFBmSkQ3TjZFUkpCTmNuZVpIRHRpdDJHRFJOYUZpOVI2MUVwbFBIMVpQYzR2OEHSAacBQVVfeXFMT0RzRDNpS2paODZNTFN3LXAwVTRGTk9RQmhjN2d0ckJrVHpLTnF0ZUkxdldRQXBMQ2t5cWZFVF93eW9ZNDV1dWZ3bzk2RHppOE5zZXNMOHN2cTdXd3FTbzg0NGtpUzRGTWFGZnk0Zi05UlJNeEpjZmhOMUxQalJjb3NDQU1mb3pfZUdYTWFfLTBud0c0OER6Tm8tR0N2am5nRk81T29BSGM?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-14T07:30:15Z",
+      "likes": 75
+    },
+    {
+      "id": "p_cinema_news_1944813279",
+      "title": "Крутые повороты на службе и в личной жизни: на «России 1» стартует 26-й сезон сериала «Тайны следст…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: tvmag.ru.",
+      "emoji": "🎬",
+      "sourceName": "tvmag.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONWlOY1ZjVy1wVkcxOHNvVWVUSzFqNlJyemp1ZUR4NGI3X1M4VmRRQUVrd2NFZk5OOXVtNTNfMDF2bFNyOWhxaGZ6ZkwwWlZFdWJpaEstNEtMYS03OXpFWGZBYUlxT21CbDlyejY4TlZLR1ZjamVzRDYzeWUtWC13amV0QWtnOHQtRUJXckFacmZNQWFMQWZqaXBvRTRhaDZhd2g1cUsxYWlkNk0?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-14T07:06:44Z",
+      "likes": 3
+    },
+    {
+      "id": "p_cinema_news_1341252521",
+      "title": "Лучшие фильмы и сериалы 2026 года: выбор критиков TIME, The New Yorker и Variety - nokta.md",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: nokta.md.",
+      "emoji": "🎬",
+      "sourceName": "nokta.md",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZlpEODFkM09pQUw4aFY5MmhWSXVwMm1fMXZzYzRMVm1uaGpsamc0Z2hVYnpaVVZOa2RuSU82NVpLeDNwT2pNMGtJeEF5bDd0Q3FYamNEczFLd2dmMnRKY0FiVm9keXRBVm56RGg0cHFKcDhiV2wtRy1TYTJzNzdIazY3RGhDc0V1RFE3X2NZX3c4YndSNzRLTFhPMHZSUQ?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-14T06:33:36Z",
+      "likes": 12
+    },
     {
       "id": "p_cinema_news_2203305467",
       "title": "Казахстанские фильмы установили рекорд по кассовым сборам в 2026 году - Azattyq Ruhy",
@@ -14,50 +58,6 @@
       "tag": "Кино",
       "publishedAt": "2026-12-14T06:17:00Z",
       "likes": 39
-    },
-    {
-      "id": "p_cinema_news_3854295050",
-      "title": "Джоан Роулинг пропустит мировую премьеру сериала о Гарри Поттере: какая причина — BBC - Дзеркало ти…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Дзеркало тижня.",
-      "emoji": "🎬",
-      "sourceName": "Дзеркало тижня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcmRUd242WldHWWtHVlhFYy1hSzc1a2FxakhPYk9DdHMwRjhDenY5c3FHZENmV3VVZDFHUUtyMXNvVDNrbEdJZjZ4VnFxVkgwZjRBbmpQWDdUMmtiQzRMd1lRY05Hall2TlpWNnNpWjJnWXRubWhDOUZIOTBkdmh4cFRGc3NNOTVIdGswQlhGRDN3WjlGTzdyZ0pWTjFDMHEzYlBablNJQ1FNektXcWJYazJ2YnVYTmdHeGs1YlllVWxmbjBX?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-14T01:54:00Z",
-      "likes": 61
-    },
-    {
-      "id": "p_cinema_news_3182647374",
-      "title": "Самые ожидаемые фильмы Берлинского кинофестиваля 2026 года - DW.com",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: DW.com.",
-      "emoji": "🎬",
-      "sourceName": "DW.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbXFhZEJnYzdBTHAwTVE2WlFvSW9JaThlZzY5NHFQd3pMNDVNYTZCa3JtTHZoaU9zcGdBMnQ3SVZIT2VQVUJXcEJrWUVJT0Q2NVBmMnI0N00wVnZiNmhvY1RTX3pnY0Z6MnNVVGUybXpZVjhHZmhPVzB6aTB1eXZKQXlUdGdzcEQ0MmE2N2dydkZMRUZq?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-13T20:48:28Z",
-      "likes": 31
-    },
-    {
-      "id": "p_cinema_news_3785029380",
-      "title": "Лучшие фильмы и сериалы 2026 года. Выбор TIME, The New Yorker и Variety - Телеканал «Дождь»",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Телеканал «Дождь».",
-      "emoji": "🎬",
-      "sourceName": "Телеканал «Дождь»",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNXhTQ0VEdzlnQmxaaUN3Vm1pQjJkdDJBNHd0Rkd5NXJkXzJHcDRYczFCR1p0ZTJBM2MxWVA0ZHpJR0Utc1lFVXNuMU9PUlJDSmNQMlBtWUtjWTJ5Qk5kQmNvay11NHkwclNDNTNsXzRqMEQwQXFMMS1tWjk2cWZtM0V6bXhjd3VBbWtOWDdEaFpWZmFSRlZuR1h0eDY5eUQ4c3lB0gFDQVVfeXFMUFJlUktNLU9EbV81MkVWQWw4QlU5SWlST0JEU2dlbWNNM0VJWmFvaENIbnRQbm9TeWIxT0l1MW96em1Idw?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-13T19:27:55Z",
-      "likes": 4
-    },
-    {
-      "id": "p_cinema_news_3217428669",
-      "title": "Проклятие неваляшки: «Родная кровь» — (не)настоящий хоррор о (не)настоящей семье - Кино-Театр.Ру",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
-      "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XMnl5dlFjaHJpdFBuNWZlcHlvODUwT2NEVi1WanllZWNqWkRGNl81QWZuUHJuMEZIRC0zdW9jODUyLWJMYnZaV19sNWlJT1lqR1psWjZB?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-13T19:09:39Z",
-      "likes": 71
     }
   ]
 }

@@ -1,9 +1,20 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-14T06:29:56.746114Z",
+  "updatedAt": "2026-12-14T08:58:44.785116Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_2992488802",
+      "title": "Засуха принесла британским фермерам большие убытки и худший урожай за десятилетия - Главный Региона…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Главный Региональный.",
+      "emoji": "🌱",
+      "sourceName": "Главный Региональный",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPazk2QktleWVhZTljTTRPaTNpR2htY3JoZUpaY2djLVd1bkVnRWo1MExIOHhaYlZ6STR2UHBlQm1Sc3FaWml0ZmVzOUdLWXlmT2llZV9Ca3ZWZ212UDhldURqdzNwdjd0Wl9yR19qU0hLSktZNWJKRXVETWhaclQyRzZGczVpMVFJaWtMVFQ4clVKNTA?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T08:35:35Z",
+      "likes": 63
+    },
     {
       "id": "p_gardening_news_2005838013",
       "title": "Лунный календарь садовода 2027: благоприятные дни по месяцам - МегаТюмень",
@@ -45,19 +56,8 @@
       "sourceName": "Usolie.Info",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE16WFRCTllHYWpsYm4yV2kwQXdEUlAyNVA5QTBJUzlna1BzYWxNTWNDTU8teHZfcm5ZUkZqVVFNZDBwU01Ya3c?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-14T03:11:15Z",
+      "publishedAt": "2026-12-14T03:26:49Z",
       "likes": 44
-    },
-    {
-      "id": "p_gardening_news_4255607350",
-      "title": "После провального лета перехожу на эти сорта томатов: созревают за 100 дней и не боятся прохлады -…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: PG21.RU.",
-      "emoji": "🌱",
-      "sourceName": "PG21.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBFaXE4dmt4SE9BWVlRS25MSHJrbWE0NEllRE1pc3BBM09TZE5VWWJCSnpCM3V6M2tGNWcwOEI0bw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-13T22:45:31Z",
-      "likes": 8
     }
   ]
 }

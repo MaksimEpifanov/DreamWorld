@@ -1,63 +1,63 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-14T06:29:56.746114Z",
+  "updatedAt": "2026-12-14T08:58:44.785116Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cars_news_1416262831",
-      "title": "Какие кроссоверы можно купить в Казахстане со скидкой до 3 млн теңге - Inform.kz",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Inform.kz.",
+      "id": "p_cars_news_913345215",
+      "title": "В России начались продажи Lada Aura с мотором нового поколения — более мощной и дешёвой, чем раньше…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: iXBT.com.",
       "emoji": "🚗",
-      "sourceName": "Inform.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUDBqV1ktQlhhUlR4SXEyQ0FUTHdHZ2hkTUwtVFkxYm5IQnhOQ2t5U3pZLW5KNU1ubElNVFR6THlmVWphdzltdXdvNU9lSk0zZFQ5TWxsNThhSjVyZHFhODdqS2JlM1Y1OVUzU2FUdlEzZFNOOFVKNXV1RE9sbFBDMDh6eUlEdWxhYmJ4SVVTMnlsTUZzaE81dTZPblVmTDjSAaABQVVfeXFMT3I1bUh3cE5fdFJPbmtsM3lBd0ZCbXlhbTM1OV9JcUhjRElmeU5zM0ctVmNnbFItc2pLZTJCaUdid1N2VDJBcmhsWWNFWTVDUnFZQzlGcm95X1VqbG1pZnlGRm9vVUp3U1BkSTgzSURaanZxLW96TndGVXdrc2xMamZub293dkFhWlMxdFQ0VWdiRk1UY0dGZ3c0NmJPY0dPTg?oc=5",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOHhWc3ZXYndtWDYySXhDQUVMQmpoUW5BWmctQ3dOVmYyMXBKUGVVbmt6ckxPMXFEODJLQV8xNE94TzRFckt0dHJkSVRXczlWbWI1UEUzYWdycjJvQmxrdXk0TzlnbzI4V2ZURUlvM2ZkOWNzWld2YkQtZDhhM0VlNlRIR0pxLTZWMHRCYl9BRl91b3laMEhTcDZNLWdsdVRuWUV3ZjFoWU9BWGN2ck9TTHFNc3g2Ny1VcGUxYTVoQnnSAcYBQVVfeXFMT3g0U0s0OXA1YzM2OUZtdFowRjVYZ1JpdEtkNDhwS0MzQXVLaENoenpRXzFZSlBsUzZCMXBpTUtGTWJFQlk2aUExb3JaVXhZWDlrNVZBTmNEaEVqU2IzN1F2bDlQU1dBT3lwOTZ1Z0k2QUpWTGo2aWJFbVZERF9wblZMdWFvOFdVbUwzRGFNYVdDa295Z2pnak1fVjZMa3h2STdWaFEzREpPV1NCOEVmVnZUOUVNWXNYUFg2S04yZ0hONkliNUhn?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T06:26:00Z",
-      "likes": 67
+      "publishedAt": "2026-12-14T08:46:00Z",
+      "likes": 61
     },
     {
-      "id": "p_cars_news_579723231",
-      "title": "Changan начал распродажу трех моделей в России: сколько стоят UNI-K, UNI-S и UNI-V с прямыми скидками - Автоновости дня",
+      "id": "p_cars_news_409570657",
+      "title": "Седан «Лада Аура» обновился и резко подешевел: сколько теперь стоит «Лада» для чиновников - Автонов…",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
       "emoji": "🚗",
       "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIaGFSSGx0RWw3MGhCaWdjaW9EUFZOLWZDZlNvWmdwS2FQM3NlOUJTaU5ZRGtxVHpDN1NGRnV0VjFQY2dUeG1nVkJramJuUkMweWFlWFdFSlgyWnJCOGYzSnV30gFnQVVfeXFMTTJ0aWZqdDUyT1VMeEFQOFRTS3V3UzZhMy1LWnRQT2s1X1dmNjZSMExSUFQxUEtzaHBZbEJ2SmEyQ3lBSlhDekF2bFNkRzlOT090MUN1MENIUjFBX2t5cHVBY0ZvSFhpUQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2cFhDc0tHUDlqanVUSno3NDNtT3EzQzFndmFvc3d2UzBsNGtoYkNuV0pXTTVTd0RxYzJTLTVGM2thc3dLektRZ2h5Z2Z0QVV3RUk1aFpYVjlldUNWZDBfOU53VW96ak3SAWxBVV95cUxNcWFxdktack95OWVTX05nZzJTc0xhWEVaeEYzWkFtR3l0YXlnekhmYWFZalB0c2VjVGEwdFZyamdmQi00bktxNGRTWW5yQ1J2YURRaHR3TnI0R2RqY0JlUGJvdUpuWk1QSHVQRzI?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T04:38:24Z",
-      "likes": 33
+      "publishedAt": "2026-12-14T08:30:00Z",
+      "likes": 29
     },
     {
-      "id": "p_cars_news_3664538328",
-      "title": "До сотни за 3,9 секунды, до России — с тройной наценкой: в Москве продают электрическую Audi E7X -…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: NewsInfo.Ru.",
+      "id": "p_cars_news_590890895",
+      "title": "Секретная новинка: в России начнут продавать новую модель Belgee белорусской сборки - Автоновости д…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
       "emoji": "🚗",
-      "sourceName": "NewsInfo.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40eXViNm5lOFgtZlZ5TGRkNmtQclFUeFBjcVFqUEwtQWxmZjU4LVJib09jVU5TMnF5NktCQmMtSGpNV1lxMGFrTko1ME9UdXVzb25CSzNpRWRxUEJmSUU4bGhn0gFnQVVfeXFMUDRpT1FHQnUzUWpRWEhPSHRGdzdtblAzR0NMMkZJWWF3b3JvN0FFVGlkTndHMGdrQ3A0cmd5RHRuNmdYQklEQzVKZGNIRmlOdVlsQU5CZjcxc3N1QkcxNDdKRmdwU0ZFUQ?oc=5",
+      "sourceName": "Автоновости дня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ma3JCNV8zbG1qY1hvQ2JXSm5aTTlGdDNLUEh0cWo4LTNHbmJURFhxZVBpdy1mN2I5Qm1fZmxScG4tWXpYNkg1TmlYTlR4UmdJVmwzSnZuQjbSAV5BVV95cUxPV2FBVjYwVmtZRlktWWN2ZU1pTzcxQnNCM2Y1czREd1J4cmxuZi1Ydk8wZmRNTnFLQms4clBTaE5VbnJmYm9Fd0pLN3hIUXpIckx0VjZRaS1jR1hZYjhn?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T03:06:34Z",
-      "likes": 16
+      "publishedAt": "2026-12-14T08:11:55Z",
+      "likes": 35
     },
     {
-      "id": "p_cars_news_1028843364",
-      "title": "АВТОВАЗ раскрыл особенности защиты LADA Azimut от шума и вибраций - speedme.ru",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: speedme.ru.",
+      "id": "p_cars_news_2475868021",
+      "title": "День заботы о клиентах Hyundai 2026: выражение признательности клиентам и предоставление всесторонн…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Vietnam.vn.",
       "emoji": "🚗",
-      "sourceName": "speedme.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLVlCODVGSjg4UkoxRHR4a0JBaFFNNGdWb2VFX1Z2LVZGQkZRREdIRmVHTDRaa2lQU3Z3Mk1RLTBRcjA0blNzZXc3Z0RqODBOd19rbXRsRnNsNHBLWl8zcGhhN3NLSC1ndldDVGxBWUN1VjZ2QXc1YjdOVDZWYVZWb3hDQWNlRnVmT2FfSk9GRFZDaTgtbWVWcFlFR0twWG9XRFlEZlpn0gGqAUFVX3lxTE1rMGpjZFQ2MUFoTHRua3BBWmZWdnFsbFhxX05NdVU0by1relltZF9yWENSZnNfZVVmTkZkaENwbVNMeTdJZl9rV01iOVJNcmF6V1VZRUNhUDE1S2NTVkRkUmJYMFpGbkN0blM4d08zc0RDbEtNQ0xVT1dvNkpQeWVrRHN4N3FBV2hhSW1MMHFCampKaERuYV85TnVoR2hsUm9uQkZlTnJUTUtB?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZlM1UmoxalhfMmY0SF9LX0lRbzJZd25yWHhVbi1fTWJncFNxZEEzYWZ3M1lxQnpSUVR6VDRIUEN1ajB2QTZfb3FHZ3BPSk56YUdRYkktbG5pYndHM2VkTWM2MVBDV2lZdlBGc1hPNllhOWdBWHdwRDVlNU5vaGM2M01zRGdFQjRKb0xoNmg2SjhFb0dTbnZuZUFn?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T00:31:23Z",
-      "likes": 71
+      "publishedAt": "2026-12-14T08:04:32Z",
+      "likes": 5
     },
     {
-      "id": "p_cars_news_424153419",
-      "title": "Geely Coolray I Рестайлинг 2, 2026 - Авто.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "id": "p_cars_news_2567371129",
+      "title": "Запас хода до 520 км и готовность к зиме: в России возобновились продажи отечественного автомобиля…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
       "emoji": "🚗",
-      "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ2diTlJralVGSGIydXdYcDVnTTF5Tkh2UktfMzhMTXJVLXVNNUhDT2hzUWt0ZnIwQXgxR3M2OVB4WmFYT3l6WVBYT1RlZ2x0Y0Q4WnluRGNZZTZkU25ocko0S3hnNlZWT1l0dlVWVUNidlJYVDQ4Y1J2NkFhMUpRVUltcEhJY0ZfSFR3?oc=5",
+      "sourceName": "Автоновости дня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnUjBhckpvRmlta3JBVlU3VXBBYUR6dHpWLUgwdGpqRFZGandHM0tCUWpwcVdjOUV3YWxHUno1MjNTSUFnQVFPX2FHc3JNLXdpclRBV1g3RE9uc1N6bFIw0gFkQVVfeXFMTlVJdmxTYTIxc0pZRERVbVBhNDBfdWdTdUJUTG9lb3RTWXB4Q29kU0pnUVZheXZUejN3d3FLSk5ZYlJNRDRnSVNFVE9udEd5RGpPT1Vyeld1WXJueXBrbjZOeHpxNA?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-13T23:48:45Z",
-      "likes": 26
+      "publishedAt": "2026-12-14T07:37:08Z",
+      "likes": 70
     }
   ]
 }

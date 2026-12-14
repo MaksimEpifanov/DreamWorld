@@ -1,63 +1,63 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-14T06:29:56.746114Z",
+  "updatedAt": "2026-12-14T08:58:44.785116Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_1321984532",
-      "title": "Добролюбовка приглашает на День новой книги - газета «Архангельск — город воинской славы",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: газета «Архангельск — город воинской славы.",
+      "id": "p_reading_news_1832609554",
+      "title": "8 млн читателей и бум аудиокниг: чем запомнился год в «Яндекс Книгах» - iXBT.com",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: iXBT.com.",
       "emoji": "📖",
-      "sourceName": "газета «Архангельск — город воинской славы",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCWHdvak5VRkhDRDV2elFJenYxXzJpLXFJWVRYSnVaeGhnYU1SbHI0bXZXcDQ4aHRPNFY1UWo5NzZzb0hYWndac2hjOE16ME85NXNpSHc2LVBzUEpaOWFockhpYmQxeHhUN09RZ2ZyLS1DdG9GVHJSRQ?oc=5",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ0ljejUxZ2pOY3FJcEZ3WjR0el94YkxUbUpqbjRwdUJxODJPdHdiRGhVak50V2VoQURYNDktczBvbWtXb2NRLWZ4VWZGSFJQcmFzd0hhM0hua3U4R1RIdU40bGNkNXhNN2JMRlJnV0ZPTjBkUUZTbkJpUkU1NlBaaXc3Y0k1SUl2N2dKb2lnd2Z5Ny1UYXo1T2YxTGxRaDdxNFBVaUFTWi0weEpBc2JZ0gG0AUFVX3lxTFBpeWVRamt6cFFfdFFKRS1JbFEyVmp2bWZHZHBoRHBHQW9pa3ctWGNYS0tOQ1p5enBuRlhHeFlQazVoNmJTT0ZQU1hDNnVIQlZ1OUF5d2E5MUxHbjQzSmRUS3ZseHlmQXlGSDRQWnBfaGJzeVl2eklhbnMxWWlzWk13cTQxWS1fZ1drZFRBUXc4NVQwbUxUREZIQUkzeVJjbndqTjJRb0RWOVVJMGZKUkpYM3NNNQ?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-14T05:59:22Z",
-      "likes": 36
+      "publishedAt": "2026-12-14T08:48:00Z",
+      "likes": 57
     },
     {
-      "id": "p_reading_news_2385552775",
-      "title": "Шиткинской библиотеке — 100 лет, её зданию — 70 - Тайшет24",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Тайшет24.",
+      "id": "p_reading_news_3889616016",
+      "title": "В Тривандруме открылся XIX Фестиваль русского языка и литературы - ФОНД РУССКИЙ МИР",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: ФОНД РУССКИЙ МИР.",
       "emoji": "📖",
-      "sourceName": "Тайшет24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41SmhQeV8tUXNIc1VaNU04WnBDejBXMXBROHg1Z2tldDNDYzlzM0VGclVSOWwtTzZsYmhCVnhxekZDMzc2a1N1YU1sSllBYVNqdlVjSkNoNnF4bmRzb21CNzlqN2FMa3N6QkNtUWM0VU9PcUlTN0E5dg?oc=5",
+      "sourceName": "ФОНД РУССКИЙ МИР",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lOE9yOGRTRHNsX2UzMjY2RzRGWWJla2RZSFBDTTdkYmtMSXltU3NkZ3Z4Q3JHME9CdG9ZMHBxRzgtMUlIRXJaRXhmdUVITm8?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-14T03:35:46Z",
-      "likes": 53
-    },
-    {
-      "id": "p_reading_news_2461663869",
-      "title": "Библиотечный фонд ЛЦБ пополнился новыми книгами - Grani.lv",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Grani.lv.",
-      "emoji": "📖",
-      "sourceName": "Grani.lv",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVHR4WW1vVTh1YW5oVUI1ZlNwSXBfOE1aeTUtZXJrTml4Mk9WZ041VzlSWXBvNC1wTEJVMWU3R0RqaS1leE5aT2FpZWRkeWp5a2QzVzlNUkdIZnRKemctN2pJQ3haRkxON01kdGEtU2swd2dSWTBPVUVGSUt3YWU3ckg2TkwtWVlCS25FcmlTVEJRQm4wTkxJ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-14T03:16:00Z",
-      "likes": 8
-    },
-    {
-      "id": "p_reading_news_2634059749",
-      "title": "Продюсер Рудченко: выпуск книги вряд ли вернет Долиной расположение аудитории - Дзен",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Дзен.",
-      "emoji": "📖",
-      "sourceName": "Дзен",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAtMFZfRGYySXpYQk9OMVBQbTBNSnJWZlJZcVpWc2M1aEhzOWZiQWM2ekR3cEJpRS1kTFZJa1BMbWF2cGQtbmNzRUhR?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-13T20:00:31Z",
+      "publishedAt": "2026-12-14T08:41:59Z",
       "likes": 32
     },
     {
-      "id": "p_reading_news_3359550403",
-      "title": "В Запорожье состоялась презентация пяти новых книг местных авторов, изданных за счет города, — ФОТО…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Перший Запорізький.",
+      "id": "p_reading_news_2084499328",
+      "title": "В Подмосковье состоялась презентация книги «Ислам в России. Наставники Российской Уммы - IslamNews",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: IslamNews.",
       "emoji": "📖",
-      "sourceName": "Перший Запорізький",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNC1xVGZmYjQzbnhBejRaZXRrRTJnZlo0aTN1V19keEs3cGw5WUMtdkd4THNrT2xLZ1k4RWh5cmlaNE42VnZ4d05XMV9jSk55OXhpUE5JLXV5Q29wd29kZm4yeU1DMXhGbmxLYmJhaTRjajlhVndTWThCZFA5ekJWWVdzbk1vY1pSaWV1WHJ5aV85cWlUcGNLNkVwNUlWcl92QjV4VjdfU1hybkFxNVYwakxLeExNYzBacEHSAb8BQVVfeXFMTWZLZ3h6NFJFMzBmMThONTdQN3BPRXkyd3JUQzJCemhGRkt6SGRfeFozMGNKM2x6ZUNGRWhnYUQ3TXhRaXdFMHc2ZGYtcTJrYlBPdUJxODV0aDBIYkhmV05UWXBFQVZ6QTlIQkpvSTk5VE9IOG5FdmlwaFl5X1ViOUpZaXp4b0xlT3dnRlFlUkp0Q1RqWEpqRWp1TlplelRoLTZXeWNqQVFfM1VFcndZTEVKamxOYVdHZk5qSjByZlk?oc=5",
+      "sourceName": "IslamNews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYTBmTng1NGxPS1lMcmQ5LVhscTNlOVpzVGc2T3RVaTgzNm9tbDgzWWx6c2tvQ01RZlZPZTItWks4U1NWa1F1bVNrZE0teWNLNFRTZm10ZUlJNkJJb2NpYW9qWG0zXzlsUHhGdzhBNk1yWFp1ZVZzcjZxSWtoaEU5OUc0WG1ITHQ3ZklsMjRZTFBtMHByTEdNMlpJWVF4RVhZTnR1aWtwV0JnV0RIbFhZaWhUV0dvVnd0?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-13T15:15:10Z",
-      "likes": 67
+      "publishedAt": "2026-12-14T08:30:09Z",
+      "likes": 58
+    },
+    {
+      "id": "p_reading_news_3085282756",
+      "title": "День Героев Отечества отметили в РГДБ - Российская государственная детская библиотека",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Российская государственная детская библиотека.",
+      "emoji": "📖",
+      "sourceName": "Российская государственная детская библиотека",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGWjZneVhOMGdoY0pvTWNCTUJwS01PNFlyc0ZYalFZam9zeXJ3eGllV00ybzV0TmZVRk5sSE9QQ0x3dFpORV95RWRNRmdUVi11OEQ5NHdZQ3lDbTVCcnRDd2VRYnE3amhWelB5VGJkMEcwUDJLSFg4eg?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-14T08:23:29Z",
+      "likes": 68
+    },
+    {
+      "id": "p_reading_news_1405695849",
+      "title": "Книжные выставки, посвящённые наследию персидско-таджикской и русской классической литературы, откр…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: ФОНД РУССКИЙ МИР.",
+      "emoji": "📖",
+      "sourceName": "ФОНД РУССКИЙ МИР",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBoMk1POW5sRFNWWkFmRDJmVklfLW1NV0kza0p1RGZZcGlDLWFjNlNEZlBPQ1JTN25yNVVfYzZ5eU1sWVdNSG8wV1Fn?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-14T08:14:39Z",
+      "likes": 28
     }
   ]
 }

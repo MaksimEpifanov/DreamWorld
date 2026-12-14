@@ -1,9 +1,42 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-14T06:29:56.746114Z",
+  "updatedAt": "2026-12-14T08:58:44.785116Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_volunteering_news_1799872663",
+      "title": "В Башкортостане волонтёры получили швейные машины - Панорама Башкортостана",
+      "summary": "Помощь людям, приютам и природе. Источник: Панорама Башкортостана.",
+      "emoji": "🤝",
+      "sourceName": "Панорама Башкортостана",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObk1NQ2lDQ180VnFaN21pbVF2NXNtTXFMWFk1ZUd1Nno2RjY5ZGhIWlNpRmZxTHY0VkV1MW5DdThURldZRlpNbURmQTdKaEtOSEEwcVhnZ2lIQUFuX3lIcE9iVE5RRUw3OG91MEtLSUJMREpWMkZEYXNVQnJDWXVNWFR4UzdENklpdXgtakgzVHJzLTRWclhaUnZsekowMm43UlRKeU9YUEY?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T09:01:00Z",
+      "likes": 54
+    },
+    {
+      "id": "p_volunteering_news_3431913034",
+      "title": "В городе Шахты завершился фестиваль добрых дел «ЭХО», приуроченный ко Дню добровольца - Шахтинские…",
+      "summary": "Помощь людям, приютам и природе. Источник: Шахтинские известия.",
+      "emoji": "🤝",
+      "sourceName": "Шахтинские известия",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYVZvZ0VMSzFwQWpwVFowU2VHNHk1SkZxR3JmWS04di1ZVVFNRG4yaEZJOUVWNnBYaDNVUTRkVXhEMXV5b25pekx2aDV4cmIxY0ZFTTJQV0l0RjFwLWtoRTJ3MHYyUy1kSEM5Y21SbGROTjU0T2VYRVBKd0x1MDZ3VWVsbXd1alIxTzlJWFJCUVBCdUpMUl9IalRLeVlCbXRveElIQTNwd28zTW1WMHJCSEdR?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T08:13:53Z",
+      "likes": 73
+    },
+    {
+      "id": "p_volunteering_news_3313294507",
+      "title": "Выгуливать собак, навещать пожилых, помогать спортсменам – где ждут добровольцев в Казани - Добро.М…",
+      "summary": "Помощь людям, приютам и природе. Источник: Добро.Медиа.",
+      "emoji": "🤝",
+      "sourceName": "Добро.Медиа",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTW5VNVBrdTl5RHpuMlFGSVZ1Ml9DcU1hQUs3VUE2SGdfbHJfNlVpcXNKdzlVSzlnYk9keEx2TUpBU3g2QUQteXJiVkZQWXhJSXNLX2s4cjlYd1o1YzdzMFZ2M2F5c1pMZ2U4WUl6Q3ZHRnRwem1XNHMyTFV1dk5BOTNIVi1ic3dERW5sVDQ0eVdYdw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T08:07:14Z",
+      "likes": 12
+    },
     {
       "id": "p_volunteering_news_1407788331",
       "title": "Илья Щербаков отметил значимость участия региона в крупнейшем добровольческом форуме - Пензенская п…",
@@ -25,39 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-14T03:30:03Z",
       "likes": 79
-    },
-    {
-      "id": "p_volunteering_news_308319545",
-      "title": "Золотой волонтёр Зильда Савченко встретилась с учениками школы №4 - Новости Высокогорского района",
-      "summary": "Помощь людям, приютам и природе. Источник: Новости Высокогорского района.",
-      "emoji": "🤝",
-      "sourceName": "Новости Высокогорского района",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEt4Vlg1cmVvQXZKdXN0cjVJOFFmZTI4SHRDVUZKaUpPVVV1MU1DaVRGV2ZWSTNIbExPa01xYklNZ2I3WXhYbWgyQllTRjJTYVRNS1hlajFkMmJsVEIzcGJYSzNRblltcEgyUFc3QUJ2YVFoV0IzR003WGlKY3JiTUluc3hXYnFOc2ZfeUhSdVRBdm0yWjhndnJCNl96MWhhZmRWV1hfdjhDR3BP?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-13T15:26:06Z",
-      "likes": 75
-    },
-    {
-      "id": "p_volunteering_news_3622928652",
-      "title": "Команда ЮАО отправила гуманитарную помощь детским домам ЛНР - Единая Россия",
-      "summary": "Помощь людям, приютам и природе. Источник: Единая Россия.",
-      "emoji": "🤝",
-      "sourceName": "Единая Россия",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVHN4ejZROWxCa0M2cEpOX0ExNlJteXFOQkpfSnY0QkdzRmhrUEtPNmdTRDNrc2IwZ2R1dU9jM3ptQ2h4UGdDOHVuS2N0OWI3TTdoMXg3YVVHY1A5T29oQ1dVY1JoU3RHaVpteDZOM1FGNEstUHQ5Y1hyZDhuRUR2VFpBaHpTM3RlbXQ5cDlkTl9BRHcyVTd2ZUhwV2Y?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-13T12:09:30Z",
-      "likes": 4
-    },
-    {
-      "id": "p_volunteering_news_1743988846",
-      "title": "Бугульминка Анастасия Рузавина рассказала, как добровольчество укрепляет отношения в семье - новост…",
-      "summary": "Помощь людям, приютам и природе. Источник: новости бугульмы.",
-      "emoji": "🤝",
-      "sourceName": "новости бугульмы",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ3U1eWlhUWE0QkJDRTNkZ1RpM1hFeUZLNkZqd29UN0Z5WFFSclB2YXJYTFRPYjJ1aFpNclRma1d0alRFQ1hGcDRnRFFjQjRXZXkzUTVDakVXREVSaEFiUVI2bnF0NlNMUklJcnFSaEJLSGV3ODB0VTgzRUJZRHRDYklidUJYdUxNUzR6allrYUhYaTJyaHVtazd0UktWX282QnpQOTVQbEV3Sl9BUjE0ajQ3YmVTQy1vRk1DbnE1TmRJTkVFeHBB?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-13T08:31:36Z",
-      "likes": 92
     }
   ]
 }
