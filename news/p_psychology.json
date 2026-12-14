@@ -1,9 +1,31 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-14T14:00:14.081812Z",
+  "updatedAt": "2026-12-14T20:56:43.629862Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_psychology_news_1976213692",
+      "title": "Психолог объяснил тренд на корпоративы с незнакомцами - NEWS.ru",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: NEWS.ru.",
+      "emoji": "🧠",
+      "sourceName": "NEWS.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObVhUZTEwNk51RWV2YzdVZFdYNFNPYjBTdXRvRmZ0alhmOFIyb25HLVI1Ui0wLWk3WnpQdEtNVFBGSmJGUW51OXE4eW1FTkF5S3BsWFZqelhYanh3VDZNLWJzWkxIWWhXRnV6RWlValVOSFc4WVRaY3pMQmt4V0RKalREY9IBiAFBVV95cUxOUzRYNHVfeEw2d1VaYm90Tl9VODNMMjIwZTVRUWRrTjJNZ2xiUU1hTDh5SGd6aUtDSXFwLXlkbnFRd2RUcVRWMkI5SG1tZExkTXBsWVdiNW5IVWh6Q2F4WXRsb05FWU1UWmtpQ2ZiNVpvWEdzbDVLdTFCTVljUW1lcjZwRm1VWjRw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-14T14:25:00Z",
+      "likes": 78
+    },
+    {
+      "id": "p_psychology_news_2912599165",
+      "title": "Психолог Терешина назвала признаки игровой зависимости у подростков - 360.ru",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: 360.ru.",
+      "emoji": "🧠",
+      "sourceName": "360.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWlWX2w1VEZ2RkZrUU1LSkRRYnFLeVlSX0RGcnM3cHJkeFRzelFRcDVZaDJWdnhROGxuZkhFMXFnX2NwMmhFOFRldFZTeGpnSGttYXRONFpMVUt5d2lWQVlvUVZNdmpCdUVlX2xUd2pTOV84SVVyZDJvNlpwTURUUmE2Y3JWM1pjS0s2RWE0RVRISnNpcmpMSFlDNWpYdw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-14T14:00:00Z",
+      "likes": 83
+    },
     {
       "id": "p_psychology_news_2130161295",
       "title": "Психология родительского контроля: какие ошибки в воспитании могут отозваться спустя десятилетия -…",
@@ -23,7 +45,7 @@
       "sourceName": "Новости Беларуси | БелТА",
       "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdmhlbEppM0dIUmFYWVdfbFN5WkJGZFZfbkI4ZVVZZmhjMVZselg1WnBFTTRFdVhBTjd2ejdCYThMSEVvYTlHbUFKRWtsQUZiY0tVZ3R5b2RPODJPeml3eGlVR3ZPV0syUGVrR1ZFWVJfZ3NHUWlZUjUwQ2JfRmVTa1daTGUtYl84SFZ0dEZmaHducFdyYXVLTTBxOVVudG9keE9hag?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-14T10:41:15Z",
+      "publishedAt": "2026-12-14T10:46:42Z",
       "likes": 7
     },
     {
@@ -36,28 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-14T08:12:09Z",
       "likes": 54
-    },
-    {
-      "id": "p_psychology_news_1593046882",
-      "title": "Психолог рассказала, как подавление эмоций влияет на здоровье - Газета",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Газета.",
-      "emoji": "🧠",
-      "sourceName": "Газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LVF9ONG5YTjJsRFNZQXVrcUhOVkFzS2hGWW5hOXVYRWQ5WUhscUZWQUJib1FZMWtDRXNGVi03OURCem5sSWNNcFpiM3dFUEVBU21nUjJCOS0zN1JpYkZ3U2ZfeThhM3FWOVV4S3k3MNIBdEFVX3lxTE9ueXJBY3lyS1NfRW5qLUtOQl9wZTFnY0FGeUJDVU9NcXpUckVydUdwVEowSjRrVFAyVl9yU2xCdXJlMktuNG01QjAtLVYxNWNFSGZpeDNZbVY2dFd6NjcxWkQtOFdBWlZtbW1xZU5qaGhjWjdE?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-14T06:41:37Z",
-      "likes": 68
-    },
-    {
-      "id": "p_psychology_news_2970235813",
-      "title": "Не опаснее книг и фильмов: психолог объяснил, как видеоигры влияют на поведение человека - REGIONS.…",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: REGIONS.ru.",
-      "emoji": "🧠",
-      "sourceName": "REGIONS.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb05OWkN5T05ReVJoQUU5RXNRaDJsTlVfM1hTN0Utd3JlMFZHeXZDUEdiTkk2S3ZINF9BLUx5Y1l5S1A5WG9lVnFMdzFfUHNFRW1lcXJheHlnRkcxZ1lPMllrWnpOWHRUT2NUcjR6aVhZVkdJNXd6bTRHMHRXMzd6ZDdSVjdzc0ozX0hSbXNyMFJ4TG53aUlFdFNxVDd6LXJBNTBobEJsT1lySnV4MEszajZrckZzTFVLR1E?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-14T06:06:00Z",
-      "likes": 50
     }
   ]
 }

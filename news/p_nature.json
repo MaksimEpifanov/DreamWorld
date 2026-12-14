@@ -1,63 +1,63 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-14T14:00:14.081812Z",
-  "source": "google-rss+bing-rss",
+  "updatedAt": "2026-12-14T20:56:43.629862Z",
+  "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_nature_news_842271326",
-      "title": "В Рышканах планируют расчистить реку Копачанку и восстановить Лебединое озеро - СП - Бельцкий незав…",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: СП - Бельцкий независимый портал.",
+      "id": "p_nature_news_3293277841",
+      "title": "В Карпатах сняли сразу два «призрака леса»: редкие кадры из дикой природе - ТСН",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: ТСН.",
       "emoji": "🌲",
-      "sourceName": "СП - Бельцкий независимый портал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPck04Ym1mTkh0Mmg3aHpWNDdZVnJZNE11bFJmNmFZZF8wTi04V2M2NVhTOUtGSzlpWG9HTHNMaENxR1BvajFEOWQtVVlJNmRSYlAwWGIxOGF2b29rMEE5LU8tSkY1U0ZjMTlocTNwZkIwYXAwNmdFT0pVTkp4RnJxUDVtLTFscmdrWk9mUDd5eDViS1F3YWNLQ0Nod1FuWWl2ZkptcUlMLTJCZ1ctX3l4dDFGV2VQMXFR?oc=5",
+      "sourceName": "ТСН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT1BFM2RnM2s5UWFqRXhIal9UUkhONjl0ODhZa2xVS0tHZ05aNi0ta3dXRHVid2xvZUhFM2hHOGFzZUgybjEyXy1BQTBybGp4Y1BiNWFDN2FuSk80MzZ1MFhuSEJOYnFBNDdmbFJ5eEt4c0dwZWRiWFYwajU2TmU1M2hmTDcxX3d2QXdDRUFaYUxOSE9GTWdHaGJTTjk3ZzYtUUlRXzVsd3VqUVZIZ1VPctIBtgFBVV95cUxORW1LRjAyYXZhdXpoU2V3ZGNLWXZ1dDFmZVJ1MjRJa0k1QVRTRkppNGVVZVlNVkRhMWdRTUVyNzktSUxfWEtfOC1kOUVWZ0JERlR6bngxSFEwNFRhR1pHSkl5SGs4VEpkQUI2c0pCby1iYy0tQjRPQllDbjM5dDBxX3BId0d4TUhpa0RFSVFDVnRHM1Bkb25OSGdzLTZrdlZZcWNOaVZKT2lzaU1oQ0dfTjI0R1k4QQ?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-14T09:55:30Z",
-      "likes": 40
+      "publishedAt": "2026-12-14T16:38:55Z",
+      "likes": 37
     },
     {
-      "id": "p_nature_news_1738821164",
-      "title": "Снегоходы разрушают памятник природы «Семь ключей» в Наро-Фоминске - REGIONS.ru",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: REGIONS.ru.",
+      "id": "p_nature_news_2846323190",
+      "title": "Более 9 тысяч детей приняли участие в экологических экспедициях и лагерях на заповедных территориях…",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: НИА «Экология.",
       "emoji": "🌲",
-      "sourceName": "REGIONS.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbjJiQXJjUUN2RnVnWjBYd29fZzh0M3pva0ktcE5KR2plWFEzamo3V1h5Ti0tRFlRdi0yc3UwVUEwMERRSnhkMlRhRjFnSS0tNHNNal85bElfd1RoWW1xeDczU3dYS0dmUUZKM3JBUEY0cFhLa2ZLLUdUMWk0bi1MNzVsYWZzeG5yZVdpU0l6QW12bkNFTkRaYnpLX2pZVElXOUpDaFl4RUZ0WkpfbVAtWHJoc3F2SXZrdkpwQ19LYmtmRUkxVjlTNEZodFVXMk92?oc=5",
+      "sourceName": "НИА «Экология",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5nSEl1WjVRTjB5YmJKekFocFd1ZWhydmRkY085SjZsMlNjR3BRTDhxU2hacFVEcVZkY2tVbVNqREhuQU1oMVRnbkdB?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-14T06:32:00Z",
+      "publishedAt": "2026-12-14T14:56:30Z",
+      "likes": 19
+    },
+    {
+      "id": "p_nature_news_1767253732",
+      "title": "В Астраханской области милые животные нагуляли жирок, но они не печалятся: зачем нужен вес - АРБУЗ…",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: АРБУЗ | Отборные астраханские новости.",
+      "emoji": "🌲",
+      "sourceName": "АРБУЗ | Отборные астраханские новости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeGVhRTc2YURmUzZUM0lyLWRTR3hIZzFzSFFEOUJrdHZHbW54em5ic0VjNm1wdFpkRDNBSHhkd0kya3VaOHc4VGxZVUNfTG9yc2xUdjNBTzZZelBxXzhBel9ISkJEQzdQREQ0U0tMUDhNZFJiemxJSXVlaDVFOEt2Tk52SUlNM3NuQTdORWxWc0hyTjl6WmpCTnNPNHFyYWdXWUpXbENMYXhlSEhZcGZFaEt0VUJZYzB2b2FV?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T12:42:00Z",
       "likes": 36
     },
     {
-      "id": "p_nature_news_705307049",
-      "title": "В Москве поблагодарили брянских лесоводов за перевыполнение годового плана - Интернет-газета «Брянс…",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Интернет-газета «Брянские новости.",
+      "id": "p_nature_news_3988717940",
+      "title": "Когда природа удивляет: рысь с пятью котятами попала в объектив в Беларуси. - МедиаБрест",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: МедиаБрест.",
       "emoji": "🌲",
-      "sourceName": "Интернет-газета «Брянские новости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPejJSbFR3VS15SENpQVF3VzVnVU40ZGJ3UTZGWjVyZUFYeHNQM3ozUDFRYk9aaTBsUkdJd1A5YUdEOFUyNGNRb0F1T29oNlRyRV9uY1J1Qi13MnRvVjBkcUxwbkVXaEZqNlpZQUxKcUM0Qk1wU1VnQXEwVHNGdWtCY0puTTJXYWtpLUhzYzdqVmo1YnBFajViNHN3TTl3TlA1OHhnZHZ5di1kT0RLUmR1aHFudk9vTjBY?oc=5",
+      "sourceName": "МедиаБрест",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV29yNWpLRDRKdVgzVjlqei0wby1jdEpNVkxBRWtQcTM1aGV5UEV0aEQwZ2V0MElMcy0tdk9kaDl4RnIwdGpFaFNOZTdaRS1xcHBJR29oM2IzN0hVVmNSY2F2MTJRMk9PdE9rRmdvb1hXTE5mV2U1RjloZ3YwcENNVG5WdDdfN1g0RVVMWGZ5MjJXOXpmMUU4d3lxQ29FajI1aE4tWG9IUkRFQk1GUXc?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-14T04:30:00Z",
-      "likes": 83
+      "publishedAt": "2026-12-14T10:50:00Z",
+      "likes": 76
     },
     {
-      "id": "p_nature_news_330995986",
-      "title": "В провинции Ламдонг развивается экотуризм, связанный с охраной природы, в районе Та Дунг. - Vietnam…",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Vietnam.vn.",
+      "id": "p_nature_news_3918383942",
+      "title": "Мужчина подобрал на дороге животное и случайно открыл новый вид (ФОТО) - Cursorinfo",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Cursorinfo.",
       "emoji": "🌲",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUE45bHptMngxRUU3ZkltNzd1X0JuZDFzTlljQmo3c3pCZ2wzSTlIS2I0RVhGLWR2b2owQmNZRjVaZVN5WFFTZFBaOHVmR1UzZ0U3RHh2Q1J6V082RGtqS1VlSmdqTnZPN19NdmdDQTM2VEduY3JibERZQVI3aWNLVC1FNzY5a3BIdjh4VUI1THd0MVFCQlAzV1lUY0JPcVl1NGw5RnNR?oc=5",
+      "sourceName": "Cursorinfo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSHNHRkdsMFFKWVNUOG5NS2FjLUpiSW9weEhkT00tN3k3ZC1zV2xNSUx2VTFFX2VzMlhMdUlBOGE1RFExdWRjVnNjS2FiQ041Z1pGWmpnNHZhRnRCTXNYdHRtYVdteGpkX0dTbzU1cldvTUljdGxqNjhlbzVjOFB4WUFSM0pUODdkR0dLdUtfNGxVX00yLTVaSUdrQ1VzNDRnaGhZdEpseTFiV0XSAf8CQVVfeXFMTTJ0dFowTFl5MXhFRHZMNnJzQmdSQnlSREhjdExLeFo2MWZvbWUzZnVRVHBPeFlMeEVjZXNOTnI2ajhHbm1kbGxGYmp6ZVlONEJEQmotR0kzR01adVp4MkJGLVRQMGRxS3R5UGNlUWtVb2M0dTFqRWZiRllfb3Ixem9aT2JwdW5EWk9CejNaSWJTb1UzTzJpT1lOTVJMTGdiRTRNYk1xY1p5Z2tQWG5KbjVNUUl1SnhKSjRHU1pSbnBIRUpMS0Q3dnlBYk92aHhiVGlsUDc4LUg1T1ZUbzVsTXZlRFRNQTJGcE5DM2czR1JlbUFzaWsxWFczeXd6MXFQeTRoZnR4UTRhYThkYXh5SkdsRlJsdHFoUzVmWF82anRyYldlU0NPSF9mMFlXQkNvYThiRzBMY3lfRUFSWnZUVDVrQjZFY1phVWRNS3hnYkpJODdDTmJzTFdhakRBUlFNQTJuSUg2Zi1VN2F3SS1GdllWeG5nb0lRSlhjR0EyOHc?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-14T03:15:13Z",
-      "likes": 56
-    },
-    {
-      "id": "p_nature_news_2432185389",
-      "title": "На страже природы: как экологические добровольцы помогают сохранять окружающую среду",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: nia.",
-      "emoji": "🌲",
-      "sourceName": "nia",
-      "sourceUrl": "https://nia.eco/2026/12/05/154670/",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T02:43:00Z",
-      "likes": 84
+      "publishedAt": "2026-12-14T10:17:50Z",
+      "likes": 51
     }
   ]
 }

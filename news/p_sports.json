@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-14T14:00:14.081812Z",
+  "updatedAt": "2026-12-14T20:56:43.629862Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_408847579",
-      "title": "Сарагоса – Барселона. Анонс и прогноз матча Кубка Испании на 15.12.2026 - UA-Football",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: UA-Football.",
+      "id": "p_sports_news_1586051096",
+      "title": "Кузнецов об Овечкине: пусть в КХЛ приезжает, здесь он ещё может 50 забить - Allhockey.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Allhockey.ru.",
       "emoji": "⚽",
-      "sourceName": "UA-Football",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRlBQa1dsbHh4NVVtN0EwTVFhcmdBWXFva1BCVTNtS0tuS3pFZjN1dWxmNmQtaV90RHhhM2l3aU1MbFYzN29CRThocW9ubzBVOUI2UFF6NFBOZFNPV25UNE5LMEp1dUlUeHJhSzNJSUxtZnpwc28xYW50Rk13Ml96V3I1N1ppY0NROTNuM243d1Z1djJDaHZlY0pCdzgwcFhwUlNJeGtMX1ptY3oza2hjZm9uSzRYOUVfZUxmcFA1eEZTRnMxQkswaF9YaGJLZ9IB0wFBVV95cUxOeE8tNzByZWt4VjlvOHdJS2NpbExVNGRaTmNXRHFvVU9PWURWXzhUbkNWZkdxUTYtZms4a1FqN1Z6Y2ZRWFRaNjNINU9lRjRoOFY2aERpWkR6UE03Vk9ka1ZVUkQyb2pIUTR6U2lCM2hMZzI0VTFJcTMtN0IxOGZkaktIMVRKbUhWbU9iSElEUENuVTFIMVBIT29hdERiZmdFVDM0TUZFR0hydy11RjZxMlh1LVUxU0RGR3Brd1NCSDVwbFd5TUE5c18yVUh4dzhCV093?oc=5",
+      "sourceName": "Allhockey.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV01VT3diZTZxekx6R0syRE1rTThUeFFCZThFMFRVQl9vZXRWaldrLTFYdy1lUGZXZHpPMU9rQUMwb25TcEo3S1Q1SzVyVGczM0RYczlkWDBRUG1fQTNGMFJaWDZieVJPVWN6ZHVJR2F3cy1DbWE4YU05S0x5UFFQNlVXcW9pTzh4T1FKbXdHZmt5Z29oQnBUQ2lEdENRUlBXUjdpT3E3VFBwejN6bUJrctIBrwFBVV95cUxNX1ZXUU9aRTlvU0w1MURkd0lCLWtuejZpNXhzZHpUdl9vVGlGWDl6RHZXMWt6LVlQMW02b2xISF9JXzM1dVlyVDcyMXFtakxueVRTenhlelhlaS1vSWJZQ3lkYzhlNGxpR0ZoSmt3a0RheHpXUHBZTnROblpfdWdFd3ZQaDFGNUptU29US3N3MUwzUWtKajRUbHR1WW1yelFjTHhJTzlvcW1WTnZ2QzQ0?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-14T13:38:14Z",
-      "likes": 83
+      "publishedAt": "2026-12-14T20:31:00Z",
+      "likes": 87
     },
     {
-      "id": "p_sports_news_4190374948",
-      "title": "Шварц умеет раскрывать таланты молодых футболистов, заявил воспитанник «Динамо» Галкин - Матч ТВ",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
+      "id": "p_sports_news_3096603037",
+      "title": "Нико Хишир признан первой звездой недели в НХЛ - Allhockey.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Allhockey.ru.",
       "emoji": "⚽",
-      "sourceName": "Матч ТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVmtEZ1A5T2VuLWNlX1Aza09uYlJmRUFJM25wMjdDektJQmhGQ3Bic1Rzcmc2RzRLb2hXQ3BCRHUwNVltUTJwNENlSGlNdWZEX21JaS1mSzRDY0NKMnV0VUJNSTgtQ0hBMUs0NlMzVVZ3Q0h1TG9qY1FzRHZMd3JwV05fUGUyYmpaOGszX2NZaDd6TTllMm4zNzVsd3ZBVy03bFgwZWhqSS1oci1hOVo2QUR0WjR1VVlVMFdtQ0dIQ3BpQ0Rvem5lM3JEd1RFYzBoMFBpYW9n?oc=5",
+      "sourceName": "Allhockey.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS1M1WXUtZDBPVnRJVG1TZWFqUXBYbDVZQWpuTDFiLWJ3V0cwUWZGYjZ2SmNYdUI4MGNjNlpqekxFZWFVbWhEQmRvcUNhWEp5MnpiM0s3LThFb19rQkhBeGQxN3hXRWVUZFgtaE9VV0toZ0pGTVdKS0U0V1FhOWZfYy1GUGZjSkNyM1F0VS1B0gGMAUFVX3lxTFB1NjZPYWcxTVJpN25wLW9KcDcyYnJBQ2NDY1R1dnpQdkQzbkwzWlN4Q0ppX1I3SmNYRnNBVWExZlhLYldZNFExbGlqeHNVU1o5RENUNi1BSXQwMUFYUng0dlFpbmpqcnFaaWF5X2NHUms2WHh2OFQyNU13OVNaWTBzYUJsNHNOZl96V0ky?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-14T13:17:14Z",
-      "likes": 82
+      "publishedAt": "2026-12-14T19:27:00Z",
+      "likes": 29
     },
     {
-      "id": "p_sports_news_1203576453",
-      "title": "«Арсенал» пропускает 7 матчей подряд – впервые с 2023 года - Tribuna.com",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Tribuna.com.",
+      "id": "p_sports_news_2074515079",
+      "title": "ЧТО ПРОИЗОШЛО В ТОРОНТО? | НОВЫЙ КОМИССИОНЕР НХЛ | ГОЛ ТАРАСЕНКО – HOME OF HOCKEY NEWS - Rusbiathlon",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Rusbiathlon.",
       "emoji": "⚽",
-      "sourceName": "Tribuna.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUjV5TndDcUYzTzNGcVItTlM5ZDBGQjdvWDBPeUw0bENPbEJUVUlpZ2I4OEFDbll3U0M2WXExNW5YOUxoN1laZ1Z3dHNCY181UVV0N0otaDczRHlVZ1lna2FUWmZuMW5CemNhMFZucnhBZ1JwQWdSNjYtNnk5d25YaWE4ZlMxZ040dGZfcDlEYjktaDlUX0ZiUnAwVTdlQXEzb1BCZdIBqgFBVV95cUxOV0RPdnVhaUZkYXJ1aE54ODhvdTg4SUtfODUxcmFpc3NXTFlhWC14QkdPdzlrMWk0YVJuRVltTkxSX0dRNUlaVE9qa05mWHBMdXRTeGpXR0xPU2xKQXBpWUs5WTl0MUk3ekdsdmRvaUVyb0VBQmtLRVc1T0lQbnNqaGpTTEtSclBDaVFZVnAxUUp1NWFFaGQwQnI3Ykh4R0thMXRBWjcyeTBuZw?oc=5",
+      "sourceName": "Rusbiathlon",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85Nk1NMGxTaXkteno5dWNYZGVMdkxkam4zd21nUUNFVXVIVVMzYnlpMUlySXBMVGtfV1NidnBKN1A0ZXN3MEl6dXhPS05nVVNQWE1McUhKcnc?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-14T12:10:00Z",
-      "likes": 63
+      "publishedAt": "2026-12-14T19:12:20Z",
+      "likes": 36
     },
     {
-      "id": "p_sports_news_3544784437",
-      "title": "Эрик Кантона: «Я бы не стал приезжать на Rolls-Royce на матч, парковаться возле людей, которые часа…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Tribuna.com.",
+      "id": "p_sports_news_2381399012",
+      "title": "«Он был для меня настоящим кумиром». Словацкий форвард «Колорадо» — об Овечкине - https://www.champ…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
       "emoji": "⚽",
-      "sourceName": "Tribuna.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPck0xT0NET1Q0cVV1YXBXVlJ6YUdHWVhPN25wYzd4cjgzU24tWFZIbU5EdUJfX2JDZ1NKcGtpUW9zMEJLQWx6M2RMRDkwT1FxWGlVSXdnR2lGV1ozQWJMeEktVlZmSWl1VXhuMEswT0J0eGZoMGFvcEFHam0xTEg4UFBYOThnUFAwanFFdy1MNS0tbEFBWkNsdS12WXljZHJMS01mUHpB0gGrAUFVX3lxTE12RzdPOW56RnRqcDAza0pCWkhyS0p3bkY0U2pnQXJzQ1VZYjhTMWlqTS1kRVktZUZPRndCcGNQOE9DTE83RFMyNk1jdWxRZEFsZnctYlFUdmRZMjJxUXkxejB0bjRKNnZPdmdWanNFT0VNa3FFTVZ0eEt2bWtDZjYtRFRVSU5VT1pQbUZ1Ui1Vdy1oTEt1clh1MWNwVHVCQTBIeWg0Rks5eWNTaw?oc=5",
+      "sourceName": "https://www.championat.ru/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWDJsQ19BY3VySW01dE55bDZLZEs1Z0djaGhMMFd3eE5zWGVJdHJscDEzc2ZwVkcwWDNReVNLQ3QxdHNERUl1OTZCVmgtNm1aUGRJZnI4Uno5VVVHd2drVF9FWnpQc0VFUW5xQnM2MTk0b2s1dTdBcF9RazdaaGhjclFhNjVVNkFOcHdNOTA1bGhrYTRQbmdJdWRKcWhMYTgwVmFpRlE4ZGlLbHo3alU3YVl3WnBTYS1LSE9hZEhnRURaNklUZTAwdg?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-14T11:25:00Z",
-      "likes": 81
+      "publishedAt": "2026-12-14T15:49:00Z",
+      "likes": 3
     },
     {
-      "id": "p_sports_news_1557255696",
-      "title": "Матч легенд футбола прошел в Смоленской области - Newsroom24",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Newsroom24.",
+      "id": "p_sports_news_561861519",
+      "title": "Кожевников: Сурин — талантливый парень, лишь бы нос не задрал и радовал нас - Советский спорт",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Советский спорт.",
       "emoji": "⚽",
-      "sourceName": "Newsroom24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5cmxpV3puYzI0aFRyMGVkeFp5LU53U3pXTVdyMEhiS0RCMDNrQVI1WXBTTFo1V1dYRjBzNmcxX1JKMGNOV29ZdXVSWnVNelNFZmUxU2pJdUJ3NzdFTktHV3pOX3Q3SWg5VHFV?oc=5",
+      "sourceName": "Советский спорт",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNTZtRkZxZ1pyUHd5bm9WekZkYVk0dl9hYVFIM0JhWjlzOXE0b21wamFqRFZjZEJTaF9aOWxkTUowcDlvU2pyS0t0SG5JUkpIaURzTVV0cUVwcnB5OGoyY1l4Ym92RlB6Sk5yVUxBR3hLLVByM0FCMmdQOE1SXzFtTkh3WWVQa3g3SXVNVEpVeEZNcWFFbHFEblcxMUhZRk5OU2dFU2Y5UlZMUTg?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-14T10:54:07Z",
-      "likes": 64
+      "publishedAt": "2026-12-14T15:24:00Z",
+      "likes": 21
     }
   ]
 }

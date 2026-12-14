@@ -1,6 +1,6 @@
 {
   "planetId": "p_other",
-  "updatedAt": "2026-12-14T14:00:14.081812Z",
+  "updatedAt": "2026-12-14T20:56:43.629862Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
@@ -34,7 +34,7 @@
       "sourceName": "RBC",
       "sourceUrl": "https://www.rbc.ru/radio/25/06/2026/6a3d88fa9a7947749da019b8",
       "tag": "Игры",
-      "publishedAt": "2026-06-25T13:04:00Z",
+      "publishedAt": "2026-06-25T06:05:00Z",
       "likes": 65
     },
     {

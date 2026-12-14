@@ -1,15 +1,26 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-14T14:00:14.081812Z",
-  "source": "google-rss+bing-rss",
+  "updatedAt": "2026-12-14T20:56:43.629862Z",
+  "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_selfdev_news_3722346368",
-      "title": "Мотивация команд в концовке сезона: почему аутсайдеры побеждают фаворитов - kaliningradtoday.ru",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: kaliningradtoday.ru.",
+      "id": "p_selfdev_news_1860082121",
+      "title": "Трусова объяснила, что для нее стало мотивацией вернуться в фигурное катание - Рейтинг Букмекеров",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Рейтинг Букмекеров.",
       "emoji": "🚀",
-      "sourceName": "kaliningradtoday.ru",
+      "sourceName": "Рейтинг Букмекеров",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORjJSU3VydWFqR291RXJTMXFGTVFkSkY2NmIzTTFiRlNpZm84RG5ESWZ5Mnlya0duTzZHbFlrWkVfem5rVFRnNmdFbEd5UHlqc25ONmlZa3VCOUhHTXZoTjJGNWJNT3pnckp3dkcwSGE2aFJQclNPcUtDTzFaYWtBQUM5SC1PX3VUTTh0UV9CODJQNThqM2dHYTRobE4xRWQ4Ri04S0d3?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-14T14:14:00Z",
+      "likes": 16
+    },
+    {
+      "id": "p_selfdev_news_3722346368",
+      "title": "Мотивация команд в концовке сезона: почему аутсайдеры побеждают фаворитов - KaliningradToday",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: KaliningradToday.",
+      "emoji": "🚀",
+      "sourceName": "KaliningradToday",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzM3NiUW9NZkZiS3BFYnNVYzR6UXR0dnNQWEVtWXZWbDRzSGRDdkJBbXJJT3BEclRyOHZWdDZXbHB0dU9kRGhwX0c5N2tObms2c1FycGh3?oc=5",
       "tag": "Книги",
       "publishedAt": "2026-12-14T11:56:49Z",
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-14T01:46:34Z",
       "likes": 72
-    },
-    {
-      "id": "p_selfdev_news_4034042400",
-      "title": "5 признаков того, что ваше саморазвитие стало побегом от реальности",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: vfokuse.mail.",
-      "emoji": "🚀",
-      "sourceName": "vfokuse.mail",
-      "sourceUrl": "https://vfokuse.mail.ru/news/69653773-5-priznakov-togo-chto-vashe-samorazvitie-stalo-pobegom-ot-realnosti/",
-      "tag": "Книги",
-      "publishedAt": "2026-12-01T05:13:00Z",
-      "likes": 46
     }
   ]
 }

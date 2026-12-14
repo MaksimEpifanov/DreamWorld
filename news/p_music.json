@@ -1,63 +1,63 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-14T14:00:14.081812Z",
+  "updatedAt": "2026-12-14T20:56:43.629862Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_music_news_1192745725",
-      "title": "От попсы к металу: Как прошел большой «рокерский» концерт Савичевой - Национальная Служба Новостей",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Национальная Служба Новостей.",
+      "id": "p_music_news_1050086144",
+      "title": "В Брянске рэпер устроил у елки импровизированный концерт - РИА «Стрела",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: РИА «Стрела.",
       "emoji": "🎵",
-      "sourceName": "Национальная Служба Новостей",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONWJMMl9xREFJVmUyQ3NZaTNrUkM3Wk9PcGZGNTFqQUxkSEpDVnFZRnEyUEk3QTJ4OC1mbXBILUVpbW1CeFFBRlktRG45enRmSjFWUVVmVUcxR1F6WjhCWHJrSGFQdUJsV1ZScXdZaGpmNGZ1Q2l3dWZXSzFSdi11MWZZaGhXZGpXdlJMY1VCS0JvZ9IBlwFBVV95cUxNbS1KRmlfSkJSLWd2OGNPLUdtZ2FUVk54bi1rMnkzMzdFbjVqN0dTb3RXTlZPcGkwU0p6WUFMV3BGRmZaeXhHbVFJeFdXRHJvbDI3ZkZOV0xLRXViRUJNQzU3NGw0RnpLSkFiTHYyREV5RnBJYlE0b0lGajVRMW1xSDkyUnVZaEZRWFpaeG9OT1B2bVBhWmZv?oc=5",
+      "sourceName": "РИА «Стрела",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1yVmJoODBDenZGNTh1LVA1cGlpekZmaVl4Nk5STnVEcV9VeVZfeGxaclpiQ2hEdTZya3gtYTRaWUFkRGZt?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-14T13:41:44Z",
-      "likes": 89
+      "publishedAt": "2026-12-14T18:09:45Z",
+      "likes": 24
     },
     {
-      "id": "p_music_news_1440932950",
-      "title": "Концерт отменили, а деньги не отдают: петербуржцы застряли без выплат за Шуфутинского - rosbalt.ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: rosbalt.ru.",
+      "id": "p_music_news_3275487002",
+      "title": "В соцсетях обсуждают, что певец из Deep Purple живет в доме под Минском. Правда? - Наша Ніва",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Наша Ніва.",
       "emoji": "🎵",
-      "sourceName": "rosbalt.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUG9lMmx0SmZ2Skk0TkpYeGxzXzVpQUNxSmNIR0dWZjdOTFNHbHFUTmNkS3lyM0N2TXQ2Tm1oNVhITjhmcVFoQkhha1ZQZFJ6N1pyUFZoLU9Mb2NLbEliakZCNTBQejhUUzRrVk9nVTFHMnRnekFvOHIySGswNTNxdDlQYzFNRy1sV25MWEJoTUgycjV0TjFfYm84OFpyVXk2V2dfaENDa1pDTXlGaUtaZVBsNGk2WGw0b0VhUm9rZ19SM01xWE95VVVXNklyUld3?oc=5",
+      "sourceName": "Наша Ніва",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBKTElrN3dfUTRGVzVPNktqNnBsQ0ZOMEcwdzhfY1FQVEdkMS1OX0RzSjZGTEZhOElSLVUwa3pwQVlza3E1SU9QUVVNTdIBS0FVX3lxTFBKTElrN3dfUTRGVzVPNktqNnBsQ0ZOMEcwdzhfY1FQVEdkMS1OX0RzSjZGTEZhOElSLVUwa3pwQVlza3E1SU9QUVVNTQ?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-14T13:14:00Z",
-      "likes": 5
+      "publishedAt": "2026-12-14T17:53:09Z",
+      "likes": 79
     },
     {
-      "id": "p_music_news_2158154254",
-      "title": "Сегодня вечером состоится открытие осеннего музыкального конкурса 2026 года. - Vietnam.vn",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Vietnam.vn.",
+      "id": "p_music_news_2553852282",
+      "title": "Петербуржцы не могут вернуть деньги за концерт Шуфутинского - neva24.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: neva24.ru.",
       "emoji": "🎵",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ab2xyTVZVZWNzd3NwX3Y0VWl6VFQ3RnBKQlZwc1ZVd0VlOFNOTnJUOVRWZXo4N3VXUGRPaDJOdXNxa3F1S1pOZFVoSWI4cGF2Y0oyV1pjV2hSTWxEUkcxcUZyMWI5R0lQal9hMG1oVlp4TEYxT2xuVmJhQWM?oc=5",
+      "sourceName": "neva24.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObXloQzJEajMyaGNNQ0RDRVc4NDl0NHJMM2FIRURfSVcwMm9xU2kzcktieGhHQVYtRGNzT2dSY3Y5clRiU205ZkhReE14X1NSc0dTU2xRSFNJV25JbnlJSm1ENnp3c3czdFNOOExSWUd3RlEtWGpzUGM2eDg0Nl9ydVcxYWk1Y3poYUhacmtkMXB4SkVLYmM0OXZpVy0?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-14T12:31:30Z",
-      "likes": 29
+      "publishedAt": "2026-12-14T17:41:00Z",
+      "likes": 53
     },
     {
-      "id": "p_music_news_1136871030",
-      "title": "В одном из сел Янаульского района состоялся благотворительный концерт - Янаульские зори",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Янаульские зори.",
+      "id": "p_music_news_3976625938",
+      "title": "Марат Мударисов и группа SpLit дадут концерт в «Свободе». Они посвятят его британской рок-группе Mu…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: 59.ru.",
       "emoji": "🎵",
-      "sourceName": "Янаульские зори",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcmQtWnBDSmxVa3QzWDZnQ2t5T2wwQWg0d1lmbXJCUi01Y05PZmxCOVgzS3FxOHJ4X2dkV1QyMjZic0JpczE5bW1DWTlpbTZqMmo1RWU0ckJ1V0ptSHgwMDFfa3hBV19Qbmpfdm5LN0thZ3VfaTlNZXpFMjJIdTRXZmRtUTh4UWZudGYwQXdZSnpQWE9nVFZFOWdsZHF6RE5nSVl6VkJuckNrMnQ5aUFKdUlxNHNZSE0xMl9UbzFrdk9CZlk?oc=5",
+      "sourceName": "59.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wQk9uR09ES2dzY1laXzZuQVZPS3VJUFNhT1lnMEprWl9JTFlZdEl5LU1WTzQyb2FuN3ZaREpZQnZEVnBTVnhrMUxvMm54MF9aN1NKa1k3TWFPY3c?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-14T11:21:25Z",
-      "likes": 27
+      "publishedAt": "2026-12-14T17:09:00Z",
+      "likes": 85
     },
     {
-      "id": "p_music_news_444833924",
-      "title": "В Ульяновск с большим концертом приедет легенда 90-х Рома Жуков • TOP24 - https://ulianovsk.top24.n…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: https://ulianovsk.top24.news/.",
+      "id": "p_music_news_3654884485",
+      "title": "У Антонио Корнаккьоне и его группы \"Basta Poco\" шесть концертов на острове. - L'Unione Sarda",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: L'Unione Sarda.",
       "emoji": "🎵",
-      "sourceName": "https://ulianovsk.top24.news/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS1A3SFA3UE5OV3Bnd0VLOGZxeGtkUHZ0X2psS1k0S2Y3Q2pDbWxMa2F0a2M0allkLWZIZTA2RDVqUmQzMUd6ek9xRUJhNWhPckVQZWx1VGtSdGQzTERXOWl3YWs3UVRTZkxlOVdab210b04yRThpc19Yazk3YnRqTGl3bHFZOFRGMndtRXNuWHpnM3I1VVhKNVZxUlJydkZxY0lfRzZTZkU?oc=5",
+      "sourceName": "L'Unione Sarda",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwRBVV95cUxOWUtqQkdJTzBqRlF3TExsaTJkdzBjaXZ0OVJyZkVIMmY0QWRZbmh1TWF6cGNiRXJyamFvZGRqOXZzOUdmV2FfNGhsWmw3SnhIalVlNjJzWWo3ZWF6dThsZXZnX3dlanBWV1hnaV9rNnpBM19NLWhXamRhZFZXWENrQUo4dVhJaG1CNEVyWFUtX3A5Mm5Tdks5VHFZN2FkZE5hRG4wUndFR1Y0Z1ZVVDZhWnhUSUNjQVk2WWZTdGdveFR5U0k5MElmZVg4ZmR5dXdKbTg2aEw2SzJ2cTZQX3BHdjhlWHNCR25oTWVuZ0I5SGM0M0ozR08tQ0VBVjhpdjhXY0JhZTVPSV9RVmNENDg1TWdwLVI4RFhibG5aMHdFVXEzWUlBd1Rna2ZoR1VfSWpyY0Z3am1yRmdFbE92NXBsRkROMS1wLUYtMGh4cXRiamhKeUdKRXJqei1WNEhHaWJ0OHlFNFQ5Y2VwaGxIYjN1ZFhqV20zS3JNS3VYaUdCQzFhTEY3OFhpZWtxM0E3TzZzbDg3U0toYVJFalhmcGszUmNCZ0t4T2Ftcm00X0d2THVrd2daVldMUktpUVowSlBjR1Nld3MwekRtS1RCT0pKeHh0Y3R1NjlEcUY0b0dCdkxRQ2ZjYVVsYU1tNTJBUTRKWHVsTk1HNGtxa0g4Y0xJQ00wejZEWkVzV2Z3VVVtWnJjVy1sWTJZ0gGfBEFVX3lxTE5PSFFsNUxyVVkyWEdNTHNabzM2cm5pOFc0dFpFQ0lSWkJQZHZSNVNRYjgwZHlLSGhhLVF0cjE2Y3A4ZGVtRVRoYjc4enR6MkZITGsxY05NSzhJRXJVS1hDOU0xc3dweXlCTE9HVmxRd1doWjdFbG5waHVweWkwaHBDWkVUcWtpOHc1c2VTeGd0LVhacVNnLUFVZmxzTXVOWm16Z19vVWliYXI5cGF6SDdQVmdlT2taeDdhcGlMeDZiNWdiaFhHMDVkOWQ0OGdHQ0VuSkFiYkVLZHYwRHRJRVFtUEtIb1VBb2NFeVRYdHhYeFEzMzctUFlWOTVBLTFXQldzVHBkQmhGZFIyN1hWUE1oNzBwNTVzTHB5N3NkTWo5Tjk0QllrcXJub3BzMEVLOUF3OHJsOHVNMzJrRVpkbm1McDhWS1dMUHJLdDVqVmRGQlUwRHlLaFZKV1Z0UmVndWJxeUJpMFJuRGdYU3RxU3hCTzRxOTJtdHg0cThaZEdpVGppM3VSSlEwMHFmOTFzMjR1eWFHb0pYMGgybFN3TUVuaEhuT1NRNFo4WVdFRHRIcXBMdGtoQnowMTZ0UHBUZzIwckRIcFMxenZxeDdvczNnQVJ6LXhBOW1pZGxFWm9CNG1WY0hKSUdjZms0am51ZWRvcm1vdHoxVDliUFZmOE1lOUJqbDROdzBXcVltZUwydk8yc2RPcHpDOUhzR2lzaw?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-14T11:09:57Z",
-      "likes": 25
+      "publishedAt": "2026-12-14T15:21:51Z",
+      "likes": 49
     }
   ]
 }

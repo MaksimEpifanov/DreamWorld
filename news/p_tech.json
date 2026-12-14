@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-14T14:00:14.081812Z",
+  "updatedAt": "2026-12-14T20:56:43.629862Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_1493182595",
-      "title": "Новогодний интерактив от «Триколор»: ИИ придумывает новый сюжет киноклассики — а вы угадаете, что о…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: TelecomDaily.",
+      "id": "p_tech_news_3902171451",
+      "title": "В ДВФУ предложили новый принцип вычислений для искусственного интеллекта - Компьютерра",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Компьютерра.",
       "emoji": "💻",
-      "sourceName": "TelecomDaily",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWmxYUF94SC0zUTgyRUs3c3ozRzFhYnNMS3hXR3dLVk9RRnliUXNxRXM5WU50ek5sYmlXWGVCdEh3TVdwcFJ3Q3BtLUtYbS0yek1OOHFSUVVFSDI4aEFsLXI3cy1kdGNnVDhsdWFFZ19HUjh0T3ZNYWlUOVVMYzlBOThoV1NfbWY2YWNGdjVVRmdKbHA0dGtrMW1OZXlJLUtkZ3BXZXF1Tmh0Y0hRN3JQTUlJa1hzSU1aa1pjN2xWUnhvNGlILUpnRDBfSVJLRHZPc3hQb3BCQzMyNmIw?oc=5",
+      "sourceName": "Компьютерра",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdjdqTnJTb2kzWlB0VE4xOElNOVZ6RHc0XzF2cVh6TU51bmY4QnZ2X2VwM0hkTjZKSmhUX212ZWZXRktkN2l6THVXZkk0ZTVxZUxZX2JQZnNOSFI3bEZPOV92TDF5S2hLOFZDaWRHYlhLTVpHOWEwdFo5S1plYnlzZjFsOS1mN0cydnVfSDdkUXpMZWJTa29sbmZfOXhHMUlyMXRaMXV2dnVSUThVRXN3?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T13:40:13Z",
-      "likes": 34
+      "publishedAt": "2026-12-14T19:52:30Z",
+      "likes": 12
     },
     {
-      "id": "p_tech_news_436504237",
-      "title": "Портативный компьютер Dots от OpenAI получит собственную ИИ-платформу - Mobile-review.com",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Mobile-review.com.",
+      "id": "p_tech_news_994719865",
+      "title": "Смартфоны Huawei, Xiaomi, Honor позволят отключать рекламные идентификаторы - Anti-Malware.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Anti-Malware.ru.",
       "emoji": "💻",
-      "sourceName": "Mobile-review.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX0RyT1otalNKQ212ZUpGcGw3WW9YRWc3V3hsR0hRNWxPRnJmLTJ0YTlMQ250ZHVxNkNCaUJ5Y05EVzlOQS1fQVdDQ2RkN1oxQ0dSZk9lNy1DSUI3aUp1aFlpeUpjRnJGSmV2UmVPTzRpMnhIVlRoODNqSU95WjkzOUFmOFFmZ2FISm9LZ1Y5N0xqSXFxUDlsNm5tNWYybm1oRHVyS2xUbE5ibk0?oc=5",
+      "sourceName": "Anti-Malware.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OMVpqRmtRdDRNRmdNYXFwOVE2S3pIN0pKdUlTRGxVLXRScTJETGpqenJwQy1Da3RiemFfbnlZd0xEdzJrcTZQcGFmTnB1dDRKbGc2YkF5ZVBvSjQtdHNQalQ2eXRuRjTSAWxBVV95cUxNSllmZERFVTV4SWZsN1ZrOFRWTHRiLWdMZy04WkVDd3dFUzZvUEtEZFBTNnJveE9RX21XZUtOZng5N19lSDhCaXJlbklTcHByOFN1RXJ4TmxiZFdEWFYwX0E0alpKZ2N3eGRZeUQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T11:23:46Z",
-      "likes": 26
+      "publishedAt": "2026-12-14T19:18:27Z",
+      "likes": 73
     },
     {
-      "id": "p_tech_news_1522163017",
-      "title": "ИИ превращает хакеров в угрозу для целых государств: Microsoft бьет тревогу - РБК-Україна",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: РБК-Україна.",
+      "id": "p_tech_news_1709504350",
+      "title": "В России запустят масштабные испытания смартфонов — Роскачество возобновляет проверку мобильной тех…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
       "emoji": "💻",
-      "sourceName": "РБК-Україна",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ00tTW53VDZMb3k4U3ZsT2EzQ2RpQ012NE1mRVh6YmJXZlUtYllXNmNYNHpkVWVVVExlcWlpM3I1aTk0LTE0U29GNkVvc1I5a2Q1NGhuUjROdTcxMzFBZWMzSzBLQ0Y0RWNKeVlQS3Y1QzRCWGZJalFBT2UxRHpwemR2LTdGLUdCVTdna1cwZWFLakFY0gGaAUFVX3lxTE93Qk41ckEwSVZ2RUM0TUYtdGVUckJlRXdTdkxyTDFFNVl5RUNZaE1fb2VMWnpkSmtlTlNwTEVRRFNxTUQxMTVhNkxOOUw3aTFmelpmc2NwcTZHaW5RRHMtRDlYZnlBUXFZcjN2UjAzRXN6aVBXU0NrUnlKZDlzQzh2dlFTaWw5Qk01Vjd6T1EtdGVHeEwtdzJ2a0E?oc=5",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVlliRFhkdUNtTDB6dkQ1TWdTZkJhWUp4U19ramE2WFkwbm1aWXF5dWVJYklOaE9IZk9QQTVRcVFWWVY2NXBVS1JmdEdndnNPV0lXM1BiVnE2aEhkeXNKRDBSSDJsbDZxaHRHNmh4RUVVSl8zUXI3YngxZHRPUmp1RkVfZmUxdHhXdUVYanhkb2NtNnlDaFZDUTBtcXZzemRRdVI5dWg4dWpoUUNkQ2JlQ0hmcEZyaTZ0VWVXelZXUS1QSlRYMUxfTFBUODI4LTIyQVNILWRmWjBCVXNhRFHSAeMBQVVfeXFMUDhpdDFsbDNabE1TS05LMXR0ZXIxcHYweTMzeHBGNkRHWnpQckI5Z3dxWUpQcDB5VkVlXzBjN0NOUzlrRlVudUJuNVJzZ0tvOUtuT0gtVEJBVGlYazdVS09GbDVnNExaQVZuRVVZZ2xWUFFQb1FIcGljanA5RmN2REw5VzhZNDFSdlBZRWZRLVh0dlZneHN6TEtXUkJid0pPQUgwX00tNUxRT3Fpbk1zc0hBakg1YUI5bWk3SXdTVmZNSzk1ZTEybGtRS0NhMUNDLWhhTnV3REMwdDA0V1VTZ0Z4R2c?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T11:12:31Z",
-      "likes": 86
+      "publishedAt": "2026-12-14T18:29:00Z",
+      "likes": 68
     },
     {
-      "id": "p_tech_news_68799879",
-      "title": "25 тысяч устройств за 15 лет: как резидент ОЭЗ «Технополис Москва» проверяет микроэлектронику на пр…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Ведомости.",
+      "id": "p_tech_news_2326029579",
+      "title": "Новинки Apple 2027 года, что ожидать в каждом полугодии - Pasquale Pillitteri",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Pasquale Pillitteri.",
       "emoji": "💻",
-      "sourceName": "Ведомости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeEZEakxjWElwQWN2LWZrVTd6amJqRnY0dk9MUFBSbTlodkRYLTZBc3dIUDc2ZkczNDRseW0xbll4elJWNTZlSFVQWjM4WDZRS3dpc1lRdlBLSWZxYTJfSDJMaG5iR2VWa1NQRHpDcks4MzNUM2c1WEFuUm9vM1VsRHBYQzRkRDNlZ2Z4c3RMZDNTUjgxRHdFdnZBX1BlbTEzT3dFUXBZZG40Z2tqSkdhZDBHSndxZHJZQ1B1dlhmczdId0M2NDBEYk9ReVptdno5N25VNVFodmlTZ0FpMXBIS1FlR2lvZG5XTjdVSU13?oc=5",
+      "sourceName": "Pasquale Pillitteri",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWjM0Qzkzb002LUUzbFJpNTAwR3VoR3NFLWZ4RTNoWVhCOFlRMHotRmVrTmdzdmVTaTJtb19Nd3gzV0pYbWZMWnpabGU3R085QzFaMElDWjdfYzdLZnplelVhUjFwOGw4WXFSR1k0cUJVV1hId0tBSDhObnJrRXJFYnpQMmdLNUdMWHc?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T11:07:19Z",
-      "likes": 61
+      "publishedAt": "2026-12-14T18:15:19Z",
+      "likes": 70
     },
     {
-      "id": "p_tech_news_2155593160",
-      "title": "ИИ-воскресенье #5. Человек года по версии TIME, новый Nano Banana и зачем наушникам диктофон - Mobi…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Mobile-review.com.",
+      "id": "p_tech_news_65061871",
+      "title": "Apple готовит четыре новых устройства с ИИ на 2027 год, в том числе умные очки и робота - 24 Канал",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: 24 Канал.",
       "emoji": "💻",
-      "sourceName": "Mobile-review.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWkV5dWU2cUhNM0RPOF9IWkZncExDalk5ZFFHOVlOWXNDRmJPUWRTQXdGcU9ROUVlM0FBdGlkVDdocmlMdW9PZ0ROVWJZNVhmTGh5cm90NnpxNm9raG95ZGVtenhGTEt0M3ZvU0VyVGxzSWJpVDZmbmlWY3hSWlF3QlIyaTNqaW1Yb1Vqa1h0eEl0TE9QeEh6RmlSRHZwOVZ4bnVycTFJVHp6NVRkVTVYRUptdHZpN0FDeUhNbGRXUkplRWtOdHpRb3FmX1BKMi1aVXc?oc=5",
+      "sourceName": "24 Канал",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdFppLW9WT182UW1lYjAxVWZFaUtyb2pPNTFDcm5ySHIxd21MaFZKaEF5WTJKWlU4ZzZGcVp1aWlhRzlGakxPeVZSZ283S3Y3elhBOGJmZ0RPU1NNSWF4Y2YwVFpGWVBwcjEzd3pIRGt0RDBCTWFuYzRFNU1TMl92MDdTcUJqNW5GMHBtMXNjR2w2bGFzT2I1VmVNelJOR2ZieEI5UNIBpAFBVV95cUxOdFppLW9WT182UW1lYjAxVWZFaUtyb2pPNTFDcm5ySHIxd21MaFZKaEF5WTJKWlU4ZzZGcVp1aWlhRzlGakxPeVZSZ283S3Y3elhBOGJmZ0RPU1NNSWF4Y2YwVFpGWVBwcjEzd3pIRGt0RDBCTWFuYzRFNU1TMl92MDdTcUJqNW5GMHBtMXNjR2w2bGFzT2I1VmVNelJOR2ZieEI5UA?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T10:42:24Z",
-      "likes": 61
+      "publishedAt": "2026-12-14T16:30:00Z",
+      "likes": 19
     }
   ]
 }

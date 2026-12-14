@@ -1,9 +1,42 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-14T14:00:14.081812Z",
+  "updatedAt": "2026-12-14T20:56:43.629862Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_1724803936",
+      "title": "Хаски Незабудка из приюта \"Малый\" выбрана зимним символом сервиса \"Моспитомец\" - prospect.com.ru",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: prospect.com.ru.",
+      "emoji": "🐾",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNDROYmFDZmxTck1TaUVuRFpDV2JOLTlmbHc5WjZXMnhsNVkwYTBpc2dmcGpRQmlGeGg0RURRWkdFTkpQTTItWjh0NzgzV21pTG4wVTVycmhrbzJ3S1lqNFBwV1BpLVdINnJnUEl2T2ZMa2FjZEl4SEJabU92Q0c4b2ZxSU5PYjRjSFBtRWV6SU5rYkR1MGV2Y2poRFhTWllTWmlqSlFLVDlsZzFqRXZjcmV5bl9Kb3hudnc?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T19:20:23Z",
+      "likes": 75
+    },
+    {
+      "id": "p_animals_news_1645306879",
+      "title": "\"Саня там больше не живет\": в Челябинске медведя, который жил на пляже у Шершней, перевезли в новый…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Хорошие новости Челябинской области.",
+      "emoji": "🐾",
+      "sourceName": "Хорошие новости Челябинской области",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaFFISUFfeFV2a2MyekNpd0xrSHFtYkZ3amFHNnF4cWx5a0hvNVhIbVVTazhrdkkxYmwwbWJaSG5DUVk0ZS15UlRGV2FhTWp4SzFibU1mVW10UW1uU1N0X2F0QzJBcU8xaWI3a2pPVzlvZ1Y2UXF0SC15ZFlPWFNIVW9XYkxTZktzSVpfMlUwOXRvcUNWai1LTUotajJpbWc4SzQ1X0JnckVtREdzazYyZ0NtVjJ4a3lUbzVqZnlqZmw1SUJoanBDRERnQ3cybzY2MGw1ZndEYURpVklPYTNrdThFaERiYlU?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T15:11:11Z",
+      "likes": 46
+    },
+    {
+      "id": "p_animals_news_2643425217",
+      "title": "Приют для животных в Ленске держат жители - Говорит НеМосква",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Говорит НеМосква.",
+      "emoji": "🐾",
+      "sourceName": "Говорит НеМосква",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yVXhWMV9kOFJBOHROYy1VbzFteEE1VkdSazdfcHpKbS00SHpCNGxORVJFemw0NFdMZDhmUUdUTG5rSXBveVoxRWx4eC1sYkVrM2Q3ZmNGLVd5ZjV2MnFQWmZuSFg3aWl5WXRhcXducFdvdS1KMkQ4?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T13:49:05Z",
+      "likes": 26
+    },
     {
       "id": "p_animals_news_186809374",
       "title": "В липецком приюте для бездомных животных открыли ветеринарный кабинет - НИА «Экология",
@@ -16,48 +49,15 @@
       "likes": 43
     },
     {
-      "id": "p_animals_news_3501572834",
-      "title": "Нефтяники Нягани протянули «Лапу помощи» бездомным животным - Агентство нефтегазовой информации",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Агентство нефтегазовой информации.",
-      "emoji": "🐾",
-      "sourceName": "Агентство нефтегазовой информации",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwRBVV95cUxOeXVNUmZTZWREdnNGWXlndWFfa2c0dWkxQ0c5dnliNlVNNFhoNUdCNnVOVkg1V3J0SWhUSkpVWV9XeWxxLTdaQ1FBakdYWGctT2psSkc2LVRnX0dkRkFyNU92dVVQOWV2SXBwcElBaHhPN3UzMnU2QXpzMFBYNktJWUoyQ29GT2ZBc0pWWWhuajZwcHpKU0w2M3UtcW9temYtbFBaQVNtNWlHQzVCZEVlcTBCVl8zbDdDRUxmOVZRWGxUQWFFbHV0MDA0TTZsdkFvdUloZXR6YWNfa0ltT011MG1PVmhDSzQyclExc0NZLU1XcG5UdC0tUkRrLU9JVWlMMmtQM0NOMEdyYy1zUGtkQWJ6Zzk2MGNnVnFfYXRsQUVaendSNU5DRm5KRGdEZk90ZnRTcnFTTExlYU8zbWJRX1lya3Q5d3pqakQwVUNJQ2luZEdjQVFON2J2SDJfalk4SmZubVNiOU5iRFh5R3FkOEQ1Z0dKSlV5ZWxoemUxWkJ3TWVKNEJUaV82aTA5STdIZzRaRTAwdmRtTVl0RzViNFlFdkQ2dGxIUFpFUHNsLVF2LWV1eDg3dGluNFRsaHRiR1ZRSzVBVDBkeHhvUVUxLUNRdUc4ci1vcHVfdTFDaG5MNlZnbS1UaUViV3Y1NkFvQTJUVEptVXlNcU1wTEpNOVhxSQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T09:59:20Z",
-      "likes": 74
-    },
-    {
-      "id": "p_animals_news_490567822",
-      "title": "Фонд «Милосердие» помогает волонтёрам заботиться о бездомных животных - LipetskMedia",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: LipetskMedia.",
-      "emoji": "🐾",
-      "sourceName": "LipetskMedia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdW9ucmMxV3VRanlqT1RpLTk0QzJKWHF3bklkR3VwZkFGeDYwUGgyRno1WVJxTUtubkFvZFlmUFhIamdEMnJHR0UxMDh0R1RITlhteG9HN1V0RzRfQl9uR3JMUmdMdC1NWm9vbXJjOUhYeVJrbWNXUzFLWmJjVTF3MEptdFMwMzR0MmFxaFFkcnlzblZud09nOVhBVF9nMUxqWUNGdEVCSE5lUnNqb2c?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T09:23:22Z",
-      "likes": 34
-    },
-    {
-      "id": "p_animals_news_1151795552",
-      "title": "В Липецке открылся ветеринарный кабинет для бездомных животных - Агентство социальной информации",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Агентство социальной информации.",
-      "emoji": "🐾",
-      "sourceName": "Агентство социальной информации",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMU5hTEZWdVpqS291YV96TFF2T05XcVdPVlBSOFZzVkxFRkc5QWZNRUNGUHlqYVRjMFJVNUNGbTdtcHNHdTQwd1lZS2FlTUoxLVFYNWlUS1pJQ1NTR0ZuSDE1RHdDRmZFMzBwRnNPZXFqTVA0T0ppdVh5Sk9kOVd0Q2NVRy1KMmpLZ21Qa2JQdjNXdC1SSmotdFZZUnN4c2F3V1dxN01wbw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T08:13:46Z",
-      "likes": 68
-    },
-    {
-      "id": "p_animals_news_3445673915",
-      "title": "В Бронницах прошла акция «Добрая покупка» в поддержку приюта животных - REGIONS.ru",
+      "id": "p_animals_news_3936677958",
+      "title": "Укус домашнего питомца: в Красногорске оказали помощь пострадавшему от кролика мужчине - REGIONS.ru",
       "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: REGIONS.ru.",
       "emoji": "🐾",
       "sourceName": "REGIONS.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWl9GYjIyNk9NbEZJTndnOW5Od2xjZVhadnE1TWwxRlBEaFJOWjRqanpicVkwZkVQUjJsQkN5R2F1c0EyUXdzZ21aYjJuOV9ONTM5d2tadVpIQV9GVjJBeUdUT2FoLTl0UldwZHFyMXZ4a0ZOaF9qNDJrQ2RzQlVmVWdFRExMeTR3TUF6RzJXNkJvY0VvUXV1ay1FMTZaR3FrVms4T2pJUlF6WHc2Y0Eycm9lUkI2dw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMHRfN0ZqNFFTeEF2dTE3bkNpNV9RRDZfU3lfY1dTZldQclBBUVFucUk4WEJyNkhRQ0UzMWgxVDFhc1NVeDZfRXFSLWtpbTFWdXlheGd3YTlqb0w5cHBCV0NaQ053NTRodkRiZ1pVenMwMC1IcmM1dC1mc2FZd1Q0Z2RhQXB3TGkzYkVSMVctOVJGNDdWeVpCcDBLOEtSNm1WMXF4VVI2cWliS19uQ3pVZUI5REZYU1E4eGdEdEQwejRxdC1ESVVKMHRaTHRKQXdJMTYweQ?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-14T07:15:00Z",
-      "likes": 25
+      "publishedAt": "2026-12-14T11:34:00Z",
+      "likes": 86
     }
   ]
 }

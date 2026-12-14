@@ -1,9 +1,31 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-14T14:00:14.081812Z",
+  "updatedAt": "2026-12-14T20:56:43.629862Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_1537360172",
+      "title": "Всего 5 г на ведро — и клубника завалит щедрым урожаем: ягоды крупные, сладкие, как мёд, только усп…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Usolie.Info.",
+      "emoji": "🌱",
+      "sourceName": "Usolie.Info",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE91VUVhdmpLejh3VThOS0lLR3FQRWttamp0RTlCUUlSZnh5bnpNb3pkT1FUWG4weUN4LVF5QlFpLVVNaEVzdUE?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T18:31:00Z",
+      "likes": 4
+    },
+    {
+      "id": "p_gardening_news_2007697217",
+      "title": "Что нужно сделать в саду до января: агроном назвал 5 самых важных дел - Главред",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Главред.",
+      "emoji": "🌱",
+      "sourceName": "Главред",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR3l4ZVhVM3ZCcnItVHVCcUJXY1BVUjRlaDVGbGRIRmF6RnBjX2o5NzVKbHdLOFVIVkZLdERMWlBwUjdlclRtS05COXRFMkxLNWx4Z3BJWFJ5eGw1Y2lvX0RRd0s5WVpCNnlpejgxejlWd0IyLWVKb3JnenYySVdXSEJwZUxvck9qcWxLdDNMY3RKRlpCVU9Ea2hUSmoxOFA5ZWxPM2NhVURmWWpqRTNjeHphR2pxS2NGakVyZTFQeHp5bEHSAcgBQVVfeXFMTlRZN09ZbXlEQ3pmTDR4ZmJBdHFRVW44TUtzXzkwRm1NeWg5XzhHbjJBcjZNVmw1SWR3b01JTHdtdFRKcTRoRVktQTlrUlo2OUkzVlRJZ2Q4bEx5WmZMUThyYXlTWkdXamxGOFJWMnNkbjAtVmdGYWpGUzViMmI2U2t2WnZLOUZKVTNlbjZaSW5mb0RhMmZpc0RQUU5DSUJ0RGtLV0RjTUVzVWNKWHZkV2tyc2w4R2tobmxqM3BMUEpBQTIwNDdyWDg?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T17:02:00Z",
+      "likes": 62
+    },
     {
       "id": "p_gardening_news_2992488802",
       "title": "Засуха принесла британским фермерам большие убытки и худший урожай за десятилетия - Главный Региона…",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-14T05:19:57Z",
       "likes": 25
-    },
-    {
-      "id": "p_gardening_news_2895875299",
-      "title": "Что посадить на даче в 2027 году? 7 необычных культур, которые стоит запланировать уже в декабре -…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Smartpress.by.",
-      "emoji": "🌱",
-      "sourceName": "Smartpress.by",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOX0UxLXpMQ0t0RW5RZWNVZDMzLXlBaTIwRGU3aG1FT1J1czNBdzlvcFUzSm9aeGczbndZTlVYUkN0NzNYWl9fWnlyZjBaUEJ1NmlESlNDcWNZVUxuZTBacHA0RVRpVXlENkk4cHJwaXFXcGMxMDNFQWlxZFdRdk9YUlhYa2ZtVjBqdlhENmVXOThZdmc1T0tRVXI1MFg3UW5fRmxCQTZZN0ZYOWx5UnJtTGFkQUdmdC15ZmtWbm5pRWw1UFFwNWdWYS02anpIczVk?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T03:30:03Z",
-      "likes": 54
-    },
-    {
-      "id": "p_gardening_news_1816306026",
-      "title": "Обычную жимолость больше не сажаю: нашла сорт-«ягодный великан» — плоды длиной с палец, кусты загиб…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Usolie.Info.",
-      "emoji": "🌱",
-      "sourceName": "Usolie.Info",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE16WFRCTllHYWpsYm4yV2kwQXdEUlAyNVA5QTBJUzlna1BzYWxNTWNDTU8teHZfcm5ZUkZqVVFNZDBwU01Ya3c?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T03:26:49Z",
-      "likes": 44
     }
   ]
 }

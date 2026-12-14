@@ -1,63 +1,63 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-14T14:00:14.081812Z",
+  "updatedAt": "2026-12-14T20:56:43.629862Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_food_news_1237687907",
-      "title": "Mak.by обновляет меню Mak.Завтрак: картофельная булочка и новые блюда с беконом на гриле - Relax.by",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Relax.by.",
+      "id": "p_food_news_3383529815",
+      "title": "Петербуржцам раскрыли забытый рецепт оливье с черным трюфелем и рябчиками - spbdnevnik.ru",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: spbdnevnik.ru.",
       "emoji": "🍜",
-      "sourceName": "Relax.by",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ2xjbnM4MDN6NnkzcWF2QXZjYjZodjlXd2dNbExnZXBDOWU4WklMQzMxRy1JZjNGTW00YnNKS0NoRjFDUHl3TWNiZ1I1RkJVMnNQbVdHMDZOVGdQN1RSLWVaZ0dPcTA1c2R6QTVBRVJlT2VIMVBMVE0tSW9LVUQ4U3ktaFJPcUg1emJYeThRTUNwbXQ5SnF6NU1zQjZqcjRid0F6a2ZMXzFQbng5VHctOXdBOXNvNm1Vc0o2b3JDRVNPYmVMTk5nLXRB?oc=5",
+      "sourceName": "spbdnevnik.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMmZvMXExXzR2a3E0N3hRSjFKejRQOTdFNG5oWnQycVRCellyQzBSeWxjUGRxel9tZXRUQ1JMZXRoOUREa1lQT29RMXpVQXptTzRKR0p2cjlENm1tMWZQUTE5QmVjT1VLV0xsWU16UGF4dHNuelpmazhHUG1LdXM4WEdESEdWbEJKZlJVdWxkVlNUQzg5SDJMbVVPS2l2dHBhME9xUV8yY1dJMkFmSFp4ZGFB?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-14T14:00:00Z",
-      "likes": 25
+      "publishedAt": "2026-12-14T18:28:58Z",
+      "likes": 30
     },
     {
-      "id": "p_food_news_2923116549",
-      "title": "Белорусская кухня — это не только драники: 5 сытных блюд, которые давно полюбились россиянам - pros…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: prospect.com.ru.",
+      "id": "p_food_news_2154088961",
+      "title": "В Петербурге раскрыли подлинный рецепт салата «Оливье» конца XIX века - Вечерний Санкт-Петербург",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Вечерний Санкт-Петербург.",
       "emoji": "🍜",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUEppdEE5NWNIa19xOGQ1alNkRXZwalY2TThmSzI5RzA5S09fR20weEZqdVJ6bzJ2RTZTZnhZanNzTl9wVUtSUmlTSHhQUnZXLUNuWXJiNm13NFNXZ2MtNGw0cy1QTmhKUnR3dTdEaVlUYUM3NmFpSXNHbVp5VjJ4emVuV1I1VjlYc2xKdDNaVTNETlQ4Qk9OVGVUV2J4Yi1iZVJrc2hJZTNIdnMyRG03VThwOXViclJUMG9ObVVpcHNjSEJQVEpEc0dKYkJjdw?oc=5",
+      "sourceName": "Вечерний Санкт-Петербург",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX05TTHYzekYtdDJ1ZDkwaTljQjNFQ3o5WWdFeHlRQXV4U2c1ZExhckFBNjA2UEY4YTE1NGl6UGZGWnFvZzJsU3I1eDhyY2pjNGp1UHBHblVzal9kTmlzaDBDQmFuTjZpRFFHeFBHODlHLWEzMmlER2F3UDhpSTRDN080RElKeUkyNVI3dkVVTTF2ejdwMWg0R2I3alRRMTViMzJNdWh3?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-14T13:02:24Z",
-      "likes": 14
+      "publishedAt": "2026-12-14T17:05:12Z",
+      "likes": 62
     },
     {
-      "id": "p_food_news_3208127070",
-      "title": "Праздник со вкусом Приморья: рестораны представили «Новогодний стол дальневосточника» - Национальны…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Национальный центр «Россия».",
-      "emoji": "🍜",
-      "sourceName": "Национальный центр «Россия»",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTi1RUGN3NnZfVDZfUUNXcjRwT3FoX2lFcEF6cW5DSU1ZbUVGYzZMTWp0NlZUNmRFZlhPZ0t6YUNxV1JHejN3N1JHQjZzOUFBV3IxZlBGaDRGdjlrU2N6M2tLd2RvQ0Nwcy02OElpV3ZPUEl3LUFpOXFTSWRpTXljMGVrZXE1TGNLQTVienIwb3l2Q3ZRdVhlTmhaSkNLMW5xeGRLNHVqYw?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-14T12:45:12Z",
-      "likes": 89
-    },
-    {
-      "id": "p_food_news_2282404214",
-      "title": "Без свеклы, зато с бараниной: где зародился рецепт винегрета и что клали в этот салат 230 лет назад…",
+      "id": "p_food_news_3787731926",
+      "title": "Не каждый догадается, что добавляли в борщ наши предки: этот ингредиент менял вкус блюда - News Tel…",
       "summary": "Рецепты, вкусы и уютные ужины. Источник: News Telegraf.",
       "emoji": "🍜",
       "sourceName": "News Telegraf",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVk4zSE5lQlNYWnB1ZkZQRFc3Y0Z5OGpNYVctVmczRDBWODBoNTVadW1wMEZqZm1EaV94d1J4Y1J0MnFUczd4cnJON1VpMFFrMFhWaFZ1dFgwakZOQjZ6VXMtX2c5Y3VHWFY2ZWFSOFhvUFZSTllEbzJ0WVdBZDFJLVFsVzYxQldCVXJCRWhwZTFBVEdHVUwtVjRlWE1pR0ZlcFo5OGN4RUpqTlBGUVlKZWdNdWVKRmdtTHI2VV9uSS12N2U0cjY1RjBCQXAzaS1LWkhla055cWRQdU4zS2FaUTlkRVpiZ9IB6wFBVV95cUxPSU9MZXZBbVc4d2NublpBWGxVdjRNd2FteW1XdUxnRlJNUTA0MzhEYTNCd3FNYW1LRGR5amdVMzZ3SUQxZWdLc2RMdTRsMlFfSXRMcXNJa0E5NVVUQ0gyZEpGZTh6Qm1SWHJqMS1hZ3g0NDZVaXpmSEwtTkNUdGFmdkRLR0E0cDgxR0RwdEhuamZkNVZxSzlPd1F6cWszWXZQRGpaMjlqZklhVEMzWVMzWmZ6Zk5QOWtBc0dTdzF5czNkVEFjQjM0ZmxEYmtidkhkOXlybDFkTUxyblo4UkNZcEsxV1FZTUEyaTQ4?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcW56MWhUdFF4T1RzVzkwSDdsbHdQbnM4T19URnJKaVhSTDRwZ2t6R3YzQkFqcUduNHVLbmR6dEtxd2I5NUNscXA1SWpONUdZZnZIay1CMlIxV29zbXhXZVJQX3BPZ1gzcm1ZZ2RVQXlSRThyN3FCMEdZNnpwUXlfdlJXV1BhaUwtVnNSWmh3UFdmblg0V1J0TDRnWU41bXBlSWZsLWZDNUNkVDlRMUNRdGttX2x0QWdPMDNhc1hMbThuRW04ZzdLT2lDZUxoemtLSk9fMmM1UVFzOENvYU1v0gHkAUFVX3lxTE9YaUFfS3NuSVFkeFcxV0F6dzBNOUdIR2pJZ0pFb3lWeHNGR0RYVUxMY19GazMtbWVxRktEbXU1QlA2a01qLUpmRkZ5M3ZZc3pVbGFOTi0tRnFSOVFYOXRKVENOVVVLZ2lIYjdwd01ISE9MM2JkcW0tWWJTMUhzYWhKMWxjLUdqX2hoNGkwb0ltUG5LbmR6M2RZRDJBMlpWWDlxZnczU3lfc0JXYy1ZbGExMlQwNlFaSlhmNGNtUEhZaWtET0VvckZYTGhxeFFRRW5GVDlxNzF1S2gtM091RG9kMFpuRA?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-14T09:15:00Z",
-      "likes": 19
+      "publishedAt": "2026-12-14T16:20:00Z",
+      "likes": 65
     },
     {
-      "id": "p_food_news_3787463147",
-      "title": "\"Свиньи в огороде\": рецепт необычного блюда, которое научит детей любить котлеты - АСТВ",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: АСТВ.",
+      "id": "p_food_news_328926465",
+      "title": "Более 15 тульских ресторанов запустят праздничное меню по старинным рецептам - Информационное агент…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Информационное агентство «Тульская пресса».",
       "emoji": "🍜",
-      "sourceName": "АСТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR2h4YXBoYmNBMkVSRmE1NWt6ZE5ILWVmTjZfNnc3czBrWUNScDh2bjF5NzBaUnRrc3JlX2Z4elJCdW85b0o1U04wd0Q1TktfU2l2VU8xbkYwTzk2VnN2WnJLTEI2ZmVBSWZMY1VLSXc5U1dlRG1xM0RjZ1FTbjdRd3RRdjRxNW96Y1M3RlZDYWJPRk1MZ2U2RDNuZWs0ZjBibnQtaW1sRUllVlRNYlFMX1NIOGx4ZHc0aW1hbzZzVFU?oc=5",
+      "sourceName": "Информационное агентство «Тульская пресса»",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSnJjWndkOXY2T01fdEFRNTZxTU9aUjZENXE1cTlnN2VST3NvU2Y0alNVaFJ6Yks3c0Q1dEM1dVhQRHVlelBZOVA2d2p2emZZdkNYNHRDd1pqYkJNMzlxdFJWUXVIWHM2TmdaVnU5NngzbjJURjZPU29iQjlaMVNzaTRiRExqZmtGUUtiMVVpR1JDdUZIeXIyMzF1RE9hRnQ4QU4wSThSM3BwczRYM2fSAbMBQVVfeXFMTk80S3RrbmlQN1NIUEZLYUJJVkNIS2kxMVdSVHJkQjJoM18za3JycGRJbFFaWkZNck5xS1pVQUlobFNMeVJHUy1JbGlaaFR5VXJBOTNqaXhEd2o0djNscjlOdXlaczJWd3Etb1d3SGotTF9WNlNGekdnUlcxbUJ4SWpiVkVzbWx6Sk9KUWQ0aTd2SHhXV0Q5QmZidm9nb2pYNk9VTVE3NmsybkpJS3puTzRadTA?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-14T08:00:00Z",
-      "likes": 20
+      "publishedAt": "2026-12-14T15:42:07Z",
+      "likes": 64
+    },
+    {
+      "id": "p_food_news_389810890",
+      "title": "Раскрыт секрет легендарного «Оливье»: в парижской книге 1919 года нашли подлинный состав знаменитого салата - RuNews24",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: RuNews24.",
+      "emoji": "🍜",
+      "sourceName": "RuNews24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeWhXbU0xS1RBb21YVDV3cjBRUUE1a3lyNkZZR1BuVDczMGVuUV9lS1BadjJoOTdsMFBqMkU4bG1QQ1huLUxZNmhVaTBHMU45Q1YzMldNZzB2aFZsQ1Nmb2VGR1dsandZQWtrdU44d25pWTROTDdRVFU3SDZ2Vk9PRzBHeVB1U3FHemJ3bVR2SDJial9xUjZqaEw2d0wzOXoxVGgtU1Q5ZnlIcUFISWRVODNRcXlZUjIxRFZIM1NyWDdxaG5rN0M4R2RKQzlsR2xzcDVfR3JabjNEN1RibGlZ?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-14T14:34:00Z",
+      "likes": 35
     }
   ]
 }

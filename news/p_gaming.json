@@ -1,63 +1,63 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-12-14T14:00:14.081812Z",
+  "updatedAt": "2026-12-14T20:56:43.629862Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gaming_news_1793306443",
-      "title": "GPT-6.3 Astra за 42 минуты создала 3D-игру в духе Tomb Raider - skillbox.ru",
-      "summary": "Кооп, рейды и вечерние катки. Источник: skillbox.ru.",
-      "emoji": "🎮",
-      "sourceName": "skillbox.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMHFmNzRQYzJYTktWTTdITXNsM19QTjhrV2hQQzJfUUNfTUVPRUVnY3J3YjVaa1RvaURBSkM5QlZfZlBVUS1FNk1rdHpFcG9DWW5zdURvM0pMOGpacExkczNnMUwtSmJlVEhlSEk0cnh2bEd1djRTRmljWW9XNVVBRFdDSk5zSzJYbGZTak9FQ2h0aHFBbWg0?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-14T13:41:06Z",
-      "likes": 49
-    },
-    {
-      "id": "p_gaming_news_469418470",
-      "title": "Геймер провёл исследование и выяснил, что из-за Europa Universalis 5 вся франшиза потеряла фанатов…",
+      "id": "p_gaming_news_290954615",
+      "title": "Фанаты Forza Horizon 6 возмущены, что игра проиграла звание лучшей гонки года Star Wars: Galactic R…",
       "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
       "emoji": "🎮",
       "sourceName": "Shazoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNSVVfRmV0WG0tU2R0RHNjOVlnak0yb0oyMGJTWDJHdmd3dWlwdWRib0REOG9vdUZXZlRFdENXQm05NnI2Q1kxT2ZRdURDZzZMMmZUMEpKMG03OUpIV0VCMXBaQkFJalZiaGVsZ0NsTFE4T3JBSHRZamtCWjNMOVloYXpXTHRVdTgwZjl2MUg5QnNORGVKbDgwTGZIS1h2UHBFQlBNVE5PZGw4cW1qWkd6VWhuWU9KS1R6NVBhdmRBMGJPNWNkM0pUWjBybTY1UWpkVjNJenZaNjd1czhKZUYwSmRPTFk5Q1dZYVRIbEZaNzRzMVVqTE5GTnh4Z1c2Z0hzb2x0OFhwQQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaXFOclNELVVCdU9sUUkxdHUtRnNSV2NQWHlocGVFb1RfSE9fZEhnRXhkMDBCeU9KMHY3akVZeV9kcGp6ckNycUNpTTB2Tm42VndrYklFZGp5VVJ3bWdlREVxMm40ek9QSzNESDJneGRpMFMyUi15Y180dHpLeVZrN1pvSFU4WGY4d3hpb2VscjJ4TjZTcEg5RFA2d0tMMXFkOHA3U3BCQTZnM2ZhMERUWmNIOEhhQ1VzOWExT2hUOEl1OVJKUklKVlM4YlIwaTVIcXhFTXBB?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-14T13:40:00Z",
-      "likes": 11
+      "publishedAt": "2026-12-14T19:40:00Z",
+      "likes": 13
     },
     {
-      "id": "p_gaming_news_40380545",
-      "title": "Path of Exile 2 установила новый рекорд онлайна в Steam при релизе полной версии - GameGPU",
-      "summary": "Кооп, рейды и вечерние катки. Источник: GameGPU.",
+      "id": "p_gaming_news_3583343561",
+      "title": "Cave of Treats: игра 2026 года доступна бесплатно в Steam - games.gg",
+      "summary": "Кооп, рейды и вечерние катки. Источник: games.gg.",
       "emoji": "🎮",
-      "sourceName": "GameGPU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ3RHTWlreVhvYnNzSTBWVnpvSWdINEFibV9NZFVYYlRiVlEyTUJQTVdPX2x4MHpQT2ZwVHdodW1qWjl3cU42MHlNajhtQTMtT2N3U1BNZ1ZIRTF1VklKR3RKNnZKejZwaTdheDJ0Z2syaWFhN1p6aURkdWpHTmRCRHZFWEd1M1JOY2VWampjSW5mb05GRk9ZYzZWU3pvbEFRN1BVdHM4aTZwbjFyVng0?oc=5",
+      "sourceName": "games.gg",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSl9qd3gyZU5teHkxcmRyblB4TFRmUHE2SWFqTWVQMnFPejVnNjBBdGVvcEN0UU9mSkVsNGcyV0RzZ3pFRGRNNjUyZy1jTm9QTFMxQnhjd3N4ajdOR3VUU3NTSW9vWDlOelYwRnVqdnZFRmxfWUdoTGR2WFlDWW5LM3IyMmxNaDJSeWxhRVVVaE9MdEZucVp3ME5pVnd0NFBfUWs4QnM0YjB5dkI0U1pNRlhjMGZoejVjSkV0NXFfQm5oallBcU1WeFlwUndZQ0pKREo5TjJBVjVTMkhsQkhsN1pnZXhOM2hJRFFjYzNabGcxODlOMFE?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-14T13:37:59Z",
-      "likes": 84
+      "publishedAt": "2026-12-14T19:29:16Z",
+      "likes": 48
     },
     {
-      "id": "p_gaming_news_3138221286",
-      "title": "Injustice 3 получит семь дополнительных бойцов после релиза - iXBT.games",
-      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
+      "id": "p_gaming_news_1833073659",
+      "title": "Был ли Doom настоящим 3D-шутером, и что на этот вопрос ответили создатели игры 1993 года - Shazoo",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
       "emoji": "🎮",
-      "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUmlmdkpZTG9mVE1OSDNqNlBKYUpYU3dXdWtRbHM3SXo2a2ZRcFJIVnZlbmpHVXN4R2hTY0JmZ1JrbmNraTFDZktNQmJaNXhzUjFxaktBSllTanIxeGstMTRPTXd4VDZ0Y01RdU41Mk9sai1zTWRTcVdOUzJraksySUZrdDJXbGJRTkg5a20wSlE3MnJicEhScmU4UDZRQdIBowFBVV95cUxPYjJ0QlhQbnJGTzlfVjlRbWFUSHVsLXM5RXBqTzkzUHR3N2NHTFRWbXhwcks1dDQ4NUtITE05aGVZY3gyNjNFaXBpVGRLVDg1N0xMT2ZkcTIxS0FOSVlQUV8yT2dGYnRIY050RTFkM2JFQmdzTDlMVGxudm01bURIMUxzekUtT0pXb2xRcUNHSHU1MzNqcm5GZnhMTXlyTWxGb0g0?oc=5",
+      "sourceName": "Shazoo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWjJXTUM5WmJ5TnF6R2hOU3lQWXJNSmFrdGV3QU5pT3E3ZHhQemg4X2R3a1hyVGxFYzNSUVBEdmFoOU1pWWhhNzMtTThOZm40bUVqNld3VjdKUk1MbzFZTElOYklYS0JQZlRCQzdLa3dSMGdrd3J0TE9yY2FvcDlfb0tQM1RjdXRWMUNQaUFva1ppTzNweU04b0FFSHpHLUxfbTdpdjFrd0pzQl9QSFJZSmVJSFpXTjRDTnBsaW9kQXdVMV80?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-14T13:33:00Z",
-      "likes": 29
+      "publishedAt": "2026-12-14T19:20:00Z",
+      "likes": 63
     },
     {
-      "id": "p_gaming_news_712823238",
-      "title": "Microsoft признала ошибку, выпустила исправление и начала снимать ошибочные баны Xbox из-за ачивки…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
+      "id": "p_gaming_news_1854411810",
+      "title": "The Invincible: теперь доступна на Nintendo Switch - games.gg",
+      "summary": "Кооп, рейды и вечерние катки. Источник: games.gg.",
       "emoji": "🎮",
-      "sourceName": "GoHa.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZU43ZnI3ZG9pNWp2dEN0Qm1nNVJpSVpsb2lGdm8zUVFsYlp3clBneWdjYnUxSWtvS3JDRWoyR3FFZUpReTBITmRZR0dzYTlMVGZtT2N5MzZnQnV0MXhoaEZlODB3ckVaQjRQbUZDd0R0dkRUTFR2dUEtaGpzbk4zVlNzbjgtTXZNblk3Y0lacW93RlhTek00UnItUlJrWVhYWjBjV2dUS0RNaXdNZlBBS2x6SUxJVzBpdGVlVktpLXNoSHdxRFVSM2JKSlBDVEE?oc=5",
+      "sourceName": "games.gg",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOR2piaTBqdU1HdmpSbmJ5U1h2a2VGQXZBYUw0c0NnbFBQNXprNEg0eGc2NnlPaF9aQ2Juc1dxTHZ4dXZhaVF5S1ZPMl9NcE0ySnZIVC1vdzFyMnkzVmc4TDc5SmEzMTB6UmpMTHpDMHNEUmZMeFY1c1ZmSU50UHB4MDI3QmpGby1qcDRJYjBrYzhfMkVUWXVzSGg3T3FsUzZYeXI3WUhtLW92eGJ1OXF1RVVFbFUzNWNfY3JqOFZjMkFXRlpwUVVnOWVTeDZjd3UwbkhrTmRkb0t1aTRQVDBEVlN4LWZSM3Q3U2tlTmJvejZ1YWRKVTBxazJfbw?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-14T13:26:45Z",
-      "likes": 8
+      "publishedAt": "2026-12-14T19:07:10Z",
+      "likes": 79
+    },
+    {
+      "id": "p_gaming_news_1148423059",
+      "title": "Художник Thief объяснил, почему стимпанк в игре похож на вторжение из будущего - Shazoo",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
+      "emoji": "🎮",
+      "sourceName": "Shazoo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNallLdmF6UkZqbWdCNW91NFNOWVNOWEFXdnVoWHRvQnY4emlfUjNKWURrVm5SUnBQMElxOXdrS0FCcmplZVB2dWRwOHdyV1o5WjJpUkxIbVE1ZjdNbkRlTHNLS0pnSUtjdVUwTjN1X2tFazN2eGRtUEtYcmRQRnZZejVRU0tLQTd5RTV6cXlFckYweFFqakJyOXVnZWtuSjh3ZVBPbjlCcGpYTmNKQWtWT1BIaUlNSnd5?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-14T19:00:00Z",
+      "likes": 58
     }
   ]
 }

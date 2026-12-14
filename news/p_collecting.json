@@ -1,9 +1,20 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-14T14:00:14.081812Z",
+  "updatedAt": "2026-12-14T20:56:43.629862Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_collecting_news_2124032726",
+      "title": "Наследник нефтяной империи, коллекционер любовниц и Rolls-Royce, враг собственного отца: как жил гл…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: NEWS.am STYLE.",
+      "emoji": "🧩",
+      "sourceName": "NEWS.am STYLE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPeWFSd00yZnJ6YnFXdHZMbTJWZGtqQjR0TkhrT1NtU1dOMGNWcmhHcVpwSmFnRXAyWE9xMThWdDNRRmpqd0hPM0lvZWtPSjBxMXhOWmI0SjNGeGhwckZpbE1UWExHb0wwdWc5WkZfU1o5anhpRUZOZXk0WVlWOHNYX1ptckVHN2tYVVRlSHJFdzQ0ZjJkQlVHMjZVY19MYk5mWkhXYk92RTR4Rng5TTVYTVg4LXFOaXRzLURaVl9LVWFtclNlTXlsVG9weHlBNmZqQjBKWDFTalJ2VDVlenAxblFIeWxPXzZVc2VNZkI5dkR4bFN1RHhibXE2UVM5d1BmN0Myd1ZRY2lRVE5nU29ZdDB4Qko?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-14T14:08:32Z",
+      "likes": 62
+    },
     {
       "id": "p_collecting_news_1333958594",
       "title": "Что покупают китайские коллекционеры? Галерист Юлия Акимова — о рынке современного искусства в Кита…",
@@ -38,26 +49,15 @@
       "likes": 45
     },
     {
-      "id": "p_collecting_news_2612431565",
-      "title": "КОЛЛЕКЦИОНЕР СТС — кто победил, все выпуски, участники - ANDY GOLDRED",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: ANDY GOLDRED.",
+      "id": "p_collecting_news_173670297",
+      "title": "В Елабуге представили редкие чугунные скульптуры из частной коллекции - Газета Новая Кама",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Газета Новая Кама.",
       "emoji": "🧩",
-      "sourceName": "ANDY GOLDRED",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkZDNuRV9OX3BjUW5qTWppY0o5V2ZnZmsyMGF3bTgxSGRuVmFhNDRRdVFsTmNLOUk0U1dxTWRMSWRRNnN3OGpCZ1dLXzFZTldKdkhfVA?oc=5",
+      "sourceName": "Газета Новая Кама",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObC0waDZKU29xTVdIX3JiMkhocmF3Qm9GSTRsTUhHbXhoVktGM2ZwTWhmc0hPb0hLRkdUcTJBeDE3cnR4ZEVBQUI5TFZUbmlrbGRHSVRFRFdFRUhSVll2WV9GektpWmV4dVpWdDhrMWd5VjlkQk8xZG91LXFycktoNmJ5NHBBOWxlNnd5ZDVPVklvZ1BSMzVxWWxnWGp4dndLSjVneS13?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-14T09:57:54Z",
-      "likes": 48
-    },
-    {
-      "id": "p_collecting_news_1839598665",
-      "title": "Как разбогатеть на бабушкиных игрушках, рассказал торговец Салтыковской блошки - REGIONS.ru",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: REGIONS.ru.",
-      "emoji": "🧩",
-      "sourceName": "REGIONS.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdkVxMU9uV2Jvai04RUhlU1hxN2RVcDNXbDJxRlF3REliQVI1cVZ3aEkyd2RtLUdXNnRQWGhLRXhER1dyMXk5N2dONEpJMFlra1pfU1ZCUUFIbl9jQzJESUxKV1JMclFuOWE1SlNFenVFYXVDeC1IWndXZDM2Qmo5WmlMS1dzR3dVZkZhNTdjcmxMTFJXdTJKVTA5N1JnRWRITVo4NGhnblNwdXpPdEpqZGkwREo?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-14T09:47:43Z",
-      "likes": 44
+      "publishedAt": "2026-12-14T11:46:33Z",
+      "likes": 67
     }
   ]
 }

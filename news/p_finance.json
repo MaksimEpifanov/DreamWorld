@@ -1,9 +1,20 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-14T14:00:14.081812Z",
+  "updatedAt": "2026-12-14T20:56:43.629862Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_184542712",
+      "title": "Почти годовой бюджет Ужгорода: в Киеве планируют реконструировать путепровод за 2,3 млрд грн - Мінф…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Мінфін.",
+      "emoji": "💰",
+      "sourceName": "Мінфін",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lRll4b0ZJSG5XVnM0OVdGbEJBc3F4alNuNUJEQVEzSmd3RG9zQkFSYWl2eUdYZGFqT2VVUmJ6QzlqOVNZQi1TNE5aTjZ6MXlnTnpVNHBB0gFbQVVfeXFMTmZqWTNQX2tGVlh4RzRDSnJnLU1XTE9BbmRqeWhnVmEyQlhjM1lNUHkteDNmd3lmUW5rOUlpRktteWpzTHlxQy0zNy1XM1Z4VVVpNWk5bWVjM0t4Zw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-14T13:58:00Z",
+      "likes": 87
+    },
     {
       "id": "p_finance_news_1625773782",
       "title": "Новак заявил, что доля бюджета в инвестициях сократилась до 15% - Новая Кубань",
@@ -14,6 +25,17 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-14T12:24:18Z",
       "likes": 76
+    },
+    {
+      "id": "p_finance_news_678022608",
+      "title": "Государство выходит из роли главного инвестора: как изменится структура вложений в экономику - Фина…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Финансы Mail.",
+      "emoji": "💰",
+      "sourceName": "Финансы Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeVU3NDF6MTYtdDdNRUxsajhzZEpCZW9MeThxb2x4UWxyd0p6TWl4QzlGeW1CQkt4NzlQcUFOY2FnTnVDeTlhQ24tNDJ5WExMYkx1Y0U5ZFZqUVNzdTJNek1LV3lYUlRha0xIRkRfRndZcDlweVI4ZklDblNlb1R6SVFEdC05bGxoTWFndDRpRDVRLVlNbmxzYnZNNnV3bHVPR0ZRRDhxNkxNWERJUW1BZ1lzaTRnbVRm?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-14T10:56:31Z",
+      "likes": 5
     },
     {
       "id": "p_finance_news_886066349",
@@ -27,37 +49,15 @@
       "likes": 6
     },
     {
-      "id": "p_finance_news_3052028082",
-      "title": "Новак: государство постепенно выйдет из роли главного инвестора в экономику - Реальное время",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Реальное время.",
-      "emoji": "💰",
-      "sourceName": "Реальное время",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbXFWamNQMU8zSjFNWmNoLURwSnRzazBUbERmdVU2dWdpMmNvMWlJMUU4U3FxeE12Smd1VmdDd0NfRnpEaHcwWEhuSDczN19icmNHVHlDX051OFRHeEVvaHk4QjhTTHY1UEFDX00tZGJDNEJZWGZOaWdiZW1iTzAxTjZtMUlfeEJYOUtGeWhSZjdVUmk1Z2JPTTh2TzlQcWtacGdYRmJpT21RVXd5cElaVw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-14T07:40:00Z",
-      "likes": 11
-    },
-    {
-      "id": "p_finance_news_3702401583",
-      "title": "Экономист Антон Табах: инфляционные ожидания, или как работает экономика самосбывающихся прогнозов…",
+      "id": "p_finance_news_1214933577",
+      "title": "В Екатеринбурге обсудили возможности инициативного бюджетирования для развития городов - Мои Финансы",
       "summary": "Бюджет, накопления и инвестиции без воды. Источник: Мои Финансы.",
       "emoji": "💰",
       "sourceName": "Мои Финансы",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUDV4ZFlPR1VRaW5jX09wZ1RNS2M1QmxpWEhraHUycVBfMGxnd3EzUXlrV083N3hwdkNGX3hDTlBNS0tQOXRpbXdoSmota2Z1b19rc1h3cEdtd2UtamZNeXNGaDhXdUxnelZ4b0ZTWHVMeHJpcnkwVFhBSFBiZE9fOW1RcE42UmdsdUt1X0sxckxlTHc3OXFYTTV2OTJla3ZJWFBsdS1OLWl6c1MxTjIwYVJkQUhhUlVVLXVDTy1yOVFWLUwxM0p3SFRSUzNmNXFSYUxmN3RRbXJwd1d4QXRTdDktMNIB6AFBVV95cUxNZXlCeVBINjdkOHFVdDNQOTJHWGZleWhfNFFKUjU1djJ1NDd1M2dJRXZwQS04dHlqQkpsaDhIMU84TkFfZXNMV0EyWFZPbWR6bkpzY1owdjNKenlzaDQ0TXh4SFdGMXhWSkdmOXAxdGR5UVpheGZNRFVNczVseFhvMVVGS3l2VFduSmhhbzNKellaSzhHZXYxV1Y0OUtLdmptRzJmdTNKWHJzMnFOeFZGMXQ0LUQzRTA3LUpRREVjcTUwMGlENkpWTHJ6M3MwdEYwbk5pQkVrNzJYQmZOcV9DUkg5VG5MZE1M?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQU1JBSXg0ZDczSzRIQko3UUdCNmQ1NEhnN2dlakdIR20zZUFXREhaRGhxN3NSR0tpUXpTZEZoU0NuS3o5Mm5QMzBiWkJDVE5rOXRWcVlaaEpHeWE4T2d2d3ZWRVA4cnJCbml1UjBqLXMyTzJfUUdqOHZUOU5SdElCSEVQUmF3eE40bjdJVGxhWUdKTUFkcHNrQ0o1Yngwb1ZmU1lPS1RISEk1MFhjMlRnQzRfbTJsWndlbmtGYTZ6SzI0NlZKVzZJV3pKb2lDOFRHOGFfV9IB2gFBVV95cUxQRnFkbnpTczZlYW1WbzdrMksyVFYwV3B5dmpqam4xaC1EN0Vvd0Z2aWdld1lzVlFxYjF4SEFHMVBWdHR5OUhYUUJZNFVVSDYzVGt2QzJ4TWpiVTQxZ2ZmOUk3akJnTF9uWFl5dWVMbE13bThaUHB0T1MyNDJCb2ozZFJhU19JZmk0cktKcTE5bVVsRzhGUUg1R3FMN0hXNU54ZlpnVkYyY3RKNHNRM0tFNDFQNmlRZ3JieGx0RXg5S2dfSzZJXzRjZUQ4VGxfcjhMRFN0Uzk2MXBiZw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T07:02:25Z",
-      "likes": 7
-    },
-    {
-      "id": "p_finance_news_1494504438",
-      "title": "Бюджет Иркутской области на 2027-2029 годы принят - InvestFuture",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: InvestFuture.",
-      "emoji": "💰",
-      "sourceName": "InvestFuture",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN1JwNklVeGNfblZCbTN3eUsxQ0lTeUtxUGVnTWhPU05oUkNLS3dzc01hM3R1ODQxU0REaGdMMFlvQW9WZ3FFcVlXcGk1US0wWWhUbHJpSDZsMFpLSnRzTmNNeGtYUlFEMlFWT0VGQl8tVkdXTkZaUGpNME5veWlDZ2tWbldYR3pwMHJUSVdYbEk2UmktOGdOQ0Y5b3ljUnJiZlpTVQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-14T06:59:23Z",
-      "likes": 68
+      "publishedAt": "2026-12-14T07:40:00Z",
+      "likes": 60
     }
   ]
 }

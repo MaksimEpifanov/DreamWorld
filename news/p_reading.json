@@ -1,23 +1,56 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-14T14:00:14.081812Z",
+  "updatedAt": "2026-12-14T20:56:43.629862Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_574778943",
-      "title": "Не умирают, а меняются: куда делись книги по программированию и что мы читаем вместо них - Хабр",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Хабр.",
+      "id": "p_reading_news_2960769842",
+      "title": "Химия, Япония и Ильяхов: библиотеки Верхней Пышмы назвали главные книги года - GOVP.info",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: GOVP.info.",
       "emoji": "📖",
-      "sourceName": "Хабр",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hZmxyLWtMXzB3d1haUl9ReTg1ZUpzbHZFQjMxczFzc0gxcE13ZTJVYlNZRkpyNWtoZWdxRGFQdFRPTHh6ZlVFX3lhU3VGZ9IBWEFVX3lxTFBTdjQ1d0F2YmdJU2k4ci04QVlRdUhtclphREdMU0xJNkdvc2djZFpvN3EtQmJ2bm5icy1UenV1aklzOGYzMjFVaGExZnFHeUhieDBJYWFhWGw?oc=5",
+      "sourceName": "GOVP.info",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFBuQl9hUFVxQzRzREJrM0NHYS05TFRWa2NIZXZWQ2hsRm13VktGc0JJa3NaSzVyZGlJZ2k4TA?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-14T13:37:30Z",
-      "likes": 56
+      "publishedAt": "2026-12-14T18:58:38Z",
+      "likes": 21
+    },
+    {
+      "id": "p_reading_news_1081577411",
+      "title": "«Яндекс Книги» назвали востребованные книги 2026 года и рассказали, как изменились привычки читател…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Реальное время.",
+      "emoji": "📖",
+      "sourceName": "Реальное время",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaU1SdGlTdi1mUTc4MWs5TjlETktkYkx6ak5PNGpjeDV2Uko3N29IU0E4eUdGQl8zVVRVTGlhMm51OHlhbEFUdHctQWQxczQtbHd3cUR0M0g1eUJpMHhURVpSNHFycFdyVEZMSTNvOEFNT3lpOXdBY2JBRUlPYUF1bXF6WEwyMHQ0RXBCYXVGMXFXMnVrWHd1Um9NSmNFMnhsUkZSNjVPdkF0bER2?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-14T15:23:00Z",
+      "likes": 67
+    },
+    {
+      "id": "p_reading_news_424724380",
+      "title": "Как все начиналось - Литературная газета",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Литературная газета.",
+      "emoji": "📖",
+      "sourceName": "Литературная газета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxc1kzMFAxQTJDSnhyVGlFdVN2N3pZajk0YWNmT01HeVVZZW5PckktaHU1bnQtenUxZTVPQmxMT2k3V3FlYWo5cmtQY21NQ1h6?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-14T14:49:42Z",
+      "likes": 84
+    },
+    {
+      "id": "p_reading_news_3782517497",
+      "title": "Почти 5 млн читателей: как в Казахстане развивается культура чтения - GOV.KZ",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: GOV.KZ.",
+      "emoji": "📖",
+      "sourceName": "GOV.KZ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNZWFkbjlzeWF1YkFqZ3prMkpUM0VlR0t6aTRsdXN0eldlNDhYODN6aGpyN1J4OXIxdGVFS19jOTZTT2lDaHdtTktISXRXcmNhNEo0Y01pM1llQWRraHFGc3V4U0h6VmtycGw4UmNn?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-14T13:46:31Z",
+      "likes": 70
     },
     {
       "id": "p_reading_news_2455825560",
-      "title": "Спрос на книги о долголетии в России вырос почти на 50% за три года - spbdnevnik.ru",
+      "title": "Спрос на книги о долголетии в России вырос почти на 50 процентов за три года - spbdnevnik.ru",
       "summary": "Читательские марафоны, закладки и споры о финалах. Источник: spbdnevnik.ru.",
       "emoji": "📖",
       "sourceName": "spbdnevnik.ru",
@@ -25,39 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-14T13:14:46Z",
       "likes": 31
-    },
-    {
-      "id": "p_reading_news_4153292989",
-      "title": "Почти 5 млн читателей: казахстанцы стали чаще ходить в библиотеки - Qumash.kz",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Qumash.kz.",
-      "emoji": "📖",
-      "sourceName": "Qumash.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUXVXOF9pS2duSXlVRENaOWNzc2Rac0NVNkxPMFpwcGZwNGZ4a0JOSTlxZldnUy0ybzlHTGtUYnBqc3dSS3lqcmtMNjRGMnB3dzJnUFVNVFh1SXQ4cWdJX1g1ZjZaLXpOdE1HTnJOTkxhZ001R1MtVTBCSXpDbDN6SE5YMUttZEQ1RGJZNXhtYndMX3pCNjNiaw?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-14T12:55:06Z",
-      "likes": 53
-    },
-    {
-      "id": "p_reading_news_120300761",
-      "title": "Число читателей библиотек Казахстана приблизилось к 5 млн - Inform.kz",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Inform.kz.",
-      "emoji": "📖",
-      "sourceName": "Inform.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSUpaQWU4NFd6dGFHOEdVa3l4WEtCMDY5UlVyVmwzaW5hUWJ6LWQyUDl3UmhzUWQ3d2pMNUstU2t3c3lhTkQ4MHVJSE8wV0tfSTJrd2dhNm5iSHc4SzRPLV8zRzZGQ2xrbGpmR29yQ0thWU1jOHNUYnVhRVlNb3pUT2Z4MUpITmJZNGxCNGt0TnpndTBX0gGWAUFVX3lxTE1icHB3NTFGcnRDOXQ1MkhnZFVNTmtQa1BSMUs2WGNLbzNycGJlYWJVZ3JPbUN5LTBBR2Q2amh6UHd2b2k2aFpueV9wZmo5YXYtYTVZMUt6QW9BY0JCWHYtbFVibUJHdWthNGpUTWNuT3pzZFpuX3NybWRHazhqVmp1Yk55cTlPYzhUM3JucFNteTNFcTRWQQ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-14T12:52:00Z",
-      "likes": 79
-    },
-    {
-      "id": "p_reading_news_3640204997",
-      "title": "Читатели стали чаще обращаться к «Щелкунчику»: спрос на сказку Гофмана вырос на 55% за четыре года…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Реальное время.",
-      "emoji": "📖",
-      "sourceName": "Реальное время",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUlYzYmYyRExEWnNRSGtWQWw3bld3T0cwU1JUTUZ2V3kxQ3p1QmNOUkxfSUlpQU5WNTlqSEh3djVlWENXSE81cHRLUXJrc2diaWdQNXBQejduZTlBS0tGOERwemVadVU1OU9rWVBiX3N6MWVYSmRnVFdHT2pROGNuUnY2bWROTF9ycVBsMG9PT0ltTF9fQWs1X25vMWppTjJBeU5Z?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-14T12:50:00Z",
-      "likes": 53
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-14T14:00:14.081812Z",
+  "updatedAt": "2026-12-14T20:56:43.629862Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cars_news_246693183",
-      "title": "Land Rover Range Rover Sport I Рестайлинг, 2012 - Авто.ру",
+      "id": "p_cars_news_3819485504",
+      "title": "Смотрите, какая машина: Hyundai ix35 I 2012 года за 1 279 000 рублей на Авто.ру! - Авто.ру",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
       "emoji": "🚗",
       "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSFRYcEJVR0wyOTY3Vi1ueE43U1JNZ3hoTFljdEtDdWI2Q2RNSGxhY3J3TENPWUhLX3VrMzdCdDJDbDhxZWgxTzJYTktXM1JQRHlhOHFva2RDUndGS0w4cUp5eV81YWVTaHNpX1FjM19DeWFzNmR4QXJEWHlubTZQYjhZUDZUTjQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE80QzRhbm9KaUxlRWJ6dXZmY0lSZkN2VFlJckxMQ1NjdDNsSGxyVU00QzM1QUtFY25ZcXN0dWtHYnlhYnRVdWFVMUxlaG5KUkdEOGdXR3pyd2RsSW0xMDFXMER5QllQeVp6bXE1UDVSaE54dw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T12:35:22Z",
-      "likes": 85
+      "publishedAt": "2026-12-14T18:39:23Z",
+      "likes": 44
     },
     {
-      "id": "p_cars_news_1846717692",
-      "title": "Под Минском откроют новый авторынок для машин с пробегом - officelife.by",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: officelife.by.",
-      "emoji": "🚗",
-      "sourceName": "officelife.by",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMmF1SDJkS2R6cnM3YlhuMExzcVczVFZveFNxWHotS2ZiT2taWlVmVkVLMWszMWN4RTBDcWNxTVVUdnBnVVIxdC1zRkpZWVZZbU4tdnJOOTZZZGlyTGlzNUpfOHR5R1ozd0N1STJYbHdZRFg5SmxmUENyZ21lTFF1c0E1dXdCSWZDOXJYbl9FWjBqaVQ5eGV5NA?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-14T12:35:17Z",
-      "likes": 30
-    },
-    {
-      "id": "p_cars_news_107712510",
-      "title": "Toyota Highlander IV (XU70), 2025 - Авто.ру",
+      "id": "p_cars_news_1889484705",
+      "title": "Lada (ВАЗ) 2121 (4x4) Фора I Рестайлинг, 2011 - Авто.ру",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
       "emoji": "🚗",
       "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aMW9tRGJVVEFLaExxLXNIYVRJLVU4SGhHWlFUWXh5Q1M5ZzVVSXpTdzJ3ZDZIbmNDWUNkTFFYZS0zS0FmT3BlS2ljb1BsTlE5RUNSbkNXWHFON21CbVA0YTE4Qm5JOXNvVmhZbElrYnIxaXJNM2ZEMQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fLU1TelJqQk1VcEhkSnh3QVNKVU5ta2oyZmVGQi0wcUtld1JrSlllN2Q2ZkpjdEVZVGhZNTBwS3E3RjZHOTBlZnphWEVzYzcyT1hrdWlkTWxCQWZlc2tZLXJicXBVbS1jb0VBZQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T12:16:42Z",
-      "likes": 79
+      "publishedAt": "2026-12-14T17:40:32Z",
+      "likes": 54
     },
     {
-      "id": "p_cars_news_637686763",
-      "title": "Hyundai Tucson или Kia Sportage: какой кроссовер выгоднее купить за 16–19 тысяч долларов - 24 Канал",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: 24 Канал.",
+      "id": "p_cars_news_613117381",
+      "title": "Под Минском откроют новый авторынок с гарантией на подержанные авто - Минская правда",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Минская правда.",
       "emoji": "🚗",
-      "sourceName": "24 Канал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaTdydEtYekpLTXZOdlZldzBaZjVJUW9ZRGxQUThLUHBKS3NnTnhqcnhkeTR4cWlPTUFRR0xCeG1nN0pzbXY4Q1BqZnpRSTFCTXpXSlozVHBYblplZ01jVkN2YzFQTXdLMVl4NE5ydVZ6aVpMU3RmbzU4elljSzlwRUlNSWJCQy1mUjlSTU13VmprZ0k2X0pGalNheVJCcEwxZFBSeXo4TFNEckNjd2EzUUlOYlpZX0U2VFHSAb8BQVVfeXFMTWQ2Slg5TFNvcTJHbzZKeEoxUG1nVThSZHVKZk9wRi1KazFGN1U5VFRNRHZZMkdEVWYtZGEtVU5jUDE4OGthNDZ3UTc4Ukw0dFdaUmtrc0NhR09FemtCOVFSTEs1UG45RDNmclJaZV9YNjg3T2pnN1VPX2NSRlBudTlIaTNaT2lfbVpYbFhoZjc5bXM0bloyMHBya0NhR1djZzBENFl1TkVZSWdadVlNZmtxQmRFWUZMMzFXdmlRMGM?oc=5",
+      "sourceName": "Минская правда",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcHdRaWlLUWpBcFpLWmxsOEVMZDdjaGs3U29ac2h5aDhUUUZzRVdzMUFwVWNjRy02dTFER0IxN3duUTZHVi1pOVFhc0dzNHdBQS1RUEo0NEVMQ21HWjJWTzBNUWRIZVdlQnJkZk1FNk1lVFBGbVhFSFQzMGNqakQ5WXY1bWUtZUtRNGR2NnRtVkJTZWpub1A5SXBaQQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T12:15:00Z",
-      "likes": 85
+      "publishedAt": "2026-12-14T16:45:40Z",
+      "likes": 21
     },
     {
-      "id": "p_cars_news_45024278",
-      "title": "Chery будет разрабатывать автомобили вместе с Nio и JAC. Зачем э?... - Китайские автомобили",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Китайские автомобили.",
+      "id": "p_cars_news_764201414",
+      "title": "Смотрите, какая машина: Hyundai Tucson III 2017 года за 1 850 000 рублей на Авто.ру! - Авто.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
       "emoji": "🚗",
-      "sourceName": "Китайские автомобили",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15aFVBQWNHekp5TUFEbXBld1RvVkx4Sk5aSDVqQW9MWTBHaTVacVhMUW1VYlV4cDZtdy0yYjZnZnozR0JpOGl4VkcwTUlpX3EzSG5PVWdjMVV0aDc4UlR0TjdJT29rMGF3ZnZ5LTVRTVBuSlNibXBv0gF3QVVfeXFMTXloVUFBY0d6SnlNQURtcGV3VG9WTHhKTlpINWpBb0xZMEdpNVpxWExRbVViVXhwNm13LTJiNmdmejNHQmk4aXhWRzBNSWlfcTNIbk9VZ2MxVXRoNzhSVHRON0lPb2swYXdmdnktNVFNUG5KU2JtcG8?oc=5",
+      "sourceName": "Авто.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ibTk2TGtUaHpJLW5sUHU4MFBINUJFeV9XUWNjbjJkLVd6NEVTT3NBYmpHc2lrZGUtRlBnSlVQdk9nOTczUEt1ZDdkVXBCOXJUX3dETHRibS02djc5cm5raU02TUZycVFFdmUzSDdOWnRQam9x?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T12:09:33Z",
-      "likes": 15
+      "publishedAt": "2026-12-14T16:43:00Z",
+      "likes": 31
+    },
+    {
+      "id": "p_cars_news_4249923354",
+      "title": "Nissan X-Trail II Рестайлинг, 2014 - Авто.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "emoji": "🚗",
+      "sourceName": "Авто.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTY0x2akFRRXNnU3c0Yml5WWJuaHZRUHVIcFJwdjV2a2RUYzJCN2huTVJuNmhXNzRQYnNVdkx1YzVVMDVWNFRxXzNrWjNfU05FaGkweXNETFBObGZZNWVKTnEybXIwRnVhYkJvcTY1VHp6SExT?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-14T16:30:26Z",
+      "likes": 57
     }
   ]
 }

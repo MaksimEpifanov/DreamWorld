@@ -1,30 +1,19 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-14T14:00:14.081812Z",
+  "updatedAt": "2026-12-14T20:56:43.629862Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_volunteering_news_2114992956",
-      "title": "Представитель филиала \"Чувашэнерго\" – на республиканском форуме по корпоративному волонтерству - Че…",
-      "summary": "Помощь людям, приютам и природе. Источник: Чебоксары.ру.",
+      "id": "p_volunteering_news_12583160",
+      "title": "Как запустить корпоративное волонтёрство в компании и вовлечь коллег - Добро.Медиа",
+      "summary": "Помощь людям, приютам и природе. Источник: Добро.Медиа.",
       "emoji": "🤝",
-      "sourceName": "Чебоксары.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbVF3eGtRT09SSUVReFpZbFowT0dCMFNkODdZUnFRWjF4LTlHVDc0UFo0WmRyalI0eUF3VTB6dEs5cUtTWFE1MVR2d1ZaSTBTUVM1WkFUa29QWDkzaGdsbUxGaXdpWnJjMGVjNGttLVZmYzhjdTYwRkRiNjU1bExFN2xvSE5HcFhFdEpOYi1JNFMxY0c2SVlVZWpqNHo3YkktOXNrZkwtZU01Rm5VVmNieFM1M3p5M3RTOVFBdUdlTHV1b1lOc25yUTM2dkhsU29WN1lpdEZn?oc=5",
+      "sourceName": "Добро.Медиа",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObHFJOVZ4S1Z4Wl93QWhKMVNYZ1N3dG52WXhiYk9ySHZLT2huMDY3RDFja0dIWFhEQ3BTcnl3R0JHbDRvQjJjenE0SUQxQm9CendRMjkzaV85RGVwS2xBYmh5WjhWcElrZjljT0ZHVmdFd2VoMkh2Q2VRcC1mRzRQYUJLWlFBclE?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-14T13:09:40Z",
-      "likes": 33
-    },
-    {
-      "id": "p_volunteering_news_793932183",
-      "title": "В Смоленске наградили более 250 волонтеров по итогам 2026 года - Печь.Инфо",
-      "summary": "Помощь людям, приютам и природе. Источник: Печь.Инфо.",
-      "emoji": "🤝",
-      "sourceName": "Печь.Инфо",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSHRLTmljRU1MU1JHMVFMelV4YjZ6SlU2U0FWeDRzV2ZCLUFrbnJ6ajI1djdLSzVmRmxqVG5yVTRiX1k5OURfN3AtYjh5M2FtM05QQUppYlFEdWpCRXViWFlmcmN1ZTF0Vml6VDNsZHVWRGdpTnp5WmhoeFBucmpOQzRwM3lZcjZHXzZnMlJvRUFJazQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T13:00:00Z",
-      "likes": 45
+      "publishedAt": "2026-12-14T16:12:38Z",
+      "likes": 71
     },
     {
       "id": "p_volunteering_news_1407788331",
@@ -34,7 +23,7 @@
       "sourceName": "Пензенская правда",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVUlJWUk2czFhNl80QUthTXJZdjdnQUo4OGdNMkxCcW9OZGlOR2FBMFNCNVdIUHlKZm5LamVMQ1JHYlF1VTlPdVVaVWZ0WVc5V1o3Sl9hdnExX3dETThHQlhWSDYxdUktZjhFM2luQk5ITmwtVm03WlhZQjBSQmxlUXhCTVU3dnBqMWItOHhLbXVfakY0R0d4R3ZmOTkydW9YWkVBOUdqd0N4ckNVTlRaWmpPOHhHa3I5ZGM5ZnZRNnRSRWl0cGNkVWFtMA?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-14T12:21:30Z",
+      "publishedAt": "2026-12-14T14:36:01Z",
       "likes": 70
     },
     {
@@ -45,19 +34,30 @@
       "sourceName": "Выксунский рабочий",
       "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM1BDZlVILV9uUFVESXczN0dLd2hfQ0gxTko2MWp4TUNrYlN5cGdLc2xQMFhnVHRjNEdoUmZmbXY1dnhmMmlGTXVPbm9fUTNJWVMyTzRacExnTGNWd1FjUFdZX3JxSWJ6dEVLTG1ZdDFTQ2RYQllwQWNpUUNQMXltd0xhVWRacS1Vc3Y0cGNvTHdTajIzYUppOHJROF9yWE1XNzVWYzg4QVJVTkVSWUVDTW9EOWpXVC1fRTdhNG5TMA?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-14T11:18:33Z",
+      "publishedAt": "2026-12-14T14:32:59Z",
       "likes": 33
     },
     {
-      "id": "p_volunteering_news_1178492150",
-      "title": "Батайчанка Жанетта Бондарева удостоена знака «Доброволец России» - bataysk-gorod.ru",
-      "summary": "Помощь людям, приютам и природе. Источник: bataysk-gorod.ru.",
+      "id": "p_volunteering_news_261757292",
+      "title": "Волжское сердце: кому вручили первую добровольческую премию в Самарской области - Самара 450",
+      "summary": "Помощь людям, приютам и природе. Источник: Самара 450.",
       "emoji": "🤝",
-      "sourceName": "bataysk-gorod.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZENnWTZyRUU5SXBRajZ0YlYwUU9lQlh0UkhqejByR19uTnZRTHZ6dHloQzdKWXVNOEc2YkUtZjNhZjd0SjkyVFpfa3RJWHBwLWhacVR6MDBRZ2xyR1djX1FvUGxQSWZRMUU1bVJnSG85S2FBRl9pOUE1QVBfSlBZVE5iUDlHOEFNSDhaUlhUbktKdlQ3OHc?oc=5",
+      "sourceName": "Самара 450",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb0tGd2tVV0xvT092eXdkNGZ6ZkNselpLQ3JHNDNmdkhvWTd0b2tjZWFkNkNKLWtYaXZ6bG5qQXhWeHFJaU9ncW04VkZ4Sk1RcXozOTQ3VFZEQlFCSnNLV3NpTU9oaVV4S0pBYXhWNGNZQUxPelhodThmQTRwYU9CQWE1WmlIcUFSTmxpTTFoVXdCaGVPd3pQYThGcVRJNGlibnR1THZKODVPVWhaRFBtbXB2RTlhT2ZWME9INnNqLXE2anJTbkE?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-14T10:37:10Z",
-      "likes": 50
+      "publishedAt": "2026-12-14T14:20:58Z",
+      "likes": 18
+    },
+    {
+      "id": "p_volunteering_news_2114992956",
+      "title": "Представитель филиала \"Чувашэнерго\" – на республиканском форуме по корпоративному волонтерству - Че…",
+      "summary": "Помощь людям, приютам и природе. Источник: Чебоксары.ру.",
+      "emoji": "🤝",
+      "sourceName": "Чебоксары.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbVF3eGtRT09SSUVReFpZbFowT0dCMFNkODdZUnFRWjF4LTlHVDc0UFo0WmRyalI0eUF3VTB6dEs5cUtTWFE1MVR2d1ZaSTBTUVM1WkFUa29QWDkzaGdsbUxGaXdpWnJjMGVjNGttLVZmYzhjdTYwRkRiNjU1bExFN2xvSE5HcFhFdEpOYi1JNFMxY0c2SVlVZWpqNHo3YkktOXNrZkwtZU01Rm5VVmNieFM1M3p5M3RTOVFBdUdlTHV1b1lOc25yUTM2dkhsU29WN1lpdEZn?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T13:14:18Z",
+      "likes": 33
     }
   ]
 }

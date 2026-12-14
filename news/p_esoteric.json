@@ -1,9 +1,42 @@
 {
   "planetId": "p_esoteric",
-  "updatedAt": "2026-12-14T14:00:14.081812Z",
+  "updatedAt": "2026-12-14T20:56:43.629862Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_esoteric_news_4150012025",
+      "title": "Гороскоп на 15 декабря по картам Таро: Тельцам - непростая ситуация, Рыбам – завершение дел - УНИАН",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: УНИАН.",
+      "emoji": "🔮",
+      "sourceName": "УНИАН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQejFXUjJnbWdUMU82V1pPRWl6eS03TTFCNmdOdldKNXVjRHVZdzE2WEl0RjVLVXY3X212dkNMdmRjRTdNRHVkcFd6M2dyRjlrUGRnTHVrSHM0QVhFT0dwOWJGcE5wZ29nelpqUzhaNTVYTnlteXRhNG93em9DX1U5cjRoMGJ2YVVZV2hRUE9KNnJXVjJaSDlDUHYyRjhSZmd4SnpXYmkzTmdaNUZIeFF6YW13UUhneXVkVXM4Vmhn0gHDAUFVX3lxTE11aVhJTmZNT1VSdkRIblBxV2FqX0VhNHdGT2U5bVZXWWxLQUM5Z3B3OGs3ampDYmkzR29aeDl1cnZXc2l3RENaQXBCWktyWUlJNDFycjFKOGNCUG51cEc4WHZfT1BMSnhMTktxTGJjbi1makJHb285MXZNcHVHVTU5eUxyODc0cUxia0FJRDM4ZHNMT2RXejBrSDkzTVR3NWZ6S1JidUd5TXB3NzVJMFVhMUNwOVd1WU85UEdya2dVQkstdw?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-14T16:00:00Z",
+      "likes": 4
+    },
+    {
+      "id": "p_esoteric_news_2823169068",
+      "title": "Деньги, приятные перемены и конец черной полосы: что сулят карты Таро на середину декабря - 72.ру",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: 72.ру.",
+      "emoji": "🔮",
+      "sourceName": "72.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tTnpJQktmNDNHaWxIcUwwNHlwYVlLd05rUUZ0Q0xtMGhBb291UHNDVmhkazl3ckRMc3NGS29xOTNBdTFOVUk4YXJHS0djUVYxZDcyRnlraEVQaDB6ODRqTW1xUQ?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-14T15:33:00Z",
+      "likes": 70
+    },
+    {
+      "id": "p_esoteric_news_656402744",
+      "title": "Старые тревоги на выход: что Таро советует знакам зодиака на завтра - From-UA",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: From-UA.",
+      "emoji": "🔮",
+      "sourceName": "From-UA",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOXpjRjZLbEczcHlQclliRzRjYUVzTzhvdHNKX1d2NGVNSThVVDQ5eTJiMzMwZWdaU0FTYUxiLUJHRXN0Vk8xSXJ1eUJpT2FDYXZ0VDZ0SjRKMF9RUi1RSzd0OVg3dS1ERTRIWmJhaWZkbUVTRklhSllQUUFzS1Y3SWV4RHZhQTNtQTU0UXVIclZLZlhhcGN0RXo4NEt1aVBpenptT3V30gGrAUFVX3lxTE8zV2hqMkFsZGlVTWZvTkZZcm14Mm4ycmVRdFVRd25fUHYtZXRJMzZaRWV3QTFXLTh3MTNMUTdmdC14RjRUV1ZycDJrYnRtM0J0aXd1bThNZGs5dUtiM3lLRmo5enlQV09jZTYzQUpLbjB1STF1enVyYjgxUk9TeWZCME5TVFpHRlZ1S2tUMDF1Wk5UODRyNTBKRUd2VEltYm5KSnFjMjVSTEpaOA?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-14T14:54:39Z",
+      "likes": 34
+    },
     {
       "id": "p_esoteric_news_255459392",
       "title": "В 2027 году знаки Зодиака точно будут щедро одарены и защищены. Козероги решат проблемы - Meta.ua",
@@ -25,39 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-14T12:03:14Z",
       "likes": 65
-    },
-    {
-      "id": "p_esoteric_news_3998344256",
-      "title": "Удачные гороскопы до 20 декабря. Стрельцы получат вознаграждение - Meta.ua",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Meta.ua.",
-      "emoji": "🔮",
-      "sourceName": "Meta.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR3BPdXFCbHpIUloyYk5qM0Y0LUY5MkhMRWUxV0FKTUhKOFJFekE2SWxGeWpYV2RyMExjbERCdHhOZlBkUlE1VGp3TnY0ZDM3bFdMbDJLUzRTVUxhTURsME4wWG56MWgtRDR2aHI0WGJRRFVIZ3c1S2gxX2FVbHJfWWcxLWwyam0tYXdXVWtiaUtUN29IU3BHYVIwRVhoVnpvY0pNR0NxREZ6dw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-14T11:25:00Z",
-      "likes": 87
-    },
-    {
-      "id": "p_esoteric_news_4073199620",
-      "title": "Интуиция шепчет, разум требует доказательств: какие подсказки карты Таро приготовили на 14 декабря…",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Правда.Ру.",
-      "emoji": "🔮",
-      "sourceName": "Правда.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhVHNkbVg2WV9pdXNvOFNqTGszVkNnYU13S1ZHSTctWk0zbmZ1Uy1GS2JlRk1YMnk0VWkxOUJMOWRnTldEY1lsN0cwNVpBcWdFQVBfWkJqY0ZFazZVQW1GV0ozSlBQMnVsREh5aHI4MzVNNGpoeDNRN2NxNA?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-14T10:14:00Z",
-      "likes": 81
-    },
-    {
-      "id": "p_esoteric_news_3894641697",
-      "title": "Гороскоп Таро на 14 — 20 декабря 2026 г. Рыбам — беречь силы, Тельцам — инвестировать в себя - Meta…",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: Meta.ua.",
-      "emoji": "🔮",
-      "sourceName": "Meta.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeWhyLTFES3drMERIOFBVbmJFaGw5YUNsaFlpOHBIczBfUVdIWVMwTEVkeDJaYWktYnJ4RVlLbTBSM0NrcGZlZlJ6MW9xQnhXZldWOG5pUzNHcXNrdFJEeXZDazdGcVRaRW1YRm1qTnZBdTJyRmZpdHotVGJ4eTRSM1MxeVk0Z2pOYXl1V2d5QV9XNEVlWEZRemFESU1RajNUT1FrRHQ0WjkwZGJPUGhrUGxJMlBHUjNZRzFveVJzaw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-14T09:33:00Z",
-      "likes": 58
     }
   ]
 }
