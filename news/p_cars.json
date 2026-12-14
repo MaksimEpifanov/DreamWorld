@@ -1,9 +1,42 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-14T03:44:56.025450Z",
+  "updatedAt": "2026-12-14T06:29:56.746114Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cars_news_1416262831",
+      "title": "Какие кроссоверы можно купить в Казахстане со скидкой до 3 млн теңге - Inform.kz",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Inform.kz.",
+      "emoji": "🚗",
+      "sourceName": "Inform.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUDBqV1ktQlhhUlR4SXEyQ0FUTHdHZ2hkTUwtVFkxYm5IQnhOQ2t5U3pZLW5KNU1ubElNVFR6THlmVWphdzltdXdvNU9lSk0zZFQ5TWxsNThhSjVyZHFhODdqS2JlM1Y1OVUzU2FUdlEzZFNOOFVKNXV1RE9sbFBDMDh6eUlEdWxhYmJ4SVVTMnlsTUZzaE81dTZPblVmTDjSAaABQVVfeXFMT3I1bUh3cE5fdFJPbmtsM3lBd0ZCbXlhbTM1OV9JcUhjRElmeU5zM0ctVmNnbFItc2pLZTJCaUdid1N2VDJBcmhsWWNFWTVDUnFZQzlGcm95X1VqbG1pZnlGRm9vVUp3U1BkSTgzSURaanZxLW96TndGVXdrc2xMamZub293dkFhWlMxdFQ0VWdiRk1UY0dGZ3c0NmJPY0dPTg?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-14T06:26:00Z",
+      "likes": 67
+    },
+    {
+      "id": "p_cars_news_579723231",
+      "title": "Changan начал распродажу трех моделей в России: сколько стоят UNI-K, UNI-S и UNI-V с прямыми скидками - Автоновости дня",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
+      "emoji": "🚗",
+      "sourceName": "Автоновости дня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIaGFSSGx0RWw3MGhCaWdjaW9EUFZOLWZDZlNvWmdwS2FQM3NlOUJTaU5ZRGtxVHpDN1NGRnV0VjFQY2dUeG1nVkJramJuUkMweWFlWFdFSlgyWnJCOGYzSnV30gFnQVVfeXFMTTJ0aWZqdDUyT1VMeEFQOFRTS3V3UzZhMy1LWnRQT2s1X1dmNjZSMExSUFQxUEtzaHBZbEJ2SmEyQ3lBSlhDekF2bFNkRzlOT090MUN1MENIUjFBX2t5cHVBY0ZvSFhpUQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-14T04:38:24Z",
+      "likes": 33
+    },
+    {
+      "id": "p_cars_news_3664538328",
+      "title": "До сотни за 3,9 секунды, до России — с тройной наценкой: в Москве продают электрическую Audi E7X -…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: NewsInfo.Ru.",
+      "emoji": "🚗",
+      "sourceName": "NewsInfo.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40eXViNm5lOFgtZlZ5TGRkNmtQclFUeFBjcVFqUEwtQWxmZjU4LVJib09jVU5TMnF5NktCQmMtSGpNV1lxMGFrTko1ME9UdXVzb25CSzNpRWRxUEJmSUU4bGhn0gFnQVVfeXFMUDRpT1FHQnUzUWpRWEhPSHRGdzdtblAzR0NMMkZJWWF3b3JvN0FFVGlkTndHMGdrQ3A0cmd5RHRuNmdYQklEQzVKZGNIRmlOdVlsQU5CZjcxc3N1QkcxNDdKRmdwU0ZFUQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-14T03:06:34Z",
+      "likes": 16
+    },
     {
       "id": "p_cars_news_1028843364",
       "title": "АВТОВАЗ раскрыл особенности защиты LADA Azimut от шума и вибраций - speedme.ru",
@@ -25,39 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-13T23:48:45Z",
       "likes": 26
-    },
-    {
-      "id": "p_cars_news_1038131845",
-      "title": "Смотрите, какая машина: Honda Freed II Freed+ 2018 года за 1 880 000 рублей на Авто.ру! - Авто.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
-      "emoji": "🚗",
-      "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iLXVJVF80czZxeDVBMnhPeHV2UEFvTmd6bEhRWUVWMlRiTG5mdy1uSGFmUDZ3RENSdjV5ZVhxVHhadVBCLXlnZl96UkZ2V2lNQm05RTNHVVJJcUI5M19QOWRQbm5Vd2FENjg1NXUyVmM?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T19:31:57Z",
-      "likes": 55
-    },
-    {
-      "id": "p_cars_news_2052038602",
-      "title": "В России прошла волна поломок автомобилей BMW из-за плохого бензина - Тарантас Ньюс",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
-      "emoji": "🚗",
-      "sourceName": "Тарантас Ньюс",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTzZfUEhCeHhQX0M3YTFHTnJkd0tfdlRES2ppYnJWMGR2QmlKaW0zTDRscWx0X04tX2c1dnpibFo4blhSakRsd2ZMVjB3cDZNaTJFc094a3J6TWNnYzhSbmlxRzI4T2dFbnpRQ3NJb3hxZGIzUHNSWVhxTUozYXlrVXpZczhPcWdBOWVlLVJiM3N5bTg3SzBwcF9MNUVLSmhXOUdfWEI5RdIBqwFBVV95cUxNdEUyWkFkQlFCVnY5RFBYc1lSUjFuS2NBN1BIbFhwX09hcjA2NGtmdldieTR2S3pmQ1dsazd1bkpkb2VINDdDb3FoX1E3azVKR0NIejFQcXFobFNDX2FLRFFpZExRblB6VkNzWndVYlZCQTZzNzZPcDFKWXB3dWZXOElVLU1uajhtSFdPQjJwOVFuaVhxUlRod0RLU01Ccl9nNkxreDJpUm9yOFU?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T19:18:56Z",
-      "likes": 27
-    },
-    {
-      "id": "p_cars_news_1163942418",
-      "title": "Hyundai Getz I Рестайлинг, 2006 - Авто.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
-      "emoji": "🚗",
-      "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1UzU0enhSdEtzU1ZINHViS0RaOTA3bTNVdHpEOUJsVFVFRXBGelNRd0VGaURPMnBqcTVTOGMwTml0V2RvVVVNdUQtRmhwdXMwOU5ZVXdwcFROdE0wSlRxdHNQS1d2Tnp1UVlCUmFVMHRKdw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T18:37:47Z",
-      "likes": 58
     }
   ]
 }

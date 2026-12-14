@@ -1,53 +1,9 @@
 {
   "planetId": "p_other",
-  "updatedAt": "2026-12-14T03:44:56.025450Z",
+  "updatedAt": "2026-12-14T06:29:56.746114Z",
   "source": "bing-rss",
   "mode": "template",
   "news": [
-    {
-      "id": "p_other_news_533308097",
-      "title": "Забота о кирпичах. Какие необычные хобби появляются у молодежи в мире",
-      "summary": "Необычные увлечения и темы вне списка. Источник: RBC.",
-      "emoji": "✨",
-      "sourceName": "RBC",
-      "sourceUrl": "https://www.rbc.ru/society/01/11/2026/6ae31bca2fd1a98b116df377",
-      "tag": "Игры",
-      "publishedAt": "2026-10-31T18:19:00Z",
-      "likes": 77
-    },
-    {
-      "id": "p_other_news_1240198456",
-      "title": "«Хобби — это социальный лифт»: почему бизнес выбирает падел и триатлон",
-      "summary": "Необычные увлечения и темы вне списка. Источник: RBC.",
-      "emoji": "✨",
-      "sourceName": "RBC",
-      "sourceUrl": "https://www.rbc.ru/radio/25/06/2026/6a3d88fa9a7947749da019b8",
-      "tag": "Игры",
-      "publishedAt": "2026-06-25T13:04:00Z",
-      "likes": 65
-    },
-    {
-      "id": "p_other_news_1253303677",
-      "title": "Будем скалы покорять: какие необычные хобби станут популярны в 2026 году",
-      "summary": "Необычные увлечения и темы вне списка. Источник: vm.",
-      "emoji": "✨",
-      "sourceName": "vm",
-      "sourceUrl": "https://vm.ru/society/1297107-budem-skaly-pokoryat-kakie-neobychnye-hobbi-stanut-populyarny-2026-godu",
-      "tag": "Игры",
-      "publishedAt": "2026-01-26T03:00:00Z",
-      "likes": 81
-    },
-    {
-      "id": "p_other_news_1886400431",
-      "title": "Чем заняться в свободное время? Хобби в домашних условиях",
-      "summary": "Необычные увлечения и темы вне списка. Источник: myJane.",
-      "emoji": "✨",
-      "sourceName": "myJane",
-      "sourceUrl": "https://www.myjane.ru/articles/text/?id=25059",
-      "tag": "Игры",
-      "publishedAt": "2025-09-22T01:00:00Z",
-      "likes": 17
-    },
     {
       "id": "p_other_news_2063185312",
       "title": "Лера Кудрявцева показала необычное увлечение 6-летней дочери",

@@ -1,9 +1,20 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-14T03:44:56.025450Z",
+  "updatedAt": "2026-12-14T06:29:56.746114Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_reading_news_1321984532",
+      "title": "Добролюбовка приглашает на День новой книги - газета «Архангельск — город воинской славы",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: газета «Архангельск — город воинской славы.",
+      "emoji": "📖",
+      "sourceName": "газета «Архангельск — город воинской славы",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCWHdvak5VRkhDRDV2elFJenYxXzJpLXFJWVRYSnVaeGhnYU1SbHI0bXZXcDQ4aHRPNFY1UWo5NzZzb0hYWndac2hjOE16ME85NXNpSHc2LVBzUEpaOWFockhpYmQxeHhUN09RZ2ZyLS1DdG9GVHJSRQ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-14T05:59:22Z",
+      "likes": 36
+    },
     {
       "id": "p_reading_news_2385552775",
       "title": "Шиткинской библиотеке — 100 лет, её зданию — 70 - Тайшет24",
@@ -36,17 +47,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-13T20:00:31Z",
       "likes": 32
-    },
-    {
-      "id": "p_reading_news_4163635063",
-      "title": "В Анапе презентовали книгу «Родня моя», завершающую серию о Кубани - Новая Кубань",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Новая Кубань.",
-      "emoji": "📖",
-      "sourceName": "Новая Кубань",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEUFpuYUlOSjVXTjFkR2hVYV9oeGo2dUJnNFJaMFgxRTVhVXdQVlFBeEplbndrNHJ3Q0s1c2dmQUxCODZheU01OGpiaw?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-13T18:20:52Z",
-      "likes": 88
     },
     {
       "id": "p_reading_news_3359550403",

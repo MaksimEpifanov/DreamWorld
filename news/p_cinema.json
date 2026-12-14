@@ -1,9 +1,20 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-14T03:44:56.025450Z",
+  "updatedAt": "2026-12-14T06:29:56.746114Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cinema_news_2203305467",
+      "title": "Казахстанские фильмы установили рекорд по кассовым сборам в 2026 году - Azattyq Ruhy",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Azattyq Ruhy.",
+      "emoji": "🎬",
+      "sourceName": "Azattyq Ruhy",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN05WWjRaaE9sUzJjMXRoeEtrS0V2WXJXRndyMnI5YThtVWFKaTlOUlNDLUM2NVJLUXNxM1FYNkEtOXhXT1QzS3U4NFRULWNGZHFpQTl4OU9lcHFjZXNPYkI1VlpuWFN1aDBQLXgxcGV2Y0gyLUVKcWFCNkdQWUpvSXlJc0NfaDRVTTBPV0p5YVpVT3lQeU85UlFBckNQNEtPMEw4bnd4LXgtVC1nV0ZONWNB0gG3AUFVX3lxTFB5UlpQNWFZQklGT2xvbWJUOWduX19CcHhzY1UtUk5DbkNzWTcxd3VXeGdhOVVNbERhMk1ZVVlXdTVxWE5QOWFGMVNlc0UtNjZESVdVWUY5MEJvNWhmcXY5MWZzRXpFcWwxYWFkTFR6TXBhOV90U18zdXBRTmItVkF4ZG5TUzgzajNlUUpDTnRJMFJmTUZRRGZ1ckYyTmVVZ2I1UDg5N185ZUExZjRQcGdKeFc5Q0pxMA?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-14T06:17:00Z",
+      "likes": 39
+    },
     {
       "id": "p_cinema_news_3854295050",
       "title": "Джоан Роулинг пропустит мировую премьеру сериала о Гарри Поттере: какая причина — BBC - Дзеркало ти…",
@@ -14,6 +25,17 @@
       "tag": "Кино",
       "publishedAt": "2026-12-14T01:54:00Z",
       "likes": 61
+    },
+    {
+      "id": "p_cinema_news_3182647374",
+      "title": "Самые ожидаемые фильмы Берлинского кинофестиваля 2026 года - DW.com",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: DW.com.",
+      "emoji": "🎬",
+      "sourceName": "DW.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbXFhZEJnYzdBTHAwTVE2WlFvSW9JaThlZzY5NHFQd3pMNDVNYTZCa3JtTHZoaU9zcGdBMnQ3SVZIT2VQVUJXcEJrWUVJT0Q2NVBmMnI0N00wVnZiNmhvY1RTX3pnY0Z6MnNVVGUybXpZVjhHZmhPVzB6aTB1eXZKQXlUdGdzcEQ0MmE2N2dydkZMRUZq?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-13T20:48:28Z",
+      "likes": 31
     },
     {
       "id": "p_cinema_news_3785029380",
@@ -36,28 +58,6 @@
       "tag": "Кино",
       "publishedAt": "2026-12-13T19:09:39Z",
       "likes": 71
-    },
-    {
-      "id": "p_cinema_news_1947020799",
-      "title": "Как рязанские женщины мужей выручали: «Авдотья» — спектакль-бродилка в Боярских палатах - Кино-Теат…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
-      "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CNzJCdFBqaWZhNEszMUE3TE9zZjBEak9pdVItb29LU1lENnVIdzlCQ1owMHdJZHZrRlByZlY3NXBsX3JTMjVrMmVsRDhzR2ZvWjN5a1kyeVNpQmM?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-13T16:04:28Z",
-      "likes": 11
-    },
-    {
-      "id": "p_cinema_news_23008373",
-      "title": "Джоан Роулинг не появится на мировой премьере сериала о Гарри Поттере: что произошло - Новости Zako…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Новости Zakon.kz.",
-      "emoji": "🎬",
-      "sourceName": "Новости Zakon.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMGFPajg0RkRvWGN3RTBZZndXa040YkcxckpheHF2X3RWVC1FTmNRZkVCc2dwOXlEdHpxTG11cGVLQzJiVUlsSlA1SERUZ1VZTG1tbWJOQUdZa3VoOU1GMGtZSFNJUFBiUko4b3FpckNFN1R5MjQ1emhrOWVqMlczWU1hc1Bxci1YX3pRWUdRS1A0Vk9ya1pza1RwSWF1cTFaWldaZWJNR000aWlycDVMaWJyMWJPaVluTjdvN0diMDhZWmxCeEFQMzQ5dU5fckZreVlB0gHYAUFVX3lxTE9taHRncWZQWVNhOG1YVmdYc2JUVFo1emlRLUNBZWVlZ2xISVBQR2lrYXdyUjdzT0E2UjItemp6Tnhpd3FoQUdkaUduT2Rqa05GM25ndGt6ME1Qa1V3TUwya08tekd1TGwtajE3QUpwMVY2WHdDUS1BdHN0Rms3NzJxb2tpR1hoM3h3QTlvUnJjNFNCc1JYNURrMGpDM0dhUUVmNDE4YjI1aXZtUVNWdHpySlhENUxPRWdXSkY1cGpOb1E3NWlvaWktUHd4SDNsLTExRUlQQ2I5UQ?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-13T16:02:00Z",
-      "likes": 35
     }
   ]
 }

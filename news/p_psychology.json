@@ -1,9 +1,20 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-14T03:44:56.025450Z",
+  "updatedAt": "2026-12-14T06:29:56.746114Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_psychology_news_2970235813",
+      "title": "Не опаснее книг и фильмов: психолог объяснил, как видеоигры влияют на поведение человека - REGIONS.…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: REGIONS.ru.",
+      "emoji": "🧠",
+      "sourceName": "REGIONS.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb05OWkN5T05ReVJoQUU5RXNRaDJsTlVfM1hTN0Utd3JlMFZHeXZDUEdiTkk2S3ZINF9BLUx5Y1l5S1A5WG9lVnFMdzFfUHNFRW1lcXJheHlnRkcxZ1lPMllrWnpOWHRUT2NUcjR6aVhZVkdJNXd6bTRHMHRXMzd6ZDdSVjdzc0ozX0hSbXNyMFJ4TG53aUlFdFNxVDd6LXJBNTBobEJsT1lySnV4MEszajZrckZzTFVLR1E?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-14T06:06:00Z",
+      "likes": 50
+    },
     {
       "id": "p_psychology_news_1116632976",
       "title": "Кто такой равный консультант и почему сегодня ему доверяют больше, чем психологу? - Психологическая…",
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-13T08:12:00Z",
       "likes": 60
-    },
-    {
-      "id": "p_psychology_news_644491649",
-      "title": "Психолог объяснила, чем опасно сдерживать эмоции ради гладкой кожи - ВФокусе Mail",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: ВФокусе Mail.",
-      "emoji": "🧠",
-      "sourceName": "ВФокусе Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSWJWQVB3R1d5a21XZlBRcmVZUFZyYmJLOG9aQ0ozdk50UHdPVGRwVnN2bUtTRGk1eUFDam9QOUhtSUtTUUtyQ25VQ0ZpMWhKc3diNllTQW12cTctTURSUDFkN3hJcEUyaHM5UWJ2UFFBdC12VS1saGpJdi1VNnJ5Zmhka1psa3NiQXl2eVc5ZEJGSS1qd0p1R0J0WWh4aDNIRl9fWA?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-13T07:43:51Z",
-      "likes": 5
     }
   ]
 }

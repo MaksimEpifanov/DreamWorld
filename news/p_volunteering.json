@@ -1,9 +1,20 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-14T03:44:56.025450Z",
+  "updatedAt": "2026-12-14T06:29:56.746114Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_volunteering_news_1407788331",
+      "title": "Илья Щербаков отметил значимость участия региона в крупнейшем добровольческом форуме - Пензенская п…",
+      "summary": "Помощь людям, приютам и природе. Источник: Пензенская правда.",
+      "emoji": "🤝",
+      "sourceName": "Пензенская правда",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVUlJWUk2czFhNl80QUthTXJZdjdnQUo4OGdNMkxCcW9OZGlOR2FBMFNCNVdIUHlKZm5LamVMQ1JHYlF1VTlPdVVaVWZ0WVc5V1o3Sl9hdnExX3dETThHQlhWSDYxdUktZjhFM2luQk5ITmwtVm03WlhZQjBSQmxlUXhCTVU3dnBqMWItOHhLbXVfakY0R0d4R3ZmOTkydW9YWkVBOUdqd0N4ckNVTlRaWmpPOHhHa3I5ZGM5ZnZRNnRSRWl0cGNkVWFtMA?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T06:28:41Z",
+      "likes": 70
+    },
     {
       "id": "p_volunteering_news_69140029",
       "title": "Помощь рядом: Российский Красный Крест открыл на Сахалине 5 филиалов для поддержки нуждающихся - Ci…",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-13T08:31:36Z",
       "likes": 92
-    },
-    {
-      "id": "p_volunteering_news_4115793245",
-      "title": "Спасти бездомную собаку или восстановить старинный дом: где стать волонтёром в Нижнем Новгороде - Д…",
-      "summary": "Помощь людям, приютам и природе. Источник: Добро.Медиа.",
-      "emoji": "🤝",
-      "sourceName": "Добро.Медиа",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRWhESUlYanN4d28tcHFYNS1uSjhRWFFrM1pQTTcxdDNfRlFEMHdVNkVFQ3NNZTR2c29ENUxHYlFFX0dNMzVqQUNWMXFIdnA5R19DRnc4anRERWdkV3lEZHhmZFFaYUVVTkNORTFEZll6ZEY0UXdsTXFUX1ZfZXp5eWpwYlFkR3ViSWJRM2dDRQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-13T07:02:27Z",
-      "likes": 27
     }
   ]
 }

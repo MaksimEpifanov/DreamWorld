@@ -1,9 +1,42 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-14T03:44:56.025450Z",
+  "updatedAt": "2026-12-14T06:29:56.746114Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_collecting_news_3815540703",
+      "title": "Золотой кирпичик LEGO продали на аукционе за почти 10 млн теңге - Kursiv Media",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Kursiv Media.",
+      "emoji": "🧩",
+      "sourceName": "Kursiv Media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQlNFY2o1NURDcmtCVDBYb1FXTE83LUw2MFF6SXA2bnF2TGk4Z3F3dW13X0pweDN0OGV1QkRGUUJOb25CX0xENW55eS0xal9nc1ZVMThFeE1QNW1QcFl4QXEwUmZWam9mZ0ZQaXdIODhlc2RNZ3dNYnk3LVQ2eEZsY2lOdGZ0ckNOcnRkZjA0R0VqaERCRjJuQlN0TG5KYzd0RE41ZmlnQUxrQlk?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-14T06:27:07Z",
+      "likes": 29
+    },
+    {
+      "id": "p_collecting_news_3282944966",
+      "title": "Косплееры негодуют: коллекционер скупил весь гардероб «Обители зла» и не делится размерами - WTFTim…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: WTFTime.ru.",
+      "emoji": "🧩",
+      "sourceName": "WTFTime.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdG85TTV3N3VabTNyNXd0UFNKX0NuWUpKRFE5UGU0eUFrVDJmXzEyNHZQMEFpNjAzczdqMjFDeElpMkZvY0V2TlFhb3pydk5pOG1zLWpTZzFLaE1XcFhqcVZYaWlDTWlDbVdkeDRoUVV2d3hkRmg2NzlJUUE5UGpNYmEwZHJBaE42U2sxSkpzU3ZBZWNQbWVLM2ZSeFN0enBzQk9qMHM3U0hWMVFLWDVfZ3N6dUhkVTRJbXVNZy04am82WUE?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-14T06:03:29Z",
+      "likes": 73
+    },
+    {
+      "id": "p_collecting_news_3524755386",
+      "title": "Юбилейные монеты НБМ перепродают в ущерб коллекционерам - Молдавские Ведомости",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Молдавские Ведомости.",
+      "emoji": "🧩",
+      "sourceName": "Молдавские Ведомости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZUF0a2lyOUNWZHJFV3JuSV84M1dMSjJKN0hLeGVGUmVuRGdNcUFTRDlMZ3hCbEJYbktYek5DYkh3bFhLcHY0UXR4a3I1ckdtbnpJVl9wTWtlUnVrODhuaVNoTlFzQ3phNkg2Tnh0dERnTHNCNVhIN29SdUtUZnV1SHBHSHduVjNBVElzQzBR?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-14T04:11:59Z",
+      "likes": 80
+    },
     {
       "id": "p_collecting_news_2612431565",
       "title": "КОЛЛЕКЦИОНЕР СТС — кто победил, все выпуски, участники - ANDY GOLDRED",
@@ -24,39 +57,6 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaEhPSk5tajlOd3Q3VWI2UW9ES3RVSU0wa1VJSWgyb0tXdkdhTFQ4VzZ0WnhWamx4WUhQQVpyaXpEZ20wTW9HTlBKX3dYNjRKT2VibXYzN1dxWXBnb29uQVB2X1pxaXNUaEptZ2Rfd1pvWUxHV0VMQnZKN1lOaEVuMFhFWmRXb25BSDlXTnJwUHNlaGxVbGlTVFlZZmxCOTFjTEFILW5VRFN2S1ZFRmR5TURn?oc=5",
       "tag": "Искусство",
       "publishedAt": "2026-12-13T18:45:06Z",
-      "likes": 22
-    },
-    {
-      "id": "p_collecting_news_3864314527",
-      "title": "Не продаётся: жительница Златоуста показала коллекцию «переливашек» - mir74.ru",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: mir74.ru.",
-      "emoji": "🧩",
-      "sourceName": "mir74.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLTdQYnFzbGNJdFJLN1gxSmxtdTRhVDYzenBqSlhMS3lGTzBBVjE2b2VqMktzSzQ1aGtqWWoxc2k3d25SRkRELW1aMGJ4YTh5NXpuNmh3RWNnaFl1b21iM3h2TTZiOFFFZ2tYYzNIQ0FtYTJtd3ZQQnVJRC1ObmNRUnc0RzU4MGFQR1V4elVmNjc4Tk82N3JDa1V6MUhKUQ?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-13T18:36:54Z",
-      "likes": 73
-    },
-    {
-      "id": "p_collecting_news_2234919749",
-      "title": "За неприметную на первый взгляд гривну платят десятки тысяч: какие монеты ищут коллекционеры - Фіна…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Фінанси 24.",
-      "emoji": "🧩",
-      "sourceName": "Фінанси 24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMEpyLTNUVkd0OUhucEdxVmNBOXNWQWhzY2VEcFctdXZIUmFXeUxpZ251VTNoRU1uR0diSk9USUt1QnZpeHFSWk0xWm9GYm5xS2dIdEVDcDZYQkpYUGJ1eXdSam41eU5JQjN3LUdSSGhhX3JzQ21PNVF5WXRIRmVfdVJ6WjhVMTFTb1czcmt4R3BDQ09XVTNWNDZtRVpsdzRyd3ZGSjNIQlFTbWU3QVo3RFBMcjRTMko4QmNR0gHAAUFVX3lxTFB5bUg1MnZFeFI2ZWRyT0pSWjhFRVNEaU8tZXR1OU00aUdWb3FSUGpieVFCV085c2hjV3ljLXFSUGFOS01kVE8wT2FPMFE1czZURnVGUHdBeXZJUlVMaUZGbDU1eWNQbkpJRkViZGVFTTk4azZaeEZyM3VCZDRvWDlrQXlIWkJvUXJpS1BGTHZod1dDOTMtMnNrNjdaMGwyQ1ozUjFMdFFsRDF5d1pjSm1NSktTV2RRa0hyS2JVR0NRQQ?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-13T17:40:00Z",
-      "likes": 81
-    },
-    {
-      "id": "p_collecting_news_2422483024",
-      "title": "Тысячи рублей за эту монету платят коллекционеры: она может быть в кошельке у каждого - РИА «7 ново…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: РИА «7 новостей».",
-      "emoji": "🧩",
-      "sourceName": "РИА «7 новостей»",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWnU2THpIQXpJVmRHUHhHWXVYeWZiaEg1ZnZmNEJueFBZN3ZWaEtTX2NDbkEtZzdONGhocmFReWg3d25DTDRRcWt4ZVRpTFBxa0JpYVhWZTFWYmpBVTF3eWU5Rjl2U0h0YW40ZU9FamVIRkpoZ0dsaEs4LXdZMXhiNHM2dk0?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-13T17:28:10Z",
       "likes": 22
     }
   ]

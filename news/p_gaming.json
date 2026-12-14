@@ -1,63 +1,63 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-12-14T03:44:56.025450Z",
+  "updatedAt": "2026-12-14T06:29:56.746114Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gaming_news_3443326516",
-      "title": "Японцы выбрали самую ожидаемую игру. The Witcher IV даже не попала в топ-10 - iXBT.games",
-      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
+      "id": "p_gaming_news_58824548",
+      "title": "Достижение в GTA 6 с ненормативной лексикой вызвало массовые блокировки на Xbox - VGTimes",
+      "summary": "Кооп, рейды и вечерние катки. Источник: VGTimes.",
       "emoji": "🎮",
-      "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUXlfeXduQ0xURGlfdkFFbm9ja1ROeGdoSzcxN1RuU0tjaDFBRlAyWkNBUml5N09pRFdHdllhdnFxV1B1UnNpVW84OVZaMGFnNGpKd2lvNlBBNlVXcnBhNllVNTltYnE0SnZpWHN5OVFtcHgyZEo4WnA3V1h4S05HUnlBNlhKUGJnelBteC1BUXppbUdXT1VOQUJ6blRfZVNXUU14V0h6NTBQZ0E1aUpJWmxJbGZNRzNh0gG-AUFVX3lxTE9KRHBCb1FIWFhoZFRGRmFPMTlydmlPdTNCTWpyblpLQTNmQXBmWXVaLU12Qy02dXFYSWFranMxZnF0QlJ2NXcwVXN0TXN5M0I4MnItUDM2bXFBcHIxUnpSLWhnT1RtU3JWYUh0ZVkyeXRQblUtVjdNYVExTDR5U2l3enlrWkdGUFV0SGQxTnh4OUNweXY1RndFdjhNMlo3enFzeEdTenFhWXdXVzNUcklzaTVhRUlCa0NfQl8yd2c?oc=5",
+      "sourceName": "VGTimes",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZGRleDZiNlJ3aEk5dHNXTUVBMkhQd245VWl4V3d3NDY1VzVheHhvd0ZQUjlPRENvQzh5LUVRYk5Qellfa3haQ0RfT3dFWnZKT1lyUDA3T05TWFNtUHE4LTl4NW9kQzdTMXU3bS1rUHI4aUpsMFBSQnJkSEhpRjE2ai1BbDVZUktqeVBhb0l3dFdZOTc3NFJiZ3V6MzlNUGJfemZONEZNR3VXNVZ6V0kzcDlDX0xoNGU2bDBrajRNVGo?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-14T03:36:00Z",
-      "likes": 30
+      "publishedAt": "2026-12-14T06:29:39Z",
+      "likes": 4
     },
     {
-      "id": "p_gaming_news_2292116067",
-      "title": "Главные проекты Rockstar Games на 2027 год включают GTA 6 Online и два ремейка Max Payne - GameGPU",
+      "id": "p_gaming_news_3790453820",
+      "title": "GTA: Vice City запустили на смартфоне внутри GTA VI - iXBT.com",
+      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.com.",
+      "emoji": "🎮",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVmllc2ZQSTdxcTltV0N5SlhjS3lwSnBBc2I5TzJHV0tkdV9ITk5BUnFGal82STM0cnY5OW9DaF9IZHJMNlBzX2RMbGVzWkZfNFN2dTRkZ09hQTNaU3U1WE1zUHB0VVp2RWJfTnl4T0pEd3g4SDh4VWFHM1lqM0l5czA0Snkta1pYczR6RzNvanJhZlBBeWRN0gGcAUFVX3lxTE1JdXlwWVZ4MlMyQXZTVTZzcS11TVVSdGJuSVFvY2ZDd18wUVFXTnFCdW5MT1FzR0tndXc5VjJ6YVhZY3pYZ0cyZWUzNDNLQWpaNm5GTk1YbVY1NmJTUXdwNVIyNTVnSkpnbjdHSU9ZbTh5QXN5YnNMa1ZGNE5oaHVWRDJDblpfMXBEelpxRkF4ampXUnJJQ04yU1AybA?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-14T06:20:00Z",
+      "likes": 36
+    },
+    {
+      "id": "p_gaming_news_1212669940",
+      "title": "GeForce RTX 5090 не спасет от упора в процессор а попытка разгона CPU вызовет сбои в GTA 6 - GameGPU",
       "summary": "Кооп, рейды и вечерние катки. Источник: GameGPU.",
       "emoji": "🎮",
       "sourceName": "GameGPU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYWlaclVEYmN6THZ1azdxTWtYejh2RkhxOUI3YVVEdkd6eDdlazA3WGxQRU5Nb19uVkJFQVRlUTNyMTJWZjA2dk5zdUdFOUhTZzlQNjhTQWRyRThjZl9xV3Y2UlZlWC1LWXdwdWNaTE5LNnJqSnlDbVY5Rk95Njd2ZXFabDIzRXNZU0dtS21ONHdlS0NWVkJqcEhHUWtMM3NXbkVyMWpmVFBOQldGSGROSTZ1MlAxbURiOF9YRDFn?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRlRRN01vLUtoQy11YTFEMnRxWTU0NV9Sc3cwQzlaZWpLeUtyNWh3ektqbC13Z3pxMzlsYkdseFR2UE03WjA3M0NKNXB0R2xveG9FMVZjQmdGZmZqbFdSd1FrNENLcDhsTmhtdFY4X1FhNHY3VlZ6M2dRX1c2T2VyY2tNbU9Jd3JEMkNoX2l4cXNhTmRCT2xhUEFveS1UejNYaU9XRW5CRVEzdFBIanZaTlFYaEtvNGREbVQ5TDV3?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-14T03:15:58Z",
-      "likes": 26
+      "publishedAt": "2026-12-14T06:11:40Z",
+      "likes": 43
     },
     {
-      "id": "p_gaming_news_1262155813",
-      "title": "Создатели самой титулованной игры Clair Obscur: Expedition 33 готовятся установить ещё один рекорд…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: GameMAG.",
+      "id": "p_gaming_news_1979902600",
+      "title": "Главного конкурента Инфантино обвинили в ведении «двойной игры» - 1News.az",
+      "summary": "Кооп, рейды и вечерние катки. Источник: 1News.az.",
       "emoji": "🎮",
-      "sourceName": "GameMAG",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSW1YS0xrZm5zYjJTc2stMlROdEVHcmpwazRlOE82X1RnUGhaZkowMG1Jem4tQzhVOENKZDRzLWtNaGREd0tldTFRMEE0WmN0elRzcFVzZlYxNEFNZjJ2UmVoVHBQeTB0RnF6akUwVFhGbXhqLTBTUWpOWE9lZGt1QjdNa0FxenZFSkZXYXlleUV2QmpxMmhTeC05cnRDdVJ0YmNqVDFLQldwSVE?oc=5",
+      "sourceName": "1News.az",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMHlXelNmcXE2MldJcVNaS2VtVF8zbUtiemtBajFKRzZpbWNFUVF1RndEVjBsZjg5T19jMndXUHlUQVJfdWs3cjRPRGJ6aXVJVWZBZzMyaEw2S1lWclU3bVMzRl9BYWxVdEFwdUQ4OXRuR3ZDN3E4eC1OS08zMFJ3V0ZlTWxDZUNpWXdPaEVHaENlbmdVRGZSVHFOaU52c2Q0dDIw?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-14T02:49:39Z",
-      "likes": 76
+      "publishedAt": "2026-12-14T06:11:00Z",
+      "likes": 78
     },
     {
-      "id": "p_gaming_news_2777529444",
-      "title": "Silver Palace: разработчики рассказали об изменениях после тестов и планах на развитие игры - GoHa.…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
-      "emoji": "🎮",
-      "sourceName": "GoHa.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYmhqNWF3YzR2eEFBUkxoRnlBckFXcUVadTdPWXNBMlRBWEtCSjVJZnZkNUdUYjVBbnBHbk1UUnNKSy03amo5ZS1CaW13cFpPSDFnN2RQTnY0WkJtbE8ybk94eTl4T09NMzZmWW51bkdNUld1QTlsbmhPRlBuUWQwbHBNVENBSFlVcDhHV3RUdGNYUGhpMlhKMnMzX0t1ZFY4dlZmWjJYMTh5a3F6S1RBZEZoREhOU3pONnZV?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-14T02:24:26Z",
-      "likes": 69
-    },
-    {
-      "id": "p_gaming_news_122774263",
-      "title": "Моддеры опередили NVIDIA и Rockstar — GTA VI, Red Dead Redemption 2 и другие игры получили поддержк…",
+      "id": "p_gaming_news_2989143882",
+      "title": "Создатели Lords of the Fallen II пообещали режим производительности на PS5 и Xbox Series X - iXBT.g…",
       "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
       "emoji": "🎮",
       "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRXI3S1gwcWZkcndMLVNIbHFQV3JZVm5WdTZRdmlySWZLcnZSN296LTJsRUQzXzFscTVybjZjRVplOU5GVW9MNDdrd09fYWhBcWJUWlZVWEs5VzJYdlVQR25rMy1EaGhfQTlka21JRk1wSnl0N1NYOEhLNl9Kdmt0RDNaYXJQRzhhZXlSbXlGV0VQZlZ6SFYwQ0x6cktEb1FZbmFkdXNqRXhvSmdiZ1RzSUprMXV4UEdxRVdhbzlHT19JR3h2aUxiSk95elFQUmJwZkxjUFpMX2NNcF90X2dEdXlFMDUwRUVfb3NFV2pR0gHzAUFVX3lxTE92MEJrWjVvZHhydDZGX2pFbEpMRGNPSUlPQ1dZNTNQc3pVLTZrYU9kQ0Y5M1BHdmVIQmVVWWdRQWpibDVzeXdTaFdlZ09KaDhQOTRmMXVTc3ZyZjVLVkZwZU9DNG83M0lnVUpidHZxU2lIOTFwTmRlTXQ4bEVTMUl0anVaQWVPTHRwcDRubV8ybXhwa3RZMGR1SVBOT2dVcU80RXFaYXJvN0hlcjh5UU1seHVHTy1wb3laNGdNVlQ0VWo3LUU3RDBMSE1QbVJQNjVoZHV0SUMzQm02LU1kRHVtckx5Q3d6T3JkUXhMX2JwbDQ0SQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTVRmVENHc09QREVSbUE0Y0JJZm12SzZIekQyMmdSbjEwSkRkU1lYLXh3VEdxbkNQUlY3MDNjVmZrZUVsZjNBbmozQXNKVDBhbWVSQS13ZVZWaUNyWERJd0c2bjRNVkVPNXVPd3JsaHZaQmFIbVhFa3JlQXFaTUpJLTVYbVhQMW1JblNRbVFRR0ZBUXRvUGZXbjFIVjFEVGk0QV9XZE1CVm8ydnpfbXNvaVFPNjg3cU41eERmRHp3cHpnMVlxbXN4VXd0SdIB0AFBVV95cUxNUk1XOEVGUTBYODNOb1hwSnBad1pveVp4RE9wLWhxeUEyY1BDR3hreFJYRk44N2N0eGZLdUFraktkQnlHOVp4dHR5MmJmYjJwUnYtb0VZVEJTOVRNdlRjNTRmSnU5QXdzeVF3WmIxVFkwaTJEbTNVMVZIbFdnRzFTdWQxR0hfaWFVUXQyQzBYT3JFUi1iR0E4SEFBZEwwckZOZ1JWYWlBamU5VjhvWTZYWnJ5bGZTR0M4Y2RRSDdYVmdFcFdkMVVKZTBrdzlncUh3?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-14T02:13:00Z",
-      "likes": 55
+      "publishedAt": "2026-12-14T06:03:00Z",
+      "likes": 14
     }
   ]
 }

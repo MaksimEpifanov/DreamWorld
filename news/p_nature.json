@@ -1,9 +1,20 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-14T03:44:56.025450Z",
+  "updatedAt": "2026-12-14T06:29:56.746114Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_nature_news_705307049",
+      "title": "В Москве поблагодарили брянских лесоводов за перевыполнение годового плана - Интернет-газета «Брянс…",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Интернет-газета «Брянские новости.",
+      "emoji": "🌲",
+      "sourceName": "Интернет-газета «Брянские новости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPejJSbFR3VS15SENpQVF3VzVnVU40ZGJ3UTZGWjVyZUFYeHNQM3ozUDFRYk9aaTBsUkdJd1A5YUdEOFUyNGNRb0F1T29oNlRyRV9uY1J1Qi13MnRvVjBkcUxwbkVXaEZqNlpZQUxKcUM0Qk1wU1VnQXEwVHNGdWtCY0puTTJXYWtpLUhzYzdqVmo1YnBFajViNHN3TTl3TlA1OHhnZHZ5di1kT0RLUmR1aHFudk9vTjBY?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T04:30:00Z",
+      "likes": 83
+    },
     {
       "id": "p_nature_news_2379195341",
       "title": "Подтопление и изоляция животных: как польский забор губит Беловежскую пущу? - CTV.by",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-13T10:39:47Z",
       "likes": 16
-    },
-    {
-      "id": "p_nature_news_2623612335",
-      "title": "Чему учат экологические программы московских музеев / Новости города / Сайт Москвы - mos.ru",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: mos.ru.",
-      "emoji": "🌲",
-      "sourceName": "mos.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZQ21reGJMSzlFbWl6VWxjcFJFNVZPbHpUTmdRRkJZNllkNXh2YThqa2FKOTJqeEpOU2duS0dLdkxLaGw4dnI0SHZPNHJUUGla?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-13T09:01:02Z",
-      "likes": 51
     }
   ]
 }

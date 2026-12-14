@@ -1,63 +1,63 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-14T03:44:56.025450Z",
+  "updatedAt": "2026-12-14T06:29:56.746114Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_art_news_315486045",
-      "title": "Башкортостан празднует День башкирского языка: концерты, выставки и спектакли по всему региону - Ку…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Культурный мир Башкортостана.",
+      "id": "p_art_news_1717088554",
+      "title": "Открылась выставка «Платье как событие. Искусство преображения» - Riamoda.ru",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Riamoda.ru.",
       "emoji": "🎨",
-      "sourceName": "Культурный мир Башкортостана",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSzZhVWJfQUZxdlcxU29NTGlTOXBoTzVPZUxqcFh2WENFUUVyZ3hBNWRaS3BhNTNHem1ib0xfNEpyMDNJZ1FoSEc0V1RGM09NQVZ3R2h4M2FCVC1Edl90ODNyVDdBQ3RQaXlDaGFDYlhjc2lSc0J6M0plVGsxb1hRcUkzbUFTeTA5NDdtSFJ1LWhFbndFWnZXcUhlSGZHRHdpQjdkaUowNDlxWDdCc2FjNEpTOHc5aGVMbGtUQkFzM18?oc=5",
+      "sourceName": "Riamoda.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA3dXE4dzVMcU1NaHVoS1BIckxOSXA3NFNPTnQyOU1HQkFRQXE4QTA5aktGUjI2VDhFLXcwM3NlUkxrbVZER2JPNnl3?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-14T03:27:54Z",
-      "likes": 40
+      "publishedAt": "2026-12-14T06:27:07Z",
+      "likes": 72
     },
     {
-      "id": "p_art_news_3917811574",
-      "title": "Персональная выставка художника Михаила Белана - Mos-Holidays.ru",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Mos-Holidays.ru.",
+      "id": "p_art_news_497597088",
+      "title": "Первую выставку к 90-летию Алтайского края откроют 21 января - Катунь 24",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Катунь 24.",
       "emoji": "🎨",
-      "sourceName": "Mos-Holidays.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wTjNMWmxDLV9YVXRBT0lNSmthT3JUV1l3OFRjdHNtUDFub0VuemxCYWs5NWhKb0ZpbUtlck1ZckllazAwYzdyMk9ZcWozQzgtQmV4MGZ0UldtS0VqVzZ2a0hVMktBNHQ4ZDFZ?oc=5",
+      "sourceName": "Катунь 24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc0NXT2xHZGJ0RWdTS3R1MFV2cTUwdVN0dXBCQTNreGRPQUNXMjBUX1NJa0ZwRnZvUnRmWGRjbWtycjR6QnA5ckxlaTFodE9uQ2FtX1RMMTZ1RnlmS1lwZGR0XzdqVXctLUhTTU5BS3dTdlBjdDlGLWhEb1c5QTdWQzg3ejhsc0V5clBORlZabXNucDB1?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-14T02:43:24Z",
-      "likes": 8
+      "publishedAt": "2026-12-14T05:24:00Z",
+      "likes": 65
     },
     {
-      "id": "p_art_news_3153575996",
-      "title": "Расширение творческого пространства для прикладных искусств. - Vietnam.vn",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Vietnam.vn.",
+      "id": "p_art_news_2599598647",
+      "title": "Сервантес в Мадриде: виртуальная иммерсивная выставка о жизни автора - Euronews",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Euronews.",
       "emoji": "🎨",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMnIxWGpSWHR0UGduZ1g5NWhzMEhGSUFMNXgtbWJMQTI2NF82bkROUzV1WjdFTG1sbTVFOVdxNDlUS3FqOVFYZHNjTlBFem5yYzRmY3B3YUl6VjhWOXpPTTZsVkpYb1B3WlZPckRmdTdVYm9lNzNjQ2dQSlF5UHBrZQ?oc=5",
+      "sourceName": "Euronews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcmFycFA1VDU5N1lzVnNKc1R4QjhwM3p2SndkdWRzT05jSlROT3RtWHcyOWJITzVvLTN0QUZjZk4waGxmSkhJZGp0ZVg4MlRiUlFYX0l3YWdldkhZNGdBLVBheXZYdGJuajBhaTRRZk1ZNGpGQ3RtclZwdkxOM2VBaExtWlRjb3BMNENoWGNhM2lJemNjbFRwQnNyQWx2YXAyUDREdjBZejJHUUxtTlE?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-14T02:40:13Z",
-      "likes": 10
+      "publishedAt": "2026-12-14T05:01:48Z",
+      "likes": 79
     },
     {
-      "id": "p_art_news_2568285722",
-      "title": "В Национальном центре \"Россия\" открылась выставка о семейных династиях \"Хоровод\" - prospect.com.ru",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: prospect.com.ru.",
+      "id": "p_art_news_1308279066",
+      "title": "«Река. Море. Океан»: идем на выставку Музея В.А. Тропинина с «Мосбилетом» / Новости города / Сайт М…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: mos.ru.",
       "emoji": "🎨",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSkJZQUYtdVF5Q0ZIcW5ZNVV5RXk1cjVaLUFic2MtTEJ2aDEzaTlIZXpWWWpzaWdYdDRUSzNNcm1UR1F6YTZ6ZzlYaEV1S2t0SnVtNTAyN2plU1lvMS1yS2VYNFl4cnpWSENJS1laVWNEX2UzTTVBRzI3TUk5SEJhNDBZSlRhbEF6amxvWjRYRXIxdzg1aEVOWjlOYlltQVpGVVJ6VGdoQVhnUE9lUTBPX09MQVA4aWhPSHQ4SQ?oc=5",
+      "sourceName": "mos.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xN0JFLUI3YW5KTFVqa0V4TjVlYTYtX25qcWJGN1ZRTzJfM1NKQkxvWjdObVVyYXo0enVKblJUS2pneVdSNURCZVdNODhIV1hH?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-14T01:01:40Z",
-      "likes": 22
+      "publishedAt": "2026-12-14T04:01:02Z",
+      "likes": 56
     },
     {
-      "id": "p_art_news_2614508835",
-      "title": "В Сочи открылась уникальная выставка - Народная газета - Информационный портал города Сочи",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Народная газета - Информационный портал города Сочи.",
+      "id": "p_art_news_1939148271",
+      "title": "Фотовыставку «Нити времени» откроют в Иркутске - Телеинформ",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Телеинформ.",
       "emoji": "🎨",
-      "sourceName": "Народная газета - Информационный портал города Сочи",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9acHFsTUE4WVNqWlF4T2dtNG5nSTdrZTQ3VUJteDdsTF9FMmc1bHhjVE53N2FXZUoxNWtDd0ljMDNlU2VMOFg0NUEwX1VDbHR0c1hMQkFWNkFkMktqQ1Raa1BVMUhsT3Rp0gFuQVVfeXFMT1dOS0RnTFA3alFJVHVza3F2SHl1LXBVZ3d4YUpraEdUMWZKMWtrWi1vZHJTc2N2cnBTSm4walc4QjNFMW9MN1R5NmhJU3NaWERFTG5UODBNUlo1S2FGaTZNcTNJNGdLQUwzM2hyU2c?oc=5",
+      "sourceName": "Телеинформ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSG9IaUxsaEZjRTB2MnQzTHh0NnlOSXRiNE9Cdk5ISllXWjZKN2tvYmFfQ1I5T3owWnZMMkp6LXZETmcyUW9sVGU2LVR5MDZSOHhaOF9CMHJ0ZmR2Vmc5SGZyQkl2ZzBzcHhrUC1JS1oxcXhDcDFGNVBRSjBTOVhFWA?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-13T23:11:19Z",
-      "likes": 75
+      "publishedAt": "2026-12-14T03:57:49Z",
+      "likes": 85
     }
   ]
 }

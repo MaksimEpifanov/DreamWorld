@@ -1,9 +1,31 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-14T03:44:56.025450Z",
+  "updatedAt": "2026-12-14T06:29:56.746114Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_2188747256",
+      "title": "Свекольная куббе: красный суп, который в каждой семье, по её мнению, готовят правильно - חדשות באר…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: חדשות באר שבע והנגב.",
+      "emoji": "🍜",
+      "sourceName": "חדשות באר שבע והנגב",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5maVlFYmd3N05IUzRCRlAzaDQtRURwc1FubkxMZkg0Mmd6VnFZVDRST0JuLXctYllVbUduS0h1ak90Nnp3djVpeWhqVFkxalJ4LVVMNnFOWTEyMjByeDlZZA?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-14T05:00:00Z",
+      "likes": 66
+    },
+    {
+      "id": "p_food_news_1364830456",
+      "title": "Как приготовить вкусный оливье на Новый год: классический рецепт и секреты знатоков - bel.ru",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: bel.ru.",
+      "emoji": "🍜",
+      "sourceName": "bel.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV0ppUmFZUTVNV1RURS14Ujhackl6dUg1dHpjXzJhaXk0eU9zNWtCUWpEMFVmWF9TRnlYMmJ4a1hPLUF2Yk9HUnM1S0xUWTVCYUEza183b1I4WEEySXpfaUllTkg4VHlvaEdyeUl2a2MyZEl0dV9FRk1nb3Y0Zk5seUFyMmdYTXFqYmJ6UTEwb1RkeEVtVzh2VVd5Q2VOejh0VjVhWVVwWElfNTVGU2xLVzdCam9mU1pxVUJsTnBZYw?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-14T04:03:00Z",
+      "likes": 86
+    },
     {
       "id": "p_food_news_4030433242",
       "title": "Недорогое меню на Новый год 2027: блюда, продукты и идеи - Pronedra.ru",
@@ -27,37 +49,15 @@
       "likes": 64
     },
     {
-      "id": "p_food_news_2020204509",
-      "title": "Не оливье и не холодец — вот главное блюдо Нового года-2027: Огненная Коза скажет «спасибо» - Vluki…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Vluki.ru.",
+      "id": "p_food_news_550861467",
+      "title": "Салат «Хризантема» на новогодний стол с домашним майонезом — рецепт от кулинарного блогера - Газета…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Газета Светлае жыццё.",
       "emoji": "🍜",
-      "sourceName": "Vluki.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB0bEZacjNiVENFdl9zWEYxcEhwQk5NdVVybTdYb2pzaXplcVlXOVFRTEU2QklFN2puTUNIWS1KalVnZw?oc=5",
+      "sourceName": "Газета Светлае жыццё",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORFhRWkR6NlVDcVNuSTNNYjJvSXN4M2VnaDR4dEFvTlZBN1hlMk1CazhQS1RkdWF1XzJoYUh5aV9MT3dRTkpDZFFYZ2JoWVo0b0JuVDBMWU1FSWItQUYtYkp3cTU3XzBWRDNlaDBtT2NtdG1aVktDSWd5YkdiSWVGa1NPQ215NEtvMzZfRE9pOHk2MDREZWZyX1N2aGxKeURPSlBQaGhKMXNVRW9WOXNkdmYyRm9kV0UzendFYTYzWQ?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-13T18:30:00Z",
-      "likes": 78
-    },
-    {
-      "id": "p_food_news_1984122884",
-      "title": "В Новороссийске от хамсы отталкивают цены и новые рецепты – «с сахарком и зеленью» - Новороссийский…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Новороссийский рабочий.",
-      "emoji": "🍜",
-      "sourceName": "Новороссийский рабочий",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYWpMRkMxeU5GLUl0MERVaUc4aDdnZVpRV3FEenRVc255YVBFU0ZaZmNZTEdGcEkyRXE2NXRMa21iVFdaX3VxRTU0MUVtVE5UUkt3eGs0OGdQTkxfelBjbUQ3WllDeFRmbXFzYm43cFVnaFVucHR5R2h6WVNyTW81ZzdoQnIzZlFNZjljcG9STGtlMUVnWUpUUnlNMHoyTzBjUGJDeEFsZmU3Zmt4NVlmNzJB?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-13T16:35:38Z",
-      "likes": 7
-    },
-    {
-      "id": "p_food_news_1549994516",
-      "title": "Россиянам дали рекомендации по безопасному хранению новогодних блюд - Lenta News",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Lenta News.",
-      "emoji": "🍜",
-      "sourceName": "Lenta News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTUotSW5LN1FzSUQ5UGs5UXZRMkJGTlNDbE40dUttb0drMHRMWm5CdW1mWUVDeWFkTzl4QXJvNEhGd2pyX0dMcVo1TEhlb2IzRDFvNHo3OGlUVnEwTlQtUUV0SXF3dXJsTnl5aTJhdHBQWXJmcFVsSDRpWkdibGNGZjdiWmwtblJLQXRXcHlyT195RDRtbkNTSVE2MVl0azNGaU5hcVBLMW95QVM2aUFhRNIBsAFBVV95cUxPTUotSW5LN1FzSUQ5UGs5UXZRMkJGTlNDbE40dUttb0drMHRMWm5CdW1mWUVDeWFkTzl4QXJvNEhGd2pyX0dMcVo1TEhlb2IzRDFvNHo3OGlUVnEwTlQtUUV0SXF3dXJsTnl5aTJhdHBQWXJmcFVsSDRpWkdibGNGZjdiWmwtblJLQXRXcHlyT195RDRtbkNTSVE2MVl0azNGaU5hcVBLMW95QVM2aUFhRA?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-13T13:56:00Z",
-      "likes": 14
+      "publishedAt": "2026-12-13T17:00:00Z",
+      "likes": 83
     }
   ]
 }

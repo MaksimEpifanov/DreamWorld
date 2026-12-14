@@ -1,9 +1,42 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-14T03:44:56.025450Z",
+  "updatedAt": "2026-12-14T06:29:56.746114Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_2005838013",
+      "title": "Лунный календарь садовода 2027: благоприятные дни по месяцам - МегаТюмень",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: МегаТюмень.",
+      "emoji": "🌱",
+      "sourceName": "МегаТюмень",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU1JJa1ZSRlBXdEtOYnlqSnc2cDRPZnV6a1lsVUVnMkJvalBnc1gyTk5nZEFjd0pwMTVkTlVOVDNtRHlxcU5GRWRreXVGbHY2dG0tampESnowNW92UmVXY25qZmdSSVZzc3Y3dWNaOVlwME9nV2xMZTIwVFJCYnNlaXRYVmx5bzdlMjZHOVdYck15d2RZeFFDR25CeDFuSlBzOTBWeWxNOA?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T05:45:16Z",
+      "likes": 21
+    },
+    {
+      "id": "p_gardening_news_225027733",
+      "title": "Иркутский клуб садоводов имени Августа Томсона отмечает 65 лет - НИА-Байкал",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: НИА-Байкал.",
+      "emoji": "🌱",
+      "sourceName": "НИА-Байкал",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9uN3hYdjRLMXctMmE5WUNIajJiRXRiLXZBaENKSTd2T0huczJ4TFVIckhzZmFsemFnWEl1YUhNTHJ3UV9NYmFoLQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T05:19:57Z",
+      "likes": 25
+    },
+    {
+      "id": "p_gardening_news_2895875299",
+      "title": "Что посадить на даче в 2027 году? 7 необычных культур, которые стоит запланировать уже в декабре -…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Smartpress.by.",
+      "emoji": "🌱",
+      "sourceName": "Smartpress.by",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOX0UxLXpMQ0t0RW5RZWNVZDMzLXlBaTIwRGU3aG1FT1J1czNBdzlvcFUzSm9aeGczbndZTlVYUkN0NzNYWl9fWnlyZjBaUEJ1NmlESlNDcWNZVUxuZTBacHA0RVRpVXlENkk4cHJwaXFXcGMxMDNFQWlxZFdRdk9YUlhYa2ZtVjBqdlhENmVXOThZdmc1T0tRVXI1MFg3UW5fRmxCQTZZN0ZYOWx5UnJtTGFkQUdmdC15ZmtWbm5pRWw1UFFwNWdWYS02anpIczVk?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T03:30:03Z",
+      "likes": 54
+    },
     {
       "id": "p_gardening_news_1816306026",
       "title": "Обычную жимолость больше не сажаю: нашла сорт-«ягодный великан» — плоды длиной с палец, кусты загиб…",
@@ -25,39 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-13T22:45:31Z",
       "likes": 8
-    },
-    {
-      "id": "p_gardening_news_1608457525",
-      "title": "Какой озимый чеснок посадить, чтобы собрать крупный урожай и сохранить его до следующего сезона - s…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: socportal.info.",
-      "emoji": "🌱",
-      "sourceName": "socportal.info",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa2dSQ2M2b2tHX3NaODJzaVJ3bmVZUzliMzBUTjZ2RWd0SWt6REJjcUN3LVVOX0d3M2syWnVPcm5QcEZZaFg4YU16LTVCR19VNmZIUXVqWVZybXFiNmN0YmRfcHJjMjJreUVzSXFCOVlSMHRTSGgyTnBHN1pCcGdXcWdJd3ZSeE1RYVkwRDZfcXBhNkxuTXdTMm9QU2VVUDZZZXNTZ29uZG1uRUFseE1BNmE5VXdhZ9IBtgFBVV95cUxPa2dSQ2M2b2tHX3NaODJzaVJ3bmVZUzliMzBUTjZ2RWd0SWt6REJjcUN3LVVOX0d3M2syWnVPcm5QcEZZaFg4YU16LTVCR19VNmZIUXVqWVZybXFiNmN0YmRfcHJjMjJreUVzSXFCOVlSMHRTSGgyTnBHN1pCcGdXcWdJd3ZSeE1RYVkwRDZfcXBhNkxuTXdTMm9QU2VVUDZZZXNTZ29uZG1uRUFseE1BNmE5VXdhZw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-13T17:30:00Z",
-      "likes": 91
-    },
-    {
-      "id": "p_gardening_news_1753248383",
-      "title": "Кумкваты, оливковые деревья и гигантские фикусы: какие комнатные растения будут в моде в 2027 году…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: socportal.info.",
-      "emoji": "🌱",
-      "sourceName": "socportal.info",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU0FGUlZ3UVVCaTJ0YzRzYnVaWUhOZ1R2eTJ5WW93R3NRRXExMkwzNDZVcWI2cGFBazhPaGZoWjRrUGV1dWQxRHF3cXh0LXdMWDhYcUhXbmpPU2h6dHUwaHgzeWV6anFKdzdmWUJYc0IxWmJPbC1KNllNcFhiQTJkdG94cEU3RHNjaGpETlE1SVljXzloV0HSAZsBQVVfeXFMT1ZCRXE2cUNBVU16NmRfNGRsRlJ0SmhKM1ZHdXZKUWpXa0hrNlZHZ0JNT01rU2hjWmNidDd2bW9SXzdHY3F2WkJodzBjcE4wbV9INVVQM25oQVZWSHM0ZjF2MWFCQ2tjVG15TzVfQ1NLcmxPS3poSXVmcVhqSDEyYXpvdm5hZjZEX2NNLW9tUzF3eUFQZXhjdmVzQ2c?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-13T11:00:00Z",
-      "likes": 19
-    },
-    {
-      "id": "p_gardening_news_2461518229",
-      "title": "Забота об урожае начинается зимой: садовник Кастрицкий назвал три продукта с кухни, которые спасут…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Газета «Березинская панорама.",
-      "emoji": "🌱",
-      "sourceName": "Газета «Березинская панорама",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNYnA5NTlaaG10N0lEelA5eE5fY2pKNTRkUFNLYkhhWW9ndlBERlh5dkxBRGpZcnJ5Y05IN19EQ21salNMVnhwRkRma1FwQkZiNXY4allabnoxOWhfM0FTbnBmSmRpbVBTa3h3WmdsMHhLTGp5SzRPT1Q4ZWVmbkNGRzlhd19CVmdfX0NyTGdBUV9NZDV4RmMzMjd2aERlMWE3Q0pmQ2lyQ0tOQjRyeHpaTlhSN01rdWZKNFAxczNHWjRUam9XZ1NMY013VWhidENWWHhzMTVvREs5SkhxTDE5eXF2aHZ2WEVtdkNjRXBFOGNhb1NJRnlnaEJzQUswb3BMRjE5eVlka0RXYVd6UktVMF9aN0w?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-13T06:34:07Z",
-      "likes": 51
     }
   ]
 }
