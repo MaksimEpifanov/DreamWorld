@@ -1,9 +1,31 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-13T23:44:24.753396Z",
+  "updatedAt": "2026-12-14T03:44:56.025450Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_reading_news_2385552775",
+      "title": "Шиткинской библиотеке — 100 лет, её зданию — 70 - Тайшет24",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Тайшет24.",
+      "emoji": "📖",
+      "sourceName": "Тайшет24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41SmhQeV8tUXNIc1VaNU04WnBDejBXMXBROHg1Z2tldDNDYzlzM0VGclVSOWwtTzZsYmhCVnhxekZDMzc2a1N1YU1sSllBYVNqdlVjSkNoNnF4bmRzb21CNzlqN2FMa3N6QkNtUWM0VU9PcUlTN0E5dg?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-14T03:35:46Z",
+      "likes": 53
+    },
+    {
+      "id": "p_reading_news_2461663869",
+      "title": "Библиотечный фонд ЛЦБ пополнился новыми книгами - Grani.lv",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Grani.lv.",
+      "emoji": "📖",
+      "sourceName": "Grani.lv",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVHR4WW1vVTh1YW5oVUI1ZlNwSXBfOE1aeTUtZXJrTml4Mk9WZ041VzlSWXBvNC1wTEJVMWU3R0RqaS1leE5aT2FpZWRkeWp5a2QzVzlNUkdIZnRKemctN2pJQ3haRkxON01kdGEtU2swd2dSWTBPVUVGSUt3YWU3ckg2TkwtWVlCS25FcmlTVEJRQm4wTkxJ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-14T03:16:00Z",
+      "likes": 8
+    },
     {
       "id": "p_reading_news_2634059749",
       "title": "Продюсер Рудченко: выпуск книги вряд ли вернет Долиной расположение аудитории - Дзен",
@@ -16,6 +38,17 @@
       "likes": 32
     },
     {
+      "id": "p_reading_news_4163635063",
+      "title": "В Анапе презентовали книгу «Родня моя», завершающую серию о Кубани - Новая Кубань",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Новая Кубань.",
+      "emoji": "📖",
+      "sourceName": "Новая Кубань",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEUFpuYUlOSjVXTjFkR2hVYV9oeGo2dUJnNFJaMFgxRTVhVXdQVlFBeEplbndrNHJ3Q0s1c2dmQUxCODZheU01OGpiaw?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-13T18:20:52Z",
+      "likes": 88
+    },
+    {
       "id": "p_reading_news_3359550403",
       "title": "В Запорожье состоялась презентация пяти новых книг местных авторов, изданных за счет города, — ФОТО…",
       "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Перший Запорізький.",
@@ -25,39 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-13T15:15:10Z",
       "likes": 67
-    },
-    {
-      "id": "p_reading_news_113458630",
-      "title": "Библиотека Лао Кай ускоряет цифровую трансформацию. - Vietnam.vn",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
-      "emoji": "📖",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XUHpBcXIzZFFVWjA3RlBGTmN2Y3l4LUdFR2wwXzYxU3V2NTJIb3ZrcnZpRG9Zc3BmaGp0cHNCdW5fanVObWZDV0hOamFVUDVRcHZQNWJEajIxR0o0NEVEWlo5cUtkMHQ1b2xZZGhYQ2VRUFE?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-13T15:00:04Z",
-      "likes": 83
-    },
-    {
-      "id": "p_reading_news_1296790157",
-      "title": "ТОП-15 Telegram-каналы о книгах, литературе, бизнесе и саморазвитии - Inventure.com.ua.",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Inventure.com.ua..",
-      "emoji": "📖",
-      "sourceName": "Inventure.com.ua.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMjlOU0NrWFQ5eHpUSzRFTkFUQ1U1WXNFTF9uaFpBcl9zNzhsVUc2aEhZWVZQa21MNGJtOGY4Qzh6QjNzSkpiUzdvYnFkTHJ1M1dzcDZnblFab0VyVDNaYUFtY2w1aEs3bmlWdVFfai12UW9NdExOVlRCc3VCaWtxV1hXdWs5dUM3TGhYVUhFNGF1TkxQQTVTeFNVRHl2V0pVRGFHVHYyRTlKSWhIZkJBWkNR?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-13T13:02:00Z",
-      "likes": 4
-    },
-    {
-      "id": "p_reading_news_584947671",
-      "title": "На Западе писателей, пойманных на работе с ИИ, отменяют. А в России ИИ-книги стали нормой - Meduza",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Meduza.",
-      "emoji": "📖",
-      "sourceName": "Meduza",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZHBldTV6WnJNRjhMa1E1SWFiT041ektXcndzdlRKd3lOLXBoblpyZkhJa2hjUzhvdWpMZmYxb25KQXFyMTRZaFIwMUxyY0lrSVVOU3V5RElXZkE3ZkJIdWhYZFdWbEtrWHVobFRxRlJJTndGSjgzaExjWmpxanZta19GSGdpMUVMeTZBN3c1RkhoS0VMb2NFWFpmVWlPSzlLNG41UXVWX1JjYXhzN0E0Wk1QV2RqOHB5bFc2VWtpcU5rTDjSAcgBQVVfeXFMTkdXb2ZfMWZ6S2ZobmtTX3ItazJWOEpLQ3czNWhMRTJkcW1mYXNhblB6bDdxOElDZ19mRmo4aG4xNU50NktNNTJKNmlHVmYwM0w1YTNUS1FaaUVTYXQtQjdKeU5rQzNfbzI2RkdhTExCNG1wdGpwMGtEa2xUVlJDZWFTdnpPLVA1b1U5bDBMbFNiYlppdkljMWNfMVFFZ1BiWUNwTEw1dW9OWnVEWVJFOFdvSmJfSE1BdEtpcFlMWEhwYUlJRm5ELVY?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-13T11:52:00Z",
-      "likes": 76
     }
   ]
 }

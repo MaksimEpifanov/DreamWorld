@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-13T23:44:24.753396Z",
+  "updatedAt": "2026-12-14T03:44:56.025450Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_2475986578",
-      "title": "Бирюльки №933. Как в Турции добились таких цен на электронику - Mobile-review.com",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Mobile-review.com.",
+      "id": "p_tech_news_421817857",
+      "title": "TECHFEST Vietnam 2026: Когда технологии входят в повседневную жизнь. - Vietnam.vn",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
       "emoji": "💻",
-      "sourceName": "Mobile-review.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY0VWRTJic1ZScnl1aFhBSmpBSXRZbHQ3NzBWb2NRVl9KT3d2RE8zc1QwWjlVbC1FVExWSGFUNVNyVTJQajdwV1BmeWdFYVktWThhUE93MDV5XzB6T24weWx2WVlPUTZaT0NYNWdCRVQ5QmtoZFB0LVdEbjJFSV81N3YyY2FaRHdHR056QjlkYWw0anNRWkNLSzV5UThMWVRVZFdGZFVDaURNaUFLVlE?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcHVRQ1B4WXVEY3V2Sk5CT1hfTTJHYW1DaU1fZ2xQTWd5NUlZY1ExZVgwODJjNUlXd1dQdkM1SEFhS1pGM0ctX2lLaUZmM2l1QVA2NHZYYkhySXpiZkw0bjItZ01OWWVDcEozc2t3Mk9YSFQ0LWdVNjNJNG5yWmNISWRSUG9FZkU?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-13T21:04:00Z",
-      "likes": 6
+      "publishedAt": "2026-12-14T03:37:17Z",
+      "likes": 55
     },
     {
-      "id": "p_tech_news_1483664777",
-      "title": "OpenAI перенесла презентацию первого устройства на 2027 год - prospect.com.ru",
+      "id": "p_tech_news_3848477143",
+      "title": "Китайская корпорация оценила условия строительства новой шахты на Усинском месторождении - dprom.on…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: dprom.online.",
+      "emoji": "💻",
+      "sourceName": "dprom.online",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc01LS2Fjanp5X2MwQl9reXBnRDdGazN6akV4b0FpdzVoZ0dUTHRJQ3hHZnBYalNnemdWRmp5S3UwMEsxRnpNQXAxZ1B2UVdPbFpBcnFweVpGUmZKNVlub21ZVmNRQXlIUWtuRkFXUFZnSjUxVFpYc0Z2SHh3bkdROW53ZXY1aUtCSkdkakEwRTVrWUs1RnJQUXhTX2VvV1ZsQ2NHdXhNMA?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-14T03:33:45Z",
+      "likes": 83
+    },
+    {
+      "id": "p_tech_news_1301615079",
+      "title": "HomeView откроет доступ к ИИ-помощникам - DGL.RU",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: DGL.RU.",
+      "emoji": "💻",
+      "sourceName": "DGL.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLVJrM1F2ZnlmOFV2bVQ4NGdMVWh3YjJMWkxDc01IRFAyMl9LWEVISnZSU3dMWDJfcVVRdl9VMVZfMUFVcTg5RS0yeUotREN3MTZkX3FBYW5CZnZ5V2pDRFBKaTF2UThJaVdCamc0cmlTUkVMMmo2dHZDYWF3UDQzbjZRRQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-14T02:20:34Z",
+      "likes": 45
+    },
+    {
+      "id": "p_tech_news_710309098",
+      "title": "Шесть портов Ethernet, производительность 2070 TFLOPS и работа в -20 °C. Представлен необычный мини-ПК Boxer-8741AI на…",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
       "emoji": "💻",
       "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYzFpOXE5amVfVTU0VGt5R2lpWWk0TXd2LXI2MmMyejBDMFFSZzJtMEhfVnNBWGhKQnlsSjQ2dVc3aDhIbXRmTFk5Zm12cWJYU2V4WkRaMVp4emVab3MtazBVOUVlUWliRE01SDBSUXR1R1pFSXJkTW9hRnFpcE9qWEk5NmdIU0QxWHhmdnJQQU54YXQzVk9vUGp5aWZwMWF1OWo2T21B?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVUM1Z0Y4UlkzdmFkaEFEX1JCUHRtTllKbkhkOU8yY1hqcUNUNVV3emY5LUlzcXNaY1N4YUtDYkt0SzduTEVPbkdqdDI4S3JCczM3YldfcVJxcUJaVmdkNDZtRHNYZWQ5M2FGcEh2NEhNVmQwX0tzck80YjFMdmsxQXU2eVZCSkVmSFZWM21CUTJYRkpvS0ctbEdBaGZGQWpHb1padWVHSEpnQ2kzT0F2S2wtSjhxMVRRZWFKc25peWNHc3h0WTRhSGpiRGZEcmNVNmF0LXl2VDFEdw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-13T19:50:41Z",
-      "likes": 73
+      "publishedAt": "2026-12-14T01:31:36Z",
+      "likes": 58
     },
     {
-      "id": "p_tech_news_3257590292",
-      "title": "Российские студенты победили на первой Международной студенческой олимпиаде по искусственному интел…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
+      "id": "p_tech_news_856481155",
+      "title": "Урок 1: Как искусственный интеллект меняет обстановку в сфере национальной обороны? - Vietnam.vn",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
       "emoji": "💻",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNeFlheWNoUDJQZmZQMGcxdER2TTVzZG9PQ2tCSHZqY25ETi1ya2VZaE9HT2VxOTNKUUJVLVRYY3lSODZXU2tUNWsyampmbWtpMFBlNy1LQ2xTQ2x5cTVzaWsycDZ5bTYyU2JTdkJkTVdkTU9sRnBFc3N1YWJsV21qd2VTS0JsMkJNdTBOVkRlMGY0WU9OWmJkc3lnaU9OM2ZPTGk0Y2FsbklaWkFQTnppSGFPWFkxdVp4OUstbVBNUWI2NUdJajlrV21wNkxZSnRDUFotaDh4bDc5NTZkLVI0dVVETkhTaXdWZi1jbzd3bnF4TkRCblhn0gH8AUFVX3lxTFBfSGRZX1JTV3pCLXg1S09zbVpYVXZUSWVNODhTcGZoTjNiM0JrLXZ1RU9kQUNqbFpBUEhUXzI4LWotWU5TQWlSQV8ycFZRTWliRGJmck90OEpBQW83eEdVODlib2Z0cTE5dm41UHVidHAwc08za01LMFU5OVVQUm5DNTIzcjh0UVVLSHl0OURzTElBSzNFMWFDYzYwUDNFeTFxbVpVVEtKYlFHd05sanhSX1RHZE9zQ2lMcHRBN1pJTUZhT1NQM3Zmc1VSUGl3UXVxaUZRRzF1d3d1X2E3UFVGZHI5bkg3dHN1ZFQ1WHo1U0FzeF9OSTR0eEFLMg?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQUowVmM3TVdlNVVFMXZpbHQ1X01OUTMyeDByR0JSVUZsd2dNRk0zcWNkOU9ibnc2dm9PbFl6Ylp5Y2RDM0FXTUlCbG42cDJHbmRlTjVZY3BHOUtsSUtic0dmUjkyb3FEcE92a3FBS3lhckNXZjdNWGNqQmFteldUam5hR0dnamRQN29zZ1pvc3gxeElU?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-13T19:43:00Z",
-      "likes": 42
-    },
-    {
-      "id": "p_tech_news_2234257936",
-      "title": "Почти два года ожидания: Huawei начала испытания EMUI 16 на международных смартфонах - iXBT.com",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
-      "emoji": "💻",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObHJ2aVJyTkxYUWhuaTRVWEJTQ2o3dW16bl9ubndUU2gzNFdPZGVFQ1lVMGI0aEx1WF9ZU0lhc1dJNnNQMnQwU3BDVURqdWRuRFp4a3VHSDJTNWdWNVBmMlNGUVdQdk1QUTcwZklodlA2aHFkTGVkby1GeUpPNW1XX05tMDhxQXpmMm5MRUpJUms2S053V2I3QzVkRWFyTWhCLWpRMFBfbUhQUElZaGNlWWV3bV92YWhJQjg1ZUJEb0E2R2gwTVZDTjRnMNIBywFBVV95cUxObHJ2aVJyTkxYUWhuaTRVWEJTQ2o3dW16bl9ubndUU2gzNFdPZGVFQ1lVMGI0aEx1WF9ZU0lhc1dJNnNQMnQwU3BDVURqdWRuRFp4a3VHSDJTNWdWNVBmMlNGUVdQdk1QUTcwZklodlA2aHFkTGVkby1GeUpPNW1XX05tMDhxQXpmMm5MRUpJUms2S053V2I3QzVkRWFyTWhCLWpRMFBfbUhQUElZaGNlWWV3bV92YWhJQjg1ZUJEb0E2R2gwTVZDTjRnMA?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T19:00:13Z",
-      "likes": 60
-    },
-    {
-      "id": "p_tech_news_1015349295",
-      "title": "Россия нашла способ обходить защиту Киева: во Франции рассказали о новой угрозе - ТСН",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: ТСН.",
-      "emoji": "💻",
-      "sourceName": "ТСН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNkdqSnIzcnRpekFWajdOVGNSVC1JcW5ET3pwOUd4Q2pNOE9TUU8xU3hHd2tpY0hzbXVza2FrVFNVaHdtRzE4VlVWdl8xbGxCNnp6LXdnTlFnN1VydjVNS0xlS3kxV19leW1lVzVrS3JzOEdIZGxKTWFmbGRWRmpjRkxzVVBKdk16d1hORHFvdkVxa0JZRW9BcmtESzg3ZnVhd3c0R19TV2MzaWVNdFJyNXJLcDM4ZmRJ0gG-AUFVX3lxTE5WSDVEal9WS09fODJ2YkFnQUk1T0dMdGNnOG1VS2FoVmJzQXg5NVpJOUtsVWZtVUNFQzdsRnBrbkNvQ2Q2WldPQk9rZHhHUll4SnNsRDFiZWRMTS11Ui1JRWR2U1dVelJ2NU5PSU1FdkpWdGNONjJlZlU1blJhaWlIV2h4MkhvekVzTzg5dkRKaEZHSE93UjUzUDF0eFVqaFkxbVFBSWNKV3NXLXZiOHQxT0lwMlYxdUk1UnJZNEE?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T17:57:42Z",
-      "likes": 23
+      "publishedAt": "2026-12-14T01:02:58Z",
+      "likes": 8
     }
   ]
 }

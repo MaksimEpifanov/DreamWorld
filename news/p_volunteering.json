@@ -1,9 +1,20 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-13T23:44:24.753396Z",
+  "updatedAt": "2026-12-14T03:44:56.025450Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_volunteering_news_69140029",
+      "title": "Помощь рядом: Российский Красный Крест открыл на Сахалине 5 филиалов для поддержки нуждающихся - Ci…",
+      "summary": "Помощь людям, приютам и природе. Источник: Citysakh.",
+      "emoji": "🤝",
+      "sourceName": "Citysakh",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBlLTFWdlExakVyZE04ckZZZ2ZOcU9UV2ZXUm1RdnhEYmFQYkZ0aGlwdjRSeEo1WEhHY2RPMUhRWmJEMHZaWFE?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T03:30:03Z",
+      "likes": 79
+    },
     {
       "id": "p_volunteering_news_308319545",
       "title": "Золотой волонтёр Зильда Савченко встретилась с учениками школы №4 - Новости Высокогорского района",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-13T07:02:27Z",
       "likes": 27
-    },
-    {
-      "id": "p_volunteering_news_3532780770",
-      "title": "В Семее собрались тысячи волонтеров на международный форум - Optimism.kz",
-      "summary": "Помощь людям, приютам и природе. Источник: Optimism.kz.",
-      "emoji": "🤝",
-      "sourceName": "Optimism.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTzRUS3Q4cjVtM3ZSZjN3RDNvbFFnb0tHRlEyWDZrbU9CVlUxckstVUFUZk5TUTVZS0VVeVk1UzRiU2tjTFE1RlByTHpyNjlFUVdyeU55SXhwTU1VZVRUQk4zSGl6bFhGYVlkeTJlWjdtc0ZDSmZteFdxVnEzOTE1WjljVkd2ODVrNHJES1NBZF8yTjFUMnJj?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-13T04:56:54Z",
-      "likes": 34
     }
   ]
 }

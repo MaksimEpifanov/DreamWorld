@@ -1,6 +1,6 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-13T23:44:24.753396Z",
+  "updatedAt": "2026-12-14T03:44:56.025450Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
@@ -16,48 +16,26 @@
       "likes": 23
     },
     {
-      "id": "p_fishing_news_1717980794",
+      "id": "p_fishing_news_1559873951",
       "title": "Что нужно взять на рыбалку, чтобы избежать проблем с рыбнадзором - Дзен",
       "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Дзен.",
       "emoji": "🎣",
       "sourceName": "Дзен",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd0RFNTEzVnA2X1pEZDFSQVJSYVIxdUp4dkhrYW1fTUFZNG9saGFtdUo5ZXVuTE9zejRDZVJGQTY1WmxmSVhUVFNJRG1xY1NCSEdveTQzdXBrOFNkaFVnUVpGSHc3cVdZOWxZWFRfbFFqWmVZUEE0dzBtNld4UGlNeFFlajZGR2FPWTZIanI5QXhqUFVxMmpFNm9UMGNpS2djNHMzd05rRGZ3dkhWOE1JOFItcXF6aHU2VjdF?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1jMzNRNVQwYkd0UGp6NEpzenhISGVSdW1OcXpZb29EbE0zQ1VVWnZoOHZKd1dxbGpUZHk4cUNFeElaZWNtVkhqRUdB?oc=5",
       "tag": "Природа",
       "publishedAt": "2026-12-13T14:54:16Z",
+      "likes": 86
+    },
+    {
+      "id": "p_fishing_news_139244559",
+      "title": "Судак, окунь и налим: какая рыба клюет зимой в Новосибирской области и куда ехать за хорошим уловом",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: НГС.",
+      "emoji": "🎣",
+      "sourceName": "НГС",
+      "sourceUrl": "https://ngs.ru/text/winter/2026/12/05/76809475/",
+      "tag": "Природа",
+      "publishedAt": "2026-12-05T01:16:00Z",
       "likes": 53
-    },
-    {
-      "id": "p_fishing_news_509699643",
-      "title": "Зимняя рыбалка: ограничения и правила ночного лова",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Экономическая газета.",
-      "emoji": "🎣",
-      "sourceName": "Экономическая газета",
-      "sourceUrl": "https://neg.by/novosti/otkrytj/zimnyaya-rybalka-ogranicheniya-i-pravila-nochnogo-lova/",
-      "tag": "Природа",
-      "publishedAt": "2026-12-11T15:59:00Z",
-      "likes": 9
-    },
-    {
-      "id": "p_fishing_news_2538369097",
-      "title": "Зимняя рыбалка в Волгоградской области: где ловить, снасти и правила",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Высота 102.",
-      "emoji": "🎣",
-      "sourceName": "Высота 102",
-      "sourceUrl": "https://v102.ru/news/167358.html",
-      "tag": "Природа",
-      "publishedAt": "2026-12-06T00:41:00Z",
-      "likes": 12
-    },
-    {
-      "id": "p_fishing_news_3619924162",
-      "title": "Чем больше корма, тем меньше улов: зимой рыбаки сами распугивают рыбу — вот в чём подвох",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Правда.Ру.",
-      "emoji": "🎣",
-      "sourceName": "Правда.Ру",
-      "sourceUrl": "https://www.pravda.ru/news/society/2452068-winter-fishing-no-groundbait-strategy/",
-      "tag": "Природа",
-      "publishedAt": "2026-12-01T08:19:00Z",
-      "likes": 70
     }
   ]
 }

@@ -1,9 +1,31 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-13T23:44:24.753396Z",
+  "updatedAt": "2026-12-14T03:44:56.025450Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_3068347291",
+      "title": "Не только комбинезон: что поможет сделать зиму для питомца приятнее и безопаснее - IrkutskMedia",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: IrkutskMedia.",
+      "emoji": "🐾",
+      "sourceName": "IrkutskMedia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rM0JyamtkOGJVY1o4RnFPYTgyXzFxMmo5RWtPNmFyV3ZqMGFkUWFPT2I0bE56V20tWTA3UVRCb1RFeTJZZE1MRHN6WllaQQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T01:36:00Z",
+      "likes": 29
+    },
+    {
+      "id": "p_animals_news_3820296943",
+      "title": "Забери питомца из приюта домой: сахалинцам предложили подращенных щенков - Citysakh",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Citysakh.",
+      "emoji": "🐾",
+      "sourceName": "Citysakh",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBDSk5GeFUwbG9SNFlJZ3U2WVliaFlHcE1RU08tWDVpcjVjdTNxdjdpVUR3Q3Exa2h6eDJwZzVjWC1TTDZ3Y3c?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T00:04:14Z",
+      "likes": 37
+    },
     {
       "id": "p_animals_news_1436886760",
       "title": "Кот Мостик отправился на позиции крымских бойцов СВО встречать зиму - Южный федеральный",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-13T16:30:22Z",
       "likes": 29
-    },
-    {
-      "id": "p_animals_news_1003364668",
-      "title": "«Я тебя собакам скормлю». Владелица приюта для животных на юге Волгограда заявила об угрозах друга…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Новости Волгограда и Волгоградской области.",
-      "emoji": "🐾",
-      "sourceName": "Новости Волгограда и Волгоградской области",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81NUdvWXR4cGdXX0JTRDZ4bHNDT0RjdDFKY0NnbDVHVU5yMzQ4MXZQdEVXRmMySmR3Q0JlZ2NkbGx4d1JCM0tBeGxtWktoR09JQklFd1lRMVo?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-13T13:17:00Z",
-      "likes": 72
-    },
-    {
-      "id": "p_animals_news_129708014",
-      "title": "В Индии поймали сбежавшего из зоопарка тигра, которого искали восемь дней - Tizgin kz",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Tizgin kz.",
-      "emoji": "🐾",
-      "sourceName": "Tizgin kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZUp2SldvNFZpS1RDVHRXb1htbmxaWTRULUpwWG9YRnY5V2FGRS02amJlSWl4ZUJ0RVlqaVVHbHlnVHd6MjFtMEFGSGM1TXl2YzNqdTdsLTZxSWVVQ0RaWU1aUXNrbk9ROWVUX1IwYlBsRFMwQTZnQzhESFcyN1NpdWRFWXlVdFVFTWNVYS00bDh5UG1Nc0E?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-13T11:20:10Z",
-      "likes": 70
     }
   ]
 }

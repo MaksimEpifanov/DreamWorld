@@ -1,9 +1,20 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-13T23:44:24.753396Z",
+  "updatedAt": "2026-12-14T03:44:56.025450Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_collecting_news_2612431565",
+      "title": "КОЛЛЕКЦИОНЕР СТС — кто победил, все выпуски, участники - ANDY GOLDRED",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: ANDY GOLDRED.",
+      "emoji": "🧩",
+      "sourceName": "ANDY GOLDRED",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkZDNuRV9OX3BjUW5qTWppY0o5V2ZnZmsyMGF3bTgxSGRuVmFhNDRRdVFsTmNLOUk0U1dxTWRMSWRRNnN3OGpCZ1dLXzFZTldKdkhfVA?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-13T19:37:13Z",
+      "likes": 48
+    },
     {
       "id": "p_collecting_news_1744157216",
       "title": "В \"Зимней Хижине\" доработали систему коллекционирования - PlayGround.ru",
@@ -16,48 +27,37 @@
       "likes": 22
     },
     {
-      "id": "p_collecting_news_1499525246",
-      "title": "В Бельцах прошла выставка коллекционеров, посвящённая истории города - СП - Бельцкий независимый по…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: СП - Бельцкий независимый портал.",
+      "id": "p_collecting_news_3864314527",
+      "title": "Не продаётся: жительница Златоуста показала коллекцию «переливашек» - mir74.ru",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: mir74.ru.",
       "emoji": "🧩",
-      "sourceName": "СП - Бельцкий независимый портал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSUpCVU5ZWWtubmNaaTdETFpBRzF4Q3hkYmNRMUl4UXFiSG1tRnBsZlh0VXFkYjlFNHdGYjFDVVI4dkZ3b2JqNl84Z3ZObkFHcEhHLXdoV0pES2FkbnJVckVrMkVWT0VZNkRJeFczYjhKdmRpYkJnOFZrdTR0a1ZDODVwRmMyLWtXUFU4YmFVbEh0SGNKS245cWZyS0p6enkxTmlvSm11MUt5SFpWZk5Gbw?oc=5",
+      "sourceName": "mir74.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLTdQYnFzbGNJdFJLN1gxSmxtdTRhVDYzenBqSlhMS3lGTzBBVjE2b2VqMktzSzQ1aGtqWWoxc2k3d25SRkRELW1aMGJ4YTh5NXpuNmh3RWNnaFl1b21iM3h2TTZiOFFFZ2tYYzNIQ0FtYTJtd3ZQQnVJRC1ObmNRUnc0RzU4MGFQR1V4elVmNjc4Tk82N3JDa1V6MUhKUQ?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-13T10:31:28Z",
-      "likes": 35
+      "publishedAt": "2026-12-13T18:36:54Z",
+      "likes": 73
     },
     {
-      "id": "p_collecting_news_2872374048",
-      "title": "Мультфильмы наши, деньги польские: В России продают ёлочные игрушки по 80 тысяч рублей - Life.ru",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Life.ru.",
+      "id": "p_collecting_news_2234919749",
+      "title": "За неприметную на первый взгляд гривну платят десятки тысяч: какие монеты ищут коллекционеры - Фіна…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Фінанси 24.",
       "emoji": "🧩",
-      "sourceName": "Life.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxONDFuN294bWRaSXdsMy1vbU13T204YnktbGQzeHBBWHJSOGo4YXlLUUIybS13aFMwZ1FDRFdBTFl5dkRvcEdIT1V0SzUzNy1RTHM0WG5RUFYwR3pwNHhSaWJVa21jMk1CYUJvWTU4dHpuRW1SbGFRbEZmQ0QwTjVUWnU0Wl9HX0FtY0RfSUJJSDJSenFtWmZoaGxRWDJidw?oc=5",
+      "sourceName": "Фінанси 24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMEpyLTNUVkd0OUhucEdxVmNBOXNWQWhzY2VEcFctdXZIUmFXeUxpZ251VTNoRU1uR0diSk9USUt1QnZpeHFSWk0xWm9GYm5xS2dIdEVDcDZYQkpYUGJ1eXdSam41eU5JQjN3LUdSSGhhX3JzQ21PNVF5WXRIRmVfdVJ6WjhVMTFTb1czcmt4R3BDQ09XVTNWNDZtRVpsdzRyd3ZGSjNIQlFTbWU3QVo3RFBMcjRTMko4QmNR0gHAAUFVX3lxTFB5bUg1MnZFeFI2ZWRyT0pSWjhFRVNEaU8tZXR1OU00aUdWb3FSUGpieVFCV085c2hjV3ljLXFSUGFOS01kVE8wT2FPMFE1czZURnVGUHdBeXZJUlVMaUZGbDU1eWNQbkpJRkViZGVFTTk4azZaeEZyM3VCZDRvWDlrQXlIWkJvUXJpS1BGTHZod1dDOTMtMnNrNjdaMGwyQ1ozUjFMdFFsRDF5d1pjSm1NSktTV2RRa0hyS2JVR0NRQQ?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-13T08:42:03Z",
-      "likes": 84
+      "publishedAt": "2026-12-13T17:40:00Z",
+      "likes": 81
     },
     {
-      "id": "p_collecting_news_2798845490",
-      "title": "Почта России посвятила юбилейный конверт 440-летию Тюмени - Наша Газета - Тюмень",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Наша Газета - Тюмень.",
+      "id": "p_collecting_news_2422483024",
+      "title": "Тысячи рублей за эту монету платят коллекционеры: она может быть в кошельке у каждого - РИА «7 ново…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: РИА «7 новостей».",
       "emoji": "🧩",
-      "sourceName": "Наша Газета - Тюмень",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaG81TWZyS0Fwbmp1Tkd6R3ZHeTlUY0dSS2dmcG1FUXpsc0NacHBqWWcyckhwN2xIbERON0FfMDhHVzNhaEtwaHdJOVE5TWhwNmh5WjhleU4yT05qNThlTEozRVJNVnhnMmdiNkhFSWxXLXdyQ3QtREpDYXBuOWtZelFSWEk5Q1h1bk0tWUVNMVZiTzF3LTdvYy1B?oc=5",
+      "sourceName": "РИА «7 новостей»",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWnU2THpIQXpJVmRHUHhHWXVYeWZiaEg1ZnZmNEJueFBZN3ZWaEtTX2NDbkEtZzdONGhocmFReWg3d25DTDRRcWt4ZVRpTFBxa0JpYVhWZTFWYmpBVTF3eWU5Rjl2U0h0YW40ZU9FamVIRkpoZ0dsaEs4LXdZMXhiNHM2dk0?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-13T04:12:33Z",
-      "likes": 19
-    },
-    {
-      "id": "p_collecting_news_943195261",
-      "title": "Житель Хошимина потратил почти 1 миллиард донгов, купив за месяц 3 телефона Vertu. - Vietnam.vn",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Vietnam.vn.",
-      "emoji": "🧩",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZElHOTNSZVFMbUtRZHNkdVNYd2dnazkwU0hLUk5LWlZLUldQX2Q2S3cyYzNBejBLbWQxNGtKN2VLMEtWLUVMeEtKN2s5RS02SVlCNFk1N0ExdjJmZGIwazRMOWkzRHdTMEhoT1RCOFhJb1ZVc01admd2clRuSEE5LXNuVWplRTkwRkk4VnlCYWgxa280emc?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-13T01:20:40Z",
-      "likes": 47
+      "publishedAt": "2026-12-13T17:28:10Z",
+      "likes": 22
     }
   ]
 }

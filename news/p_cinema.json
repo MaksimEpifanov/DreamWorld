@@ -1,9 +1,20 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-13T23:44:24.753396Z",
+  "updatedAt": "2026-12-14T03:44:56.025450Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cinema_news_3854295050",
+      "title": "Джоан Роулинг пропустит мировую премьеру сериала о Гарри Поттере: какая причина — BBC - Дзеркало ти…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Дзеркало тижня.",
+      "emoji": "🎬",
+      "sourceName": "Дзеркало тижня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcmRUd242WldHWWtHVlhFYy1hSzc1a2FxakhPYk9DdHMwRjhDenY5c3FHZENmV3VVZDFHUUtyMXNvVDNrbEdJZjZ4VnFxVkgwZjRBbmpQWDdUMmtiQzRMd1lRY05Hall2TlpWNnNpWjJnWXRubWhDOUZIOTBkdmh4cFRGc3NNOTVIdGswQlhGRDN3WjlGTzdyZ0pWTjFDMHEzYlBablNJQ1FNektXcWJYazJ2YnVYTmdHeGs1YlllVWxmbjBX?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-14T01:54:00Z",
+      "likes": 61
+    },
     {
       "id": "p_cinema_news_3785029380",
       "title": "Лучшие фильмы и сериалы 2026 года. Выбор TIME, The New Yorker и Variety - Телеканал «Дождь»",
@@ -47,17 +58,6 @@
       "tag": "Кино",
       "publishedAt": "2026-12-13T16:02:00Z",
       "likes": 35
-    },
-    {
-      "id": "p_cinema_news_3693282735",
-      "title": "Расписание выхода шестого, финального сезона сериала «Эмили в Париже» - https://www.championat.ru/",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: https://www.championat.ru/.",
-      "emoji": "🎬",
-      "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdEpqa1dGZUtDZjgzbndvMWdkSUdVQ2tiQktYeWxOQzV5dVhkZkppYUpwVHZYTzB5LVI0ZnNRSnFjcVdDazF3eExVZG1XRXp0MU1RVWRjbG43Nzh0NWpJTGk2S2NBenp6R0N0WXVEbWNtX2E2aXZNY05MX2hiOUM2WUVfXzBUdVhfVU9HVXJBZ2djWmdpSHlteGg4NVhOU2RnLWxwbHFxYXNUNmdQLTFMSGJweEFBNFR3RjRwSmF5WDQyZ1ZrRGhzY1dkUUdBb3R4dnZDMlAwZjNvajZKQWc0Wkh3SEFEUzlWdk1teVRuNFpreGJ1T1pENW9aTUhMQQ?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-13T15:53:43Z",
-      "likes": 39
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-13T23:44:24.753396Z",
+  "updatedAt": "2026-12-14T03:44:56.025450Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -27,6 +27,17 @@
       "likes": 92
     },
     {
+      "id": "p_psychology_news_2491070743",
+      "title": "Психолог объяснила, возможны ли отношения молодых мужчин и зрелых женщин | ОТВ - Новости - obltv.ru",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: obltv.ru.",
+      "emoji": "🧠",
+      "sourceName": "obltv.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNajJiWld4a3FOY3VsVWJJdjBEdFRFdlpEcDdnQzNZdkVCeHVwNU1TaUh3ZlNvNXZrNUdyNjNxaFBTU0k5QTk2bHlNNzJTZ2dvUkpJWUJ2SjBJeEZiRzFzc1Rrc2VsbW15OE5tZlIyRExBVDFDT2ZtMnEzSEpZd1lZa0FjTjRrYzlOaGZOckFZQkQ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-13T10:14:00Z",
+      "likes": 20
+    },
+    {
       "id": "p_psychology_news_3166191686",
       "title": "Как достучаться до близкого человека, у которого есть зависимость и он не видит в этом проблемы - Р…",
       "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: РБК-Україна.",
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-13T07:43:51Z",
       "likes": 5
-    },
-    {
-      "id": "p_psychology_news_3109749805",
-      "title": "Что означает, когда человек слушает одну и ту же песню на повторе: объяснение психологов - News Tel…",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: News Telegraf.",
-      "emoji": "🧠",
-      "sourceName": "News Telegraf",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWi1UaG5kWHVWR2hqUWZJUS1EMV9IbUozd0VnalRlNkRSMzFFUnNtZzhjRmNlUEJ3RFRaamlDQ3N6U0VzTGJETEZCV1NkU2I5Rnp3d0ZhVU1LZnZqQ1ZfRFdrVlNOU1hjVjNHN0VkR285b20tbVBZLWNNSTlzVm9JVGI0Y29mOE05UkhaZ2tpVG0zcXV1NU5mV3ptMXJsN3lxc3lJdWUtZ1lEeWFXUXM1RUdXci1SRGFUT3pOZkRtSzdVMkdXeHB6dW930gHPAUFVX3lxTE1iQ3Z3NUdZYWdXOUxmQXVjcXVqa2FVV21RWXFLMTBQejcwekR0NXIxNzI1TWx4Q3Bwa0MxelpRZzM0U2xZREstbG5mcU9rMFlockN5MGVyaXZUazlEWVgtb3h0bWk4UW9GR3VjSUpTM3NOSFNzalZUYVh5aVBoN01ZdFNYbVp0TmdfZWZkWm5iUF9DUDNJSVlza1JEbU1DZ0pCR2FLTGxXaU1wR1ZibW5CUUswX0FNQmV1MzdzNlJrejhXMDVyaDJDOF9nbk50aw?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-13T00:33:13Z",
-      "likes": 23
     }
   ]
 }

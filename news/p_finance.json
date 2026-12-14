@@ -1,19 +1,19 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-13T23:44:24.753396Z",
+  "updatedAt": "2026-12-14T03:44:56.025450Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_finance_news_2064045365",
-      "title": "Советы репатриантам в Израиле: как создать хорошую кредитную историю - Cursorinfo",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Cursorinfo.",
+      "id": "p_finance_news_1985846439",
+      "title": "Преодолев финансовые трудности, проект строительства скоростной автомагистрали Донг Данг - Тра Линь…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
       "emoji": "💰",
-      "sourceName": "Cursorinfo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd0lVamY0blJBYmZ4MXdYUkhfN3NTYlEzYjUzZEhDZlJPRmxVcVBfdEhuVkRkUGZNRXFzdTVOdmU5OXRYZzhtTFNwaVo2U0pRclpHNzRKaURjVkp3YVBHMmlyY0hCUU1jLXM1NE5FZ0tBOGthYThQQlZLRDFNSWEwYTFnUGdQWmI1dEFKdjQ5Sy04WFVjZk5lVE1PUFNRLUFnOFM0bVpLcjJDc1pLdmVR0gGvAUFVX3lxTFB3SVVqZjRuUkFiZngxd1hSSF83c1NiUTNiNTNkSENmUk9GbFVxUF90SG5WRGRQZk1FcXN1NU52ZTk5dFhnOG1MU3BpWjZTSlFyWkc3NEppRGNWSndhUEcyaXJjSEJRTWMtczU0TkVnS0E4a2FhOFBCVktEMU1JYTBhMWdQZ1BaYjV0QUp2NDlLLThYVWNmTmVUTU9QU1EtQWc4UzRtWktyMkNzWkt2ZVE?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMkgzcy1YbUxfamxZWFNHc05HNmVwN0VOdl9PQWZCUm1mTE8yTHU4ZXVLX083eDA0cWpTNGlNa0VIQ3dPTlJoSExWSkQtNkNLeWl5TUgxVlhBdU8xMWN1c21rQ3J2VXg3RWpmUno2MC0wczg4b1FPSWhLTUZYamtmQUtlZm1BVU9xYmdnYzNSaWY0b1N6VFpHYUxRMXhRaFU?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-13T19:37:17Z",
-      "likes": 13
+      "publishedAt": "2026-12-14T01:16:55Z",
+      "likes": 39
     },
     {
       "id": "p_finance_news_1016899329",
@@ -38,17 +38,6 @@
       "likes": 4
     },
     {
-      "id": "p_finance_news_2921266789",
-      "title": "Ипотека без банков: зачем казахстанские застройщики создают собственные финансовые компании? - Finr…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Finratings.",
-      "emoji": "💰",
-      "sourceName": "Finratings",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZTFUdDBzYkhVN2Q2UnlDNGxQZnZScUVOQlFGZlF3R2k2c05MU3NBMEFobFlJMUlNVVdVSWo5Q3hUQ2Z3RlFRNTZKMUhmM2hDOVdtWTBHNGx6VFBzRnVoMnAwMnd2UmZQQVVySk1pN1lPaUFFRGFjTTE4eGEwSUkwYW9sU1ljS196cUYtY0xmcm9TLXo0eXI4Y2lnanlfUEpLUFhabkd2T04wRzE4TkZCWnFGUnpYeFdLeHZlNHVMN1ZodXdrcVo1bTBB?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T13:16:00Z",
-      "likes": 12
-    },
-    {
       "id": "p_finance_news_3465064412",
       "title": "Бюджет-2027: военным, аграриям и школам увеличили финансирование — что еще изменится - Мінфін",
       "summary": "Бюджет, накопления и инвестиции без воды. Источник: Мінфін.",
@@ -58,6 +47,17 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-13T11:15:00Z",
       "likes": 33
+    },
+    {
+      "id": "p_finance_news_3525185328",
+      "title": "Fitch повысило прогноз роста мировой экономики до 2,8% в 2026 году - ЕвроСМИ",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: ЕвроСМИ.",
+      "emoji": "💰",
+      "sourceName": "ЕвроСМИ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa1VDQ0wwMmhjdmhmcVpuVjF2UFNHZW9wZ0RjWG4yQ252TXp0d0M3V21vak9wVlZ0SWQ1eF9Ba1R4UWRzaTFPRDFBS2hqVDlKY2w3TklkRVoyWXZtMFNJMUhrSG1ySm5oaFlsTnpfZWhFQ3N5OU9Gb0lJRzBUUjRnbkhBM2hKTF9sSk9mSXFFRm5WMVV0S29hXzBTVGhWcEgyQkxZQklSNA?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T04:00:00Z",
+      "likes": 14
     }
   ]
 }

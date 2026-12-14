@@ -1,19 +1,30 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-13T23:44:24.753396Z",
+  "updatedAt": "2026-12-14T03:44:56.025450Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_food_news_483229033",
-      "title": "Ведра новых салатов предложат камышанам в гипермаркете перед 31 декабря - Блокнот Камышин",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Блокнот Камышин.",
+      "id": "p_food_news_4030433242",
+      "title": "Недорогое меню на Новый год 2027: блюда, продукты и идеи - Pronedra.ru",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Pronedra.ru.",
       "emoji": "🍜",
-      "sourceName": "Блокнот Камышин",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWHdYbWswVnBub2pNLTRUYWw5dVV0bGN5TXM3ODN1WmVPYUJlLUtrTTZsRWtPVTNWaHRXRWdrSkNvaVU0amtfMUZic3FnY2dPWHVyLVhZUnlpemNCdERzSUtDRk5zdDcybjJ3Rkoxa2VJbGhCQ3drT1RqaDJOVUxtTHJMTHJZd0ZxQUpTaEFIcW0xVldhZFE?oc=5",
+      "sourceName": "Pronedra.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR1RZUDRZNDl3ZXlFQ2xueTBoOW9uMEZEY1pPdVRwTHR1T3ZadUdJb2xaNldvcWFhYVVJY2JuVk1nbUhmTlVVVzdhMGZyRkNGRDQ3aXVCRVNlcmFmUzFlTHJYYWJwTzVsQTkwOEg4cVlwVGlIV3VJS3lTWnFaYXV5S0hTSVlmajd4MC1jbW1HcDR5U3c?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-13T20:03:35Z",
-      "likes": 63
+      "publishedAt": "2026-12-13T23:55:04Z",
+      "likes": 38
+    },
+    {
+      "id": "p_food_news_1678226261",
+      "title": "Ёлочка-лапушка на «Зимнем дворе»: слоёный салат — нарядный снаружи и с сюрпризом внутри - Про Город…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Про Город Ярославль.",
+      "emoji": "🍜",
+      "sourceName": "Про Город Ярославль",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE02RnZ3eTlfTEt1czZSZW8tX09JVjNxZmNURDYzeDJCUEI3dFo5bEppWHVhRGdUV1g2Vnc5MTdfbGpRZEx5ZkNIdA?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-13T23:31:00Z",
+      "likes": 64
     },
     {
       "id": "p_food_news_2020204509",
@@ -24,17 +35,6 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB0bEZacjNiVENFdl9zWEYxcEhwQk5NdVVybTdYb2pzaXplcVlXOVFRTEU2QklFN2puTUNIWS1KalVnZw?oc=5",
       "tag": "Кулинария",
       "publishedAt": "2026-12-13T18:30:00Z",
-      "likes": 78
-    },
-    {
-      "id": "p_food_news_2136134073",
-      "title": "Не вздумайте поставить это на стол Огненной Козы: 6 типов блюд, которые будут не по душе символу 20…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: prospect.com.ru.",
-      "emoji": "🍜",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWDh6YVJLNngza25TSXFvSTBHOVhKRVk5LVN2bWNvWEk3ZGlMRTNPS2hETGJEVk9xQ2lEQWJlZXd3N3l1dmpFbmRlSGE1VURHZFZyRUljbU9Nb0xZN0lSRXFXUU9iLU8xY1cwX0VvWFIyMUpoeVVkc0IzTnQ4QlNZRDFKUElCeTIyXzVEaVo2WnpMXzVPallQeXZJemx1MUdOQmRaTGhGenB4TWhzM3Q0WUFuVzBCVHpzWURQNVpPc3BYOVcya0RKazNsakRpa3dMLUpLLVphVnVpZw?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-13T16:40:37Z",
       "likes": 78
     },
     {

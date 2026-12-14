@@ -1,9 +1,31 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-13T23:44:24.753396Z",
+  "updatedAt": "2026-12-14T03:44:56.025450Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cars_news_1028843364",
+      "title": "АВТОВАЗ раскрыл особенности защиты LADA Azimut от шума и вибраций - speedme.ru",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: speedme.ru.",
+      "emoji": "🚗",
+      "sourceName": "speedme.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLVlCODVGSjg4UkoxRHR4a0JBaFFNNGdWb2VFX1Z2LVZGQkZRREdIRmVHTDRaa2lQU3Z3Mk1RLTBRcjA0blNzZXc3Z0RqODBOd19rbXRsRnNsNHBLWl8zcGhhN3NLSC1ndldDVGxBWUN1VjZ2QXc1YjdOVDZWYVZWb3hDQWNlRnVmT2FfSk9GRFZDaTgtbWVWcFlFR0twWG9XRFlEZlpn0gGqAUFVX3lxTE1rMGpjZFQ2MUFoTHRua3BBWmZWdnFsbFhxX05NdVU0by1relltZF9yWENSZnNfZVVmTkZkaENwbVNMeTdJZl9rV01iOVJNcmF6V1VZRUNhUDE1S2NTVkRkUmJYMFpGbkN0blM4d08zc0RDbEtNQ0xVT1dvNkpQeWVrRHN4N3FBV2hhSW1MMHFCampKaERuYV85TnVoR2hsUm9uQkZlTnJUTUtB?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-14T00:31:23Z",
+      "likes": 71
+    },
+    {
+      "id": "p_cars_news_424153419",
+      "title": "Geely Coolray I Рестайлинг 2, 2026 - Авто.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "emoji": "🚗",
+      "sourceName": "Авто.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ2diTlJralVGSGIydXdYcDVnTTF5Tkh2UktfMzhMTXJVLXVNNUhDT2hzUWt0ZnIwQXgxR3M2OVB4WmFYT3l6WVBYT1RlZ2x0Y0Q4WnluRGNZZTZkU25ocko0S3hnNlZWT1l0dlVWVUNidlJYVDQ4Y1J2NkFhMUpRVUltcEhJY0ZfSFR3?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T23:48:45Z",
+      "likes": 26
+    },
     {
       "id": "p_cars_news_1038131845",
       "title": "Смотрите, какая машина: Honda Freed II Freed+ 2018 года за 1 880 000 рублей на Авто.ру! - Авто.ру",
@@ -16,6 +38,17 @@
       "likes": 55
     },
     {
+      "id": "p_cars_news_2052038602",
+      "title": "В России прошла волна поломок автомобилей BMW из-за плохого бензина - Тарантас Ньюс",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Тарантас Ньюс.",
+      "emoji": "🚗",
+      "sourceName": "Тарантас Ньюс",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTzZfUEhCeHhQX0M3YTFHTnJkd0tfdlRES2ppYnJWMGR2QmlKaW0zTDRscWx0X04tX2c1dnpibFo4blhSakRsd2ZMVjB3cDZNaTJFc094a3J6TWNnYzhSbmlxRzI4T2dFbnpRQ3NJb3hxZGIzUHNSWVhxTUozYXlrVXpZczhPcWdBOWVlLVJiM3N5bTg3SzBwcF9MNUVLSmhXOUdfWEI5RdIBqwFBVV95cUxNdEUyWkFkQlFCVnY5RFBYc1lSUjFuS2NBN1BIbFhwX09hcjA2NGtmdldieTR2S3pmQ1dsazd1bkpkb2VINDdDb3FoX1E3azVKR0NIejFQcXFobFNDX2FLRFFpZExRblB6VkNzWndVYlZCQTZzNzZPcDFKWXB3dWZXOElVLU1uajhtSFdPQjJwOVFuaVhxUlRod0RLU01Ccl9nNkxreDJpUm9yOFU?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-13T19:18:56Z",
+      "likes": 27
+    },
+    {
       "id": "p_cars_news_1163942418",
       "title": "Hyundai Getz I Рестайлинг, 2006 - Авто.ру",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
@@ -25,39 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-13T18:37:47Z",
       "likes": 58
-    },
-    {
-      "id": "p_cars_news_3615528241",
-      "title": "Ford готовит три новых модели на 2027 год - Твоя МАШИНА",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Твоя МАШИНА.",
-      "emoji": "🚗",
-      "sourceName": "Твоя МАШИНА",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yVGZrWDNjU0puRmx6aHBMaWJoSVpDdnh4YWF2LU92NDNMcU44OXdsVTlBVFNDTG1FaWRoamJxeWhGX2lPa2FCM1ZRMV9CanR3Mlpsa0dzVGQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T18:09:37Z",
-      "likes": 47
-    },
-    {
-      "id": "p_cars_news_776594372",
-      "title": "Kia Rio II Рестайлинг, 2010 - Авто.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
-      "emoji": "🚗",
-      "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41MGFVSC1TOTJQM1JCNHhaN3puVmd1UXRrYmhnNlVPeExnQ3d2QkdNUGtXZTBOZmR1RENjSll1aUNYeUlWRE84dlo4eTFtdDdsN0taaUl0OURtVmFCRWkzRjBYNGJucDFrSjZJ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T18:02:26Z",
-      "likes": 57
-    },
-    {
-      "id": "p_cars_news_3374038946",
-      "title": "Более 1000 км на одном заряде: какие электромобили имеют самый большой запас хода в мире - 24 Канал",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: 24 Канал.",
-      "emoji": "🚗",
-      "sourceName": "24 Канал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcmxubjBOQVBYc0RBUXppdlZlV3AtVThaWlNtbTVVLVdtSUx0OWFnQjlvdFlPX3NFdkpSVWRuOU5xZTNjR0ZkRXcxdC1NVS0wclZzTDFRcnB1TTJWczhCd19PRENELXNTb2NuMlplTG9SRlhfMHMxNjVVTmJRNl9FSlREU3Vxa0U5eUU3b1pDLTBXY3JtbkFGRkliUUlDUGFlZ1VBUVV2S1FIRDhIVjlLN251TTlxQVhwY3pNcE930gHDAUFVX3lxTE5kVGVfTGgtcHBqdWMtaG42WmNFWVNFR2RaMTJtSmVXYUxkUW1nMjljQjM0T1B4bGFVZjJqeGs1M0N1cTc4NE1mc2REdmpYbFJyMmFoQ0pwZGQ2Ym1nOHQ4N1djaC1UajJwN1Ayd0VoaEJHU1k4bE5tU1NidWNMMkl3NVM0MnRNX3BfVnRmMENBVHBIelRuS1R3enU5NzVER2dlUmpEWnZRZEhPSDFZdVBHMVA3WmxDQlJJNlVXSm9xazExaw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-13T16:11:00Z",
-      "likes": 21
     }
   ]
 }
