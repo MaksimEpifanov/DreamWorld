@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T05:00:19.939694Z",
+  "generatedAt": "2026-12-15T10:00:47.060318Z",
   "planets": 21,
   "news": 105,
   "modes": [
     "template"
   ],
   "sources": [
-    "google-rss",
-    "google-rss+bing-rss"
+    "bing-rss",
+    "google-rss"
   ]
 }

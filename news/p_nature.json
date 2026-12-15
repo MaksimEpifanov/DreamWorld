@@ -1,9 +1,20 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-15T05:00:19.939694Z",
+  "updatedAt": "2026-12-15T10:00:47.060318Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_nature_news_484496407",
+      "title": "Дикие животные заселяют запретную зону Чернобыля - DW.com",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: DW.com.",
+      "emoji": "🌲",
+      "sourceName": "DW.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcUFjNENmc2JKTnI3YzNSdmllV0ZHY1VqOHRnTElXVzdnYUNzY3M5QWtrU21VYzJWTEszb3VRS0xzTXA5MmZwTDRCODFEeE00QUNNOFJ0T3hTRWVCWHZ1YkhqWkNPampCTUkzSmJzQ3c4MkJwVnZGeUlpc0syVmVSUkQ0aUJZRmZq?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T04:04:42Z",
+      "likes": 74
+    },
     {
       "id": "p_nature_news_3293277841",
       "title": "В Карпатах сняли сразу два «призрака леса»: редкие кадры из дикой природе - ТСН",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-14T10:50:00Z",
       "likes": 76
-    },
-    {
-      "id": "p_nature_news_3918383942",
-      "title": "Мужчина подобрал на дороге животное и случайно открыл новый вид (ФОТО) - Cursorinfo",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Cursorinfo.",
-      "emoji": "🌲",
-      "sourceName": "Cursorinfo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSHNHRkdsMFFKWVNUOG5NS2FjLUpiSW9weEhkT00tN3k3ZC1zV2xNSUx2VTFFX2VzMlhMdUlBOGE1RFExdWRjVnNjS2FiQ041Z1pGWmpnNHZhRnRCTXNYdHRtYVdteGpkX0dTbzU1cldvTUljdGxqNjhlbzVjOFB4WUFSM0pUODdkR0dLdUtfNGxVX00yLTVaSUdrQ1VzNDRnaGhZdEpseTFiV0XSAf8CQVVfeXFMTTJ0dFowTFl5MXhFRHZMNnJzQmdSQnlSREhjdExLeFo2MWZvbWUzZnVRVHBPeFlMeEVjZXNOTnI2ajhHbm1kbGxGYmp6ZVlONEJEQmotR0kzR01adVp4MkJGLVRQMGRxS3R5UGNlUWtVb2M0dTFqRWZiRllfb3Ixem9aT2JwdW5EWk9CejNaSWJTb1UzTzJpT1lOTVJMTGdiRTRNYk1xY1p5Z2tQWG5KbjVNUUl1SnhKSjRHU1pSbnBIRUpMS0Q3dnlBYk92aHhiVGlsUDc4LUg1T1ZUbzVsTXZlRFRNQTJGcE5DM2czR1JlbUFzaWsxWFczeXd6MXFQeTRoZnR4UTRhYThkYXh5SkdsRlJsdHFoUzVmWF82anRyYldlU0NPSF9mMFlXQkNvYThiRzBMY3lfRUFSWnZUVDVrQjZFY1phVWRNS3hnYkpJODdDTmJzTFdhakRBUlFNQTJuSUg2Zi1VN2F3SS1GdllWeG5nb0lRSlhjR0EyOHc?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T10:17:50Z",
-      "likes": 51
     }
   ]
 }

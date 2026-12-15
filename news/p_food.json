@@ -1,63 +1,63 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-15T05:00:19.939694Z",
+  "updatedAt": "2026-12-15T10:00:47.060318Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_food_news_1714025276",
-      "title": "Гастрономический вечер «Театральной кухни» прошел в Чехов-центре 14 декабря - Сахалин-Курилы",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Сахалин-Курилы.",
+      "id": "p_food_news_3022212246",
+      "title": "Бисквит осел, мясо сухое: эксперт Боев назвал главные ошибки на домашней кухне - VSE42.Ru",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: VSE42.Ru.",
       "emoji": "🍜",
-      "sourceName": "Сахалин-Курилы",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYzJuQVhySW5oNnNFVmh3anhsQWFnU1hDZVFfWmlXTDZFdl9Hd240eW40U3RwdS05MkV0NUdwbzlreENsd29MN1FmUmNiTGlHZnpJclJVelBOeTJ1aF9SQ3lWTEQ5dXI1b3kyYmd2VHQwbVhYd0hkOEd5VV9oa0YtMjNwMF9jX2hBYlZJYXNCeUFmRWVxcjhxVHI1eUxOSjVHVWlDd3F3RVlXWGIwTWh1ek1OLURxa29YVF9hUHNjM1ZFQQ?oc=5",
+      "sourceName": "VSE42.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5UaGNObXNpTm1FTGl5Sy1mTVlsV2JFQnBkeGRZeVVZcFJiZ0JYSHJyZlg4SDVXR0FzcWtRR0FZTjh0TGpX0gFKQVVfeXFMUGQtOFBmcXhwNW9EZTBvSjAxY2J2aDk4TTZ6MV9JRnpTRXNta1E1YVBUYm9QanRyQ1lXczhLbmFwQjZ1WUMzNXVMLUE?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-15T03:16:04Z",
+      "publishedAt": "2026-12-15T08:38:06Z",
       "likes": 54
     },
     {
-      "id": "p_food_news_2680340141",
-      "title": "На фудкортах \"Снежной фабрики\" в Москве можно попробовать блюда со всего мира - prospect.com.ru",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: prospect.com.ru.",
+      "id": "p_food_news_207663134",
+      "title": "Какие блюда можно доесть после новогодней ночи? - Amic.ru",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Amic.ru.",
       "emoji": "🍜",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLUpIMHVSRUlIbUozNk13SDFYWV9NNTFsaE45R2RzbXJoTFR4YzRHNmpwbFdjcHBUY0RmOVFJVmZxOFMzY3huMy1OLVFVZ0hRMzFfd3VZRFZNbHJha0ZfRVg2Ylpyd3JHOGFQMGlDaklNb3hicTRTZmtaZU5lRVZlSVplUmZDekdYWVhmcTJtOEF0cjlBc2poWTN2Vnh4LVBndnRNRG9nVklvV2VLa2RhQTZCMEhoWmxE?oc=5",
+      "sourceName": "Amic.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNHhrUS1XVThEbFhfeGp2TlJ5QjV6ZEtsZ1hwSl9zYVJBaHo4aERFSVplM1Q3NGR3Q0ZIdjdWbVhFMERjcFJvWmhxTVdXanQySGVZNUJoWHBtZGFwdDMzM2FJS1pwbUVPQ1R1enhqbVM2XzBTRG4xR3RkUzgySGNncXpmcnZ4R0FWM0V3RlJpS2UzMURZdzUzWnJra9IBS0FVX3lxTFAzWjlMcU1McmdZRk5qLXhvUnNMWDl6MmpVaDlLQ3lCNzEzdVl4RWxZRHNuNVhpZG9kdDVjeTVuT1QtVkp2Nlc3MHdSTQ?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-14T22:42:42Z",
-      "likes": 83
+      "publishedAt": "2026-12-15T08:08:00Z",
+      "likes": 75
     },
     {
-      "id": "p_food_news_380035181",
-      "title": "«Оливье» или «шуба»: вкусный тест по фото — Новости Уфы и Башкирии - mkset.ru",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: mkset.ru.",
+      "id": "p_food_news_1448828441",
+      "title": "Меню на Новый год: как подобрать блюда под число гостей и бюджет - REGIONS.ru",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: REGIONS.ru.",
       "emoji": "🍜",
-      "sourceName": "mkset.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRnRPZ0I4azVzUUFFUVJuMkczVkhoVnZHUm1RUGdVOUlCLTNTQ1dpU2EtQ3docEo5OU50NVdYM1RRYUtnNXU0STFPdWk2Z2FSU1hUUzdzOTliU3ppMHFUaTVaTTFuZ2VLNG01Tzg1TXRFbmxORUgzc2R2S0xPS0dlaHR6Skw?oc=5",
+      "sourceName": "REGIONS.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd0ZsYXZ3SVVVUTZxRVRtVFFxM3JJR0FWYXgtaTV2eDdYOFRqNGJiaGtHUFRXSDk4S3gxUnJ1Y194VmpQWXBxT00zLWdEWTdVT3Ezcko4Y1BaSGc0T05GMEx2eGt6ZkxlUk0xNGtmdTd4cW12bzdHbnhEU2U1b05ZdWVSTGEzMHE4ckEtTmUyMEpyVTR6LVRqRnVEMU9Ddw?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-14T21:05:00Z",
-      "likes": 55
+      "publishedAt": "2026-12-15T07:46:00Z",
+      "likes": 65
     },
     {
-      "id": "p_food_news_3383529815",
-      "title": "Петербуржцам раскрыли забытый рецепт оливье с черным трюфелем и рябчиками - spbdnevnik.ru",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: spbdnevnik.ru.",
+      "id": "p_food_news_904256160",
+      "title": "Лидер кулинаров Черноземья рассказал о новом ГОСТе русской кухни - Горком36",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Горком36.",
       "emoji": "🍜",
-      "sourceName": "spbdnevnik.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMmZvMXExXzR2a3E0N3hRSjFKejRQOTdFNG5oWnQycVRCellyQzBSeWxjUGRxel9tZXRUQ1JMZXRoOUREa1lQT29RMXpVQXptTzRKR0p2cjlENm1tMWZQUTE5QmVjT1VLV0xsWU16UGF4dHNuelpmazhHUG1LdXM4WEdESEdWbEJKZlJVdWxkVlNUQzg5SDJMbVVPS2l2dHBhME9xUV8yY1dJMkFmSFp4ZGFB?oc=5",
+      "sourceName": "Горком36",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZmpLYXZONlBwY013bk1SbTBhX2lQLVhmTVZHWHY4Y1JEbWVFOUN0T2lTVWU3emdYUUI2RUxyT0tLQ2RTaElGVWVKbXRnNTlKR190MFphZUlhcmFkU1NqMlZDNnJTcTFuX21OcGRWd0pLUlR2eEFmLXF3aWxRRUU1X0RwR2FBZWZTRHRkajdXSlVGYXp5TnRweXAzTQ?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-14T18:29:29Z",
-      "likes": 30
+      "publishedAt": "2026-12-15T07:01:23Z",
+      "likes": 40
     },
     {
-      "id": "p_food_news_2154088961",
-      "title": "В Петербурге раскрыли подлинный рецепт салата «Оливье» конца XIX века - Вечерний Санкт-Петербург",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Вечерний Санкт-Петербург.",
+      "id": "p_food_news_1080554658",
+      "title": "\"В меню — истории\": Чехов-центр представил книгу \"Театральная кухня\" - SakhalinMedia",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: SakhalinMedia.",
       "emoji": "🍜",
-      "sourceName": "Вечерний Санкт-Петербург",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX05TTHYzekYtdDJ1ZDkwaTljQjNFQ3o5WWdFeHlRQXV4U2c1ZExhckFBNjA2UEY4YTE1NGl6UGZGWnFvZzJsU3I1eDhyY2pjNGp1UHBHblVzal9kTmlzaDBDQmFuTjZpRFFHeFBHODlHLWEzMmlER2F3UDhpSTRDN080RElKeUkyNVI3dkVVTTF2ejdwMWg0R2I3alRRMTViMzJNdWh3?oc=5",
+      "sourceName": "SakhalinMedia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HeTY5SnY4TnFvQ25mYS12X0lzUGlHMy00RWwxbTZ3b1RPOXVHSXNVbnBDckZXd2hsRnU5NGpYaUwtSElsdi0tc0FtdklhbTg?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-14T17:05:12Z",
-      "likes": 62
+      "publishedAt": "2026-12-15T06:20:00Z",
+      "likes": 74
     }
   ]
 }

@@ -1,20 +1,9 @@
 {
   "planetId": "p_other",
-  "updatedAt": "2026-12-15T05:00:19.939694Z",
-  "source": "google-rss+bing-rss",
+  "updatedAt": "2026-12-15T10:00:47.060318Z",
+  "source": "bing-rss",
   "mode": "template",
   "news": [
-    {
-      "id": "p_other_news_1475422160",
-      "title": "Эколог из Зельвенского района собрал коллекцию из 6 тысяч насекомых - 1prof",
-      "summary": "Необычные увлечения и темы вне списка. Источник: 1prof.",
-      "emoji": "✨",
-      "sourceName": "1prof",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPX1M0OWRfWGJxM1lIOTRUUjQyTVRpYkVUUkNHNll2Skg4blMzTy1yLTRuUTRkcWlDWEpDMGpmMDktWWstclZhZkpRRFN2X2pkb0lhVGtxa0VDMl9kbVlDa3FkbUl0QlhjX19GNEU5TmZzZzhiUHAyVmt5VEt0T3A4X2UxVU9jQmJZN3JXWjlINkJrX2dFQkdXV0YzZ293c25vUG5OV2lwbVhvZUVvNkdyZW9OTkZnYUcyU05WR3hQUk5GNk9oREQ3X3kweXdMNGstdHow?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-14T05:14:56Z",
-      "likes": 84
-    },
     {
       "id": "p_other_news_533308097",
       "title": "Забота о кирпичах. Какие необычные хобби появляются у молодежи в мире",
@@ -58,6 +47,17 @@
       "tag": "Игры",
       "publishedAt": "2025-09-22T01:00:00Z",
       "likes": 17
+    },
+    {
+      "id": "p_other_news_2063185312",
+      "title": "Лера Кудрявцева показала необычное увлечение 6-летней дочери",
+      "summary": "Необычные увлечения и темы вне списка. Источник: muz-tv.",
+      "emoji": "✨",
+      "sourceName": "muz-tv",
+      "sourceUrl": "https://muz-tv.ru/news/lera-kudryavceva-pokazala-neobychnoe-uvlechenie-6-letney-docheri/",
+      "tag": "Игры",
+      "publishedAt": "2025-07-18T23:49:00Z",
+      "likes": 11
     }
   ]
 }

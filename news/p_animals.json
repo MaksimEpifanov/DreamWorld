@@ -1,19 +1,52 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-15T05:00:19.939694Z",
+  "updatedAt": "2026-12-15T10:00:47.060318Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_animals_news_3162402109",
-      "title": "Неизвестный выпустил дробь в дворовую собаку на Сахалине, животное частично парализовало - Сахалин-…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Сахалин-Курилы.",
+      "id": "p_animals_news_606269761",
+      "title": "Жителям Улан-Удэ предлагают стать тайными Сантами для бездомных животных - Восток-Телеинформ",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Восток-Телеинформ.",
       "emoji": "🐾",
-      "sourceName": "Сахалин-Курилы",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQlNxQ2J1TFkza1BrWWgxVTJUWFJZYmMyRXVORHk4bUFzUlU2MjJaYmhhUERqWXE4MUhvUVRaSWg4YkVuUmtsQnBidnNRbmZ1NDlSM19YRFBpMnRBcF9nZHFRTzFpMWFyZkt4U2lUMHExazdEczlkd0oxRFhJUkRQUDd5cjJPNFZPd2RWbDRPUEhiSW5VZDlqYXJacWhQbVdXWHdwd1hSWVAzam9sZGdscloyU2JWcXF2LTRwMC1MLXczX292bVUtWDc1QnE5TFhOeWc?oc=5",
+      "sourceName": "Восток-Телеинформ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KYTBHenhzWnExT3AzY1N1czZrcjBORk5YdkVBWHZEWkFvYlFzTFhWNExFMS1HbHpOTzRSRXhLUGpteDM4Uk9sUHNScHJuZw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-15T01:17:28Z",
-      "likes": 62
+      "publishedAt": "2026-12-15T07:23:37Z",
+      "likes": 37
+    },
+    {
+      "id": "p_animals_news_4272789592",
+      "title": "Приют нового поколения в Зеленограде сможет принимать животных с тяжелыми заболеваниями - The World…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: The World Inform.",
+      "emoji": "🐾",
+      "sourceName": "The World Inform",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYmkwVE1wdk8ydndsN1QtVUFDMFYyRnpGWlk1S0xXejN3LXdwazAyNGMwNVVLc1dzelAxTGlQOWJIS3JuVHhwUWZYVnQxTTFlZnBsTjJQbjd5ZVlUV3ZNS0ZYZjRRa3VXVG1wdlNIQUdIdnhMY2dNT1NwdHNVYVRmTjJWTHF5aXBKNFRoRnNiRTM5aXpEdkY2bFJNdFRLa0VfeGw5WUhIYVlueVFYdnZVZ1ZCaUlPYmgtRjNMWEZBSDJFd1Q4dm9Qc2xKVDRwUQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T06:05:15Z",
+      "likes": 35
+    },
+    {
+      "id": "p_animals_news_3027810226",
+      "title": "О внесении изменений и дополнений в решение Актюбинского областного маслихата от 17 августа 2022 года № 146 «Об утвержд…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: GOV.KZ.",
+      "emoji": "🐾",
+      "sourceName": "GOV.KZ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObzgzSE82MFFHS3BGaDJ1ai0wN1ZGOHBZX0otQlVfVHNzREtiX1VEeGtqSXJhY0NJYTQ1ZjZScHoyR1BCNE81b05GdzFWcTBqVGlUalAtMmJCeXJHOVhkOXltSnY4QXMxRmpGY1Y3ZzBkcjhWaDNFcEM1TnFFYUlsbk53?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T06:04:15Z",
+      "likes": 20
+    },
+    {
+      "id": "p_animals_news_3311632219",
+      "title": "В Барнауле стая бродячих собак напала на прохожую и загрызла кошку - Amic.ru",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Amic.ru.",
+      "emoji": "🐾",
+      "sourceName": "Amic.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSzJ6X2VzT1EyVldyVWY3MEZqcnF1OUhBNUlsc1lQLWVKRTNDZnJJY2RtTDN0bmRMM25oSTl0N0JpeGZNb3F0aDE2X29FNUx6dFZ0aFkwaEwwakE3LWMyYmQ4eWZIV1RzRlhTdDdfbUl5UzlFTmcyREhQTnhQQ2JhU2xMSTBOWTBUUTN0b19FUmh4eFJ6MXBza2lkZWZfVzRQc01iQm51c9IBS0FVX3lxTE1TbEplRVhHOHJyTnNpVEdxQTRxMUtWTGdBTkdDUVpmcG15S1ZHZUpEaTZrVVYzNEdsWjNFVVNRQkVnOV9tN2EyMzgxYw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T02:36:00Z",
+      "likes": 30
     },
     {
       "id": "p_animals_news_1724803936",
@@ -25,39 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-14T22:42:42Z",
       "likes": 75
-    },
-    {
-      "id": "p_animals_news_2130108496",
-      "title": "Три кота и одна собака вступили в борьбу за голоса в ФОТОконкурсе - Новости Лаишево",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Новости Лаишево.",
-      "emoji": "🐾",
-      "sourceName": "Новости Лаишево",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQU9FODY0LXM1MkQwVHIxUVoyTTE2bm90eHF1bnpEZWlocldmM2FXQzRCdmJwd0REREhIdVVoWGFPaUtfSUNOUGthQlBxaU5xbWFBenJWODMzSi1EVW5zU0J2eEZBUkh4VENaM3NWRlJlTkduN29KaDZoQmNLeUg3Z3k1NUZrbWFsMGZxaERLSmRQSWpockZlcXZIN3BRUmVfLW9RcUZYQQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T21:42:18Z",
-      "likes": 28
-    },
-    {
-      "id": "p_animals_news_4109922788",
-      "title": "Вибрации от транспорта и строек могут мешать животным слышать, считают ученые - prospect.com.ru",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: prospect.com.ru.",
-      "emoji": "🐾",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS1dCQ2x3Zzl6U1FobFo4SlVzd2N1SnU3Uy1uNWdIV3RMQ19WQmI5Yk1kd3J0ZnJIZjNFYW5KanNHV2JBNjJXTGlCZ3Q5YkdGUlExMDZjUTJ0Mmhjb1Z3LTNYNlQ0cmFlYkozU2s4dlAzbjgteDNHUDExcTdnOUM5VTJYYVkzd05GNzNaNzg2T2dEcFduM3Zpa2lzZFpabjhSUTY4UGMxZm8weFBORHNFMWNLanhkTDdvZGFVNUZZYw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T17:52:53Z",
-      "likes": 74
-    },
-    {
-      "id": "p_animals_news_1645306879",
-      "title": "\"Саня там больше не живет\": в Челябинске медведя, который жил на пляже у Шершней, перевезли в новый…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Хорошие новости Челябинской области.",
-      "emoji": "🐾",
-      "sourceName": "Хорошие новости Челябинской области",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaFFISUFfeFV2a2MyekNpd0xrSHFtYkZ3amFHNnF4cWx5a0hvNVhIbVVTazhrdkkxYmwwbWJaSG5DUVk0ZS15UlRGV2FhTWp4SzFibU1mVW10UW1uU1N0X2F0QzJBcU8xaWI3a2pPVzlvZ1Y2UXF0SC15ZFlPWFNIVW9XYkxTZktzSVpfMlUwOXRvcUNWai1LTUotajJpbWc4SzQ1X0JnckVtREdzazYyZ0NtVjJ4a3lUbzVqZnlqZmw1SUJoanBDRERnQ3cybzY2MGw1ZndEYURpVklPYTNrdThFaERiYlU?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T15:11:11Z",
-      "likes": 46
     }
   ]
 }

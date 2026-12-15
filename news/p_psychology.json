@@ -1,9 +1,42 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-15T05:00:19.939694Z",
+  "updatedAt": "2026-12-15T10:00:47.060318Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_psychology_news_3270232317",
+      "title": "18 — 20 декабря. Казань, online - Психологическая газета",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Психологическая газета.",
+      "emoji": "🧠",
+      "sourceName": "Психологическая газета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5QWnZaVHR3QUY2ZmpOa0NHa2MzLW5FYzZlVjAtVlRxbERSSHhJYk1PLW9kU0RQUXNHTExYOVQ3U3F5X21ES3Zv?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-15T07:33:23Z",
+      "likes": 58
+    },
+    {
+      "id": "p_psychology_news_1964321575",
+      "title": "«Все вроде хорошо, но радости нет»: психолог Елена Легачева о тревоге, границах и первой консультац…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Все новости Новосибирской области.",
+      "emoji": "🧠",
+      "sourceName": "Все новости Новосибирской области",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd2JhbFdEZW5FQ2pNa0N3U1dBaUJMeHNUTHBfN1ZpUFBxWmdOenBWY1Q2NW1OeTh0Nl95QTVWZk9ueWttb2s4dmVweUJFdFpMM3Z0ZXpfeXhUVEJkUGRNSWpFOU5RcEpaZDBzWVItT0gySUhnQmpqWXU1WHV5SUp0NjUzcTN5ZDN1M1FqMFRCOEJvVVFDRm14X1hwN21wQ1FqcXJTeWEzc3B4aXU5Y1pPOHdfYWZ6Y1hMd3haeFg0SdIBxwFBVV95cUxPZkpjR3Y5SUlhWGJFSHU2NXptbDJtOVFZYzF6YWpETFdDNmgzbk1IeVhoeW5Qbkk5TUdXYkxBMk45azJrZTlEYS1vRlpPZFItWWk4bElBdjRvU3JmTGh0aWVaRWdoU0d2SklhYmdGUTV5anRJY0lnUmRueFdGRlVNWlJEcGhQUFFNaExYSi1ibktNS2F1RW5PczhGQmlWTVpuNklRVF9EMnEtUnNpOFNFaWFONHdWOWlNcWJLeHpBLUlkdGtFX2hZ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-15T03:29:31Z",
+      "likes": 20
+    },
+    {
+      "id": "p_psychology_news_1393022673",
+      "title": "Гороскоп на 15 декабря 2026 года: как двигаться вперед без лишней спешки и стресса - Вікна-новини",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Вікна-новини.",
+      "emoji": "🧠",
+      "sourceName": "Вікна-новини",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTkhROHVBYTA3SUlqSHBWd2ZGRTFyQmRYYkhzbWhyRVUwNE1TMm1pT1FuX0lLZ2R4MGR5SjVtWGtzRGNrbElEQ1lhd3U3QnAyYjN6MGtDV2JDRjExblhzbE1vVGZnM1ZsTzdHaDA2VUZXN3FlY1otQ2Y4TGpTdExRdEJGMktiQ0NpVEFBVkl6UzlQT3BOd2JMYTNyTERzR2h0R0Y40gGoAUFVX3lxTE0wRVBCbzhYTWs0YzdBV2Voejg1TVNnaF9YbXdBaUx6Q001WW1icW1lUmZZbEZIQnlva1lIcjBicjZnT09GQVNYU3RhSDRtM0lyN3RuOUFUNk04M0NpT1FKdlNvT24zNTBNVGs2N3VMODZsbmk4Z2Z0R09pREVBTTFDZmFHekQ0M1FxelVnZHA3NkxkcWVCc2hRQkZUb3pjNE5oREVKMUUzWA?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-14T18:00:55Z",
+      "likes": 85
+    },
     {
       "id": "p_psychology_news_1976213692",
       "title": "Психолог объяснил тренд на корпоративы с незнакомцами - NEWS.ru",
@@ -25,39 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-14T14:00:00Z",
       "likes": 83
-    },
-    {
-      "id": "p_psychology_news_1077511803",
-      "title": "Саша Бортич и Денис Прытков показывают пример созависимых отношений - Metronews.ru",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Metronews.ru.",
-      "emoji": "🧠",
-      "sourceName": "Metronews.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQU9EejA0c1B5THpVVG9XVDNPWDZkaDB0QVpnN3p0eXh1N0o3ajJtQjdRVEowODljSjduNC01ZS04UVVKOFVTRXdXNE1lc0pULVlKNmpzSlFQSTdfTkdhdkNsbnIyeXlsNGtGNmVNblpIeXlXRWphZ1hjUk1fVk03a2VJcVd0dDliZXFna1B4ZnpfWUJfNU1wZFNMcTNlOGtlVWYwVTIzbmZVNkh6Q0Y3amZoN21tNGJSaW55OTA3ZVVXSi1CY1dHWkhoSDBORDA?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-14T13:24:00Z",
-      "likes": 58
-    },
-    {
-      "id": "p_psychology_news_246998187",
-      "title": "Олег Деменчук: Как встретить Новый год комфортно и с радостью. Советы психолога - БелТА",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: БелТА.",
-      "emoji": "🧠",
-      "sourceName": "БелТА",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdmhlbEppM0dIUmFYWVdfbFN5WkJGZFZfbkI4ZVVZZmhjMVZselg1WnBFTTRFdVhBTjd2ejdCYThMSEVvYTlHbUFKRWtsQUZiY0tVZ3R5b2RPODJPeml3eGlVR3ZPV0syUGVrR1ZFWVJfZ3NHUWlZUjUwQ2JfRmVTa1daTGUtYl84SFZ0dEZmaHducFdyYXVLTTBxOVVudG9keE9hag?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-14T10:46:42Z",
-      "likes": 7
-    },
-    {
-      "id": "p_psychology_news_513768678",
-      "title": "Психолог рассказала, как выбрать удачные подарки на Новый год - Газета",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Газета.",
-      "emoji": "🧠",
-      "sourceName": "Газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kdnFyVWxFQ2FZdktrd3l2bkJMa1gzaGZEQVFpVUFheTRYZ1F6c3FCc1VPSVB2UDFIT1cyRFRxVld2ZmVkNFdKODBTTlFhaHAtLWowam93UWlyMWtqZGZPSFVoaFIxWU9Qbmo4NUprRdIBdEFVX3lxTFBUeklocUlQOUp0Qk83Zm5OdFE3ekFHTkdRdTZfeUVxaXdHOVY1MjdUZkRFa1l5U2t0OU14dGZfTzhYcUFhaHFXcHRKNkNwSHdrdWtwY2s1enZxZFdTTlBPSEdFdjVZZTBwd182NDJVQlBlVFEy?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-14T08:12:09Z",
-      "likes": 54
     }
   ]
 }

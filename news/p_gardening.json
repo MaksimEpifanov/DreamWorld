@@ -1,9 +1,31 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-15T05:00:19.939694Z",
+  "updatedAt": "2026-12-15T10:00:47.060318Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_3065689654",
+      "title": "Чеснок размером с кулак: огородник рассказал, почему сажает его в декабре - Главред",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Главред.",
+      "emoji": "🌱",
+      "sourceName": "Главред",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVVlDX1JibGRkTWw2MnpMV1FNVmdjc0NfcU9mN2JVYi1MU1JJVzFLN0w4MUg1LW5HT2k2WXdRV1Bva3NrYjBTbFhTU0pEblN6SHVzOWJqN3VmSkhzV005VEVHbTZ6bExDVDg0bzRzNmtWRmJEU0VRdTB2UnJvRFEzWkE1TE9yU19RQ0llMkRmb1pqVjNEZVVTN3BXSGdyTGZGczdNcU9ILVZ2NXZVa2llNGc0M1nSAboBQVVfeXFMTkMtTXVPTGlmbm9nWW5XZFFuWks4V3Q0blBUYXkyVU1zZjVfcWhnZWVHcjRKQWNYMXhhb1V0YlliU0lLYThtb1lnOGZoaXFPSkJ1bi1tT0gyY3BYR1lnc20zMlVRSWhJeVIzRTBVWjZBSlJHM0RmcGFJQlgtem1ib3hjN1VzaG9ncWlBOC02Ujk3SDVQV3FNWndEdFZxeG9RS3BhLS1FSkhxMU55N3ctV21pc2Y1VGh2cHl3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T08:24:00Z",
+      "likes": 71
+    },
+    {
+      "id": "p_gardening_news_957469995",
+      "title": "Лунный календарь садовода и огородника на 15 декабря 2026 года - Погода Mail",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Погода Mail.",
+      "emoji": "🌱",
+      "sourceName": "Погода Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4QVE5dFBEd0FUanhiVTd3cVVsMl9RVHhTV293QmRWbDNKN0RxallXZG1acVQ2VWNmWE9OOGRMdmx4bHZxVXo0UDVvc1N2QQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T03:00:05Z",
+      "likes": 31
+    },
     {
       "id": "p_gardening_news_3324179217",
       "title": "«Резиновые» огурцы больше не сажаю: на 2027 год выбираю старинный сорт — хрустящие, словно из бочки…",
@@ -27,37 +49,15 @@
       "likes": 54
     },
     {
-      "id": "p_gardening_news_3112904162",
-      "title": "Готовимся к дачному сезону заранее: садовод рассказал, какие кухонные отходы пригодятся в огороде -…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: СБ. Беларусь сегодня.",
+      "id": "p_gardening_news_2323915823",
+      "title": "Старые простыни собираю у родных и соседей – 7 способов использовать на даче: полезно даже зимой -…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: KO44.ru.",
       "emoji": "🌱",
-      "sourceName": "СБ. Беларусь сегодня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWFAwcElqQmhyR2c4bW5CRDNJSENIQWVtUVpoWllhSnlsSURQV0ZoNHdNY0FrWlc3allYYlRRbWt2NTc2SFl6cHBOU2lINXRMeEc4MW5iNWY5elMwYWZBWlpsc2h2SzJJWUJmRHkzX3BLSUFpYzZ4WFVjVXFBclktTHhxeW9xbXVESmR4U0NVRWl4NFhia1NrM21kNll5RXJxRnlTXzluZWZfei1nNnpsNlktY1VJYjRoVG1PdjRWNWN3YnZob3AxX3NPNHZIaFZLQmpvR9IB1AFBVV95cUxNWFAwcElqQmhyR2c4bW5CRDNJSENIQWVtUVpoWllhSnlsSURQV0ZoNHdNY0FrWlc3allYYlRRbWt2NTc2SFl6cHBOU2lINXRMeEc4MW5iNWY5elMwYWZBWlpsc2h2SzJJWUJmRHkzX3BLSUFpYzZ4WFVjVXFBclktTHhxeW9xbXVESmR4U0NVRWl4NFhia1NrM21kNll5RXJxRnlTXzluZWZfei1nNnpsNlktY1VJYjRoVG1PdjRWNWN3YnZob3AxX3NPNHZIaFZLQmpvRw?oc=5",
+      "sourceName": "KO44.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBUcnpOWkRvdERNVnVURUE0Yll2OWdWUlZpemhhXzVEdy1WTkpEYm1xQUNSQjFmWFN5cE9DV25ONmluVnc?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-14T19:42:55Z",
-      "likes": 87
-    },
-    {
-      "id": "p_gardening_news_1537360172",
-      "title": "Всего 5 г на ведро — и клубника завалит щедрым урожаем: ягоды крупные, сладкие, как мёд, только усп…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Usolie.Info.",
-      "emoji": "🌱",
-      "sourceName": "Usolie.Info",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE91VUVhdmpLejh3VThOS0lLR3FQRWttamp0RTlCUUlSZnh5bnpNb3pkT1FUWG4weUN4LVF5QlFpLVVNaEVzdUE?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T18:31:00Z",
-      "likes": 4
-    },
-    {
-      "id": "p_gardening_news_2007697217",
-      "title": "Что нужно сделать в саду до января: агроном назвал 5 самых важных дел - Главред",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Главред.",
-      "emoji": "🌱",
-      "sourceName": "Главред",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR3l4ZVhVM3ZCcnItVHVCcUJXY1BVUjRlaDVGbGRIRmF6RnBjX2o5NzVKbHdLOFVIVkZLdERMWlBwUjdlclRtS05COXRFMkxLNWx4Z3BJWFJ5eGw1Y2lvX0RRd0s5WVpCNnlpejgxejlWd0IyLWVKb3JnenYySVdXSEJwZUxvck9qcWxLdDNMY3RKRlpCVU9Ea2hUSmoxOFA5ZWxPM2NhVURmWWpqRTNjeHphR2pxS2NGakVyZTFQeHp5bEHSAcgBQVVfeXFMTlRZN09ZbXlEQ3pmTDR4ZmJBdHFRVW44TUtzXzkwRm1NeWg5XzhHbjJBcjZNVmw1SWR3b01JTHdtdFRKcTRoRVktQTlrUlo2OUkzVlRJZ2Q4bEx5WmZMUThyYXlTWkdXamxGOFJWMnNkbjAtVmdGYWpGUzViMmI2U2t2WnZLOUZKVTNlbjZaSW5mb0RhMmZpc0RQUU5DSUJ0RGtLV0RjTUVzVWNKWHZkV2tyc2w4R2tobmxqM3BMUEpBQTIwNDdyWDg?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T17:02:00Z",
-      "likes": 62
+      "publishedAt": "2026-12-14T22:30:00Z",
+      "likes": 65
     }
   ]
 }

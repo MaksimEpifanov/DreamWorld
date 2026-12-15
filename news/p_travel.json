@@ -1,63 +1,63 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-15T05:00:19.939694Z",
+  "updatedAt": "2026-12-15T10:00:47.060318Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_travel_news_1736752831",
-      "title": "Туристический потенциал Казахстана открывает новые возможности для регионального бизнеса - Check-po…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Check-point.kz.",
+      "id": "p_travel_news_335439580",
+      "title": "Туляки могут убедиться в безопасности поездки в такси с помощью чат‑бота в мессенджере МАКС - ТулаС…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: ТулаСМИ.",
       "emoji": "✈️",
-      "sourceName": "Check-point.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50bnJlaXk3SnNKOGl2RVZKR2Ywem9KSTBWVFlQZ2dId3ZEQUlKcjN5cmNLdWtCX3lWOFdHYVlrQzk0U05wUTZPbXAwejlfbmRkSFJHcXJ3?oc=5",
+      "sourceName": "ТулаСМИ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE44ZUktQmd4Wl9ycmYyQUtvUnFKcUs4TmhpRXZtSE1VaEs1QXlKdWE0WUk2R010QlI0cFhPVUN6Njc5Zzho?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-15T04:32:19Z",
-      "likes": 84
+      "publishedAt": "2026-12-15T09:46:07Z",
+      "likes": 87
     },
     {
-      "id": "p_travel_news_2942981090",
-      "title": "Туристы возвращаются в Петербург ради художественных галерей, баров и бань - dp.ru",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: dp.ru.",
+      "id": "p_travel_news_629747405",
+      "title": "Новый год дома, каникулы — в путешествии: куда и как планируют поездки жители Свердловской области…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Областная газета | Свердловская область.",
       "emoji": "✈️",
-      "sourceName": "dp.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53dU9JRGxYMGhDaDM4bmlwakJ5X2ZRd0ozb09BVVRsTXpkeVV5WHhXRXA0SDN0WWZpZlQ3RTktRUxYTGFZVnBtTmpyWDYzTTlIN1ZIUGs0THU2UnRtSnpIaTc3SnI4U29KcVZtUnVyLWUtdENRMHfSAYABQVVfeXFMTjdxdS1GNzlVMmFKMlBYanlZR010OWJ1bnA5TkJEVXdSal9PX0ZYMVk1R2lpNnotaE43SXRzazVUQXdZcFZhak10VGJoTDVqVkRuSElkQ2dlUmxPTEhVTUFINXZjWllHc20zYjN1T1EtdE04UjhEQXJza291bEYtNnI?oc=5",
+      "sourceName": "Областная газета | Свердловская область",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LLWFEQWlldzNEQkFCQUV1RmVWd19pVjdGQW5CRmdrYTBid0s1UTRETi1XVlVqbHpncm01RTdLdVJaYTk3YUdzempTS2I2UzlkaUpvNEhNY3hJUWpWcXRZ?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-15T03:50:00Z",
-      "likes": 68
+      "publishedAt": "2026-12-15T09:28:27Z",
+      "likes": 15
     },
     {
-      "id": "p_travel_news_566062147",
-      "title": "Yamaha WR155R Rally Touring 2026: Путешествие по 317 км северо-западного Вьетнама. - Vietnam.vn",
+      "id": "p_travel_news_673366541",
+      "title": "Дед Мороз, Змей Горыныч и Тыгыдымский конь: 12 сказочных маршрутов по России, куда стоит поехать с…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Izhlife.",
+      "emoji": "✈️",
+      "sourceName": "Izhlife",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcmZHVzFRZ3IyRzRjZ19oZC0tS2x5blBVN0ljUnRBVnkzNnBxTE5CUl9jMDE1ZzBFbjA5SksyMHhBVld2d2VOam5pWDEzc1Y3dkZVVG44N1FBbDU3QXFuVk54WXRIb2E5cF9CUnBrV3RFeUIwTDJhZC1DUmktVDlJRjVTVTUzNE5YQkRZb1l6ay1LSWtaNXVyUWVaMUJMYTZ0dnViNXFSS093MWx0VUFQdzdXZ3RSM1BhZEVtVjRrelQxaEl1LTZrMlNFRzVRUQ?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-15T09:10:00Z",
+      "likes": 26
+    },
+    {
+      "id": "p_travel_news_2535645113",
+      "title": "В период новогодних праздников 2027 года наблюдается бум путешествий, многие туры практически полно…",
       "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
       "emoji": "✈️",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMXh2ZXpNcXhLdFBEMjRqd0JpYzEwQmlYYlhxTUtjMnl0TjB0dFB5Z0NhSUdfQjlmOFlVdGNjaFB5bVpweWFUOHl4cWVqUmdOcTJEUTJURWVLSVkyU3BMT0FKRHhfYjJzZVRTaXFKVlA1Sm1lSDd6TmNfUTRXOVg0UjFwZmN0WTBjTzY1SlA0LUlFcEZNN0lpdF9iUXlteWl6S2Y0LWxsY1Fqdw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbG1xTFNqZGctN3pVeVpISmxZbUdTY2lqZUE3bmFNY3M4U1ZDaXBUcGt1cjRfcmVaSXBtei12QVd5RXUxd3F6NjFHXzgxZGoyX3B5WVg3MDFsc1BsYmwwOWd0Y0dES0NCSm5OZ2o5QmNOTzVTbEcwYnliZE5teEd2dUl0YTJ3Nkw0dVBUTUhn?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-15T03:31:49Z",
-      "likes": 34
+      "publishedAt": "2026-12-15T07:38:28Z",
+      "likes": 68
     },
     {
-      "id": "p_travel_news_2799162709",
-      "title": "Шопинг в Рио станет выгоднее: как туристы смогут вернуть этот налог и сколько реально сэкономить -…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Правда.Ру.",
+      "id": "p_travel_news_2225292960",
+      "title": "От горных курортов до новых авиарейсов: Алматы представил свой туристический потенциал 38 странам -…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Qaz365.kz.",
       "emoji": "✈️",
-      "sourceName": "Правда.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVy1IVldqQ2g4SmtHVnJuOGkzSVc2Qkxjcl9vZWpPUGhWUExGempqbm5wMXJmT2FEd3lqcl92ZjV5LVFuTVhlYXV1czktaTQ3Q3BkcHFEbTV0MkFwSzhnM0xXbmU2UUR3Tjh4c0JBd3hPRlNoYVFwUGlFTUF4S3FKOQ?oc=5",
+      "sourceName": "Qaz365.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX09lTlNEcGpRb2pxMXFYSERFN1RIWXJZMmQ3ZnRMcVVnMXFwcmpmXzROYkRkbW5FMVRNZnpCeWxyalYzcXhGVzlfb0gwNkxJeTN6RnMxT3daVDRnZFhKNXhxejN4WktEZ1J5NTBkX0lmTENkZ29QTmFsZGVsZDlXMUE4TncxcFlxclRZckE5a1FRS2VTam1YSC1TMjVrR2RpYjJSNy1RdG9jakZYdTZISXdKOGRuVU8yVGpwVXFyN2VMU09EQUYzbWVoTUtyUlpoSGfSAdcBQVVfeXFMTmpMcEdMNXJSS1ZlNUR5V0lIRWw0ZXFBNERqSFVxOVVZUi1HS25Yc0I5YVlkRk5ZZGpXOTQzSV9KOF9PeDRGM2gzMFlQamlsUHU5VUd5RjBmZXpDMjJpOGJGRUFQMFlpcUhYUkJNV09VVlFOX0o5cWlpWWtuMUYyVG42VUc1N1hxa29UMU5XVlVBZ2h1c212akFVcEtQODYtc1BpS3YxSFNWNzV3ZWdVX1JTWjloNVJrZ3hVaUlwQktOb01hRms3S1ZWbTF4OTd4TU1KdkJpZFU?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-15T03:31:00Z",
-      "likes": 19
-    },
-    {
-      "id": "p_travel_news_1419802311",
-      "title": "Куда поедут граждане на новогодние каникулы: главные туристические тренды - REGIONS.ru",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: REGIONS.ru.",
-      "emoji": "✈️",
-      "sourceName": "REGIONS.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWElxbS02SGlHSXdvanRBX1N4WTlWNXRlQ2F1MHdNU2l5Y2l1M1ZpNXpXOUY3Wl9KNXZnbVVvWjBXOUhPdVlxdjZqdUp1cm4xcl9qdDBhUGRNRWlUNEhsTWFocllsVkE2R0x5eV9HNU83bkpNRFc2bjRQblNXYmxueVEyRXJ6dVVsUWJCcmliTDJjMVI2amRkTmFLTmVoQlBTT2c?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-15T02:45:00Z",
-      "likes": 85
+      "publishedAt": "2026-12-15T07:37:00Z",
+      "likes": 79
     }
   ]
 }

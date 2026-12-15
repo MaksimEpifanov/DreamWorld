@@ -1,63 +1,63 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-15T05:00:19.939694Z",
+  "updatedAt": "2026-12-15T10:00:47.060318Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_music_news_2747186795",
-      "title": "Собирался дожить до 100 лет. Слава, одиночество и страшная смерть рок-музыканта Криса Кельми - 360.…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: 360.ru.",
+      "id": "p_music_news_963999310",
+      "title": "Британский музыкант Бенджамин Клементин выступит в Петербурге и Москве летом 2027 года - Большой го…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Большой город.",
       "emoji": "🎵",
-      "sourceName": "360.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiNFBFNzBXWVk3RHloZVVRX2dpSGlHbnU0VHFybGJhTk15ZWJFTGh4WHpkbTJpMDZ2WTdGVG8zamdwMmI0X2I1aXdvMHdsd1RxRjFCbENISlNwQVdQVWYxdWtDQ2hTSFBpbnJ3UFlNV24?oc=5",
+      "sourceName": "Большой город",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oNnJwRjRtRWlCVmJqRXowbDJwcGpLUUxiYWt5VUFyOVVaTF9WT21wSU9hbm5FRHJEVDlIWm9PY3VpMTVNMEtZM2k5UnhtenowNXdzQWZzQW1JTmFQcGV1UElLTmFsVDdsRk9vcTZWR2Y?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-15T03:00:00Z",
-      "likes": 54
+      "publishedAt": "2026-12-15T09:26:58Z",
+      "likes": 17
     },
     {
-      "id": "p_music_news_3188138546",
-      "title": "Певица Светлана Владимирская: биография, хиты, мужья, дети, секта, возвращение с того света - 360.ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: 360.ru.",
+      "id": "p_music_news_474371979",
+      "title": "Новый год в Тюмени: концерты на зимние каникулы 2026-2027 - МегаТюмень",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: МегаТюмень.",
       "emoji": "🎵",
-      "sourceName": "360.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WUVdBMG1NblJ0MjFJdXczMFNLRThiYVpZUHhkU2VDblM5OTQ0a21XVFN3UmFnNHd4NS10Q18zejZWSlJYUERjNDFtZjZpeE1EU3hTQXlPQU1FbUVCV2p0RW1qQTRweU1Kb3VoRTNtUXRPM3c?oc=5",
+      "sourceName": "МегаТюмень",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYUdBcnNaeHVZTmRyVVhQbnlqU001ZGtzQWRJUW83M0ZIR2FLZi1IamxIWXdZMFdTazdHTUF5ZEg0NFhlUmREQmdneHI5a3FvMWU3cDNVT2kxd1dWQU5JRDNxUWZZV0hMRy0zUlJGVTFsN2pUUTAwdmdIQXhMYnFwU0VpRkVZRzE3RlFGYW0yV210ZzZ0YXVrSVdQaEYtY2c?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-15T02:00:00Z",
-      "likes": 52
+      "publishedAt": "2026-12-15T09:18:10Z",
+      "likes": 62
     },
     {
-      "id": "p_music_news_3968449125",
-      "title": "Группа ViVA выступит в Барнауле в новом составе - Вечерний Барнаул",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Вечерний Барнаул.",
+      "id": "p_music_news_1021154823",
+      "title": "«Звёзды 80-90-х» — большой праздничный концерт 2 января! - Zelenograd.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Zelenograd.ru.",
       "emoji": "🎵",
-      "sourceName": "Вечерний Барнаул",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdnpRdkQ1NTRHSl9pX2FFbHRFVy03UEE4dDNSbE5NbTh5Rng2blNOSGY1ejc5YjdFN0o4Z2dWZVNMSGR3aEpENnZLU2xNTWcyTC1ZNlhOM29SN1V0RkYtREs0T3FTUmQwdUhzOTVQQXdNOFJ1b0c1UEZSVmF1OGlBbXo3cnVUUlU?oc=5",
+      "sourceName": "Zelenograd.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaEN3WjdKbjhiaTFRSk1xbWJRRWhMMmo4UXJjMFlaemwyS1lKM2RscTdFcDJIcWZJUzE2ay00Z01aZHpCaWlyNU1ON1U1UU5VSndVOFFjTlBmRjg5MHFkQ2Y2NzdxT2NXdVZKUEdXU2NYYjQwY2diZmZ4RXlEQkpLLXpQN3hRUTV0c1ZfNWFqbU1IeGtr?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-15T01:29:54Z",
-      "likes": 63
+      "publishedAt": "2026-12-15T09:00:00Z",
+      "likes": 87
     },
     {
-      "id": "p_music_news_2518799458",
-      "title": "В 2026 году более 20 новых альбомов произведут фурор во вьетнамской музыке, в их записи примут учас…",
+      "id": "p_music_news_2076378432",
+      "title": "Тунг Дуонг занят подготовкой к концерту, держа в секрете личность приглашенного гостя. - Vietnam.vn",
       "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Vietnam.vn.",
       "emoji": "🎵",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM19VdG1qVVNVYlRFWFdVNTczanBOZkVtY2ozQzg0bi1xeXNRc2NWdl93ODkzQ1RpRWVhN3BmOGRoMU84NnZCTzVHWjdBUGwyUjhoM25jTExDTUdzUFlHbm5PQlBtUllRVjNkRFBxUDB3ZTdyT1JhczB1OVhQZ0R1YjlZeE43M05Dc1lnS0M4ZmJCT01HS0FJNTdkT3YycnBzMU5yUnBrM1JFT09qN3RSN0FR?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLXlQVk52emdqMzV4Z0ZEM3lySjhVQ29Vcmtyd3pYampOS3RGZ1R5bzkzS3BFcWVKa3lTUDIxSzJNc3l6SFJfQmFpOTRpcEQwMlhiNWdOU2VVajYxdGk5elVYc2RleEw4UHcyaW9EUmdhUlBON01xb3lKNVJxQnpEQ2p4UkQzU3dvdG9ubzl3a3Fsalp5VVUzNjNaRlFFdTU0Z1JPSWRn?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-15T00:54:37Z",
-      "likes": 6
+      "publishedAt": "2026-12-15T08:53:54Z",
+      "likes": 25
     },
     {
-      "id": "p_music_news_3558484742",
-      "title": "Гала-концерт в Сан-Мае 2026: Эмоциональная встреча поколений артистов. - Vietnam.vn",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Vietnam.vn.",
+      "id": "p_music_news_46628797",
+      "title": "Умер барабанщик Journey Дин Кастроново: музыканту стало плохо после выступления в США - АНТИКОР",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: АНТИКОР.",
       "emoji": "🎵",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVzJFSVd5VnFRVTlUQjJFX2lLNC1OdDByNzdZQVQ4UFlnOFBXcG1DSGVGOGpfcEhjX3VrWWViUlNUdTNNa3UzNlVnUWpld2lSWGNVODg5MklWTTY4RkliWFZ5YV9Dbl9va0dCTGdWUVBWWDlMN2JseFRSYnVpRkw0YlJGVnl4Q3h3cW8xNHluNEJTcEFUMHN0UQ?oc=5",
+      "sourceName": "АНТИКОР",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTEdQN3NvdldLRFNtWHNqUzBLTWZ3dFpmX1FPb19qN3BJdENHTTliejRjc3hFVmpFNl8zMFNZdGJENWVyM3JKdEM4bE1uZVo2bHZmWGZGa2FGOXhMUVAwQUZWWnZ0WUdvbFJTSjNmT2FIOWlHdkV1Uy1HVkZmdGNXejNVOWlVbnJYb3lZbTF4TU1CdGxpcUNHXzFFT252YzVYRTB6YnlzRllnSmM1WlhXM25EZk9iT3RqVHVmZ1BBYzdRbVhZUmc?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-14T22:13:55Z",
-      "likes": 67
+      "publishedAt": "2026-12-15T08:34:00Z",
+      "likes": 68
     }
   ]
 }

@@ -1,9 +1,42 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-15T05:00:19.939694Z",
+  "updatedAt": "2026-12-15T10:00:47.060318Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_reading_news_4182980936",
+      "title": "Автор книги \"Исчезнувшие. Туман войны\" встретится с читателями в Петербурге - 47Channel.",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: 47Channel..",
+      "emoji": "📖",
+      "sourceName": "47Channel.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUkNvWWpSS04yYW1wMlB1V0pvZFgtbVhmbkt3dklCakhzd2FQa0RHQUJ0X3FFTmhGUDBfRG9wVU9BM1pVOWJuOWRYSWF6NUYzaElWaXhtRzItVng1S0lvN19pajBnVlNRODhHTUl0TGhadUF5dVJsWGstdE52Sjhoa3RETmNaODItUUhSSkY5UXdyNjFDaktZUDdsSVVBbm1QSzhn?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-15T08:28:44Z",
+      "likes": 76
+    },
+    {
+      "id": "p_reading_news_424308253",
+      "title": "На Ставрополье вышли новые книги местных писателей и поэтов - Вечерний Ставрополь",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Вечерний Ставрополь.",
+      "emoji": "📖",
+      "sourceName": "Вечерний Ставрополь",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMjVHYVdDTVM1Q1dQSzNzY2R2NVFtTUYwT0FIUDVsaDZZN1Q3SVZUcmR2c3Mwamd1ajdCdjZpQ3FBNlpBQ2gwaGp6Q1R1Rkk4OWpaNF93VktNak16b19DWnNzQnd6QkEtamdRUUdWdHNYWlZLQi05bUR4NDJQSW1SWDhNTUdtM3dUakktUjEtR1Eta090NHJN?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-15T08:18:41Z",
+      "likes": 44
+    },
+    {
+      "id": "p_reading_news_2655601972",
+      "title": "75% читателей выступили против введения платного сопровождения автомобилями Госавтоинспекции - pros…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: prospect.com.ru.",
+      "emoji": "📖",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNLXdENC16MUZ1VjZxMEMwdzJ5REhaRFZndDZjb0szSE84Zy1jMGFHc2NVSmdFdS03ZkFIVE5vVGRXU3c4NnVDREpOMGNtdklqT1EtUXVUM0liSGlJblFCZVdRbTVmYjdCRGNvSDNWSFB3VWdUSE0xejdIRUwtMHJ1ZTNDa3daMFRYcElpWldycmw3Y0ZlYm9NbFBNeVY5Zy1namFMUm5PX1FMZ1RIa1dJX1ZuaktBNnVoak0yX21MZDBaT01QQUFjdGtJVTYzWGdtMTFUWA?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-15T05:53:56Z",
+      "likes": 8
+    },
     {
       "id": "p_reading_news_3169453559",
       "title": "В Казахстане зафиксировали рост числа читателей - Mustafin Magazine",
@@ -16,48 +49,15 @@
       "likes": 40
     },
     {
-      "id": "p_reading_news_242519492",
-      "title": "Можно ли было иначе? Вышла книга о поворотных моментах истории Казахстана: 15 декабря 09:01 - Tengr…",
+      "id": "p_reading_news_3068622320",
+      "title": "Можно ли было иначе? Вышла книга о поворотных моментах истории Казахстана - TengriNews",
       "summary": "Читательские марафоны, закладки и споры о финалах. Источник: TengriNews.",
       "emoji": "📖",
       "sourceName": "TengriNews",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLWtORUl2OC1USDBONGhwMVZ4VjRkZzVHOVo3anJNdFVLZnNXSVctaFNtQkpLLW5lVDlfVWdGeWstaFFXaGZ1UWRyQ29xZXE5a0FpRlJUT1lBLTBxTTlSdDJOeUpWSDBxTk90MUZma1VvTS1pODhtN3R5V0NYZTNTVHZnUjM4bFBzMGRnNWpGdmFGcU9HR3VQYWtSY1pDU0U?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVGU0dlB3NkhUNTh1VHpwZHBkbjNGQXFEeEw0cEVrVExmenZCV2pVSUJ5SFBBRVRwXzlWdVZPZWRPUXFSdnRkLWNEMWVoWnlCc0lUR1lJVDBjR09RcENqV1JXU1FtQ2NGczJ6UGpzcnpPeWtaUnFWNnE0OG43djMwNkNSTGFxTHRVLUtPQzZmYng4YjQxcXc4ZFZTeklWWUVZU3Jubg?oc=5",
       "tag": "Книги",
       "publishedAt": "2026-12-15T04:01:00Z",
-      "likes": 70
-    },
-    {
-      "id": "p_reading_news_2655601972",
-      "title": "75% читателей выступили против введения платного сопровождения автомобилями Госавтоинспекции - pros…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: prospect.com.ru.",
-      "emoji": "📖",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNLXdENC16MUZ1VjZxMEMwdzJ5REhaRFZndDZjb0szSE84Zy1jMGFHc2NVSmdFdS03ZkFIVE5vVGRXU3c4NnVDREpOMGNtdklqT1EtUXVUM0liSGlJblFCZVdRbTVmYjdCRGNvSDNWSFB3VWdUSE0xejdIRUwtMHJ1ZTNDa3daMFRYcElpWldycmw3Y0ZlYm9NbFBNeVY5Zy1namFMUm5PX1FMZ1RIa1dJX1ZuaktBNnVoak0yX21MZDBaT01QQUFjdGtJVTYzWGdtMTFUWA?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-15T03:12:52Z",
-      "likes": 8
-    },
-    {
-      "id": "p_reading_news_2960769842",
-      "title": "Химия, Япония и Ильяхов: библиотеки Верхней Пышмы назвали главные книги года - GOVP.info",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: GOVP.info.",
-      "emoji": "📖",
-      "sourceName": "GOVP.info",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFBuQl9hUFVxQzRzREJrM0NHYS05TFRWa2NIZXZWQ2hsRm13VktGc0JJa3NaSzVyZGlJZ2k4TA?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-14T18:58:38Z",
-      "likes": 21
-    },
-    {
-      "id": "p_reading_news_1081577411",
-      "title": "«Яндекс Книги» назвали востребованные книги 2026 года и рассказали, как изменились привычки читател…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Реальное время.",
-      "emoji": "📖",
-      "sourceName": "Реальное время",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaU1SdGlTdi1mUTc4MWs5TjlETktkYkx6ak5PNGpjeDV2Uko3N29IU0E4eUdGQl8zVVRVTGlhMm51OHlhbEFUdHctQWQxczQtbHd3cUR0M0g1eUJpMHhURVpSNHFycFdyVEZMSTNvOEFNT3lpOXdBY2JBRUlPYUF1bXF6WEwyMHQ0RXBCYXVGMXFXMnVrWHd1Um9NSmNFMnhsUkZSNjVPdkF0bER2?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-14T15:23:00Z",
-      "likes": 67
+      "likes": 50
     }
   ]
 }

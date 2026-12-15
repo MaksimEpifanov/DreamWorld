@@ -1,9 +1,20 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-15T05:00:19.939694Z",
+  "updatedAt": "2026-12-15T10:00:47.060318Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_3221476387",
+      "title": "Финансовые цели россиян на 2027 год: опрос - Финансы Mail",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Финансы Mail.",
+      "emoji": "💰",
+      "sourceName": "Финансы Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbnJiZTk2OThiZ1pnUXBGWTVvbFBNaG1POUZ0cDlDMXk1eHFyVzJ2Y19pQ3dUVzlfWDJIV2NpQ1NPbHZjRzh4WTJTamFORWFaNXo2aTlsOGJRYnpiZ2dWN0VrTS1zbE4zdnlqZHJVRWJQNWxGMmhvTGNfeTktTjBTYnBCTmFEOG9qZ1lKZw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-15T08:00:10Z",
+      "likes": 11
+    },
     {
       "id": "p_finance_news_2793769613",
       "title": "Социальный щит или ставка на будущее: ЕАО расставила приоритеты в бюджете до 2029 года - Правда.Ру",
@@ -47,17 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-14T12:24:18Z",
       "likes": 76
-    },
-    {
-      "id": "p_finance_news_678022608",
-      "title": "Государство выходит из роли главного инвестора: как изменится структура вложений в экономику - Фина…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Финансы Mail.",
-      "emoji": "💰",
-      "sourceName": "Финансы Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeVU3NDF6MTYtdDdNRUxsajhzZEpCZW9MeThxb2x4UWxyd0p6TWl4QzlGeW1CQkt4NzlQcUFOY2FnTnVDeTlhQ24tNDJ5WExMYkx1Y0U5ZFZqUVNzdTJNek1LV3lYUlRha0xIRkRfRndZcDlweVI4ZklDblNlb1R6SVFEdC05bGxoTWFndDRpRDVRLVlNbmxzYnZNNnV3bHVPR0ZRRDhxNkxNWERJUW1BZ1lzaTRnbVRm?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-14T10:56:31Z",
-      "likes": 5
     }
   ]
 }

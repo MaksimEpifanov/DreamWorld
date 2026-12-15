@@ -1,63 +1,63 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-15T05:00:19.939694Z",
+  "updatedAt": "2026-12-15T10:00:47.060318Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cinema_news_257290143",
-      "title": "Великолепная Джоан Роулинг отказалась прийти на премьеру сериала о Гарри Поттере - EADaily",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: EADaily.",
+      "id": "p_cinema_news_4086440764",
+      "title": "HBO начала разработку нового сериала по «Звёздному пути» - Myshows.me",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Myshows.me.",
       "emoji": "🎬",
-      "sourceName": "EADaily",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPellvZWx2M05EQU1tQXBZNXQxdS1wRlpCanIxZlMwQzJ4UHlTcFkwOW15T1dsUHhYS3JIWlljX3REMzVuQ0picGQyc3dEU2Q5LVJFeU1RVFBIcWRsOTJJTDVYbUd5djBJNWN5MGwzYXBQLUZUV19EZEYtUHlVcmM0Y2JzS0FqZUs3NjM1b1A1bEdxbTIxTzVPX3BFMVg5OWdTOHJaNzhQQTdyVkRmUzgyMk9pMFdHWUU0ZEtj0gG_AUFVX3lxTFBBeDM0Z29rYlRLWmR3eHkxMW9qcmFoVFhsM1JXeGQ2VGxjQUk2UTZDNmt4LU0zbG5RRzFyU1dfNUVMZ1pCS1I0cWl3elJkdUt1Y1Vra0x4ejVXWXgzV1VuRXBZU3N4NGIweFVZaEtoQ1NQQk1ZeXJRREhSYlBmdGVzOWFHMUt0Z3RBaHI0RWliRWdoRXBFdkxnM0hrVE1SRXJxNG5nc0hFT1UwSHhaN25CVWduaElYaDhvOW5FWWdZ?oc=5",
+      "sourceName": "Myshows.me",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSjg3Q0ZQZ0QySzJxV2hwbFBSQ2g4WFZLLWNPYkhCZldKYS14Y3RuRzVkWDd0ZG5zaVhuMkhXZTJxQU1TUGpNc2h6V0daMDM1cC1jOVB3LWVjX1pJMmIwOUxPQk9hYlpMQUhfZDFmMG56MjZxaDN3QjZqT3dGN3pFVmJub2tseVFBc2RDNXE2eUM?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-14T23:53:00Z",
-      "likes": 27
+      "publishedAt": "2026-12-15T09:58:37Z",
+      "likes": 77
     },
     {
-      "id": "p_cinema_news_3550161688",
-      "title": "Лучшие фильмы 2026 года: от «Одиссеи» до «Обсессии» - Lenta News",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Lenta News.",
+      "id": "p_cinema_news_107014825",
+      "title": "Сериал «Хрустальное озеро» по «Пятнице, 13-е» продлили на 2 сезон - Soyuz.Ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Soyuz.Ru.",
       "emoji": "🎬",
-      "sourceName": "Lenta News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LQWVuVm9zay0tc2hzWUl1UVZ3NjNmeEJlbGFTWlZhblJIZTJwVVdwNXJ5ejZIMzUzLVhhWjRLaFVuTzN0eV80LUpQTVZWeEZfRDdzcldOaFFTaF9kRXBKWlNRRnFDaFl0NHVONU45dkVhZ9IBd0FVX3lxTFAwS1diQ0FrU0hRUGg4QjBpWHZpMzVMU1pqZ2hpaTFNZjdKZ29GWXRrOGxFVHJvaTA0MVhlWWJCUzZxRDM2eFpvOVBTVWpiWFpkQThPdDl3ZFN4NVVWNkx1MWhiOGl0cHk4UTdTd0hoTzZpQXlCcTB3?oc=5",
+      "sourceName": "Soyuz.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYl9Lbktpd0xQbXhfVVpXWG9jYldlQUpqXy1sRUQ2b0tkLURZaTU4THBQcjY3WHVyTk56Q3MwTm1ESUc2VkRVMjZMWFdnVEpHZVpQZ0hlWHFPOEVUNWM5LUpwQXUzSFV0aDBWTTROQ2Y1VUpkWkxEWEZzZHZrdjlOSl9JVklTQTBBVDRZYlNYTEo?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-14T21:01:00Z",
-      "likes": 29
+      "publishedAt": "2026-12-15T08:17:57Z",
+      "likes": 38
     },
     {
-      "id": "p_cinema_news_3722978783",
-      "title": "Губы Швецовой... остановитесь - Кино-Театр.Ру",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
+      "id": "p_cinema_news_3304388111",
+      "title": "Вышел трейлер новой части \"Властелина колец\": когда премьера - OBOZ.UA",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: OBOZ.UA.",
       "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxWXF0MkhPeENkcWZfQWk3UkdYbVgwemU4VGU3a2FJYWRPRDU2Q1RpM2dfaW11UVlpU1Rqc0F6bzQtamREV0ZDV1R4ckNreFo5T21YRlNDdw?oc=5",
+      "sourceName": "OBOZ.UA",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdmRVT1FQMEd2Y2RqaGkxalRfVVZuMEJBMkxxanhsNnc2ekw5OS1fTlkxcGV6VFRhZzA3N3VRUmV5VWpEOXg0YVUtS3kya2IyZlJCYi0yMUdLcUhBRjFNRHMwdnZaRjY4ZTNlR3RXZ3loUVRtUHlLVzRzNDNBVUdOamZHRzdSWnJ5QnZxVy1ILWRGOTA1a28xWENEdTk4Ulp3ZkUtUUxLeGs1c3JsLVFyMVFybFFlcUhzdldpUjVXSE8wZ3V4Z3JNdEhn0gHOAUFVX3lxTE9VQUFEUXEzYW94eWhNb2hzRllHTXlIY0IwakRQS1p6Q1lQcjVMdWk5cFVjSkNzLS11cmhwNWUyUWJLZlQzOS1RQWU0T0JBNVBiRFpJUzVXX1dQSXFTTjdNWDBHQzROeWoxeE9zcjNzX3RMMElqV3VGNk0yZmpjMC1OeUQweEtuNjVDVHQ1TFpZUDU1VmROUk9mN3FLenBrVVZYNnFqNDRiSGM3V1VuVXVBR21PdGo0UE1pbmlqUi1MWmJTbU4zR3AzVlNaWkVR?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-14T20:25:27Z",
-      "likes": 78
+      "publishedAt": "2026-12-15T08:00:00Z",
+      "likes": 25
     },
     {
-      "id": "p_cinema_news_3856601494",
-      "title": "«Золушку» Теодора Курентзиса покажут в кино - prospect.com.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: prospect.com.ru.",
+      "id": "p_cinema_news_496336546",
+      "title": "«Властелин колец: Охота на Голлума»: вышел первый тизер нового фильма - Kursiv Media",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Kursiv Media.",
       "emoji": "🎬",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLVhjYlRTU211VnQ2RFVrWUx6Z1U0UjItaUw2Z2MtbEhCQnZFV0U3YmdTeEtVVEhUdm5GZGYyc3BUVHlTUTRwQnhCSXZKUVdzelhMaW14LV96ZkliX21nX1dZTXJQYy1SYTVqNG1USVZjRldta3otNVllZ05nUDBjN3lGeGhPa3VPNzlSSQ?oc=5",
+      "sourceName": "Kursiv Media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbmRFVGQ0Y0NWY19vdV83a0ROZW1INUotcW1vVHp1eGpnMVRHYlkzYnQxaThOVjdLa1Nac2xaM3hPNkluT0RtS09aQXY1aEtBWHR0MVlNR2RITWVEUEpLMjN6blNDTlVpTGlPd1FITXhKd2t6bnFJOGZrWHBrTzlEcmtpT1JlSjJtdU5maV9veGhMb0RYOGVpZWkzcVJ4Y3dtSGZMd2dGb1RtWk5M?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-14T19:43:13Z",
-      "likes": 12
+      "publishedAt": "2026-12-15T07:22:36Z",
+      "likes": 31
     },
     {
-      "id": "p_cinema_news_4138438251",
-      "title": "Европейская обсерватория: документальные фильмы на VOD-платформах - ПрофиСинема",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: ПрофиСинема.",
+      "id": "p_cinema_news_4250565778",
+      "title": "«Три кота. Дальние страны»: в кинотеатрах выходит новый анимационный сериал - tvmag.ru",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: tvmag.ru.",
       "emoji": "🎬",
-      "sourceName": "ПрофиСинема",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONXRZQ1ZHd1ZuVS1uTldiUmFSU2wtWG5BdXBEamVnTlJfTzJ5ejJ3S25PeEZjN1VNM0RKNTBwd0g0dWhFa1c2eFVGdXJSSTVKM3JSUkNZZmE1RExlbFBFbkJQSDFScC1QMmdNb1djNnNSNll0LWR4QmJUNkx2S042VWpB?oc=5",
+      "sourceName": "tvmag.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX29tV3B1azZlSk9QUHUzQnZLT2ZzZ3pfdWV2dms3eVp5OTRSbWlrOHcxZEdnM2NoeURWSFh6VDk4QmdzRzdYem8wZmNXdFZ0TjdrLXlGaXJZZmVMaWU4VEdreThmNzJQVmI5MExWZGVhTV9QV2RocHllVEctNlVRWEVmWkg2akRTbHoxakxWb2wyT2lJdWs4bjFMcFcxNWgxamVreV9SbUFDTGZpVEE?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-14T19:38:57Z",
-      "likes": 71
+      "publishedAt": "2026-12-15T07:04:11Z",
+      "likes": 14
     }
   ]
 }

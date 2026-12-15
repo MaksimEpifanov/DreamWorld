@@ -1,9 +1,42 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-15T05:00:19.939694Z",
+  "updatedAt": "2026-12-15T10:00:47.060318Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_volunteering_news_704815711",
+      "title": "Видео - В Тихвинском районе чествовали волонтеров - tikhvin.spb.ru",
+      "summary": "Помощь людям, приютам и природе. Источник: tikhvin.spb.ru.",
+      "emoji": "🤝",
+      "sourceName": "tikhvin.spb.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5fejFKdVRHc3BFWXRwN1JuUWo3a1hNd1pNRGVtWVE5N3JMdjRQSWUzR05TY3l2a08xZGRTUjFVb1VKdk9nUnI4?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T10:02:07Z",
+      "likes": 31
+    },
+    {
+      "id": "p_volunteering_news_995965324",
+      "title": "Добровольцы вновь вышли на уборку снега по всему Хабаровскому краю - Выбор народа",
+      "summary": "Помощь людям, приютам и природе. Источник: Выбор народа.",
+      "emoji": "🤝",
+      "sourceName": "Выбор народа",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLVBSZFI2a1NiN0hrZ0tfS1J4M3lVdkVsSkpBbHpZcFpKZnlUeGNRUHNrM2RnTVp3Z1h0VzU1WVI0VFd4aHY5WUJhRUhGbXo1NVZaSEVVTGd6T21OSWdGMVpmZFo2SnAtbnR6RzhNNWhpSzNRM3VicW1KQVBrdnBHWnhqTVVCMy1wcVVGMk1KRGlfTzRyakNNb19ZSUM3TzlkQjFiWU9JV2RleDVianV5UjBNZmg5UGo0?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T06:29:22Z",
+      "likes": 88
+    },
+    {
+      "id": "p_volunteering_news_3913547168",
+      "title": "В Ревде прошел муниципальный добровольческий форум «Спешите делать добро» - Ревда-Новости",
+      "summary": "Помощь людям, приютам и природе. Источник: Ревда-Новости.",
+      "emoji": "🤝",
+      "sourceName": "Ревда-Новости",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY1BpSmx6SlhoNjBNQVRnQmtmR2Q2RUVhdEV6REpQWjFLZnFrZW9YVXVjTkZEOWJEelpYZmw2d2JWM0N3aDE5ZWxXdTdOSUhnVGZ3OG55Zk14RmpMVzAxbkpZeTRsdGpUVUp3cXdBWlFqX1ZvejFtbTBrZkFSZVQ4aW1EWFJHd1M0LWhKNENweWhBcEhrMWZJQV9SNkUyWG9IUnNVRk55QWxWSXRTWExDR0VHV3dQUQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T05:36:52Z",
+      "likes": 90
+    },
     {
       "id": "p_volunteering_news_2119001420",
       "title": "Брянская делегация волонтеров побывала на Южном Урале - prospect.com.ru",
@@ -25,39 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-14T16:12:38Z",
       "likes": 71
-    },
-    {
-      "id": "p_volunteering_news_1412143273",
-      "title": "В «Экс Либрисе» пройдёт новогодняя гаражная распродажа в поддержку приюта «Вторая жизнь» - Выксунск…",
-      "summary": "Помощь людям, приютам и природе. Источник: Выксунский рабочий.",
-      "emoji": "🤝",
-      "sourceName": "Выксунский рабочий",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM1BDZlVILV9uUFVESXczN0dLd2hfQ0gxTko2MWp4TUNrYlN5cGdLc2xQMFhnVHRjNEdoUmZmbXY1dnhmMmlGTXVPbm9fUTNJWVMyTzRacExnTGNWd1FjUFdZX3JxSWJ6dEVLTG1ZdDFTQ2RYQllwQWNpUUNQMXltd0xhVWRacS1Vc3Y0cGNvTHdTajIzYUppOHJROF9yWE1XNzVWYzg4QVJVTkVSWUVDTW9EOWpXVC1fRTdhNG5TMA?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T14:32:59Z",
-      "likes": 33
-    },
-    {
-      "id": "p_volunteering_news_261757292",
-      "title": "Волжское сердце: кому вручили первую добровольческую премию в Самарской области - Самара 450",
-      "summary": "Помощь людям, приютам и природе. Источник: Самара 450.",
-      "emoji": "🤝",
-      "sourceName": "Самара 450",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb0tGd2tVV0xvT092eXdkNGZ6ZkNselpLQ3JHNDNmdkhvWTd0b2tjZWFkNkNKLWtYaXZ6bG5qQXhWeHFJaU9ncW04VkZ4Sk1RcXozOTQ3VFZEQlFCSnNLV3NpTU9oaVV4S0pBYXhWNGNZQUxPelhodThmQTRwYU9CQWE1WmlIcUFSTmxpTTFoVXdCaGVPd3pQYThGcVRJNGlibnR1THZKODVPVWhaRFBtbXB2RTlhT2ZWME9INnNqLXE2anJTbkE?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T14:20:58Z",
-      "likes": 18
-    },
-    {
-      "id": "p_volunteering_news_2451170225",
-      "title": "100 жителей региона приедут в Тюмень на форум серебряного добровольчества - Тюменская линия",
-      "summary": "Помощь людям, приютам и природе. Источник: Тюменская линия.",
-      "emoji": "🤝",
-      "sourceName": "Тюменская линия",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1Wdzdqd1RpLUllX0tzRlFGOWFGcGVocmpNNTBtc2tVZ1ozNWo3UGhKWjlwdjVpZEtmeGpTTHVtTQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T13:51:00Z",
-      "likes": 80
     }
   ]
 }

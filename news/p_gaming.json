@@ -1,63 +1,63 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-12-15T05:00:19.939694Z",
+  "updatedAt": "2026-12-15T10:00:47.060318Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gaming_news_1027480385",
-      "title": "Ceasar 3, Black & White и RollerCoaster Tycoon – игры, вырастившие ПК-геймеров 90-х - Shazoo",
+      "id": "p_gaming_news_1069609652",
+      "title": "Цифровые игры начнут быстрее дешеветь? Аналитик привёл неожиданные данные о продажах Sony - iXBT.ga…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
+      "emoji": "🎮",
+      "sourceName": "iXBT.games",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdWZJN1dFZDFSVFlNcnppOU9fXzU1YTFzNF9kcVVvRHIzVy1CT1FON3Bwcy1VbzQ2MTl6NVBDUjRLeGNYQmhJelVsTlJBWl8yd0ZYSHBZc01jOGFlRWpZWGpnYk4zNDB5eHVSNVhnbzlkS1YxVnVrWVREb3Mzci1PWWJTVmNfdGRINXNYMmdudFRUakkzZGVFQ0dLODlLRmNFNWJfaGUyaDFLdjN1TkV3RHplR1FjNTJHUk4tX0ZtOGZNbmZiVUHSAcsBQVVfeXFMTk1oTko5Y1ZfbUZBbzZPUjJ5a1RwRnpfemNnNS1rdXBUWXluQmgtSTRJRW5KWlNXa0R0WHIzRFhIOVYtX2h2ZDkwcHVNMHJ1SFVwMHdvaW0tYVRGU1dOSEowR2dCNktZeUhiS2R1bHJlQkU3Q2ZvSVp1YTVaX3dzZHpNYkJSWXlGM3E4aFFhcGo0aG1qcTdWd1JtVUFSY0M5dzhKazNrRzVJTGo0Nmwzc3F0N1pBLWFmRHlJaDZRc3NUS3QybnZ1bVZ3QlE?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-15T09:05:00Z",
+      "likes": 75
+    },
+    {
+      "id": "p_gaming_news_1493972685",
+      "title": "Моддер запустил игры с PS2 на приставке Джейсона внутри GTA 6 - Shazoo",
       "summary": "Кооп, рейды и вечерние катки. Источник: Shazoo.",
       "emoji": "🎮",
       "sourceName": "Shazoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU3MtaTFYZW5pQV84WTkxenNONXZBeW5TeVhDa3k1SkFiMExtMF9RaU51d05xTlV0QjJUa0o4Mjl1VnBSaE9FM3BjTDVTQ0FqTlJ1T1pGdFRUVG8wS2IwWk1MaGY5cGIyNkV6ZVExQmRhYXM1bWNJSUJzTUY2dTlRSVU2ZUdILTVpeE12UmpIVnlrQ2dvTFJQbmNwZjkxLXFSOE9KMXRDNWhROWlEM0dqSHVpYw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQThNVFNFVENBQnZmZGtLTnoxeThlRlgtMlhJRkFDTWxDZC1nZTQ0c09Yck1SUG84aF80M2pVWjRwMnptOWJMa0l2cmphVnBUM2ZELVdOcUpITHh3WVN5WHE4WDh2RUpwczVkc2J2ZHU2MVB4amhWYjV6bngxaWdabnNaV2FEb1RwWlVTVVpfay0yV2Y3QjV1aUZqT1hPdw?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-15T05:00:00Z",
-      "likes": 32
+      "publishedAt": "2026-12-15T09:00:00Z",
+      "likes": 64
     },
     {
-      "id": "p_gaming_news_425855140",
-      "title": "Как выглядит турнирная таблица КХЛ в день игры \"Авангард\" - \"Барыс\" - Sportarena.kz",
-      "summary": "Кооп, рейды и вечерние катки. Источник: Sportarena.kz.",
-      "emoji": "🎮",
-      "sourceName": "Sportarena.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYzR6V1BKNlU0QlExbnVFY2xuakpFczJzbTdnNklXQ1VQOHhxVG5UREowU3Bpd1l3WTF0cTAtNkVUYXFRd3hoWjkyQUp5ekc4MDJfZ3pMWk5ZVUJ5NVVqSlFLU2dDZVpQeEJlUDRxT3VDRy1xX3lFeEJrMUliMGxvekNZRGo0RjNqcnkySVNERm4zRVVSaHpxM3ljYkZCVk4yTVhkaEFia3JhbUHSAbABQVVfeXFMT0FGNFhjYWFUZ29lc0VIcy1qeVZaQmJHQktxYnNBcl9JRFNKajVXNUZLLTlYNXNjdTFUTWVlWjM3NDNyM1kwVWJIclJlV0ZIVUR4S005VkVaaGR3NkdYeTNYWkRETFpXbmZJR0dkQ1AwRWRjTG0xSjRMS0QwZEI3Wmc4dTlMc2VFc1BQZV9zY1RzSDZiRE1RUnZ3Wm4weXVFMXQzeHB6YzY4SVZ0MlltcUs?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-15T04:47:33Z",
-      "likes": 61
-    },
-    {
-      "id": "p_gaming_news_3707592668",
-      "title": "Бесплатное расширение автоматически забирает игры из Steam, Epic Games Store и других магазинов - i…",
+      "id": "p_gaming_news_2320288594",
+      "title": "Nintendo объявила войну игровому мусору в eShop. Новые правила затронут копии чужих игр - iXBT.games",
       "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
       "emoji": "🎮",
       "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNekRPTERNNU1zSEY4ZmdRdzRhYU5icFo4TWhseXk2cDhnY0xhS0NXbGVZYVlVdDNHZ1lTcURrWDlzQWNoZ09kV3hxRXBLMndLTnhMUHZSaFQwY0dZUUFNeFAzLWx1LTdleXJBUkNYLXVzRlJXSzkwYXJPUlpYUFFzckhZdHd1bldsM1pfSVdsTm9icW9yemhZRVhnd1UwQWM4WlFSY1NqbVFvUHZhRGRyRTlJTTRwaS16amMyem92Z21XWGxXck5yUEFNQU93ZlXSAdQBQVVfeXFMTkwxclpLRTJIOS02S1p1R1lxSVpDbnpTSXRpcnhBbHpsa3B3eUVZVjZOWXkxMWIxZ3pLSFFuMmtuQk1aczNYRzhBNXB1S19LR3F3bGpzRmViTFJRcW53ZldManVuZW9kVHRUcVR5N3ZqSmdiRDVwbUJRV1RvT1lvNWhnMlYzc0hmRmdLeklhc2trZVA1RV9kcXVBMTdzS3pHSmdlZkIxNWJlMXZIWjNLVTE0eDdsbnBEQWdGSWxTTXMxTTFrOXNVeVVVSWllRWhlZmRpZ0E?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZEVlZHo0NWMwZ0Jyd0NFbXlhODM2UVpfSlJ3czVlNTZDNHV4M2FKVnVDclc2d1FpcWdjWmtQSm1FLV9HY3JFQlJPeEVXMS1kendqbVlnb25fNV9EVldaR1Zoa3lScmxMOEg2bE9KTmdYT2lfNC0tcDJfSWVIU1g0S0FPck9lSE90dXYzM2ZDdElITXU4Y0k4S3ZjelRqcjg3QlpJbTdDeW80U3BFXzlsdFBUQ1NBeHBIOV94anU3R2duM0QyRG9j0gHMAUFVX3lxTE41a1JZV0hvRjdRWEFRRWRqTUVIOUJwaURxaUo0X1JINy1XajlPdUdoRl9qRllRVEljcHM0VlFzcjR0VDhqelkwaFlJaGFSLUlfVXBDWTA1MHM3Mkl1VGdqVzVhRV9FRzRfWmgzUVV1Z21leEVRTWdjcS1kOTA5b3dXMjZmNUxlWHZfNXVkOXlDU0pCYk9oZHZWRWpXYjYzSlpPelRYRzZzdTVKcFhXZU55SlF4WHd0UHJabFZSNlRpME5SOGU2aXZ5QTBRYw?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-15T04:29:00Z",
-      "likes": 61
+      "publishedAt": "2026-12-15T08:48:00Z",
+      "likes": 77
     },
     {
-      "id": "p_gaming_news_146117527",
-      "title": "Free extension automatically claims games from Steam, Epic Games Store, and other stores - iXBT.gam…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
+      "id": "p_gaming_news_2055867620",
+      "title": "Анонс Armored Core: Prisoner's Vigil поднял онлайн Armored Core VI: Fires of Rubicon в Steam - GoHa…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
       "emoji": "🎮",
-      "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONFNNOVNuRkZWdGEzdDUwZkpOaWNwWVJPNk5HVW5SQ1A2UE12SmJrbEFlUGFiUUItZ0lwVWd0QUVfZjhQWWo3WGtvQUw0aVBWQzFhMUNuUWpCdVZaTFVVMGxaYTBKaEcwZ2xUaTNEcVNSQ1VZX2NFd1Z5M3IzNm4wVXJONmhmZS1rX1R6N2tCMWdiTHViMm16MGNIbzM4Vm9UWElIdFFUSTdLSXRlVmdlNUxMNGxkTlJ6UHJKRFZjbENmSTNIdDgwa9IBzgFBVV95cUxPSWNyeXZvaUVScHFfZkw0UFdlRWMwRE1BNFdlci1zUkRQMkRLRm1kcHUzd2pKblpEUkpHQ1Vxckk5WGNTYXRaU05vQ1NqNEFGQzBEYTlySDdPenJVdVI3Q2IxdUg3M1lzMmFDVVVRTDhKS3hyUFY1QmlKd1lvWTl2b0QyNF9UOGt4QXdYRzJ1UGpsVnljeEFieWNsRVlWRTRKTzEzbXR0X1VoOXJaakczSXR2dDAyQkxKMjAyQ1NkX21QM0prdW9KS3hkcTZGQQ?oc=5",
+      "sourceName": "GoHa.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVElON0ZubzJaWjNOb0hxU2szaG15bzRUMzB6eEVRUGQ0RTdGS2p6X0lMeW8wSW9MeEVXX0xOcThWLTBZRHVfYlhMcmxDVnhUdFRtdHJmUDE4QmJTN1hwUml2aDNnVEhZMU5JdnVrQ1ZBVl9WT3RRQVhtYVh0NUpLVURRRUFzQVFEMmV0V0NibUdKU2JRZmNmRDQ3c0VHZXE4RnNfMlRIMDNFRXkxUUwzbVpTN2pfY2Ns?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-15T04:29:00Z",
-      "likes": 29
+      "publishedAt": "2026-12-15T08:41:56Z",
+      "likes": 27
     },
     {
-      "id": "p_gaming_news_3681792685",
-      "title": "Инсайдер назвал первую игру на Unreal Engine 6 - iXBT.games",
-      "summary": "Кооп, рейды и вечерние катки. Источник: iXBT.games.",
+      "id": "p_gaming_news_1756378587",
+      "title": "«RPG правят миром»: руководитель разработки Mass Effect 5 порадовался триумфу ролевых игр на The Ga…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
       "emoji": "🎮",
-      "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdHZmSDlrd05jWTMwenh2akRzQTQ4N3NhUG5YcTVac2dRQXpoM2UxTWxieVp0NUJsdFNGZjRueXNBRVhGT3hKMnpTT1VsMGZXc2YyaXBkcW1COHhWM2JxbVE4S2JXcDFhX2sxeHdrWmJXV1B5ZkVuU1F4TjZudElqSm9wVXMxYzVpV29vNUxVMWQ?oc=5",
+      "sourceName": "GoHa.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNkpyWEhYa1VGRUR4REFCajFLQW9TME5qaXdWampVeThsa2xoWjBLd2JmbzdodDdzNEtSUi1panNPc1FWeV9lamEzWDF0Q2t2T05fbFh4dFRvWkQ0anBveFVwc0M5c1llU1RBeEstXzlKeFNWYWNacnpPcHdzaHpEeFlEZVJaU0Z2cWJpOEtEV3pTV3dFSndFdjRuWEJ1UWI2ekRvUk1FNTJWbUI5aWFXVGxXWHBsd3BnekVmSzJlbnhfbms5dGE4WVFLWFNVSkpCXzdVUw?oc=5",
       "tag": "Игры",
-      "publishedAt": "2026-12-15T04:12:00Z",
-      "likes": 55
+      "publishedAt": "2026-12-15T08:39:10Z",
+      "likes": 6
     }
   ]
 }

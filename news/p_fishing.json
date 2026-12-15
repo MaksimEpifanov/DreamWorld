@@ -1,9 +1,20 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-15T05:00:19.939694Z",
-  "source": "google-rss+bing-rss",
+  "updatedAt": "2026-12-15T10:00:47.060318Z",
+  "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_fishing_news_3661042300",
+      "title": "Зимняя рыбалка по правилам: сколько крючков разрешено использовать - mstlife.by",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: mstlife.by.",
+      "emoji": "🎣",
+      "sourceName": "mstlife.by",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOazR2b3dNUGVYMTB0Vkc2dHZGS3VvXzk3MERudVczU0pTcFowNlE1ZHA5YW5wenR3QzVxYXdha2hkSG1XQXo5MVNqVTNQV2hXRmdfNDZfOVRWQ1A3VTFCcnoyM0s4UmcyYm9zV1VQLWNwN056VEhEeU42N21Da3k1SVpleHhsdnVUSDZZYWo2SXE0X3R5T3c?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T07:29:29Z",
+      "likes": 50
+    },
     {
       "id": "p_fishing_news_382434094",
       "title": "До 3 кг рыбы и максимум 7 крючков: экоинспекция напомнила правила зимнего лова и размеры штрафов -…",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-14T11:04:41Z",
       "likes": 3
-    },
-    {
-      "id": "p_fishing_news_139244559",
-      "title": "Судак, окунь и налим: какая рыба клюет зимой в Новосибирской области и куда ехать за хорошим уловом",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: НГС.",
-      "emoji": "🎣",
-      "sourceName": "НГС",
-      "sourceUrl": "https://ngs.ru/text/winter/2026/12/05/76809475/",
-      "tag": "Природа",
-      "publishedAt": "2026-12-05T01:16:00Z",
-      "likes": 53
     }
   ]
 }

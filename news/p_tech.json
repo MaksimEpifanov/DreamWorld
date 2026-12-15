@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-15T05:00:19.939694Z",
+  "updatedAt": "2026-12-15T10:00:47.060318Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_1659049540",
-      "title": "OpenAI готовит портативное AI-устройство без экрана - Finance.ua",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Finance.ua.",
+      "id": "p_tech_news_2631343987",
+      "title": "Почему OPPO бросает вызов Apple и Samsung в сегменте дорогих смартфонов - iXBT.com",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
       "emoji": "💻",
-      "sourceName": "Finance.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUjYtZDZSQVJrVnFxQ2JyV0JyMzJOaHMwcFc0OUVLcnY5UVdIbDZad0xqZGNJcFpIVVEzM000aURTd0Fhb0RUZ0hnSGFOdGhULU91aTQtQmdwRnNiR0QyRWQ0RFdzdXgxaXV1cHpaN1dieG9wVmJLYVZvSXhtQTRzUkVLYno?oc=5",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR0tZM3QtUGJWbEtQeVZmbmhEOGNvYjIzR1ZlMnBGcFloX0t3Y2VSVGxTRWpBWm95eDZWRjZMQXFjcjdSNmdwTHlRd0xrelhUa21VMzF1TlZGRTM0RkNtT0ptazNncGplbXVIZHJKRjdSaDFRczAtc3FZcEMwNUFWeGxwbG5PcWoxZ0VtYnhkdWFuc3RfNl9aM2hxdVZvSl8yQ2NmaElFWDRJajZjdnlVci1IYVXSAbQBQVVfeXFMTUdLWTN0LVBiVmxLUHlWZm5oRDhjb2IyM0dWZTJwRnBZaF9Ld2NlUlRsU0VqQVpveXg2VkY2TEFxY3I3UjZncEx5UXdMa3pYVGttVTMxdU5WRkUzNEZDbU9KbWszZ3BqZW11SGRySkY3UmgxUXMwLXNxWXBDMDVBVnhscGxuT3FqMWdFbWJ4ZHVhbnN0XzZfWjNocXVWb0pfMkNjZmhJRVg0SWo2Y3Z5VXItSGFV?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-15T03:08:00Z",
-      "likes": 13
+      "publishedAt": "2026-12-15T09:07:41Z",
+      "likes": 69
     },
     {
-      "id": "p_tech_news_1093642777",
-      "title": "Вышла iOS 27.3, в которой в Siri AI добавлена ​​поддержка вьетнамского языка. - Vietnam.vn",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
+      "id": "p_tech_news_588231552",
+      "title": "VK Видео запустила ИИ-помощника для разговорных рекомендаций - Компьютерра",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Компьютерра.",
       "emoji": "💻",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WWXdhazJneW5LRFJ4TzRMWjVxajVPSVRyaHRkT1VlUlBmdnFhMWtNUzEybTFYYkVmaVExNGltSWZQWEt4NEcwRUVRSTVFdFdCZG9BMWJvbmVKX2pfUkhQell4YVZZQ3dsd1JJVG02ZUdYZC01dDRVcVh3TzQ2Zw?oc=5",
+      "sourceName": "Компьютерра",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQldVeU42OHhJMWlKdzZkNTZGRW1xek1JV19uQmdsaE9NbmF2aExOZVM0UjloMHNJNzZXWjlLeFBuekFmODhjMjRtNTJFcEI4WXZzZjNEZng4bFREMC1ULWp1TlFfRjF2TF82bkNTNUdtMGJudFBrSmx2eTNUYzhnamtXRXpmbEkyb0EyUzBLM1VwS1BVY004cUw1bzdjejA?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-15T02:21:39Z",
-      "likes": 88
+      "publishedAt": "2026-12-15T09:07:40Z",
+      "likes": 21
     },
     {
-      "id": "p_tech_news_3301963799",
-      "title": "Смартфоны OnePlus Nord 5 обновление ColorOS 17 - DGL.RU",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: DGL.RU.",
+      "id": "p_tech_news_4204783220",
+      "title": "Больше не нужно помнить название: в «VK Видео» запустили разговорный ИИ-поиск - iXBT.com",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
       "emoji": "💻",
-      "sourceName": "DGL.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1zbndkUE9NLUlpR0tjRk51UXpzemk1b0tMXzJ3TTdEdkNMTzg2WnZVblJ6TTdHaHZyQU1IZFdmUERVM19xQzFKa21LckQtN2VvaTdjSGMxN1VqNzZrdHhmZy01TlFRWXNBMFowNTdUa0QzOUJESDM3dW1Ndw?oc=5",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObjI3eDZndDNWU0Z0RXNaWVp2OXJZMmVKVGlpMXgzckxOZjloQzlQRGp2ZDl6czhod1NFLTJhZURjRjdzbE9sa2duVUtnZm1ydndzY2M3QlVGdU12X29OUlBVdkF1YTh1Z3Bpd3RUTmtIZHJ0bXNsOGx6bWRvelNMdzVFTTdsVFFlcEdXdG5reTN3MERmU3I0SU1IdVpmZkR1MUtHLWRuUTQ5UmVhdldnZnNsSlDSAboBQVVfeXFMTmU2UHFTZ2sxZ1loUFdZS1l1OUNuQzFEQkRiakhIanpVc3Y4UmI4Y2hDdGNKTFdOa3ZpY3hnT1NwRjFXOENuaEUxUFJ5X3N2WEhrYUN6a29pSTJpbENrZ0M5bWx4Vk1teFpJWFE0YWJFN29NOVhtSVR5NGpnMEpYZGl1RS1iQ1ZLM0oydTN0NkYzZjdzTVJmLUdnYXZFejRSUFlSdWJfejZjdXk3ZVp5NGY3dEhqVmRJTlpR?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-15T02:02:00Z",
-      "likes": 83
+      "publishedAt": "2026-12-15T09:00:00Z",
+      "likes": 34
     },
     {
-      "id": "p_tech_news_1798080955",
-      "title": "Дальневосточные физики разработали инструмент для производства компактных устройств с ИИ - Вечерний…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Вечерний Санкт-Петербург.",
+      "id": "p_tech_news_1724325848",
+      "title": "Apple отложила запуск скандальных ИИ-функций для часов - NEWS.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: NEWS.ru.",
       "emoji": "💻",
-      "sourceName": "Вечерний Санкт-Петербург",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTXlDcjhxRVVnQjkzZVV6bndCNThKc0c1U2E5dmJ1X3MyQm81ZFQyR2tHRXF4QjZ6VXZucEtYQ3gwVEhrN2xmSVVPUWNlTklXSWJaME9kS2tZZ1Z3dVZQMGlMNUhKTlpOY2t4eUxXSlA5ODlyV00zby05VEpELTNXR0dkRUQ0QlQ1WWhUOUdqTmlHOW5WQTlONEp5ckZ6cmRKMTFsZGFxVTlfby1TSUItSmNhRklYWmYyUmFreldldmRaY0k?oc=5",
+      "sourceName": "NEWS.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNWhfek1IYl9HQUVxeG1zOVVKWHphSWpYamZmUHc3RzJrR2lyTlJ1b0JfczlqUlVwdnBvS0NodEhsU1d5ajE4MVdScGxwaFJiZjNPWFl6NHhkOUU5eXJRYnJNNnJXb3FSdV9wb193UzBacEFQak0zUHFIUE1SdDlwU3hCTEU?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-15T00:51:39Z",
-      "likes": 31
+      "publishedAt": "2026-12-15T08:36:00Z",
+      "likes": 61
     },
     {
-      "id": "p_tech_news_2428918479",
-      "title": "Новые наушники Motorola Moto Buds Loop 27 получат камеры для работы с ИИ Qira - DGL.RU",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: DGL.RU.",
+      "id": "p_tech_news_3010536347",
+      "title": "Магнитный «шум» превратили в вычислительную технологию для ИИ - Научная Россия",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Научная Россия.",
       "emoji": "💻",
-      "sourceName": "DGL.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fb0RlSWwzX1NsU2ktd0RWeEdpemw3RFhTWWxvZlM0YmxQQWpZTHgxb1dXUEVVbGhaZGRSOEhLdWQyTnlqYjBqVnJWNmdDSFhGa0V3OGxKNE1kZkdRWGZnQ3RrQnAzdTJycWd2T1lzVjhEd1d0?oc=5",
+      "sourceName": "Научная Россия",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRjFxeURDTmwyRTNmM2ltRVplRjU3dnF4Zkt3b0N5ZHRmZ0s4LV91bW9Xa1EtWm1RaHZlRDFZcmE5QjROZjUzVFNXLUFYeEpCZGpVMnhibF90dzI3RXJlV2U4NUZaSzluckxRMmp6YXJSeFBPQk5LTkpOU3RQMm5WRzVXaldRME1qZzZldWFEUkZBRUJHQTRvZVNQY2J3Z3BmVEFjd3hOSklabGM?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-15T00:07:00Z",
-      "likes": 13
+      "publishedAt": "2026-12-15T08:27:46Z",
+      "likes": 52
     }
   ]
 }
