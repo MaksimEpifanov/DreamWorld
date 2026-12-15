@@ -1,63 +1,63 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-14T20:56:43.629862Z",
+  "updatedAt": "2026-12-15T05:00:19.939694Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cinema_news_1359693906",
-      "title": "Комедийный сериал «Царь – пушка!» о «дублёре» Петра I выйдет в январе - prospect.com.ru",
+      "id": "p_cinema_news_257290143",
+      "title": "Великолепная Джоан Роулинг отказалась прийти на премьеру сериала о Гарри Поттере - EADaily",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: EADaily.",
+      "emoji": "🎬",
+      "sourceName": "EADaily",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPellvZWx2M05EQU1tQXBZNXQxdS1wRlpCanIxZlMwQzJ4UHlTcFkwOW15T1dsUHhYS3JIWlljX3REMzVuQ0picGQyc3dEU2Q5LVJFeU1RVFBIcWRsOTJJTDVYbUd5djBJNWN5MGwzYXBQLUZUV19EZEYtUHlVcmM0Y2JzS0FqZUs3NjM1b1A1bEdxbTIxTzVPX3BFMVg5OWdTOHJaNzhQQTdyVkRmUzgyMk9pMFdHWUU0ZEtj0gG_AUFVX3lxTFBBeDM0Z29rYlRLWmR3eHkxMW9qcmFoVFhsM1JXeGQ2VGxjQUk2UTZDNmt4LU0zbG5RRzFyU1dfNUVMZ1pCS1I0cWl3elJkdUt1Y1Vra0x4ejVXWXgzV1VuRXBZU3N4NGIweFVZaEtoQ1NQQk1ZeXJRREhSYlBmdGVzOWFHMUt0Z3RBaHI0RWliRWdoRXBFdkxnM0hrVE1SRXJxNG5nc0hFT1UwSHhaN25CVWduaElYaDhvOW5FWWdZ?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-14T23:53:00Z",
+      "likes": 27
+    },
+    {
+      "id": "p_cinema_news_3550161688",
+      "title": "Лучшие фильмы 2026 года: от «Одиссеи» до «Обсессии» - Lenta News",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Lenta News.",
+      "emoji": "🎬",
+      "sourceName": "Lenta News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LQWVuVm9zay0tc2hzWUl1UVZ3NjNmeEJlbGFTWlZhblJIZTJwVVdwNXJ5ejZIMzUzLVhhWjRLaFVuTzN0eV80LUpQTVZWeEZfRDdzcldOaFFTaF9kRXBKWlNRRnFDaFl0NHVONU45dkVhZ9IBd0FVX3lxTFAwS1diQ0FrU0hRUGg4QjBpWHZpMzVMU1pqZ2hpaTFNZjdKZ29GWXRrOGxFVHJvaTA0MVhlWWJCUzZxRDM2eFpvOVBTVWpiWFpkQThPdDl3ZFN4NVVWNkx1MWhiOGl0cHk4UTdTd0hoTzZpQXlCcTB3?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-14T21:01:00Z",
+      "likes": 29
+    },
+    {
+      "id": "p_cinema_news_3722978783",
+      "title": "Губы Швецовой... остановитесь - Кино-Театр.Ру",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
+      "emoji": "🎬",
+      "sourceName": "Кино-Театр.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxWXF0MkhPeENkcWZfQWk3UkdYbVgwemU4VGU3a2FJYWRPRDU2Q1RpM2dfaW11UVlpU1Rqc0F6bzQtamREV0ZDV1R4ckNreFo5T21YRlNDdw?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-14T20:25:27Z",
+      "likes": 78
+    },
+    {
+      "id": "p_cinema_news_3856601494",
+      "title": "«Золушку» Теодора Курентзиса покажут в кино - prospect.com.ru",
       "summary": "Киновечер, громкие премьеры и споры о классике. Источник: prospect.com.ru.",
       "emoji": "🎬",
       "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdDdhb0M0bEZZQWZ6U2NlM3E3ZGQxcGZ6Yk84ajVkbEExZzZraE56MkI4bDBmTU5feGpTaDgwVERvaGdNZGU2d285aGZVLXdXV0pRZnBxcTZiaTNjTElRVWVqSkVhNDdKNEt1dEEzT0I1V195MHA1QXRRWDVUaU5obF8yUjRrbXpKMGhCNk1NdWpyRUsxdlBoa0VhTDJFYWRrdnp6QTEtckJVdw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLVhjYlRTU211VnQ2RFVrWUx6Z1U0UjItaUw2Z2MtbEhCQnZFV0U3YmdTeEtVVEhUdm5GZGYyc3BUVHlTUTRwQnhCSXZKUVdzelhMaW14LV96ZkliX21nX1dZTXJQYy1SYTVqNG1USVZjRldta3otNVllZ05nUDBjN3lGeGhPa3VPNzlSSQ?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-14T18:33:07Z",
+      "publishedAt": "2026-12-14T19:43:13Z",
+      "likes": 12
+    },
+    {
+      "id": "p_cinema_news_4138438251",
+      "title": "Европейская обсерватория: документальные фильмы на VOD-платформах - ПрофиСинема",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: ПрофиСинема.",
+      "emoji": "🎬",
+      "sourceName": "ПрофиСинема",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONXRZQ1ZHd1ZuVS1uTldiUmFSU2wtWG5BdXBEamVnTlJfTzJ5ejJ3S25PeEZjN1VNM0RKNTBwd0g0dWhFa1c2eFVGdXJSSTVKM3JSUkNZZmE1RExlbFBFbkJQSDFScC1QMmdNb1djNnNSNll0LWR4QmJUNkx2S042VWpB?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-14T19:38:57Z",
       "likes": 71
-    },
-    {
-      "id": "p_cinema_news_2549311110",
-      "title": "«Гарри Поттер», «Нейромант», «Питт»: 10 главных зарубежных сериалов зимы 2026-2027 - Кино-Театр.Ру",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
-      "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOOWkwT0FFVFNlV1UtT09IWnFHZVJqeUFBaEo0aU1lOUxEaGFVVDR1VnE5dk92MEt1VzhIMGRwTVNMVGM5UUdRNXRaWWFmR3RNUERqZnZTRDVQNEU?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-14T18:22:20Z",
-      "likes": 18
-    },
-    {
-      "id": "p_cinema_news_4181238426",
-      "title": "Михаил Боярский, Никита Кологривый и Александр Демидов озвучили семью Чебурашки - Кино-Театр.Ру",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
-      "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxbWFnLW1IazFUSGl4Z0QwYmNXS2Y4ZzZZUlIzQk10c05uMEtDMldKN0l1eHJ4QVFVc0Rfdjl6Qmx0YjR5ZmhSMWxLQURoTzhGbFZJQ0Q5U3pGNmxhZHlNZFptUEc?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-14T17:26:35Z",
-      "likes": 5
-    },
-    {
-      "id": "p_cinema_news_351251786",
-      "title": "17 лучших фильмов 2026 года: что вошло в список - Novyny.LIVE",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Novyny.LIVE.",
-      "emoji": "🎬",
-      "sourceName": "Novyny.LIVE",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS0s3Q05faXZ4WHoxRktTQkVycjJhX1pOZnRRSDFHQ1N4dnpyUW02eGo2alI1MG1iWnRJQ3FlS3NHVVFWMEUwYTJYakZXNFBvbnZGWEJjNnprM19fOWVwMXp2cUhKNkhSYm1MN0V0X2dZUXJ1ay05bjVTU3RrYzlkLXpKX25tamRWUktJZjZzbEVmeU1q0gGaAUFVX3lxTE9OQUZXdXZqSnBNZmNOSkVWRVc0Nl82V0l6dWJ3UTFqTkpIZnRLaDhpLVdIVkh1S1FtdEFNZ3pUSENIRHdfWEQtTWVUeHZNNzZubWV0d1lod1hUc3FadjhkUFpXVGtQeUtWQU1xV0dFT0VzU2JNTEdJS0hwakZybG5pV2FjS2dzYjcxdjBwaWZxQk1tY2dhdnhTOVE?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-14T16:10:49Z",
-      "likes": 61
-    },
-    {
-      "id": "p_cinema_news_1725498293",
-      "title": "Детективные фильмы 2026 года: овцы-сыщики и три громкие накладки - TVCenter.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: TVCenter.ru.",
-      "emoji": "🎬",
-      "sourceName": "TVCenter.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMms3WW56SmhQZkY4RE9xSzMzUlA2UkhrSi1wLUZXMkRReXJPRWVwRnpVcENFVTc2Q0pGRjFVbnRYLUhjamlXSUowTVIyZURmZDZfWHNLUkxqWUI2WU1BWmR6YWlHUGdxYUpEaTAtN3JveVdkS01yQlE0UnBzRC1RV2dVaGJmVXZWb3dfMEJYeGVYUEd4d2djdHNZRmJqZWM?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-14T15:54:53Z",
-      "likes": 21
     }
   ]
 }

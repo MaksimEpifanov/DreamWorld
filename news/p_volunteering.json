@@ -1,9 +1,20 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-14T20:56:43.629862Z",
+  "updatedAt": "2026-12-15T05:00:19.939694Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_volunteering_news_2119001420",
+      "title": "Брянская делегация волонтеров побывала на Южном Урале - prospect.com.ru",
+      "summary": "Помощь людям, приютам и природе. Источник: prospect.com.ru.",
+      "emoji": "🤝",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdjBEdzlmb2ZNLVhEOGpNODhGbmxJUE5KbXdmRzRHT3p4eTNTeWtTcWdETE83M01La3RKUXdKYS1icy1Qd0didDFOZjV3UXkyWXgtODJBZENRdTNTWkFHNENxcU04a3NxU1BNaGs1bU5DQmMzeHprbUltWjhYcnZ0WUFSVGwxY3FWVE96OTIzS1Y1QzhFbDRteFBPNHZSWkk3NGc?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T17:42:53Z",
+      "likes": 77
+    },
     {
       "id": "p_volunteering_news_12583160",
       "title": "Как запустить корпоративное волонтёрство в компании и вовлечь коллег - Добро.Медиа",
@@ -14,17 +25,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-14T16:12:38Z",
       "likes": 71
-    },
-    {
-      "id": "p_volunteering_news_1407788331",
-      "title": "Илья Щербаков отметил значимость участия региона в крупнейшем добровольческом форуме - Пензенская п…",
-      "summary": "Помощь людям, приютам и природе. Источник: Пензенская правда.",
-      "emoji": "🤝",
-      "sourceName": "Пензенская правда",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVUlJWUk2czFhNl80QUthTXJZdjdnQUo4OGdNMkxCcW9OZGlOR2FBMFNCNVdIUHlKZm5LamVMQ1JHYlF1VTlPdVVaVWZ0WVc5V1o3Sl9hdnExX3dETThHQlhWSDYxdUktZjhFM2luQk5ITmwtVm03WlhZQjBSQmxlUXhCTVU3dnBqMWItOHhLbXVfakY0R0d4R3ZmOTkydW9YWkVBOUdqd0N4ckNVTlRaWmpPOHhHa3I5ZGM5ZnZRNnRSRWl0cGNkVWFtMA?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T14:36:01Z",
-      "likes": 70
     },
     {
       "id": "p_volunteering_news_1412143273",
@@ -49,15 +49,15 @@
       "likes": 18
     },
     {
-      "id": "p_volunteering_news_2114992956",
-      "title": "Представитель филиала \"Чувашэнерго\" – на республиканском форуме по корпоративному волонтерству - Че…",
-      "summary": "Помощь людям, приютам и природе. Источник: Чебоксары.ру.",
+      "id": "p_volunteering_news_2451170225",
+      "title": "100 жителей региона приедут в Тюмень на форум серебряного добровольчества - Тюменская линия",
+      "summary": "Помощь людям, приютам и природе. Источник: Тюменская линия.",
       "emoji": "🤝",
-      "sourceName": "Чебоксары.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbVF3eGtRT09SSUVReFpZbFowT0dCMFNkODdZUnFRWjF4LTlHVDc0UFo0WmRyalI0eUF3VTB6dEs5cUtTWFE1MVR2d1ZaSTBTUVM1WkFUa29QWDkzaGdsbUxGaXdpWnJjMGVjNGttLVZmYzhjdTYwRkRiNjU1bExFN2xvSE5HcFhFdEpOYi1JNFMxY0c2SVlVZWpqNHo3YkktOXNrZkwtZU01Rm5VVmNieFM1M3p5M3RTOVFBdUdlTHV1b1lOc25yUTM2dkhsU29WN1lpdEZn?oc=5",
+      "sourceName": "Тюменская линия",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1Wdzdqd1RpLUllX0tzRlFGOWFGcGVocmpNNTBtc2tVZ1ozNWo3UGhKWjlwdjVpZEtmeGpTTHVtTQ?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-14T13:14:18Z",
-      "likes": 33
+      "publishedAt": "2026-12-14T13:51:00Z",
+      "likes": 80
     }
   ]
 }

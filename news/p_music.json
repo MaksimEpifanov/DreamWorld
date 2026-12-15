@@ -1,63 +1,63 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-14T20:56:43.629862Z",
+  "updatedAt": "2026-12-15T05:00:19.939694Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_music_news_1050086144",
-      "title": "В Брянске рэпер устроил у елки импровизированный концерт - РИА «Стрела",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: РИА «Стрела.",
+      "id": "p_music_news_2747186795",
+      "title": "Собирался дожить до 100 лет. Слава, одиночество и страшная смерть рок-музыканта Криса Кельми - 360.…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: 360.ru.",
       "emoji": "🎵",
-      "sourceName": "РИА «Стрела",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1yVmJoODBDenZGNTh1LVA1cGlpekZmaVl4Nk5STnVEcV9VeVZfeGxaclpiQ2hEdTZya3gtYTRaWUFkRGZt?oc=5",
+      "sourceName": "360.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiNFBFNzBXWVk3RHloZVVRX2dpSGlHbnU0VHFybGJhTk15ZWJFTGh4WHpkbTJpMDZ2WTdGVG8zamdwMmI0X2I1aXdvMHdsd1RxRjFCbENISlNwQVdQVWYxdWtDQ2hTSFBpbnJ3UFlNV24?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-14T18:09:45Z",
-      "likes": 24
+      "publishedAt": "2026-12-15T03:00:00Z",
+      "likes": 54
     },
     {
-      "id": "p_music_news_3275487002",
-      "title": "В соцсетях обсуждают, что певец из Deep Purple живет в доме под Минском. Правда? - Наша Ніва",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Наша Ніва.",
+      "id": "p_music_news_3188138546",
+      "title": "Певица Светлана Владимирская: биография, хиты, мужья, дети, секта, возвращение с того света - 360.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: 360.ru.",
       "emoji": "🎵",
-      "sourceName": "Наша Ніва",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBKTElrN3dfUTRGVzVPNktqNnBsQ0ZOMEcwdzhfY1FQVEdkMS1OX0RzSjZGTEZhOElSLVUwa3pwQVlza3E1SU9QUVVNTdIBS0FVX3lxTFBKTElrN3dfUTRGVzVPNktqNnBsQ0ZOMEcwdzhfY1FQVEdkMS1OX0RzSjZGTEZhOElSLVUwa3pwQVlza3E1SU9QUVVNTQ?oc=5",
+      "sourceName": "360.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WUVdBMG1NblJ0MjFJdXczMFNLRThiYVpZUHhkU2VDblM5OTQ0a21XVFN3UmFnNHd4NS10Q18zejZWSlJYUERjNDFtZjZpeE1EU3hTQXlPQU1FbUVCV2p0RW1qQTRweU1Kb3VoRTNtUXRPM3c?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-14T17:53:09Z",
-      "likes": 79
+      "publishedAt": "2026-12-15T02:00:00Z",
+      "likes": 52
     },
     {
-      "id": "p_music_news_2553852282",
-      "title": "Петербуржцы не могут вернуть деньги за концерт Шуфутинского - neva24.ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: neva24.ru.",
+      "id": "p_music_news_3968449125",
+      "title": "Группа ViVA выступит в Барнауле в новом составе - Вечерний Барнаул",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Вечерний Барнаул.",
       "emoji": "🎵",
-      "sourceName": "neva24.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObXloQzJEajMyaGNNQ0RDRVc4NDl0NHJMM2FIRURfSVcwMm9xU2kzcktieGhHQVYtRGNzT2dSY3Y5clRiU205ZkhReE14X1NSc0dTU2xRSFNJV25JbnlJSm1ENnp3c3czdFNOOExSWUd3RlEtWGpzUGM2eDg0Nl9ydVcxYWk1Y3poYUhacmtkMXB4SkVLYmM0OXZpVy0?oc=5",
+      "sourceName": "Вечерний Барнаул",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdnpRdkQ1NTRHSl9pX2FFbHRFVy03UEE4dDNSbE5NbTh5Rng2blNOSGY1ejc5YjdFN0o4Z2dWZVNMSGR3aEpENnZLU2xNTWcyTC1ZNlhOM29SN1V0RkYtREs0T3FTUmQwdUhzOTVQQXdNOFJ1b0c1UEZSVmF1OGlBbXo3cnVUUlU?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-14T17:41:00Z",
-      "likes": 53
+      "publishedAt": "2026-12-15T01:29:54Z",
+      "likes": 63
     },
     {
-      "id": "p_music_news_3976625938",
-      "title": "Марат Мударисов и группа SpLit дадут концерт в «Свободе». Они посвятят его британской рок-группе Mu…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: 59.ru.",
+      "id": "p_music_news_2518799458",
+      "title": "В 2026 году более 20 новых альбомов произведут фурор во вьетнамской музыке, в их записи примут учас…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Vietnam.vn.",
       "emoji": "🎵",
-      "sourceName": "59.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wQk9uR09ES2dzY1laXzZuQVZPS3VJUFNhT1lnMEprWl9JTFlZdEl5LU1WTzQyb2FuN3ZaREpZQnZEVnBTVnhrMUxvMm54MF9aN1NKa1k3TWFPY3c?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM19VdG1qVVNVYlRFWFdVNTczanBOZkVtY2ozQzg0bi1xeXNRc2NWdl93ODkzQ1RpRWVhN3BmOGRoMU84NnZCTzVHWjdBUGwyUjhoM25jTExDTUdzUFlHbm5PQlBtUllRVjNkRFBxUDB3ZTdyT1JhczB1OVhQZ0R1YjlZeE43M05Dc1lnS0M4ZmJCT01HS0FJNTdkT3YycnBzMU5yUnBrM1JFT09qN3RSN0FR?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-14T17:09:00Z",
-      "likes": 85
+      "publishedAt": "2026-12-15T00:54:37Z",
+      "likes": 6
     },
     {
-      "id": "p_music_news_3654884485",
-      "title": "У Антонио Корнаккьоне и его группы \"Basta Poco\" шесть концертов на острове. - L'Unione Sarda",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: L'Unione Sarda.",
+      "id": "p_music_news_3558484742",
+      "title": "Гала-концерт в Сан-Мае 2026: Эмоциональная встреча поколений артистов. - Vietnam.vn",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Vietnam.vn.",
       "emoji": "🎵",
-      "sourceName": "L'Unione Sarda",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwRBVV95cUxOWUtqQkdJTzBqRlF3TExsaTJkdzBjaXZ0OVJyZkVIMmY0QWRZbmh1TWF6cGNiRXJyamFvZGRqOXZzOUdmV2FfNGhsWmw3SnhIalVlNjJzWWo3ZWF6dThsZXZnX3dlanBWV1hnaV9rNnpBM19NLWhXamRhZFZXWENrQUo4dVhJaG1CNEVyWFUtX3A5Mm5Tdks5VHFZN2FkZE5hRG4wUndFR1Y0Z1ZVVDZhWnhUSUNjQVk2WWZTdGdveFR5U0k5MElmZVg4ZmR5dXdKbTg2aEw2SzJ2cTZQX3BHdjhlWHNCR25oTWVuZ0I5SGM0M0ozR08tQ0VBVjhpdjhXY0JhZTVPSV9RVmNENDg1TWdwLVI4RFhibG5aMHdFVXEzWUlBd1Rna2ZoR1VfSWpyY0Z3am1yRmdFbE92NXBsRkROMS1wLUYtMGh4cXRiamhKeUdKRXJqei1WNEhHaWJ0OHlFNFQ5Y2VwaGxIYjN1ZFhqV20zS3JNS3VYaUdCQzFhTEY3OFhpZWtxM0E3TzZzbDg3U0toYVJFalhmcGszUmNCZ0t4T2Ftcm00X0d2THVrd2daVldMUktpUVowSlBjR1Nld3MwekRtS1RCT0pKeHh0Y3R1NjlEcUY0b0dCdkxRQ2ZjYVVsYU1tNTJBUTRKWHVsTk1HNGtxa0g4Y0xJQ00wejZEWkVzV2Z3VVVtWnJjVy1sWTJZ0gGfBEFVX3lxTE5PSFFsNUxyVVkyWEdNTHNabzM2cm5pOFc0dFpFQ0lSWkJQZHZSNVNRYjgwZHlLSGhhLVF0cjE2Y3A4ZGVtRVRoYjc4enR6MkZITGsxY05NSzhJRXJVS1hDOU0xc3dweXlCTE9HVmxRd1doWjdFbG5waHVweWkwaHBDWkVUcWtpOHc1c2VTeGd0LVhacVNnLUFVZmxzTXVOWm16Z19vVWliYXI5cGF6SDdQVmdlT2taeDdhcGlMeDZiNWdiaFhHMDVkOWQ0OGdHQ0VuSkFiYkVLZHYwRHRJRVFtUEtIb1VBb2NFeVRYdHhYeFEzMzctUFlWOTVBLTFXQldzVHBkQmhGZFIyN1hWUE1oNzBwNTVzTHB5N3NkTWo5Tjk0QllrcXJub3BzMEVLOUF3OHJsOHVNMzJrRVpkbm1McDhWS1dMUHJLdDVqVmRGQlUwRHlLaFZKV1Z0UmVndWJxeUJpMFJuRGdYU3RxU3hCTzRxOTJtdHg0cThaZEdpVGppM3VSSlEwMHFmOTFzMjR1eWFHb0pYMGgybFN3TUVuaEhuT1NRNFo4WVdFRHRIcXBMdGtoQnowMTZ0UHBUZzIwckRIcFMxenZxeDdvczNnQVJ6LXhBOW1pZGxFWm9CNG1WY0hKSUdjZms0am51ZWRvcm1vdHoxVDliUFZmOE1lOUJqbDROdzBXcVltZUwydk8yc2RPcHpDOUhzR2lzaw?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVzJFSVd5VnFRVTlUQjJFX2lLNC1OdDByNzdZQVQ4UFlnOFBXcG1DSGVGOGpfcEhjX3VrWWViUlNUdTNNa3UzNlVnUWpld2lSWGNVODg5MklWTTY4RkliWFZ5YV9Dbl9va0dCTGdWUVBWWDlMN2JseFRSYnVpRkw0YlJGVnl4Q3h3cW8xNHluNEJTcEFUMHN0UQ?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-14T15:21:51Z",
-      "likes": 49
+      "publishedAt": "2026-12-14T22:13:55Z",
+      "likes": 67
     }
   ]
 }

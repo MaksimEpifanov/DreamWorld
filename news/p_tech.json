@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-14T20:56:43.629862Z",
+  "updatedAt": "2026-12-15T05:00:19.939694Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_3902171451",
-      "title": "В ДВФУ предложили новый принцип вычислений для искусственного интеллекта - Компьютерра",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Компьютерра.",
+      "id": "p_tech_news_1659049540",
+      "title": "OpenAI готовит портативное AI-устройство без экрана - Finance.ua",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Finance.ua.",
       "emoji": "💻",
-      "sourceName": "Компьютерра",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdjdqTnJTb2kzWlB0VE4xOElNOVZ6RHc0XzF2cVh6TU51bmY4QnZ2X2VwM0hkTjZKSmhUX212ZWZXRktkN2l6THVXZkk0ZTVxZUxZX2JQZnNOSFI3bEZPOV92TDF5S2hLOFZDaWRHYlhLTVpHOWEwdFo5S1plYnlzZjFsOS1mN0cydnVfSDdkUXpMZWJTa29sbmZfOXhHMUlyMXRaMXV2dnVSUThVRXN3?oc=5",
+      "sourceName": "Finance.ua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUjYtZDZSQVJrVnFxQ2JyV0JyMzJOaHMwcFc0OUVLcnY5UVdIbDZad0xqZGNJcFpIVVEzM000aURTd0Fhb0RUZ0hnSGFOdGhULU91aTQtQmdwRnNiR0QyRWQ0RFdzdXgxaXV1cHpaN1dieG9wVmJLYVZvSXhtQTRzUkVLYno?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T19:52:30Z",
-      "likes": 12
+      "publishedAt": "2026-12-15T03:08:00Z",
+      "likes": 13
     },
     {
-      "id": "p_tech_news_994719865",
-      "title": "Смартфоны Huawei, Xiaomi, Honor позволят отключать рекламные идентификаторы - Anti-Malware.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Anti-Malware.ru.",
+      "id": "p_tech_news_1093642777",
+      "title": "Вышла iOS 27.3, в которой в Siri AI добавлена ​​поддержка вьетнамского языка. - Vietnam.vn",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
       "emoji": "💻",
-      "sourceName": "Anti-Malware.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OMVpqRmtRdDRNRmdNYXFwOVE2S3pIN0pKdUlTRGxVLXRScTJETGpqenJwQy1Da3RiemFfbnlZd0xEdzJrcTZQcGFmTnB1dDRKbGc2YkF5ZVBvSjQtdHNQalQ2eXRuRjTSAWxBVV95cUxNSllmZERFVTV4SWZsN1ZrOFRWTHRiLWdMZy04WkVDd3dFUzZvUEtEZFBTNnJveE9RX21XZUtOZng5N19lSDhCaXJlbklTcHByOFN1RXJ4TmxiZFdEWFYwX0E0alpKZ2N3eGRZeUQ?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WWXdhazJneW5LRFJ4TzRMWjVxajVPSVRyaHRkT1VlUlBmdnFhMWtNUzEybTFYYkVmaVExNGltSWZQWEt4NEcwRUVRSTVFdFdCZG9BMWJvbmVKX2pfUkhQell4YVZZQ3dsd1JJVG02ZUdYZC01dDRVcVh3TzQ2Zw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T19:18:27Z",
-      "likes": 73
+      "publishedAt": "2026-12-15T02:21:39Z",
+      "likes": 88
     },
     {
-      "id": "p_tech_news_1709504350",
-      "title": "В России запустят масштабные испытания смартфонов — Роскачество возобновляет проверку мобильной тех…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
+      "id": "p_tech_news_3301963799",
+      "title": "Смартфоны OnePlus Nord 5 обновление ColorOS 17 - DGL.RU",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: DGL.RU.",
       "emoji": "💻",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVlliRFhkdUNtTDB6dkQ1TWdTZkJhWUp4U19ramE2WFkwbm1aWXF5dWVJYklOaE9IZk9QQTVRcVFWWVY2NXBVS1JmdEdndnNPV0lXM1BiVnE2aEhkeXNKRDBSSDJsbDZxaHRHNmh4RUVVSl8zUXI3YngxZHRPUmp1RkVfZmUxdHhXdUVYanhkb2NtNnlDaFZDUTBtcXZzemRRdVI5dWg4dWpoUUNkQ2JlQ0hmcEZyaTZ0VWVXelZXUS1QSlRYMUxfTFBUODI4LTIyQVNILWRmWjBCVXNhRFHSAeMBQVVfeXFMUDhpdDFsbDNabE1TS05LMXR0ZXIxcHYweTMzeHBGNkRHWnpQckI5Z3dxWUpQcDB5VkVlXzBjN0NOUzlrRlVudUJuNVJzZ0tvOUtuT0gtVEJBVGlYazdVS09GbDVnNExaQVZuRVVZZ2xWUFFQb1FIcGljanA5RmN2REw5VzhZNDFSdlBZRWZRLVh0dlZneHN6TEtXUkJid0pPQUgwX00tNUxRT3Fpbk1zc0hBakg1YUI5bWk3SXdTVmZNSzk1ZTEybGtRS0NhMUNDLWhhTnV3REMwdDA0V1VTZ0Z4R2c?oc=5",
+      "sourceName": "DGL.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1zbndkUE9NLUlpR0tjRk51UXpzemk1b0tMXzJ3TTdEdkNMTzg2WnZVblJ6TTdHaHZyQU1IZFdmUERVM19xQzFKa21LckQtN2VvaTdjSGMxN1VqNzZrdHhmZy01TlFRWXNBMFowNTdUa0QzOUJESDM3dW1Ndw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T18:29:00Z",
-      "likes": 68
+      "publishedAt": "2026-12-15T02:02:00Z",
+      "likes": 83
     },
     {
-      "id": "p_tech_news_2326029579",
-      "title": "Новинки Apple 2027 года, что ожидать в каждом полугодии - Pasquale Pillitteri",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Pasquale Pillitteri.",
+      "id": "p_tech_news_1798080955",
+      "title": "Дальневосточные физики разработали инструмент для производства компактных устройств с ИИ - Вечерний…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Вечерний Санкт-Петербург.",
       "emoji": "💻",
-      "sourceName": "Pasquale Pillitteri",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWjM0Qzkzb002LUUzbFJpNTAwR3VoR3NFLWZ4RTNoWVhCOFlRMHotRmVrTmdzdmVTaTJtb19Nd3gzV0pYbWZMWnpabGU3R085QzFaMElDWjdfYzdLZnplelVhUjFwOGw4WXFSR1k0cUJVV1hId0tBSDhObnJrRXJFYnpQMmdLNUdMWHc?oc=5",
+      "sourceName": "Вечерний Санкт-Петербург",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTXlDcjhxRVVnQjkzZVV6bndCNThKc0c1U2E5dmJ1X3MyQm81ZFQyR2tHRXF4QjZ6VXZucEtYQ3gwVEhrN2xmSVVPUWNlTklXSWJaME9kS2tZZ1Z3dVZQMGlMNUhKTlpOY2t4eUxXSlA5ODlyV00zby05VEpELTNXR0dkRUQ0QlQ1WWhUOUdqTmlHOW5WQTlONEp5ckZ6cmRKMTFsZGFxVTlfby1TSUItSmNhRklYWmYyUmFreldldmRaY0k?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T18:15:19Z",
-      "likes": 70
+      "publishedAt": "2026-12-15T00:51:39Z",
+      "likes": 31
     },
     {
-      "id": "p_tech_news_65061871",
-      "title": "Apple готовит четыре новых устройства с ИИ на 2027 год, в том числе умные очки и робота - 24 Канал",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: 24 Канал.",
+      "id": "p_tech_news_2428918479",
+      "title": "Новые наушники Motorola Moto Buds Loop 27 получат камеры для работы с ИИ Qira - DGL.RU",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: DGL.RU.",
       "emoji": "💻",
-      "sourceName": "24 Канал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdFppLW9WT182UW1lYjAxVWZFaUtyb2pPNTFDcm5ySHIxd21MaFZKaEF5WTJKWlU4ZzZGcVp1aWlhRzlGakxPeVZSZ283S3Y3elhBOGJmZ0RPU1NNSWF4Y2YwVFpGWVBwcjEzd3pIRGt0RDBCTWFuYzRFNU1TMl92MDdTcUJqNW5GMHBtMXNjR2w2bGFzT2I1VmVNelJOR2ZieEI5UNIBpAFBVV95cUxOdFppLW9WT182UW1lYjAxVWZFaUtyb2pPNTFDcm5ySHIxd21MaFZKaEF5WTJKWlU4ZzZGcVp1aWlhRzlGakxPeVZSZ283S3Y3elhBOGJmZ0RPU1NNSWF4Y2YwVFpGWVBwcjEzd3pIRGt0RDBCTWFuYzRFNU1TMl92MDdTcUJqNW5GMHBtMXNjR2w2bGFzT2I1VmVNelJOR2ZieEI5UA?oc=5",
+      "sourceName": "DGL.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fb0RlSWwzX1NsU2ktd0RWeEdpemw3RFhTWWxvZlM0YmxQQWpZTHgxb1dXUEVVbGhaZGRSOEhLdWQyTnlqYjBqVnJWNmdDSFhGa0V3OGxKNE1kZkdRWGZnQ3RrQnAzdTJycWd2T1lzVjhEd1d0?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T16:30:00Z",
-      "likes": 19
+      "publishedAt": "2026-12-15T00:07:00Z",
+      "likes": 13
     }
   ]
 }

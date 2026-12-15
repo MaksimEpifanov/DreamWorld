@@ -1,9 +1,20 @@
 {
   "planetId": "p_esoteric",
-  "updatedAt": "2026-12-14T20:56:43.629862Z",
+  "updatedAt": "2026-12-15T05:00:19.939694Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_esoteric_news_3824458441",
+      "title": "Время снимать сливки: 4 знака зодиака, которым Солнце в Стрельце сулит абсолютный успех с 16 декабр…",
+      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: 7Дней.ру.",
+      "emoji": "🔮",
+      "sourceName": "7Дней.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWGJPeEhpTFdlNjl5ektLZnZ2SU45eTFsb3VKLThndEhrTnc1VzVqZGE4Q01GUS15aEw1aDluUk4zUENlNnZIdXBUY2dFMUw0OHcydG1hclpGbU1kMEREM3dhaV9GVFo2MnM0Y3diZlpCcDhUMjZZd205Z0Eyb3NRd0d1TllqOHhLdGFuM1N5ZExSbmV6WDgxY2lpWHg1Y2ZENVFLN0RGRUJId3VpamhUNXRuZGRJZ2VPbTBTM2cyNnF2Q1dUdHdjUEZyNDNBM3d1M2hV?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-15T03:41:23Z",
+      "likes": 8
+    },
     {
       "id": "p_esoteric_news_4150012025",
       "title": "Гороскоп на 15 декабря по картам Таро: Тельцам - непростая ситуация, Рыбам – завершение дел - УНИАН",
@@ -47,17 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-14T12:34:00Z",
       "likes": 35
-    },
-    {
-      "id": "p_esoteric_news_845197008",
-      "title": "Неделя испытаний и новых возможностей: астролог Катерина Соловьева дала прогноз на 14-20 декабря -…",
-      "summary": "Гороскопы, медитации и разговоры о необъяснимом. Источник: РБК-Україна.",
-      "emoji": "🔮",
-      "sourceName": "РБК-Україна",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOGZNLU5QNmlGbXpSWGE0TXlzdC1ERkM3bm5yNGNUQjBCRGdUeUVLNzBnY1JMc0h3WmxrUWdfMTdwcnhWOGJNQmphUW5ic2c0VmZ0dVFQREYxMC1FdndlcFAzNlh6UGR6YmIwbG5YazlaM0cxTmFtUkwwU2N3QW5fVXFVZWJMTnhUV3ZlNmNtTDg5cS1HVnlXTFZJOWVJbWlJY2Yw0gGoAUFVX3lxTE84bVk5aC1xTlZqeWVmYzFWMU1MaTR2Y1hvVnJRZl9IdkVfdkE5TlZzYzhxM1NUUm0zdjNSX2lUR1h3U0NVdmQya0VMdFB2TWpaUjJzMFY5NHZZU1pNV213blA2cVdnR3IyV1UxUkRrOXVSdGZ3anB3eUN3VDY4VGhYQlAwYUtyUTl1UkVDdHpYZ3NOdXNKbExhQmRMMVlnMmNZUnFMMGY4SA?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-14T12:03:14Z",
-      "likes": 65
     }
   ]
 }

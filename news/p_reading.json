@@ -1,9 +1,42 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-14T20:56:43.629862Z",
+  "updatedAt": "2026-12-15T05:00:19.939694Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_reading_news_3169453559",
+      "title": "В Казахстане зафиксировали рост числа читателей - Mustafin Magazine",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Mustafin Magazine.",
+      "emoji": "📖",
+      "sourceName": "Mustafin Magazine",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdm9RUnJENFJXaUNfVXl5SGM2M0ZkOTNCekNyZDkzY3pXWGFZcGF1RUtEN1lfX2lwVThaLW4xbGR0engxb1I3RkJ4VklFLWxsdXFPMkNPWXM2U25VRTgydldqRVFZa1YxbDdvUUpJWUZuWFRaSXJPbThNeVZpOGhyTV9aSUdlMHRpVDJ4ZUZR?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-15T04:01:45Z",
+      "likes": 40
+    },
+    {
+      "id": "p_reading_news_242519492",
+      "title": "Можно ли было иначе? Вышла книга о поворотных моментах истории Казахстана: 15 декабря 09:01 - Tengr…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: TengriNews.",
+      "emoji": "📖",
+      "sourceName": "TengriNews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLWtORUl2OC1USDBONGhwMVZ4VjRkZzVHOVo3anJNdFVLZnNXSVctaFNtQkpLLW5lVDlfVWdGeWstaFFXaGZ1UWRyQ29xZXE5a0FpRlJUT1lBLTBxTTlSdDJOeUpWSDBxTk90MUZma1VvTS1pODhtN3R5V0NYZTNTVHZnUjM4bFBzMGRnNWpGdmFGcU9HR3VQYWtSY1pDU0U?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-15T04:01:00Z",
+      "likes": 70
+    },
+    {
+      "id": "p_reading_news_2655601972",
+      "title": "75% читателей выступили против введения платного сопровождения автомобилями Госавтоинспекции - pros…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: prospect.com.ru.",
+      "emoji": "📖",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNLXdENC16MUZ1VjZxMEMwdzJ5REhaRFZndDZjb0szSE84Zy1jMGFHc2NVSmdFdS03ZkFIVE5vVGRXU3c4NnVDREpOMGNtdklqT1EtUXVUM0liSGlJblFCZVdRbTVmYjdCRGNvSDNWSFB3VWdUSE0xejdIRUwtMHJ1ZTNDa3daMFRYcElpWldycmw3Y0ZlYm9NbFBNeVY5Zy1namFMUm5PX1FMZ1RIa1dJX1ZuaktBNnVoak0yX21MZDBaT01QQUFjdGtJVTYzWGdtMTFUWA?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-15T03:12:52Z",
+      "likes": 8
+    },
     {
       "id": "p_reading_news_2960769842",
       "title": "Химия, Япония и Ильяхов: библиотеки Верхней Пышмы назвали главные книги года - GOVP.info",
@@ -25,39 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-14T15:23:00Z",
       "likes": 67
-    },
-    {
-      "id": "p_reading_news_424724380",
-      "title": "Как все начиналось - Литературная газета",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Литературная газета.",
-      "emoji": "📖",
-      "sourceName": "Литературная газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxc1kzMFAxQTJDSnhyVGlFdVN2N3pZajk0YWNmT01HeVVZZW5PckktaHU1bnQtenUxZTVPQmxMT2k3V3FlYWo5cmtQY21NQ1h6?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-14T14:49:42Z",
-      "likes": 84
-    },
-    {
-      "id": "p_reading_news_3782517497",
-      "title": "Почти 5 млн читателей: как в Казахстане развивается культура чтения - GOV.KZ",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: GOV.KZ.",
-      "emoji": "📖",
-      "sourceName": "GOV.KZ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNZWFkbjlzeWF1YkFqZ3prMkpUM0VlR0t6aTRsdXN0eldlNDhYODN6aGpyN1J4OXIxdGVFS19jOTZTT2lDaHdtTktISXRXcmNhNEo0Y01pM1llQWRraHFGc3V4U0h6VmtycGw4UmNn?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-14T13:46:31Z",
-      "likes": 70
-    },
-    {
-      "id": "p_reading_news_2455825560",
-      "title": "Спрос на книги о долголетии в России вырос почти на 50 процентов за три года - spbdnevnik.ru",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: spbdnevnik.ru.",
-      "emoji": "📖",
-      "sourceName": "spbdnevnik.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVngxMV8zU1VrandyZGp0SGhNYXpwQ2tjODVTblBhUGRZVm9UZGJuSG0yLXd0ajFrUGRSajJld1Z1N2g4MU5ZQlp3VlpBcmFfbFhfUVdSam1icHJjdXppN2VUSlY1S1l6OFU5eVR3ZllXQzBCZDlSZnFIbXlMWWw1X1FqMl9oMUwtUTlvOWNrV3luX3Y4Z2dUUXA2SWpaUF8tYnRvUlJCNA?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-14T13:14:46Z",
-      "likes": 31
     }
   ]
 }

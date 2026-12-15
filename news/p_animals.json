@@ -1,9 +1,20 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-14T20:56:43.629862Z",
+  "updatedAt": "2026-12-15T05:00:19.939694Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_3162402109",
+      "title": "Неизвестный выпустил дробь в дворовую собаку на Сахалине, животное частично парализовало - Сахалин-…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Сахалин-Курилы.",
+      "emoji": "🐾",
+      "sourceName": "Сахалин-Курилы",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQlNxQ2J1TFkza1BrWWgxVTJUWFJZYmMyRXVORHk4bUFzUlU2MjJaYmhhUERqWXE4MUhvUVRaSWg4YkVuUmtsQnBidnNRbmZ1NDlSM19YRFBpMnRBcF9nZHFRTzFpMWFyZkt4U2lUMHExazdEczlkd0oxRFhJUkRQUDd5cjJPNFZPd2RWbDRPUEhiSW5VZDlqYXJacWhQbVdXWHdwd1hSWVAzam9sZGdscloyU2JWcXF2LTRwMC1MLXczX292bVUtWDc1QnE5TFhOeWc?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T01:17:28Z",
+      "likes": 62
+    },
     {
       "id": "p_animals_news_1724803936",
       "title": "Хаски Незабудка из приюта \"Малый\" выбрана зимним символом сервиса \"Моспитомец\" - prospect.com.ru",
@@ -12,8 +23,30 @@
       "sourceName": "prospect.com.ru",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNDROYmFDZmxTck1TaUVuRFpDV2JOLTlmbHc5WjZXMnhsNVkwYTBpc2dmcGpRQmlGeGg0RURRWkdFTkpQTTItWjh0NzgzV21pTG4wVTVycmhrbzJ3S1lqNFBwV1BpLVdINnJnUEl2T2ZMa2FjZEl4SEJabU92Q0c4b2ZxSU5PYjRjSFBtRWV6SU5rYkR1MGV2Y2poRFhTWllTWmlqSlFLVDlsZzFqRXZjcmV5bl9Kb3hudnc?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-14T19:20:23Z",
+      "publishedAt": "2026-12-14T22:42:42Z",
       "likes": 75
+    },
+    {
+      "id": "p_animals_news_2130108496",
+      "title": "Три кота и одна собака вступили в борьбу за голоса в ФОТОконкурсе - Новости Лаишево",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Новости Лаишево.",
+      "emoji": "🐾",
+      "sourceName": "Новости Лаишево",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQU9FODY0LXM1MkQwVHIxUVoyTTE2bm90eHF1bnpEZWlocldmM2FXQzRCdmJwd0REREhIdVVoWGFPaUtfSUNOUGthQlBxaU5xbWFBenJWODMzSi1EVW5zU0J2eEZBUkh4VENaM3NWRlJlTkduN29KaDZoQmNLeUg3Z3k1NUZrbWFsMGZxaERLSmRQSWpockZlcXZIN3BRUmVfLW9RcUZYQQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T21:42:18Z",
+      "likes": 28
+    },
+    {
+      "id": "p_animals_news_4109922788",
+      "title": "Вибрации от транспорта и строек могут мешать животным слышать, считают ученые - prospect.com.ru",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: prospect.com.ru.",
+      "emoji": "🐾",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS1dCQ2x3Zzl6U1FobFo4SlVzd2N1SnU3Uy1uNWdIV3RMQ19WQmI5Yk1kd3J0ZnJIZjNFYW5KanNHV2JBNjJXTGlCZ3Q5YkdGUlExMDZjUTJ0Mmhjb1Z3LTNYNlQ0cmFlYkozU2s4dlAzbjgteDNHUDExcTdnOUM5VTJYYVkzd05GNzNaNzg2T2dEcFduM3Zpa2lzZFpabjhSUTY4UGMxZm8weFBORHNFMWNLanhkTDdvZGFVNUZZYw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-14T17:52:53Z",
+      "likes": 74
     },
     {
       "id": "p_animals_news_1645306879",
@@ -25,39 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-14T15:11:11Z",
       "likes": 46
-    },
-    {
-      "id": "p_animals_news_2643425217",
-      "title": "Приют для животных в Ленске держат жители - Говорит НеМосква",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Говорит НеМосква.",
-      "emoji": "🐾",
-      "sourceName": "Говорит НеМосква",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yVXhWMV9kOFJBOHROYy1VbzFteEE1VkdSazdfcHpKbS00SHpCNGxORVJFemw0NFdMZDhmUUdUTG5rSXBveVoxRWx4eC1sYkVrM2Q3ZmNGLVd5ZjV2MnFQWmZuSFg3aWl5WXRhcXducFdvdS1KMkQ4?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T13:49:05Z",
-      "likes": 26
-    },
-    {
-      "id": "p_animals_news_186809374",
-      "title": "В липецком приюте для бездомных животных открыли ветеринарный кабинет - НИА «Экология",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: НИА «Экология.",
-      "emoji": "🐾",
-      "sourceName": "НИА «Экология",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5JUVNIaGJfVHVBdzJadk1EcUFoMVdJQ3ZQSF9waVVPeThaOWRCZHZ5aWd1NjFreWdjUnQxMkJGMGFWVTRYUVE4S1Fn?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T12:29:03Z",
-      "likes": 43
-    },
-    {
-      "id": "p_animals_news_3936677958",
-      "title": "Укус домашнего питомца: в Красногорске оказали помощь пострадавшему от кролика мужчине - REGIONS.ru",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: REGIONS.ru.",
-      "emoji": "🐾",
-      "sourceName": "REGIONS.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMHRfN0ZqNFFTeEF2dTE3bkNpNV9RRDZfU3lfY1dTZldQclBBUVFucUk4WEJyNkhRQ0UzMWgxVDFhc1NVeDZfRXFSLWtpbTFWdXlheGd3YTlqb0w5cHBCV0NaQ053NTRodkRiZ1pVenMwMC1IcmM1dC1mc2FZd1Q0Z2RhQXB3TGkzYkVSMVctOVJGNDdWeVpCcDBLOEtSNm1WMXF4VVI2cWliS19uQ3pVZUI5REZYU1E4eGdEdEQwejRxdC1ESVVKMHRaTHRKQXdJMTYweQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T11:34:00Z",
-      "likes": 86
     }
   ]
 }

@@ -1,9 +1,20 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-14T20:56:43.629862Z",
+  "updatedAt": "2026-12-15T05:00:19.939694Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_collecting_news_2783939982",
+      "title": "Владельцы физических биткоинов Casascius вскрыли монеты на $31 млн за день - Cryptonews.net",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Cryptonews.net.",
+      "emoji": "🧩",
+      "sourceName": "Cryptonews.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GX0ExdFZiUGZkSzJOaC1PLXdVVVJuYVJlX1h2dGFfdWNIb0dIaGtrSVhVYk5nRU5sTEM1UGt3SnM2Tk5ocm9HS29ZUnppREVwY1N2Zl9uR1VyLUw1?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-14T19:01:00Z",
+      "likes": 43
+    },
     {
       "id": "p_collecting_news_2124032726",
       "title": "Наследник нефтяной империи, коллекционер любовниц и Rolls-Royce, враг собственного отца: как жил гл…",
@@ -47,17 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-14T12:08:00Z",
       "likes": 45
-    },
-    {
-      "id": "p_collecting_news_173670297",
-      "title": "В Елабуге представили редкие чугунные скульптуры из частной коллекции - Газета Новая Кама",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Газета Новая Кама.",
-      "emoji": "🧩",
-      "sourceName": "Газета Новая Кама",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObC0waDZKU29xTVdIX3JiMkhocmF3Qm9GSTRsTUhHbXhoVktGM2ZwTWhmc0hPb0hLRkdUcTJBeDE3cnR4ZEVBQUI5TFZUbmlrbGRHSVRFRFdFRUhSVll2WV9GektpWmV4dVpWdDhrMWd5VjlkQk8xZG91LXFycktoNmJ5NHBBOWxlNnd5ZDVPVklvZ1BSMzVxWWxnWGp4dndLSjVneS13?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-14T11:46:33Z",
-      "likes": 67
     }
   ]
 }

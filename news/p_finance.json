@@ -1,9 +1,31 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-14T20:56:43.629862Z",
+  "updatedAt": "2026-12-15T05:00:19.939694Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_2793769613",
+      "title": "Социальный щит или ставка на будущее: ЕАО расставила приоритеты в бюджете до 2029 года - Правда.Ру",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Правда.Ру.",
+      "emoji": "💰",
+      "sourceName": "Правда.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11QTh3al9mUE1YOWx1ODZydXpMSUQwTGc5M09WZ3ZIRXB2akJGR2NZLU1jYy03amQxa3dPT0dSQWdOR0JwTUgxbVlOVUNuWUUzNXZvai1SWnp0dnFzM2N1N1RIV1ZNLV9yVXI4aHk2bEg5T0ktNGc?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-15T03:48:00Z",
+      "likes": 15
+    },
+    {
+      "id": "p_finance_news_3801490170",
+      "title": "Компания Aeon планирует увеличить свои инвестиции во Вьетнам до 4 миллиардов долларов. - Vietnam.vn",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
+      "emoji": "💰",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYTctblhBdFpUa0N2ajFPR2o2VEktbW5HSzVuNzZfazlocEZwbzl0cS1QbXNvREY5UXlTNmxOQXZSbWtxQUJsbDczX3VMaUVqZkZlRjhpSjV2ajNCTVJEUFk0Zk9JdUVZSlY3STVzZHczcG5uLXhtSll1TkF0SjQyQml5ZjlnQjQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-15T01:27:51Z",
+      "likes": 20
+    },
     {
       "id": "p_finance_news_184542712",
       "title": "Почти годовой бюджет Ужгорода: в Киеве планируют реконструировать путепровод за 2,3 млрд грн - Мінф…",
@@ -36,28 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-14T10:56:31Z",
       "likes": 5
-    },
-    {
-      "id": "p_finance_news_886066349",
-      "title": "Викторина «Загадки под елкой» в Москве 19 декабря 2026 - Мои Финансы",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Мои Финансы.",
-      "emoji": "💰",
-      "sourceName": "Мои Финансы",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcDJKeWYzeE55X0NtWjA0TVZBM2VxSlotM3R1UHpkUGc3SGNkVENyamQ4VFdkSDc3VURqanVsZUJNRG1lU01fZ21HdUt1bWdlLWFBQjdqS01PWkNFWXF5Xy1Sb0VZY0ZIY0pwcFlRX2Y4Y2ZDMGtEdU9nWV9kV0pLTjIwcU9wV01LbV9zaWhQR1pLaXBDZFY0SDlYaDY?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-14T08:26:36Z",
-      "likes": 6
-    },
-    {
-      "id": "p_finance_news_1214933577",
-      "title": "В Екатеринбурге обсудили возможности инициативного бюджетирования для развития городов - Мои Финансы",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Мои Финансы.",
-      "emoji": "💰",
-      "sourceName": "Мои Финансы",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQU1JBSXg0ZDczSzRIQko3UUdCNmQ1NEhnN2dlakdIR20zZUFXREhaRGhxN3NSR0tpUXpTZEZoU0NuS3o5Mm5QMzBiWkJDVE5rOXRWcVlaaEpHeWE4T2d2d3ZWRVA4cnJCbml1UjBqLXMyTzJfUUdqOHZUOU5SdElCSEVQUmF3eE40bjdJVGxhWUdKTUFkcHNrQ0o1Yngwb1ZmU1lPS1RISEk1MFhjMlRnQzRfbTJsWndlbmtGYTZ6SzI0NlZKVzZJV3pKb2lDOFRHOGFfV9IB2gFBVV95cUxQRnFkbnpTczZlYW1WbzdrMksyVFYwV3B5dmpqam4xaC1EN0Vvd0Z2aWdld1lzVlFxYjF4SEFHMVBWdHR5OUhYUUJZNFVVSDYzVGt2QzJ4TWpiVTQxZ2ZmOUk3akJnTF9uWFl5dWVMbE13bThaUHB0T1MyNDJCb2ozZFJhU19JZmk0cktKcTE5bVVsRzhGUUg1R3FMN0hXNU54ZlpnVkYyY3RKNHNRM0tFNDFQNmlRZ3JieGx0RXg5S2dfSzZJXzRjZUQ4VGxfcjhMRFN0Uzk2MXBiZw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-14T07:40:00Z",
-      "likes": 60
     }
   ]
 }
