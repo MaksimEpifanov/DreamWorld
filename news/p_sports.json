@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-15T10:00:47.060318Z",
+  "updatedAt": "2026-12-15T12:47:01.644561Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_2695277144",
-      "title": "В НХЛ новая рок-звезда из России! Мичков поставил на место канадского подлеца - Sportbox",
+      "id": "p_sports_news_1311086530",
+      "title": "В НХЛ новый неожиданный герой из России. Дмитрия уже признали звездой лиги! - Sportbox",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sportbox.",
       "emoji": "⚽",
       "sourceName": "Sportbox",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR1NZTzgxUnA2eGdrVVhyczExY190bGVPQmRVNG9EcnJRNzZ3b2NaRUlmYUc1c1JNSjdtbjl5S0wzTlFWbXQ0RFN2SjZBT0pPUlRCRWNRN2xUZEM1UW1rU0tGTXBBekJrOGZOMTQ3ZVRRZlQwSjFlVmpnWldteFQ2c0h3Y18weXhaTUJsT2xXaEJHcmtDcXdER1hhZzhteVFuUFlBLW9md3NTeUJ4cy1WLVBaZXZna3NvRWMyUFJxLVMwZXdDZEV3SUtMYVk1dmx1bnZMWXo0MkM?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRXVUMk0zLVBFT3hqaGxneUtqQnZGbnQ1ZzJ1bzI0azNCNy0xV1ZLSld3X3BwNUxtb2FTTGdWNGx1VHJLckRjSEJYQlhjaENDTnJMS0pWam8zSS1jbjBXZDlXaGkxekpKRzVHcTBoSHpXS1pVYXVUN0FmT1RIMEs0Qk5GUDlSeHNJQjVBZklNWXZwTlY4aU4tZ0x5bHhITDl2Qkk2dEk3UTVwc1lCRHB3R3N3ajV6RU90RXUyRkdWaFVFU2VfWE5WM3BsemtyNC1EZk1Bb3pLalZTNE0?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-15T09:27:30Z",
-      "likes": 51
+      "publishedAt": "2026-12-15T12:05:58Z",
+      "likes": 30
     },
     {
-      "id": "p_sports_news_3435273474",
-      "title": "Дмитрий Симашев стал первой звездой игрового дня в НХЛ - Рейтинг Букмекеров",
+      "id": "p_sports_news_2213659976",
+      "title": "Плющев: в КХЛ приезжают далеко не топовые специалисты из Северной Америки - Советский спорт",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Советский спорт.",
+      "emoji": "⚽",
+      "sourceName": "Советский спорт",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRFB3OGtHUGtGTXgtQTk0ZkR6cGRWb2Y3elM5VWhWTWNzQ0lHTjgzWkhZQ3ZhWDVvVE1WNG9rQlBfV1d4NG1NUUpiOWtXckRQVFBtbmZ6S095b2R3bDBiNXBic2VqcU45VktzOGpJWWlRR3VVNVhsMk5JMXRjdHI5aVZnWFExVWlZU1Vwakh5VXI1WFE3MUdMeW80VWZTS1V6UU01MHU0TlZUbzNNNWxVUFFMcmc?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-15T12:01:00Z",
+      "likes": 25
+    },
+    {
+      "id": "p_sports_news_3470956129",
+      "title": "НХЛ, расписание и результаты 16 декабря: «Питтсбург» — «Тампа-Бэй», «Даллас» — «Вашингтон». Все мат…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
+      "emoji": "⚽",
+      "sourceName": "sport-express.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTjdwdjFZUTY4SWxFUHBocENJNGt4bFlOUEw5MUppNlpLMDdiRG9YS3dwd3RnOHRPVEM1Y3lCb0tka2RPbHlYSWt4ODVveFM0Vmd5RVdtSkFVb2JTSGFrTUkydzBHMDRKQ3BROVNGMXluSmtXejQ5RkdMVm9pbnczX2tJN2lxSG13VzZUbWd2S0xwSG8yTkgwbG1KSUFnNDhELWhjSUZ6N2RRZ2FWYkRNSWtnaUpoUjR5Sy1TVVN5dXBudy1RaDE3cUx4RUlVQzBLX3JvZmphZnNQVTdWOEt5blBn?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-15T12:00:01Z",
+      "likes": 7
+    },
+    {
+      "id": "p_sports_news_3484206134",
+      "title": "Статистическая модель предсказала, хватит ли Овечкину голов для побития последнего снайперского рек…",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
       "emoji": "⚽",
       "sourceName": "Рейтинг Букмекеров",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ3puOFNDd2d1dFhTLUtNLU5zNlpKZ2xMVFJCdEZ5MnJZdXF1VXQ4SnppRS1uekhPX01uRG96THJ1bDRiSWJWcXQ1LU5MYThiNVAxWXlvUkw1dFF4VG85Z3RXSTJwbjc2TThOaVFHTFNxMlRtRk5xczJYMDhYS3R1eWpqYmxDSHI4c1JrY09BU2p0VFRSeUE?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNc0VHVDhYMFhLeVFhQUNSUmlDNzFxdUcyRV9JWFJpREx1dHFkRTdIRElZd3dmdzFXazdrNjlJMWN3eTh2bFdIamcwNmlDdExmRFNyNkdqNm84R0IzblZtNnZGd3J0Y2tBdThXeDNZWXBIb1VCeE9aQk9aaU1DdTIwN2JkNnVBT1BDRWVHeTRqZWtvSDV0WWhaVVgtOGJZTjRPT2lIc09rSVNrNlNPaWdKUndIRVdjOUJob01KMzJiVXRhQzdXMHBybzVYMjNFZmlrUEpuNkRfWS11SFdxRmllNk5WZw?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-15T09:22:30Z",
-      "likes": 85
+      "publishedAt": "2026-12-15T11:41:00Z",
+      "likes": 6
     },
     {
-      "id": "p_sports_news_4117376561",
-      "title": "Мичков после гола ответил назвавшему его худшим одноклубником в НХЛ Маршанду - Sport.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sport.ru.",
+      "id": "p_sports_news_1943893410",
+      "title": "«Хоккей — язык дружбы»: объявлены команды-победители Международного фестиваля адаптивного хоккея -…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
       "emoji": "⚽",
-      "sourceName": "Sport.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnY5QTlUa1VORDZFcDVpVWZFOEVEN1JrdkJQbXRXb3Y2RkZUc0pXaDFodld3SzlMczVxX3Excmx1QzQ5UjJmSDNnWXF3dUxvSXRnZEg2WHY0RDJvSnZQWHdFTWRnakNZbFBtaWZOUjZWR0Jkb2hkTWxTd2M3MXNXb2gyRXJxY3VkX3B4SW1MMUktV1BYVWd5X0VIeVJMMlNGb2JQcWJWaHFrOEJHZGdNSHM2czlYczFMOHZVdG1GTEc?oc=5",
+      "sourceName": "Рейтинг Букмекеров",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMzZKVDRUc2JnbzlQTGNFTFNUaFNXTnVFbEpmd3Y0OS1CdjNCTnNtRHVIamZDeVF5c0tLZTN5Tnpnd3pKWjM5ZHVfOUJSRE50UjZNNWlPWjlQMjl5TjN4b19vbVN5WnpKalAxR3lSbnVsTDR1WTZwUFQ3YzNhMWVZVTFPRHlGYTVUalRVZnJUVmRfaVIzeXZzUERURU9QMGU0dTFLUVAwTFZwSFFqcXgyUmRaOFU3VGhabEI5X2hMa3l6b2xLdXpDRjhOWQ?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-15T09:15:24Z",
-      "likes": 26
-    },
-    {
-      "id": "p_sports_news_3064524591",
-      "title": "В ФХР заявили, что будут требовать от IIHF финансовой компенсации за каждый пропущенный чемпионат м…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sportbox.",
-      "emoji": "⚽",
-      "sourceName": "Sportbox",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVko1M2VHZGdwc29XOG85SWpfaUg3UFh4UmlnMktTMlQyNUJCdEk1QmFPLXh0MFplaTJCRkhFNXRRd2xsS1o1XzM4SWZ5b3EyVlV6TWU3R0RxRU9FWWo3dk11bS1rWFhTdHI3QVktdDlaUFM0bVdvRFByeHhaWnE1d2k3Wlg3SEZSWGlGT0l5dm91YWNhZ2ZieW5uLUs1SXh1X3JENFY4WnB0b2VZS3FyaHYwNWt5emtqWHpaN1FfdzBaVnFPdlZIV1dBNVlNOEJEa0xKNGdLNW1laUNWaTJTRV94UzF0cmxjMHVLb2tIbk8zdTVBU0VxZjgyalQwQQ?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-15T09:03:28Z",
-      "likes": 55
-    },
-    {
-      "id": "p_sports_news_1723489202",
-      "title": "Оттава Сенаторз — Баффало Сэйбрз | Сезон НХЛ 2026/27 | 14.12.2026 - Rusbiathlon",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Rusbiathlon.",
-      "emoji": "⚽",
-      "sourceName": "Rusbiathlon",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XX09OLTFtMHRuWTY2d3BwSkdzMEZSTi11NzVVMVlEZmhEOHdmSGJ4N2FUUzY0YW1NQjk1NDFaYlozVUx1VVV6VVlyVUJCRzhGcWxsWmR5OEQ?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-15T08:58:46Z",
-      "likes": 13
+      "publishedAt": "2026-12-15T11:25:54Z",
+      "likes": 57
     }
   ]
 }

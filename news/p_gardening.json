@@ -1,9 +1,31 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-15T10:00:47.060318Z",
+  "updatedAt": "2026-12-15T12:47:01.644561Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_443762041",
+      "title": "Занят уходом за овощами и декоративными растениями в рамках подготовки к Тет (Лунному Новому году).…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Vietnam.vn.",
+      "emoji": "🌱",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfODRULUM2VWlpY3RTNFhPVXNQSUIwdDVOYWZmZG1XMmJ5dG9tdGUtYVRHM3pnVk1ScGVlVy0tWUZTX2gyekNod2d2d0dhanpyZE56T2JSQ0k0ZXJkd2RXX1hBOG00bWhXbDFtYXdNcmpja1FUWFFV?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T11:38:27Z",
+      "likes": 31
+    },
+    {
+      "id": "p_gardening_news_3163156176",
+      "title": "Не теплица, а огуречный конвейер: выбрала 5 сортов-чемпионов на 2027 год — хрустят, как наливные яб…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Peterburg2.ru.",
+      "emoji": "🌱",
+      "sourceName": "Peterburg2.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdzl1WC16NnZkNXNXY1Z0SDlvLUUwNGM5Q0p5Y0YxNGhTYkF3c3RyUnRhRUZvVDBHY2ZER3Z0N0pUam9TbzEtb3FSRDZ3eGI4NnNaYjlZV0FMMmp3Z0hNY1czOTh0cV9xMndUdktqMlZGaFZvNXpBODFiNUNta3Zfa21zTVpFaUNkV0FOcFlqSlBEcHdLR1AzSFhQNjlwXzRBNGV1btIBpAFBVV95cUxQdzl1WC16NnZkNXNXY1Z0SDlvLUUwNGM5Q0p5Y0YxNGhTYkF3c3RyUnRhRUZvVDBHY2ZER3Z0N0pUam9TbzEtb3FSRDZ3eGI4NnNaYjlZV0FMMmp3Z0hNY1czOTh0cV9xMndUdktqMlZGaFZvNXpBODFiNUNta3Zfa21zTVpFaUNkV0FOcFlqSlBEcHdLR1AzSFhQNjlwXzRBNGV1bg?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T09:15:00Z",
+      "likes": 40
+    },
     {
       "id": "p_gardening_news_3065689654",
       "title": "Чеснок размером с кулак: огородник рассказал, почему сажает его в декабре - Главред",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-15T00:40:18Z",
       "likes": 57
-    },
-    {
-      "id": "p_gardening_news_4237486760",
-      "title": "Даже в холодное лето дают урожай без теплицы: 7 сортов перца на 2027 год — сладкие, мясистые, сочны…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Про Город Ухта.",
-      "emoji": "🌱",
-      "sourceName": "Про Город Ухта",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8tRldPNjJpRVV4RHREbENJckhTbU9mZ2pIN0JsZUJ4X01wRVN4ZEVyMXN0b0w4eVlNN0J0ZWMtZTg5c0pRdGZEQkVmQQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T23:05:00Z",
-      "likes": 54
-    },
-    {
-      "id": "p_gardening_news_2323915823",
-      "title": "Старые простыни собираю у родных и соседей – 7 способов использовать на даче: полезно даже зимой -…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: KO44.ru.",
-      "emoji": "🌱",
-      "sourceName": "KO44.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBUcnpOWkRvdERNVnVURUE0Yll2OWdWUlZpemhhXzVEdy1WTkpEYm1xQUNSQjFmWFN5cE9DV25ONmluVnc?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T22:30:00Z",
-      "likes": 65
     }
   ]
 }

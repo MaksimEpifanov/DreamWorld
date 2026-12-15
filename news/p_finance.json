@@ -1,9 +1,31 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-15T10:00:47.060318Z",
+  "updatedAt": "2026-12-15T12:47:01.644561Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_4255347384",
+      "title": "В бюджет области заложили средства на обновление сетей Рыбинска - InvestFuture",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: InvestFuture.",
+      "emoji": "💰",
+      "sourceName": "InvestFuture",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTDBRcEFON3IzWWFjd0VJLVA5UUp6U2l6ell5cm1RMnpqbURyb0RqWTRMYTRtT2tHc1NLN2dTQzVNMVF0VmxISnlZbXdlTWhvTGJHeXFNMXBRXy1qTUxGVDUxZ21XWFpHUzRJQ0FLQTZiN0lYdnFCTVhNZVhibmkwRUR4N3MtQmZaMHRxb2FCMHFWQk9UU01ZYXhNMWo2cWhuOVZmSjlQUQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-15T11:01:37Z",
+      "likes": 88
+    },
+    {
+      "id": "p_finance_news_3309577995",
+      "title": "Город Хошимин распределяет более 80% государственных инвестиций, ускоряя их осуществление в последн…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
+      "emoji": "💰",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQekUzTXhYME9URExDZUtfNkd1N0VUOG9mRVc0UHpvc2hNZnAtQ2sxVjZxdVRrMUJDWWRzdlYxY2ZBdE9VV2t1SzRkM29kSE4yTHl4SU83X1VWZ1NScFZMQ3RSeXdBeFlHb25hRlMyZjZmT0taUHlWalN3WUNmb1JJZzFWelBlOENwWWdhQTVlYm5Ed3k3VEd5d0gzS1BHMHc4d2hB?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-15T08:13:33Z",
+      "likes": 37
+    },
     {
       "id": "p_finance_news_3221476387",
       "title": "Финансовые цели россиян на 2027 год: опрос - Финансы Mail",
@@ -16,6 +38,17 @@
       "likes": 11
     },
     {
+      "id": "p_finance_news_87809129",
+      "title": "Инвестиции для государства - Новый Качканар",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Новый Качканар.",
+      "emoji": "💰",
+      "sourceName": "Новый Качканар",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNM2ZMemlUTWljZWJ6WlVSZ1dfQ2UzRjNKM01YYkpuMHV1eWg2alB0ZjlVSnF0Y1FZczZvSlRmeUtfZy0zdEh6bmV6U1o2MUt1VzIwRVZzek9HamZjSGJiRlFaZ3M1TWstWFhSM2VyX2w2U3hacGppMklGcVVYUkhSUHNtZlRTLXFJcmY3VThrMjlOYnQyVmZ4c05wQVZ4LW5vT2k4SGJrRE9jdHdLbWJmTjRBbUYxZjV6WlhESXVxcGplR0kzRWE2T2dKNmRFMTBzQThKbk1MWXE3ZWltWmhFcnMzMm1sYW52RlFwV2tQMUNFQ2ZxcWJWRG1GU1BUN2V3MlhodHQtZUFGR3E5V0ZXOE9EbUhZUTA?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-15T07:32:44Z",
+      "likes": 11
+    },
+    {
       "id": "p_finance_news_2793769613",
       "title": "Социальный щит или ставка на будущее: ЕАО расставила приоритеты в бюджете до 2029 года - Правда.Ру",
       "summary": "Бюджет, накопления и инвестиции без воды. Источник: Правда.Ру.",
@@ -25,39 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-15T03:48:00Z",
       "likes": 15
-    },
-    {
-      "id": "p_finance_news_3801490170",
-      "title": "Компания Aeon планирует увеличить свои инвестиции во Вьетнам до 4 миллиардов долларов. - Vietnam.vn",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
-      "emoji": "💰",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYTctblhBdFpUa0N2ajFPR2o2VEktbW5HSzVuNzZfazlocEZwbzl0cS1QbXNvREY5UXlTNmxOQXZSbWtxQUJsbDczX3VMaUVqZkZlRjhpSjV2ajNCTVJEUFk0Zk9JdUVZSlY3STVzZHczcG5uLXhtSll1TkF0SjQyQml5ZjlnQjQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-15T01:27:51Z",
-      "likes": 20
-    },
-    {
-      "id": "p_finance_news_184542712",
-      "title": "Почти годовой бюджет Ужгорода: в Киеве планируют реконструировать путепровод за 2,3 млрд грн - Мінф…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Мінфін.",
-      "emoji": "💰",
-      "sourceName": "Мінфін",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lRll4b0ZJSG5XVnM0OVdGbEJBc3F4alNuNUJEQVEzSmd3RG9zQkFSYWl2eUdYZGFqT2VVUmJ6QzlqOVNZQi1TNE5aTjZ6MXlnTnpVNHBB0gFbQVVfeXFMTmZqWTNQX2tGVlh4RzRDSnJnLU1XTE9BbmRqeWhnVmEyQlhjM1lNUHkteDNmd3lmUW5rOUlpRktteWpzTHlxQy0zNy1XM1Z4VVVpNWk5bWVjM0t4Zw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-14T13:58:00Z",
-      "likes": 87
-    },
-    {
-      "id": "p_finance_news_1625773782",
-      "title": "Новак заявил, что доля бюджета в инвестициях сократилась до 15% - Новая Кубань",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Новая Кубань.",
-      "emoji": "💰",
-      "sourceName": "Новая Кубань",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE42X0ZTQkhqWlhnY1p2NGphUWozOGxsTlRXV0RjdUxXV1Z1ck1SblV1dHozcmpmWTBkbm5DYnVPWnVGTXJwTXVsSDVndw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-14T12:24:18Z",
-      "likes": 76
     }
   ]
 }

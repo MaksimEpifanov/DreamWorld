@@ -1,63 +1,63 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-15T10:00:47.060318Z",
+  "updatedAt": "2026-12-15T12:47:01.644561Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_music_news_963999310",
-      "title": "Британский музыкант Бенджамин Клементин выступит в Петербурге и Москве летом 2027 года - Большой го…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Большой город.",
+      "id": "p_music_news_3623592540",
+      "title": "Как создавалась песня I Don’t Wanna Be Me со слов гитариста Type O Negative - Роккульт",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Роккульт.",
       "emoji": "🎵",
-      "sourceName": "Большой город",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oNnJwRjRtRWlCVmJqRXowbDJwcGpLUUxiYWt5VUFyOVVaTF9WT21wSU9hbm5FRHJEVDlIWm9PY3VpMTVNMEtZM2k5UnhtenowNXdzQWZzQW1JTmFQcGV1UElLTmFsVDdsRk9vcTZWR2Y?oc=5",
+      "sourceName": "Роккульт",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfY2kzaElIeXRiZTIzVTM4aFFlSmJEN1JPbk85YTRKaVNjUXFpYzNQZXNWR2RtOVVnNWZEOFRSYjBpYU9SS3hXTWZiWGlGbW5kSU5qTEVVUzVISWJWdENVMklQaHFlM21xcmRqdmZYekZEZw?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-15T09:26:58Z",
-      "likes": 17
+      "publishedAt": "2026-12-15T10:34:39Z",
+      "likes": 71
     },
     {
-      "id": "p_music_news_474371979",
-      "title": "Новый год в Тюмени: концерты на зимние каникулы 2026-2027 - МегаТюмень",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: МегаТюмень.",
-      "emoji": "🎵",
-      "sourceName": "МегаТюмень",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYUdBcnNaeHVZTmRyVVhQbnlqU001ZGtzQWRJUW83M0ZIR2FLZi1IamxIWXdZMFdTazdHTUF5ZEg0NFhlUmREQmdneHI5a3FvMWU3cDNVT2kxd1dWQU5JRDNxUWZZV0hMRy0zUlJGVTFsN2pUUTAwdmdIQXhMYnFwU0VpRkVZRzE3RlFGYW0yV210ZzZ0YXVrSVdQaEYtY2c?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-15T09:18:10Z",
-      "likes": 62
-    },
-    {
-      "id": "p_music_news_1021154823",
-      "title": "«Звёзды 80-90-х» — большой праздничный концерт 2 января! - Zelenograd.ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Zelenograd.ru.",
-      "emoji": "🎵",
-      "sourceName": "Zelenograd.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaEN3WjdKbjhiaTFRSk1xbWJRRWhMMmo4UXJjMFlaemwyS1lKM2RscTdFcDJIcWZJUzE2ay00Z01aZHpCaWlyNU1ON1U1UU5VSndVOFFjTlBmRjg5MHFkQ2Y2NzdxT2NXdVZKUEdXU2NYYjQwY2diZmZ4RXlEQkpLLXpQN3hRUTV0c1ZfNWFqbU1IeGtr?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-15T09:00:00Z",
-      "likes": 87
-    },
-    {
-      "id": "p_music_news_2076378432",
-      "title": "Тунг Дуонг занят подготовкой к концерту, держа в секрете личность приглашенного гостя. - Vietnam.vn",
+      "id": "p_music_news_2161938294",
+      "title": "IU выпустит новый альбом и начнет свой мировой тур в начале 2027 года. - Vietnam.vn",
       "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Vietnam.vn.",
       "emoji": "🎵",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLXlQVk52emdqMzV4Z0ZEM3lySjhVQ29Vcmtyd3pYampOS3RGZ1R5bzkzS3BFcWVKa3lTUDIxSzJNc3l6SFJfQmFpOTRpcEQwMlhiNWdOU2VVajYxdGk5elVYc2RleEw4UHcyaW9EUmdhUlBON01xb3lKNVJxQnpEQ2p4UkQzU3dvdG9ubzl3a3Fsalp5VVUzNjNaRlFFdTU0Z1JPSWRn?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX2tjVVI1Y1BnUnBxdC1Ba3NmOENQazVVOWJoT3ROZW1GT3dfdm50ZGxRN3JTSUhnRU80TGVRc3hXU05sWHlPdmVBSy1JekpRZEpIaGcwQUNsQXVUT0tvdm9fT1h4ZzUyR1FUN0RBY0RYZl9nemVTRUFMVFhUVk94aTluN1FTeWFPRzBsWUlnbUdZTWtoYUNYRFB3LXUxU3pCN1lTT3h3?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-15T08:53:54Z",
-      "likes": 25
+      "publishedAt": "2026-12-15T09:55:59Z",
+      "likes": 39
     },
     {
-      "id": "p_music_news_46628797",
-      "title": "Умер барабанщик Journey Дин Кастроново: музыканту стало плохо после выступления в США - АНТИКОР",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: АНТИКОР.",
+      "id": "p_music_news_2518799458",
+      "title": "В 2026 году более 20 новых альбомов произведут фурор во вьетнамской музыке, в их записи примут учас…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Vietnam.vn.",
       "emoji": "🎵",
-      "sourceName": "АНТИКОР",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTEdQN3NvdldLRFNtWHNqUzBLTWZ3dFpmX1FPb19qN3BJdENHTTliejRjc3hFVmpFNl8zMFNZdGJENWVyM3JKdEM4bE1uZVo2bHZmWGZGa2FGOXhMUVAwQUZWWnZ0WUdvbFJTSjNmT2FIOWlHdkV1Uy1HVkZmdGNXejNVOWlVbnJYb3lZbTF4TU1CdGxpcUNHXzFFT252YzVYRTB6YnlzRllnSmM1WlhXM25EZk9iT3RqVHVmZ1BBYzdRbVhZUmc?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM19VdG1qVVNVYlRFWFdVNTczanBOZkVtY2ozQzg0bi1xeXNRc2NWdl93ODkzQ1RpRWVhN3BmOGRoMU84NnZCTzVHWjdBUGwyUjhoM25jTExDTUdzUFlHbm5PQlBtUllRVjNkRFBxUDB3ZTdyT1JhczB1OVhQZ0R1YjlZeE43M05Dc1lnS0M4ZmJCT01HS0FJNTdkT3YycnBzMU5yUnBrM1JFT09qN3RSN0FR?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-15T08:34:00Z",
-      "likes": 68
+      "publishedAt": "2026-12-15T00:54:37Z",
+      "likes": 6
+    },
+    {
+      "id": "p_music_news_3631912100",
+      "title": "Состоялся релиз заключительного клипа проекта «Рыжий. Над домами» - Культура-Урала.РФ",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Культура-Урала.РФ.",
+      "emoji": "🎵",
+      "sourceName": "Культура-Урала.РФ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQjdYQU9uXy11dk9wVFkzOHUzMTFUNWpaUzNUQWpyS1FjTWNTNFBMU1dScmRDNS03bWFfVVQ3NEhER2paZHpyM3VwMFRRZlg0MzA5YnBEaHhzZ01RdGRiTVh2bVk2LTUxcGZBdVpQb1hjd3U5amlYU3ZxeXM5UU1wVWs0eHZHUQ?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-14T19:59:18Z",
+      "likes": 35
+    },
+    {
+      "id": "p_music_news_1684360616",
+      "title": "Возвращение группы Райана Гослинга и последний концерт Оззи Осборна: что послушать на этой неделе -…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Собака.ru — Журнал о людях в Петербурге.",
+      "emoji": "🎵",
+      "sourceName": "Собака.ru — Журнал о людях в Петербурге",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoR2RtelZEdmxTQ1JCb3RTb0JJOHBZVnY1NmJKTGU2NmNIOXNyYjVXaVRJMHdUcjZ3S083WjhWUFJxdjJITGV3dDQxNTZweVJZUjhqdzh4RHZtdw?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-14T15:12:00Z",
+      "likes": 31
     }
   ]
 }

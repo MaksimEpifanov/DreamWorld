@@ -1,63 +1,63 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-15T10:00:47.060318Z",
+  "updatedAt": "2026-12-15T12:47:01.644561Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_art_news_108642436",
-      "title": "В Абу-Даби представили монументальный музей Гуггенхайма по проекту Фрэнка Гери - buyingbusinesstrav…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: buyingbusinesstravel.com.ru.",
+      "id": "p_art_news_1183799212",
+      "title": "От русских сказок до египетских пирамид: Русский музей представит наследие Билибина - Life.ru",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Life.ru.",
       "emoji": "🎨",
-      "sourceName": "buyingbusinesstravel.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWHotdkpzVkJwcUNwNV9qbC16by1XOG9PUmN4SnZlOWxZeTZnaFJNYU1jaW9WaENVUWdjdG1zUzl4QlNvYWptY2xCM055ckNyZ0xYeWpFVXlFa0Qzck4zNkZLeDBSdk05ekM4cnZ6WGxzWUZmYXBIejlxZV9GQnJyU0c4SVNIc3lhUjlBSFhUVXptcUNQRWVMcmw1Z0JPNjkzbV9EeUV2ejNQSUNELWJkNldadU9nS1NRaXlPdk14T1I1bFpraElLNDNiVQ?oc=5",
+      "sourceName": "Life.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOalFIWlNzMENMeVUyYlJSc2JXZ2NJY3plN2Z2WFJ0MWVyaHhmLVpJT2lvMk8yX2hueWJSSFA4NVVfejNkNUVUTm16bnQyX01TcUdRYnluUEdmSHVJaGZQbGphTkZsYjg5czF1bWdiczhZdUpUSVFFSEczN2ZYN3RsZnVlU1lOMmtOSkljZENEX1hfWVFwb3c?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-15T08:31:25Z",
-      "likes": 53
+      "publishedAt": "2026-12-15T11:57:14Z",
+      "likes": 47
     },
     {
-      "id": "p_art_news_179956441",
-      "title": "Исполняется 117 лет со дня рождения народного художника Саттара Бахлулзаде - Baku.ws",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Baku.ws.",
+      "id": "p_art_news_1381366690",
+      "title": "На Матисовом острове появится новая галерея современного искусства - Культура Петербурга",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Культура Петербурга.",
       "emoji": "🎨",
-      "sourceName": "Baku.ws",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYUtaRkZXMERwUUlYTW5DSWxHREJNSGxjZW90ZXJ1NThwbHRlaHRneXhpLWpKVUxhN211TE5PdVgya0RvME9qSWZKeGlXZ0xJNG02d2tNUHY3QjA2OGJQLW9QNlhkOVhFNHUtMEx1RFRmZkhXbUdBU1h2T29VQkUzTnpadkZiQmV1VlpXR1pwWE9fN3lKZ2Y0UG5oOGVuZ29idDJaQWxXc2lDNUU?oc=5",
+      "sourceName": "Культура Петербурга",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOFM5VVJhcHhVcGVSTDU2d1FzR1h3OW41SHJDaVI5YXZhcWFRU2hCVFUzYzRvMk40Q0ZMRHdWMnRqSVJTYjVIVllpR0VvVnVORHdoczEtYUpsQ3R6T05BdnhrUi1Hc1hZUWIwbEdJeG5mMGNCbG9ndUI2YWQ3d1VvU254NzRlU1Z1SzRUSERJMDU0ZEQxT0JWdGlMdnhwcW96T2d4VQ?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-15T07:24:00Z",
-      "likes": 71
+      "publishedAt": "2026-12-15T11:50:09Z",
+      "likes": 3
     },
     {
-      "id": "p_art_news_1884711163",
-      "title": "В Таллинне откроется новая галерея поп-арта - ERR",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: ERR.",
+      "id": "p_art_news_4158416855",
+      "title": "Выставка декоративно-прикладного искусства «Обнимая мир» - kultura-novokuznetsk.ru",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: kultura-novokuznetsk.ru.",
       "emoji": "🎨",
-      "sourceName": "ERR",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMU1pV3NRMUFNaDhNWGp4TEhEVml4X0xmTHlvWTJtdmNVMjhWaWVCdFdSamRUQk9lTjJUazdfa1h4U1QwUktEV18tNU5sQ2FiNXd3YW5qN1BYRXZzcjhxR2N0SHhNYlJNcHFmWWR3ZDVuTW1VNzhHZDNhbFpNMmUzTzJR?oc=5",
+      "sourceName": "kultura-novokuznetsk.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaFNpbU5IcnpPblItbm9yX0gyQUpCN3RXSE9YUjVGZmtBaklPelJaazBmMHBSVDRTVnZ5X0ZTb2FQemlmUHJIRUNNYWlsZ3B0VHVGd0tDbWE5dF9RZHBudUREdU9WeURkWm4tM2thaUoxbnFMZHo3eF93RjJXZE11akdpUHFYSTByYkY0QUxfdnd0aDU4Rkh1enlhaHRac1J2bUY0?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-15T06:43:00Z",
-      "likes": 73
+      "publishedAt": "2026-12-15T11:03:46Z",
+      "likes": 27
     },
     {
-      "id": "p_art_news_1265880245",
-      "title": "Инклюзивному проекту «Ожившие картины» в Национальном художественном музее исполнилось 10 лет - eia…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: eia.media.",
+      "id": "p_art_news_3238893703",
+      "title": "В Дагестанском музее изобразительных искусств проходит выставка Гаянэ Хачатурян - РГВК «Дагестан»",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: РГВК «Дагестан».",
       "emoji": "🎨",
-      "sourceName": "eia.media",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV1BPSU1zc19jb25MSkJlci0yY3Y5MkR6YWE3UzZHUkdreVZDb01rdzdjaEVLejZZZ3MwR0dzbzB1bXZKZENVOGZDNWVaYlY5WXd4VFVRTUx5NXJIRDVlSFRLbk9PVGVpVWZsZU5jOEU2MGxGMENQMHZ0R1ZGSzhJV0ZENmtmMXZYdDloTXJLNEJ0WDJwTDcxQlVoN1l4dkNfVFFZTG5xR0pSNTBaMW96RGFYLTFjSVpp?oc=5",
+      "sourceName": "РГВК «Дагестан»",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSjQxUUx6enZRR0pMNVkxd1ZkTmE1ZWdGaHF6QV94djBMcEJzQ2MzSk90aWJWWWhtVFRlZGhLUVdsVmlRZHowbHl6THpfTnlKQk4wWmVObzJwdzZwZGRMWGoxaDNqY2t4VDRmaTlJa0xnSmt1SF9RamEtc2ZPM1RUNnY2UE5Iam1ZOGpSQW01LXctd3lyUzFWVmw4emswdXJGbkQzSmhESQ?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-15T05:37:00Z",
-      "likes": 88
-    },
-    {
-      "id": "p_art_news_805999577",
-      "title": "В кафе, цветочной студии и концептуальном бутике появятся работы из галереи современного искусства…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Собака.ru — Журнал о людях в Петербурге.",
-      "emoji": "🎨",
-      "sourceName": "Собака.ru — Журнал о людях в Петербурге",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqSjhBTFdrMEdZN0g2V1R0MERIcE9WVUlYMWhjUzB0bGRJRzJQTmxzNktpamluNzZBYUduUmJVM2R0eDZpWVI4ZHFJaDBEMG1TdU1TZVR4cTNNYjRt?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-15T04:53:48Z",
+      "publishedAt": "2026-12-15T11:03:45Z",
       "likes": 29
+    },
+    {
+      "id": "p_art_news_3012339596",
+      "title": "Насекомые Старевича, тактильные ангелы и сказ народа: выставки второй половины декабря с «Мосбилето…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: mos.ru.",
+      "emoji": "🎨",
+      "sourceName": "mos.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4OGtSbnp5VGRXS1BYeXVIdVd4REZvYW8zaXpkeVVVN09oemV0U0VfTVZMY1FUZmx1VVJvdTB3MGI1WEFWcmhSSnExcmJ6STRn?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-15T11:01:02Z",
+      "likes": 4
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-15T10:00:47.060318Z",
+  "updatedAt": "2026-12-15T12:47:01.644561Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_2631343987",
-      "title": "Почему OPPO бросает вызов Apple и Samsung в сегменте дорогих смартфонов - iXBT.com",
+      "id": "p_tech_news_1544368205",
+      "title": "«НЭК Тех» разработал процессорный модуль для решений в энергетике - prospect.com.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "emoji": "💻",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOGRQdUcyTGxXQWJNc3l3bDdybzFjRWdhZzZrZFJEQk9ROTV2LUZhYkJQMkU5eE42TGlMLTkzU2RXdXZEdFpUR2FWb0dZWjV0ZmRET2g2Tk1NaHhSOUxBWm9Uc1FHX0ZfdmdvYXFBYUFhSnBiZGJOT3REQndIcXZNVzIzVXpiT2VBZk53alB4VXVWUWk2LW9DTXR4Mm5CMkU3VnhsWk1RamVFWkU?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-15T12:30:59Z",
+      "likes": 54
+    },
+    {
+      "id": "p_tech_news_405156505",
+      "title": "«Яндекс» представил ИИ-технологию для анализа клиентских диалогов - prospect.com.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "emoji": "💻",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc2l2cmhoOVdfV2I0dks2ZnRKY1FiLUdwLXAyeFVDLTJXVjcxS3hySUEyQjdVcHRSS3VXQm4wQk0tdEppdXlUaUpqUFF0SWd3UVFDWVdDZERRTU1uR3ZQNzJJdzhQY0RaUmVYYWpSTjRGWEpjR3hOeWFpanhQTEYzZFlsbWEtRVFkQ0xiSm5CV0Y5Zko2NjZzd3pCbW1sc3Z2elp1Y29FTFFwSk0?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-15T12:20:59Z",
+      "likes": 58
+    },
+    {
+      "id": "p_tech_news_1276949458",
+      "title": "Google представила ИИ-агента Gemini: кто уже может воспользоваться новым ИИ-помощником - iXBT.com",
       "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
       "emoji": "💻",
       "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR0tZM3QtUGJWbEtQeVZmbmhEOGNvYjIzR1ZlMnBGcFloX0t3Y2VSVGxTRWpBWm95eDZWRjZMQXFjcjdSNmdwTHlRd0xrelhUa21VMzF1TlZGRTM0RkNtT0ptazNncGplbXVIZHJKRjdSaDFRczAtc3FZcEMwNUFWeGxwbG5PcWoxZ0VtYnhkdWFuc3RfNl9aM2hxdVZvSl8yQ2NmaElFWDRJajZjdnlVci1IYVXSAbQBQVVfeXFMTUdLWTN0LVBiVmxLUHlWZm5oRDhjb2IyM0dWZTJwRnBZaF9Ld2NlUlRsU0VqQVpveXg2VkY2TEFxY3I3UjZncEx5UXdMa3pYVGttVTMxdU5WRkUzNEZDbU9KbWszZ3BqZW11SGRySkY3UmgxUXMwLXNxWXBDMDVBVnhscGxuT3FqMWdFbWJ4ZHVhbnN0XzZfWjNocXVWb0pfMkNjZmhJRVg0SWo2Y3Z5VXItSGFV?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeTE5cDJjTU55VVR1ZEZXSkt6bnlyX3NPcEl1TzNpTzVmTXN0bG1tM2pUbE1hVUZUbkV5akRvNXoxS0JzX3lEcWItN1U4ZG9haFU0SnQ4TlMxSkxuMEozR3J4RHdSUWlFUm9KLUoxU3hyZGdHRE8zNHlObmRIcjdlbENUOXo2SzdfblZHdEVKamctRlEyRXZIN294S1BmTFFzVEllekYxMnNKOHRmaEZLZW1KWGNtcF9MRFczalZVTXFVWk1Y0gHEAUFVX3lxTE55MTlwMmNNTnlVVHVkRldKS3pueXJfc09wSXVPM2lPNWZNc3RsbW0zalRsTWFVRlRuRXlqRG81ejFLQnNfeURxYi03VThkb2FoVTRKdDhOUzFKTG4wSjNHcnhEd1JRaUVSb0otSjFTeHJkZ0dETzM0eU5uZEhyN2VsQ1Q5ejZLN19uVkd0RUpqZy1GUTJFdkg3b3hLUGZMUXNUSWV6RjEyc0o4dGZoRktlbUpYY21wX0xEVzNqVlVNcVVaTVg?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-15T09:07:41Z",
-      "likes": 69
+      "publishedAt": "2026-12-15T11:17:46Z",
+      "likes": 7
     },
     {
-      "id": "p_tech_news_588231552",
-      "title": "VK Видео запустила ИИ-помощника для разговорных рекомендаций - Компьютерра",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Компьютерра.",
+      "id": "p_tech_news_3670239641",
+      "title": "Как я сделала свой AI-агент — от идеи до v0.9.0: устройство памяти, Prompt Caching, MCP и подводные…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Хабр.",
       "emoji": "💻",
-      "sourceName": "Компьютерра",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQldVeU42OHhJMWlKdzZkNTZGRW1xek1JV19uQmdsaE9NbmF2aExOZVM0UjloMHNJNzZXWjlLeFBuekFmODhjMjRtNTJFcEI4WXZzZjNEZng4bFREMC1ULWp1TlFfRjF2TF82bkNTNUdtMGJudFBrSmx2eTNUYzhnamtXRXpmbEkyb0EyUzBLM1VwS1BVY004cUw1bzdjejA?oc=5",
+      "sourceName": "Хабр",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9OM2Y0N2Z6bjJnN1dOTGp4R0lWRDBvbFVmU0V6MUZrN19iNEY0WkNIQUttMHpvdFVsbHkwbjBOYnlmMUNoS04wTURwaHJ6QdIBWEFVX3lxTE40TExmWXZXeGZXX1FwMkdkam1VM1NfRVlfM2pUa2Rtc2JqUmwyQS1jYUxueEc0LS1KYktGZm1KU1BheEJDUG1UZHBQVXZsSHl0cUpJa2ZQZWo?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-15T09:07:40Z",
-      "likes": 21
+      "publishedAt": "2026-12-15T10:47:27Z",
+      "likes": 50
     },
     {
-      "id": "p_tech_news_4204783220",
-      "title": "Больше не нужно помнить название: в «VK Видео» запустили разговорный ИИ-поиск - iXBT.com",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
+      "id": "p_tech_news_1230200400",
+      "title": "Психотерапевт Полина Шамрай — о смартфонах и ИИ: дальнейшее повышение качества жизни будет вести к…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: BFM.ru.",
       "emoji": "💻",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObjI3eDZndDNWU0Z0RXNaWVp2OXJZMmVKVGlpMXgzckxOZjloQzlQRGp2ZDl6czhod1NFLTJhZURjRjdzbE9sa2duVUtnZm1ydndzY2M3QlVGdU12X29OUlBVdkF1YTh1Z3Bpd3RUTmtIZHJ0bXNsOGx6bWRvelNMdzVFTTdsVFFlcEdXdG5reTN3MERmU3I0SU1IdVpmZkR1MUtHLWRuUTQ5UmVhdldnZnNsSlDSAboBQVVfeXFMTmU2UHFTZ2sxZ1loUFdZS1l1OUNuQzFEQkRiakhIanpVc3Y4UmI4Y2hDdGNKTFdOa3ZpY3hnT1NwRjFXOENuaEUxUFJ5X3N2WEhrYUN6a29pSTJpbENrZ0M5bWx4Vk1teFpJWFE0YWJFN29NOVhtSVR5NGpnMEpYZGl1RS1iQ1ZLM0oydTN0NkYzZjdzTVJmLUdnYXZFejRSUFlSdWJfejZjdXk3ZVp5NGY3dEhqVmRJTlpR?oc=5",
+      "sourceName": "BFM.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9tb0h4VWhuV2wxZ0lHRE5pNHhaNllqTmgwUjhPUmxYeTBOTlM4UTZ3R2oyXzBPcTlXRFFmbVkyY3l5NlVK?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-15T09:00:00Z",
-      "likes": 34
-    },
-    {
-      "id": "p_tech_news_1724325848",
-      "title": "Apple отложила запуск скандальных ИИ-функций для часов - NEWS.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: NEWS.ru.",
-      "emoji": "💻",
-      "sourceName": "NEWS.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNWhfek1IYl9HQUVxeG1zOVVKWHphSWpYamZmUHc3RzJrR2lyTlJ1b0JfczlqUlVwdnBvS0NodEhsU1d5ajE4MVdScGxwaFJiZjNPWFl6NHhkOUU5eXJRYnJNNnJXb3FSdV9wb193UzBacEFQak0zUHFIUE1SdDlwU3hCTEU?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-15T08:36:00Z",
-      "likes": 61
-    },
-    {
-      "id": "p_tech_news_3010536347",
-      "title": "Магнитный «шум» превратили в вычислительную технологию для ИИ - Научная Россия",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Научная Россия.",
-      "emoji": "💻",
-      "sourceName": "Научная Россия",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRjFxeURDTmwyRTNmM2ltRVplRjU3dnF4Zkt3b0N5ZHRmZ0s4LV91bW9Xa1EtWm1RaHZlRDFZcmE5QjROZjUzVFNXLUFYeEpCZGpVMnhibF90dzI3RXJlV2U4NUZaSzluckxRMmp6YXJSeFBPQk5LTkpOU3RQMm5WRzVXaldRME1qZzZldWFEUkZBRUJHQTRvZVNQY2J3Z3BmVEFjd3hOSklabGM?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-15T08:27:46Z",
-      "likes": 52
+      "publishedAt": "2026-12-15T10:28:54Z",
+      "likes": 53
     }
   ]
 }

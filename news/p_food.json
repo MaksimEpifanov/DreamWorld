@@ -1,9 +1,31 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-15T10:00:47.060318Z",
+  "updatedAt": "2026-12-15T12:47:01.644561Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_2802728443",
+      "title": "Шеф-повар назвал недорогие русские блюда для новогоднего стола - Газета",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Газета.",
+      "emoji": "🍜",
+      "sourceName": "Газета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ReFdZeTN4R2s1Y3pyWlFBcUwxX3g5U09fRnJQZW5WNUtCSDZwMkt5U0libEkzUGVfTk50OGxiNUZMOGMtaDMzSi1GbGhlTkpiMmFxa0dUU1BPYjZYeGlHTEdMd2UtWmUweS1kdzZB0gFzQVVfeXFMT3d0QjZ3eVZ2NTBOUGNQSUVmcWRjWC1QSlRMNDhmV25uQ0dYcmoyQjBrR3FVTVB6Q1J5cEFzb3ktUk1qampoX3VIWFZyMEx1cDdmTFBHSk1BQWI2SGFRWHBYN3ROZHVaeVJhcjQ3M1pBdVRSRQ?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-15T11:08:39Z",
+      "likes": 22
+    },
+    {
+      "id": "p_food_news_1069195125",
+      "title": "Как украинская интеллигенция праздновала Рождество 100 лет назад: забытые традиции и блюда, которые…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: ТСН.",
+      "emoji": "🍜",
+      "sourceName": "ТСН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORHFJd0tnYnFPVC1fNE9xZUF1TmxtdUgyNmZYUUUwSnZNZURzLTNLLUl6dFMyMGJlUEZBRXh1OHhJM1ZmR2NGVXZmMXkxbGxTT084bFlKaVdwZTZTamZuNl9XSmJHZGdXVEJiWjhBcHZQVzhEZEJpQmNnRXRvTTRZXy1lRDdNOEw4eFZjMUxHeDBGTmplRnVQd2dydkthc1pPMmxia3Vmcld2RHpOdGV2MFRLRlMtLUVfWFhRSDV3NjlpVlZlbjBKNUNEZldNRmFnZVltTktSa3VIWnFKRW00NUI1NEQwZE3SAewBQVVfeXFMTl80c3BDZXNCZmpPZlpnSGlVck9wUE5zT0ljOGF2MWpyRFJyQldkMm9Ta3lLV2U2NUxOTk1tVi1TalNjYmRkOE9Eb2pXNkJwZHNrSGpWb1o2bVJ6bnZXR2hGa1BSLTVWTnZvS3NIT0ZnZ1gyTmFqeU5lNUxyYlE5S3laSWJ0LUdVS3JkaUdwZjU2YV8tUERQYWt5QWk3bU5DUDQxSDFrQnVzRHBSdGtVdkFERG5rUjdMd3hWMHJnSUxxc2djMUpvdlU0OU5aVHIwekp4MzJpS3RKeXFKMzFRaFpFZkl5Z25iNTVrX3c?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-15T10:45:39Z",
+      "likes": 15
+    },
     {
       "id": "p_food_news_3022212246",
       "title": "Бисквит осел, мясо сухое: эксперт Боев назвал главные ошибки на домашней кухне - VSE42.Ru",
@@ -36,28 +58,6 @@
       "tag": "Кулинария",
       "publishedAt": "2026-12-15T07:46:00Z",
       "likes": 65
-    },
-    {
-      "id": "p_food_news_904256160",
-      "title": "Лидер кулинаров Черноземья рассказал о новом ГОСТе русской кухни - Горком36",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Горком36.",
-      "emoji": "🍜",
-      "sourceName": "Горком36",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZmpLYXZONlBwY013bk1SbTBhX2lQLVhmTVZHWHY4Y1JEbWVFOUN0T2lTVWU3emdYUUI2RUxyT0tLQ2RTaElGVWVKbXRnNTlKR190MFphZUlhcmFkU1NqMlZDNnJTcTFuX21OcGRWd0pLUlR2eEFmLXF3aWxRRUU1X0RwR2FBZWZTRHRkajdXSlVGYXp5TnRweXAzTQ?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-15T07:01:23Z",
-      "likes": 40
-    },
-    {
-      "id": "p_food_news_1080554658",
-      "title": "\"В меню — истории\": Чехов-центр представил книгу \"Театральная кухня\" - SakhalinMedia",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: SakhalinMedia.",
-      "emoji": "🍜",
-      "sourceName": "SakhalinMedia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HeTY5SnY4TnFvQ25mYS12X0lzUGlHMy00RWwxbTZ3b1RPOXVHSXNVbnBDckZXd2hsRnU5NGpYaUwtSElsdi0tc0FtdklhbTg?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-15T06:20:00Z",
-      "likes": 74
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-15T10:00:47.060318Z",
-  "source": "google-rss",
+  "updatedAt": "2026-12-15T12:47:01.644561Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
     {
@@ -27,37 +27,15 @@
       "likes": 37
     },
     {
-      "id": "p_nature_news_2846323190",
-      "title": "Более 9 тысяч детей приняли участие в экологических экспедициях и лагерях на заповедных территориях…",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: НИА «Экология.",
+      "id": "p_nature_news_2432185389",
+      "title": "На страже природы: как экологические добровольцы помогают сохранять окружающую среду",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: nia.",
       "emoji": "🌲",
-      "sourceName": "НИА «Экология",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5nSEl1WjVRTjB5YmJKekFocFd1ZWhydmRkY085SjZsMlNjR3BRTDhxU2hacFVEcVZkY2tVbVNqREhuQU1oMVRnbkdB?oc=5",
+      "sourceName": "nia",
+      "sourceUrl": "https://nia.eco/2026/12/05/154670/",
       "tag": "Природа",
-      "publishedAt": "2026-12-14T14:56:30Z",
-      "likes": 19
-    },
-    {
-      "id": "p_nature_news_1767253732",
-      "title": "В Астраханской области милые животные нагуляли жирок, но они не печалятся: зачем нужен вес - АРБУЗ…",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: АРБУЗ | Отборные астраханские новости.",
-      "emoji": "🌲",
-      "sourceName": "АРБУЗ | Отборные астраханские новости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeGVhRTc2YURmUzZUM0lyLWRTR3hIZzFzSFFEOUJrdHZHbW54em5ic0VjNm1wdFpkRDNBSHhkd0kya3VaOHc4VGxZVUNfTG9yc2xUdjNBTzZZelBxXzhBel9ISkJEQzdQREQ0U0tMUDhNZFJiemxJSXVlaDVFOEt2Tk52SUlNM3NuQTdORWxWc0hyTjl6WmpCTnNPNHFyYWdXWUpXbENMYXhlSEhZcGZFaEt0VUJZYzB2b2FV?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T12:42:00Z",
-      "likes": 36
-    },
-    {
-      "id": "p_nature_news_3988717940",
-      "title": "Когда природа удивляет: рысь с пятью котятами попала в объектив в Беларуси. - МедиаБрест",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: МедиаБрест.",
-      "emoji": "🌲",
-      "sourceName": "МедиаБрест",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV29yNWpLRDRKdVgzVjlqei0wby1jdEpNVkxBRWtQcTM1aGV5UEV0aEQwZ2V0MElMcy0tdk9kaDl4RnIwdGpFaFNOZTdaRS1xcHBJR29oM2IzN0hVVmNSY2F2MTJRMk9PdE9rRmdvb1hXTE5mV2U1RjloZ3YwcENNVG5WdDdfN1g0RVVMWGZ5MjJXOXpmMUU4d3lxQ29FajI1aE4tWG9IUkRFQk1GUXc?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T10:50:00Z",
-      "likes": 76
+      "publishedAt": "2026-12-05T02:43:00Z",
+      "likes": 84
     }
   ]
 }

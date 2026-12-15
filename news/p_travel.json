@@ -1,63 +1,63 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-15T10:00:47.060318Z",
+  "updatedAt": "2026-12-15T12:47:01.644561Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_travel_news_335439580",
-      "title": "Туляки могут убедиться в безопасности поездки в такси с помощью чат‑бота в мессенджере МАКС - ТулаС…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: ТулаСМИ.",
+      "id": "p_travel_news_1892624435",
+      "title": "Геопортал СНГ предоставляет воронежцам новые возможности для путешествий, учёбы и бизнеса - Горком36",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Горком36.",
       "emoji": "✈️",
-      "sourceName": "ТулаСМИ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE44ZUktQmd4Wl9ycmYyQUtvUnFKcUs4TmhpRXZtSE1VaEs1QXlKdWE0WUk2R010QlI0cFhPVUN6Njc5Zzho?oc=5",
+      "sourceName": "Горком36",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZExvRktzQm1QWU42V2pPRjZKa1k4MlNHaDk0aFpJME9vRTZvYmJYaUZGR0pIVTMzZ1dzNldmM01TVnl6M2U2TENaY2Q3YmlDQVM4UDV6V3FNY1p4RmpCNVFBQmg0TUpFNEphMFk1MXhTd0hhdDMzbnEzOC1pTkJYbjNYblNCcXEtNU55UTBtcTRubUZ3RG5RS0lTUUlKMlR4eERoS3NFY3hxYnFMa0NTV040bUg1OFdHTzRZeVJLWG5scU0?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-15T09:46:07Z",
-      "likes": 87
+      "publishedAt": "2026-12-15T12:31:54Z",
+      "likes": 53
     },
     {
-      "id": "p_travel_news_629747405",
-      "title": "Новый год дома, каникулы — в путешествии: куда и как планируют поездки жители Свердловской области…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Областная газета | Свердловская область.",
+      "id": "p_travel_news_3963049858",
+      "title": "Нейросети помогли кировчанам подготовиться к новогодним путешествиям - Бизнес Новости в Кирове",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Бизнес Новости в Кирове.",
       "emoji": "✈️",
-      "sourceName": "Областная газета | Свердловская область",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LLWFEQWlldzNEQkFCQUV1RmVWd19pVjdGQW5CRmdrYTBid0s1UTRETi1XVlVqbHpncm01RTdLdVJaYTk3YUdzempTS2I2UzlkaUpvNEhNY3hJUWpWcXRZ?oc=5",
+      "sourceName": "Бизнес Новости в Кирове",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSzQ4ajVKekRfQmtYQjA5TFlRc1BrMkVoNDBIRDd5WXdUNnlCVG1vWUJrM3hFLXJiWTJTWWFrV0h4SXFWTG1fYWotOFFlNWlGQWFwSUswNXNEaktUZlJXR09Ra2JNNHV0cGEyZVVRVnBZbGEyOGVLaElROEJuVWhtUEVyc1E0QVJFQVh0SUk0SlNsakJ3ZkNuejB3ZlhQZVduUUFoVnU4SFFRTFB5?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-15T09:28:27Z",
-      "likes": 15
+      "publishedAt": "2026-12-15T12:01:06Z",
+      "likes": 60
     },
     {
-      "id": "p_travel_news_673366541",
-      "title": "Дед Мороз, Змей Горыныч и Тыгыдымский конь: 12 сказочных маршрутов по России, куда стоит поехать с…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Izhlife.",
+      "id": "p_travel_news_2447883186",
+      "title": "«Мастерская путешествий»: забота о туристах начинается с разработки маршрута - Российский союз тури…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Российский союз туриндустрии (РСТ).",
       "emoji": "✈️",
-      "sourceName": "Izhlife",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcmZHVzFRZ3IyRzRjZ19oZC0tS2x5blBVN0ljUnRBVnkzNnBxTE5CUl9jMDE1ZzBFbjA5SksyMHhBVld2d2VOam5pWDEzc1Y3dkZVVG44N1FBbDU3QXFuVk54WXRIb2E5cF9CUnBrV3RFeUIwTDJhZC1DUmktVDlJRjVTVTUzNE5YQkRZb1l6ay1LSWtaNXVyUWVaMUJMYTZ0dnViNXFSS093MWx0VUFQdzdXZ3RSM1BhZEVtVjRrelQxaEl1LTZrMlNFRzVRUQ?oc=5",
+      "sourceName": "Российский союз туриндустрии (РСТ)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWC1oVmxBajZ6X3RTcExhcHpCWUFULURVRHN0eWtQSGN5OE9TYWdHd2hKZjk1VEFUbTMzRTg0Z1VOS3IyUHRIaDRxbnNvYXJraTBoZEVMckZyaVFWV3ZaSVR1Mkh5M1FqM1BzTVVlZjZGQmlyaXY1RUdmd0g5ZG5GLXBqVzRNS2Jpd0NzeURuZDR5SjZ1N0RXUkFUc2hBY2lDN2xLa1RFblhSTVhfYXdiaU5TWnZuRnZIUVRF?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-15T09:10:00Z",
-      "likes": 26
+      "publishedAt": "2026-12-15T11:19:20Z",
+      "likes": 40
     },
     {
-      "id": "p_travel_news_2535645113",
-      "title": "В период новогодних праздников 2027 года наблюдается бум путешествий, многие туры практически полно…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Vietnam.vn.",
+      "id": "p_travel_news_2498260433",
+      "title": "Оршанские милиционеры побывали с экскурсией в Бобруйске - Новости Орши",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Новости Орши.",
       "emoji": "✈️",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbG1xTFNqZGctN3pVeVpISmxZbUdTY2lqZUE3bmFNY3M4U1ZDaXBUcGt1cjRfcmVaSXBtei12QVd5RXUxd3F6NjFHXzgxZGoyX3B5WVg3MDFsc1BsYmwwOWd0Y0dES0NCSm5OZ2o5QmNOTzVTbEcwYnliZE5teEd2dUl0YTJ3Nkw0dVBUTUhn?oc=5",
+      "sourceName": "Новости Орши",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5sX3czN21JbXR5MHk2b2R0RVBMMkRoWmpsdEI3aEhTR0JSUkJFaHNLT2ZqcjNIU1JaNkQtdUZOb3gteC1RUkRwSQ?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-15T07:38:28Z",
-      "likes": 68
+      "publishedAt": "2026-12-15T10:35:21Z",
+      "likes": 32
     },
     {
-      "id": "p_travel_news_2225292960",
-      "title": "От горных курортов до новых авиарейсов: Алматы представил свой туристический потенциал 38 странам -…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Qaz365.kz.",
+      "id": "p_travel_news_1523538900",
+      "title": "Румынская федерация велоспорта запускает кампанию по совместному определению маршрута Тура Румынии…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Informat.ro.",
       "emoji": "✈️",
-      "sourceName": "Qaz365.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX09lTlNEcGpRb2pxMXFYSERFN1RIWXJZMmQ3ZnRMcVVnMXFwcmpmXzROYkRkbW5FMVRNZnpCeWxyalYzcXhGVzlfb0gwNkxJeTN6RnMxT3daVDRnZFhKNXhxejN4WktEZ1J5NTBkX0lmTENkZ29QTmFsZGVsZDlXMUE4TncxcFlxclRZckE5a1FRS2VTam1YSC1TMjVrR2RpYjJSNy1RdG9jakZYdTZISXdKOGRuVU8yVGpwVXFyN2VMU09EQUYzbWVoTUtyUlpoSGfSAdcBQVVfeXFMTmpMcEdMNXJSS1ZlNUR5V0lIRWw0ZXFBNERqSFVxOVVZUi1HS25Yc0I5YVlkRk5ZZGpXOTQzSV9KOF9PeDRGM2gzMFlQamlsUHU5VUd5RjBmZXpDMjJpOGJGRUFQMFlpcUhYUkJNV09VVlFOX0o5cWlpWWtuMUYyVG42VUc1N1hxa29UMU5XVlVBZ2h1c212akFVcEtQODYtc1BpS3YxSFNWNzV3ZWdVX1JTWjloNVJrZ3hVaUlwQktOb01hRms3S1ZWbTF4OTd4TU1KdkJpZFU?oc=5",
+      "sourceName": "Informat.ro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeVhOSmg1dC1IenZncWwzVS14SkNyVGIycFNydkljb19BX1hkRlNwY2FJNE1OOFBBdHZ3b0x4NFFPNHlCSVVHY3FaRGNaRmNjV3VBTU9yME1VcFVWbnE0OWptdWM5SUVJMXNIcTVSaXV2bGRjVXRLTFVZZkpYXy02QThMZEI3am1qWkpfaXFiZkZvUElhSzhweDg0RQ?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-15T07:37:00Z",
-      "likes": 79
+      "publishedAt": "2026-12-15T10:24:09Z",
+      "likes": 64
     }
   ]
 }

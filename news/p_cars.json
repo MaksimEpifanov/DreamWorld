@@ -1,63 +1,63 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-15T10:00:47.060318Z",
+  "updatedAt": "2026-12-15T12:47:01.644561Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cars_news_2417099072",
-      "title": "Цена Jeland C7 AWD на базе Omoda C7 стала известна в России. Сколько ?... - Китайские автомобили",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Китайские автомобили.",
-      "emoji": "🚗",
-      "sourceName": "Китайские автомобили",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQck41Wmk4TTM2NURLUlBxRzhNNTMyb3Y2azlNNGRsanBOQjlsRnlwendFYkRIYk9iNl9aU1lWZGJtS29mSkdiWjNmSkx5MEZuSVlMeF9rTVJCbFg5UnlMalJRc2ZUZW81cFFudUpuTVV6aWdMemd2X3A1UFQyd0wxUWM3d9IBgwFBVV95cUxQck41Wmk4TTM2NURLUlBxRzhNNTMyb3Y2azlNNGRsanBOQjlsRnlwendFYkRIYk9iNl9aU1lWZGJtS29mSkdiWjNmSkx5MEZuSVlMeF9rTVJCbFg5UnlMalJRc2ZUZW81cFFudUpuTVV6aWdMemd2X3A1UFQyd0wxUWM3dw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-15T09:40:56Z",
-      "likes": 12
-    },
-    {
-      "id": "p_cars_news_2628202738",
-      "title": "Дешевле, чем «Тенет» и «Джолион»: в Россию привезли новый недорогой кроссовер «Шкода» с надежным дв…",
+      "id": "p_cars_news_3827790207",
+      "title": "Цели поставлены: как АвтоВАЗ собирается укрепить лидерство на рынке и сохранить доступность своих м…",
       "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
       "emoji": "🚗",
       "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82Y2l3Q0g2amp6ck01RDNKZlVTNXlWblRnd1paYy1VSkxXNnJKTXBzM2liQ3lsVy14cGtTSmtLYkVjb292SnhvUHB6b3VEUjRudGRoSWFQY9IBXEFVX3lxTE54UUl3eVZweU9JWGtLWmw2eko5UnRKOUV2azdfRmNHdzNYeGkxQUp0QlRmbjZ4QzR3eE9Lb0NBRlBHZkxHb1NzME5XdFU4bzdadGFqdEgwaXhWNE8x?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55eEc4eWpLSzdWSGN1OHNKY2hXcXBLcE5Fdzh0Z3JNd0xLeHdla1FXQ3FEd2Z5dzEzQnB6ckdka09uU1M2LThkSDlhbWlFQmxNeEc4cjFOWV96UdIBX0FVX3lxTE9KR0dBdFUtTlJYdnVUQlNyQWJQcVV2SjFrRFFtTVBtTTNfLWpubkg0a2NSRU11TDlmTUhOc1BqSW41UkY2UlZ2cTByeHpsRGdiRjg0YUNKc20tQnhXT2xN?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-15T09:19:36Z",
-      "likes": 26
-    },
-    {
-      "id": "p_cars_news_3642402100",
-      "title": "Электрический кроссовер EVOLUTE i-SKY доступен для приобретения с господдержкой - Izhlife",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Izhlife.",
-      "emoji": "🚗",
-      "sourceName": "Izhlife",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNllOWVJKZ0pMRWg4bW1EQlRhbjg0Vl80ZnB1ZmVUNllKc3VDazMtR3hBQXEtZHpzQjlyS3RKUHdfSVFtMGpyZVk1RDBKYjI3aWEwOUFHNFhrWU9TTGczRjJSNTZibVlLeWlPRFVieGV5ZnJTZXNiY01BZ25GdXYtdXdobE1zT0lWREM2WlNWeEZMTVU1VjNyb0xkMUtheXIwQXZJdEkxUTJIdGFzaU1DbHZB?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-15T08:45:00Z",
-      "likes": 15
-    },
-    {
-      "id": "p_cars_news_5835720",
-      "title": "АвтоВАЗ модернизировал производство автомобилей «Лада»: что внедрили на заводе в Тольятти - Автонов…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
-      "emoji": "🚗",
-      "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE82OE51bnJLdG9aOE9pOEJZTWRCVmZTQlZjbVRrc1hUbVpLOGRpNWhzSnFBVlRmZmd4RUdmNTBUeFk4UHhFZnRMc0xDek90Q0cwbTJ1SnI3d0JkcVd4bno5MWo4SUxFSDBoeUpqQWQ4MHJjUdIBd0FVX3lxTE1LSjM3SWdSdWZuS3dtVWQ0MXVhZGhSa1pfdUUtRTY0UzRFMDVfbEk4VFdaVF81TWprVjU4cTRpczdOeTliTHZGczVOVXVaeUVTV19Bd3hFb1RoVDRySnVMUWw1YWptd2hlR3R4Y21tX2hkdTNMQ05R?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-15T08:11:58Z",
-      "likes": 6
-    },
-    {
-      "id": "p_cars_news_2045868772",
-      "title": "Объявлена цена нового российского кроссовера с полным приводом, который выпускают на экс-заводе Vol…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
-      "emoji": "🚗",
-      "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uWTRNY0tmcmRYWVBIbmZrNEpDTFNvTWZnX2dib01qQmJjWHBTaVUwV1c5dmlzS3pFWDhMUk5PbzdkdDJIdmF2bGhtV1k4R0pGeGJ2cHd0V2pya3pf0gFiQVVfeXFMUExKcHhVQXN2bHVkaGd0ZGptXzQ2ckh1Ui1udVpnNTBXTldWUDRyTW0wcEluWk1zVHBsY014enRrWkdFRUp0MU02MmNkd0FCa2lDckh3ZzQyMmY3UDJWdWVGVGc?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-15T07:32:07Z",
+      "publishedAt": "2026-12-15T12:25:05Z",
       "likes": 39
+    },
+    {
+      "id": "p_cars_news_4168722509",
+      "title": "АвтоВАЗ готовит принципиально новую версию «Лады Гранты»: назван срок, когда она появится - Автонов…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
+      "emoji": "🚗",
+      "sourceName": "Автоновости дня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JNVRmRkNLWFRwNDdiXzlyaVREMGg0TnozS0ctZElkVVZJdVpPWFV3TWV3V0pRb093Qml0UmhBZUI2MXNBLV9GZXpTQjNBSzFmT2tOTDVGR2ZaYW5mbDZXb2xpOVpKODRWcGfSAW9BVV95cUxPLVdVS3drUlRyVTdkcnFOTkR0am5LdmpRU1NoR0M2RUFYblk3Rk5oZmwwVnJYTVF6UkJDYVJfaW42amt1NWFOcDlJMzgxQlBOdjY5b2F3MUxEREhveElUeUNFMkd1UF9aZTM2T3FJR28?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-15T12:10:12Z",
+      "likes": 18
+    },
+    {
+      "id": "p_cars_news_1817875866",
+      "title": "АвтоВАЗ выпустит юбилейную версию легендарной «Нивы»: почему её смогут купить не все - Автоновости…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
+      "emoji": "🚗",
+      "sourceName": "Автоновости дня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xNHYwbjB3cWhFV3VtMHl6cEYyWE5QOFBmV29sdU5vNXFZWjEwRGVMRUJpV3N3MThIVnZrYnVIV0pLdXo3Zm5iS1p3WFdaN1QzZUNBSEUyd2k4NE9qMzNIbzByeG9HcUZNemZ2cVYyRDHSAXZBVV95cUxObFU1ZHc1WllmNGVNSm5vbnlZWGE3UG9wOTBROVNGbTZ0RWRLUlV6amxyZWI0N3VNT3FVRW11ek1nMjR2RkFuejM0ci02LWg4c3o4UGlvRUs0czlfbmxtSUl4VE9saHRwRXhIM0MtUVhvcW9STVR3?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-15T11:51:16Z",
+      "likes": 28
+    },
+    {
+      "id": "p_cars_news_814296063",
+      "title": "АвтоВАЗ планирует создать новые модели «Лада»: разработка платформы уже началась - Автоновости дня",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
+      "emoji": "🚗",
+      "sourceName": "Автоновости дня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CTUJfb2IwbXlxMjBBSWlldEVuZDJWUGgwVGRhSHRhYnBud0U0QTBTTXZsRmZ4Mkl4Y3c3anVWMzdFMDVjYTREeFhMRHdkd1NfLTg4QldVQkJ1U09w0gFiQVVfeXFMTW43M3M2YlBqVFY0TzY1RE9XWTE5eXdaekhwMTZOVzZKaUtCUEg4aXpCMWxlemZSVjhieFZfOEJwb21zX0h4RjR5WnJETjZveDhlX3U2QnJNeW93aFhoaHMwb3c?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-15T11:39:39Z",
+      "likes": 34
+    },
+    {
+      "id": "p_cars_news_880548271",
+      "title": "АвтоВАЗ посоветовал реже разгонять Lada Azimut - www1.ru",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: www1.ru.",
+      "emoji": "🚗",
+      "sourceName": "www1.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSEJOR2pydDNLNzd2LWNHVTRYNU1iTmxaanE5TVkyUDhoVTdpekJzSF9pZmYxdURDZVp6UEdvWHlzMldLV0Eza0hoUTZWUTFKWXhkX183UDlhTklVYUYzd2JiYjdzVXdtcE9FSk9rTGV4cS10d1hLSUVWbG5kZl9nTWxfX3dzUVpPZWJN0gGQAUFVX3lxTE85TGd0cFNUMHFfT0o4UVZ1N29KeER3Q1lZMXRNbFZza3NDMG52VUdFeW8xaTI3eFpsQjJQVVp4MGNNaUxUNDZ6Zm9CT2piRWRhZTlnMUwtX1djQzdxV1lTVmxVUmpwZ2ZpNEVrdnZ2V1JsWUxjVzRBMVVjTksxQmJFVjhaRGlxaEdTa2JVS2NZNg?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-15T11:17:00Z",
+      "likes": 28
     }
   ]
 }

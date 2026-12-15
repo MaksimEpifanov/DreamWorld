@@ -1,63 +1,63 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-15T10:00:47.060318Z",
+  "updatedAt": "2026-12-15T12:47:01.644561Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_cinema_news_4086440764",
-      "title": "HBO начала разработку нового сериала по «Звёздному пути» - Myshows.me",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Myshows.me.",
+      "id": "p_cinema_news_3365206327",
+      "title": "Россияне посмотрели фильмы о маршале Жукове | Победа РФ | Новость от 15.12.2026 - Российское информ…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Российское информационное агентство \"Победа РФ\".",
       "emoji": "🎬",
-      "sourceName": "Myshows.me",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSjg3Q0ZQZ0QySzJxV2hwbFBSQ2g4WFZLLWNPYkhCZldKYS14Y3RuRzVkWDd0ZG5zaVhuMkhXZTJxQU1TUGpNc2h6V0daMDM1cC1jOVB3LWVjX1pJMmIwOUxPQk9hYlpMQUhfZDFmMG56MjZxaDN3QjZqT3dGN3pFVmJub2tseVFBc2RDNXE2eUM?oc=5",
+      "sourceName": "Российское информационное агентство \"Победа РФ\"",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR0VmQjREaEFNMzZieUlIeTE3aGJzZ08zS0poTUptcHJxZTZHLUNEd2ZNQXcxMzdrcjFqeVFHd0lEY2RGc3dfSjRRcXBzNlcwa1h2QmRxWVI4clY3U0JSbzhFUk9jOXBhcjJNLXdubm9yUDQ1bHByRTgxVTRoWW43b2pmcw?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-15T09:58:37Z",
-      "likes": 77
+      "publishedAt": "2026-12-15T12:36:06Z",
+      "likes": 92
     },
     {
-      "id": "p_cinema_news_107014825",
-      "title": "Сериал «Хрустальное озеро» по «Пятнице, 13-е» продлили на 2 сезон - Soyuz.Ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Soyuz.Ru.",
+      "id": "p_cinema_news_1580481066",
+      "title": "«Будет у вас тут куролесить»: Полина Айнутдинова, Мирослава Карпович и Филипп Бледный в трейлере «Б…",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
       "emoji": "🎬",
-      "sourceName": "Soyuz.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYl9Lbktpd0xQbXhfVVpXWG9jYldlQUpqXy1sRUQ2b0tkLURZaTU4THBQcjY3WHVyTk56Q3MwTm1ESUc2VkRVMjZMWFdnVEpHZVpQZ0hlWHFPOEVUNWM5LUpwQXUzSFV0aDBWTTROQ2Y1VUpkWkxEWEZzZHZrdjlOSl9JVklTQTBBVDRZYlNYTEo?oc=5",
+      "sourceName": "Кино-Театр.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kVmZCeUIyVlJkc3N0UnBHQjJLQXpHcVlmOGhDZnZvWF9IT215NU5GcUhiZnluUFFpOUhSZzF6OEM3d0ZjZ0tMbVVJU1F5R2FEaWd2VUFWMjJEWlY2Rjg3T2xJQWs?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-15T08:17:57Z",
-      "likes": 38
+      "publishedAt": "2026-12-15T12:23:47Z",
+      "likes": 15
     },
     {
-      "id": "p_cinema_news_3304388111",
-      "title": "Вышел трейлер новой части \"Властелина колец\": когда премьера - OBOZ.UA",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: OBOZ.UA.",
+      "id": "p_cinema_news_2100665682",
+      "title": "«Королева ошибок». ТВ-ролик - Кино-Театр.Ру",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
       "emoji": "🎬",
-      "sourceName": "OBOZ.UA",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdmRVT1FQMEd2Y2RqaGkxalRfVVZuMEJBMkxxanhsNnc2ekw5OS1fTlkxcGV6VFRhZzA3N3VRUmV5VWpEOXg0YVUtS3kya2IyZlJCYi0yMUdLcUhBRjFNRHMwdnZaRjY4ZTNlR3RXZ3loUVRtUHlLVzRzNDNBVUdOamZHRzdSWnJ5QnZxVy1ILWRGOTA1a28xWENEdTk4Ulp3ZkUtUUxLeGs1c3JsLVFyMVFybFFlcUhzdldpUjVXSE8wZ3V4Z3JNdEhn0gHOAUFVX3lxTE9VQUFEUXEzYW94eWhNb2hzRllHTXlIY0IwakRQS1p6Q1lQcjVMdWk5cFVjSkNzLS11cmhwNWUyUWJLZlQzOS1RQWU0T0JBNVBiRFpJUzVXX1dQSXFTTjdNWDBHQzROeWoxeE9zcjNzX3RMMElqV3VGNk0yZmpjMC1OeUQweEtuNjVDVHQ1TFpZUDU1VmROUk9mN3FLenBrVVZYNnFqNDRiSGM3V1VuVXVBR21PdGo0UE1pbmlqUi1MWmJTbU4zR3AzVlNaWkVR?oc=5",
+      "sourceName": "Кино-Театр.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hTXBxX294SG01UkxKS05DNzBzTXAtMU1INXNlU3phSF9kMTdOV3ZMODU3UUZoRzFlVEZBYmxHclVqeFdDUGVENm9TRjRpcWM?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-15T08:00:00Z",
-      "likes": 25
+      "publishedAt": "2026-12-15T11:34:17Z",
+      "likes": 19
     },
     {
-      "id": "p_cinema_news_496336546",
-      "title": "«Властелин колец: Охота на Голлума»: вышел первый тизер нового фильма - Kursiv Media",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Kursiv Media.",
+      "id": "p_cinema_news_823509780",
+      "title": "Самые лучшие фильмы 2026 года по версии MAXIM - Maximonline",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Maximonline.",
       "emoji": "🎬",
-      "sourceName": "Kursiv Media",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbmRFVGQ0Y0NWY19vdV83a0ROZW1INUotcW1vVHp1eGpnMVRHYlkzYnQxaThOVjdLa1Nac2xaM3hPNkluT0RtS09aQXY1aEtBWHR0MVlNR2RITWVEUEpLMjN6blNDTlVpTGlPd1FITXhKd2t6bnFJOGZrWHBrTzlEcmtpT1JlSjJtdU5maV9veGhMb0RYOGVpZWkzcVJ4Y3dtSGZMd2dGb1RtWk5M?oc=5",
+      "sourceName": "Maximonline",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaFdzWUZBWWpSRXlEZUJ5VHNnNUNsMkJwYkJGY1hITDlKbmZiMHdEOEJCMVVZNEdibVhfMDQyVk16VHhGNlQ5WHV4bm5Ob3F6Zk9yWDJuTW91WHlhQ3RkQW5BNFhtY3ZUY0lPbWE3SWNWQUlWWGo3cE1qRGszd2JPS0pmUENxSnd0WXBqVHREOFA3RWt3bTktSk0zSlc5am5C?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-15T07:22:36Z",
-      "likes": 31
+      "publishedAt": "2026-12-15T11:03:47Z",
+      "likes": 53
     },
     {
-      "id": "p_cinema_news_4250565778",
-      "title": "«Три кота. Дальние страны»: в кинотеатрах выходит новый анимационный сериал - tvmag.ru",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: tvmag.ru.",
+      "id": "p_cinema_news_853928787",
+      "title": "Готовимся к \"Дюнсдей\": главные кинопремьеры недели - УНИАН",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: УНИАН.",
       "emoji": "🎬",
-      "sourceName": "tvmag.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX29tV3B1azZlSk9QUHUzQnZLT2ZzZ3pfdWV2dms3eVp5OTRSbWlrOHcxZEdnM2NoeURWSFh6VDk4QmdzRzdYem8wZmNXdFZ0TjdrLXlGaXJZZmVMaWU4VEdreThmNzJQVmI5MExWZGVhTV9QV2RocHllVEctNlVRWEVmWkg2akRTbHoxakxWb2wyT2lJdWs4bjFMcFcxNWgxamVreV9SbUFDTGZpVEE?oc=5",
+      "sourceName": "УНИАН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQmpFMWxoUGFwRlNweEtEUzVteUN6MWFVUmNvXy0wWWRqWjlNNkZPYVp3ZmVweVl4RDRuZEkxUHVEcmlEZGFhNVVDZnNRbVpQMXNiSEVadDl2OHRxaXpnanktY0NHWV83VXMyNHBPNV9RaC1PLUxqNnc3d3Q2TUwwZXZ1MVRWT2pEZTdPTnQ2TW90Nk5yTTlqQkxGRmlqbU9wUkl6QjJfZElGMk9aUVd0MnZxZ3NNanV2eVHSAb8BQVVfeXFMT3lDYkNSbUJfSjE4QnBLTWNPNHNoQ3FMVjhLRndueF96ZnZ0cHJiRTlNT2pqMWJaSXhtdTZmNFRwQmhMM0oxRUJTaHRObUx1QzFmWlkxNmpKbExZeGFONnhrVjJlTHBuUVZIWWdqd09VUjJHZm1tYTQxT2xiR1dzS2JTSkkxSkRIcU8wRVJLcm1CTWlib0ZYUmJYU1FRSnBoMGNkcDlTU2VMMTVHT3pUOWNZTUEzRVBscjVIWm5ZcWs?oc=5",
       "tag": "Кино",
-      "publishedAt": "2026-12-15T07:04:11Z",
-      "likes": 14
+      "publishedAt": "2026-12-15T11:01:00Z",
+      "likes": 79
     }
   ]
 }

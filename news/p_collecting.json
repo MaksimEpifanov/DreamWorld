@@ -1,9 +1,42 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-15T10:00:47.060318Z",
+  "updatedAt": "2026-12-15T12:47:01.644561Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_collecting_news_2333205626",
+      "title": "Good Smile Company открыла предзаказ на набор с фигурками Большого Папочки и Маленькой Сестрички из…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: iXBT.games.",
+      "emoji": "🧩",
+      "sourceName": "iXBT.games",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTzNpQVI5N0VjWUdFTVItTVA3RmJDUWZ4QWpReUROVlZhMGE3eElsQ0pmQmstWkxKT1FTU3V2WE5hb2FnNWVtYTJkYU94aF9rdWFjcWRBcS0tZFBSblVjS3dBQkhrdkN4dEFpaTFmZ3VuTXhYa2pKVFB0VDhkZTk5b2p1cjBPd19MV2FjNlcwcGJmdWRoMmNDU2RBR2E4cnRiZ3JxbHRoa0psa3ppUEJ2UDk2a3FVcHhQc3kzS2hRTDJlNGpzTGg3ZlRDYUNrcFFaTjFmaV9kSmF0TV9MdlE40gHkAUFVX3lxTE9BNWZhWjBpMWRsZW9PemJ3QzRlSW9rVm1PbWkxdjFSRnZob0pQU0ZMX21hdDY1VS1iMHV5bHROWFJPWktJU3VyYkpyVUFOencxVHdkMWtFbTZULTlfSGhoeldXNVJDWGZwMUVlNjNsWEoyTmtfekl1SWhKb3lvbHgxZGdLdGwxMGwyYk5ZY1dhd0NyblVCRk1VS2cxQlNtb0Zzd2NOZUJpbE9FT09fWWg2eTBHYmVpcnIyT1dxUEFmU0xVTXZJX1lXOWZkU2dsbk5pbEU2M1JocnhNYnNjdjFTNWdoYQ?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-15T12:45:00Z",
+      "likes": 29
+    },
+    {
+      "id": "p_collecting_news_1608863839",
+      "title": "Приложение WAiNK из GTA 6 стало реальностью: сайт позволяет сканировать и коллекционировать настоящ…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: VGTimes.",
+      "emoji": "🧩",
+      "sourceName": "VGTimes",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZTlzdk1HRTBQUEZWbmpRa09rVW41MEowcFNTbVJMUk9ZenZ1cWRBWTRRc1RPRkRHc1hxaGpaQXo4a0dDR3RtdEZqWHpTWWF3QnBsNmNueDNqVWJoZFFHQlJnd0laOUZVWmRnQmN2VDJlbVNpcGN5T1JjUF9kRWw3R2FrdWlHQzM0M050UUd6TEpmY1Awa1V5TlRZMlhFWjRDaTIwV1dtYWJKdw?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-15T12:35:51Z",
+      "likes": 38
+    },
+    {
+      "id": "p_collecting_news_274350267",
+      "title": "Всего 60 бутылок. Коллекционный виски в честь Елизаветы II установил мировой рекорд на аукционе - NV",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: NV.",
+      "emoji": "🧩",
+      "sourceName": "NV",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ3VDSXIxOWRraDNoSnd6Z19XeVViTzNVZUpPWkZjUnUtZ245bVdTLTN1a3BDQnJNNXlvdVlCNXp0cmx3ZVN1ZzE5Q25sVDJxR2F4TGFvcHU3T2ZoZklOczFuS2RYSU11OGRiZmJHaDROaXhhOWhtdzhYcXVHc1plYndfN1BDd2hXdVI4ejNkV000U1ZQQTJRZkhiekJranctUGt1ay13d3RrdDZZMDVkQlVVVzNmQVXSAa4BQVVfeXFMTVozY0RmUUk0MVpKTVUtWGpvVmZWNmd0bUV5akJ0VXRwdnpDOGZoSjJRSmNkOThJZF9ubjRTN1BGQU9NenZvc05BMUVxZmdsX2xzR3pYSE1LWFZBX0FXdW5JRXZiUHhSdzE0dzB6MTBOZmtfUnEtSXp3VlFpOVNEZVp6cWNuTHVkNVFGNHBYWEpzTElSVmRKLURiUmZpaFNnNUg2VG0yUzcxY2pZeXR3?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-15T11:20:00Z",
+      "likes": 66
+    },
     {
       "id": "p_collecting_news_2573343535",
       "title": "300 постановлений и 400 тысяч рублей долга: в Калмыкии задержан «коллекционер» штрафов - РИА Калмык…",
@@ -25,39 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-15T07:50:53Z",
       "likes": 26
-    },
-    {
-      "id": "p_collecting_news_3605606929",
-      "title": "Вводится в обращение новая памятная монета Республики Армения - Armenpress",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Armenpress.",
-      "emoji": "🧩",
-      "sourceName": "Armenpress",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqOFdoTU5vSTBrQUVEMk1acEZYMU14by1Fc3ZGVVFWTkRObU1NVV9XbFpYMUFBTVE2WTlQM3ZfeHhRSGgwcVNReFJUbU5SclBzUUHSAVdBVV95cUxNSDlibjBWLWZ5MnFyVmVQVW02WHZ4NXd1cVZpbWZpQ01nNWE3ZkpGQmRBZ0lqTndqaGJybTM1dEJGd3hybC0tU1NxcEMwNldiU0FSb3hWUzg?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-15T07:08:00Z",
-      "likes": 67
-    },
-    {
-      "id": "p_collecting_news_3621113607",
-      "title": "Антикварный сюрприз на КПО „Восток“: блюдо Boltze в форме листа вяза пополнило коллекцию музея „Кул…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: chehov-vid.",
-      "emoji": "🧩",
-      "sourceName": "chehov-vid",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaUc4MkEtX1NEc3FSWG92OVNMRTlaQkpWR2JFVDBDV2ZFRmgydm5rd3pmd1VXdWVvNm5ObWl6N29IMGNpMjlSN0JOdUU4cll3UmhCQXdvdzNlREpaZHdGOE1ucFZDZktHV3pleHJQdFliNGZpYTE2Tkw3eW1aUXd2SXZUSWE1RW5xalgwYXRtaWlTS2pPd2w4X1kxRU0yd2cxOVB3eVJoazRvQk1LYWRHR1Bad3RMaXFrTG5rMEJRSXJQSmFaSWc?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-15T06:11:34Z",
-      "likes": 87
-    },
-    {
-      "id": "p_collecting_news_2368532611",
-      "title": "Дешевое серебро и х3 на новинках: какие памятные монеты НБУ выбрать сейчас - Мінфін",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Мінфін.",
-      "emoji": "🧩",
-      "sourceName": "Мінфін",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU2hPaFB4a3NTWUN0clRPUldaUXFwVVZWSHRIN0VkSVo4ZWc3YVRSMWtvV3VEMWhURFZkRFI5SGRlMmdRdWVjQnczYVkxOV9TR0xmdjFCQVFrd2Z1NHJKd3Q4ZmQ3MEtxMDFQa2NiSGpjV2VDQmtzZ3dQMS15MTlqRW94MXFBMjRROVlVN1FaQVlBWWp1TGZPbWpxOHg2Q293VnoyOG1hUldzS29ueEUwTi1WUFXSAboBQVVfeXFMTmN3MEhVZGE2WjFWY3VFRWVmeHZud250QnZaNjR2QkMzZE4zVFp0WGd3eXRwVl9fVDVQUzBMWWNDZHcwd3A1WlhvZ1Raa09ITEptNUF1SWF1aGF1aHhUT2JYdmxIRjVxUTZ4NlhZY3VKR3hVak5VTjFveS1qTm5Mc0kzbHVjaXZYcFotbnRYOTVMMXB2YXplT2JDQXVkQkRXeGdWcC1IX0xqSTNTZ1NiM1lnanBJaGt1MkFB?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-15T05:10:00Z",
-      "likes": 9
     }
   ]
 }

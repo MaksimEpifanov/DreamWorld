@@ -1,63 +1,63 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-15T10:00:47.060318Z",
+  "updatedAt": "2026-12-15T12:47:01.644561Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_reading_news_4182980936",
-      "title": "Автор книги \"Исчезнувшие. Туман войны\" встретится с читателями в Петербурге - 47Channel.",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: 47Channel..",
+      "id": "p_reading_news_739018632",
+      "title": "День национального сопротивления, как он изображен в книгах для юных читателей. - Vietnam.vn",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
       "emoji": "📖",
-      "sourceName": "47Channel.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUkNvWWpSS04yYW1wMlB1V0pvZFgtbVhmbkt3dklCakhzd2FQa0RHQUJ0X3FFTmhGUDBfRG9wVU9BM1pVOWJuOWRYSWF6NUYzaElWaXhtRzItVng1S0lvN19pajBnVlNRODhHTUl0TGhadUF5dVJsWGstdE52Sjhoa3RETmNaODItUUhSSkY5UXdyNjFDaktZUDdsSVVBbm1QSzhn?oc=5",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVUR4N2tGemtqeldaM1dtX0psYXBuSTJua0VXdFlwVHdHSTBMVXdfeWN5S1JCV2pEOFk4TERuZC05enk1RUozWmx2Yk05V0VQWG5oeXNmR2U2aTZhWEptRE1kMVdZQ1FSSTVkZ3M0aEQ0eGgwVEpmUndYcEo4NWlCUGROMEp6SWpwT3ppQ1pBUHB4bkNlZ0xzQWN3?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-15T08:28:44Z",
-      "likes": 76
+      "publishedAt": "2026-12-15T12:49:17Z",
+      "likes": 35
     },
     {
-      "id": "p_reading_news_424308253",
-      "title": "На Ставрополье вышли новые книги местных писателей и поэтов - Вечерний Ставрополь",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Вечерний Ставрополь.",
+      "id": "p_reading_news_40962418",
+      "title": "На торжественной церемонии закрытия XIX Фестиваля русского языка и литературы в Тривандруме говорил…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: ФОНД РУССКИЙ МИР.",
       "emoji": "📖",
-      "sourceName": "Вечерний Ставрополь",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMjVHYVdDTVM1Q1dQSzNzY2R2NVFtTUYwT0FIUDVsaDZZN1Q3SVZUcmR2c3Mwamd1ajdCdjZpQ3FBNlpBQ2gwaGp6Q1R1Rkk4OWpaNF93VktNak16b19DWnNzQnd6QkEtamdRUUdWdHNYWlZLQi05bUR4NDJQSW1SWDhNTUdtM3dUakktUjEtR1Eta090NHJN?oc=5",
+      "sourceName": "ФОНД РУССКИЙ МИР",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VT2JXSUxFb1BzLS12VWw5V1VJRHRPaDdUOWdETkVNaFFmWmZQS0M4NUxPY0VCQlQ3bnZaRTB6XzZCVU1qZnBtWjZYbjBObDQ?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-15T08:18:41Z",
-      "likes": 44
+      "publishedAt": "2026-12-15T12:28:41Z",
+      "likes": 70
     },
     {
-      "id": "p_reading_news_2655601972",
-      "title": "75% читателей выступили против введения платного сопровождения автомобилями Госавтоинспекции - pros…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: prospect.com.ru.",
+      "id": "p_reading_news_1960860370",
+      "title": "Россияне стали чаще покупать книги о профилактике старения - Реальное время",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Реальное время.",
       "emoji": "📖",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNLXdENC16MUZ1VjZxMEMwdzJ5REhaRFZndDZjb0szSE84Zy1jMGFHc2NVSmdFdS03ZkFIVE5vVGRXU3c4NnVDREpOMGNtdklqT1EtUXVUM0liSGlJblFCZVdRbTVmYjdCRGNvSDNWSFB3VWdUSE0xejdIRUwtMHJ1ZTNDa3daMFRYcElpWldycmw3Y0ZlYm9NbFBNeVY5Zy1namFMUm5PX1FMZ1RIa1dJX1ZuaktBNnVoak0yX21MZDBaT01QQUFjdGtJVTYzWGdtMTFUWA?oc=5",
+      "sourceName": "Реальное время",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcnpEeEJhV2RyVmNTalFOR1RLa1hhTWE0TGsxbE55NkpPM1VYYUdWbHREZERaRlRYclowTVZhcUZLVE5yQ2UwZnk5TFg2WDVZb0hCYVR4M2FSbTMzc1Z0QkZSSmlfQmVxMDBVdnFsWFdvNjAwSHN3NlBBcUJ1UldnZktsY2hFaXlndDBOTkhSYS1iZXloMFJUX2FpTVFWcDRD?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-15T05:53:56Z",
-      "likes": 8
+      "publishedAt": "2026-12-15T11:27:00Z",
+      "likes": 34
     },
     {
-      "id": "p_reading_news_3169453559",
-      "title": "В Казахстане зафиксировали рост числа читателей - Mustafin Magazine",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Mustafin Magazine.",
+      "id": "p_reading_news_209178595",
+      "title": "Выходец из ВКО стал лауреатом литературной премии «Айбоз» - SOZmedia",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: SOZmedia.",
       "emoji": "📖",
-      "sourceName": "Mustafin Magazine",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdm9RUnJENFJXaUNfVXl5SGM2M0ZkOTNCekNyZDkzY3pXWGFZcGF1RUtEN1lfX2lwVThaLW4xbGR0engxb1I3RkJ4VklFLWxsdXFPMkNPWXM2U25VRTgydldqRVFZa1YxbDdvUUpJWUZuWFRaSXJPbThNeVZpOGhyTV9aSUdlMHRpVDJ4ZUZR?oc=5",
+      "sourceName": "SOZmedia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1MWmpNRkRrLV9ZRTlXMHluSHUwWndsSFlfa1VnVV9JVnhQN2paRjI2T2RkSEdQVkQ1S0VMZTBCTG4?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-15T04:01:45Z",
-      "likes": 40
+      "publishedAt": "2026-12-15T10:45:00Z",
+      "likes": 37
     },
     {
-      "id": "p_reading_news_3068622320",
-      "title": "Можно ли было иначе? Вышла книга о поворотных моментах истории Казахстана - TengriNews",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: TengriNews.",
+      "id": "p_reading_news_1928043898",
+      "title": "Пятая премия \"Айбоз\": названы имена лучших писателей и поэтов Казахстана - Liter.kz",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Liter.kz.",
       "emoji": "📖",
-      "sourceName": "TengriNews",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVGU0dlB3NkhUNTh1VHpwZHBkbjNGQXFEeEw0cEVrVExmenZCV2pVSUJ5SFBBRVRwXzlWdVZPZWRPUXFSdnRkLWNEMWVoWnlCc0lUR1lJVDBjR09RcENqV1JXU1FtQ2NGczJ6UGpzcnpPeWtaUnFWNnE0OG43djMwNkNSTGFxTHRVLUtPQzZmYng4YjQxcXc4ZFZTeklWWUVZU3Jubg?oc=5",
+      "sourceName": "Liter.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGJ3T24wcUYzVWxnOURRcjYtb2RhUWE4aFRCNWw4NzYtT2Jsb1F5MjZiRFhSODlWQm1aV0FlaXJmcDBhVE83QjR3THIwNE5hQzFmN0ZKSC1VWFFMdVJ4R0xOZkVHYkhXVjd0ZGROUnFBeThFMnZoNXBndzhHQjhTYTF1UjFjSDZNVDg4bkdfaVJoRDhNNVVERl91U1h0WGROd0tVZTF2RjbSAa4BQVVfeXFMUFo5cWEyYk1VOFk3Y1VrSTVZRmRKQnlfSVJKcEhzQ3BPRlNjVml5OTRMZ3lndzBrbkZxcjM2N3JYZzROdFVwbkl2djFLSVZ3NGVwNUpyaDhHVU15cHVWd0Nrc3dYUTFpTFpnYXZtb3BENkNCOGNtZ2pzQ21fc3V1NWI3d2FrOVl5RFpRUGxZQWw1NTBNSHNfajZhUmt5cmRDSVZVRF9BNUx2enR0V3h3?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-15T04:01:00Z",
-      "likes": 50
+      "publishedAt": "2026-12-15T10:35:00Z",
+      "likes": 24
     }
   ]
 }

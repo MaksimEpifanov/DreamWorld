@@ -1,9 +1,20 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-15T10:00:47.060318Z",
+  "updatedAt": "2026-12-15T12:47:01.644561Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_selfdev_news_3824065301",
+      "title": "Гороскоп на 15 декабря 2026 года: день продуктивности, удачных переговоров и обдуманных решений - b…",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: borgexpert.com.",
+      "emoji": "🚀",
+      "sourceName": "borgexpert.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR2NUYVczWUJDTmROMVFWSXFsVnNqd29tdlVjMGFZT25ZeGY4UUc2dERGN0V5RkZ2UVFRTHVzWmY3SmVPWlZwMXdpMk5XM1lCUnhiNVhlU1M3X0s2bzVSc2dxU2dkYl9weGhZR01HNXFpc0IyZm00MTR0SzMxUmNNX1NLY3JaNnZFcnlfRXpPQjM1U0p0anpuemRsOVJIeW11anA1T0YwVzQ4VnFmaWJkNXdGTzlfLTJSLVhwandpMXpfdWowMDlR?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-15T11:56:07Z",
+      "likes": 5
+    },
     {
       "id": "p_selfdev_news_636672313",
       "title": "OKR в российском бизнесе: как цели и ключевые результаты превращают стратегию в измеримый результат…",
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-15T04:03:58Z",
       "likes": 57
-    },
-    {
-      "id": "p_selfdev_news_1675712857",
-      "title": "Мотивация сотрудников к внесению вклада. - Vietnam.vn",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Vietnam.vn.",
-      "emoji": "🚀",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NM1V6S3k3MC1GaldTLTNpSHg1aHprS3hTcVc5ZjYxNEkxZ1lDOG9GaUZWV2ZkYTdPTnRlR3ViaWJMSUpTN0Fja3BYTFRLZ2FvODdQVUZGVTh0VU95bk5lU0F0cHBJc0pmUXloOEh1ZFMwTDQ5?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-15T03:32:35Z",
-      "likes": 56
     }
   ]
 }

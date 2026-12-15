@@ -1,9 +1,31 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-15T10:00:47.060318Z",
+  "updatedAt": "2026-12-15T12:47:01.644561Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_fishing_news_364871986",
+      "title": "Больше трески, доступнее пикша: какие квоты на вылов рыбы 2027 порадуют жителей Севера - Районные в…",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Районные вести.",
+      "emoji": "🎣",
+      "sourceName": "Районные вести",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcDZ0UlFMMGJVTVhzdm9QR2k4NzUtdkdVZWRQM0VyZHJrbnVseU14Z3drTnhmSDY0X013VldMZDY2VjFoeTl0OXphWFczaThxNFNzQS1qaEpCSWZ4bC1xaUpYeWgxbXQyUEtuZjY2VFB5NUtxazlGakFGSDdENzFxUVZKM2hXRXItY3lGTUoyakxWakVPVTR3ZlZ1dVprZ0cxM1FfSENhbUpaNk5TVEtpSG9fdVJhRk1VbFd4c0V3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T11:25:10Z",
+      "likes": 42
+    },
+    {
+      "id": "p_fishing_news_996923271",
+      "title": "Зимняя рыбалка без штрафов: что проверить до выхода на лед в своем регионе - NEWS.ru",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: NEWS.ru.",
+      "emoji": "🎣",
+      "sourceName": "NEWS.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbG13cUZRYnpJQzdhN0pyODZPYnZCbzI1QWs0Z2xuci1WUG1XRjFkWU5raTJkZ1pIZXBuSkllcGkyOFdCLWNrMmtoeGhHZWltX2NzM0xtejRKUkZiZkxQTnZXcVFlTnhRTWVFZ2txWDZzb2w1N2l0OXc2UVVla0ZuN0RSenE1UGNGM1dKRnFzT05kV0tUeUNpdXBCNmRjbmlBLXQzY3QzMFVrTGIyOHdFZHdVaGlEVWvSAbwBQVVfeXFMTktLSUVCaEU0QzhBZXozY1dtdDV2eWdDamhOT0JZWmJYa3I4NDc0dEo0YXV5SnBXR09VUGpMTmlfMzhhc21HV2NKcW1STGZLbE9jQmRlNGNkVVdBOWxzMXBXUTlvV0dOaUNiemhNOWJOTGhuY19HaUVrbUQtNnpaVll5M0ZiVGRyTU5jVjktYk5oTFlZVFFXWXhZeGM0VUw4VWl2UmF3QXM4VWNiejFlRzJGS3RRWmd3bEE3UFU?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T10:55:00Z",
+      "likes": 20
+    },
     {
       "id": "p_fishing_news_3661042300",
       "title": "Зимняя рыбалка по правилам: сколько крючков разрешено использовать - mstlife.by",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-14T21:22:16Z",
       "likes": 29
-    },
-    {
-      "id": "p_fishing_news_1491669340",
-      "title": "Зимняя рыбалка 2026/2027: сводка правил, запретов, штрафов - Своё Фермерство",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Своё Фермерство.",
-      "emoji": "🎣",
-      "sourceName": "Своё Фермерство",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaWQ4TDl3U0JqbXF4NzJJWlJrMGRpLXpHeU5GNUdyQTFfcnMySzZibHlZNFNXNTJrejdjaVFJWEFuYWxNT1FOaHBFNU5xYkFPanhLTkJueV9xbmlDSjVpeWFNeVZvOEViS3pTUDc2MFVCYnlsWmFSdTIxX20xTWFIRzBSUUZfbzJfNTRMSFNOX3V6OHB1UnRyZ2NGQm5fVjNDdzFLUkVn?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T18:45:16Z",
-      "likes": 21
-    },
-    {
-      "id": "p_fishing_news_1116387070",
-      "title": "Особый контроль на водоемах: какие правила и запреты действуют для белорусских рыболовов зимой - Го…",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Горецкие Новости.",
-      "emoji": "🎣",
-      "sourceName": "Горецкие Новости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSlpVUGpRZE0ySWlwcXQxcUtyNFNmdzM2NV9CUEJOSm15X0ZJcTZqWkhwUldXcG1sUnNJT0dDOW1kTWVNcFBXSzJ6clVUVEQxZkd3VUlGMXl0ZTNKdnd5bFpwbWJ6QXpUM3VTczkyTXozQll3VXF2eU93dGdkSURXTVpGT2JZSEpla25hU05jNjV5eUVKdXAta2VsR3UxMHZJN0dYNzlTeDBmbWh5RHBNbVlOVQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T11:04:41Z",
-      "likes": 3
     }
   ]
 }
