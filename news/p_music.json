@@ -1,6 +1,6 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-15T14:57:59.772023Z",
+  "updatedAt": "2026-12-15T19:30:46.500434Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -27,15 +27,15 @@
       "likes": 20
     },
     {
-      "id": "p_music_news_3623592540",
-      "title": "Как создавалась песня I Don’t Wanna Be Me со слов гитариста Type O Negative - Роккульт",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Роккульт.",
+      "id": "p_music_news_1402306248",
+      "title": "Израильская певица продолжает покорять США — новый успех Ноги Эрез - Cursorinfo",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Cursorinfo.",
       "emoji": "🎵",
-      "sourceName": "Роккульт",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfY2kzaElIeXRiZTIzVTM4aFFlSmJEN1JPbk85YTRKaVNjUXFpYzNQZXNWR2RtOVVnNWZEOFRSYjBpYU9SS3hXTWZiWGlGbW5kSU5qTEVVUzVISWJWdENVMklQaHFlM21xcmRqdmZYekZEZw?oc=5",
+      "sourceName": "Cursorinfo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRk8tSnBTS1dIdkdKLVVSVllld0MzSllENldZY0hxTVM1cnhjdkdtZDlpVFBDMkk3RkZZb0tPcnYtWU90a1dSZ1NFTVJ4VVAtT3d3OFM4OWl1ekhObE50NVZJM3czU09ocmNoblBZUnFxa1Y4dnpZcENKSURDSmJtcEt2M21SSFdIZXByZXhndkJiVGotUDh1Tk1PRHk0ZWM1WXlMV0xNOFjSAagBQVVfeXFMT0ZPLUpwU0tXSHZHSi1VUlZZZXdDM0pZRDZXWWNIcU1TNXJ4Y3ZHbWQ5aVRQQzJJN0ZGWW9LT3J2LVlPdGtXUmdTRU1SeFVQLU93dzhTODlpdXpITmxOdDVWSTN3M1NPaHJjaG5QWVJxcWtWOHZ6WXBDSklEQ0pibXBLdjNtUkhXSGVwcmV4Z3ZCYlRqLVA4dU5NT0R5NGVjNVl5TFdMTThY?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-15T10:34:39Z",
-      "likes": 71
+      "publishedAt": "2026-12-15T12:45:44Z",
+      "likes": 48
     },
     {
       "id": "p_music_news_2161938294",
@@ -49,15 +49,15 @@
       "likes": 39
     },
     {
-      "id": "p_music_news_2518799458",
-      "title": "В 2026 году более 20 новых альбомов произведут фурор во вьетнамской музыке, в их записи примут учас…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Vietnam.vn.",
+      "id": "p_music_news_631547560",
+      "title": "ANNĒ выпустила дебютный альбом на Mutual Rytm - DJ.RU",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: DJ.RU.",
       "emoji": "🎵",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM19VdG1qVVNVYlRFWFdVNTczanBOZkVtY2ozQzg0bi1xeXNRc2NWdl93ODkzQ1RpRWVhN3BmOGRoMU84NnZCTzVHWjdBUGwyUjhoM25jTExDTUdzUFlHbm5PQlBtUllRVjNkRFBxUDB3ZTdyT1JhczB1OVhQZ0R1YjlZeE43M05Dc1lnS0M4ZmJCT01HS0FJNTdkT3YycnBzMU5yUnBrM1JFT09qN3RSN0FR?oc=5",
+      "sourceName": "DJ.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBITWZhWkdxQUtzUFM3Sjhibm1ob2FBRWVHV0pRT1owVlF5Skx0MWhBOXk4QWdNaHdHZTBpODRqdTl4OHdrMG5seUtOeWJhQmNCY0s2bkNFYy1UMzQxNVNMR1A2a0xkSV9pdWVPVGJiZThhTmhuWGR3VW1YVG4?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-15T00:54:37Z",
-      "likes": 6
+      "publishedAt": "2026-12-15T09:30:02Z",
+      "likes": 69
     }
   ]
 }

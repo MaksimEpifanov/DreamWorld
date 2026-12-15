@@ -1,9 +1,31 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-15T14:57:59.772023Z",
-  "source": "bing-rss",
+  "updatedAt": "2026-12-15T19:30:46.500434Z",
+  "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_psychology_news_3270232317",
+      "title": "18 — 20 декабря. Казань, online - Психологическая газета",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Психологическая газета.",
+      "emoji": "🧠",
+      "sourceName": "Психологическая газета",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5QWnZaVHR3QUY2ZmpOa0NHa2MzLW5FYzZlVjAtVlRxbERSSHhJYk1PLW9kU0RQUXNHTExYOVQ3U3F5X21ES3Zv?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-15T07:33:23Z",
+      "likes": 58
+    },
+    {
+      "id": "p_psychology_news_1964321575",
+      "title": "«Все вроде хорошо, но радости нет»: психолог Елена Легачева о тревоге, границах и первой консультац…",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Все новости Новосибирской области.",
+      "emoji": "🧠",
+      "sourceName": "Все новости Новосибирской области",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd2JhbFdEZW5FQ2pNa0N3U1dBaUJMeHNUTHBfN1ZpUFBxWmdOenBWY1Q2NW1OeTh0Nl95QTVWZk9ueWttb2s4dmVweUJFdFpMM3Z0ZXpfeXhUVEJkUGRNSWpFOU5RcEpaZDBzWVItT0gySUhnQmpqWXU1WHV5SUp0NjUzcTN5ZDN1M1FqMFRCOEJvVVFDRm14X1hwN21wQ1FqcXJTeWEzc3B4aXU5Y1pPOHdfYWZ6Y1hMd3haeFg0SdIBxwFBVV95cUxPZkpjR3Y5SUlhWGJFSHU2NXptbDJtOVFZYzF6YWpETFdDNmgzbk1IeVhoeW5Qbkk5TUdXYkxBMk45azJrZTlEYS1vRlpPZFItWWk4bElBdjRvU3JmTGh0aWVaRWdoU0d2SklhYmdGUTV5anRJY0lnUmRueFdGRlVNWlJEcGhQUFFNaExYSi1ibktNS2F1RW5PczhGQmlWTVpuNklRVF9EMnEtUnNpOFNFaWFONHdWOWlNcWJLeHpBLUlkdGtFX2hZ?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-15T03:29:31Z",
+      "likes": 20
+    },
     {
       "id": "p_psychology_news_737937625",
       "title": "Психолог объяснила, чем опасно сдерживать эмоции ради гладкой кожи",
@@ -36,28 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-08T09:43:00Z",
       "likes": 59
-    },
-    {
-      "id": "p_psychology_news_133633435",
-      "title": "Психолог Денисова-Мельникова назвала ранние признаки манипулятора в отношениях",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: 360.",
-      "emoji": "🧠",
-      "sourceName": "360",
-      "sourceUrl": "https://360.ru/news/obschestvo/psiholog-denisova-melnikova-nazvala-rannie-priznaki-manipuljatora-v-otnoshenijah/",
-      "tag": "Книги",
-      "publishedAt": "2026-12-08T06:05:00Z",
-      "likes": 90
-    },
-    {
-      "id": "p_psychology_news_4274629740",
-      "title": "Как научиться понимать людей: профессиональная психология общения, обольщения, убеждения и ...",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Sostav.ru.",
-      "emoji": "🧠",
-      "sourceName": "Sostav.ru",
-      "sourceUrl": "https://www.sostav.ru/blogs/297334/125266",
-      "tag": "Книги",
-      "publishedAt": "2026-12-08T01:14:00Z",
-      "likes": 78
     }
   ]
 }

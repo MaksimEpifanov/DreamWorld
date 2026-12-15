@@ -1,6 +1,6 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-15T14:57:59.772023Z",
+  "updatedAt": "2026-12-15T19:30:46.500434Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -12,52 +12,52 @@
       "sourceName": "https://dungen.ru/",
       "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JRkw5bGUxR21MTDMwaElvR1E5TFpJYlh6RE9tckgtVTRQa0RNbVlweTZ1NThOU2ZzZlVta29EMmp5elN3M01SRGJ2MEFrNmlOTG5zcV9WaXVlZTVZbk5nTzd2Tlh0MjNoVHlBMkxadWd5TjlNZFMwMw?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-15T14:03:45Z",
+      "publishedAt": "2026-12-15T17:05:04Z",
       "likes": 19
     },
     {
-      "id": "p_reading_news_77943330",
-      "title": "Лекция «Пушкин: путь от известного поэта до русского национального гения» 13 января 2027 года в Мос…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: kudago.com.",
-      "emoji": "📖",
-      "sourceName": "kudago.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRG15VnVaUk1tSGd5XzlhWkNDdDJkTndRdU5vZjg1c1RyNG5RQk1pSUFSaXV6ZHhFcjlYWXpBZEw3QmVmcTBPUUxWRGJJNDJwZWtmZkctd1BpRzBENDlHZGVLVDBkZF94Q1d2TFZCSVZIMmlLRHV4dHZyaWFyX2FjVXdQNjYwVVBVemQ2dW9TQ0swVlJNZjh4QjcwWWkxNWROMEE1cFV3?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-15T13:05:54Z",
-      "likes": 11
-    },
-    {
-      "id": "p_reading_news_739018632",
-      "title": "День национального сопротивления, как он изображен в книгах для юных читателей. - Vietnam.vn",
+      "id": "p_reading_news_1522771843",
+      "title": "Эпическая книга о Кубинской революции. - Vietnam.vn",
       "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
       "emoji": "📖",
       "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVUR4N2tGemtqeldaM1dtX0psYXBuSTJua0VXdFlwVHdHSTBMVXdfeWN5S1JCV2pEOFk4TERuZC05enk1RUozWmx2Yk05V0VQWG5oeXNmR2U2aTZhWEptRE1kMVdZQ1FSSTVkZ3M0aEQ0eGgwVEpmUndYcEo4NWlCUGROMEp6SWpwT3ppQ1pBUHB4bkNlZ0xzQWN3?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11ZTRIamozVThZektFOVU2QTJ3NTJfckZFVVRNZnFScUFfWUxONkpCcjlrYXJFdWZKTWlzcFZJN2M4dS1na1VRLXV1eVY0YjNqMFUtd1J6WXZKY0NaMlk3cWRVZGxES1pEWDI3ZzVMZWhUSjhkU2VlaUNzM241MEk?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-15T12:49:17Z",
-      "likes": 35
+      "publishedAt": "2026-12-15T16:31:36Z",
+      "likes": 64
     },
     {
-      "id": "p_reading_news_32094126",
-      "title": "На торжественной церемонии закрытия XIX Фестиваля русского языка и литературы в Тривандруме говорил…",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: ФОНД РУССКИЙ МИР.",
+      "id": "p_reading_news_3681357687",
+      "title": "Яндекс Книги: Интерес к «Грозовому перевалу» вырос более чем вдвое - RTVI",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: RTVI.",
       "emoji": "📖",
-      "sourceName": "ФОНД РУССКИЙ МИР",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16SVRVWjQ4b185X2pralBvU2NWaTZNRjFBV2RoZE5XUXBmMTFBcG1mbGJjM01RLVpGd2FLQk83bmQ0U1UxRUNSMWxnQm1QQQ?oc=5",
+      "sourceName": "RTVI",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWVloV2RmazJuZkpMQ21YTWh1TjVTQkh2UGVOd1A4eGdsU0VoR2F2dmZRNjRGNTlUWENSdjdzazVoSXZWVHg5SDZ0SnJZRVdIblNWRFJ6WFJfSTllcFN5cXYzWkdhWnlpYXZOM2Y2dU5aNDJ2YlZUaHdmRGs5NkUtdHA1N1dqcmEwRlVWNlFnMEZKZnY5U1FF?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-15T12:28:41Z",
-      "likes": 90
+      "publishedAt": "2026-12-15T15:41:31Z",
+      "likes": 64
     },
     {
-      "id": "p_reading_news_1960860370",
-      "title": "Россияне стали чаще покупать книги о профилактике старения - Реальное время",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Реальное время.",
+      "id": "p_reading_news_453213884",
+      "title": "В России на 50% выросли продажи книг о долголетии. В чем причина - Здоровье Mail",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Здоровье Mail.",
       "emoji": "📖",
-      "sourceName": "Реальное время",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcnpEeEJhV2RyVmNTalFOR1RLa1hhTWE0TGsxbE55NkpPM1VYYUdWbHREZERaRlRYclowTVZhcUZLVE5yQ2UwZnk5TFg2WDVZb0hCYVR4M2FSbTMzc1Z0QkZSSmlfQmVxMDBVdnFsWFdvNjAwSHN3NlBBcUJ1UldnZktsY2hFaXlndDBOTkhSYS1iZXloMFJUX2FpTVFWcDRD?oc=5",
+      "sourceName": "Здоровье Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSERHZmhYakV3SFhMR1FJdkdIX1E5azhSbHJjQUNXUXIxM0Y0amdXdnFYTVIwTnFxQWRWU0gtWGF5Yi1NUDRkUTZYTm9uMk9WSUFwdEVJckVaN0RCRnQxLVFTMWtWUTBHeUR5dWxmdFUyNGlEczlUMXhadUR4NDFGdVFMa0x0eW5uS2RDUjZSQ3BHa24yUW5kb0p5YktMckQ5bEpwLXNB?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-15T11:27:00Z",
-      "likes": 34
+      "publishedAt": "2026-12-15T15:22:39Z",
+      "likes": 73
+    },
+    {
+      "id": "p_reading_news_434466373",
+      "title": "Книги в изгнании: как устроен новый тамиздат - Riddle Russia",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Riddle Russia.",
+      "emoji": "📖",
+      "sourceName": "Riddle Russia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6UDJXUVlHbW5rOTY5UGF6OENSZDF2Sk9NV204dklGaWdhN0ZkeVQ0YWhyckJsSlFDZkVFQV9vcWxqZnF4VlZHYnRxOFNoM1dZU1lpVGhCcHBiQjl6RUFFLXc0ZnpWeVFTWDQ1NUltaVM?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-15T14:03:43Z",
+      "likes": 86
     }
   ]
 }

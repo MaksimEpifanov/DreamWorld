@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-15T14:57:59.772023Z",
+  "updatedAt": "2026-12-15T19:30:46.500434Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_3389335680",
-      "title": "Регистрация в электронной очереди на границе подорожает - Times.by",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Times.by.",
+      "id": "p_tech_news_1410173946",
+      "title": "Даже смартфон не нужен: Южная Корея запустила бесплатный национальный ИИ - Mixnews",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Mixnews.",
       "emoji": "💻",
-      "sourceName": "Times.by",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjNVVVbTdfYnFXMGg3MVVLQTZ1cUVOSl90SjBsanRIN2xVZmxuMzJrWUZxR3dVQjZLWUxrY3FUMVlsNWM2bVJnTmlRRTFDdm50YkVtSkhwaVBzdzA5R0xfUVlqcXEwUUE3c2lHc2pneXliNGM?oc=5",
+      "sourceName": "Mixnews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS2lHRFhJZ3M1Xzk2RVN4UkpLTjlNQm5WNzMteEE5NXhnRkZlOGlYcXFvaWxuWW82ODVJRG92VVhEbGc2ZzdHLU1vWXc1Qk9oM2VXTDZnU2hnSGhrRUN0WUpGaGFJbXUwb1V0aUVFX0JjOXZTSTQtMXMtZHhtdTRCUXVtLXd3dFBvQUQzVFlJQkJzV0hMVk82NG5SYjhFY1FXREp1TEprczJKNVZxTGd2RGp6V0dUZw?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-15T12:49:00Z",
-      "likes": 4
+      "publishedAt": "2026-12-15T19:01:25Z",
+      "likes": 55
     },
     {
-      "id": "p_tech_news_3768972396",
-      "title": "Neuralwatt привлекает $7 млн на посевном раунде для расширения внедрения ПО для управления энергопотреблением ИИ - Unit…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Unite.AI.",
+      "id": "p_tech_news_531507451",
+      "title": "Теперь без главной фишки: в смартфонах Nubia NaviX Ultra и M153 отключили функцию GUI Agent - iXBT.…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
       "emoji": "💻",
-      "sourceName": "Unite.AI",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWXUyejRyVWF6bDQ4bXNPMkwzNnJ4RzFKa3ZjcVA1S1dpNzlYZ25rR0R0SXFDLWtzRDc1RkVXbUlFd1dzMWE2RXJ3bmE5VDE4Y1oyMElhQUlZM1kyWmNJZTJKYTlsRHpSX1lVVnJHbUQ5WlNOZTY4QUxjeHdzalB2enZoZDNjU1poazljTFo2MFhzQTA?oc=5",
+      "sourceName": "iXBT.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVW5JQXJpTFplRjB5U0hzSGxrZk1QYk85V2prYUJINFV4Y1g0SlFBYkZrampMYTlIV1pmWjJUYmgwbEt1b2xRdHZLYm9vcGFmRVh6RnB5V29WN0Uwc1JiS3pQMlFaRC05WFh6QzBZZVZWd3BJRmFhUnlLWmFZclJRQ2VJQ2NURGlNdEU2Y2VkOGhJcWlxOXJJOW1KV2NRRHUzaXo2UHpOaVBzOW1NYmRhakpQemN0R3BFWks4NVh2eENDRzdMX0dTZFVMbmYycUI50gHQAUFVX3lxTE1VbklBcmlMWmVGMHlTSHNIbGtmTVBiTzlXamthQkg0VXhjWDRKUUFiRmtqakxhOUhXWmZaMlRiaDBsS3VvbFF0dktib29wYWZFWHpGcHlXb1Y3RTBzUmJLelAyUVpELTlYWHpDMFllVlZ3cElGYWFSeUtaYVlyUlFDZUlDY1REaU10RTZjZWQ4aElxaXE5ckk5bUpXY1FEdTNpejZQek5pUHM5bU1iZGFqSlB6Y3RHcEVaSzg1WHZ4Q0NHN0xfR1NkVUxuZjJxQjk?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-15T12:30:06Z",
-      "likes": 54
+      "publishedAt": "2026-12-15T18:32:14Z",
+      "likes": 77
     },
     {
-      "id": "p_tech_news_3672456999",
-      "title": "Стартап с помощью ИИ разработал новую энергоэффективную архитектуру процессоров - МИР NVIDIA",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: МИР NVIDIA.",
+      "id": "p_tech_news_1075184615",
+      "title": "В Китае начали выращивать человеческий «мини-мозг» на кремниевом чипе - prospect.com.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
       "emoji": "💻",
-      "sourceName": "МИР NVIDIA",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12dzkzUW1PQVJxX1NyT0dGaExhcUt3UG9Ua21JSFJoYndxRW50VENySDlHYTdnazM3WEtuaDlSVWhMRWJjbktWS3hldTVZZE9JZG80UFJ6aWc5X2thQkJmUVJR?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSnJMUFJyRk4tdHFSaS05eXJqVzdyc2tpcEN6Si1mVE82bnFST2FDZmJiTk14R0pSVGVDSzJiU1otaWNOTVlaaXpGZXhyTXFBZktRWGJSYld5Znk0VzB2aTJhSTJFSWQ0UkFxZmtLaDVOMkxEWVpObDNJQ2lNdHAxYXdMTzh6YkQxU1hyTzlnU2YtRWV4M09EakgxcHlPRDZ2cml1YlpyNVpKWE51ajUwVnJaOA?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-15T09:13:13Z",
-      "likes": 33
+      "publishedAt": "2026-12-15T17:32:16Z",
+      "likes": 12
     },
     {
-      "id": "p_tech_news_1752993868",
-      "title": "Kara привлекает $8,2 млн в посевном раунде, чтобы наладить собственное производство алмазных теплораспределителей - Uni…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Unite.AI.",
+      "id": "p_tech_news_1570307722",
+      "title": "Смена CEO, умеренные капзатраты и рост сегментов подняли акции Apple - Techora.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Techora.ru.",
       "emoji": "💻",
-      "sourceName": "Unite.AI",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeU9scnU3ZkhWQW5sTms2dnR1SDVFM3ZKaTkzOERrQXFZcGRtYm5qMzlXdkIyZXpvczFvck1aUlNwb194SFNtZ2gyeHNZUVNrZXA5UFRoRkExbUNIcTlhaWhMeFZud3VNb05haVdzWVBTVHd0UzBxaThiS2w2U2VmTlMwcTlBc3RHenFxM3ZUaV9DcTdPcWZr?oc=5",
+      "sourceName": "Techora.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Eb1hkZHVrZHhZWHFSRnlYTlVHTWp0dmtwbDBHSDVBZjU4STR3eVplLWdmVlJyVXowcmhtV2pMa1BVaDZ4YXZKTHNyMUh5RDFWS3M5ZE05ZWMyam8tWmdOX3Vxenk2dFZzNExqanN0TXQ4d1cwSkQwdTBxOWg?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T17:59:05Z",
-      "likes": 28
+      "publishedAt": "2026-12-15T16:56:27Z",
+      "likes": 39
     },
     {
-      "id": "p_tech_news_120662917",
-      "title": "DeepSeek на фоне скандала с Хуангом объявил об обновлении ИИ с помощью чипов Nvidia - TradingView",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: TradingView.",
+      "id": "p_tech_news_634460208",
+      "title": "Более 10 гигабайт в секунду: Samsung раскрыла характеристики памяти для смартфонов нового поколения…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Press.lv.",
       "emoji": "💻",
-      "sourceName": "TradingView",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZaWdpNVVYVVJRVmZILUVEdjZ6bW0zNGJ3QWF0TW1vc0F5SU5CWlNvUzNYSDBfZmhiUGRjWE5HT21UdDkyRlVMQktiTl9SM1BFNWJqcTd6VFdSdTM1eW8weUxwRGl1TnJI?oc=5",
+      "sourceName": "Press.lv",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcFpmbzF1OE5aWnNxa2FnYzA1U0k1MlBTOC0zbnhQSHh3ZDBSazBrdnI2X1NmRUN1YjdZLW9WeUJzaE5QR1dtcExVSmZWa0hZcEItN2dvMTZhTHNSUW1VNUlIa1ZmWlJvN29rcG55TmY3SWlBeWJWX1FSdTZQb196cC02NGZxajZqNFlWVWt2VkExeVdhVUg5TVVZRjJZTEx0WDg1ZThCTDVxVGoxM0ZOVHM0aHk1YlRsM1dqTmJ0Mm8?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-14T16:24:32Z",
-      "likes": 25
+      "publishedAt": "2026-12-15T14:34:56Z",
+      "likes": 3
     }
   ]
 }

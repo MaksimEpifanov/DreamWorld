@@ -1,9 +1,20 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-15T14:57:59.772023Z",
+  "updatedAt": "2026-12-15T19:30:46.500434Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_3480368718",
+      "title": "Кабачки заваливают урожаем даже на маленьком участке: 3 компактных сорта, которые стоит посадить в…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Первый городской канал Калининград.",
+      "emoji": "🌱",
+      "sourceName": "Первый городской канал Калининград",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CeE5VTzdVS293UWp5b2U3ZjJyd3dvM29HZHBvc2VWNjBmcXdMWFViY3lYaXpCOVJQQmI5emN4cmxRYVdLT2hTWDA4cnBDZkVyc2FNdTJqYUI?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T12:00:00Z",
+      "likes": 65
+    },
     {
       "id": "p_gardening_news_443762041",
       "title": "Занят уходом за овощами и декоративными растениями в рамках подготовки к Тет (Лунному Новому году).…",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-15T03:00:05Z",
       "likes": 31
-    },
-    {
-      "id": "p_gardening_news_3324179217",
-      "title": "«Резиновые» огурцы больше не сажаю: на 2027 год выбираю старинный сорт — хрустящие, словно из бочки…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Про Город Ухта.",
-      "emoji": "🌱",
-      "sourceName": "Про Город Ухта",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01ZnJRTWtqZ2ZFMnpRLXRvT2xCTnFjOFA4TV9oTDZCQ3hHd3ZUNUF2SlV1OUZ0anpCNEd1WGxRYWNNblF0ZFZfcVEtNA?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-15T00:40:18Z",
-      "likes": 57
     }
   ]
 }

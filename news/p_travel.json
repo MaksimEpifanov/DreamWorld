@@ -1,63 +1,63 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-15T14:57:59.772023Z",
+  "updatedAt": "2026-12-15T19:30:46.500434Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_travel_news_207750619",
-      "title": "Новый маршрут к новогоднему настроению: как Казань и Нальчик станут ближе друг к другу - Правда.Ру",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Правда.Ру.",
+      "id": "p_travel_news_3454433909",
+      "title": "На Сицилии туристов будут наказывать за селфи на могилах боссов мафии - УНИАН",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: УНИАН.",
       "emoji": "✈️",
-      "sourceName": "Правда.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qUGpWbG1Qd0RoVHU2M3FoeHZfd3NoNUdaVjFNTGt4NVBUWF81QTBjZVpCRXNTWjY3b1N5amxYVkpvQU1IUUJJSGNfcHNJRjdnU1BWTnotTEhDMmtDYmtUelFGQVBoNmFBdGtfVWcxLXQydw?oc=5",
+      "sourceName": "УНИАН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc0JLLXV4VWJWUmlMZ0prc0FmTnU2R1p1QUJTX3hXMXRNOE5JWVlFbUNqYzF2WXQteF83UXBEbzA1WTRzcHAxTW04MWwxLVk2NFdfbl9oN3d6R0Rrb3BqZUJaRjRJLWJDVGxlVmY1ck9wbjdVZjhpNGFxVFpQYTBBS0I0aWRQVVBUNURyaTBMSkkwbFh1SjB6NGZnakk0Vk1sOEZ0aHZLbUN6Q1hzTVphZ2o2S1BLN2pp0gHIAUFVX3lxTE1waEpsTjZJVFIxRXkwUUlWVWhfZHBjS1kwNmQ5VUdnS2g0eTc5MkowY1VWbTlZX0pzZWhlYXIzYXBLYmFLc3B4TXhReEZENXQzWG5tSFhEVmpnWFg4UHdSNk1CX3Vud19fc19ncDlTbUQ2R3RKcGx6amVoZk9ibmczT3VDbzJrZU1aeHVacW5DQ2xpOHZWVTROUTRZcmhGelZzUU9qS1hoeHpHaXdBdjV6b1hlcnhHNzFZMXl4ZmxzckZrT01WelFZ?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-15T13:33:00Z",
+      "publishedAt": "2026-12-15T18:11:00Z",
+      "likes": 35
+    },
+    {
+      "id": "p_travel_news_1350233652",
+      "title": "В Калининградской области стартовал первый круизный поезд для туристов - Newsroom24",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Newsroom24.",
+      "emoji": "✈️",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwTGpFSDFhUFBNWXdHMlMzZEFrNnVpWFEyR1R3SGtoMDZ0cmJMRVE5QWtlN21vNEx4eU1zN0tiaUtXQ2VYeUVwdEpPWkpEc0ItQXAwRjBRVDcxTWFVTmN0SWFVenhkeTNjcjE5RA?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-15T17:46:46Z",
+      "likes": 76
+    },
+    {
+      "id": "p_travel_news_4197928579",
+      "title": "Петербург объединит транспорт и туризм для развития городских маршрутов - petrograd.ru",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: petrograd.ru.",
+      "emoji": "✈️",
+      "sourceName": "petrograd.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vLVhlM1Azam5kSVhndnpEWjZBSmcwLUsyejFGcFBkaTdkV3RLcnNaWWNRS093MnN5eVVHbmo3aW01QWU3WVpfakUtSDBXRS1GU0JiRVBn?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-15T16:39:59Z",
+      "likes": 78
+    },
+    {
+      "id": "p_travel_news_3315480864",
+      "title": "«Первые на кольце»: как Кубок Гагарина путешествовал по Золотому кольцу России - Sport24.ru",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Sport24.ru.",
+      "emoji": "✈️",
+      "sourceName": "Sport24.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR1puZE9FM0ZDWWV4cnFoTDRSalFkSDUydXo0cFlwVTRoQ1N2cDdYcnlpaVJrZEhzdnVuSXJUMjhwdWQ4WFRtSE5Lbk1CSnZRb3RIRnZkeVlRS2FXSUZIeUZGTmlSOS16NW90ZmVWNmlIRHRkaXdOSGFQX0dHV01mRFd0WjVDMlc3VnlRSzNFM0dTVFV0WS02UnJtMHV4QVpERWhDQ2lyeTctaVVFMkl6a3lENDlPUdIBuwFBVV95cUxORENuM0h4d29GeGRCYmM0cE5VOFBaYVdZV25VZ0RUS284VmZaSUR3NGYzVlBmb2JKNkF6dXFUTXhRMy1ZSFpfYWNibmxJOVZQdG1KZzh4Vlk2dlFSX2JCWUlkTXhGS3VxcUpPYk5QdHJwdENzb0pPQVhiRGZkTnUyYkNRa1Juel90NHNmQzlHSjlxX296by1xT01EbU4zVlhCYTdSZWNMTWcxWUZtOWZueHN1bnVuSUg5WWtB?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-15T16:25:35Z",
       "likes": 88
     },
     {
-      "id": "p_travel_news_1892624435",
-      "title": "Геопортал СНГ предоставляет воронежцам новые возможности для путешествий, учёбы и бизнеса - Горком36",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Горком36.",
+      "id": "p_travel_news_3964865867",
+      "title": "Новый маршрут к новогоднему настроению: как Казань и Нальчик станут ближе друг к другу - prospect.c…",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: prospect.com.ru.",
       "emoji": "✈️",
-      "sourceName": "Горком36",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZExvRktzQm1QWU42V2pPRjZKa1k4MlNHaDk0aFpJME9vRTZvYmJYaUZGR0pIVTMzZ1dzNldmM01TVnl6M2U2TENaY2Q3YmlDQVM4UDV6V3FNY1p4RmpCNVFBQmg0TUpFNEphMFk1MXhTd0hhdDMzbnEzOC1pTkJYbjNYblNCcXEtNU55UTBtcTRubUZ3RG5RS0lTUUlKMlR4eERoS3NFY3hxYnFMa0NTV040bUg1OFdHTzRZeVJLWG5scU0?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa09yWVdia01CMjRnb2dwUHozOTVZUnJyQ0VMdFRYLXRwazdEd3R2Nk9IaFVZY3RJa2JRZHlZVENSZUYyTGZpcUR1UjEyTEhXVjNOM2RGR1Eta2RsSlF6UVM1TkhGUTdRNEhaX2xyLTFEbEl0ZnBaZ0VwM0tZLWRMUHpKU3p3cW5UQUc1LURWMXRRZVN2cU9XODRGRmFSbVhta3ROd3JEekJiTVZhTkxLcjg3WmNiNFh6ekx3cEg0S1hfbUdxRHBV?oc=5",
       "tag": "Путешествия",
-      "publishedAt": "2026-12-15T12:31:54Z",
-      "likes": 53
-    },
-    {
-      "id": "p_travel_news_3963049858",
-      "title": "Нейросети помогли кировчанам подготовиться к новогодним путешествиям - Бизнес Новости в Кирове",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Бизнес Новости в Кирове.",
-      "emoji": "✈️",
-      "sourceName": "Бизнес Новости в Кирове",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSzQ4ajVKekRfQmtYQjA5TFlRc1BrMkVoNDBIRDd5WXdUNnlCVG1vWUJrM3hFLXJiWTJTWWFrV0h4SXFWTG1fYWotOFFlNWlGQWFwSUswNXNEaktUZlJXR09Ra2JNNHV0cGEyZVVRVnBZbGEyOGVLaElROEJuVWhtUEVyc1E0QVJFQVh0SUk0SlNsakJ3ZkNuejB3ZlhQZVduUUFoVnU4SFFRTFB5?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-15T12:01:06Z",
-      "likes": 60
-    },
-    {
-      "id": "p_travel_news_1332177524",
-      "title": "Тула подготовила туристические маршруты для гостей из Китая и Вьетнама - MySlo",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: MySlo.",
-      "emoji": "✈️",
-      "sourceName": "MySlo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdTNNMzkxWTZxQXg1WnNWRTJsN3k5ODd4Q1ZycFBPSlBzQWdTM2dZaFhUbmRoMXcwQmRYZ3JNdXRMUVdrZVNaZ1BDU2VPZVBSMmZCeWFscHplRlFROXBxWV9rX0QzVXgxZ1pTNXlHRGdMU3dqUXVtalJMNzdMYTlZek02TmdJblA2Z0JnRW1lV0RNdkdSOEhqd1VnVGRILW5UTV9OV2lBSGdkMjY0VVlaY3pn0gG3AUFVX3lxTFAzT1NqVmFhSExkX2ZuN3JjdHZ3OWt1aHJtX245R0MtUkt4S29xS1BKZHNpZEtsNklJMC15ejlnRm5jZHlqYzVUNTNSZUtpbk5KV0hBUzM1N3V0Y3ZKMzhYUzVoTnF5T3VlRHFzV255WVhVZnU1OU5rOF9uOG1ZdHh4MW9rQXN3WFhESFhPeUJPZDlQNDFlVVBHTXI1bVQtUkVIRHZHTmQwUkw2S3d0ZkdzVWoyaS1KVQ?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-15T11:48:00Z",
-      "likes": 21
-    },
-    {
-      "id": "p_travel_news_2447883186",
-      "title": "«Мастерская путешествий»: забота о туристах начинается с разработки маршрута - Российский союз тури…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Российский союз туриндустрии (РСТ).",
-      "emoji": "✈️",
-      "sourceName": "Российский союз туриндустрии (РСТ)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWC1oVmxBajZ6X3RTcExhcHpCWUFULURVRHN0eWtQSGN5OE9TYWdHd2hKZjk1VEFUbTMzRTg0Z1VOS3IyUHRIaDRxbnNvYXJraTBoZEVMckZyaVFWV3ZaSVR1Mkh5M1FqM1BzTVVlZjZGQmlyaXY1RUdmd0g5ZG5GLXBqVzRNS2Jpd0NzeURuZDR5SjZ1N0RXUkFUc2hBY2lDN2xLa1RFblhSTVhfYXdiaU5TWnZuRnZIUVRF?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-15T11:19:20Z",
-      "likes": 40
+      "publishedAt": "2026-12-15T15:22:19Z",
+      "likes": 30
     }
   ]
 }

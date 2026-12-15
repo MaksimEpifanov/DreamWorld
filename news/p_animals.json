@@ -1,9 +1,31 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-15T14:57:59.772023Z",
+  "updatedAt": "2026-12-15T19:30:46.500434Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_3882897900",
+      "title": "Школьники из Видного напечатали на 3D-принтере подарки приюту для животных - Radio1.ru",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Radio1.ru.",
+      "emoji": "🐾",
+      "sourceName": "Radio1.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZmsyWjQ1U3dveHo4dGtkQjdnTkhRSkxyWVpGbFZ5Tnh0bVNKX191RV94T1dTcGw0bUVYODduUW1OUFhzMlp0eUN6MGxPWkNhZ2RuQ3lhdmExZXBULUFlOUhNa1dvbGV5cElJZlBablc3X0JuT2ktOTlxMkx0NlNuSkFkaG41alN0bDRLUF96Rm44ekVXdXVyS3gzd2VJWFcxX29lSjNvR2t2aTJRRDA5X3FHdw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T19:19:10Z",
+      "likes": 15
+    },
+    {
+      "id": "p_animals_news_36372171",
+      "title": "Рождённая в год Независимости: жительница Петропавловска посвятила себя спасению животных - Almaty.…",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Almaty.tv.",
+      "emoji": "🐾",
+      "sourceName": "Almaty.tv",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdkp4ZXEyWVQ2WFc2b3ZmZDJ2UExieEpmZnRVNXAweEduRk9HOWVqZTV6NHRfWmctdWVqZ2l6R1lDeUZabVBNNUFkTG5uY04wdkhFYVpGcXF2VHFkVHVfT0x4RHNncGs2ZERPTEtVQ3dfTk0yb240SkNoVEdJSnpraEpTMEFoZ3pKR1RoaHRKM2VLYW1GN1VYa2NuY0taWklfUjUwdHRvSmVPOEpadkF2YkxMZEMzOGNna2hVU1RoVXliQmFhaXhMNmdhWVZDNklqNXVOX0NwdFdyQWJkQmE1aldqa3I?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T16:40:00Z",
+      "likes": 67
+    },
     {
       "id": "p_animals_news_3095473904",
       "title": "Осужденные из Тверской области оказали помощь приюту для бездомных животных - Панорама ПРО",
@@ -34,30 +56,8 @@
       "sourceName": "Новое Телевидение",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQampFUUhpa2tRTGtsZjYwVFhMQnhIQXFVUFVhb0IzeUo0SllYejhaVlk1ZXQ5U0FmUXZQTm9vWGRMUmVRQWV4SHkxd1BLWGZTbTJhY1VlT0pqRXptLVBBbUN6VVRJYjQ4VWJFZXVGZ0xFQWdGRURvUVV1MkpjMmJEdVQ1SzV2ZlJJajJLVDcxdlhlUUlpZUhGSVNRcDlMWTc2dlE?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-15T11:40:58Z",
+      "publishedAt": "2026-12-15T11:41:52Z",
       "likes": 73
-    },
-    {
-      "id": "p_animals_news_3528034475",
-      "title": "Приют нового поколения в Зеленограде: фонд «Ника» построит центр для животных с тяжёлыми заболевани…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Крюковские ведомости.",
-      "emoji": "🐾",
-      "sourceName": "Крюковские ведомости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUlhlV3FWaDdRZG1ONXcwUXBGTC15aG5kak1TQW00enlObk8tNXVMS1RFakxzZ0dNMDRQTEJYTUN2d1RtMjJUWjJqck9xWm9GbjB0Wk50Z0w1MHFhVjRRWEl0T3lXWlp1Z1ZMNFh2eTFLQmNKTjZzN01yTnVLMTNBd2ZsVUE5RW5PeG9mWTZRSlE4WTNnMk1SVlZuU1pZV19XUjBTNTdiWjdKWklrSkU4UDl5R0JfLU4zNEJicVFwSTJ3cFFFZlJ4Nl9NZ19UTEZmSTlPbUVmSHhBRnRvQ3c?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-15T10:02:27Z",
-      "likes": 76
-    },
-    {
-      "id": "p_animals_news_2024746345",
-      "title": "В Калужской области молодёжный совет помог приюту для животных - www.vest-news.ru",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: www.vest-news.ru.",
-      "emoji": "🐾",
-      "sourceName": "www.vest-news.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHbE80dVRTcUlnQnN2azVQMm5QUWNYdWpXZ3NSMGFZajFJVEdhRHJrVzB4VFB5R1F6My0yUVF3OTQyX3AxcFAzcDUxM0tYeWNib0E?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-15T09:41:10Z",
-      "likes": 6
     }
   ]
 }

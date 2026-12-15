@@ -1,9 +1,42 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-15T14:57:59.772023Z",
+  "updatedAt": "2026-12-15T19:30:46.500434Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_collecting_news_677641281",
+      "title": "На аукционе «Платье мести» принцессы Дианы продали за $ 7,2 млн - СБ. Беларусь сегодня",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: СБ. Беларусь сегодня.",
+      "emoji": "🧩",
+      "sourceName": "СБ. Беларусь сегодня",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcGwxZTdBUWVCX3B0aWtyNlhNR2FSYktfbl9mbkdFWTBpVHhHQ2hCeER1UkNfSGRlWHdJZmo1QURmMjlOM2dHS0xFdDlpbklpU01oMGV4VTNXVGZQekxlYzFpS3hNUDRCOUxtWTVNNDR0Wl8xVVNqT3gxZ19HQmFDcXJuTkN5bDlScDUyV01PdUczMTJtU3pxS9IBoAFBVV95cUxNVmpQOGtVaEhqbndqNFFzVXdzWUJVTjlXQi1vYjB5UVRRU01UbUVuOUFPNWtwVGFPRm5BbmREVzl0MXlEUlNXTS1BSl9ja0pGMXhUTVFFOEMwY01Cb2QzOFRTM2dEMmtKRTYwY1hhN19wVDNrRVlZYlUyelV6S1VGQzR1SnFSWGd4dFVUMk9fTlUwaTY2NWxZNlRoaUIzZUlG?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-15T18:07:15Z",
+      "likes": 56
+    },
+    {
+      "id": "p_collecting_news_3035040456",
+      "title": "За редкую гривну можно получить до 80 тысяч: какие монеты ценят коллекционеры - Наше Місто",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Наше Місто.",
+      "emoji": "🧩",
+      "sourceName": "Наше Місто",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcmF5LVhENXdROExqTW5CbzRHQ3dMZ213RDU4d29rQ094NEJ5VGpuVXdOeWlaLTdCSWpELWtiQllGZ3VUVVlxeVlsbU81bUktRWpRcUZsa1Z2czN5NHhlb1FNNUxlWTBJUmVsTVprOXNfbWtNaGxSUmVoM0tlVC1xeVlzVUFINlhvY3FnZmVIVjFYbWNUczdCdENTNUtfLUMzckVxUDR5YVB6emlqakpGblBsNUVMR0x4eXM2UHlB0gHDAUFVX3lxTE56b21GY005OGlNSGNhQy1xTFRPMVB4V1BkZ2hJZnkwQUxYUWFiU25ad0NBY3lTUjdVcGt1VnVRbHk1bkx1aVhvLUNyYmRSUzdsZXlXNTFucTd3Rjd5SHRxSlluZm9lUU5QbXRnZTRVTC1TWWNJRjFCZVd6OE5SbnRvdUdqRjRkSk8xRjlGVEtFeDFEMmNnS0ZicG5QZjhxUUwwNzY0WlpYYm5TTVNJWXRwZmxlamI4dFpmdGVXTEl2ODdDRQ?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-15T17:00:00Z",
+      "likes": 90
+    },
+    {
+      "id": "p_collecting_news_2028767553",
+      "title": "Одна монета — 250 тысяч рублей: какие деньги из СССР и современной России ценятся у коллекционеров…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: ufa1.ru.",
+      "emoji": "🧩",
+      "sourceName": "ufa1.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yaldvaGZnYkhQY0pXV3JHRUJuSDIteWpSOUVRMjVidDlwclhUOG5iZ0E2cG40ckNNbWRmczhSajhPd2JvLUZSbFpZVGNvcXFOX3hTeU95djNOVU1IZ2JLakJnbEt0QQ?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-15T16:00:00Z",
+      "likes": 56
+    },
     {
       "id": "p_collecting_news_3601902674",
       "title": "19 и 20 декабря в парке Горького пройдут рождественская ярмарка и диско-бал Christmas in Gorky - Бо…",
@@ -25,39 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-15T14:40:00Z",
       "likes": 62
-    },
-    {
-      "id": "p_collecting_news_4037960804",
-      "title": "Коллекционер скупил все костюмы из экранизации Resident Evil и отказался помогать косплеерам - Shaz…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Shazoo.",
-      "emoji": "🧩",
-      "sourceName": "Shazoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZkFnQzJCY05tR3RIR2M0OVRaSlpadlJQRWgwaGFsQWZJeV9mbkVpVkJUUjRUUlctVHk4TDhYaW81QVdYMzdXNkctaV83S2ZUaHF2UEtTdUw0dHptS2FyV25OZUZtWlpUX0dNVTZiTzFMVmtwYjhYdUJURVFuYmQtSEk4VFgwWFcyUklmLV91djdUMk1DSVBkenBseFFMYnp1cVJYR0VxYw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-15T14:00:00Z",
-      "likes": 30
-    },
-    {
-      "id": "p_collecting_news_1608863839",
-      "title": "Приложение WAiNK из GTA 6 стало реальностью: сайт позволяет сканировать и коллекционировать настоящ…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: VGTimes.",
-      "emoji": "🧩",
-      "sourceName": "VGTimes",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZTlzdk1HRTBQUEZWbmpRa09rVW41MEowcFNTbVJMUk9ZenZ1cWRBWTRRc1RPRkRHc1hxaGpaQXo4a0dDR3RtdEZqWHpTWWF3QnBsNmNueDNqVWJoZFFHQlJnd0laOUZVWmRnQmN2VDJlbVNpcGN5T1JjUF9kRWw3R2FrdWlHQzM0M050UUd6TEpmY1Awa1V5TlRZMlhFWjRDaTIwV1dtYWJKdw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-15T12:35:51Z",
-      "likes": 38
-    },
-    {
-      "id": "p_collecting_news_274350267",
-      "title": "Всего 60 бутылок. Коллекционный виски в честь Елизаветы II установил мировой рекорд на аукционе - NV",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: NV.",
-      "emoji": "🧩",
-      "sourceName": "NV",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ3VDSXIxOWRraDNoSnd6Z19XeVViTzNVZUpPWkZjUnUtZ245bVdTLTN1a3BDQnJNNXlvdVlCNXp0cmx3ZVN1ZzE5Q25sVDJxR2F4TGFvcHU3T2ZoZklOczFuS2RYSU11OGRiZmJHaDROaXhhOWhtdzhYcXVHc1plYndfN1BDd2hXdVI4ejNkV000U1ZQQTJRZkhiekJranctUGt1ay13d3RrdDZZMDVkQlVVVzNmQVXSAa4BQVVfeXFMTVozY0RmUUk0MVpKTVUtWGpvVmZWNmd0bUV5akJ0VXRwdnpDOGZoSjJRSmNkOThJZF9ubjRTN1BGQU9NenZvc05BMUVxZmdsX2xzR3pYSE1LWFZBX0FXdW5JRXZiUHhSdzE0dzB6MTBOZmtfUnEtSXp3VlFpOVNEZVp6cWNuTHVkNVFGNHBYWEpzTElSVmRKLURiUmZpaFNnNUg2VG0yUzcxY2pZeXR3?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-15T11:20:00Z",
-      "likes": 66
     }
   ]
 }

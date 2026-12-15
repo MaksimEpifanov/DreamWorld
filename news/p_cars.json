@@ -1,9 +1,53 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-15T14:57:59.772023Z",
+  "updatedAt": "2026-12-15T19:30:46.500434Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cars_news_761936291",
+      "title": "всё о машинах и авторынке - RBC Autonews",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: RBC Autonews.",
+      "emoji": "🚗",
+      "sourceName": "RBC Autonews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBid1FvYVhzUkZkLTBzWG9HSnBHNDR0dHNWYXBZS1Q1TFhVU19VY2RHQnBHbUpSWnBWaTNHLV9yZUNjbU5xSFpKN2t5cHVBQVA4THFLTlJzQ1B5MWRZdjJGanhiNllKUVU?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-15T17:36:53Z",
+      "likes": 39
+    },
+    {
+      "id": "p_cars_news_1472562869",
+      "title": "Стремительный спад на две трети: какие авто из Китая покупают украинцы - 24 Канал",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: 24 Канал.",
+      "emoji": "🚗",
+      "sourceName": "24 Канал",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOVVGR2tkaEdFZ3NxZ0xHUFBmWmJ2Z0JzWEVhRkhoSFVIQWdrWDMxeU5KRUtqRkdrOEpFUkJuZXdaT3EyRlZ3UEFWWmpBZ0R0NThJOF9zaGFDczJvZE1TSWJrRmJhcDJRaEpJWFMwenJ5UWZlcVptZ1VxNmtiLVBRMEJPalpDeFM1bFJNLW1ndHlQYlNERTBITnMySFR2aVJCRG5n0gGoAUFVX3lxTE1IWG96QVBoMmIxdC1uZF9BLWxRQm5OZlltb3pTdEt3Z2RKcmxmY01SR0l1QzlIdS15SXhEZF85WWZyRkNXNE5oS3dHdXgyUkRjSEt3eEFvemhvMkNUdUxLNC0tZ2lSMjZETW5DS3JsdVZvRjh5ZFVsbmVLMmJFNzZmSHJzUGhLdV9UckdJbjk0SDRldXMtcjJxaS1wd0Q3WXE4U2w0d1lMYg?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-15T15:45:00Z",
+      "likes": 83
+    },
+    {
+      "id": "p_cars_news_1512979455",
+      "title": "JAC JS6 PHEV выходит на рынок Узбекистана: гибридный кроссовер с запасом хода до 1 150 км - Uznews",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Uznews.",
+      "emoji": "🚗",
+      "sourceName": "Uznews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0wdmJveDJoQngzRzlieng4N05YTndlLVAxbVBnbTFXRUtFT2RDb1hUUHJyLWVYZ2NaNk5oTWFHdDJKMkxmN3Bz?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-15T15:00:00Z",
+      "likes": 7
+    },
+    {
+      "id": "p_cars_news_3502653958",
+      "title": "Hyundai Solaris I, 2011 - Авто.ру",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
+      "emoji": "🚗",
+      "sourceName": "Авто.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QTENubjJtNFd6ODUtbll6RWM5eHAxcmFaZWxfd0xZc3BfQ0dPQ3VJLUFudEJRbGctMHhsSlpreUt2UUNBYWR1ZmpDZFF6dFBCbGRJVWI0eXU4V0RvTU9hZlFXUXlSMDJQR2Q0WVFfbDB1Tl9hR1E?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-15T14:43:29Z",
+      "likes": 68
+    },
     {
       "id": "p_cars_news_2051992465",
       "title": "Обновлённый кроссовер AITO M7 второго поколения: 800 вольт и самая свежая электроника - КОЛЕСА.ру",
@@ -14,50 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-15T13:56:25Z",
       "likes": 64
-    },
-    {
-      "id": "p_cars_news_2344677308",
-      "title": "Преимущества нового кроссовера «Лада»: АвтоВАЗ озвучил ключевые моменты - Самара онлайн 24",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Самара онлайн 24.",
-      "emoji": "🚗",
-      "sourceName": "Самара онлайн 24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRjZ5ckRZOGhHcGNQR1FJNGlsZ0hoMG1iVy16N0NndmF6TmdGdkVXMTZqODJscnZZdWxldGVMRUt5ek0xSENySEZzek5kQVBRRl9HLVpHNGtJZEw5VTQ0V2Ywa0FUb0JTNEtNNkxHQnRyOUl3aHUyTWRPZUFydmQxYUJSY1NKNGJFaEdfMV95V0FrUjY3Sm9Zekl4eU5PRFU0Z1Q3dWV1cw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-15T13:42:20Z",
-      "likes": 16
-    },
-    {
-      "id": "p_cars_news_1316353703",
-      "title": "Склады трещат по швам: Stellantis останавливает сразу девять автозаводов - 24 Канал",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: 24 Канал.",
-      "emoji": "🚗",
-      "sourceName": "24 Канал",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTF9GX0pNazVzM1AzeTBFWVNkbVJzNENBTDBBa3Q5WjZ2NFlyemtKVlczMmJxbGxCQlM5TVI0bG5OazRYdHZEaFh6QUNrMkU0SmJ0dHJkaGFqZXd6UTJLWVo4ck5VeDJ5ZFFRU0JNaUJCWlI5LXBQc2kydUFfNHhzQ1pCVFllaWxncHdMSUgtSGNDZFphV0Q2djBVaWtMSER00gGmAUFVX3lxTE90S09SakRYM2VJdHl0OUZpNTFRem0tTTJiWFZ0R1hsTE1OSEJnRW10eFRpRnBBVVg3ZVRXUzZ4ZFhtVXFwdm9uWUJWQ0ljMVMxLU11ZmhRNG5XcnNlaVY1cWNjNzJMN2xlZE1vV3Q5RFBMWVN3b0s5WlRxN3I1Q1E1dzRmcjUwQUxQWVFodXhvd1BoZk9oZEwyTzN0SXpYeTFEYm5mbnc?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-15T13:30:00Z",
-      "likes": 51
-    },
-    {
-      "id": "p_cars_news_1918570582",
-      "title": "Глава АвтоВАЗа назвал уровень локализации автомобилей «Лада» на конец 2026 года - Автоновости дня",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
-      "emoji": "🚗",
-      "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SUzhQbzh5MHRQaDhhazJidWIxa2hpYS1JODQ0XzJOaTlCeEkzWjdPNUhxZ2dNcVhzSkZSZjJ6ZmM5bTZrdWlnNzcweHZKdzFwa0VPaFB4Zk1oeEZJc0JVbNIBZkFVX3lxTE1BWXk0d3N3U0k2MEVGMjZxY2ZJRTBTUE9lbmY0Y2hxcG13c1VGODJYWmF2dWRXUU1sUkZTNmF2a1BXREFrTVQ4OFJISVhRYzhJT3NHd1RsbHk1Rkdxem04QThwTlFfQQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-15T13:28:04Z",
-      "likes": 79
-    },
-    {
-      "id": "p_cars_news_1983490675",
-      "title": "Объявлены цены на первый электромобиль Geely в России, который скоро можно будет купить - Автоновос…",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Автоновости дня.",
-      "emoji": "🚗",
-      "sourceName": "Автоновости дня",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81YlFWMGY1QS1fVmRHU2dUMGlXSVViNk85emVnTE5LakV6akVfSnRDakdfSTFzel8xcHdzdVJoVzM0b01Ob3dCNzdtNTRuS3ZzR3UzTFhhSlVLbEJf0gFiQVVfeXFMUE1SZmRCaXVwTHZGa1V3VEYtVTFQSzMzTnQtVFVDWVlUVHQ2N1RJbW5XT01xT2FNb1dxNzR3SFdKWnFTRkIxSXNIZjBxM09icmxjWEJ3dHFxeEdzZTRfYXZmTUE?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-15T13:02:31Z",
-      "likes": 14
     }
   ]
 }

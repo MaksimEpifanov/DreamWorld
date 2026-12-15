@@ -1,52 +1,19 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-15T14:57:59.772023Z",
+  "updatedAt": "2026-12-15T19:30:46.500434Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_art_news_1888873490",
-      "title": "Феликс из Stray Kids принял участие в записи аудиогида для выставки в Национальном музее Кореи - Ye…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: YesAsia.ru.",
+      "id": "p_art_news_2679932109",
+      "title": "«Грибной» арт: в Петербурге выращивают произведения искусства - prospect.com.ru",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: prospect.com.ru.",
       "emoji": "🎨",
-      "sourceName": "YesAsia.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IRWE3WUh5WlktWWI3RHQ5dXU5Um56cUFlYWY5aGg4Z050SXNMWjZoTmphQ29ienJFUEdoVzItaVhMNS0taVlhazJHVUtiaXc?oc=5",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNU1kZG9xbUo4T09yU0RXRmN4VFRpZWRFal8tdWJGV25PbU1KUzlNM3ROTEJCOEh0NWRwc0tqVVFwZHRwRUN4UE43M1oxNlluRjQ3SlZnSEgwQkpsZ2ZMd2s1ODBCU3piMVM4aXJocFdrbTdvc1lkQzlqN0swYlh1ajNlZzR3N0lRMks3ZUM2U0w3dGZCZnYzSlFPenlpSlpTc05LcmxPYw?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-15T13:01:29Z",
-      "likes": 21
-    },
-    {
-      "id": "p_art_news_2865674819",
-      "title": "картины Василия Нестеренко можно увидеть в его новой персональной галерее - Журнал ФОМА",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Журнал ФОМА.",
-      "emoji": "🎨",
-      "sourceName": "Журнал ФОМА",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVHFsT0cwUTRhY1doWFZNYk9ZY3NmSnltRG9QSFJucUxoUktHbUNlc1dmb0piOHJoLXM3RlRrY19leGR0WHE5TUxNUnhGZlVhZEoyTE5MYWN3dGQwWTRJaERNZFN0ZndiQ0RuYmYzMXJfSDd0RDdLVkNyNV9lWFdPcVdFSnZGU08tUUhOaktIblh3dy1pS0c5bHlvbFYtd0VzNWY0LThDUllDYWl5VHlWZjhlNlQ2UWZnZXNqM2FTLW1OeWx5dE1fb0twMG5sdEFKcG5Rb2pCZw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-15T12:05:10Z",
-      "likes": 25
-    },
-    {
-      "id": "p_art_news_2512119027",
-      "title": "Историю независимого Казахстана представили через произведения искусства в Атырау - Прикаспийская к…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Прикаспийская коммуна.",
-      "emoji": "🎨",
-      "sourceName": "Прикаспийская коммуна",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdzlHcHhUcEN4X3kzdmdkWk1jVW8xeTJ3Wm5lYmwxcl91anRsUjl0OTZpRXJxOHlDcjZxeHByMDR2bzBkWm1kMGFxYlZSRTZUV09uZjBoNDlpRWlNTVFRU29pVzdwdzRQbWNHTHM3RklXV2N4WXpnUnN6d2JneXBzNDZfTEtmVWljejJYNVFkQzRnelFBTDFnX0EzTy1YY000YUNJaGx0VlFiclZkUUhwMldBZlNTdw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-15T12:02:06Z",
-      "likes": 54
-    },
-    {
-      "id": "p_art_news_1183799212",
-      "title": "От русских сказок до египетских пирамид: Русский музей представит наследие Билибина - Life.ru",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Life.ru.",
-      "emoji": "🎨",
-      "sourceName": "Life.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOalFIWlNzMENMeVUyYlJSc2JXZ2NJY3plN2Z2WFJ0MWVyaHhmLVpJT2lvMk8yX2hueWJSSFA4NVVfejNkNUVUTm16bnQyX01TcUdRYnluUEdmSHVJaGZQbGphTkZsYjg5czF1bWdiczhZdUpUSVFFSEczN2ZYN3RsZnVlU1lOMmtOSkljZENEX1hfWVFwb3c?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-15T11:57:14Z",
-      "likes": 47
+      "publishedAt": "2026-12-15T18:53:13Z",
+      "likes": 7
     },
     {
       "id": "p_art_news_1381366690",
@@ -56,8 +23,41 @@
       "sourceName": "Культура Петербурга",
       "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOFM5VVJhcHhVcGVSTDU2d1FzR1h3OW41SHJDaVI5YXZhcWFRU2hCVFUzYzRvMk40Q0ZMRHdWMnRqSVJTYjVIVllpR0VvVnVORHdoczEtYUpsQ3R6T05BdnhrUi1Hc1hZUWIwbEdJeG5mMGNCbG9ndUI2YWQ3d1VvU254NzRlU1Z1SzRUSERJMDU0ZEQxT0JWdGlMdnhwcW96T2d4VQ?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-15T11:50:09Z",
+      "publishedAt": "2026-12-15T16:11:52Z",
       "likes": 3
+    },
+    {
+      "id": "p_art_news_2150219356",
+      "title": "В Музее истории Благовещенского собора открылась выставка «Место встречи» - Музей-заповедник «Казан…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Музей-заповедник «Казанский Кремль.",
+      "emoji": "🎨",
+      "sourceName": "Музей-заповедник «Казанский Кремль",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSjg0T1l5dWNjTGpBSVpWb0RiVTYzSFFfLUc2XzRUX0pFS1VPYm4teFJ3YUJabzFDcnhJdWJ0REJuUjNxQk1yMkxUbnkydmpabGl6NFJybHA0QnZfRFZXS2s2NWxfUnZmeFJPTlNLT1l2YmhTTktjQUp2UXRObGFjRnAzcDRyTHBhUnFubkJ5ek5RZVRuZlN1X0F5ODRKWmcyS3NrMjZB?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-15T15:46:59Z",
+      "likes": 46
+    },
+    {
+      "id": "p_art_news_1986958939",
+      "title": "Они были разными. Скульптура Оттепели — выставка в Москве - Сноб",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Сноб.",
+      "emoji": "🎨",
+      "sourceName": "Сноб",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1ON0x4a3F6Q0tESzNuZkRYOG90ZU1vNDBYOFBLblVMa0tFTmtSYmdaUlhoZmMyVmx1WGIxaXptbkt5WGc?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-15T15:44:12Z",
+      "likes": 19
+    },
+    {
+      "id": "p_art_news_2622313152",
+      "title": "«С любовью к палитре»: в Великом Новгороде открылась выставка Булата Яманова - Великий Новгород.ру",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Великий Новгород.ру.",
+      "emoji": "🎨",
+      "sourceName": "Великий Новгород.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNemp0bzAybXhiSGxWTk5IamROX2RwMDNJQ2FRSE9NUFhfb09sOFhHUFc4V0lPemVwdUMzZW9kTDlrcUw5RkN1a3Z0a2lnX2JGN2xpSldFa3liN0htUjRnMzJvRU53WEpCd215Vmx4cGFBQTVSeWg3SE9NVjJtUk1ReXRXNFZtTVFsejRYaUItTE11T2tZejlOUEhOS1B5MG9HZnc?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-15T15:43:00Z",
+      "likes": 70
     }
   ]
 }

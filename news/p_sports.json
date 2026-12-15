@@ -1,41 +1,30 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-15T14:57:59.772023Z",
+  "updatedAt": "2026-12-15T19:30:46.500434Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_1181837872",
-      "title": "Джон Таварес вошел в элитный клуб НХЛ с 1200 набранными очками - StavkiPrognozy.ru",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
-      "emoji": "⚽",
-      "sourceName": "StavkiPrognozy.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUU3UEhzbm5icURrX3Rud0J2amZGMDZMNXp1TllNQV9RanIyczQ3d0hjMXVMX3lLMnFjZlRLTzd5N2tBMmY3bEIzeFk0M1lmcnZtNHZGaTFyNjRnTWJMMXl0UElwLTFldWlaRlNmZFNnRkpnVWpPZ09VOWhlV0JjdkNiOGRobWxXQ3VWbHlsZENfZE1VTUd0Smhrc2F1YXFVcUJnWnNSUEotX2c?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-15T14:20:59Z",
-      "likes": 74
-    },
-    {
-      "id": "p_sports_news_1375877533",
-      "title": "Начало великого возрождения и самый противный соперник. Как Овечкин играл с «Далласом» - https://ww…",
+      "id": "p_sports_news_1834855907",
+      "title": "Леонид Вайсфельд отреагировал на спорный решающий гол «Спартака» в ворота «Динамо» в КХЛ - https://…",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
       "emoji": "⚽",
       "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPTGM3ZUJVYVpFeXRIalEyY3VURVl0QVVKQktlSVk2QlJ3YTRjY1hxejNOemlWRWVmYXJ6am1XUDFvMi1xWm5uam9kNlJDV3Z3UnVrZXdXdmRSVktZcThTTG4zdnhjSzMzZ0x2dmVJNXc5b1RnWWpBSERIT1IyM1EtNV9tRG5LX0FfZDdralN3QTFyWHo1Y0N6cnh6ejFMR3p0dDAzalJGdGJiY0xLcUk2VFVJQlBSNEdmamFOV2RBWnJzWjVYMl9jMkFvc3Y5blpaVG9vcWZKM3pzY2djZjR0aUNXV3ZhdFIxNkpzQW9SYXUtN01IVXhsZXV5WHl4enVGVTlJOFBtVzlVSjhjcmJv?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObjVjYi1rcHB0aGJJeE5pSWdMYVVsTkxudzZqSVVleEx1OXpjdHExU0doOHBSVlBOckI0R1pqbVRSRk9jd2ZBZ1d5OVQwOTFYZWgyaVgybVpGWFlWeW94YkJid0NMM0FmZElrTzUwTlpzQjRJNjUxd002RFBVUGhBZjR4S2l1Y3gzUFlFd2RLOGVEeW03cUNBUEdkMDVlMGhWV2lWVEJNa2FyblJSR0xhTHFPZHBwdUw3d0VHeUZqdjc2TkZ5cGppUzE2am9vTWloamlhQw?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-15T14:08:58Z",
-      "likes": 77
+      "publishedAt": "2026-12-15T19:11:36Z",
+      "likes": 43
     },
     {
-      "id": "p_sports_news_1311086530",
-      "title": "В НХЛ новый неожиданный герой из России. Дмитрия уже признали звездой лиги! - Sportbox",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Sportbox.",
+      "id": "p_sports_news_2146082861",
+      "title": "НХЛ. Белорусские хоккеисты предстоящей ночью могут сыграть сразу в 5 матчах. Расписание - Новости Х…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Новости Хоккея Беларуси.",
       "emoji": "⚽",
-      "sourceName": "Sportbox",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRXVUMk0zLVBFT3hqaGxneUtqQnZGbnQ1ZzJ1bzI0azNCNy0xV1ZLSld3X3BwNUxtb2FTTGdWNGx1VHJLckRjSEJYQlhjaENDTnJMS0pWam8zSS1jbjBXZDlXaGkxekpKRzVHcTBoSHpXS1pVYXVUN0FmT1RIMEs0Qk5GUDlSeHNJQjVBZklNWXZwTlY4aU4tZ0x5bHhITDl2Qkk2dEk3UTVwc1lCRHB3R3N3ajV6RU90RXUyRkdWaFVFU2VfWE5WM3BsemtyNC1EZk1Bb3pLalZTNE0?oc=5",
+      "sourceName": "Новости Хоккея Беларуси",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcjBrOWFqMU5JY2liVmRkY24weFRneVZhMTFQNG5JZlVOWlFyTVkwbF9PcXVJb1hIelZmUkpfTHdaZHR5UDlMMURWZ1VNbWNEMEdnU1NQMjJ0b0lLOEVOZlh4dEpuSkliMjRfcURIbm9UTlJjbjY1dVgwYlNIcXhkQm4yRlVzal9BdkVoSlMtRUl6M1RLekRjUHN1QW8yOG0xU3FoRlhIeUFxZm9hdlRRTkxlMTRuTTRuTm9yR25vR0d5MVY0VmFzeVlyN0dqOHU2T3pTTkppQTBuZw?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-15T12:05:58Z",
-      "likes": 30
+      "publishedAt": "2026-12-15T18:05:37Z",
+      "likes": 58
     },
     {
       "id": "p_sports_news_3470956129",
@@ -45,19 +34,30 @@
       "sourceName": "sport-express.net",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTjdwdjFZUTY4SWxFUHBocENJNGt4bFlOUEw5MUppNlpLMDdiRG9YS3dwd3RnOHRPVEM1Y3lCb0tka2RPbHlYSWt4ODVveFM0Vmd5RVdtSkFVb2JTSGFrTUkydzBHMDRKQ3BROVNGMXluSmtXejQ5RkdMVm9pbnczX2tJN2lxSG13VzZUbWd2S0xwSG8yTkgwbG1KSUFnNDhELWhjSUZ6N2RRZ2FWYkRNSWtnaUpoUjR5Sy1TVVN5dXBudy1RaDE3cUx4RUlVQzBLX3JvZmphZnNQVTdWOEt5blBn?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-15T12:00:01Z",
+      "publishedAt": "2026-12-15T18:00:02Z",
       "likes": 7
     },
     {
-      "id": "p_sports_news_3484206134",
-      "title": "Статистическая модель предсказала, хватит ли Овечкину голов для побития последнего снайперского рек…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
+      "id": "p_sports_news_2717017094",
+      "title": "Алексей Колосов снова вызван в НХЛ - Хоккей Беларуси",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Хоккей Беларуси.",
       "emoji": "⚽",
-      "sourceName": "Рейтинг Букмекеров",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNc0VHVDhYMFhLeVFhQUNSUmlDNzFxdUcyRV9JWFJpREx1dHFkRTdIRElZd3dmdzFXazdrNjlJMWN3eTh2bFdIamcwNmlDdExmRFNyNkdqNm84R0IzblZtNnZGd3J0Y2tBdThXeDNZWXBIb1VCeE9aQk9aaU1DdTIwN2JkNnVBT1BDRWVHeTRqZWtvSDV0WWhaVVgtOGJZTjRPT2lIc09rSVNrNlNPaWdKUndIRVdjOUJob01KMzJiVXRhQzdXMHBybzVYMjNFZmlrUEpuNkRfWS11SFdxRmllNk5WZw?oc=5",
+      "sourceName": "Хоккей Беларуси",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oakJvUFdSQXRaamJwbExGQjJ0OWhLd1U3T0tHR3RWNGxXdDk3a3JIUGtQRFhoRlJNQlhYcUd0U3ZGcXh6S2VGbnZyaXJBdDJIVnNDUHpDVnFWZw?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-15T11:41:00Z",
-      "likes": 6
+      "publishedAt": "2026-12-15T17:47:41Z",
+      "likes": 4
+    },
+    {
+      "id": "p_sports_news_3559838160",
+      "title": "Экс-защитник клубов НХЛ Яни Хаканпяя объявил о завершении карьеры - https://www.championat.ru/",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
+      "emoji": "⚽",
+      "sourceName": "https://www.championat.ru/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSjF3aEZBSU1vbUZtcGtCVmpTWU9FeVpUcTJSanhJZjRPMlNINjNYOWp3bVlPVXR1a2JVbENXN2hWWGdwbUFUZXdmLThyS0w4OUJxQUFsbmQ2LVMzY195UVVCeVdPd0FLZm9xaXRiRjI2dWRHZUIyeHhVVEpJclhWQ2x6bnB2VGxYUVdiTE9DeFRRSUlfMlk0VXdYbGhjSWNpZkJJQndjcHpMREl4TExVS1BtZzlvRjlfdWNoaTRn?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-15T17:30:04Z",
+      "likes": 45
     }
   ]
 }

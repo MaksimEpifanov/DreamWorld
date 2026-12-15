@@ -1,9 +1,20 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-15T14:57:59.772023Z",
+  "updatedAt": "2026-12-15T19:30:46.500434Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_fishing_news_498291676",
+      "title": "В Астрахани и Калмыкии рыболовам-любителям запретили вылов щуки - ВФокусе Mail",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: ВФокусе Mail.",
+      "emoji": "🎣",
+      "sourceName": "ВФокусе Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONTROelRwMC14UGZtN0pEbmZfaTVKXzZQSnM1OXdXT1ptUFlBSlBHODhLbGt3ZGcyalBFd2JnM0VObG5LdnY1OThyMHlJVHJwMTlPNWVmcFRJVUY4VVhwV1hEYk0wZUtSMVR4Z0xSWWU5bHMzbEV5N1dEcjQzZlRILTNCNlI3WXpYcDhjTEowcjFEb3pQNS1YOFFrS0V4a2RQTkpxRDJSdFNQeHhaU1E?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T17:50:22Z",
+      "likes": 47
+    },
     {
       "id": "p_fishing_news_717656502",
       "title": "В Чувашии до конца января запретили ловить налима - Чебоксары Live",
@@ -16,6 +27,28 @@
       "likes": 3
     },
     {
+      "id": "p_fishing_news_481474247",
+      "title": "В Чувашии запретили ловить налима до конца января - pgn21",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: pgn21.",
+      "emoji": "🎣",
+      "sourceName": "pgn21",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0zUFc0TURXU3lmWFJBVEZfYVNjSG5QNDc4bU14SVFwTkdVSl84djFVQjM3dGxwZUlfM2NkSDIxZTBfdw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T13:40:00Z",
+      "likes": 33
+    },
+    {
+      "id": "p_fishing_news_1485179094",
+      "title": "Рыбакам в Чувашии пригрозили крупным штрафом за вылов важной рыбы до конца января - PG21.RU",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: PG21.RU.",
+      "emoji": "🎣",
+      "sourceName": "PG21.RU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1nWFViUC1kaUItOUdoZjdaWDh2bFNsOHBIbHFGMHd0ZV9nbE84NHFKZnJmMEJlSGVuMUJsVGVscW8?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T13:30:00Z",
+      "likes": 58
+    },
+    {
       "id": "p_fishing_news_364871986",
       "title": "Больше трески, доступнее пикша: какие квоты на вылов рыбы 2027 порадуют жителей Севера - Районные в…",
       "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Районные вести.",
@@ -25,39 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-15T11:25:10Z",
       "likes": 42
-    },
-    {
-      "id": "p_fishing_news_996923271",
-      "title": "Зимняя рыбалка без штрафов: что проверить до выхода на лед в своем регионе - NEWS.ru",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: NEWS.ru.",
-      "emoji": "🎣",
-      "sourceName": "NEWS.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbG13cUZRYnpJQzdhN0pyODZPYnZCbzI1QWs0Z2xuci1WUG1XRjFkWU5raTJkZ1pIZXBuSkllcGkyOFdCLWNrMmtoeGhHZWltX2NzM0xtejRKUkZiZkxQTnZXcVFlTnhRTWVFZ2txWDZzb2w1N2l0OXc2UVVla0ZuN0RSenE1UGNGM1dKRnFzT05kV0tUeUNpdXBCNmRjbmlBLXQzY3QzMFVrTGIyOHdFZHdVaGlEVWvSAbwBQVVfeXFMTktLSUVCaEU0QzhBZXozY1dtdDV2eWdDamhOT0JZWmJYa3I4NDc0dEo0YXV5SnBXR09VUGpMTmlfMzhhc21HV2NKcW1STGZLbE9jQmRlNGNkVVdBOWxzMXBXUTlvV0dOaUNiemhNOWJOTGhuY19HaUVrbUQtNnpaVll5M0ZiVGRyTU5jVjktYk5oTFlZVFFXWXhZeGM0VUw4VWl2UmF3QXM4VWNiejFlRzJGS3RRWmd3bEE3UFU?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-15T10:55:00Z",
-      "likes": 20
-    },
-    {
-      "id": "p_fishing_news_3661042300",
-      "title": "Зимняя рыбалка по правилам: сколько крючков разрешено использовать - mstlife.by",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: mstlife.by.",
-      "emoji": "🎣",
-      "sourceName": "mstlife.by",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOazR2b3dNUGVYMTB0Vkc2dHZGS3VvXzk3MERudVczU0pTcFowNlE1ZHA5YW5wenR3QzVxYXdha2hkSG1XQXo5MVNqVTNQV2hXRmdfNDZfOVRWQ1A3VTFCcnoyM0s4UmcyYm9zV1VQLWNwN056VEhEeU42N21Da3k1SVpleHhsdnVUSDZZYWo2SXE0X3R5T3c?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-15T07:29:29Z",
-      "likes": 50
-    },
-    {
-      "id": "p_fishing_news_382434094",
-      "title": "До 3 кг рыбы и максимум 7 крючков: экоинспекция напомнила правила зимнего лова и размеры штрафов -…",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Vesti-UA.net.",
-      "emoji": "🎣",
-      "sourceName": "Vesti-UA.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVGlMcWdWcEVLVHRLSzZuWlVCMWJySVJuU2hfRFliTlRYaE55UEp4TS1MLUM2SFlGY0V4YTdxZWtaR2pySWZMNmh6cWdkUGVBYXNmOHQ0MENDdG9ONE1BTzluVUc0OHBaaVdqR0EwSmhBSkwyaDJIQzBES2EtaUpmZS1nRU03NXE1SUc1aTBOajFwNlZMdlBHOWFtRF90QTVuRDBrTnRsYTFmTFpnMGliZEpqYzR6LUhyeHJWdTRZbVU5ZzZKSFl5UTNIMkpmOVltNXBOcnk0c1ExaGpnNThV?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T21:36:55Z",
-      "likes": 21
     }
   ]
 }

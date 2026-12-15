@@ -1,19 +1,30 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-15T14:57:59.772023Z",
+  "updatedAt": "2026-12-15T19:30:46.500434Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_finance_news_4255347384",
-      "title": "В бюджет области заложили средства на обновление сетей Рыбинска - InvestFuture",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: InvestFuture.",
+      "id": "p_finance_news_2011457365",
+      "title": "«Будем жить по карману…»: как Нижнекамск принял бюджет на 2027 год - БИЗНЕС Online — Новости Казани",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: БИЗНЕС Online — Новости Казани.",
       "emoji": "💰",
-      "sourceName": "InvestFuture",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTDBRcEFON3IzWWFjd0VJLVA5UUp6U2l6ell5cm1RMnpqbURyb0RqWTRMYTRtT2tHc1NLN2dTQzVNMVF0VmxISnlZbXdlTWhvTGJHeXFNMXBRXy1qTUxGVDUxZ21XWFpHUzRJQ0FLQTZiN0lYdnFCTVhNZVhibmkwRUR4N3MtQmZaMHRxb2FCMHFWQk9UU01ZYXhNMWo2cWhuOVZmSjlQUQ?oc=5",
+      "sourceName": "БИЗНЕС Online — Новости Казани",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoOEZlUTNxRURNTnRQUXdoT2E0MFUtQk1Ub1gwSXRwa193TVVRYV9Xdmd2WXpEa0IwYWJ4amszTVZTRGhScEl5SW9UNlFFWXUwQ3c1U2xob1Rud9IBU0FVX3lxTFByTVd4cFN2S1FTMEUwcTV6dDN0eTNHX0M3TURtQkM3UmlxR0hZQXFUb0pSejNzODFma01RV0RMSkZyQ0dsdDBuNV9CMkhRN1VHbVY0?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-15T11:01:37Z",
-      "likes": 88
+      "publishedAt": "2026-12-15T15:03:00Z",
+      "likes": 3
+    },
+    {
+      "id": "p_finance_news_3303249689",
+      "title": "Бюджет Брно на следующий год утвердили: долг превысит 7 млрд крон - Around Prague",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Around Prague.",
+      "emoji": "💰",
+      "sourceName": "Around Prague",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSnlXNFFzZTRxZWFZSlJBbmRBcnNzbGxGWVpqM3FsZUlJVFlGN2dVTUltbC1SUmM3eC1DZlhwMlo1THZ3ejB6Rng4UXlUUERzTDY5NWZfVTVHNHpJRl9yVW5wajY4V2JndE56R3FVbzlXajZickxDa2twU3l6and2QWpxTDNUNXB4X1BDemg2Sl9sVU1NbzVfQTdWcnpQZTlpSkd0RldaUGVDaGJVaExlVGhXMldWcjNu?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-15T13:48:07Z",
+      "likes": 62
     },
     {
       "id": "p_finance_news_3309577995",
@@ -35,17 +46,6 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbnJiZTk2OThiZ1pnUXBGWTVvbFBNaG1POUZ0cDlDMXk1eHFyVzJ2Y19pQ3dUVzlfWDJIV2NpQ1NPbHZjRzh4WTJTamFORWFaNXo2aTlsOGJRYnpiZ2dWN0VrTS1zbE4zdnlqZHJVRWJQNWxGMmhvTGNfeTktTjBTYnBCTmFEOG9qZ1lKZw?oc=5",
       "tag": "Технологии",
       "publishedAt": "2026-12-15T08:00:10Z",
-      "likes": 11
-    },
-    {
-      "id": "p_finance_news_87809129",
-      "title": "Инвестиции для государства - Новый Качканар",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Новый Качканар.",
-      "emoji": "💰",
-      "sourceName": "Новый Качканар",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNM2ZMemlUTWljZWJ6WlVSZ1dfQ2UzRjNKM01YYkpuMHV1eWg2alB0ZjlVSnF0Y1FZczZvSlRmeUtfZy0zdEh6bmV6U1o2MUt1VzIwRVZzek9HamZjSGJiRlFaZ3M1TWstWFhSM2VyX2w2U3hacGppMklGcVVYUkhSUHNtZlRTLXFJcmY3VThrMjlOYnQyVmZ4c05wQVZ4LW5vT2k4SGJrRE9jdHdLbWJmTjRBbUYxZjV6WlhESXVxcGplR0kzRWE2T2dKNmRFMTBzQThKbk1MWXE3ZWltWmhFcnMzMm1sYW52RlFwV2tQMUNFQ2ZxcWJWRG1GU1BUN2V3MlhodHQtZUFGR3E5V0ZXOE9EbUhZUTA?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-15T07:32:44Z",
       "likes": 11
     },
     {

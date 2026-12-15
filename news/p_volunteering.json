@@ -1,9 +1,20 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-15T14:57:59.772023Z",
+  "updatedAt": "2026-12-15T19:30:46.500434Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_volunteering_news_3618423860",
+      "title": "Фейковые интервью и гуманитарная помощь: СБУ предупредила украинцев о новой тактике РФ - Новини N",
+      "summary": "Помощь людям, приютам и природе. Источник: Новини N.",
+      "emoji": "🤝",
+      "sourceName": "Новини N",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWktiVVc3TFJ6dk5va0RCV3BVaUhIYUtaVERaVFluZ1RvMFlmNFdDeEVaSUM4a3RpTXF2NE0yY3ByVzRaUzFkNkhYNC1UTWh5RmRpTm10Q2x0RUNFOXNKSEZwa0o3MVBqVzZfZEpSd0h4UnJDczVVd2paVGNzeDI1d0JxdnhVRGVGSUJ6dlo4ZEVzMXJrUkpKTVFjeTJrMVV1Mk9zZHZkRzFHX3BBMEVGRXM5VGpaZXVrQS1KM09VZw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T17:40:40Z",
+      "likes": 92
+    },
     {
       "id": "p_volunteering_news_2753728326",
       "title": "В Азербайджане объявили набор в группу «Волонтеры Кяльбаджара» - Caliber.Az",
@@ -12,7 +23,7 @@
       "sourceName": "Caliber.Az",
       "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN3FRcnUzNThDR2d4alY5WUc0WUdjNDhWdzFjM3FuemR4N0pncTVaNGQ0ZUU1ZUtxc1JSbHUyazBqU0FIdmJzSXlEUVVaa0lUUW0zMFN1ajViVzVhb1BEZGtJWG9hNk9zakFYSUVrODJXMDc0cnVKdWk3SF93Z2FvNnI1ZHdjTDVPWlhPOGtWaw?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-15T13:48:27Z",
+      "publishedAt": "2026-12-15T14:43:20Z",
       "likes": 8
     },
     {
@@ -28,36 +39,25 @@
     },
     {
       "id": "p_volunteering_news_704815711",
-      "title": "Видео - В Тихвинском районе чествовали волонтеров - tikhvin.spb.ru",
-      "summary": "Помощь людям, приютам и природе. Источник: tikhvin.spb.ru.",
+      "title": "Видео - В Тихвинском районе чествовали волонтеров - Тихвин on-line",
+      "summary": "Помощь людям, приютам и природе. Источник: Тихвин on-line.",
       "emoji": "🤝",
-      "sourceName": "tikhvin.spb.ru",
+      "sourceName": "Тихвин on-line",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5fejFKdVRHc3BFWXRwN1JuUWo3a1hNd1pNRGVtWVE5N3JMdjRQSWUzR05TY3l2a08xZGRTUjFVb1VKdk9nUnI4?oc=5",
       "tag": "Природа",
       "publishedAt": "2026-12-15T10:02:07Z",
       "likes": 31
     },
     {
-      "id": "p_volunteering_news_995965324",
-      "title": "Добровольцы вновь вышли на уборку снега по всему Хабаровскому краю - Выбор народа",
-      "summary": "Помощь людям, приютам и природе. Источник: Выбор народа.",
+      "id": "p_volunteering_news_3195307864",
+      "title": "Волонтеры фонда «Еда днесь» собрали в Москве более тонны продуктов за три дня - Агентство социально…",
+      "summary": "Помощь людям, приютам и природе. Источник: Агентство социальной информации.",
       "emoji": "🤝",
-      "sourceName": "Выбор народа",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLVBSZFI2a1NiN0hrZ0tfS1J4M3lVdkVsSkpBbHpZcFpKZnlUeGNRUHNrM2RnTVp3Z1h0VzU1WVI0VFd4aHY5WUJhRUhGbXo1NVZaSEVVTGd6T21OSWdGMVpmZFo2SnAtbnR6RzhNNWhpSzNRM3VicW1KQVBrdnBHWnhqTVVCMy1wcVVGMk1KRGlfTzRyakNNb19ZSUM3TzlkQjFiWU9JV2RleDVianV5UjBNZmg5UGo0?oc=5",
+      "sourceName": "Агентство социальной информации",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWlJmX012UXNSenBGSG0xWVU5N2NFX0E1V2YyMGJtajhoQzhYcWlqTGFuOUN0MFYzSS1RTjExMGE1WDdPOG5QU2VQemRWNHAzUW53aWExdG9qemZTajR2NFVmTWdzbUpfREFOQkVfT1ByY1Zud2Z1UnVTaDhRNzZQNWdiSjVFQk1XX1UwRXZXMlV0a1FZYjA2TnZERkZqUldHOHd3bXVSREpOX2lPeFNrSU10NA?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-15T06:29:22Z",
-      "likes": 88
-    },
-    {
-      "id": "p_volunteering_news_3913547168",
-      "title": "В Ревде прошел муниципальный добровольческий форум «Спешите делать добро» - Ревда-Новости",
-      "summary": "Помощь людям, приютам и природе. Источник: Ревда-Новости.",
-      "emoji": "🤝",
-      "sourceName": "Ревда-Новости",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY1BpSmx6SlhoNjBNQVRnQmtmR2Q2RUVhdEV6REpQWjFLZnFrZW9YVXVjTkZEOWJEelpYZmw2d2JWM0N3aDE5ZWxXdTdOSUhnVGZ3OG55Zk14RmpMVzAxbkpZeTRsdGpUVUp3cXdBWlFqX1ZvejFtbTBrZkFSZVQ4aW1EWFJHd1M0LWhKNENweWhBcEhrMWZJQV9SNkUyWG9IUnNVRk55QWxWSXRTWExDR0VHV3dQUQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-15T05:58:21Z",
-      "likes": 90
+      "publishedAt": "2026-12-15T09:26:31Z",
+      "likes": 59
     }
   ]
 }

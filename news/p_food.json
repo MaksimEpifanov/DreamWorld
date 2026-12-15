@@ -1,63 +1,63 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-15T14:57:59.772023Z",
+  "updatedAt": "2026-12-15T19:30:46.500434Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_food_news_953140666",
-      "title": "Испанский тренер сборной России и «Родины» назвал любимые блюда русской кухни - prospect.com.ru",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: prospect.com.ru.",
+      "id": "p_food_news_3847720563",
+      "title": "Уха для Надежды Плевицкой и утка Барятинских. Шефы ресторанов соревновались в приготовлении курских…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Друг для друга.",
       "emoji": "🍜",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaXRzX1JwaWNpa3l4bmdQdGhrVTUxTnUzWEZmQlU2eHVnbUpUMFByRFZ3RzRZQndJaUhmWmRUSzRtcWd5RWxXZGdVRXVlejBEeGNuYTNMZmhORDlmMjhTUnJMWmFUME9VZGVaWlB1SHVOVHY3aVp5Z3liYkt6ZWFuZGIzTUJOaTYxWGRYUDExUWJmd3JnRTZwQ05ITm5seXcyTUZOVFlmazRvQzRobTVRVXdaRFZLVVZGY3RJ?oc=5",
+      "sourceName": "Друг для друга",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xTXotVEoxanVkTkZuVjVwUTVQeXQtWHBwbkZzYVptdnlUWFQwQld3TDhwcUo2QV9MLWN0TTVhUUoybFFCWnRXN3FWdlNycHRyblBVNUlR?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-15T14:45:10Z",
-      "likes": 20
+      "publishedAt": "2026-12-15T17:32:23Z",
+      "likes": 30
     },
     {
-      "id": "p_food_news_1719183603",
-      "title": "Не только суши: открываем гастрономические традиции Японии - Euronews.com",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Euronews.com.",
+      "id": "p_food_news_1760116805",
+      "title": "Гастрономическая выставка «От истоков к современности» - kokshetv.kz",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: kokshetv.kz.",
       "emoji": "🍜",
-      "sourceName": "Euronews.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVThCOUFHRU1ETFhIMUdWN0dpejJ2VTZYelc2SUFBa3RLNXFYUGlRY0UzdkNkQU1pVjNsNzc4TXJuUVRfcmtURUtyMjIydkw1SUhaaTZTajZLSUhnc1p6RjEwVERSTG5yOHN0eHpvc0RQcjJHTGZqaEd0Z3NxZ1BkTFhHaWNibkw1T2dRYy0zM1F2RjA1dFBYSXlDbTVqYjV4a3VobDFQR2Y?oc=5",
+      "sourceName": "kokshetv.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5rV1Y4Q1NvTllkOUlLVmdaU2FEXzh0WUR3b0JEeVd0cURXVk05d2Mwd1VITUhUT0xaUkZ4OFVUUVYtWmE5TUVJeA?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-15T14:00:07Z",
-      "likes": 10
+      "publishedAt": "2026-12-15T17:25:24Z",
+      "likes": 30
     },
     {
-      "id": "p_food_news_4212156645",
-      "title": "Тахир Амирасланов: Азербайджанскую кухню необходимо изучать на научной основе - crossmedia.az",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: crossmedia.az.",
+      "id": "p_food_news_2819632841",
+      "title": "Праздничный шедевр от шефа: Эктор поделился рецептом утки на Новый год (фото) - ФОКУС",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: ФОКУС.",
       "emoji": "🍜",
-      "sourceName": "crossmedia.az",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5MGJDdDM4eW9CeTM1MmlvNC1oel9pVW5BdlkyWHc4TlBIeTJlWGJRVUotZERxU3JvSEhsZVRXTzd1WDZGaUJiMXhnMWg2TEZl?oc=5",
+      "sourceName": "ФОКУС",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNem1VQzM0LU9La2hpLXJuWmpCbzFYWEhGZTI1WHA1LWo4bnhQSlBTVXV1TUtkaU5iOVJ5bE9jckdzQkthSG9vREpyQnBBczFURmVmTXFIcEo4S19jbVFBa3d6bnByd3ZtaWozM1ZiRV9OMmVMaXNiVHZlNTNmRGdoZVgtdC13VXUtd1BoN2NZMUxOampQcTIzc0dRTEdGN1k0Xy1saHpFRVgtcUkyd0V4LUp30gG3AUFVX3lxTE1BT1drRGFwLU4xT05aMk1BT2k3TWM3MktzLXJyX1pyeC0zLW1Dci1IRTdFU2s4Q0JxUW5IT1lBWXotUkVtdXRtam5oN0NZVUg4VEppMUlCVkV4bHBkWUxzU0xpNkZzaXVIWTh1TkxCMEdhM0pXTXBnQ2g4M2ZJaHZzQldhTWRXUDFwR204VGY5UzM2OFNNMGZmbEdhcjJtUkFKdEhsZ2o3VGlVOGZVVXEwRS1haXplUQ?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-15T14:00:00Z",
-      "likes": 32
+      "publishedAt": "2026-12-15T17:00:00Z",
+      "likes": 69
     },
     {
-      "id": "p_food_news_3038269234",
-      "title": "Ты готовишь неправильно: разбор кулинарной системы 7 Days to Die - PlayGround.ru",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: PlayGround.ru.",
+      "id": "p_food_news_3545948198",
+      "title": "Забытые гуцульские блюда, которые готовили на Святвечер — старинные рецепты - ТСН",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: ТСН.",
       "emoji": "🍜",
-      "sourceName": "PlayGround.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZHZrS3k2eGhVUHlKWjEzME9zd2ZoZTJtUXVpTl95MkFXNC1mc3J5VU5kOE5oclZ0ZkNLbjIxejFpT3BzX2FXTUM4Q1hsWG9UTDFrVEx0dUNJQkFZUGtCR2VtRVpBUUhMN1NVS2I1SXlkYzVtT1dTZzFoQmJQUW5tMVQ1TEVyT0ZRanhhdWpsRWpqV05jOW5GZWxuVXM2LXZvYWs3b0dnTUNYTnJWb2JZR3hVd0RJcU0?oc=5",
+      "sourceName": "ТСН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQX2c1b2pEaWYzdzNUZXZBd2lhYmlHXzNxR05PdXZ0Q3M2QTRocm41WndudnR0Z1BaSHBhWU5WcHBPODZBX0h2Q0UyTTA2Q29VVTRibGJNTW1zclRnaGszN3VMYkxoWVBwYW1ZVXkxYjNlcHlpVHRObEJ1cndFMk1yYkRqWktWcndKaFk1SWVHSE9hbVB0TmVTazJkUWhNX1RjTHhVYmkzTUxGZHA4bVV6ddIBtgFBVV95cUxQc0QtVGFnUEUySlNTWnNUWlV5UHNZSDNRcXNKbHVDR2M4TC1MTEh2UUFxTktKb1JSUS15UUVuVks4VlBUdVpGSTNwV3FTNDZRRDJMejlQRm5aeVRKVEhrQVloTldybEFIOFJlX1JPd2pTb0xOYTJZdjZ6cmVEVzlkQkV5U0Y3SThkdjBCa3MwUHhRMDhkODhpejV2bjYxVGNHSGMtRmpBVDRLZjYtN1dXVE1VdldFdw?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-15T13:38:38Z",
-      "likes": 63
+      "publishedAt": "2026-12-15T16:45:39Z",
+      "likes": 18
     },
     {
-      "id": "p_food_news_1552980322",
-      "title": "В Петербурге нашли исторический рецепт салата оливье, опубликованный 107 лет назад - Мел",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Мел.",
+      "id": "p_food_news_3438627741",
+      "title": "Доживают до 100 лет и почти не болеют: какое простое блюдо есть в рационе долгожителей - ТСН",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: ТСН.",
       "emoji": "🍜",
-      "sourceName": "Мел",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObWFEekxUYVVtay1MMk1YRWFwQUdqWkY4cWpBOUluQUU2bXJEcVpKZzUzeDhLRWIweEFOejBOZ2l2MFp2cEdFM0x1YmhQNFVGVkd6ZXBlaGx4Ym9oVE5kNnFLQmswdThVSDRBWWtaYnk3YjVKbGpKb2kwazhCWUNoWm1hTHVXc24xcThyaFQtbkFXSElEMXlNUkhpN3lXMy1tZ2pzVzEtLWtxd3hWNTBkbml3YUFfckV10gG4AUFVX3lxTE5tYUR6TFRhVW1rLUwyTVhFYXBBR2paRjhxakE5SW5BRTZtckRxWkpnNTN4OEtFYjB4QU56ME5naXYwWnZwR0UzTHViaFA0VUZWR3plcGVobHhib2hUTmQ2cUtCazB1OFVINEFZa1pieTdiNUpsakpvaTBrOEJZQ2habWFMdVdzbjFxOHJoVC1uQVdISUQxeU1SSGk3eVczLW1nanNXMS0ta3F3eFY1MGRuaXdhQV9yRXU?oc=5",
+      "sourceName": "ТСН",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVlZUU1BYNUE1YmNrZlZ3ekRuLUxxRDNhUHNMeHQwVVZiaVRfaEZZOFBaVjFpQXRHUXZIVTRCZ3lNdW4xXzhOdlZXNmg5aVNIN2hwNEJoYml3NXpnUWRZQWNiU0NxeHpjb1lkS25EdzJDUEJ2b1VyZ29WZGtTUkMwSHpnak9rbVR6Uk45cE5nTWEtZVNMWlNmaG4wWWJiU0NXaXVsQ2JBZU9UZlUzWTRQTXVuYkNHYm94VVN3T1lLbWtWQnlwX0R5UDk4anJKUdIB0wFBVV95cUxNeG5qYXVjNmlwcEZLaVpLekN1WEFaRHFxTk9uUG9mM29sTUdqNm9zZ1pUTWdVT1R0NXh2dWRBaWVXV0p3dENJYWxDMjJXV3lrdEZBMENwSEt2Y3ZuOG5zWnZWNWNkc2hIcWVoQUczTFNnV2N2MmpIdl9feW51Y0lZdHN2a1B2eG55ZHVRQk9RT0NNRjZNWlhaM2FIaGpzMWRqVHNyNnZ1RkVzMVZ0ekVBMm9JZ3B5SU56RE8yR3h1czREVmpzQlY0bEhXLTdKd2lMWS1j?oc=5",
       "tag": "Кулинария",
-      "publishedAt": "2026-12-15T11:52:50Z",
-      "likes": 84
+      "publishedAt": "2026-12-15T16:30:15Z",
+      "likes": 45
     }
   ]
 }
