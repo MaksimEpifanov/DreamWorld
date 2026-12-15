@@ -1,9 +1,31 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-15T12:47:01.644561Z",
+  "updatedAt": "2026-12-15T14:57:59.772023Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_music_news_3283275937",
+      "title": "Группа «Инкогнито» выступит в клубе «Космонавт» 16 декабря - spbdnevnik.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: spbdnevnik.ru.",
+      "emoji": "🎵",
+      "sourceName": "spbdnevnik.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdU8yNEE0Q1pFeFg1bnlNWVlsNVNvbU1QTEVLZXlKODNPTFRxVGFCdlJKTjBxSDFrU1U3SEhKNFB3OWZIQ3VpWWtxNVBHZ2FqSHZoVjlmb3RYaV9NNjNabXotNzZRQW1VOXFNT0FkcGJSRndraGpYd1VzWWM4X2YzMUxWS3VDZWhib2xHd18tNDlRR0wzSlRpag?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-15T14:03:14Z",
+      "likes": 44
+    },
+    {
+      "id": "p_music_news_2399977486",
+      "title": "Группа «1.5 кг отличного пюре» отметит 20-летие альбома «Летние дни» концертом в Петербурге - spbdn…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: spbdnevnik.ru.",
+      "emoji": "🎵",
+      "sourceName": "spbdnevnik.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONDAwRmJ2REtwbjEwSUZEa0pFUEtXSy1CZlBzdnpQeEpOZkdoLW5jd2t1aDVBZWJpTzhNTXp3R012OFF3eVJpaEI5ZzZyYmFrTlI0aGVvQ2hnOTk4elVIQ284N2pDV0puSU5laDAxSk5xdk5aQXc2cERTcWlPYkxSYUNjeGhUMWg5Q1pubTZHVEVnMGFQZ0xlNmpqVm1ndG93MnRxWlBTVkltRlZMbmY1Ymlhenh1eFMzTllLUjhkc3M3Zw?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-15T14:00:36Z",
+      "likes": 20
+    },
     {
       "id": "p_music_news_3623592540",
       "title": "Как создавалась песня I Don’t Wanna Be Me со слов гитариста Type O Negative - Роккульт",
@@ -36,28 +58,6 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-15T00:54:37Z",
       "likes": 6
-    },
-    {
-      "id": "p_music_news_3631912100",
-      "title": "Состоялся релиз заключительного клипа проекта «Рыжий. Над домами» - Культура-Урала.РФ",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Культура-Урала.РФ.",
-      "emoji": "🎵",
-      "sourceName": "Культура-Урала.РФ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQjdYQU9uXy11dk9wVFkzOHUzMTFUNWpaUzNUQWpyS1FjTWNTNFBMU1dScmRDNS03bWFfVVQ3NEhER2paZHpyM3VwMFRRZlg0MzA5YnBEaHhzZ01RdGRiTVh2bVk2LTUxcGZBdVpQb1hjd3U5amlYU3ZxeXM5UU1wVWs0eHZHUQ?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-14T19:59:18Z",
-      "likes": 35
-    },
-    {
-      "id": "p_music_news_1684360616",
-      "title": "Возвращение группы Райана Гослинга и последний концерт Оззи Осборна: что послушать на этой неделе -…",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Собака.ru — Журнал о людях в Петербурге.",
-      "emoji": "🎵",
-      "sourceName": "Собака.ru — Журнал о людях в Петербурге",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoR2RtelZEdmxTQ1JCb3RTb0JJOHBZVnY1NmJKTGU2NmNIOXNyYjVXaVRJMHdUcjZ3S083WjhWUFJxdjJITGV3dDQxNTZweVJZUjhqdzh4RHZtdw?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-14T15:12:00Z",
-      "likes": 31
     }
   ]
 }

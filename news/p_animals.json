@@ -1,9 +1,31 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-15T12:47:01.644561Z",
+  "updatedAt": "2026-12-15T14:57:59.772023Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_3095473904",
+      "title": "Осужденные из Тверской области оказали помощь приюту для бездомных животных - Панорама ПРО",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Панорама ПРО.",
+      "emoji": "🐾",
+      "sourceName": "Панорама ПРО",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWERDQmdLbkF5MnV0QnlVbGpSejZNME1rMDU5czFPYU5JdGxvNWhJekU4dnl2UnRhYk9sU0lmZExLcG1HUWpUeGFhNHpXYlpENmxSLWZ1aDBycmlWVUhHZGhnQUNIVzQxamhRM040UlBvbm1oVTJGbWY4dFRTRDF5MXctbnRtRkJ3RGdhdDItaXdCX18wVXVmTDc3cmZtckluRG0xTk41SQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T14:00:25Z",
+      "likes": 68
+    },
+    {
+      "id": "p_animals_news_2413065462",
+      "title": "Француженка Жоанна Клермон похвасталась охотой на животных в Украине - Апостроф",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Апостроф.",
+      "emoji": "🐾",
+      "sourceName": "Апостроф",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeW54UXg4VWQ2VUt5UEVlNVR0ZXV4alpzbW82RjY3c1NxTEcwUjdUazJKSmVhZk12T0JxWDhkU2dwX2xJUjVzY2ZEUF8zRTktTmw5TVgwR1BNSWdQSXY1eURQXzBYbG44dkYxQUZDbzlnQmtUNzNRNW5SdUNHcGNiUG9UVF9IM204bkE3cHJtS1h6VllsYUVwT1JuUFlqZVJpRm5KVDF0UXluN0Flbi1STnJyZVBOTTN0X2NYMjNmSm1EVHlMTXdVSENfQ1VNbXUyYUpMdllwbDjSAd4BQVVfeXFMTjl4YWdWalRzNWlNNi1IOElhSFBVQzRIS2pnaTZxbXZwTUJmZ1pXV0tRN3hjWHpTb2RuQ0JhLU1pU0dwbUVQQ2F3Q3I5LVBFZVhNd3JNOUNNVGpqazVHalVWM0VCNlFndGhIeTFhUFcwX18zS2ZVVnBFZXIwSW1iVVUxVUxINmZjRGdSbmJuSWM4eFdaRFdnNmtidnhvZjA0cE1MX05jNW01MWowSXphaEI3Ml96eXJCVzVGOE50Sm43YWdaYnpZNEJzLW9qcG1sa1ZtRFJPWTd3VlQ4REp3?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T12:50:40Z",
+      "likes": 91
+    },
     {
       "id": "p_animals_news_340439612",
       "title": "На вакцины для животных: предновогодняя «Баражка» вновь объединила карагандинцев - Новое Телевидение",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-15T09:41:10Z",
       "likes": 6
-    },
-    {
-      "id": "p_animals_news_2431959296",
-      "title": "В Череповце Вологодской области при содействии «Единой России» собрали помощь для бездомных животны…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Единая Россия.",
-      "emoji": "🐾",
-      "sourceName": "Единая Россия",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWGFQVl9SeUR1T3p4ZU53aWJUVGhwTnhqT1JJNTMtSDZFNGtVUzJQQzJocmZDMnprbmZ1eGJxekdIOVhFR25rQnVuWU5na19aY3h3aG4tOGRIWkhGNl94RkViNEpRb2NlUXdFdUxOcTlTdXdwUXBWZUhocElMLS03VVlqYTBMaFg5RkpOWFhqNmVXbzJNYW8tODN1bnNuaFJrRXMwdy1fSG41NW02MUFwTGpMUkgyVVlqYnNFVnk5OTNLSENjZjJvaA?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-15T07:56:00Z",
-      "likes": 84
-    },
-    {
-      "id": "p_animals_news_3637411328",
-      "title": "Когда волонтеры заменяют государство: почему новый закон о бездомных собаках расколол Грузию - Кавк…",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Кавказский Узел.",
-      "emoji": "🐾",
-      "sourceName": "Кавказский Узел",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoaG1NMXlvZDlRaE41MmVkOEhjaG92cUxCNjcyRzdlYTZ6bTFzZFVOWHdNc3ZsaHFwc2FNYWxBNmNNdkwwYlNSV1RIWVRhNERENnl0MQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-15T07:32:00Z",
-      "likes": 60
     }
   ]
 }

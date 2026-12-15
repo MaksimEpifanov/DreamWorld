@@ -1,63 +1,63 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-15T12:47:01.644561Z",
-  "source": "google-rss",
+  "updatedAt": "2026-12-15T14:57:59.772023Z",
+  "source": "bing-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_psychology_news_3270232317",
-      "title": "18 — 20 декабря. Казань, online - Психологическая газета",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Психологическая газета.",
+      "id": "p_psychology_news_737937625",
+      "title": "Психолог объяснила, чем опасно сдерживать эмоции ради гладкой кожи",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: vfokuse.mail.",
       "emoji": "🧠",
-      "sourceName": "Психологическая газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5QWnZaVHR3QUY2ZmpOa0NHa2MzLW5FYzZlVjAtVlRxbERSSHhJYk1PLW9kU0RQUXNHTExYOVQ3U3F5X21ES3Zv?oc=5",
+      "sourceName": "vfokuse.mail",
+      "sourceUrl": "https://vfokuse.mail.ru/articles/69655586-psiholog-obyasnila-chem-opasno-sderzhivat-emocii-radi-kozhi/",
       "tag": "Книги",
-      "publishedAt": "2026-12-15T07:33:23Z",
-      "likes": 58
+      "publishedAt": "2026-12-12T23:43:00Z",
+      "likes": 47
     },
     {
-      "id": "p_psychology_news_1964321575",
-      "title": "«Все вроде хорошо, но радости нет»: психолог Елена Легачева о тревоге, границах и первой консультац…",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Все новости Новосибирской области.",
+      "id": "p_psychology_news_3745986322",
+      "title": "Психолог объяснила опасность сдерживания чувств и эмоций",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Известия.",
       "emoji": "🧠",
-      "sourceName": "Все новости Новосибирской области",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd2JhbFdEZW5FQ2pNa0N3U1dBaUJMeHNUTHBfN1ZpUFBxWmdOenBWY1Q2NW1OeTh0Nl95QTVWZk9ueWttb2s4dmVweUJFdFpMM3Z0ZXpfeXhUVEJkUGRNSWpFOU5RcEpaZDBzWVItT0gySUhnQmpqWXU1WHV5SUp0NjUzcTN5ZDN1M1FqMFRCOEJvVVFDRm14X1hwN21wQ1FqcXJTeWEzc3B4aXU5Y1pPOHdfYWZ6Y1hMd3haeFg0SdIBxwFBVV95cUxPZkpjR3Y5SUlhWGJFSHU2NXptbDJtOVFZYzF6YWpETFdDNmgzbk1IeVhoeW5Qbkk5TUdXYkxBMk45azJrZTlEYS1vRlpPZFItWWk4bElBdjRvU3JmTGh0aWVaRWdoU0d2SklhYmdGUTV5anRJY0lnUmRueFdGRlVNWlJEcGhQUFFNaExYSi1ibktNS2F1RW5PczhGQmlWTVpuNklRVF9EMnEtUnNpOFNFaWFONHdWOWlNcWJLeHpBLUlkdGtFX2hZ?oc=5",
+      "sourceName": "Известия",
+      "sourceUrl": "https://iz.ru/2204839/2026-12-13/psikholog-obiasnila-opasnost-sderzhivaniia-chuvstv-i-emotcii",
       "tag": "Книги",
-      "publishedAt": "2026-12-15T03:29:31Z",
-      "likes": 20
+      "publishedAt": "2026-12-12T20:57:00Z",
+      "likes": 60
     },
     {
-      "id": "p_psychology_news_1393022673",
-      "title": "Гороскоп на 15 декабря 2026 года: как двигаться вперед без лишней спешки и стресса - Вікна-новини",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Вікна-новини.",
+      "id": "p_psychology_news_220179640",
+      "title": "Психолог назвал ведущие к разрыву в отношениях сценарии",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Известия.",
       "emoji": "🧠",
-      "sourceName": "Вікна-новини",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTkhROHVBYTA3SUlqSHBWd2ZGRTFyQmRYYkhzbWhyRVUwNE1TMm1pT1FuX0lLZ2R4MGR5SjVtWGtzRGNrbElEQ1lhd3U3QnAyYjN6MGtDV2JDRjExblhzbE1vVGZnM1ZsTzdHaDA2VUZXN3FlY1otQ2Y4TGpTdExRdEJGMktiQ0NpVEFBVkl6UzlQT3BOd2JMYTNyTERzR2h0R0Y40gGoAUFVX3lxTE0wRVBCbzhYTWs0YzdBV2Voejg1TVNnaF9YbXdBaUx6Q001WW1icW1lUmZZbEZIQnlva1lIcjBicjZnT09GQVNYU3RhSDRtM0lyN3RuOUFUNk04M0NpT1FKdlNvT24zNTBNVGs2N3VMODZsbmk4Z2Z0R09pREVBTTFDZmFHekQ0M1FxelVnZHA3NkxkcWVCc2hRQkZUb3pjNE5oREVKMUUzWA?oc=5",
+      "sourceName": "Известия",
+      "sourceUrl": "https://iz.ru/2215600/2026-12-08/psikholog-nazval-vedushchie-k-razryvu-v-otnosheniiakh-stcenarii",
       "tag": "Книги",
-      "publishedAt": "2026-12-14T18:00:55Z",
-      "likes": 85
+      "publishedAt": "2026-12-08T09:43:00Z",
+      "likes": 59
     },
     {
-      "id": "p_psychology_news_1976213692",
-      "title": "Психолог объяснил тренд на корпоративы с незнакомцами - NEWS.ru",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: NEWS.ru.",
+      "id": "p_psychology_news_133633435",
+      "title": "Психолог Денисова-Мельникова назвала ранние признаки манипулятора в отношениях",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: 360.",
       "emoji": "🧠",
-      "sourceName": "NEWS.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObVhUZTEwNk51RWV2YzdVZFdYNFNPYjBTdXRvRmZ0alhmOFIyb25HLVI1Ui0wLWk3WnpQdEtNVFBGSmJGUW51OXE4eW1FTkF5S3BsWFZqelhYanh3VDZNLWJzWkxIWWhXRnV6RWlValVOSFc4WVRaY3pMQmt4V0RKalREY9IBiAFBVV95cUxOUzRYNHVfeEw2d1VaYm90Tl9VODNMMjIwZTVRUWRrTjJNZ2xiUU1hTDh5SGd6aUtDSXFwLXlkbnFRd2RUcVRWMkI5SG1tZExkTXBsWVdiNW5IVWh6Q2F4WXRsb05FWU1UWmtpQ2ZiNVpvWEdzbDVLdTFCTVljUW1lcjZwRm1VWjRw?oc=5",
+      "sourceName": "360",
+      "sourceUrl": "https://360.ru/news/obschestvo/psiholog-denisova-melnikova-nazvala-rannie-priznaki-manipuljatora-v-otnoshenijah/",
       "tag": "Книги",
-      "publishedAt": "2026-12-14T14:25:00Z",
+      "publishedAt": "2026-12-08T06:05:00Z",
+      "likes": 90
+    },
+    {
+      "id": "p_psychology_news_4274629740",
+      "title": "Как научиться понимать людей: профессиональная психология общения, обольщения, убеждения и ...",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Sostav.ru.",
+      "emoji": "🧠",
+      "sourceName": "Sostav.ru",
+      "sourceUrl": "https://www.sostav.ru/blogs/297334/125266",
+      "tag": "Книги",
+      "publishedAt": "2026-12-08T01:14:00Z",
       "likes": 78
-    },
-    {
-      "id": "p_psychology_news_2912599165",
-      "title": "Психолог Терешина назвала признаки игровой зависимости у подростков - 360.ru",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: 360.ru.",
-      "emoji": "🧠",
-      "sourceName": "360.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWlWX2w1VEZ2RkZrUU1LSkRRYnFLeVlSX0RGcnM3cHJkeFRzelFRcDVZaDJWdnhROGxuZkhFMXFnX2NwMmhFOFRldFZTeGpnSGttYXRONFpMVUt5d2lWQVlvUVZNdmpCdUVlX2xUd2pTOV84SVVyZDJvNlpwTURUUmE2Y3JWM1pjS0s2RWE0RVRISnNpcmpMSFlDNWpYdw?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-14T14:00:00Z",
-      "likes": 83
     }
   ]
 }

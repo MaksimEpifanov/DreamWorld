@@ -1,9 +1,42 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-15T12:47:01.644561Z",
+  "updatedAt": "2026-12-15T14:57:59.772023Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_art_news_1888873490",
+      "title": "Феликс из Stray Kids принял участие в записи аудиогида для выставки в Национальном музее Кореи - Ye…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: YesAsia.ru.",
+      "emoji": "🎨",
+      "sourceName": "YesAsia.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IRWE3WUh5WlktWWI3RHQ5dXU5Um56cUFlYWY5aGg4Z050SXNMWjZoTmphQ29ienJFUEdoVzItaVhMNS0taVlhazJHVUtiaXc?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-15T13:01:29Z",
+      "likes": 21
+    },
+    {
+      "id": "p_art_news_2865674819",
+      "title": "картины Василия Нестеренко можно увидеть в его новой персональной галерее - Журнал ФОМА",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Журнал ФОМА.",
+      "emoji": "🎨",
+      "sourceName": "Журнал ФОМА",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVHFsT0cwUTRhY1doWFZNYk9ZY3NmSnltRG9QSFJucUxoUktHbUNlc1dmb0piOHJoLXM3RlRrY19leGR0WHE5TUxNUnhGZlVhZEoyTE5MYWN3dGQwWTRJaERNZFN0ZndiQ0RuYmYzMXJfSDd0RDdLVkNyNV9lWFdPcVdFSnZGU08tUUhOaktIblh3dy1pS0c5bHlvbFYtd0VzNWY0LThDUllDYWl5VHlWZjhlNlQ2UWZnZXNqM2FTLW1OeWx5dE1fb0twMG5sdEFKcG5Rb2pCZw?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-15T12:05:10Z",
+      "likes": 25
+    },
+    {
+      "id": "p_art_news_2512119027",
+      "title": "Историю независимого Казахстана представили через произведения искусства в Атырау - Прикаспийская к…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Прикаспийская коммуна.",
+      "emoji": "🎨",
+      "sourceName": "Прикаспийская коммуна",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdzlHcHhUcEN4X3kzdmdkWk1jVW8xeTJ3Wm5lYmwxcl91anRsUjl0OTZpRXJxOHlDcjZxeHByMDR2bzBkWm1kMGFxYlZSRTZUV09uZjBoNDlpRWlNTVFRU29pVzdwdzRQbWNHTHM3RklXV2N4WXpnUnN6d2JneXBzNDZfTEtmVWljejJYNVFkQzRnelFBTDFnX0EzTy1YY000YUNJaGx0VlFiclZkUUhwMldBZlNTdw?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-15T12:02:06Z",
+      "likes": 54
+    },
     {
       "id": "p_art_news_1183799212",
       "title": "От русских сказок до египетских пирамид: Русский музей представит наследие Билибина - Life.ru",
@@ -25,39 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-15T11:50:09Z",
       "likes": 3
-    },
-    {
-      "id": "p_art_news_4158416855",
-      "title": "Выставка декоративно-прикладного искусства «Обнимая мир» - kultura-novokuznetsk.ru",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: kultura-novokuznetsk.ru.",
-      "emoji": "🎨",
-      "sourceName": "kultura-novokuznetsk.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaFNpbU5IcnpPblItbm9yX0gyQUpCN3RXSE9YUjVGZmtBaklPelJaazBmMHBSVDRTVnZ5X0ZTb2FQemlmUHJIRUNNYWlsZ3B0VHVGd0tDbWE5dF9RZHBudUREdU9WeURkWm4tM2thaUoxbnFMZHo3eF93RjJXZE11akdpUHFYSTByYkY0QUxfdnd0aDU4Rkh1enlhaHRac1J2bUY0?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-15T11:03:46Z",
-      "likes": 27
-    },
-    {
-      "id": "p_art_news_3238893703",
-      "title": "В Дагестанском музее изобразительных искусств проходит выставка Гаянэ Хачатурян - РГВК «Дагестан»",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: РГВК «Дагестан».",
-      "emoji": "🎨",
-      "sourceName": "РГВК «Дагестан»",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSjQxUUx6enZRR0pMNVkxd1ZkTmE1ZWdGaHF6QV94djBMcEJzQ2MzSk90aWJWWWhtVFRlZGhLUVdsVmlRZHowbHl6THpfTnlKQk4wWmVObzJwdzZwZGRMWGoxaDNqY2t4VDRmaTlJa0xnSmt1SF9RamEtc2ZPM1RUNnY2UE5Iam1ZOGpSQW01LXctd3lyUzFWVmw4emswdXJGbkQzSmhESQ?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-15T11:03:45Z",
-      "likes": 29
-    },
-    {
-      "id": "p_art_news_3012339596",
-      "title": "Насекомые Старевича, тактильные ангелы и сказ народа: выставки второй половины декабря с «Мосбилето…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: mos.ru.",
-      "emoji": "🎨",
-      "sourceName": "mos.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4OGtSbnp5VGRXS1BYeXVIdVd4REZvYW8zaXpkeVVVN09oemV0U0VfTVZMY1FUZmx1VVJvdTB3MGI1WEFWcmhSSnExcmJ6STRn?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-15T11:01:02Z",
-      "likes": 4
     }
   ]
 }

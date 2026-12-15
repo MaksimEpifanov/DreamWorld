@@ -1,9 +1,31 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-15T12:47:01.644561Z",
+  "updatedAt": "2026-12-15T14:57:59.772023Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_sports_news_1181837872",
+      "title": "Джон Таварес вошел в элитный клуб НХЛ с 1200 набранными очками - StavkiPrognozy.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
+      "emoji": "⚽",
+      "sourceName": "StavkiPrognozy.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUU3UEhzbm5icURrX3Rud0J2amZGMDZMNXp1TllNQV9RanIyczQ3d0hjMXVMX3lLMnFjZlRLTzd5N2tBMmY3bEIzeFk0M1lmcnZtNHZGaTFyNjRnTWJMMXl0UElwLTFldWlaRlNmZFNnRkpnVWpPZ09VOWhlV0JjdkNiOGRobWxXQ3VWbHlsZENfZE1VTUd0Smhrc2F1YXFVcUJnWnNSUEotX2c?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-15T14:20:59Z",
+      "likes": 74
+    },
+    {
+      "id": "p_sports_news_1375877533",
+      "title": "Начало великого возрождения и самый противный соперник. Как Овечкин играл с «Далласом» - https://ww…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
+      "emoji": "⚽",
+      "sourceName": "https://www.championat.ru/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPTGM3ZUJVYVpFeXRIalEyY3VURVl0QVVKQktlSVk2QlJ3YTRjY1hxejNOemlWRWVmYXJ6am1XUDFvMi1xWm5uam9kNlJDV3Z3UnVrZXdXdmRSVktZcThTTG4zdnhjSzMzZ0x2dmVJNXc5b1RnWWpBSERIT1IyM1EtNV9tRG5LX0FfZDdralN3QTFyWHo1Y0N6cnh6ejFMR3p0dDAzalJGdGJiY0xLcUk2VFVJQlBSNEdmamFOV2RBWnJzWjVYMl9jMkFvc3Y5blpaVG9vcWZKM3pzY2djZjR0aUNXV3ZhdFIxNkpzQW9SYXUtN01IVXhsZXV5WHl4enVGVTlJOFBtVzlVSjhjcmJv?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-15T14:08:58Z",
+      "likes": 77
+    },
     {
       "id": "p_sports_news_1311086530",
       "title": "В НХЛ новый неожиданный герой из России. Дмитрия уже признали звездой лиги! - Sportbox",
@@ -14,17 +36,6 @@
       "tag": "Спорт",
       "publishedAt": "2026-12-15T12:05:58Z",
       "likes": 30
-    },
-    {
-      "id": "p_sports_news_2213659976",
-      "title": "Плющев: в КХЛ приезжают далеко не топовые специалисты из Северной Америки - Советский спорт",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Советский спорт.",
-      "emoji": "⚽",
-      "sourceName": "Советский спорт",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRFB3OGtHUGtGTXgtQTk0ZkR6cGRWb2Y3elM5VWhWTWNzQ0lHTjgzWkhZQ3ZhWDVvVE1WNG9rQlBfV1d4NG1NUUpiOWtXckRQVFBtbmZ6S095b2R3bDBiNXBic2VqcU45VktzOGpJWWlRR3VVNVhsMk5JMXRjdHI5aVZnWFExVWlZU1Vwakh5VXI1WFE3MUdMeW80VWZTS1V6UU01MHU0TlZUbzNNNWxVUFFMcmc?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-15T12:01:00Z",
-      "likes": 25
     },
     {
       "id": "p_sports_news_3470956129",
@@ -47,17 +58,6 @@
       "tag": "Спорт",
       "publishedAt": "2026-12-15T11:41:00Z",
       "likes": 6
-    },
-    {
-      "id": "p_sports_news_1943893410",
-      "title": "«Хоккей — язык дружбы»: объявлены команды-победители Международного фестиваля адаптивного хоккея -…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
-      "emoji": "⚽",
-      "sourceName": "Рейтинг Букмекеров",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMzZKVDRUc2JnbzlQTGNFTFNUaFNXTnVFbEpmd3Y0OS1CdjNCTnNtRHVIamZDeVF5c0tLZTN5Tnpnd3pKWjM5ZHVfOUJSRE50UjZNNWlPWjlQMjl5TjN4b19vbVN5WnpKalAxR3lSbnVsTDR1WTZwUFQ3YzNhMWVZVTFPRHlGYTVUalRVZnJUVmRfaVIzeXZzUERURU9QMGU0dTFLUVAwTFZwSFFqcXgyUmRaOFU3VGhabEI5X2hMa3l6b2xLdXpDRjhOWQ?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-15T11:25:54Z",
-      "likes": 57
     }
   ]
 }

@@ -1,9 +1,31 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-15T12:47:01.644561Z",
+  "updatedAt": "2026-12-15T14:57:59.772023Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_volunteering_news_2753728326",
+      "title": "В Азербайджане объявили набор в группу «Волонтеры Кяльбаджара» - Caliber.Az",
+      "summary": "Помощь людям, приютам и природе. Источник: Caliber.Az.",
+      "emoji": "🤝",
+      "sourceName": "Caliber.Az",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN3FRcnUzNThDR2d4alY5WUc0WUdjNDhWdzFjM3FuemR4N0pncTVaNGQ0ZUU1ZUtxc1JSbHUyazBqU0FIdmJzSXlEUVVaa0lUUW0zMFN1ajViVzVhb1BEZGtJWG9hNk9zakFYSUVrODJXMDc0cnVKdWk3SF93Z2FvNnI1ZHdjTDVPWlhPOGtWaw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T13:48:27Z",
+      "likes": 8
+    },
+    {
+      "id": "p_volunteering_news_147858804",
+      "title": "Свежий номер «Глобуса»: пожары на свалке горбыля, помощь Диане и субботник в приюте - serovglobus.ru",
+      "summary": "Помощь людям, приютам и природе. Источник: serovglobus.ru.",
+      "emoji": "🤝",
+      "sourceName": "serovglobus.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQnZDOVV5U3VJbWgtX3lYR1JmUXdfbmNfTkV3X2ZuV0tzV0NQZ01sUlVRZUl6WG5BZlB0RDlNdFRBM2VSaDl5MjZhWUZ1N3E4Y3VleGM3ajlLdzBRbUF5eW03cDZ0b3JnN0Nsd1BuZXZjQ2ltN0k1ZktnYnhBeWQ0ZWdaRTIySG94ZGp4Tk1fbG1PaklBcnhBSnE0V1BNbEdWRkxTUGpRc3MyUW1BOE51bjFqUzFDMWJI0gG-AUFVX3lxTFBDMEI4Q1lxVEVtalNELTlmWGtWWUxNb25uY3pvX19KNWw1TC1xYllMRDRjeWdfdVVFWFllUTVFU1d6QkVfd2tLYnI2M2xwbzZzRng1TXptV0F0NzlCQXU3ZndBcXJ0T09oUWZ1S0F6RXNRdkw4aXNGazNzbGFnREQxZEtod2NYQ2xmTFc2OF8xZFhuMG1CaWRhN0JGMlIwSnQ1Q29uNzVsR3ZjX2ZJMzhxMGRDUDZIZXV0bnJlTlE?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T12:36:56Z",
+      "likes": 80
+    },
     {
       "id": "p_volunteering_news_704815711",
       "title": "Видео - В Тихвинском районе чествовали волонтеров - tikhvin.spb.ru",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-15T05:58:21Z",
       "likes": 90
-    },
-    {
-      "id": "p_volunteering_news_2426738175",
-      "title": "В Тверской области волонтеры собрали более 12 тонн продуктов для нуждающихся - TverNews",
-      "summary": "Помощь людям, приютам и природе. Источник: TverNews.",
-      "emoji": "🤝",
-      "sourceName": "TverNews",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1Tb3dLMDJqZmRrc0RjWTBfVEVLV2l0ak1WZjVzZzhhbXRyQXdoRFREemxHcW1vOHZlamxNcDBZZ2t4VHgwWS00?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-15T05:15:00Z",
-      "likes": 65
-    },
-    {
-      "id": "p_volunteering_news_2119001420",
-      "title": "Брянская делегация волонтеров побывала на Южном Урале - prospect.com.ru",
-      "summary": "Помощь людям, приютам и природе. Источник: prospect.com.ru.",
-      "emoji": "🤝",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdjBEdzlmb2ZNLVhEOGpNODhGbmxJUE5KbXdmRzRHT3p4eTNTeWtTcWdETE83M01La3RKUXdKYS1icy1Qd0didDFOZjV3UXkyWXgtODJBZENRdTNTWkFHNENxcU04a3NxU1BNaGs1bU5DQmMzeHprbUltWjhYcnZ0WUFSVGwxY3FWVE96OTIzS1Y1QzhFbDRteFBPNHZSWkk3NGc?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T17:42:53Z",
-      "likes": 77
     }
   ]
 }

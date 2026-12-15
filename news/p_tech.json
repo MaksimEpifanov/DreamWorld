@@ -1,63 +1,63 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-15T12:47:01.644561Z",
+  "updatedAt": "2026-12-15T14:57:59.772023Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_tech_news_1544368205",
-      "title": "«НЭК Тех» разработал процессорный модуль для решений в энергетике - prospect.com.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "id": "p_tech_news_3389335680",
+      "title": "Регистрация в электронной очереди на границе подорожает - Times.by",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Times.by.",
       "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOGRQdUcyTGxXQWJNc3l3bDdybzFjRWdhZzZrZFJEQk9ROTV2LUZhYkJQMkU5eE42TGlMLTkzU2RXdXZEdFpUR2FWb0dZWjV0ZmRET2g2Tk1NaHhSOUxBWm9Uc1FHX0ZfdmdvYXFBYUFhSnBiZGJOT3REQndIcXZNVzIzVXpiT2VBZk53alB4VXVWUWk2LW9DTXR4Mm5CMkU3VnhsWk1RamVFWkU?oc=5",
+      "sourceName": "Times.by",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjNVVVbTdfYnFXMGg3MVVLQTZ1cUVOSl90SjBsanRIN2xVZmxuMzJrWUZxR3dVQjZLWUxrY3FUMVlsNWM2bVJnTmlRRTFDdm50YkVtSkhwaVBzdzA5R0xfUVlqcXEwUUE3c2lHc2pneXliNGM?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-15T12:30:59Z",
+      "publishedAt": "2026-12-15T12:49:00Z",
+      "likes": 4
+    },
+    {
+      "id": "p_tech_news_3768972396",
+      "title": "Neuralwatt привлекает $7 млн на посевном раунде для расширения внедрения ПО для управления энергопотреблением ИИ - Unit…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Unite.AI.",
+      "emoji": "💻",
+      "sourceName": "Unite.AI",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWXUyejRyVWF6bDQ4bXNPMkwzNnJ4RzFKa3ZjcVA1S1dpNzlYZ25rR0R0SXFDLWtzRDc1RkVXbUlFd1dzMWE2RXJ3bmE5VDE4Y1oyMElhQUlZM1kyWmNJZTJKYTlsRHpSX1lVVnJHbUQ5WlNOZTY4QUxjeHdzalB2enZoZDNjU1poazljTFo2MFhzQTA?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-15T12:30:06Z",
       "likes": 54
     },
     {
-      "id": "p_tech_news_405156505",
-      "title": "«Яндекс» представил ИИ-технологию для анализа клиентских диалогов - prospect.com.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "id": "p_tech_news_3672456999",
+      "title": "Стартап с помощью ИИ разработал новую энергоэффективную архитектуру процессоров - МИР NVIDIA",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: МИР NVIDIA.",
       "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc2l2cmhoOVdfV2I0dks2ZnRKY1FiLUdwLXAyeFVDLTJXVjcxS3hySUEyQjdVcHRSS3VXQm4wQk0tdEppdXlUaUpqUFF0SWd3UVFDWVdDZERRTU1uR3ZQNzJJdzhQY0RaUmVYYWpSTjRGWEpjR3hOeWFpanhQTEYzZFlsbWEtRVFkQ0xiSm5CV0Y5Zko2NjZzd3pCbW1sc3Z2elp1Y29FTFFwSk0?oc=5",
+      "sourceName": "МИР NVIDIA",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12dzkzUW1PQVJxX1NyT0dGaExhcUt3UG9Ua21JSFJoYndxRW50VENySDlHYTdnazM3WEtuaDlSVWhMRWJjbktWS3hldTVZZE9JZG80UFJ6aWc5X2thQkJmUVJR?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-15T12:20:59Z",
-      "likes": 58
+      "publishedAt": "2026-12-15T09:13:13Z",
+      "likes": 33
     },
     {
-      "id": "p_tech_news_1276949458",
-      "title": "Google представила ИИ-агента Gemini: кто уже может воспользоваться новым ИИ-помощником - iXBT.com",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
+      "id": "p_tech_news_1752993868",
+      "title": "Kara привлекает $8,2 млн в посевном раунде, чтобы наладить собственное производство алмазных теплораспределителей - Uni…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Unite.AI.",
       "emoji": "💻",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeTE5cDJjTU55VVR1ZEZXSkt6bnlyX3NPcEl1TzNpTzVmTXN0bG1tM2pUbE1hVUZUbkV5akRvNXoxS0JzX3lEcWItN1U4ZG9haFU0SnQ4TlMxSkxuMEozR3J4RHdSUWlFUm9KLUoxU3hyZGdHRE8zNHlObmRIcjdlbENUOXo2SzdfblZHdEVKamctRlEyRXZIN294S1BmTFFzVEllekYxMnNKOHRmaEZLZW1KWGNtcF9MRFczalZVTXFVWk1Y0gHEAUFVX3lxTE55MTlwMmNNTnlVVHVkRldKS3pueXJfc09wSXVPM2lPNWZNc3RsbW0zalRsTWFVRlRuRXlqRG81ejFLQnNfeURxYi03VThkb2FoVTRKdDhOUzFKTG4wSjNHcnhEd1JRaUVSb0otSjFTeHJkZ0dETzM0eU5uZEhyN2VsQ1Q5ejZLN19uVkd0RUpqZy1GUTJFdkg3b3hLUGZMUXNUSWV6RjEyc0o4dGZoRktlbUpYY21wX0xEVzNqVlVNcVVaTVg?oc=5",
+      "sourceName": "Unite.AI",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeU9scnU3ZkhWQW5sTms2dnR1SDVFM3ZKaTkzOERrQXFZcGRtYm5qMzlXdkIyZXpvczFvck1aUlNwb194SFNtZ2gyeHNZUVNrZXA5UFRoRkExbUNIcTlhaWhMeFZud3VNb05haVdzWVBTVHd0UzBxaThiS2w2U2VmTlMwcTlBc3RHenFxM3ZUaV9DcTdPcWZr?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-15T11:17:46Z",
-      "likes": 7
+      "publishedAt": "2026-12-14T17:59:05Z",
+      "likes": 28
     },
     {
-      "id": "p_tech_news_3670239641",
-      "title": "Как я сделала свой AI-агент — от идеи до v0.9.0: устройство памяти, Prompt Caching, MCP и подводные…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Хабр.",
+      "id": "p_tech_news_120662917",
+      "title": "DeepSeek на фоне скандала с Хуангом объявил об обновлении ИИ с помощью чипов Nvidia - TradingView",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: TradingView.",
       "emoji": "💻",
-      "sourceName": "Хабр",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9OM2Y0N2Z6bjJnN1dOTGp4R0lWRDBvbFVmU0V6MUZrN19iNEY0WkNIQUttMHpvdFVsbHkwbjBOYnlmMUNoS04wTURwaHJ6QdIBWEFVX3lxTE40TExmWXZXeGZXX1FwMkdkam1VM1NfRVlfM2pUa2Rtc2JqUmwyQS1jYUxueEc0LS1KYktGZm1KU1BheEJDUG1UZHBQVXZsSHl0cUpJa2ZQZWo?oc=5",
+      "sourceName": "TradingView",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZaWdpNVVYVVJRVmZILUVEdjZ6bW0zNGJ3QWF0TW1vc0F5SU5CWlNvUzNYSDBfZmhiUGRjWE5HT21UdDkyRlVMQktiTl9SM1BFNWJqcTd6VFdSdTM1eW8weUxwRGl1TnJI?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-15T10:47:27Z",
-      "likes": 50
-    },
-    {
-      "id": "p_tech_news_1230200400",
-      "title": "Психотерапевт Полина Шамрай — о смартфонах и ИИ: дальнейшее повышение качества жизни будет вести к…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: BFM.ru.",
-      "emoji": "💻",
-      "sourceName": "BFM.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9tb0h4VWhuV2wxZ0lHRE5pNHhaNllqTmgwUjhPUmxYeTBOTlM4UTZ3R2oyXzBPcTlXRFFmbVkyY3l5NlVK?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-15T10:28:54Z",
-      "likes": 53
+      "publishedAt": "2026-12-14T16:24:32Z",
+      "likes": 25
     }
   ]
 }

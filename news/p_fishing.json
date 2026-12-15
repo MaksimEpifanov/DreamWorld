@@ -1,9 +1,20 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-15T12:47:01.644561Z",
+  "updatedAt": "2026-12-15T14:57:59.772023Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_fishing_news_717656502",
+      "title": "В Чувашии до конца января запретили ловить налима - Чебоксары Live",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Чебоксары Live.",
+      "emoji": "🎣",
+      "sourceName": "Чебоксары Live",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ2VjdDAwWUtFS1BmMkZmUjYtRk80N1BKd1RrMHE1dWRYTXJGcjZEYmhQd3ZfRzRpMFNmS1EycFVrMmU3Q2RsQXQ0bVViak5Gck1QclNicnpBclFIUVNzcTd2a1FnVENFRjFldlJqeG1NOThFSHFPbm1yc3MxNGZsNnNKLWZxUQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T14:23:20Z",
+      "likes": 3
+    },
     {
       "id": "p_fishing_news_364871986",
       "title": "Больше трески, доступнее пикша: какие квоты на вылов рыбы 2027 порадуют жителей Севера - Районные в…",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-14T21:36:55Z",
       "likes": 21
-    },
-    {
-      "id": "p_fishing_news_3236691175",
-      "title": "В Беларуси с 1 октября запретят рыбалку в зимовальных ямах. Где это и почему? - NewGrodno.By",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: NewGrodno.By.",
-      "emoji": "🎣",
-      "sourceName": "NewGrodno.By",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZkhKaXZVN0tGTU5uSE5Fdk1xdjR4c21KeXllV1gtRnlqYTZGWExJWEpjRVY2U3R4VDJhMDRYSnNlUFN4YUJ2VFpUN0JRbVJReWV4bGhCOWJ1a3U3LVBwV242RmhiM0MtbXZzWmRYZnpHcG5qWk1OemRyM2xXekdPbFluUFc2LW5vSHZkbDFZdmNMLWZmVFp6WW9aa9IBmwFBVV95cUxNZkhKaXZVN0tGTU5uSE5Fdk1xdjR4c21KeXllV1gtRnlqYTZGWExJWEpjRVY2U3R4VDJhMDRYSnNlUFN4YUJ2VFpUN0JRbVJReWV4bGhCOWJ1a3U3LVBwV242RmhiM0MtbXZzWmRYZnpHcG5qWk1OemRyM2xXekdPbFluUFc2LW5vSHZkbDFZdmNMLWZmVFp6WW9aaw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-14T21:22:16Z",
-      "likes": 29
     }
   ]
 }

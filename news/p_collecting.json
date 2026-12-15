@@ -1,19 +1,41 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-15T12:47:01.644561Z",
+  "updatedAt": "2026-12-15T14:57:59.772023Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_collecting_news_2333205626",
-      "title": "Good Smile Company открыла предзаказ на набор с фигурками Большого Папочки и Маленькой Сестрички из…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: iXBT.games.",
+      "id": "p_collecting_news_3601902674",
+      "title": "19 и 20 декабря в парке Горького пройдут рождественская ярмарка и диско-бал Christmas in Gorky - Бо…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Большой город.",
       "emoji": "🧩",
-      "sourceName": "iXBT.games",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTzNpQVI5N0VjWUdFTVItTVA3RmJDUWZ4QWpReUROVlZhMGE3eElsQ0pmQmstWkxKT1FTU3V2WE5hb2FnNWVtYTJkYU94aF9rdWFjcWRBcS0tZFBSblVjS3dBQkhrdkN4dEFpaTFmZ3VuTXhYa2pKVFB0VDhkZTk5b2p1cjBPd19MV2FjNlcwcGJmdWRoMmNDU2RBR2E4cnRiZ3JxbHRoa0psa3ppUEJ2UDk2a3FVcHhQc3kzS2hRTDJlNGpzTGg3ZlRDYUNrcFFaTjFmaV9kSmF0TV9MdlE40gHkAUFVX3lxTE9BNWZhWjBpMWRsZW9PemJ3QzRlSW9rVm1PbWkxdjFSRnZob0pQU0ZMX21hdDY1VS1iMHV5bHROWFJPWktJU3VyYkpyVUFOencxVHdkMWtFbTZULTlfSGhoeldXNVJDWGZwMUVlNjNsWEoyTmtfekl1SWhKb3lvbHgxZGdLdGwxMGwyYk5ZY1dhd0NyblVCRk1VS2cxQlNtb0Zzd2NOZUJpbE9FT09fWWg2eTBHYmVpcnIyT1dxUEFmU0xVTXZJX1lXOWZkU2dsbk5pbEU2M1JocnhNYnNjdjFTNWdoYQ?oc=5",
+      "sourceName": "Большой город",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpdGo4d21hT1NxeFQ4ejFKNUl1X3YxLW11OFUyTWRQTGs0WFBRY2NaOGRxMFEwa2JMY29PYmpxbTdEZjdlOE1YRUlvd0JuRTJObmF4aEVHLXB5UkVQU2toemwzRktlTjNPVXQ2Z0lXOA?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-15T12:45:00Z",
-      "likes": 29
+      "publishedAt": "2026-12-15T15:01:59Z",
+      "likes": 8
+    },
+    {
+      "id": "p_collecting_news_3472038507",
+      "title": "Гоночный универсал BMW M3, придуманный ради шутки, достанется коллекционеру - Авто.ру",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Авто.ру.",
+      "emoji": "🧩",
+      "sourceName": "Авто.ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmp3OHlYTDl1YWVJejItZjFZdThmMzFLdzdDcmVvdHU2cVpGdVF5LXlTbF9RdlRTWG8xclh0UUdwSmlULW5LVlJabkpnVWk5ZWJWeWJRRzJYdW5JLVREOGpOODJFV3pqN19PbGJIeXRqRlBCQnZBSm5qbDRzV1gzYW9xeHJPS0QtTzlYZkp0a0hIOS12LUdxVEtrNWY5ZFhlb2xVYXNiNWs?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-15T14:40:00Z",
+      "likes": 62
+    },
+    {
+      "id": "p_collecting_news_4037960804",
+      "title": "Коллекционер скупил все костюмы из экранизации Resident Evil и отказался помогать косплеерам - Shaz…",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Shazoo.",
+      "emoji": "🧩",
+      "sourceName": "Shazoo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZkFnQzJCY05tR3RIR2M0OVRaSlpadlJQRWgwaGFsQWZJeV9mbkVpVkJUUjRUUlctVHk4TDhYaW81QVdYMzdXNkctaV83S2ZUaHF2UEtTdUw0dHptS2FyV25OZUZtWlpUX0dNVTZiTzFMVmtwYjhYdUJURVFuYmQtSEk4VFgwWFcyUklmLV91djdUMk1DSVBkenBseFFMYnp1cVJYR0VxYw?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-15T14:00:00Z",
+      "likes": 30
     },
     {
       "id": "p_collecting_news_1608863839",
@@ -36,28 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-15T11:20:00Z",
       "likes": 66
-    },
-    {
-      "id": "p_collecting_news_2573343535",
-      "title": "300 постановлений и 400 тысяч рублей долга: в Калмыкии задержан «коллекционер» штрафов - РИА Калмык…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: РИА Калмыкия.",
-      "emoji": "🧩",
-      "sourceName": "РИА Калмыкия",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaWIzVXR1aDJpZ2dxUHlGUHdEaTFrNFl2ZnJoUW1TSVhFYTZ4NmtvTF9abzBBQmFOSmFGcDI1LWh1RWtYQUV4ZTVzbV9jM0xSRmp3ZzRLa29LWm1iT2pPcnNZb1U2UXRQd3dMNnJZQzhrNHFKaTFxdEN1TnA4NFdUa1dCVTdnemotSFl2bHlIOHVWRms2U3BxRWNZbFozVkNvZ2ozcjRPQ2pVV2hMNkFqc0pfVlJfSS04aEE?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-15T08:30:02Z",
-      "likes": 3
-    },
-    {
-      "id": "p_collecting_news_668247696",
-      "title": "Российские монеты могут стоить тысячи рублей: проверьте свои копейки - РИА «7 новостей»",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: РИА «7 новостей».",
-      "emoji": "🧩",
-      "sourceName": "РИА «7 новостей»",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObExFYno4eC11bmFXS3hhNzhkeUNYYl9YOEZPb1J4aUdhd3prVGgtcjAtaWNCWVZIYTdFQWZER09HMmtabWhMTGtKdXMwZUg1QXRnNWt4UGpxVFhnWG1RWnlTMUlVSG9RTDR0bS01ak02TzlHTEZ6d05jV1RGY3RSSnJRbmx3OGU5bENLRGhkbnNkRDdLdFM0Xw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-15T07:50:53Z",
-      "likes": 26
     }
   ]
 }

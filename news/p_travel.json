@@ -1,9 +1,20 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-15T12:47:01.644561Z",
+  "updatedAt": "2026-12-15T14:57:59.772023Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_travel_news_207750619",
+      "title": "Новый маршрут к новогоднему настроению: как Казань и Нальчик станут ближе друг к другу - Правда.Ру",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Правда.Ру.",
+      "emoji": "✈️",
+      "sourceName": "Правда.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qUGpWbG1Qd0RoVHU2M3FoeHZfd3NoNUdaVjFNTGt4NVBUWF81QTBjZVpCRXNTWjY3b1N5amxYVkpvQU1IUUJJSGNfcHNJRjdnU1BWTnotTEhDMmtDYmtUelFGQVBoNmFBdGtfVWcxLXQydw?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-15T13:33:00Z",
+      "likes": 88
+    },
     {
       "id": "p_travel_news_1892624435",
       "title": "Геопортал СНГ предоставляет воронежцам новые возможности для путешествий, учёбы и бизнеса - Горком36",
@@ -27,6 +38,17 @@
       "likes": 60
     },
     {
+      "id": "p_travel_news_1332177524",
+      "title": "Тула подготовила туристические маршруты для гостей из Китая и Вьетнама - MySlo",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: MySlo.",
+      "emoji": "✈️",
+      "sourceName": "MySlo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdTNNMzkxWTZxQXg1WnNWRTJsN3k5ODd4Q1ZycFBPSlBzQWdTM2dZaFhUbmRoMXcwQmRYZ3JNdXRMUVdrZVNaZ1BDU2VPZVBSMmZCeWFscHplRlFROXBxWV9rX0QzVXgxZ1pTNXlHRGdMU3dqUXVtalJMNzdMYTlZek02TmdJblA2Z0JnRW1lV0RNdkdSOEhqd1VnVGRILW5UTV9OV2lBSGdkMjY0VVlaY3pn0gG3AUFVX3lxTFAzT1NqVmFhSExkX2ZuN3JjdHZ3OWt1aHJtX245R0MtUkt4S29xS1BKZHNpZEtsNklJMC15ejlnRm5jZHlqYzVUNTNSZUtpbk5KV0hBUzM1N3V0Y3ZKMzhYUzVoTnF5T3VlRHFzV255WVhVZnU1OU5rOF9uOG1ZdHh4MW9rQXN3WFhESFhPeUJPZDlQNDFlVVBHTXI1bVQtUkVIRHZHTmQwUkw2S3d0ZkdzVWoyaS1KVQ?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-15T11:48:00Z",
+      "likes": 21
+    },
+    {
       "id": "p_travel_news_2447883186",
       "title": "«Мастерская путешествий»: забота о туристах начинается с разработки маршрута - Российский союз тури…",
       "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Российский союз туриндустрии (РСТ).",
@@ -36,28 +58,6 @@
       "tag": "Путешествия",
       "publishedAt": "2026-12-15T11:19:20Z",
       "likes": 40
-    },
-    {
-      "id": "p_travel_news_2498260433",
-      "title": "Оршанские милиционеры побывали с экскурсией в Бобруйске - Новости Орши",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Новости Орши.",
-      "emoji": "✈️",
-      "sourceName": "Новости Орши",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5sX3czN21JbXR5MHk2b2R0RVBMMkRoWmpsdEI3aEhTR0JSUkJFaHNLT2ZqcjNIU1JaNkQtdUZOb3gteC1RUkRwSQ?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-15T10:35:21Z",
-      "likes": 32
-    },
-    {
-      "id": "p_travel_news_1523538900",
-      "title": "Румынская федерация велоспорта запускает кампанию по совместному определению маршрута Тура Румынии…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Informat.ro.",
-      "emoji": "✈️",
-      "sourceName": "Informat.ro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeVhOSmg1dC1IenZncWwzVS14SkNyVGIycFNydkljb19BX1hkRlNwY2FJNE1OOFBBdHZ3b0x4NFFPNHlCSVVHY3FaRGNaRmNjV3VBTU9yME1VcFVWbnE0OWptdWM5SUVJMXNIcTVSaXV2bGRjVXRLTFVZZkpYXy02QThMZEI3am1qWkpfaXFiZkZvUElhSzhweDg0RQ?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-15T10:24:09Z",
-      "likes": 64
     }
   ]
 }
