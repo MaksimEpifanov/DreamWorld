@@ -1,9 +1,20 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-16T00:25:09.842112Z",
+  "updatedAt": "2026-12-16T03:42:08.458018Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_music_news_2557892043",
+      "title": "[Срочно] M.C the MAX возвращается… Первый альбом из 10-й студийной пластинки «Памун piece#1» спустя…",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: 스타뉴스.",
+      "emoji": "🎵",
+      "sourceName": "스타뉴스",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MM2lzVHdiMURiWVI5LUdUZHRfYTV6eXZVWnVJdFJsNTlNYVlnUXZON0gyNG45TGp4aFJqNURwSUJjemxCVXlXWnZyNkNvZXdkamR6Zy1kMmN3Y2J1UDU4Q2lyMS1HNm0xMkZhZjliOGk3eTlHaEt3Zw?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-16T01:21:42Z",
+      "likes": 69
+    },
     {
       "id": "p_music_news_2335878474",
       "title": "«30-летие дебюта»: Ким Ёну, сегодня (16-го числа) — новый альбом «Reverse» спустя 8 лет - 스타뉴스",
@@ -27,6 +38,17 @@
       "likes": 12
     },
     {
+      "id": "p_music_news_3283275937",
+      "title": "Группа «Инкогнито» выступит в клубе «Космонавт» 16 декабря - spbdnevnik.ru",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: spbdnevnik.ru.",
+      "emoji": "🎵",
+      "sourceName": "spbdnevnik.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdU8yNEE0Q1pFeFg1bnlNWVlsNVNvbU1QTEVLZXlKODNPTFRxVGFCdlJKTjBxSDFrU1U3SEhKNFB3OWZIQ3VpWWtxNVBHZ2FqSHZoVjlmb3RYaV9NNjNabXotNzZRQW1VOXFNT0FkcGJSRndraGpYd1VzWWM4X2YzMUxWS3VDZWhib2xHd18tNDlRR0wzSlRpag?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-15T14:03:14Z",
+      "likes": 44
+    },
+    {
       "id": "p_music_news_2399977486",
       "title": "Группа «1.5 кг отличного пюре» отметит 20-летие альбома «Летние дни» концертом в Петербурге - spbdn…",
       "summary": "Плейлисты, концерты и разговоры о звуке. Источник: spbdnevnik.ru.",
@@ -36,28 +58,6 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-15T14:00:36Z",
       "likes": 20
-    },
-    {
-      "id": "p_music_news_1402306248",
-      "title": "Израильская певица продолжает покорять США — новый успех Ноги Эрез - Cursorinfo",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Cursorinfo.",
-      "emoji": "🎵",
-      "sourceName": "Cursorinfo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRk8tSnBTS1dIdkdKLVVSVllld0MzSllENldZY0hxTVM1cnhjdkdtZDlpVFBDMkk3RkZZb0tPcnYtWU90a1dSZ1NFTVJ4VVAtT3d3OFM4OWl1ekhObE50NVZJM3czU09ocmNoblBZUnFxa1Y4dnpZcENKSURDSmJtcEt2M21SSFdIZXByZXhndkJiVGotUDh1Tk1PRHk0ZWM1WXlMV0xNOFjSAagBQVVfeXFMT0ZPLUpwU0tXSHZHSi1VUlZZZXdDM0pZRDZXWWNIcU1TNXJ4Y3ZHbWQ5aVRQQzJJN0ZGWW9LT3J2LVlPdGtXUmdTRU1SeFVQLU93dzhTODlpdXpITmxOdDVWSTN3M1NPaHJjaG5QWVJxcWtWOHZ6WXBDSklEQ0pibXBLdjNtUkhXSGVwcmV4Z3ZCYlRqLVA4dU5NT0R5NGVjNVl5TFdMTThY?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-15T12:45:44Z",
-      "likes": 48
-    },
-    {
-      "id": "p_music_news_2161938294",
-      "title": "IU выпустит новый альбом и начнет свой мировой тур в начале 2027 года. - Vietnam.vn",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: Vietnam.vn.",
-      "emoji": "🎵",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX2tjVVI1Y1BnUnBxdC1Ba3NmOENQazVVOWJoT3ROZW1GT3dfdm50ZGxRN3JTSUhnRU80TGVRc3hXU05sWHlPdmVBSy1JekpRZEpIaGcwQUNsQXVUT0tvdm9fT1h4ZzUyR1FUN0RBY0RYZl9nemVTRUFMVFhUVk94aTluN1FTeWFPRzBsWUlnbUdZTWtoYUNYRFB3LXUxU3pCN1lTT3h3?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-15T09:55:59Z",
-      "likes": 39
     }
   ]
 }

@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-16T00:25:09.842112Z",
+  "updatedAt": "2026-12-16T03:42:08.458018Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_3906722389",
-      "title": "«Даллас» — «Вашингтон»: во сколько начало матча НХЛ, где смотреть трансляцию - sport-express.net",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
-      "emoji": "⚽",
-      "sourceName": "sport-express.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRnlaNW4tSU5fR2FXNG9mUmhzcGxSVnhwcnBEeHVfRkhBNGNMMllEdEFta2llX0RfS3pPZzVrZXFxSFZBSmtuX3Qta3EzOVZJclBibTRyOGoyQ3paZERzcGd2a3RQTkNfVTdxcE81LXExczhwV0g1aFRDRFBYUkdadkx0U3dtMjk1NEotb2E0Qy0teHNma3JDd19BUk5FSDJibldhQjR6TXo5QVJZaV8yelprUmZmMnhaOGVCMjBFNG1xYjFwcHNER1l2SUtGNnJQRWZUeDF4czRQeFE?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "likes": 59
-    },
-    {
-      "id": "p_sports_news_3925383869",
-      "title": "Александр Овечкин получил в подарок техасские ковбойские сапоги в Далласе - StavkiPrognozy.ru",
+      "id": "p_sports_news_2953974618",
+      "title": "Малкин стал 20-м игроком в истории НХЛ, набравшим 30 очков в 20 сезонах - StavkiPrognozy.ru",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
       "emoji": "⚽",
       "sourceName": "StavkiPrognozy.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWFBSV3ZzRHNGSmNqSzdsRHlKMUtHV3BPXzNHQUdWcFpCU1hPbDh6ZFhyR1k0S0VDak9kZ2x5RHJ4NUV5SjF6d2tFY3RHNkZFU3V5QXRWOEUwWC1YSzhlYm9NeVVrOV9IclZpaHlIZ0g2TTAzNXVKdlRhbE1QaGV1Sl9pbWtrenBXblJVd0J4NnJqMXRQcUtrNlNSN2hvOUtqakZ1MDJtZzZaSjk2bmNkOE0tNlFjajZD?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeExYNE9EZGZPVzFIZ1JTeEQ5RG16OHNIX0FOU0FDNjdSRjFiNnNQdHBnQ2IzaXBUYjNEdk5aMl9kbXdVcEV5emx0aWZjT2YzUUZWYlBDUGxUR185bFZNQmhRaDBFdEYxa2JlM2RLMFZKdmdLQTNhbFIxQzVETi1ZZ3J6NmVJdVZzV0tQLUQ1V2Yxc24xX3F3VDY3Yy1yU1ZjZV9HeXZUZC15NFNVZndFRDIyRzA5dw?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-15T23:31:23Z",
-      "likes": 55
+      "publishedAt": "2026-12-16T03:36:27Z",
+      "likes": 74
     },
     {
-      "id": "p_sports_news_605084898",
-      "title": "Овечкину подарили ковбойские сапоги перед матчем НХЛ в Далласе - Матч ТВ",
+      "id": "p_sports_news_3800332260",
+      "title": "«Детройт» победил «Лос‑Анджелес» в матче НХЛ, Панарин прервал результативную серию - Матч ТВ",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
       "emoji": "⚽",
       "sourceName": "Матч ТВ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2RxZUlyR2tTQjJpV3J2VDdGcmc5a2NmUXpkdFlHcEZDRTR2UUlGM00tX1VnLV85RnJ2cDNTb3pTNG9TY1FQUnl0djI1dlBSQ3BOZHRYVm5hWlppTWNDUTEtMXM4ckxSVEllRXo5RjYyNW5BazhTQTAtU3FkWDZ3UTFTalA2QXlOeWpFeHFzanc4dmRuZTk5MTJzX3d1aHAyRDhmV2VNQVhFS3o0NGFVakNlMXQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOEdhMGxYOXhpa2poYlF0dFlURUZBS05Mc2dKR1dFNlYzZ21QZkJ3SWprSmNVNm0tdVp0Vlh6aEhXTy1lTXlaVTBJZUNUb2xmMFZfcl96dGZPU293V1dtdzViTy1GRFJOcUg5Q0plUXFaVk0tdl9SNzI1WXo1dnNRZVdBcS1nYzV4WGdjbFNKUnpxQ09kS1YyRlpJLWtON3pWRVdZV3l5NWN1d0V1M0xBaGFGR3lWalBMMnpOQ2t6cGdicnZJRmo0?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-15T23:29:43Z",
-      "likes": 45
+      "publishedAt": "2026-12-16T03:34:21Z",
+      "likes": 49
     },
     {
-      "id": "p_sports_news_2422634017",
-      "title": "«Миннесота» — «Торонто»: во сколько начало матча НХЛ, где смотреть трансляцию - sport-express.net",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
+      "id": "p_sports_news_2891773203",
+      "title": "Евгений Малкин вошел в топ-20 исторического рейтинга НХЛ по результативным сезонам - StavkiPrognozy…",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
       "emoji": "⚽",
-      "sourceName": "sport-express.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUlROQ3VnMEJwSE5VdE81YlZYMXMxVWl5b1BGVkZsMjREalFXUU8yRS16TnJjVEJKOUVkeU1FcWNpZEh5bjFLcmJEOHVYLVoxaU1ac2dtM19RTmpleDZsa1NpbjlURVJSOThReGlfWFh5b0dkM05JLXBpSFhWSGdFX2VLcGc2YklpeEZKNW00Y0lrWjJJRG90MzR3RDhzQ0RVWm5sNVVQdjNCMDM1Z0Q4YjkzUWlTdkg5YUlLMFVIazdRMVdIdHFhdVhNblhJd29QM3Z1SGg5UmpLTVE?oc=5",
+      "sourceName": "StavkiPrognozy.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaDAtOHhjRDc4RUVmNjl1a0NnUEFtUnc1WWhCeTdIVnJxd3owR05zaXRZbWVaRE9rQ0pxMmx4cllmcm1iSk04Q1VtSlRjVC1vQVBQRkVYN0l6dTduYnpnVlFuSmZZYlgyQnBsYkJILUlrcUU4N1ktUmNqaC1tT09FRy1zemU4UVBLa0JyY0ZhcjRHUU5nRXJnNkVvR3NwRlFHUDg4dFVVNmdoM0dmUkNGMS1rZVdVdnlvZUtWN0RLam8xY1E?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-15T22:00:00Z",
-      "likes": 33
+      "publishedAt": "2026-12-16T03:31:42Z",
+      "likes": 68
     },
     {
-      "id": "p_sports_news_3273811783",
-      "title": "«Филадельфия» вновь вызвала в НХЛ Алексея Колосова - Bet News",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Bet News.",
+      "id": "p_sports_news_2988325601",
+      "title": "Голевой пас Никишина помог «Каролине» разгромить «Коламбус» - Советский спорт",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Советский спорт.",
       "emoji": "⚽",
-      "sourceName": "Bet News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MOTF1aEVaZEdOalp2aWlwcGJueXpsSEpSVTI4THRjbDRLVFBMQ01YRXlOYzRPd3pxamxwOUVYYlNUOWQxQ0dDZS1PaDlvLUFMRi1yVlN0U2xZSHNKbUtvMUtnejNNa0FfV194VVItMl9uNWFnM0k4?oc=5",
+      "sourceName": "Советский спорт",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1dDRmlxMThVR1BqM0sxM0ZLMkRxbTJSSElTTlRwTWxSOTROOVNZTXhrM21lQ3hXUmJ6RDFZYldMdm42OEo3M2JVbjlBcXBUS1JPeG5XWWhjY0dYa3JkX2lXajFHTzhONE1JSTktVHR3SkVRa0x1VEdYbmVMQzJURHoxOEpUbFpYZEl5cGtmNTlBVHJqRFE?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-15T21:41:45Z",
-      "likes": 71
+      "publishedAt": "2026-12-16T03:30:16Z",
+      "likes": 6
+    },
+    {
+      "id": "p_sports_news_3664098752",
+      "title": "«Детройт» прервал серию из 7 поражений подряд в матче НХЛ с «Лос-Анджелесом» - Рейтинг Букмекеров",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Рейтинг Букмекеров.",
+      "emoji": "⚽",
+      "sourceName": "Рейтинг Букмекеров",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdnF6dGZ3ZldqWS1JbEZjUWhjUXBKdVRRa2xjTTdOV0hzUWFyUGU3TkNiVnAtQ1hlLUdnZzl3UEFRNEJWZEh1VDZXbjVBOUU2WmVaMWpRbnhYdVI3bzlRaFZYcHhsTXJHSWhlMmVLdXVqcnFnUFRzNUlJRS1qc2RaemItRE5vS0NOTldVallYdHJKS3c2VWpxU3M4dW85V2NSY083al9ha0NJaFFJTnF5Q2J3?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-16T03:24:52Z",
+      "likes": 15
     }
   ]
 }

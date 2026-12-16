@@ -1,9 +1,31 @@
 {
   "planetId": "p_collecting",
-  "updatedAt": "2026-12-16T00:25:09.842112Z",
+  "updatedAt": "2026-12-16T03:42:08.458018Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_collecting_news_1713084004",
+      "title": "Цены на три монеты НБУ могут вырасти: как они выглядят - OBOZ.UA",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: OBOZ.UA.",
+      "emoji": "🧩",
+      "sourceName": "OBOZ.UA",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQLVJfTllKazFlWjhPc3J4SjRnVHgtcHJoTmVFN0FvS2s5VVJ4MWhJNTdFcDB3Zll4UldldWlJNV83VGItNFA0cjJFUkFmaE5HUG42WGx3T2JmbDRfY0tOQUdQX1FmSUdyTW5UVTMzV0pqQUVhbmJMTS05OFdEazA1aHhhMVppYlpsQ3Voa0lUWkUtNGY5WGw4NTFHaTdCemg3Q2JrbW9rTkh3bDF6YlRqbC1TcUlyMFJXZlpTSm9tNTI4Mmc1dnBQR2p1QUxWMjI4a3N5TdIB2AFBVV95cUxQZG5tS1JCTUFlWUxhX0lIS2R5bXo4MC10YlFGZVhjZ01GRmNUOWxSOFdmM0JTbFpFTU1JVmd1dGFoU2RRZFZqU0k0VUxGWWJDajc5SDhCVHotcGdldWZzRW5wWTBRS05lSWthWnJQT0M0TEVoTVpnUEZYZmpDSGhVeUdLUms0U2dmLTZmNkRUZWc4djNoQ1RmRjBUYmNxWlM3MzRuVG03Rk1tZVk0d1o5cVlNVFlGQjRjZFNsZk5qOWtHNF8xb1lNUERxdmZOZHF5SkJ2eTNidU0?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-16T03:22:00Z",
+      "likes": 64
+    },
+    {
+      "id": "p_collecting_news_2635090453",
+      "title": "В Челябинск приехала коллекция известного ведущего Малахова - Полит74",
+      "summary": "Редкости, обмен и полки сокровищ. Источник: Полит74.",
+      "emoji": "🧩",
+      "sourceName": "Полит74",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTUhjMHRNZUJxLVZXYW9mNzJveVM0Vm8tYVYxd3BxemxhNHJFWXRpV1hKRXlFRDVQWmEwaTV6cXRXdHQ0cnhXblJ0OF9LZE1LWTRWX2otUGZqWlYxYkFoZHBTMDZEYjkxdHh6bkpqczBqZFhjbVBoQlRYbmVyZUYxOFViNEc0R0lDbTZFMEZXUFU5ZWw2U0hVeWd1c0tUX3RkbWhNMXhmOA?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-16T03:02:45Z",
+      "likes": 71
+    },
     {
       "id": "p_collecting_news_2236633843",
       "title": "Монеты России и СССР, которые могут стоить миллионы: что искать в кошельке - Главный Региональный",
@@ -36,28 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-15T17:00:00Z",
       "likes": 90
-    },
-    {
-      "id": "p_collecting_news_3472038507",
-      "title": "Гоночный универсал BMW M3, придуманный ради шутки, достанется коллекционеру - Авто.ру",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Авто.ру.",
-      "emoji": "🧩",
-      "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmp3OHlYTDl1YWVJejItZjFZdThmMzFLdzdDcmVvdHU2cVpGdVF5LXlTbF9RdlRTWG8xclh0UUdwSmlULW5LVlJabkpnVWk5ZWJWeWJRRzJYdW5JLVREOGpOODJFV3pqN19PbGJIeXRqRlBCQnZBSm5qbDRzV1gzYW9xeHJPS0QtTzlYZkp0a0hIOS12LUdxVEtrNWY5ZFhlb2xVYXNiNWs?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-15T14:40:00Z",
-      "likes": 62
-    },
-    {
-      "id": "p_collecting_news_4037960804",
-      "title": "Коллекционер скупил все костюмы из экранизации Resident Evil и отказался помогать косплеерам - Shaz…",
-      "summary": "Редкости, обмен и полки сокровищ. Источник: Shazoo.",
-      "emoji": "🧩",
-      "sourceName": "Shazoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZkFnQzJCY05tR3RIR2M0OVRaSlpadlJQRWgwaGFsQWZJeV9mbkVpVkJUUjRUUlctVHk4TDhYaW81QVdYMzdXNkctaV83S2ZUaHF2UEtTdUw0dHptS2FyV25OZUZtWlpUX0dNVTZiTzFMVmtwYjhYdUJURVFuYmQtSEk4VFgwWFcyUklmLV91djdUMk1DSVBkenBseFFMYnp1cVJYR0VxYw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-15T14:00:00Z",
-      "likes": 30
     }
   ]
 }

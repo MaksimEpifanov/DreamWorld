@@ -1,6 +1,6 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-16T00:25:09.842112Z",
+  "updatedAt": "2026-12-16T03:42:08.458018Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -49,15 +49,15 @@
       "likes": 62
     },
     {
-      "id": "p_finance_news_4255347384",
-      "title": "В бюджет области заложили средства на сети Рыбинска - InvestFuture",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: InvestFuture.",
+      "id": "p_finance_news_1669093897",
+      "title": "Госкомпании могут объединить в фонд: доходы от продажи акций направят на пенсии граждан - logos-pre…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: logos-pres.md.",
       "emoji": "💰",
-      "sourceName": "InvestFuture",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTDBRcEFON3IzWWFjd0VJLVA5UUp6U2l6ell5cm1RMnpqbURyb0RqWTRMYTRtT2tHc1NLN2dTQzVNMVF0VmxISnlZbXdlTWhvTGJHeXFNMXBRXy1qTUxGVDUxZ21XWFpHUzRJQ0FLQTZiN0lYdnFCTVhNZVhibmkwRUR4N3MtQmZaMHRxb2FCMHFWQk9UU01ZYXhNMWo2cWhuOVZmSjlQUQ?oc=5",
+      "sourceName": "logos-pres.md",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQX0F6b2ZCWExXdHlBcWI0ejNaODVsZVVMQl9XZ2xmWFdmY3hmRklJRmlrV19EeHFncWVLWW5tb2tpcFRXNHJrZ1hhX1NDTFVzVWF2RzhXaTJHWGVreEZ1TFBJRzYxWmYtZ0Z1bFhBNWpuTTNjZENIOVk1cE1RRU1jcEFtUmppYzZrMktLcXpiWWpUUUMzLUhSVEFEeUhRaFBERlc1cC11V0J1cXBKa052TDZVS191bW1HcUJ0c284UDlpOHhiQVBNUGxqcEZvNG1wQ19ORl8tUk1PdU0?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-15T11:01:37Z",
-      "likes": 88
+      "publishedAt": "2026-12-15T13:42:47Z",
+      "likes": 86
     }
   ]
 }

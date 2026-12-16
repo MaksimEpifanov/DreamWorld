@@ -1,9 +1,53 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-16T00:25:09.842112Z",
+  "updatedAt": "2026-12-16T03:42:08.458018Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_2833657844",
+      "title": "Россиян призвали отказаться от тазов с салатами на Новый год - Lenta News",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Lenta News.",
+      "emoji": "🍜",
+      "sourceName": "Lenta News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeUpicWxWUzRPNHhJM25rWGFEY1pvQlNlZEtxY2V0cWRoUElmMDJUV3BJRnJOMmFQM19YMmVBd1NZbUJvWTBMSUlzMkFGNDVMU3hWSkVzYi1DTzJVOWVBWGVVUW5Hb2FCYzlNYV9BVjAza2wzVlBRSWVEQm1jbHUtd2ZGcFhXS0N1RDRJYUhPejVoSTd5OXFZS2V4Y3BXZ9IBowFBVV95cUxPbnJKSTRiZHpHMm9NemNPNHNTcWZlR3ktamlEdnc1b0tzMzkyNWlydGhoeVQybElHdUdfM3ZKVm11WktORnlNZWgtSnFwVzB2bXZJcmI0R1F0eDZXTVRWU2ZuNFdaU1Q5VHhCQTJfMUxmOFNTTmtYZU1oRmRYRVU3UVFvbmo1RnUyY2U0dmhXQm95d0RhR3FoUUM3Mk1ZNllOSExv?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-16T03:05:56Z",
+      "likes": 51
+    },
+    {
+      "id": "p_food_news_2241758095",
+      "title": "Назван топ самых вредных для зубов новогодних салатов - Lenta News",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Lenta News.",
+      "emoji": "🍜",
+      "sourceName": "Lenta News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSE1RRlMzWDFKb0lXa1cyazZxaVE2bmNhYTU0ck1zOUhkRjAwWll5N0l4R1J6WWlXMmFXVkpIQWF2X1ppOTNYNloxRHFfZUhRejBUbE8tV1VDOFUxdy1YRC1JM0FFZVc3c2FjQWtWMzJaTnhJSGR0M2NNbjlMdkczT3BMVkdaMmluSFprZXJtaVR1Q0Nf0gGaAUFVX3lxTFBtX0RMcm1hRkFYMjlhczBWS3hLZFhLUHNaX00zaVZsUGYxeXU5YWVoWmJsU2o0UHF2T2xETGxQQk9ueG1ZUWVCNjdEY0JKQXVjWWFaWm5LOWxoZXVLQWx3YzVHSm1Cc3F3bTZFNzdkUFZjQzVlSGFWTjBULWhDZ296SXlYN1hwWjE5VTYtWjlGUmJkNHV5bDdmM0E?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-16T02:31:36Z",
+      "likes": 69
+    },
+    {
+      "id": "p_food_news_3204456059",
+      "title": "Почему шеф-повар из Netflix отказалась от солонки: простой трюк для вкусных блюд - Главред",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Главред.",
+      "emoji": "🍜",
+      "sourceName": "Главред",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZGptZWk4TTgzREZXVFZuemhDU3pWMUZqSDk1WThsSm5uWEhpUWNuaUtJNzIxR0Nwck5UeHhLd05QeUlBVTJLSEk4VEpxZUF5NlJXU01LTEhSb0dSR0NEcTFDQkZpWm1wTEotWVoxNzhFMU9KZU5EMVl0V2d0VHE0b0lzMEtvR25VOEY5X3NCanFoMndmZTFRVWVpZDM2a3VUcXdaZ1pRN1hpU2VIeDJNSGduN2TSAboBQVVfeXFMTWpoUGNPZVFaU3l6bDVZcTdIOWlvZk9kUUxYb1pDRVVDNzZDSzNSRTNzNXFTUTlxUlI5Z2stTG1lNHZZUm5TVmktWlNXc2xYQ3hjRklEemFqWDFDYzVHQ1locnhLM3dKalAwQ3lDaEw0a2VKdjBjYkhpbnRzQi0yMlR5TDItS2ItMTlmeU5wRU42amRlNWNYVmoyMGtNZmhjYmRqTENWZzZJajRwVEsyY1lrekhqT2FVVHlB?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-16T01:31:00Z",
+      "likes": 10
+    },
+    {
+      "id": "p_food_news_31571483",
+      "title": "«Подняла свой ферритин до небес». Иркутянка поделилась простым рецептом паштета - ircity.ru",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: ircity.ru.",
+      "emoji": "🍜",
+      "sourceName": "ircity.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83UTBJLUZLYnhZbnZpV2xjRlZTZF9kYm5idmJCbU56U0xKTlA4dXJqTG5peVgwc1d2RlU5MEpsTnNQZ0FnYVBjcjBBNkpGRUJfczVqd1dlSGJjNllh?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-16T00:52:00Z",
+      "likes": 46
+    },
     {
       "id": "p_food_news_2449158377",
       "title": "Забудьте о мясе по-французски. Шеф-повара Иркутска поделились рецептами горячего на Новый год - irc…",
@@ -14,50 +58,6 @@
       "tag": "Кулинария",
       "publishedAt": "2026-12-15T23:00:00Z",
       "likes": 34
-    },
-    {
-      "id": "p_food_news_568599048",
-      "title": "Врач объяснила, какие блюда на Новый год опасны для беременных - REGIONS.ru",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: REGIONS.ru.",
-      "emoji": "🍜",
-      "sourceName": "REGIONS.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUlZoZUt1NkVkcHVhRkJ5MUdxWFdCdjVWN2NZVHRsQjNPMlE1UlpyUE13SFIxQ1ZwRW1XeFI2MnZiU0RyZTRTeWJ4QUdJakZjRW1sOHhpcW5hV1A2ZXhwWUFObUNSUEtSbF94T0cxLUEwUWdrMWw5UHlXWWhla3QxT0lKQjVNTTNib0xDNXRDVjVKcnpRc3c?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-15T21:37:00Z",
-      "likes": 56
-    },
-    {
-      "id": "p_food_news_1325436128",
-      "title": "Башкирское блюдо с необычной подачей: как приготовить мясо по-уфимски - Пруфы",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Пруфы.",
-      "emoji": "🍜",
-      "sourceName": "Пруфы",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUHU5eGlELWF2MjliM3FwV3BSZ2dHVDl4NGFuNXVPenR5ZGt0U2FFR0tlZVltY1ZXMlV2RDZJeVVuZ3hTY0FTNm1UeUV1SDFuRlZ0VWdPbkRrdVhja2xzQTNoZDRGcDJLVUZtSkR4a1RDZGp1UURVcHVFUlNRWDJXSll6LXhFS2Fxam1XaldlZ196b0RUT0czSW1yMGkyTW5MbkNHRl9ySUJINGtNNU5rcdIBuAFBVV95cUxQYUxfbncyVHRRdGZ1VEhHZkRNNEtBZ213ZG95dDRXZHZkcERXdWVBZmcwQm43WG9WQmJ1TUp3X2F3MzhhcG1CS0VIa04teERBTVhVa2ozMkZRbzFHTkpqMjRuYjZoenQ2SWVaV1ZaZ09TU3VwX2c5Z25paThwaEFlQXNDYXU0aHp6Q0Q4TVpZRGZPQWdPWDNwek83cnJEUENoTERMTlNPazRBbnVYZ3FLQUEyR1pucnZY?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-15T18:00:00Z",
-      "likes": 75
-    },
-    {
-      "id": "p_food_news_3847720563",
-      "title": "Уха для Надежды Плевицкой и утка Барятинских. Шефы ресторанов соревновались в приготовлении курских…",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: Друг для друга.",
-      "emoji": "🍜",
-      "sourceName": "Друг для друга",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xTXotVEoxanVkTkZuVjVwUTVQeXQtWHBwbkZzYVptdnlUWFQwQld3TDhwcUo2QV9MLWN0TTVhUUoybFFCWnRXN3FWdlNycHRyblBVNUlR?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-15T17:32:23Z",
-      "likes": 30
-    },
-    {
-      "id": "p_food_news_1760116805",
-      "title": "Гастрономическая выставка «От истоков к современности» - kokshetv.kz",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: kokshetv.kz.",
-      "emoji": "🍜",
-      "sourceName": "kokshetv.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5rV1Y4Q1NvTllkOUlLVmdaU2FEXzh0WUR3b0JEeVd0cURXVk05d2Mwd1VITUhUT0xaUkZ4OFVUUVYtWmE5TUVJeA?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-15T17:25:24Z",
-      "likes": 30
     }
   ]
 }

@@ -1,9 +1,20 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-16T00:25:09.842112Z",
+  "updatedAt": "2026-12-16T03:42:08.458018Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_fishing_news_2830621228",
+      "title": "Совет ЕС согласовал квоты на вылов рыбы на 2027 год - Cyprus Inform",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Cyprus Inform.",
+      "emoji": "🎣",
+      "sourceName": "Cyprus Inform",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNF9yUnVKYzR6YjY4RkJkaGxwMXoxY2d4aWk4enVqcTRlOVlwMDV3RmRzSjg3ZlplVnVVX2JmZ1F5RlVsdjdhSHB2Q0JPZWdRdjBVMFNGUzktSElfTF9kMzZvMWEtMnp4eDlHdFZ6TTB4WUtBRHJZaFI3dTFEUVZGUUh6SHA0YW0zRVd5YTE3a2dCUUJ0QnUyak9kaGMyUWlxd1FmU1J6eWZFNkRxZ3ZfbmdZUlRzZEtHek5zcERQS0pzbHRXSzJQOEl0NFlwaWlFa2dFbnJB?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-16T02:30:07Z",
+      "likes": 8
+    },
     {
       "id": "p_fishing_news_1235695154",
       "title": "Неожиданные трофеи приносит зимняя рыбалка на карася в Хабаровском крае - Transsibinfo",
@@ -14,17 +25,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-15T22:00:00Z",
       "likes": 3
-    },
-    {
-      "id": "p_fishing_news_107267839",
-      "title": "До конца января в Чувашии введен полный запрет на вылов волжского налима - www.ntrk21.ru",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: www.ntrk21.ru.",
-      "emoji": "🎣",
-      "sourceName": "www.ntrk21.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPOFA3RnBIdGEzZ0VRbTVscjBjWXBNbG1zV3N2am1EZ0lhcmk1QzRyelVLTWJDTktZVDFPanNJRzY2ZXlJT1hwUm90MVNaUmxKbTgtT0JKbnc5bTU0OGpvRW5FT3l4OEpwV0FLWVZYU2N0VGEtREE1WW1qQThrWFQ2cU9EV0Z2ZjFHYmpkU0ZqSFdkUTc5MkJ2NFlLR0hHSFZiaXZUV0xxV3JqaG9xWGYyRWt4M0JyalBiNnFaODgxV2F5NDdOZHp5TDhTcm9vNUJJX21Dd3V3TUs1QkNBd3JDSklWQUp0RjR6Q2lGNURGS1JuS1laSngtUEFwUnN3RGE1V2UwcDlYa2swbkJoWEtxaW5XaXZQTTU5MGlqZmRpc0tXTVltZGl2OTNZakN3RlNDQnh3Qm5DT3NKb1VZcF80NmRLMnVQZlNDVmc?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-15T21:56:31Z",
-      "likes": 34
     },
     {
       "id": "p_fishing_news_498291676",
@@ -38,17 +38,6 @@
       "likes": 47
     },
     {
-      "id": "p_fishing_news_3596517443",
-      "title": "В Чувашии с 15 декабря запретили ловить налима · EIA - eia.media",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: eia.media.",
-      "emoji": "🎣",
-      "sourceName": "eia.media",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOHdCczIwcEE5RDE4MUJvZnppdFlxb2lyRXJoODRJa091SE5XZV9aSk9OWnlTV3FNYTJvSWpGM0pPcnkwdVl5VmpzV2dtWnNPMkJFWEZJQm5TLUNjb0JNb1cwWFhMcUNOLW43eVljY0xGckg0bzB4YjZJblZDNy1PX0Nyc0NFdElCUkE?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-15T16:27:20Z",
-      "likes": 8
-    },
-    {
       "id": "p_fishing_news_717656502",
       "title": "В Чувашии до конца января запретили ловить налима - Чебоксары Live",
       "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Чебоксары Live.",
@@ -58,6 +47,17 @@
       "tag": "Природа",
       "publishedAt": "2026-12-15T14:23:20Z",
       "likes": 3
+    },
+    {
+      "id": "p_fishing_news_481474247",
+      "title": "В Чувашии запретили ловить налима до конца января - pgn21",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: pgn21.",
+      "emoji": "🎣",
+      "sourceName": "pgn21",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0zUFc0TURXU3lmWFJBVEZfYVNjSG5QNDc4bU14SVFwTkdVSl84djFVQjM3dGxwZUlfM2NkSDIxZTBfdw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T13:40:00Z",
+      "likes": 33
     }
   ]
 }

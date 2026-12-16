@@ -1,9 +1,53 @@
 {
   "planetId": "p_gaming",
-  "updatedAt": "2026-12-16T00:25:09.842112Z",
+  "updatedAt": "2026-12-16T03:42:08.458018Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gaming_news_3129194622",
+      "title": "Релиз видеоигры возглавил рейтинг культурных событий 2026 года - Newsroom24",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Newsroom24.",
+      "emoji": "🎮",
+      "sourceName": "Newsroom24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TcEM4aGt4R2tHc3RHNFlPaWl3THVPYm1uUGZ1am9zYWlEblJJY1VkQ29PR2w4UzdzVXB2NmZ4N1RqWDN4Mm90WlBYbFdhcTVXSUZ3TmFhQUtPZ19LbGI0ZUFKWnU?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-16T02:13:39Z",
+      "likes": 58
+    },
+    {
+      "id": "p_gaming_news_1795498722",
+      "title": "Стали известны итоги X республиканского фестиваля интеллектуальных игр среди школьников в Якутии -…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: Улус Медиа | Новости Якутии.",
+      "emoji": "🎮",
+      "sourceName": "Улус Медиа | Новости Якутии",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeW9SNlpIZUZpMkg2NTRoWHg5bUFqNnp1T09wcmh4czk0WVdrYjNPT0tfdDBQdHRRU2NvNU1GekJtWnVleU00NXkxZVF6WGRZaTRuR05xMkFfTGI0NEcyY1BrcXN5SjlZdnJmUWJKMVM0bi1zRmJ6cGNZSjQ4OURGX0ZxQ1ZYUnEzN2pGU3Q3VEREV3pqclJiUnEzNHBuM0dmUnJqSkpIU3lEZmFncmN2VHIxTkhfLUM1Y0I1THpid2U1REI3cmhv?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-16T02:05:11Z",
+      "likes": 43
+    },
+    {
+      "id": "p_gaming_news_1295807609",
+      "title": "Lineage Remastered: к 30-летию игры готовят крупное обновление THE LASTAVARD - GoHa.Ru",
+      "summary": "Кооп, рейды и вечерние катки. Источник: GoHa.Ru.",
+      "emoji": "🎮",
+      "sourceName": "GoHa.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcVl0LXI0U2JYay1vRzV2RW9nalFfYmNqeHc2OVNhRlc1UDgwWDNyME9oenBQc2ZYMXJnU1ljaEpkN19LeEs1NTFkZVJxZk91dUQ1MV9YVWJzRURLR1MxWEgya3htbDVHX3duUjVSbnJBUGdZcVNyR0x2eHc4a25rSVpsV0tnRUdhdWFwd1JPN0o4WHRqRTlfS3NZOFN2MkhWWDBNc1N5RQ?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-16T01:01:51Z",
+      "likes": 30
+    },
+    {
+      "id": "p_gaming_news_2578968044",
+      "title": "Макгрэди назвал последний компонент игры, который необходимо улучшить Виктору Вембаньяме - https://…",
+      "summary": "Кооп, рейды и вечерние катки. Источник: https://www.championat.ru/.",
+      "emoji": "🎮",
+      "sourceName": "https://www.championat.ru/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdi05dVBjRElKM1V3QnFKZ05mV1VXRmhfRnQyd09HMFQwWVRRdFdIcGt5NEw1elUwMWVfa3NZdHZLWFBQMlc3RUh0MEE4NHJSTU0zT19QSjVTOFl1dkxUYmotcVRNWC1PSFVEcDJ6ZEZmaTRHWUVaVnRIMXFoZkdCNTV3c1hVMzItX2JRRlRWWHptWUpORVBVV1FraHBwUXgxWlpCQXpCVkpRNW9oUGRRZG0tZXJsRVl5U2RIT2MxeXFPcGxDYUZ3eU41UWpJTEc2MjZaVVp2RlVRZ3c?oc=5",
+      "tag": "Игры",
+      "publishedAt": "2026-12-16T00:45:38Z",
+      "likes": 34
+    },
     {
       "id": "p_gaming_news_986563699",
       "title": "Atomic Heart The CUBE лишилась упоминаний о поддержке Xbox Series X и S - GameGPU",
@@ -14,50 +58,6 @@
       "tag": "Игры",
       "publishedAt": "2026-12-16T00:18:33Z",
       "likes": 80
-    },
-    {
-      "id": "p_gaming_news_1745981536",
-      "title": "Sony подвела итоги 2026 года для PS Plus — подписчики провели миллиарды часов за играми из каталога…",
-      "summary": "Кооп, рейды и вечерние катки. Источник: GameMAG.",
-      "emoji": "🎮",
-      "sourceName": "GameMAG",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWFhvczh1TGo2N0NJR1FyLW5hd0V6Nl81dktraGVnczVyVnJWQmRCMjBwVUd3WTVEenVNR3NhckxDUWFKeDB3N3NzVU9ieWxNeks5eS1GYzROSXUyOTU4ZXNSTDFzMkJiLWtEdFdhRFFCVnFLWTB6eS1lcUx6YXY4VERPNFVVb2NCVElncHI2NWFSb2hrOXFrOEt4RFozaDBwQXozTnZadDVKTklCaUYwdmtyUkxScFhNMjZQbUFKVm9RUjRob0E?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-16T00:18:27Z",
-      "likes": 68
-    },
-    {
-      "id": "p_gaming_news_1874169692",
-      "title": "Даррин Питерсон пропустит игры «Юты» - StavkiPrognozy.ru",
-      "summary": "Кооп, рейды и вечерние катки. Источник: StavkiPrognozy.ru.",
-      "emoji": "🎮",
-      "sourceName": "StavkiPrognozy.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN3pwNUduVDBiUFptRzYyTG13OUVVYllvdEhzMFkyYTc0RFhLcWpqZy1SdUxQWUNWbGpkNkl2bi1sMDZoMlhQcVRncmNUQlQxY0dJd0ZDWFpKLTJVNXRLYlpVTVJ1QndQYTZrVkx0OEN3OUk5WXJWaEpsNmZKY0EwWnp6Q0dVZ1E?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-15T23:45:44Z",
-      "likes": 11
-    },
-    {
-      "id": "p_gaming_news_1022171799",
-      "title": "Remedy Entertainment не собирается делать все свои игры по формуле Control Resonant - GameMAG",
-      "summary": "Кооп, рейды и вечерние катки. Источник: GameMAG.",
-      "emoji": "🎮",
-      "sourceName": "GameMAG",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ1VmLTlSOEVicUdqUzNEc044dzRTSnZTVUpVbklQREZDUkJoajNZXzQwamVUUElacjZmb1RxbWlRTXN6QzcwUWlZMXBUNW4yNUZaaU5Oa3oxT2RLaloyQUNLazdTMXJxQVdvbjBVTFJzRXp2ZWtfMUxHVi1TNVNiUWp1X3N3WGpPdUxhbjdILUd6SmsyZ0JKUzI1SlhRRUdUSDJILUF4eklqR29FSjdXQnlHQzI?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-15T23:41:29Z",
-      "likes": 49
-    },
-    {
-      "id": "p_gaming_news_2347822478",
-      "title": "Разработчики «Ведьмака 4» продолжат приглашать звёзд первой величины в свои игры - GameMAG",
-      "summary": "Кооп, рейды и вечерние катки. Источник: GameMAG.",
-      "emoji": "🎮",
-      "sourceName": "GameMAG",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZzBsaTVaT3pUZ1AxM3luVnlMajVlWXlWUVpNNTdfcWNuSDNrakFKVld1clNaTEI1TE5lQnRtMW9tTGpsVjV0ZDhxOHhrNVFkUmo4NkZ3aFlObk01VVBIM0RGM282eGdGQ1Y0d1dhWUhMQ0lTbGZoNDJRTVRKakQ4RTJCWDdOMUZLU0gxTTI4dnNHdDk2SWNic3B6TVRZX3M?oc=5",
-      "tag": "Игры",
-      "publishedAt": "2026-12-15T22:57:47Z",
-      "likes": 48
     }
   ]
 }

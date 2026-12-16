@@ -1,19 +1,41 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-16T00:25:09.842112Z",
+  "updatedAt": "2026-12-16T03:42:08.458018Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_gardening_news_722577078",
-      "title": "Огурцы не превращаются в кабачки за пару дней: эти 8 гибридов выручают дачников выходного дня - New…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: NewsInfo.Ru.",
+      "id": "p_gardening_news_3320185957",
+      "title": "Перец-гигант на грядке. Что нужно сделать в декабре для крупного урожая летом - 360.ru",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: 360.ru.",
       "emoji": "🌱",
-      "sourceName": "NewsInfo.Ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13cnNmOFd2YXR0R01aMm5WUzQyTFdrVm40VnQzNmVYV1FtTWt6WWFQNEo2am1oTnVVUGZ1SElHTVlzeFMtM0lBNE1QdUpPRGE1N1lYcDBXdDhxTWNLQTNVNnVBSHAzNHhVQlRaeGVIaEREU0l20gF6QVVfeXFMTlRYbnpSR3dvMVJPenJIQkpQU0FDSXJKOFpEQkRySXd0SUxYRWtrWXN6alFpaHVYeDBqeHFIYTRQWGR4QXdaNURxRENmTkVPZm1CQXlzM1JCZFlqV1NVRDgteG5BNW41Sl8xNk5QdTJsRzFfSTBrcFV3Rmc?oc=5",
+      "sourceName": "360.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42VjRZUWpSVUFybnEyUDQ2QUp5MVBIMExHU0ZyMGhGWE1mb1NjTnNFMlZRUU82dTY0T0w4RTNsUHRKcUFJcm40clBPRlR5Yi1qT2tCMjVQektVWmlLTGhuRlZsRS1KQkph?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-15T19:52:30Z",
-      "likes": 83
+      "publishedAt": "2026-12-16T03:30:00Z",
+      "likes": 70
+    },
+    {
+      "id": "p_gardening_news_3177835501",
+      "title": "Не клубника, а наливные яблочки: ягоды до 100 г, мякоть сахарная — этому сорту выделю лучшие грядки…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Usolie.Info.",
+      "emoji": "🌱",
+      "sourceName": "Usolie.Info",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBKU25waEVhYzNJbkVLd0VFQ2k2OHhRZ2MzYWlzaXdaMkpPcTJNNVZ5aVE4LWRSWVEzeG5ZTjMtempUQVJOTVE?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-16T03:11:15Z",
+      "likes": 91
+    },
+    {
+      "id": "p_gardening_news_3894832919",
+      "title": "Лунный посевной календарь на декабрь 2026 года: благоприятные дни для посадки - Узнай Всё",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Узнай Всё.",
+      "emoji": "🌱",
+      "sourceName": "Узнай Всё",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0M2tDMmlNNFE2SGxJNkYtQXpXTmJPYzVOUWUyZG55aHJQdnlyMjhGaUJhLUs4YlN3OTdyOVdOTjRUTEkzN3YzbzB3WWV2TFdHOUlNbW9vNlBRR1djdGdvYkNsaFhFWFFUbmtxZlVkQ08?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-16T00:34:12Z",
+      "likes": 56
     },
     {
       "id": "p_gardening_news_3480368718",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-15T11:38:27Z",
       "likes": 31
-    },
-    {
-      "id": "p_gardening_news_3163156176",
-      "title": "Не теплица, а огуречный конвейер: выбрала 5 сортов-чемпионов на 2027 год — хрустят, как наливные яб…",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Peterburg2.ru.",
-      "emoji": "🌱",
-      "sourceName": "Peterburg2.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdzl1WC16NnZkNXNXY1Z0SDlvLUUwNGM5Q0p5Y0YxNGhTYkF3c3RyUnRhRUZvVDBHY2ZER3Z0N0pUam9TbzEtb3FSRDZ3eGI4NnNaYjlZV0FMMmp3Z0hNY1czOTh0cV9xMndUdktqMlZGaFZvNXpBODFiNUNta3Zfa21zTVpFaUNkV0FOcFlqSlBEcHdLR1AzSFhQNjlwXzRBNGV1btIBpAFBVV95cUxQdzl1WC16NnZkNXNXY1Z0SDlvLUUwNGM5Q0p5Y0YxNGhTYkF3c3RyUnRhRUZvVDBHY2ZER3Z0N0pUam9TbzEtb3FSRDZ3eGI4NnNaYjlZV0FMMmp3Z0hNY1czOTh0cV9xMndUdktqMlZGaFZvNXpBODFiNUNta3Zfa21zTVpFaUNkV0FOcFlqSlBEcHdLR1AzSFhQNjlwXzRBNGV1bg?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-15T09:15:00Z",
-      "likes": 40
-    },
-    {
-      "id": "p_gardening_news_3065689654",
-      "title": "Чеснок размером с кулак: огородник рассказал, почему сажает его в декабре - Главред",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Главред.",
-      "emoji": "🌱",
-      "sourceName": "Главред",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVVlDX1JibGRkTWw2MnpMV1FNVmdjc0NfcU9mN2JVYi1MU1JJVzFLN0w4MUg1LW5HT2k2WXdRV1Bva3NrYjBTbFhTU0pEblN6SHVzOWJqN3VmSkhzV005VEVHbTZ6bExDVDg0bzRzNmtWRmJEU0VRdTB2UnJvRFEzWkE1TE9yU19RQ0llMkRmb1pqVjNEZVVTN3BXSGdyTGZGczdNcU9ILVZ2NXZVa2llNGc0M1nSAboBQVVfeXFMTkMtTXVPTGlmbm9nWW5XZFFuWks4V3Q0blBUYXkyVU1zZjVfcWhnZWVHcjRKQWNYMXhhb1V0YlliU0lLYThtb1lnOGZoaXFPSkJ1bi1tT0gyY3BYR1lnc20zMlVRSWhJeVIzRTBVWjZBSlJHM0RmcGFJQlgtem1ib3hjN1VzaG9ncWlBOC02Ujk3SDVQV3FNWndEdFZxeG9RS3BhLS1FSkhxMU55N3ctV21pc2Y1VGh2cHl3?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-15T08:24:00Z",
-      "likes": 71
     }
   ]
 }

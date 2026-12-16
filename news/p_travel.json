@@ -1,9 +1,20 @@
 {
   "planetId": "p_travel",
-  "updatedAt": "2026-12-16T00:25:09.842112Z",
+  "updatedAt": "2026-12-16T03:42:08.458018Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_travel_news_901179521",
+      "title": "Усолье-Сибирское и район объединяют туристические маршруты - Usolie.Info",
+      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: Usolie.Info.",
+      "emoji": "✈️",
+      "sourceName": "Usolie.Info",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5PMm1Dek1rRkdDOEotbzNnTWctNVdsd1d5TFhHaGo5dU4tS1FYSzBGcFVIc2wxcnBWczgtSWFwbG9CTEVienc?oc=5",
+      "tag": "Путешествия",
+      "publishedAt": "2026-12-16T00:34:06Z",
+      "likes": 48
+    },
     {
       "id": "p_travel_news_2270900642",
       "title": "На Сицилии туристов будут штрафовать за селфи у могил мафиозных главарей - Новини N",
@@ -47,17 +58,6 @@
       "tag": "Путешествия",
       "publishedAt": "2026-12-15T18:11:00Z",
       "likes": 35
-    },
-    {
-      "id": "p_travel_news_3964865867",
-      "title": "Новый маршрут к новогоднему настроению: как Казань и Нальчик станут ближе друг к другу - prospect.c…",
-      "summary": "Далёкие страны, архитектура и дороги, что ведут к мечте. Источник: prospect.com.ru.",
-      "emoji": "✈️",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa09yWVdia01CMjRnb2dwUHozOTVZUnJyQ0VMdFRYLXRwazdEd3R2Nk9IaFVZY3RJa2JRZHlZVENSZUYyTGZpcUR1UjEyTEhXVjNOM2RGR1Eta2RsSlF6UVM1TkhGUTdRNEhaX2xyLTFEbEl0ZnBaZ0VwM0tZLWRMUHpKU3p3cW5UQUc1LURWMXRRZVN2cU9XODRGRmFSbVhta3ROd3JEekJiTVZhTkxLcjg3WmNiNFh6ekx3cEg0S1hfbUdxRHBV?oc=5",
-      "tag": "Путешествия",
-      "publishedAt": "2026-12-15T17:51:58Z",
-      "likes": 30
     }
   ]
 }

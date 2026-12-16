@@ -1,20 +1,9 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-16T00:25:09.842112Z",
+  "updatedAt": "2026-12-16T03:42:08.458018Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
-    {
-      "id": "p_volunteering_news_3618423860",
-      "title": "Фейковые интервью и гуманитарная помощь: СБУ предупредила украинцев о новой тактике РФ - Новини N",
-      "summary": "Помощь людям, приютам и природе. Источник: Новини N.",
-      "emoji": "🤝",
-      "sourceName": "Новини N",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWktiVVc3TFJ6dk5va0RCV3BVaUhIYUtaVERaVFluZ1RvMFlmNFdDeEVaSUM4a3RpTXF2NE0yY3ByVzRaUzFkNkhYNC1UTWh5RmRpTm10Q2x0RUNFOXNKSEZwa0o3MVBqVzZfZEpSd0h4UnJDczVVd2paVGNzeDI1d0JxdnhVRGVGSUJ6dlo4ZEVzMXJrUkpKTVFjeTJrMVV1Mk9zZHZkRzFHX3BBMEVGRXM5VGpaZXVrQS1KM09VZw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-15T17:40:40Z",
-      "likes": 92
-    },
     {
       "id": "p_volunteering_news_2688947063",
       "title": "«Лидеры Нижегородской области» реализовали ещё 58 социальных проектов - xn--80ajchbgb0ac6bd4e.xn--p…",
@@ -58,6 +47,17 @@
       "tag": "Природа",
       "publishedAt": "2026-12-15T11:32:00Z",
       "likes": 10
+    },
+    {
+      "id": "p_volunteering_news_704815711",
+      "title": "Видео - В Тихвинском районе чествовали волонтеров - Тихвин on-line",
+      "summary": "Помощь людям, приютам и природе. Источник: Тихвин on-line.",
+      "emoji": "🤝",
+      "sourceName": "Тихвин on-line",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5fejFKdVRHc3BFWXRwN1JuUWo3a1hNd1pNRGVtWVE5N3JMdjRQSWUzR05TY3l2a08xZGRTUjFVb1VKdk9nUnI4?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T10:02:07Z",
+      "likes": 31
     }
   ]
 }

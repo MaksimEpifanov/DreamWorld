@@ -1,9 +1,31 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-16T00:25:09.842112Z",
+  "updatedAt": "2026-12-16T03:42:08.458018Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cinema_news_2881283032",
+      "title": "Новый сериал о Гарри Поттере: где смотреть, даты выхода серий в России - РИА Томск",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: РИА Томск.",
+      "emoji": "🎬",
+      "sourceName": "РИА Томск",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1EOUlqZTlSVDFmanhwU0p6S0hqakw4QWZ5TU1FS1o4RG94N0RuQUh0UG96cEdYNkNBMy1NbzB2YWFGM0FZSVBvcExwU05oaXEyMEN1X1l1X1F3VTJlaDJQbzY0NGlfS0dNN1J4V0lwQTR1NmN6UHFmLQ?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-16T02:01:00Z",
+      "likes": 89
+    },
+    {
+      "id": "p_cinema_news_1498685579",
+      "title": "Звезда сериала «Во все тяжкие» высказался по поводу смерти своего экранного сына - Кино Mail",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино Mail.",
+      "emoji": "🎬",
+      "sourceName": "Кино Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMFh2QmZNb2FvVlAtQ3pBS0wzMC1YX0FEb1NFSE1jUmxRWjZ3N3BiRXZzakYyd1lGb010Y2p0SVdOT0R5TEJRdXdjXzF0andZTGhtVFFYdmlmMEIzM3RFN3YtYmt4Tkh3UDlSWHJoUW9XRUh5TllRRW41Q3d5X3dvbUJCYjlvdlVReVJkSHB6a1RLeUd1WER1TDVuVk03U3RaaXlFT05DRGptSnhybnZMSWF2elNhdw?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-15T23:29:12Z",
+      "likes": 33
+    },
     {
       "id": "p_cinema_news_1130630994",
       "title": "Пламенный привет: легендарные и необычные драконы в сериалах и кино - Кино-Театр.Ру",
@@ -14,17 +36,6 @@
       "tag": "Кино",
       "publishedAt": "2026-12-15T20:50:27Z",
       "likes": 26
-    },
-    {
-      "id": "p_cinema_news_4247562828",
-      "title": "Фильм «Новая Эра» с Сэмом Уортингтоном и Девой Кассель выйдет в России на Новый год - prospect.com.…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: prospect.com.ru.",
-      "emoji": "🎬",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWmw5MEFDRnE4VW5zUFo4MFh1OExEMTZmZTZ1Y3dsN3EteFdWU2pwUXc4VUFsa1lUX2ljaVp6ZS1ZM1dEc0ZDdFo5OUlWS1pUZkYxeG55MnZLX3pFZVZQMnNxdENwMURRUF9fLVNWQW5SRDEyN3hjT3JqTDZXMFZiUUYxSGJaUGFYcDlHVWx5amxOX1ZEQTNhVWZ2SEpRWnJnTEtlWXZFZkRSLWp0TFN5TFREUGdaMTY1bUVNYkExdw?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-15T19:24:16Z",
-      "likes": 81
     },
     {
       "id": "p_cinema_news_3544073753",
@@ -46,17 +57,6 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UT1UtdF9DY1VUSmw4a205b2tuT0NRRHMteUZBQ1ZMcWVBZnUwOXJodlotcnRKTUQ2bjQ0WHBXZzB4M3VxVUMzcmhnZnpZaTB1V0FSN0VnaUFlMzlmbDBPVjZqOUFWcGZtZXBr0gFwQVVfeXFMTm9oS3RrVlA0ZEd6M01lOXU4VU9UVlp0SU5xQy16TTczTFdlSF9hSmFJUWZGamQ4MW54dDVhSDFYcGdmaS1xVWpoWnh4c1JVYUJYVjFlXzh3R2pua2tSZG1kVVdEREttczhLMzctNW1Sbw?oc=5",
       "tag": "Кино",
       "publishedAt": "2026-12-15T17:30:07Z",
-      "likes": 42
-    },
-    {
-      "id": "p_cinema_news_41838504",
-      "title": "Театральный урок: Сабина Ахмедова, Юрий Чурсин и Марина Ворожищева - Кино-Театр.Ру",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
-      "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYYXdjOHBoQUVSdWNMVHhRSVdQMURBX3hQaUR6T3cxeVNLZHhGVHlMUWszU256TzYyM3R1OVdjQ0FlcFAzQTE3ZlFrWGtJZnFnSVdXR09tSVFnRTVqU04wWE9jSHl4VmFuVHhB0gFwQVVfeXFMT3FUZ3FYS1NTa1FyNjZDYmdOZXNQWEJldGZKSU90S0h0OTlfQlhTSjRIdUcxQXNQcUFRdC1DdjVrMDBpZXNpcjZrNFVyQ1pfMlk4TERxZ0hvYkVjMHRGZ2FEbWZJay1fWFpXa2tubUJvNg?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-15T16:45:11Z",
       "likes": 42
     }
   ]

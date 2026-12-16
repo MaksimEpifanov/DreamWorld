@@ -1,9 +1,31 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-16T00:25:09.842112Z",
+  "updatedAt": "2026-12-16T03:42:08.458018Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_772922498",
+      "title": "Тяжело раненого кота спасли после дежурства полицейские Анивы - Citysakh",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Citysakh.",
+      "emoji": "🐾",
+      "sourceName": "Citysakh",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9EMUZldEd0WUpPS2JLaDdzNTNlTkNwN2hvN1daQWl5Tlh5dklSbm5la1E1ZmIweU1scW1GZVYyLVo5UjZMVmc?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-16T03:04:37Z",
+      "likes": 78
+    },
+    {
+      "id": "p_animals_news_4178375151",
+      "title": "Один испуг — и собака далеко от дома: что проверить перед новогодними прогулками - REGIONS.ru",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: REGIONS.ru.",
+      "emoji": "🐾",
+      "sourceName": "REGIONS.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaUVUd0UwUFFGZ1hCZmVPeS1oZ0wzd2duTVB6TjVfQklTVFJsRUJCeFpHa2FmVmIxS1Ftc1dCeUhDV0VkVlQ4SktGd2QyTi1hVXNKVXFvTGtMNTNYSHFsMmRRV21XbUhqYkRaekUyMDNfQkhiM2l1T3hYRUZzR05QMEptLXQzbUJzQ0JSN0JHRG9PMXZPSkJEQzZ0djJYcUw5V3FkTVJWdXVpd00?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-16T02:48:00Z",
+      "likes": 24
+    },
     {
       "id": "p_animals_news_1600563301",
       "title": "У собак выявили пять типов личности - BB.LV",
@@ -36,28 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-15T16:40:00Z",
       "likes": 67
-    },
-    {
-      "id": "p_animals_news_3095473904",
-      "title": "Осужденные из Тверской области оказали помощь приюту для бездомных животных - Панорама ПРО",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Панорама ПРО.",
-      "emoji": "🐾",
-      "sourceName": "Панорама ПРО",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWERDQmdLbkF5MnV0QnlVbGpSejZNME1rMDU5czFPYU5JdGxvNWhJekU4dnl2UnRhYk9sU0lmZExLcG1HUWpUeGFhNHpXYlpENmxSLWZ1aDBycmlWVUhHZGhnQUNIVzQxamhRM040UlBvbm1oVTJGbWY4dFRTRDF5MXctbnRtRkJ3RGdhdDItaXdCX18wVXVmTDc3cmZtckluRG0xTk41SQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-15T14:00:25Z",
-      "likes": 68
-    },
-    {
-      "id": "p_animals_news_2413065462",
-      "title": "Француженка Жоанна Клермон похвасталась охотой на животных в Украине - Апостроф",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Апостроф.",
-      "emoji": "🐾",
-      "sourceName": "Апостроф",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeW54UXg4VWQ2VUt5UEVlNVR0ZXV4alpzbW82RjY3c1NxTEcwUjdUazJKSmVhZk12T0JxWDhkU2dwX2xJUjVzY2ZEUF8zRTktTmw5TVgwR1BNSWdQSXY1eURQXzBYbG44dkYxQUZDbzlnQmtUNzNRNW5SdUNHcGNiUG9UVF9IM204bkE3cHJtS1h6VllsYUVwT1JuUFlqZVJpRm5KVDF0UXluN0Flbi1STnJyZVBOTTN0X2NYMjNmSm1EVHlMTXdVSENfQ1VNbXUyYUpMdllwbDjSAd4BQVVfeXFMTjl4YWdWalRzNWlNNi1IOElhSFBVQzRIS2pnaTZxbXZwTUJmZ1pXV0tRN3hjWHpTb2RuQ0JhLU1pU0dwbUVQQ2F3Q3I5LVBFZVhNd3JNOUNNVGpqazVHalVWM0VCNlFndGhIeTFhUFcwX18zS2ZVVnBFZXIwSW1iVVUxVUxINmZjRGdSbmJuSWM4eFdaRFdnNmtidnhvZjA0cE1MX05jNW01MWowSXphaEI3Ml96eXJCVzVGOE50Sm43YWdaYnpZNEJzLW9qcG1sa1ZtRFJPWTd3VlQ4REp3?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-15T12:50:40Z",
-      "likes": 91
     }
   ]
 }

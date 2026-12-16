@@ -1,6 +1,6 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-16T00:25:09.842112Z",
+  "updatedAt": "2026-12-16T03:42:08.458018Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
@@ -16,26 +16,15 @@
       "likes": 72
     },
     {
-      "id": "p_psychology_news_3270232317",
-      "title": "18 — 20 декабря. Казань, online - Психологическая газета",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Психологическая газета.",
+      "id": "p_psychology_news_2479430071",
+      "title": "Психолог рассказала, как подавление эмоций влияет на здоровье",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Газета.Ru.",
       "emoji": "🧠",
-      "sourceName": "Психологическая газета",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5QWnZaVHR3QUY2ZmpOa0NHa2MzLW5FYzZlVjAtVlRxbERSSHhJYk1PLW9kU0RQUXNHTExYOVQ3U3F5X21ES3Zv?oc=5",
+      "sourceName": "Газета.Ru",
+      "sourceUrl": "https://www.gazeta.ru/social/news/2026/12/14/29961193.shtml",
       "tag": "Книги",
-      "publishedAt": "2026-12-15T07:33:23Z",
-      "likes": 58
-    },
-    {
-      "id": "p_psychology_news_1964321575",
-      "title": "«Все вроде хорошо, но радости нет»: психолог Елена Легачева о тревоге, границах и первой консультац…",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Все новости Новосибирской области.",
-      "emoji": "🧠",
-      "sourceName": "Все новости Новосибирской области",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd2JhbFdEZW5FQ2pNa0N3U1dBaUJMeHNUTHBfN1ZpUFBxWmdOenBWY1Q2NW1OeTh0Nl95QTVWZk9ueWttb2s4dmVweUJFdFpMM3Z0ZXpfeXhUVEJkUGRNSWpFOU5RcEpaZDBzWVItT0gySUhnQmpqWXU1WHV5SUp0NjUzcTN5ZDN1M1FqMFRCOEJvVVFDRm14X1hwN21wQ1FqcXJTeWEzc3B4aXU5Y1pPOHdfYWZ6Y1hMd3haeFg0SdIBxwFBVV95cUxPZkpjR3Y5SUlhWGJFSHU2NXptbDJtOVFZYzF6YWpETFdDNmgzbk1IeVhoeW5Qbkk5TUdXYkxBMk45azJrZTlEYS1vRlpPZFItWWk4bElBdjRvU3JmTGh0aWVaRWdoU0d2SklhYmdGUTV5anRJY0lnUmRueFdGRlVNWlJEcGhQUFFNaExYSi1ibktNS2F1RW5PczhGQmlWTVpuNklRVF9EMnEtUnNpOFNFaWFONHdWOWlNcWJLeHpBLUlkdGtFX2hZ?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-15T03:29:31Z",
-      "likes": 20
+      "publishedAt": "2026-12-14T01:41:00Z",
+      "likes": 86
     },
     {
       "id": "p_psychology_news_737937625",
@@ -47,6 +36,17 @@
       "tag": "Книги",
       "publishedAt": "2026-12-12T23:43:00Z",
       "likes": 47
+    },
+    {
+      "id": "p_psychology_news_3745986322",
+      "title": "Психолог объяснила опасность сдерживания чувств и эмоций",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Известия.",
+      "emoji": "🧠",
+      "sourceName": "Известия",
+      "sourceUrl": "https://iz.ru/2204839/2026-12-13/psikholog-obiasnila-opasnost-sderzhivaniia-chuvstv-i-emotcii",
+      "tag": "Книги",
+      "publishedAt": "2026-12-12T20:57:00Z",
+      "likes": 60
     },
     {
       "id": "p_psychology_news_220179640",

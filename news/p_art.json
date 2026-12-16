@@ -1,9 +1,42 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-16T00:25:09.842112Z",
+  "updatedAt": "2026-12-16T03:42:08.458018Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_art_news_3670420429",
+      "title": "В Абу-Даби открылся самый большой в мире музей современного искусства - Кабар",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Кабар.",
+      "emoji": "🎨",
+      "sourceName": "Кабар",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNGdMd2RjNHl1Z2pwVmQzY21ZRktwczNXVGptdDJzMXloeG1mS2R1U2JMWEktQ2MweS1tdFBUVm5OMHFCUnZFUE5GS0JSWUpNNXljM0dvVUNKTTlmLXlpaGlkc1Y3N0o4S245TGl1RHR2N1FkZFFIbUlBQXlpWDNiVENJQ2RVbFlwUG55UDc1U0xmSVNwV0lEWjdQMy0?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-16T03:39:01Z",
+      "likes": 81
+    },
+    {
+      "id": "p_art_news_3045138618",
+      "title": "Предновогодняя выставка открылась в ставропольской Лермонтовке - prospect.com.ru",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: prospect.com.ru.",
+      "emoji": "🎨",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdHBlY2xwaGVGUkFFaEZwRDF4NnFuenI5ZEF0WHRLdksxVjVteUJ2NUJ0OWJwWFhWOTVZSW9OV0J6Q19HRHJac05IUy1zT1IxczVNUU5CMnNZZ1NpYXhkb0dRR01Od2EtUzA0RFhabjB5LV9jYmE2Wld3eVRRcFFRMDljVjJZYnkweUJsWjhfdVNyZzJkQzNvVWhTbnVpQ05qZVF5Wjh5bw?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-16T03:14:51Z",
+      "likes": 40
+    },
+    {
+      "id": "p_art_news_2412323736",
+      "title": "Выставка «Мир глазами художника» открылась на Ставрополье - prospect.com.ru",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: prospect.com.ru.",
+      "emoji": "🎨",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb19vYzh6SUlLR29yS0UtMkJjamlDeDIzM0Qtam5aZTJsblpsV3N1djRVR2xqNExtOGktek9MdHF6VDd1UXBNaXF4TzVpZHAzRHdjYjgtNTdoTXZ5T0dfYkdMdUd4UU9UWTRYNlFvZXZjSE9TYjE3Y2ZfWGJRQk9pVE5rXzdkVVk2NnZCNHAtaTEyNjBSMGxrYW9oZw?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-16T00:54:44Z",
+      "likes": 23
+    },
     {
       "id": "p_art_news_3524490668",
       "title": "Уорхол, Баския и Мураками под одной крышей: В Эмиратах открылся крупнейший музей современного искус…",
@@ -16,48 +49,15 @@
       "likes": 18
     },
     {
-      "id": "p_art_news_2679932109",
-      "title": "«Грибной» арт: в Петербурге выращивают произведения искусства - prospect.com.ru",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: prospect.com.ru.",
+      "id": "p_art_news_3434675288",
+      "title": "В Ирбитском музее изобразительных искусств открылась выставка французских гравюр - Культура-Урала.РФ",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Культура-Урала.РФ.",
       "emoji": "🎨",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNU1kZG9xbUo4T09yU0RXRmN4VFRpZWRFal8tdWJGV25PbU1KUzlNM3ROTEJCOEh0NWRwc0tqVVFwZHRwRUN4UE43M1oxNlluRjQ3SlZnSEgwQkpsZ2ZMd2s1ODBCU3piMVM4aXJocFdrbTdvc1lkQzlqN0swYlh1ajNlZzR3N0lRMks3ZUM2U0w3dGZCZnYzSlFPenlpSlpTc05LcmxPYw?oc=5",
+      "sourceName": "Культура-Урала.РФ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa3RFNE9Ha2JESXZuQk92U0Vkb3BjYXYyY1FNcHJDOTRhOHVuVzl3TTVIaE1paU9wVkdha1ViY3I2dWJTa3BzN0dsMXlIQ0JONjJBNVN5T1M5TVJkTEo4QWxBeUJKdWxqTWttRG5aOW5hb0RDX3I5dk5ZWkQ3dEdlYw?oc=5",
       "tag": "Искусство",
-      "publishedAt": "2026-12-15T18:53:13Z",
-      "likes": 7
-    },
-    {
-      "id": "p_art_news_566267521",
-      "title": "Выставка современной книжной иллюстрации в Главном штабе Эрмитажа - Куда сходить в Санкт-Петербурге",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Куда сходить в Санкт-Петербурге.",
-      "emoji": "🎨",
-      "sourceName": "Куда сходить в Санкт-Петербурге",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPalR6emF2em1ZTzBhODdYaHRFV1NfTWVIZ2wzQlF1Ri1pVERxdjg0czNqd2g1VFViekVfWEFITXNQVmVzVWNwUjc1QjJaNzd2Y1hVSmpXM3FZc3Byd3FXY2h5MlRyX0N1ZUJWRUYwU2ZxS0tzOHRFOHg3RlYwZk1zODlUb0R3VnJYNEhCWnR5TXBnUjNOYkFJQzhGY1hfdw?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-15T17:28:43Z",
-      "likes": 59
-    },
-    {
-      "id": "p_art_news_1381366690",
-      "title": "На Матисовом острове появится новая галерея современного искусства - Культура Петербурга",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Культура Петербурга.",
-      "emoji": "🎨",
-      "sourceName": "Культура Петербурга",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOFM5VVJhcHhVcGVSTDU2d1FzR1h3OW41SHJDaVI5YXZhcWFRU2hCVFUzYzRvMk40Q0ZMRHdWMnRqSVJTYjVIVllpR0VvVnVORHdoczEtYUpsQ3R6T05BdnhrUi1Hc1hZUWIwbEdJeG5mMGNCbG9ndUI2YWQ3d1VvU254NzRlU1Z1SzRUSERJMDU0ZEQxT0JWdGlMdnhwcW96T2d4VQ?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-15T16:11:52Z",
-      "likes": 3
-    },
-    {
-      "id": "p_art_news_2150219356",
-      "title": "В Музее истории Благовещенского собора открылась выставка «Место встречи» - Музей-заповедник «Казан…",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Музей-заповедник «Казанский Кремль.",
-      "emoji": "🎨",
-      "sourceName": "Музей-заповедник «Казанский Кремль",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSjg0T1l5dWNjTGpBSVpWb0RiVTYzSFFfLUc2XzRUX0pFS1VPYm4teFJ3YUJabzFDcnhJdWJ0REJuUjNxQk1yMkxUbnkydmpabGl6NFJybHA0QnZfRFZXS2s2NWxfUnZmeFJPTlNLT1l2YmhTTktjQUp2UXRObGFjRnAzcDRyTHBhUnFubkJ5ek5RZVRuZlN1X0F5ODRKWmcyS3NrMjZB?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-15T15:46:59Z",
-      "likes": 46
+      "publishedAt": "2026-12-15T20:13:14Z",
+      "likes": 82
     }
   ]
 }

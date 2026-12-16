@@ -1,9 +1,53 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-16T00:25:09.842112Z",
+  "updatedAt": "2026-12-16T03:42:08.458018Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_tech_news_386979192",
+      "title": "Китай может похвастаться 2D-чипами памяти, способными подорвать доминирование DRAM. - Vietnam.vn",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
+      "emoji": "💻",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeFp1NTdZNkh6aFJfeFVENkNlX3AwUnB6SFhQQ1VFc1ZRanFOMjRlWHBpVHM2d3ptVzc3eWVqM05QeHhNdElxa0IxNTVCY2paaDVXS2xCNmJZdkVGTWJmd0hsYjB0RlBpLXRvc3hCaEMycm95cm1pbXNPdnpkNHg3SGJoaUl0cDY4cnpPLWQ5WElVQQ?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-16T01:35:18Z",
+      "likes": 85
+    },
+    {
+      "id": "p_tech_news_3933998509",
+      "title": "43 тысячи ИИ-агентов на 5300 сотрудников: в Anthropic искусственный интеллект выполняет 41% сложных…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "emoji": "💻",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSVBHWDBTWXpGWm9PSU5sblR6OFM0TzM1WTA4a3hmTWlFbVptaU1uZ2Njd2IzM2hBTkMzZHY1c09fQnJKeVctVTc4cGhidmhjUHZKSGh1ci1mRGNhWnRmS191VGNIakNsVkpsMTdoZHVNU0RnWktocG01VHRwOUFJS2liQm5MU2JpZzVMdFk3UUhqbVlmVXJ4ZXNMbG1uRG9Fd19NRVF1ZGpoXzNDWGZRcWEyOEhtS1Y0T3NyaUgwSGczYU5PWUsyU3Q5LTQydjV1VEFaRElLZDM4Zw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-16T01:04:47Z",
+      "likes": 35
+    },
+    {
+      "id": "p_tech_news_561193895",
+      "title": "Физики ДВФУ превратили магнитный «шум» в вычислительную технологию для ИИ - vostokmedia.com",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: vostokmedia.com.",
+      "emoji": "💻",
+      "sourceName": "vostokmedia.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNTl0RVpTc1dROElERTk1ZHE5M2tGX0dqZ0o0STRVeHJBMnJEVTRMY0k1UEZ1MVh3Z1ZhU1Vuekp3VkJ6cG82Rmh0QlFENnVqSi1FQmlYOC1BSHozZW9FV1otSTRtUTUwQzlqSHZPaUdVZ2gtdUtFUjhxaWVRYVAzZTNVTnA0QkM0N1BmOGJhR3FzRXpuYzRxbGdGMkI5Yk1OQi1GZTY5NW1kQkk4ejExYUs0TlB3eWJmdkxVU3c4RGw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-16T00:35:02Z",
+      "likes": 82
+    },
+    {
+      "id": "p_tech_news_2797791266",
+      "title": "Первое устройство OpenAI отложено до второго квартала - Подоляка",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Подоляка.",
+      "emoji": "💻",
+      "sourceName": "Подоляка",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc0xqanNPUHdacWZMLTlRZzJYNmVOaU5sQUd1aHNKS1F1azYyYmdGUFpJNWpxcHFxN2V3NGFsal9La3FWLVJRX1M1UHUySGlYVE5DQWItZ1RyaWZkM3VCOVEzTG1rZkJ4WFVxTVprRE9pMUdLR2k1QzJlU1MtY0x4d3JB?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-15T23:49:45Z",
+      "likes": 22
+    },
     {
       "id": "p_tech_news_2341231438",
       "title": "Искусственный интеллект и вызовы, которые он ставит перед задачей национальной обороны в новых усло…",
@@ -14,50 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-15T23:33:39Z",
       "likes": 52
-    },
-    {
-      "id": "p_tech_news_1108576688",
-      "title": "DeepSeek представила ИИ-модель, обученную на процессорах Huawei и Nvidia - prospect.com.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
-      "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZHpoaDkzN1lBVXd2NndGbTNyVHlXYUkwU2pfRE9DQV9hcVByeFpRa3ZDOG0tTzd2cXNnRGp3enUyQi1VRlBTUnViMngtdU03RXAzaG5ocm04WER0RXZLdThvcDE2SDZDUEdMSjFMcEZpbi1zb01qeU5NSlhlcndXS0lpZ2FCbUVtdE52QVJJYzJjNmQwWHR0LWQ2cTh4VXM4QzZlNnc5bzg3THlYQVpJc0xSVjU?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-15T23:02:23Z",
-      "likes": 24
-    },
-    {
-      "id": "p_tech_news_1539783584",
-      "title": "Huawei прогнозирует скорое увеличение продаж ИИ-чипов Ascend в 10 раз - prospect.com.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
-      "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOazBNOVVxNlpSYl9fMzNLWEdYdXNzeFB5N0hkcUlaZF9UQ2dXbFZ1Q21GSU9Ub3A4Nzl1WUhsWnZHRjQ3OHhlZ3gwbnYxdGVfcmhnbWZiQ1IyUjk2cmk1N2hrRExMeHh2bFZmd2FwMlh6RGZRRExPYWNaYkhaZjBIN293UnNheWliVDE1eGJBVkRpc2E4emo0X2tQbmIwLU5GZ1NUVmZ3Q0lYNlJWVXdZZmZB?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-15T23:02:23Z",
-      "likes": 48
-    },
-    {
-      "id": "p_tech_news_1578524191",
-      "title": "Глава Apple признался, что ежедневно пользуется чужими ИИ - 365info.kz",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: 365info.kz.",
-      "emoji": "💻",
-      "sourceName": "365info.kz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GTEJ3TmlldmhCaUpwSnNJeWNHMnNoczQ5b012Q3RMNWNoTkk4YjQzS3QyU2ZQZXVBeTVsNzAxMG1obVZSeUJqMGtXaVFValNPQXpDY1VORUZnN2kyVnhUUFpDZDRveFFZeDRpWlV3?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-15T19:56:05Z",
-      "likes": 23
-    },
-    {
-      "id": "p_tech_news_1410173946",
-      "title": "Даже смартфон не нужен: Южная Корея запустила бесплатный национальный ИИ - Mixnews",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Mixnews.",
-      "emoji": "💻",
-      "sourceName": "Mixnews",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS2lHRFhJZ3M1Xzk2RVN4UkpLTjlNQm5WNzMteEE5NXhnRkZlOGlYcXFvaWxuWW82ODVJRG92VVhEbGc2ZzdHLU1vWXc1Qk9oM2VXTDZnU2hnSGhrRUN0WUpGaGFJbXUwb1V0aUVFX0JjOXZTSTQtMXMtZHhtdTRCUXVtLXd3dFBvQUQzVFlJQkJzV0hMVk82NG5SYjhFY1FXREp1TEprczJKNVZxTGd2RGp6V0dUZw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-15T19:01:25Z",
-      "likes": 55
     }
   ]
 }
