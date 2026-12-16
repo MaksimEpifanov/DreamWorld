@@ -1,9 +1,31 @@
 {
   "planetId": "p_fishing",
-  "updatedAt": "2026-12-15T19:30:46.500434Z",
+  "updatedAt": "2026-12-16T00:25:09.842112Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_fishing_news_1235695154",
+      "title": "Неожиданные трофеи приносит зимняя рыбалка на карася в Хабаровском крае - Transsibinfo",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Transsibinfo.",
+      "emoji": "🎣",
+      "sourceName": "Transsibinfo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORGNiSk1qME9PQ3NxUWo5aXJpT1VNZUgwWnVqZThBS3dyVGlRTEdNRl8xY1ZWZ1FJRmJFV243eExPR0JiZHhEd05SUU9PRXFJU1BEUndyelgyWnB1QzBvcExlU2F0T0ZPLXloSHk1YTR0MExibkc1OURCdzFtVF9aMTNmNkhtM3dHMjhBbFVzWlJPUFFhYWdfSnNpTkRiY3FaWVJ4LVZzVEdybE5MVkNsZzNLMGRkWUlOVGJSMzhYYWtfUQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T22:00:00Z",
+      "likes": 3
+    },
+    {
+      "id": "p_fishing_news_107267839",
+      "title": "До конца января в Чувашии введен полный запрет на вылов волжского налима - www.ntrk21.ru",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: www.ntrk21.ru.",
+      "emoji": "🎣",
+      "sourceName": "www.ntrk21.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPOFA3RnBIdGEzZ0VRbTVscjBjWXBNbG1zV3N2am1EZ0lhcmk1QzRyelVLTWJDTktZVDFPanNJRzY2ZXlJT1hwUm90MVNaUmxKbTgtT0JKbnc5bTU0OGpvRW5FT3l4OEpwV0FLWVZYU2N0VGEtREE1WW1qQThrWFQ2cU9EV0Z2ZjFHYmpkU0ZqSFdkUTc5MkJ2NFlLR0hHSFZiaXZUV0xxV3JqaG9xWGYyRWt4M0JyalBiNnFaODgxV2F5NDdOZHp5TDhTcm9vNUJJX21Dd3V3TUs1QkNBd3JDSklWQUp0RjR6Q2lGNURGS1JuS1laSngtUEFwUnN3RGE1V2UwcDlYa2swbkJoWEtxaW5XaXZQTTU5MGlqZmRpc0tXTVltZGl2OTNZakN3RlNDQnh3Qm5DT3NKb1VZcF80NmRLMnVQZlNDVmc?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T21:56:31Z",
+      "likes": 34
+    },
     {
       "id": "p_fishing_news_498291676",
       "title": "В Астрахани и Калмыкии рыболовам-любителям запретили вылов щуки - ВФокусе Mail",
@@ -16,6 +38,17 @@
       "likes": 47
     },
     {
+      "id": "p_fishing_news_3596517443",
+      "title": "В Чувашии с 15 декабря запретили ловить налима · EIA - eia.media",
+      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: eia.media.",
+      "emoji": "🎣",
+      "sourceName": "eia.media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOHdCczIwcEE5RDE4MUJvZnppdFlxb2lyRXJoODRJa091SE5XZV9aSk9OWnlTV3FNYTJvSWpGM0pPcnkwdVl5VmpzV2dtWnNPMkJFWEZJQm5TLUNjb0JNb1cwWFhMcUNOLW43eVljY0xGckg0bzB4YjZJblZDNy1PX0Nyc0NFdElCUkE?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T16:27:20Z",
+      "likes": 8
+    },
+    {
       "id": "p_fishing_news_717656502",
       "title": "В Чувашии до конца января запретили ловить налима - Чебоксары Live",
       "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Чебоксары Live.",
@@ -25,39 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-15T14:23:20Z",
       "likes": 3
-    },
-    {
-      "id": "p_fishing_news_481474247",
-      "title": "В Чувашии запретили ловить налима до конца января - pgn21",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: pgn21.",
-      "emoji": "🎣",
-      "sourceName": "pgn21",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0zUFc0TURXU3lmWFJBVEZfYVNjSG5QNDc4bU14SVFwTkdVSl84djFVQjM3dGxwZUlfM2NkSDIxZTBfdw?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-15T13:40:00Z",
-      "likes": 33
-    },
-    {
-      "id": "p_fishing_news_1485179094",
-      "title": "Рыбакам в Чувашии пригрозили крупным штрафом за вылов важной рыбы до конца января - PG21.RU",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: PG21.RU.",
-      "emoji": "🎣",
-      "sourceName": "PG21.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1nWFViUC1kaUItOUdoZjdaWDh2bFNsOHBIbHFGMHd0ZV9nbE84NHFKZnJmMEJlSGVuMUJsVGVscW8?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-15T13:30:00Z",
-      "likes": 58
-    },
-    {
-      "id": "p_fishing_news_364871986",
-      "title": "Больше трески, доступнее пикша: какие квоты на вылов рыбы 2027 порадуют жителей Севера - Районные в…",
-      "summary": "Тихие рассветы у воды, рыбацкие истории и азарт хорошего улова. Источник: Районные вести.",
-      "emoji": "🎣",
-      "sourceName": "Районные вести",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcDZ0UlFMMGJVTVhzdm9QR2k4NzUtdkdVZWRQM0VyZHJrbnVseU14Z3drTnhmSDY0X013VldMZDY2VjFoeTl0OXphWFczaThxNFNzQS1qaEpCSWZ4bC1xaUpYeWgxbXQyUEtuZjY2VFB5NUtxazlGakFGSDdENzFxUVZKM2hXRXItY3lGTUoyakxWakVPVTR3ZlZ1dVprZ0cxM1FfSENhbUpaNk5TVEtpSG9fdVJhRk1VbFd4c0V3?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-15T11:25:10Z",
-      "likes": 42
     }
   ]
 }

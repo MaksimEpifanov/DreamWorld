@@ -1,9 +1,20 @@
 {
   "planetId": "p_gardening",
-  "updatedAt": "2026-12-15T19:30:46.500434Z",
+  "updatedAt": "2026-12-16T00:25:09.842112Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_gardening_news_722577078",
+      "title": "Огурцы не превращаются в кабачки за пару дней: эти 8 гибридов выручают дачников выходного дня - New…",
+      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: NewsInfo.Ru.",
+      "emoji": "🌱",
+      "sourceName": "NewsInfo.Ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13cnNmOFd2YXR0R01aMm5WUzQyTFdrVm40VnQzNmVYV1FtTWt6WWFQNEo2am1oTnVVUGZ1SElHTVlzeFMtM0lBNE1QdUpPRGE1N1lYcDBXdDhxTWNLQTNVNnVBSHAzNHhVQlRaeGVIaEREU0l20gF6QVVfeXFMTlRYbnpSR3dvMVJPenJIQkpQU0FDSXJKOFpEQkRySXd0SUxYRWtrWXN6alFpaHVYeDBqeHFIYTRQWGR4QXdaNURxRENmTkVPZm1CQXlzM1JCZFlqV1NVRDgteG5BNW41Sl8xNk5QdTJsRzFfSTBrcFV3Rmc?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T19:52:30Z",
+      "likes": 83
+    },
     {
       "id": "p_gardening_news_3480368718",
       "title": "Кабачки заваливают урожаем даже на маленьком участке: 3 компактных сорта, которые стоит посадить в…",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-15T08:24:00Z",
       "likes": 71
-    },
-    {
-      "id": "p_gardening_news_957469995",
-      "title": "Лунный календарь садовода и огородника на 15 декабря 2026 года - Погода Mail",
-      "summary": "Комнатные растения, дачный огород и секреты ухода. Источник: Погода Mail.",
-      "emoji": "🌱",
-      "sourceName": "Погода Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4QVE5dFBEd0FUanhiVTd3cVVsMl9RVHhTV293QmRWbDNKN0RxallXZG1acVQ2VWNmWE9OOGRMdmx4bHZxVXo0UDVvc1N2QQ?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-15T03:00:05Z",
-      "likes": 31
     }
   ]
 }

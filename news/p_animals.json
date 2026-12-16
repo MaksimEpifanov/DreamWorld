@@ -1,9 +1,20 @@
 {
   "planetId": "p_animals",
-  "updatedAt": "2026-12-15T19:30:46.500434Z",
+  "updatedAt": "2026-12-16T00:25:09.842112Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_animals_news_1600563301",
+      "title": "У собак выявили пять типов личности - BB.LV",
+      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: BB.LV.",
+      "emoji": "🐾",
+      "sourceName": "BB.LV",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcnlqbnphUlFZZFpGNXVKY0k2OGJNWGc2N2JtQUNYM3FIdXJya2VnbVg0YTBGbXJ2Rk5BbVpTcEttNmxrb2xpcVR2Z0djOHN2UXdGdnYtdTRGai13RzJsS1FhNnk0RExKOTRuOHRIcDJkTTRPUFBnekREdFdVR3FuMk1IZ9IBiAFBVV95cUxQVnlqNE1od29hbXQ1a09IVkFMV1NiUUhXR1NVa1BNZ1hnSlVtTVk2LTBVQ3RHa1JUeUhHQ0l1Y3VXMnN2dkhvdWgzVWEtdWRhNTlkRFo1UWJCN3M4SDBneGV4U2NHWWQzcFkwNmg3SHVad3U1RDRkZ2Y4LWlOM3FLUjg5SzBsQ2hy?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T20:37:11Z",
+      "likes": 81
+    },
     {
       "id": "p_animals_news_3882897900",
       "title": "Школьники из Видного напечатали на 3D-принтере подарки приюту для животных - Radio1.ru",
@@ -47,17 +58,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-15T12:50:40Z",
       "likes": 91
-    },
-    {
-      "id": "p_animals_news_340439612",
-      "title": "На вакцины для животных: предновогодняя «Баражка» вновь объединила карагандинцев - Новое Телевидение",
-      "summary": "Питомцы, спасение и забота о тех, кто рядом. Источник: Новое Телевидение.",
-      "emoji": "🐾",
-      "sourceName": "Новое Телевидение",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQampFUUhpa2tRTGtsZjYwVFhMQnhIQXFVUFVhb0IzeUo0SllYejhaVlk1ZXQ5U0FmUXZQTm9vWGRMUmVRQWV4SHkxd1BLWGZTbTJhY1VlT0pqRXptLVBBbUN6VVRJYjQ4VWJFZXVGZ0xFQWdGRURvUVV1MkpjMmJEdVQ1SzV2ZlJJajJLVDcxdlhlUUlpZUhGSVNRcDlMWTc2dlE?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-15T11:41:52Z",
-      "likes": 73
     }
   ]
 }

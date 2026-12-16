@@ -1,19 +1,30 @@
 {
   "planetId": "p_music",
-  "updatedAt": "2026-12-15T19:30:46.500434Z",
+  "updatedAt": "2026-12-16T00:25:09.842112Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_music_news_3283275937",
-      "title": "Группа «Инкогнито» выступит в клубе «Космонавт» 16 декабря - spbdnevnik.ru",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: spbdnevnik.ru.",
+      "id": "p_music_news_2335878474",
+      "title": "«30-летие дебюта»: Ким Ёну, сегодня (16-го числа) — новый альбом «Reverse» спустя 8 лет - 스타뉴스",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: 스타뉴스.",
       "emoji": "🎵",
-      "sourceName": "spbdnevnik.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdU8yNEE0Q1pFeFg1bnlNWVlsNVNvbU1QTEVLZXlKODNPTFRxVGFCdlJKTjBxSDFrU1U3SEhKNFB3OWZIQ3VpWWtxNVBHZ2FqSHZoVjlmb3RYaV9NNjNabXotNzZRQW1VOXFNT0FkcGJSRndraGpYd1VzWWM4X2YzMUxWS3VDZWhib2xHd18tNDlRR0wzSlRpag?oc=5",
+      "sourceName": "스타뉴스",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91MktxYmdhRkQ3aU54U1hIalFnSk8xVEEwclQxa2ZnblJsWDl6cDl4TExwdmhXYVoyM19uc2hnaUd4WEp3MUdYbW16V0libE40T2JJeTZzNVhJT3gtNk90ZmNfbDMtOC1SZlpXSnRVc1dpU19pWTZwWA?oc=5",
       "tag": "Музыка",
-      "publishedAt": "2026-12-15T14:03:14Z",
-      "likes": 44
+      "publishedAt": "2026-12-15T22:56:42Z",
+      "likes": 42
+    },
+    {
+      "id": "p_music_news_838798453",
+      "title": "«Эмоции» в сторону: Scally Milano с новым альбомом и старыми словами · EIA - eia.media",
+      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: eia.media.",
+      "emoji": "🎵",
+      "sourceName": "eia.media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZlJob0xNWXI1emdmUDZhaGZzUGR4cVZHdDNLbzN2LWRFb1JhcklWc2tfRWdrM2NCVUhoTXE3dE1zSlFhSG9JTGdKUDZEcjRFakE5NnpaeUptcExFZTN5cW5NdVNCZ3NfdEJpWWxJTWZ3Y3E3STNDcHg0cGxlQ29hUkF3cnlHNDkzZXVLZTZ2b093SW1QT1N1NTBpVXV4NG8?oc=5",
+      "tag": "Музыка",
+      "publishedAt": "2026-12-15T17:07:40Z",
+      "likes": 12
     },
     {
       "id": "p_music_news_2399977486",
@@ -47,17 +58,6 @@
       "tag": "Музыка",
       "publishedAt": "2026-12-15T09:55:59Z",
       "likes": 39
-    },
-    {
-      "id": "p_music_news_631547560",
-      "title": "ANNĒ выпустила дебютный альбом на Mutual Rytm - DJ.RU",
-      "summary": "Плейлисты, концерты и разговоры о звуке. Источник: DJ.RU.",
-      "emoji": "🎵",
-      "sourceName": "DJ.RU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBITWZhWkdxQUtzUFM3Sjhibm1ob2FBRWVHV0pRT1owVlF5Skx0MWhBOXk4QWdNaHdHZTBpODRqdTl4OHdrMG5seUtOeWJhQmNCY0s2bkNFYy1UMzQxNVNMR1A2a0xkSV9pdWVPVGJiZThhTmhuWGR3VW1YVG4?oc=5",
-      "tag": "Музыка",
-      "publishedAt": "2026-12-15T09:30:02Z",
-      "likes": 69
     }
   ]
 }

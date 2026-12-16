@@ -1,9 +1,20 @@
 {
   "planetId": "p_cinema",
-  "updatedAt": "2026-12-15T19:30:46.500434Z",
+  "updatedAt": "2026-12-16T00:25:09.842112Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cinema_news_1130630994",
+      "title": "Пламенный привет: легендарные и необычные драконы в сериалах и кино - Кино-Театр.Ру",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
+      "emoji": "🎬",
+      "sourceName": "Кино-Театр.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2Q2k0MmhyUE1iWGlxSmpHb2pLb1FVeXpBRExtZmV6cEZMWS1reW5qLWExNlRCZFhvQ19KcHJyZmdoTmx2ZTRNVXlpbkc2LU9hMEhxeC1WX29xejRQ0gFiQVVfeXFMTWxRcVpGSHBNTWhoZl83WmM4Qm8xSS1wbjZEVTN3Y095MS1TRWFqMG40ZEJtVWdyVzhjdzdtWmd2OEhpZ2NDNTJMSXoyWXJ6Y054Q0d0VUstaFlRQnVmXzNKQ3c?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-15T20:50:27Z",
+      "likes": 26
+    },
     {
       "id": "p_cinema_news_4247562828",
       "title": "Фильм «Новая Эра» с Сэмом Уортингтоном и Девой Кассель выйдет в России на Новый год - prospect.com.…",
@@ -27,6 +38,17 @@
       "likes": 17
     },
     {
+      "id": "p_cinema_news_2360585984",
+      "title": "Майка Монро помолвлена с бывшим мужем Арианы Гранде - Кино-Театр.Ру",
+      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
+      "emoji": "🎬",
+      "sourceName": "Кино-Театр.Ру",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UT1UtdF9DY1VUSmw4a205b2tuT0NRRHMteUZBQ1ZMcWVBZnUwOXJodlotcnRKTUQ2bjQ0WHBXZzB4M3VxVUMzcmhnZnpZaTB1V0FSN0VnaUFlMzlmbDBPVjZqOUFWcGZtZXBr0gFwQVVfeXFMTm9oS3RrVlA0ZEd6M01lOXU4VU9UVlp0SU5xQy16TTczTFdlSF9hSmFJUWZGamQ4MW54dDVhSDFYcGdmaS1xVWpoWnh4c1JVYUJYVjFlXzh3R2pua2tSZG1kVVdEREttczhLMzctNW1Sbw?oc=5",
+      "tag": "Кино",
+      "publishedAt": "2026-12-15T17:30:07Z",
+      "likes": 42
+    },
+    {
       "id": "p_cinema_news_41838504",
       "title": "Театральный урок: Сабина Ахмедова, Юрий Чурсин и Марина Ворожищева - Кино-Театр.Ру",
       "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
@@ -36,28 +58,6 @@
       "tag": "Кино",
       "publishedAt": "2026-12-15T16:45:11Z",
       "likes": 42
-    },
-    {
-      "id": "p_cinema_news_2769807819",
-      "title": "Карина Балашова, Алексей Вакулов и Владислав Терских снялись в мелодраме «Жизнь по расчету» - Кино-…",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: Кино-Театр.Ру.",
-      "emoji": "🎬",
-      "sourceName": "Кино-Театр.Ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qa2dyQXNNTUk4OERkd2xocnZNbGpzal9NMEc3a0hRbEo3UGlXZENZYnBadzV1OURUV3VQbEVPUXhmeHRNRGFRQzdnV2pxbU5iSVlMNmFna0JwZmFUQ29pbFJpOE_SAWpBVV95cUxOU0huaG9KYlIzRC1DU195ODZnMDI4Wjkwc3AxSnNnemNwMU9kZThpdlJkZmNVRzEzUGxJLW84TTJWcFlkaW1RMzlwNnRCVmNNUUJPRFBaaDNDcjRIZ1NwcTk2S2trcm9uSDl3?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-15T15:23:13Z",
-      "likes": 31
-    },
-    {
-      "id": "p_cinema_news_2741839472",
-      "title": "Новости - После премьеры новых «Мстителей» мнения кинокритиков разделились - РЕВИЗОР.РУ",
-      "summary": "Киновечер, громкие премьеры и споры о классике. Источник: РЕВИЗОР.РУ.",
-      "emoji": "🎬",
-      "sourceName": "РЕВИЗОР.РУ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOb08zZ0o4Z0VBd3NLZ3JLWjMzZlY3cFlUdkc5Qnh1TWRtYXZqNU5MNkRidHFDNUJFRjF2V3pHY1VOZWVpVVVvVjhtWmtseHd3a1pjTnMyc3hmMVI2Rk9JbGFMTExzel9IcVdGMDJUSUhNTHJqOHNqdG14ZVBHZV9ZR0lONW81NnRWaHc?oc=5",
-      "tag": "Кино",
-      "publishedAt": "2026-12-15T15:03:40Z",
-      "likes": 28
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "planetId": "p_volunteering",
-  "updatedAt": "2026-12-15T19:30:46.500434Z",
+  "updatedAt": "2026-12-16T00:25:09.842112Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
@@ -14,6 +14,17 @@
       "tag": "Природа",
       "publishedAt": "2026-12-15T17:40:40Z",
       "likes": 92
+    },
+    {
+      "id": "p_volunteering_news_2688947063",
+      "title": "«Лидеры Нижегородской области» реализовали ещё 58 социальных проектов - xn--80ajchbgb0ac6bd4e.xn--p…",
+      "summary": "Помощь людям, приютам и природе. Источник: xn--80ajchbgb0ac6bd4e.xn--p1ai.",
+      "emoji": "🤝",
+      "sourceName": "xn--80ajchbgb0ac6bd4e.xn--p1ai",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT1AzSDJEeXdDSktLOU1ia3hFYWs4aVRCdDJhMVFreE1GNHdmVWhFQ1hjUWNqNW9iWTA4RmpITlc2ZlQybEc3RC1mejM4T0Q5ck81YjFQTFVmVDNJSHJTdGdDNjdNeEdVS1NrV0pVb2c0eE4wNmJZMElzcTQ1clROcy1BWWZwU1BGdnNrT3NFUmhkdzNzVl9lN1QzN243TGY3Y1J0Z2h6Y1JlaTlvRHpkUw?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T16:43:46Z",
+      "likes": 22
     },
     {
       "id": "p_volunteering_news_2753728326",
@@ -38,26 +49,15 @@
       "likes": 80
     },
     {
-      "id": "p_volunteering_news_704815711",
-      "title": "Видео - В Тихвинском районе чествовали волонтеров - Тихвин on-line",
-      "summary": "Помощь людям, приютам и природе. Источник: Тихвин on-line.",
+      "id": "p_volunteering_news_150621930",
+      "title": "Записки Деду Морозу: в Лотошине волонтеры собирают подарки для пожилых людей - REGIONS.ru",
+      "summary": "Помощь людям, приютам и природе. Источник: REGIONS.ru.",
       "emoji": "🤝",
-      "sourceName": "Тихвин on-line",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5fejFKdVRHc3BFWXRwN1JuUWo3a1hNd1pNRGVtWVE5N3JMdjRQSWUzR05TY3l2a08xZGRTUjFVb1VKdk9nUnI4?oc=5",
+      "sourceName": "REGIONS.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX0JMajNhbkRTZkhWUlF5a0dvNVZFWjVuWWhWWktSR1NsQkJkZkV5RUl3RDBxMTdLRnpWb2pPQ1lMcUx3QW1DVS05VGNvV0JYWmdzYVJ0dHRqQkVlMHBtSEdJY2dxNUxKOFJ1YUFmcE9MUnF4QUxzbFlDVjdWTlQ5cVh3VWpSUTFkRFNLcm92ZzU1R0NXbGIzR0JfUEtIMlUtMzNqeVVYcm56cmd2VXFxQVU3ODlGOTJo?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-15T10:02:07Z",
-      "likes": 31
-    },
-    {
-      "id": "p_volunteering_news_3195307864",
-      "title": "Волонтеры фонда «Еда днесь» собрали в Москве более тонны продуктов за три дня - Агентство социально…",
-      "summary": "Помощь людям, приютам и природе. Источник: Агентство социальной информации.",
-      "emoji": "🤝",
-      "sourceName": "Агентство социальной информации",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWlJmX012UXNSenBGSG0xWVU5N2NFX0E1V2YyMGJtajhoQzhYcWlqTGFuOUN0MFYzSS1RTjExMGE1WDdPOG5QU2VQemRWNHAzUW53aWExdG9qemZTajR2NFVmTWdzbUpfREFOQkVfT1ByY1Zud2Z1UnVTaDhRNzZQNWdiSjVFQk1XX1UwRXZXMlV0a1FZYjA2TnZERkZqUldHOHd3bXVSREpOX2lPeFNrSU10NA?oc=5",
-      "tag": "Природа",
-      "publishedAt": "2026-12-15T09:26:31Z",
-      "likes": 59
+      "publishedAt": "2026-12-15T11:32:00Z",
+      "likes": 10
     }
   ]
 }

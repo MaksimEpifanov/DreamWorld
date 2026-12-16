@@ -1,9 +1,53 @@
 {
   "planetId": "p_tech",
-  "updatedAt": "2026-12-15T19:30:46.500434Z",
+  "updatedAt": "2026-12-16T00:25:09.842112Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_tech_news_2341231438",
+      "title": "Искусственный интеллект и вызовы, которые он ставит перед задачей национальной обороны в новых усло…",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Vietnam.vn.",
+      "emoji": "💻",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMHlDWG0wdzlxdmFqdmlrNDUzb0g5TGJaNGtLOXlIdTc0eFI1WDZubFBOVzRkRkhUZTRNTWlIUnBuOFlIc1IzSVU2VU8tOWVOOTRnbUJlR3QwN21xMVFCdjlhdEZ5T1ZfdnhnM2VmOFZuYXp2SHEtUHhQMGFieHJCRFdNTDRSNXUzUVUyWnFKOGR3amtpWDRPUERTSHpaZ3RFSVFNaV9Eem5WY1RHTjZNVUNvVmtEZW43Z2U3QWU1aG1aaEhSSEpUcjF5S3djUXAwNms0S0ZEY0tVSk9PMEl2WlFwWmpVdXVLQ3R0c3pGWGtIRTVLeFZBOA?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-15T23:33:39Z",
+      "likes": 52
+    },
+    {
+      "id": "p_tech_news_1108576688",
+      "title": "DeepSeek представила ИИ-модель, обученную на процессорах Huawei и Nvidia - prospect.com.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "emoji": "💻",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZHpoaDkzN1lBVXd2NndGbTNyVHlXYUkwU2pfRE9DQV9hcVByeFpRa3ZDOG0tTzd2cXNnRGp3enUyQi1VRlBTUnViMngtdU03RXAzaG5ocm04WER0RXZLdThvcDE2SDZDUEdMSjFMcEZpbi1zb01qeU5NSlhlcndXS0lpZ2FCbUVtdE52QVJJYzJjNmQwWHR0LWQ2cTh4VXM4QzZlNnc5bzg3THlYQVpJc0xSVjU?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-15T23:02:23Z",
+      "likes": 24
+    },
+    {
+      "id": "p_tech_news_1539783584",
+      "title": "Huawei прогнозирует скорое увеличение продаж ИИ-чипов Ascend в 10 раз - prospect.com.ru",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
+      "emoji": "💻",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOazBNOVVxNlpSYl9fMzNLWEdYdXNzeFB5N0hkcUlaZF9UQ2dXbFZ1Q21GSU9Ub3A4Nzl1WUhsWnZHRjQ3OHhlZ3gwbnYxdGVfcmhnbWZiQ1IyUjk2cmk1N2hrRExMeHh2bFZmd2FwMlh6RGZRRExPYWNaYkhaZjBIN293UnNheWliVDE1eGJBVkRpc2E4emo0X2tQbmIwLU5GZ1NUVmZ3Q0lYNlJWVXdZZmZB?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-15T23:02:23Z",
+      "likes": 48
+    },
+    {
+      "id": "p_tech_news_1578524191",
+      "title": "Глава Apple признался, что ежедневно пользуется чужими ИИ - 365info.kz",
+      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: 365info.kz.",
+      "emoji": "💻",
+      "sourceName": "365info.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GTEJ3TmlldmhCaUpwSnNJeWNHMnNoczQ5b012Q3RMNWNoTkk4YjQzS3QyU2ZQZXVBeTVsNzAxMG1obVZSeUJqMGtXaVFValNPQXpDY1VORUZnN2kyVnhUUFpDZDRveFFZeDRpWlV3?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-15T19:56:05Z",
+      "likes": 23
+    },
     {
       "id": "p_tech_news_1410173946",
       "title": "Даже смартфон не нужен: Южная Корея запустила бесплатный национальный ИИ - Mixnews",
@@ -14,50 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-15T19:01:25Z",
       "likes": 55
-    },
-    {
-      "id": "p_tech_news_531507451",
-      "title": "Теперь без главной фишки: в смартфонах Nubia NaviX Ultra и M153 отключили функцию GUI Agent - iXBT.…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: iXBT.com.",
-      "emoji": "💻",
-      "sourceName": "iXBT.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVW5JQXJpTFplRjB5U0hzSGxrZk1QYk85V2prYUJINFV4Y1g0SlFBYkZrampMYTlIV1pmWjJUYmgwbEt1b2xRdHZLYm9vcGFmRVh6RnB5V29WN0Uwc1JiS3pQMlFaRC05WFh6QzBZZVZWd3BJRmFhUnlLWmFZclJRQ2VJQ2NURGlNdEU2Y2VkOGhJcWlxOXJJOW1KV2NRRHUzaXo2UHpOaVBzOW1NYmRhakpQemN0R3BFWks4NVh2eENDRzdMX0dTZFVMbmYycUI50gHQAUFVX3lxTE1VbklBcmlMWmVGMHlTSHNIbGtmTVBiTzlXamthQkg0VXhjWDRKUUFiRmtqakxhOUhXWmZaMlRiaDBsS3VvbFF0dktib29wYWZFWHpGcHlXb1Y3RTBzUmJLelAyUVpELTlYWHpDMFllVlZ3cElGYWFSeUtaYVlyUlFDZUlDY1REaU10RTZjZWQ4aElxaXE5ckk5bUpXY1FEdTNpejZQek5pUHM5bU1iZGFqSlB6Y3RHcEVaSzg1WHZ4Q0NHN0xfR1NkVUxuZjJxQjk?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-15T18:32:14Z",
-      "likes": 77
-    },
-    {
-      "id": "p_tech_news_1075184615",
-      "title": "В Китае начали выращивать человеческий «мини-мозг» на кремниевом чипе - prospect.com.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: prospect.com.ru.",
-      "emoji": "💻",
-      "sourceName": "prospect.com.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSnJMUFJyRk4tdHFSaS05eXJqVzdyc2tpcEN6Si1mVE82bnFST2FDZmJiTk14R0pSVGVDSzJiU1otaWNOTVlaaXpGZXhyTXFBZktRWGJSYld5Znk0VzB2aTJhSTJFSWQ0UkFxZmtLaDVOMkxEWVpObDNJQ2lNdHAxYXdMTzh6YkQxU1hyTzlnU2YtRWV4M09EakgxcHlPRDZ2cml1YlpyNVpKWE51ajUwVnJaOA?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-15T17:32:16Z",
-      "likes": 12
-    },
-    {
-      "id": "p_tech_news_1570307722",
-      "title": "Смена CEO, умеренные капзатраты и рост сегментов подняли акции Apple - Techora.ru",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Techora.ru.",
-      "emoji": "💻",
-      "sourceName": "Techora.ru",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Eb1hkZHVrZHhZWHFSRnlYTlVHTWp0dmtwbDBHSDVBZjU4STR3eVplLWdmVlJyVXowcmhtV2pMa1BVaDZ4YXZKTHNyMUh5RDFWS3M5ZE05ZWMyam8tWmdOX3Vxenk2dFZzNExqanN0TXQ4d1cwSkQwdTBxOWg?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-15T16:56:27Z",
-      "likes": 39
-    },
-    {
-      "id": "p_tech_news_634460208",
-      "title": "Более 10 гигабайт в секунду: Samsung раскрыла характеристики памяти для смартфонов нового поколения…",
-      "summary": "Гаджеты, код, ИИ и стартапы, которые меняют мир. Источник: Press.lv.",
-      "emoji": "💻",
-      "sourceName": "Press.lv",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcFpmbzF1OE5aWnNxa2FnYzA1U0k1MlBTOC0zbnhQSHh3ZDBSazBrdnI2X1NmRUN1YjdZLW9WeUJzaE5QR1dtcExVSmZWa0hZcEItN2dvMTZhTHNSUW1VNUlIa1ZmWlJvN29rcG55TmY3SWlBeWJWX1FSdTZQb196cC02NGZxajZqNFlWVWt2VkExeVdhVUg5TVVZRjJZTEx0WDg1ZThCTDVxVGoxM0ZOVHM0aHk1YlRsM1dqTmJ0Mm8?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-15T14:34:56Z",
-      "likes": 3
     }
   ]
 }

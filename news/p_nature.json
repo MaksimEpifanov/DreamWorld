@@ -1,9 +1,20 @@
 {
   "planetId": "p_nature",
-  "updatedAt": "2026-12-15T19:30:46.500434Z",
+  "updatedAt": "2026-12-16T00:25:09.842112Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_nature_news_736164431",
+      "title": "Казахстанские заповедники за годы Независимости стали центрами науки и охраны природы - Inbusiness.…",
+      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Inbusiness.kz.",
+      "emoji": "🌲",
+      "sourceName": "Inbusiness.kz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMHNBMEVWRnF0aW1NdWdraTZSTW9wdFdHMzF2R3FBUWlVWHowNFhWdDJ4QjhRd2w3bkN0SHc0Sy0xa2JzQ2JGR1BDYnhaVWNFY2ZFYzRweXZfXzV5WUZ0VzFKWlVVdC04RzVmOHZON0R3eE1pQjA3V3JVUW4wSWhWeGtTRWx6WTdqN20xYUZPRURyaW1nSkc5TjBoU21VYkU1ZEUtbjh2VVRyV3JmUEJUcDZtQnplQQ?oc=5",
+      "tag": "Природа",
+      "publishedAt": "2026-12-15T23:30:00Z",
+      "likes": 27
+    },
     {
       "id": "p_nature_news_484496407",
       "title": "Дикие животные заселяют запретную зону Чернобыля - DW.com",
@@ -12,7 +23,7 @@
       "sourceName": "DW.com",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcUFjNENmc2JKTnI3YzNSdmllV0ZHY1VqOHRnTElXVzdnYUNzY3M5QWtrU21VYzJWTEszb3VRS0xzTXA5MmZwTDRCODFEeE00QUNNOFJ0T3hTRWVCWHZ1YkhqWkNPampCTUkzSmJzQ3c4MkJwVnZGeUlpc0syVmVSUkQ0aUJZRmZq?oc=5",
       "tag": "Природа",
-      "publishedAt": "2026-12-15T04:04:42Z",
+      "publishedAt": "2026-12-15T12:02:40Z",
       "likes": 74
     },
     {
@@ -25,39 +36,6 @@
       "tag": "Природа",
       "publishedAt": "2026-12-05T02:43:00Z",
       "likes": 84
-    },
-    {
-      "id": "p_nature_news_3656033550",
-      "title": "Место, где нет толп туристов: удивительный заповедник Чехии, о котором мало кто знает",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Pravda.",
-      "emoji": "🌲",
-      "sourceName": "Pravda",
-      "sourceUrl": "https://www.pravda.ru/news/travel/2171892-slavkov-forest/",
-      "tag": "Природа",
-      "publishedAt": "2025-02-05T00:25:00Z",
-      "likes": 16
-    },
-    {
-      "id": "p_nature_news_1439196228",
-      "title": "Российский заповедник объявил о начале экскурсий к зубрам",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Lentaru.",
-      "emoji": "🌲",
-      "sourceName": "Lentaru",
-      "sourceUrl": "https://lenta.ru/news/2023/11/08/rossiyskiy-zapovednik-ob-yavil-o-nachale-ekskursiy-k-zubram/",
-      "tag": "Природа",
-      "publishedAt": "2023-11-08T06:35:00Z",
-      "likes": 38
-    },
-    {
-      "id": "p_nature_news_2243966649",
-      "title": "Сихотэ-Алинский заповедник запустил первые в России ночные экскурсии",
-      "summary": "Леса, горы, рассветы и бережное отношение к природе. Источник: Lentaru.",
-      "emoji": "🌲",
-      "sourceName": "Lentaru",
-      "sourceUrl": "https://lenta.ru/news/2023/07/11/night/",
-      "tag": "Природа",
-      "publishedAt": "2023-07-11T07:41:00Z",
-      "likes": 60
     }
   ]
 }

@@ -1,9 +1,31 @@
 {
   "planetId": "p_reading",
-  "updatedAt": "2026-12-15T19:30:46.500434Z",
+  "updatedAt": "2026-12-16T00:25:09.842112Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_reading_news_2855367515",
+      "title": "В День башкирского языка в Уфе представили новые книги об Акмулле - prospect.com.ru",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: prospect.com.ru.",
+      "emoji": "📖",
+      "sourceName": "prospect.com.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRXNlRVlDbjV0eV9HZWpWRmhvOHZ0aWdVYmk4Z29QVkZlVVdZT0xJa3lHeUFiUlZWLTF4cjE3T0FSM282bkFBUERKUjctX2t5bUhaZDNpOUg0N0dXMjNyNjZMcnI1QUpSdU95MHBpM0o5SUFjVE0zQlJnUzNqcTRvOW9SWmg5NDR3WXJLSlRKeG52NFFlMXJ2dG1GaE9WTFU4aWNXQ3V4c2JBWm9P?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-15T21:31:23Z",
+      "likes": 81
+    },
+    {
+      "id": "p_reading_news_2262115974",
+      "title": "В Красногорске и Домодедове книги доставляют в пункты выдачи - ГИПОРТ",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: ГИПОРТ.",
+      "emoji": "📖",
+      "sourceName": "ГИПОРТ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPakJSV1RWa3hFWDhiUTNRV2MxU3hJZllOTkdLNFBKSXhnaFQ1LWtWekFFR1cyRFhTMFJxcHRSVnY0NnBJZTVHbUpRN3hDSmJfMVZKTTNuZmdKY29rbnRybFRhSDV6UmFpd185SlFPX0Mzb2UtMGl3WVgyc1lWaU1hZFJVYVozal93VnQyWW9HcWZ0RnVtZWllempn?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-15T19:47:54Z",
+      "likes": 15
+    },
     {
       "id": "p_reading_news_4131192089",
       "title": "Библиотека вернула книгу спустя 43 года просрочки - https://dungen.ru/",
@@ -16,48 +38,26 @@
       "likes": 19
     },
     {
-      "id": "p_reading_news_1522771843",
-      "title": "Эпическая книга о Кубинской революции. - Vietnam.vn",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Vietnam.vn.",
+      "id": "p_reading_news_1672647503",
+      "title": "На Ставрополье издали книги местных авторов тиражом 4,2 тысячи экземпляров - Портал Северного Кавка…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Портал Северного Кавказа.",
       "emoji": "📖",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11ZTRIamozVThZektFOVU2QTJ3NTJfckZFVVRNZnFScUFfWUxONkpCcjlrYXJFdWZKTWlzcFZJN2M4dS1na1VRLXV1eVY0YjNqMFUtd1J6WXZKY0NaMlk3cWRVZGxES1pEWDI3ZzVMZWhUSjhkU2VlaUNzM241MEk?oc=5",
+      "sourceName": "Портал Северного Кавказа",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNDdfSmJ0ZHIzRllCUkpPR0k0QVlVYlFTempxdFd2VUhLTjM3clNvRUp5ajhJM1dhYXZwYUw0eDNERE9Rc3M0TERIY0k0X2p5Q3ZJOEdPS29VcC00bmhqZ1VEZk96RlV2cXBJazFaVk5BY0dJZ1NFUEZmT095ZlVrTnBpYVdfdE1VSjRpb2NJb1pCQ2FNZTAtck1jT0YycHZDWXV5QWtVTjZSZw?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-15T16:31:36Z",
-      "likes": 64
+      "publishedAt": "2026-12-15T17:00:24Z",
+      "likes": 62
     },
     {
-      "id": "p_reading_news_3681357687",
-      "title": "Яндекс Книги: Интерес к «Грозовому перевалу» вырос более чем вдвое - RTVI",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: RTVI.",
+      "id": "p_reading_news_3896873904",
+      "title": "В Алматы наградили лауреатов Национальной литературной премии «Айбоз-2026», учрежденной по инициати…",
+      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Bilim.expert.",
       "emoji": "📖",
-      "sourceName": "RTVI",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWVloV2RmazJuZkpMQ21YTWh1TjVTQkh2UGVOd1A4eGdsU0VoR2F2dmZRNjRGNTlUWENSdjdzazVoSXZWVHg5SDZ0SnJZRVdIblNWRFJ6WFJfSTllcFN5cXYzWkdhWnlpYXZOM2Y2dU5aNDJ2YlZUaHdmRGs5NkUtdHA1N1dqcmEwRlVWNlFnMEZKZnY5U1FF?oc=5",
+      "sourceName": "Bilim.expert",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6AVBVV95cUxNd0hheDBuVldEM3V5SzQ4a2M4eEg1MzlKVkxyMnFJZ3JtZk9CUG9kaklRQjVmdzBlZFBhcnpZczdySUxBMy1Vb0ctcEdhUjg0Z2doc25kcnlITzEycE5IeFV2SnloWTJBRkRnbDJxU0NQN3NNblVRZmxEWWwzXzVHRlBhQUZkQl9rTDFfQXpGbzlZb1VVanhQRFNnbU1iQ1BvWkZzVmgtczFKNjNreDR5ZmdzNUg0d1VISDRwbzR2RWtIbTFBaXJDdE1JT2lweE11U0VTXzNtd3lrZklORTNWU2VhejRTUTZYWTZjbU5lTXFhVExsRjhpclI2UzgzMDFuV2sxc3VldkxJSGtQUnQ2bGcxLWtwbTgtbTc5NEtWdlRTQzhlSXFIbmtnS19MYTBVUkdaLUJoaHNra1RYbkxjU2FrX2xlSnByVlRhRzlZZlFpUTh2QkZFZHdEVjBWVHBDOUR1bXhDYjY4RjJDcW5rVWhFdDg0VEx1QVNScmZCNWFBV2dJRThyeHZoVjVFN3Z1MkZBVDRKQ0JQcVlmZVBxcmpKRXE2TWpldU5PSUtod3o1b3h3dGExZWpVcHhqdU50U0l6dTdPSjloRWxYb2pIUHJqVzN3Zm1xYnl1YTBTWEhaUDY5d0RDSVpVUDV4NFQ4QVdUSjZWd2dYSUxsTUs3WXZaUk9KWEVMZzNZMW90R1I3WmhaSzhzVFdvQVFaMnJiNFRYSE9sVGhleVFCX01OdEItMEZ5YXBBbGFCbnpXb00xd3RiMmRZZzdkN1FiNkZ3MDJMcldURVltVWJnbUNKbnVjRU1YMXVpV0I3Z194aFduckwtUi0xc2VYY1kwZE44ZGNDb09ob0laM1pJZ1Y5V3N5d3lES3RITXNzRDZRYmF6UUZHbk5HcjF4b0hlTEhtTzJFUU81NjJRelFxaVRfem4weFhFcWY5U2FDeU1fcWh1dnd2cGRDSktBWU9VbTY5RF9Xbld0YTI?oc=5",
       "tag": "Книги",
-      "publishedAt": "2026-12-15T15:41:31Z",
-      "likes": 64
-    },
-    {
-      "id": "p_reading_news_453213884",
-      "title": "В России на 50% выросли продажи книг о долголетии. В чем причина - Здоровье Mail",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Здоровье Mail.",
-      "emoji": "📖",
-      "sourceName": "Здоровье Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSERHZmhYakV3SFhMR1FJdkdIX1E5azhSbHJjQUNXUXIxM0Y0amdXdnFYTVIwTnFxQWRWU0gtWGF5Yi1NUDRkUTZYTm9uMk9WSUFwdEVJckVaN0RCRnQxLVFTMWtWUTBHeUR5dWxmdFUyNGlEczlUMXhadUR4NDFGdVFMa0x0eW5uS2RDUjZSQ3BHa24yUW5kb0p5YktMckQ5bEpwLXNB?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-15T15:22:39Z",
-      "likes": 73
-    },
-    {
-      "id": "p_reading_news_434466373",
-      "title": "Книги в изгнании: как устроен новый тамиздат - Riddle Russia",
-      "summary": "Читательские марафоны, закладки и споры о финалах. Источник: Riddle Russia.",
-      "emoji": "📖",
-      "sourceName": "Riddle Russia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6UDJXUVlHbW5rOTY5UGF6OENSZDF2Sk9NV204dklGaWdhN0ZkeVQ0YWhyckJsSlFDZkVFQV9vcWxqZnF4VlZHYnRxOFNoM1dZU1lpVGhCcHBiQjl6RUFFLXc0ZnpWeVFTWDQ1NUltaVM?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-15T14:03:43Z",
-      "likes": 86
+      "publishedAt": "2026-12-15T15:52:40Z",
+      "likes": 8
     }
   ]
 }

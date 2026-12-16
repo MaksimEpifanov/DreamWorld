@@ -1,9 +1,20 @@
 {
   "planetId": "p_art",
-  "updatedAt": "2026-12-15T19:30:46.500434Z",
+  "updatedAt": "2026-12-16T00:25:09.842112Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_art_news_3524490668",
+      "title": "Уорхол, Баския и Мураками под одной крышей: В Эмиратах открылся крупнейший музей современного искус…",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Life.ru.",
+      "emoji": "🎨",
+      "sourceName": "Life.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY2NPQVgyVXJtTVV6dDJxV21QSF91dVpCRWlVT29jNmdVLW9RY3l0Wk1pVmxrOGNsQ0NLZE5meFZUV20xVmQybk0zNk1ZclJnV0FYcU5rODVuOWk2bGZwYkQyMnYwY0FTM3RYdzRBcFZsenBid3BLWkhBaFAzOGtqbmtPWENhTHoxS3JhVFplMmpld3ZIcGJ2NFdR?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-15T20:45:59Z",
+      "likes": 18
+    },
     {
       "id": "p_art_news_2679932109",
       "title": "«Грибной» арт: в Петербурге выращивают произведения искусства - prospect.com.ru",
@@ -14,6 +25,17 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-15T18:53:13Z",
       "likes": 7
+    },
+    {
+      "id": "p_art_news_566267521",
+      "title": "Выставка современной книжной иллюстрации в Главном штабе Эрмитажа - Куда сходить в Санкт-Петербурге",
+      "summary": "Краски, свет, вдохновение и новые работы. Источник: Куда сходить в Санкт-Петербурге.",
+      "emoji": "🎨",
+      "sourceName": "Куда сходить в Санкт-Петербурге",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPalR6emF2em1ZTzBhODdYaHRFV1NfTWVIZ2wzQlF1Ri1pVERxdjg0czNqd2g1VFViekVfWEFITXNQVmVzVWNwUjc1QjJaNzd2Y1hVSmpXM3FZc3Byd3FXY2h5MlRyX0N1ZUJWRUYwU2ZxS0tzOHRFOHg3RlYwZk1zODlUb0R3VnJYNEhCWnR5TXBnUjNOYkFJQzhGY1hfdw?oc=5",
+      "tag": "Искусство",
+      "publishedAt": "2026-12-15T17:28:43Z",
+      "likes": 59
     },
     {
       "id": "p_art_news_1381366690",
@@ -36,28 +58,6 @@
       "tag": "Искусство",
       "publishedAt": "2026-12-15T15:46:59Z",
       "likes": 46
-    },
-    {
-      "id": "p_art_news_1986958939",
-      "title": "Они были разными. Скульптура Оттепели — выставка в Москве - Сноб",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Сноб.",
-      "emoji": "🎨",
-      "sourceName": "Сноб",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1ON0x4a3F6Q0tESzNuZkRYOG90ZU1vNDBYOFBLblVMa0tFTmtSYmdaUlhoZmMyVmx1WGIxaXptbkt5WGc?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-15T15:44:12Z",
-      "likes": 19
-    },
-    {
-      "id": "p_art_news_2622313152",
-      "title": "«С любовью к палитре»: в Великом Новгороде открылась выставка Булата Яманова - Великий Новгород.ру",
-      "summary": "Краски, свет, вдохновение и новые работы. Источник: Великий Новгород.ру.",
-      "emoji": "🎨",
-      "sourceName": "Великий Новгород.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNemp0bzAybXhiSGxWTk5IamROX2RwMDNJQ2FRSE9NUFhfb09sOFhHUFc4V0lPemVwdUMzZW9kTDlrcUw5RkN1a3Z0a2lnX2JGN2xpSldFa3liN0htUjRnMzJvRU53WEpCd215Vmx4cGFBQTVSeWg3SE9NVjJtUk1ReXRXNFZtTVFsejRYaUItTE11T2tZejlOUEhOS1B5MG9HZnc?oc=5",
-      "tag": "Искусство",
-      "publishedAt": "2026-12-15T15:43:00Z",
-      "likes": 70
     }
   ]
 }

@@ -1,9 +1,42 @@
 {
   "planetId": "p_food",
-  "updatedAt": "2026-12-15T19:30:46.500434Z",
+  "updatedAt": "2026-12-16T00:25:09.842112Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_food_news_2449158377",
+      "title": "Забудьте о мясе по-французски. Шеф-повара Иркутска поделились рецептами горячего на Новый год - irc…",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: ircity.ru.",
+      "emoji": "🍜",
+      "sourceName": "ircity.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xTEVRTGZoanRtamRYUy1rYXBacWx3dWZNNXloZUNpbnN3akt3SUJWeTQ5RmxRZUFXYUhlOWVCd1BoQlpYR2FQMUFfR2FVb0FQT2R4WFZncGJILWU5?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-15T23:00:00Z",
+      "likes": 34
+    },
+    {
+      "id": "p_food_news_568599048",
+      "title": "Врач объяснила, какие блюда на Новый год опасны для беременных - REGIONS.ru",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: REGIONS.ru.",
+      "emoji": "🍜",
+      "sourceName": "REGIONS.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUlZoZUt1NkVkcHVhRkJ5MUdxWFdCdjVWN2NZVHRsQjNPMlE1UlpyUE13SFIxQ1ZwRW1XeFI2MnZiU0RyZTRTeWJ4QUdJakZjRW1sOHhpcW5hV1A2ZXhwWUFObUNSUEtSbF94T0cxLUEwUWdrMWw5UHlXWWhla3QxT0lKQjVNTTNib0xDNXRDVjVKcnpRc3c?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-15T21:37:00Z",
+      "likes": 56
+    },
+    {
+      "id": "p_food_news_1325436128",
+      "title": "Башкирское блюдо с необычной подачей: как приготовить мясо по-уфимски - Пруфы",
+      "summary": "Рецепты, вкусы и уютные ужины. Источник: Пруфы.",
+      "emoji": "🍜",
+      "sourceName": "Пруфы",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUHU5eGlELWF2MjliM3FwV3BSZ2dHVDl4NGFuNXVPenR5ZGt0U2FFR0tlZVltY1ZXMlV2RDZJeVVuZ3hTY0FTNm1UeUV1SDFuRlZ0VWdPbkRrdVhja2xzQTNoZDRGcDJLVUZtSkR4a1RDZGp1UURVcHVFUlNRWDJXSll6LXhFS2Fxam1XaldlZ196b0RUT0czSW1yMGkyTW5MbkNHRl9ySUJINGtNNU5rcdIBuAFBVV95cUxQYUxfbncyVHRRdGZ1VEhHZkRNNEtBZ213ZG95dDRXZHZkcERXdWVBZmcwQm43WG9WQmJ1TUp3X2F3MzhhcG1CS0VIa04teERBTVhVa2ozMkZRbzFHTkpqMjRuYjZoenQ2SWVaV1ZaZ09TU3VwX2c5Z25paThwaEFlQXNDYXU0aHp6Q0Q4TVpZRGZPQWdPWDNwek83cnJEUENoTERMTlNPazRBbnVYZ3FLQUEyR1pucnZY?oc=5",
+      "tag": "Кулинария",
+      "publishedAt": "2026-12-15T18:00:00Z",
+      "likes": 75
+    },
     {
       "id": "p_food_news_3847720563",
       "title": "Уха для Надежды Плевицкой и утка Барятинских. Шефы ресторанов соревновались в приготовлении курских…",
@@ -25,39 +58,6 @@
       "tag": "Кулинария",
       "publishedAt": "2026-12-15T17:25:24Z",
       "likes": 30
-    },
-    {
-      "id": "p_food_news_2819632841",
-      "title": "Праздничный шедевр от шефа: Эктор поделился рецептом утки на Новый год (фото) - ФОКУС",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: ФОКУС.",
-      "emoji": "🍜",
-      "sourceName": "ФОКУС",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNem1VQzM0LU9La2hpLXJuWmpCbzFYWEhGZTI1WHA1LWo4bnhQSlBTVXV1TUtkaU5iOVJ5bE9jckdzQkthSG9vREpyQnBBczFURmVmTXFIcEo4S19jbVFBa3d6bnByd3ZtaWozM1ZiRV9OMmVMaXNiVHZlNTNmRGdoZVgtdC13VXUtd1BoN2NZMUxOampQcTIzc0dRTEdGN1k0Xy1saHpFRVgtcUkyd0V4LUp30gG3AUFVX3lxTE1BT1drRGFwLU4xT05aMk1BT2k3TWM3MktzLXJyX1pyeC0zLW1Dci1IRTdFU2s4Q0JxUW5IT1lBWXotUkVtdXRtam5oN0NZVUg4VEppMUlCVkV4bHBkWUxzU0xpNkZzaXVIWTh1TkxCMEdhM0pXTXBnQ2g4M2ZJaHZzQldhTWRXUDFwR204VGY5UzM2OFNNMGZmbEdhcjJtUkFKdEhsZ2o3VGlVOGZVVXEwRS1haXplUQ?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-15T17:00:00Z",
-      "likes": 69
-    },
-    {
-      "id": "p_food_news_3545948198",
-      "title": "Забытые гуцульские блюда, которые готовили на Святвечер — старинные рецепты - ТСН",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: ТСН.",
-      "emoji": "🍜",
-      "sourceName": "ТСН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQX2c1b2pEaWYzdzNUZXZBd2lhYmlHXzNxR05PdXZ0Q3M2QTRocm41WndudnR0Z1BaSHBhWU5WcHBPODZBX0h2Q0UyTTA2Q29VVTRibGJNTW1zclRnaGszN3VMYkxoWVBwYW1ZVXkxYjNlcHlpVHRObEJ1cndFMk1yYkRqWktWcndKaFk1SWVHSE9hbVB0TmVTazJkUWhNX1RjTHhVYmkzTUxGZHA4bVV6ddIBtgFBVV95cUxQc0QtVGFnUEUySlNTWnNUWlV5UHNZSDNRcXNKbHVDR2M4TC1MTEh2UUFxTktKb1JSUS15UUVuVks4VlBUdVpGSTNwV3FTNDZRRDJMejlQRm5aeVRKVEhrQVloTldybEFIOFJlX1JPd2pTb0xOYTJZdjZ6cmVEVzlkQkV5U0Y3SThkdjBCa3MwUHhRMDhkODhpejV2bjYxVGNHSGMtRmpBVDRLZjYtN1dXVE1VdldFdw?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-15T16:45:39Z",
-      "likes": 18
-    },
-    {
-      "id": "p_food_news_3438627741",
-      "title": "Доживают до 100 лет и почти не болеют: какое простое блюдо есть в рационе долгожителей - ТСН",
-      "summary": "Рецепты, вкусы и уютные ужины. Источник: ТСН.",
-      "emoji": "🍜",
-      "sourceName": "ТСН",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVlZUU1BYNUE1YmNrZlZ3ekRuLUxxRDNhUHNMeHQwVVZiaVRfaEZZOFBaVjFpQXRHUXZIVTRCZ3lNdW4xXzhOdlZXNmg5aVNIN2hwNEJoYml3NXpnUWRZQWNiU0NxeHpjb1lkS25EdzJDUEJ2b1VyZ29WZGtTUkMwSHpnak9rbVR6Uk45cE5nTWEtZVNMWlNmaG4wWWJiU0NXaXVsQ2JBZU9UZlUzWTRQTXVuYkNHYm94VVN3T1lLbWtWQnlwX0R5UDk4anJKUdIB0wFBVV95cUxNeG5qYXVjNmlwcEZLaVpLekN1WEFaRHFxTk9uUG9mM29sTUdqNm9zZ1pUTWdVT1R0NXh2dWRBaWVXV0p3dENJYWxDMjJXV3lrdEZBMENwSEt2Y3ZuOG5zWnZWNWNkc2hIcWVoQUczTFNnV2N2MmpIdl9feW51Y0lZdHN2a1B2eG55ZHVRQk9RT0NNRjZNWlhaM2FIaGpzMWRqVHNyNnZ1RkVzMVZ0ekVBMm9JZ3B5SU56RE8yR3h1czREVmpzQlY0bEhXLTdKd2lMWS1j?oc=5",
-      "tag": "Кулинария",
-      "publishedAt": "2026-12-15T16:30:15Z",
-      "likes": 45
     }
   ]
 }

@@ -1,9 +1,20 @@
 {
   "planetId": "p_selfdev",
-  "updatedAt": "2026-12-15T19:30:46.500434Z",
+  "updatedAt": "2026-12-16T00:25:09.842112Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_selfdev_news_2791312810",
+      "title": "Воспитание доброты, любви и желания внести свой вклад в развитие столицы. - Vietnam.vn",
+      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: Vietnam.vn.",
+      "emoji": "🚀",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV3YwSUpnOFp4T3BVUjNuSnluejVfeHgwVF9jUHVqNGpjSDVyY0VyTkdEZmZUWjk1d051MDlzZDFOdVNpamlGQVVDdC1xUXMxMVhsbklrdTJ6N3cwRDlqcWZVZHdzWmZaRjE2eUJldzhFUE1aVG9CX2VUdzlubmRDcmVycWx2eFJELXgzSzR3?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-16T00:29:05Z",
+      "likes": 89
+    },
     {
       "id": "p_selfdev_news_3824065301",
       "title": "Гороскоп на 15 декабря 2026 года: день продуктивности, удачных переговоров и обдуманных решений - Б…",
@@ -47,17 +58,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-15T08:45:51Z",
       "likes": 46
-    },
-    {
-      "id": "p_selfdev_news_3024039972",
-      "title": "Наука Азербайджана в 2026 году:достижения, динамика развития и нерешённые проблемы - crossmedia.az",
-      "summary": "Привычки, цели и маленькие шаги к большим целям. Источник: crossmedia.az.",
-      "emoji": "🚀",
-      "sourceName": "crossmedia.az",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vUTNNUU9kZFQ5VXNTQlZYVURGX0c1N0RjOTRqUnVEVWs2RG9CbmJma09zaHJFUWZKMnkxMGhWVExZNE1oSGFzb3VpeHVIS1R3?oc=5",
-      "tag": "Книги",
-      "publishedAt": "2026-12-15T06:00:00Z",
-      "likes": 53
     }
   ]
 }

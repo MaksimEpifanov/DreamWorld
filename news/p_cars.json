@@ -1,9 +1,42 @@
 {
   "planetId": "p_cars",
-  "updatedAt": "2026-12-15T19:30:46.500434Z",
+  "updatedAt": "2026-12-16T00:25:09.842112Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_cars_news_760539706",
+      "title": "Хулиган с лошадкой. Кроссовер Wey V9X стоит как квартира, но есть ли смысл платить за него такие де…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Lenta News.",
+      "emoji": "🚗",
+      "sourceName": "Lenta News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15Q1pYTVpYREVEaG1ZbndyM01DMmtpdGlza2dBZFJuOHVRQXZoWkhrQ25rT0dMVnlHd2lrbk1YTGpuZjhFVURrVDA3NHJSdDJzemg0NVIwV0hFcTDSAWBBVV95cUxPclQ0a1dPS0lrMEJDWEUzMGZKc0VMTlhrdE9OUU1sZmJuYnVEQTluZDRjMGphVHE4c0k1cU5nVWVtX0o1WTNfSUhoOVE0cWZUWDNSZ3pEaTdyRHJ0ZnFVemc?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-15T21:02:25Z",
+      "likes": 68
+    },
+    {
+      "id": "p_cars_news_17126756",
+      "title": "Evolute распробовал гибриды. Такая версия появится и у кроссо?... - Китайские автомобили",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Китайские автомобили.",
+      "emoji": "🚗",
+      "sourceName": "Китайские автомобили",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa1ZOOWlhSG5uYzVuNU9CT0k3UUhvWURKOTJSek9fc1ZvUXBUSDVCU0k4SHotNFRONEFCd3JHUTMxejcxYmV1NjBrWC1TUTJkSDdPVWNjaG1sOGJHWDJGWm1YZTl2U1p2Q054TzRNS0VtcTJlSWQtdllvU3p0cFBEOU9aYTl4dTVTWi1OVWd5VWNQWHNnMFHSAZYBQVVfeXFMTWtWTjlpYUhubmM1bjVPQk9JN1FIb1lESjkyUnpPX3NWb1FwVEg1QlNJOEh6LTRUTjRBQndyR1EzMXo3MWJldTYwa1gtU1EyZEg3T1VjY2htbDhiR1gyRlptWGU5dlNadkNOeE80TUtFbXEyZUlkLXZZb1N6dHBQRDlPWmE5eHU1U1otTlVneVVjUFhzZzBR?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-15T20:41:11Z",
+      "likes": 45
+    },
+    {
+      "id": "p_cars_news_3027627364",
+      "title": "Kia Sportage или Hyundai Tucson за $16-19 тысяч: какой кроссовер выгоднее покупать в 2026 году - Тв…",
+      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Твоя МАШИНА.",
+      "emoji": "🚗",
+      "sourceName": "Твоя МАШИНА",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LTTBjUG54VmZSRXZCNjJvWWdTVnN3SHJnb200UjVvbDZQbGVmTHhzRmZGQVd5czFhM1k3WUZjNjlMeFpDaXNUWDhaVnpDelBnakgtMFBR?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-15T18:09:43Z",
+      "likes": 30
+    },
     {
       "id": "p_cars_news_761936291",
       "title": "всё о машинах и авторынке - RBC Autonews",
@@ -25,39 +58,6 @@
       "tag": "Технологии",
       "publishedAt": "2026-12-15T15:45:00Z",
       "likes": 83
-    },
-    {
-      "id": "p_cars_news_1512979455",
-      "title": "JAC JS6 PHEV выходит на рынок Узбекистана: гибридный кроссовер с запасом хода до 1 150 км - Uznews",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Uznews.",
-      "emoji": "🚗",
-      "sourceName": "Uznews",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0wdmJveDJoQngzRzlieng4N05YTndlLVAxbVBnbTFXRUtFT2RDb1hUUHJyLWVYZ2NaNk5oTWFHdDJKMkxmN3Bz?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-15T15:00:00Z",
-      "likes": 7
-    },
-    {
-      "id": "p_cars_news_3502653958",
-      "title": "Hyundai Solaris I, 2011 - Авто.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: Авто.ру.",
-      "emoji": "🚗",
-      "sourceName": "Авто.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QTENubjJtNFd6ODUtbll6RWM5eHAxcmFaZWxfd0xZc3BfQ0dPQ3VJLUFudEJRbGctMHhsSlpreUt2UUNBYWR1ZmpDZFF6dFBCbGRJVWI0eXU4V0RvTU9hZlFXUXlSMDJQR2Q0WVFfbDB1Tl9hR1E?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-15T14:43:29Z",
-      "likes": 68
-    },
-    {
-      "id": "p_cars_news_2051992465",
-      "title": "Обновлённый кроссовер AITO M7 второго поколения: 800 вольт и самая свежая электроника - КОЛЕСА.ру",
-      "summary": "Марки, тюнинг и дороги на колёсах. Источник: КОЛЕСА.ру.",
-      "emoji": "🚗",
-      "sourceName": "КОЛЕСА.ру",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU1dwVGJONVU0cElEZXZKendQSEJUdWdCb3FrY01XUE1WalRXNkIxZzdPTVNHZVN3NkJySVd6UG1CWU4tS3pJOFNCWkU1cDdXaXpNQjVwWnV5c0RxSXpJYlNtQllscGhBSXN4WUlvMElxNC1vUnFHVks5M2VScmtvUUZZc2hscnVNYWdqVF95OWw1M2xFQUxhYTlBZFFJd0Q3OThvTmw5UEs1eHlTTDRGNEVCVQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-15T13:56:25Z",
-      "likes": 64
     }
   ]
 }

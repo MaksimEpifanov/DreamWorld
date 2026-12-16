@@ -1,9 +1,31 @@
 {
   "planetId": "p_finance",
-  "updatedAt": "2026-12-15T19:30:46.500434Z",
+  "updatedAt": "2026-12-16T00:25:09.842112Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_finance_news_1658696410",
+      "title": "Мишустин заявил о дополнительных поступлениях в бюджет на 3 трлн рублей - InvestFuture",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: InvestFuture.",
+      "emoji": "💰",
+      "sourceName": "InvestFuture",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPXy05alJMWWxHWWh6WW52c3otZUE5clJnQzRmcHdFSU1pUVhVOThCaXlDM0RaWHd1dDliMUNEZWVoQnIza2ZHekZNTDZ3M0NRY2hBemxRMVV5VWxZTGF3MHl2LXFhdnI1dUF5SEJ5dkhOWVctZnE1dmx6cWxyd003UTB3ZFdyQTA3d0tDeWp4NWFxb2hIZzNVdWJYQzJLZ25QZ3lQcVJTU25JUVpYWUFSVW83dWZGQVA2S2x1VE1JYmU0U3c?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-15T19:12:09Z",
+      "likes": 22
+    },
+    {
+      "id": "p_finance_news_3566320672",
+      "title": "Нью-Йорк рискует получить дефицит бюджета на $12,7 млрд, если инвестиции в ИИ не оправдают ожиданий…",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Мінфін.",
+      "emoji": "💰",
+      "sourceName": "Мінфін",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5udXFhR2k0anVGeWVEZUZhOW9tZHZKcHFrejl6NkRIMzQ5Tk5HYjRDU09FY3JsSjFLak0tVW4zVjVDcVJMYTVVUE1iVkJma0lQYzhwTjV30gFbQVVfeXFMT0s1eDVRekZmMHBPRXU0WjF3ZmktWnVFY25ORV9PTWlxS202VlAxVVNXcHQyS20xV3RLODZDWnY0QlREbDBZVG50OWpoQnM1ZW9kSk5RcGcxSjJZbw?oc=5",
+      "tag": "Технологии",
+      "publishedAt": "2026-12-15T16:00:00Z",
+      "likes": 9
+    },
     {
       "id": "p_finance_news_2011457365",
       "title": "«Будем жить по карману…»: как Нижнекамск принял бюджет на 2027 год - БИЗНЕС Online — Новости Казани",
@@ -27,37 +49,15 @@
       "likes": 62
     },
     {
-      "id": "p_finance_news_3309577995",
-      "title": "Город Хошимин распределяет более 80% государственных инвестиций, ускоряя их осуществление в последн…",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
+      "id": "p_finance_news_4255347384",
+      "title": "В бюджет области заложили средства на сети Рыбинска - InvestFuture",
+      "summary": "Бюджет, накопления и инвестиции без воды. Источник: InvestFuture.",
       "emoji": "💰",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQekUzTXhYME9URExDZUtfNkd1N0VUOG9mRVc0UHpvc2hNZnAtQ2sxVjZxdVRrMUJDWWRzdlYxY2ZBdE9VV2t1SzRkM29kSE4yTHl4SU83X1VWZ1NScFZMQ3RSeXdBeFlHb25hRlMyZjZmT0taUHlWalN3WUNmb1JJZzFWelBlOENwWWdhQTVlYm5Ed3k3VEd5d0gzS1BHMHc4d2hB?oc=5",
+      "sourceName": "InvestFuture",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTDBRcEFON3IzWWFjd0VJLVA5UUp6U2l6ell5cm1RMnpqbURyb0RqWTRMYTRtT2tHc1NLN2dTQzVNMVF0VmxISnlZbXdlTWhvTGJHeXFNMXBRXy1qTUxGVDUxZ21XWFpHUzRJQ0FLQTZiN0lYdnFCTVhNZVhibmkwRUR4N3MtQmZaMHRxb2FCMHFWQk9UU01ZYXhNMWo2cWhuOVZmSjlQUQ?oc=5",
       "tag": "Технологии",
-      "publishedAt": "2026-12-15T08:13:33Z",
-      "likes": 37
-    },
-    {
-      "id": "p_finance_news_3221476387",
-      "title": "Финансовые цели россиян на 2027 год: опрос - Финансы Mail",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Финансы Mail.",
-      "emoji": "💰",
-      "sourceName": "Финансы Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbnJiZTk2OThiZ1pnUXBGWTVvbFBNaG1POUZ0cDlDMXk1eHFyVzJ2Y19pQ3dUVzlfWDJIV2NpQ1NPbHZjRzh4WTJTamFORWFaNXo2aTlsOGJRYnpiZ2dWN0VrTS1zbE4zdnlqZHJVRWJQNWxGMmhvTGNfeTktTjBTYnBCTmFEOG9qZ1lKZw?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-15T08:00:10Z",
-      "likes": 11
-    },
-    {
-      "id": "p_finance_news_3801490170",
-      "title": "Компания Aeon планирует увеличить свои инвестиции во Вьетнам до 4 миллиардов долларов. - Vietnam.vn",
-      "summary": "Бюджет, накопления и инвестиции без воды. Источник: Vietnam.vn.",
-      "emoji": "💰",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYTctblhBdFpUa0N2ajFPR2o2VEktbW5HSzVuNzZfazlocEZwbzl0cS1QbXNvREY5UXlTNmxOQXZSbWtxQUJsbDczX3VMaUVqZkZlRjhpSjV2ajNCTVJEUFk0Zk9JdUVZSlY3STVzZHczcG5uLXhtSll1TkF0SjQyQml5ZjlnQjQ?oc=5",
-      "tag": "Технологии",
-      "publishedAt": "2026-12-15T01:27:51Z",
-      "likes": 20
+      "publishedAt": "2026-12-15T11:01:37Z",
+      "likes": 88
     }
   ]
 }

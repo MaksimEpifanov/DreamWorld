@@ -1,63 +1,63 @@
 {
   "planetId": "p_sports",
-  "updatedAt": "2026-12-15T19:30:46.500434Z",
+  "updatedAt": "2026-12-16T00:25:09.842112Z",
   "source": "google-rss",
   "mode": "template",
   "news": [
     {
-      "id": "p_sports_news_1834855907",
-      "title": "Леонид Вайсфельд отреагировал на спорный решающий гол «Спартака» в ворота «Динамо» в КХЛ - https://…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
-      "emoji": "⚽",
-      "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObjVjYi1rcHB0aGJJeE5pSWdMYVVsTkxudzZqSVVleEx1OXpjdHExU0doOHBSVlBOckI0R1pqbVRSRk9jd2ZBZ1d5OVQwOTFYZWgyaVgybVpGWFlWeW94YkJid0NMM0FmZElrTzUwTlpzQjRJNjUxd002RFBVUGhBZjR4S2l1Y3gzUFlFd2RLOGVEeW03cUNBUEdkMDVlMGhWV2lWVEJNa2FyblJSR0xhTHFPZHBwdUw3d0VHeUZqdjc2TkZ5cGppUzE2am9vTWloamlhQw?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-15T19:11:36Z",
-      "likes": 43
-    },
-    {
-      "id": "p_sports_news_2146082861",
-      "title": "НХЛ. Белорусские хоккеисты предстоящей ночью могут сыграть сразу в 5 матчах. Расписание - Новости Х…",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Новости Хоккея Беларуси.",
-      "emoji": "⚽",
-      "sourceName": "Новости Хоккея Беларуси",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcjBrOWFqMU5JY2liVmRkY24weFRneVZhMTFQNG5JZlVOWlFyTVkwbF9PcXVJb1hIelZmUkpfTHdaZHR5UDlMMURWZ1VNbWNEMEdnU1NQMjJ0b0lLOEVOZlh4dEpuSkliMjRfcURIbm9UTlJjbjY1dVgwYlNIcXhkQm4yRlVzal9BdkVoSlMtRUl6M1RLekRjUHN1QW8yOG0xU3FoRlhIeUFxZm9hdlRRTkxlMTRuTTRuTm9yR25vR0d5MVY0VmFzeVlyN0dqOHU2T3pTTkppQTBuZw?oc=5",
-      "tag": "Спорт",
-      "publishedAt": "2026-12-15T18:05:37Z",
-      "likes": 58
-    },
-    {
-      "id": "p_sports_news_3470956129",
-      "title": "НХЛ, расписание и результаты 16 декабря: «Питтсбург» — «Тампа-Бэй», «Даллас» — «Вашингтон». Все мат…",
+      "id": "p_sports_news_3906722389",
+      "title": "«Даллас» — «Вашингтон»: во сколько начало матча НХЛ, где смотреть трансляцию - sport-express.net",
       "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
       "emoji": "⚽",
       "sourceName": "sport-express.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTjdwdjFZUTY4SWxFUHBocENJNGt4bFlOUEw5MUppNlpLMDdiRG9YS3dwd3RnOHRPVEM1Y3lCb0tka2RPbHlYSWt4ODVveFM0Vmd5RVdtSkFVb2JTSGFrTUkydzBHMDRKQ3BROVNGMXluSmtXejQ5RkdMVm9pbnczX2tJN2lxSG13VzZUbWd2S0xwSG8yTkgwbG1KSUFnNDhELWhjSUZ6N2RRZ2FWYkRNSWtnaUpoUjR5Sy1TVVN5dXBudy1RaDE3cUx4RUlVQzBLX3JvZmphZnNQVTdWOEt5blBn?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRnlaNW4tSU5fR2FXNG9mUmhzcGxSVnhwcnBEeHVfRkhBNGNMMllEdEFta2llX0RfS3pPZzVrZXFxSFZBSmtuX3Qta3EzOVZJclBibTRyOGoyQ3paZERzcGd2a3RQTkNfVTdxcE81LXExczhwV0g1aFRDRFBYUkdadkx0U3dtMjk1NEotb2E0Qy0teHNma3JDd19BUk5FSDJibldhQjR6TXo5QVJZaV8yelprUmZmMnhaOGVCMjBFNG1xYjFwcHNER1l2SUtGNnJQRWZUeDF4czRQeFE?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-15T18:00:02Z",
-      "likes": 7
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "likes": 59
     },
     {
-      "id": "p_sports_news_2717017094",
-      "title": "Алексей Колосов снова вызван в НХЛ - Хоккей Беларуси",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Хоккей Беларуси.",
+      "id": "p_sports_news_3925383869",
+      "title": "Александр Овечкин получил в подарок техасские ковбойские сапоги в Далласе - StavkiPrognozy.ru",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: StavkiPrognozy.ru.",
       "emoji": "⚽",
-      "sourceName": "Хоккей Беларуси",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oakJvUFdSQXRaamJwbExGQjJ0OWhLd1U3T0tHR3RWNGxXdDk3a3JIUGtQRFhoRlJNQlhYcUd0U3ZGcXh6S2VGbnZyaXJBdDJIVnNDUHpDVnFWZw?oc=5",
+      "sourceName": "StavkiPrognozy.ru",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWFBSV3ZzRHNGSmNqSzdsRHlKMUtHV3BPXzNHQUdWcFpCU1hPbDh6ZFhyR1k0S0VDak9kZ2x5RHJ4NUV5SjF6d2tFY3RHNkZFU3V5QXRWOEUwWC1YSzhlYm9NeVVrOV9IclZpaHlIZ0g2TTAzNXVKdlRhbE1QaGV1Sl9pbWtrenBXblJVd0J4NnJqMXRQcUtrNlNSN2hvOUtqakZ1MDJtZzZaSjk2bmNkOE0tNlFjajZD?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-15T17:47:41Z",
-      "likes": 4
+      "publishedAt": "2026-12-15T23:31:23Z",
+      "likes": 55
     },
     {
-      "id": "p_sports_news_3559838160",
-      "title": "Экс-защитник клубов НХЛ Яни Хаканпяя объявил о завершении карьеры - https://www.championat.ru/",
-      "summary": "Тренировки, матчи и взаимная мотивация. Источник: https://www.championat.ru/.",
+      "id": "p_sports_news_605084898",
+      "title": "Овечкину подарили ковбойские сапоги перед матчем НХЛ в Далласе - Матч ТВ",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Матч ТВ.",
       "emoji": "⚽",
-      "sourceName": "https://www.championat.ru/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSjF3aEZBSU1vbUZtcGtCVmpTWU9FeVpUcTJSanhJZjRPMlNINjNYOWp3bVlPVXR1a2JVbENXN2hWWGdwbUFUZXdmLThyS0w4OUJxQUFsbmQ2LVMzY195UVVCeVdPd0FLZm9xaXRiRjI2dWRHZUIyeHhVVEpJclhWQ2x6bnB2VGxYUVdiTE9DeFRRSUlfMlk0VXdYbGhjSWNpZkJJQndjcHpMREl4TExVS1BtZzlvRjlfdWNoaTRn?oc=5",
+      "sourceName": "Матч ТВ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2RxZUlyR2tTQjJpV3J2VDdGcmc5a2NmUXpkdFlHcEZDRTR2UUlGM00tX1VnLV85RnJ2cDNTb3pTNG9TY1FQUnl0djI1dlBSQ3BOZHRYVm5hWlppTWNDUTEtMXM4ckxSVEllRXo5RjYyNW5BazhTQTAtU3FkWDZ3UTFTalA2QXlOeWpFeHFzanc4dmRuZTk5MTJzX3d1aHAyRDhmV2VNQVhFS3o0NGFVakNlMXQ?oc=5",
       "tag": "Спорт",
-      "publishedAt": "2026-12-15T17:30:04Z",
+      "publishedAt": "2026-12-15T23:29:43Z",
       "likes": 45
+    },
+    {
+      "id": "p_sports_news_2422634017",
+      "title": "«Миннесота» — «Торонто»: во сколько начало матча НХЛ, где смотреть трансляцию - sport-express.net",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: sport-express.net.",
+      "emoji": "⚽",
+      "sourceName": "sport-express.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUlROQ3VnMEJwSE5VdE81YlZYMXMxVWl5b1BGVkZsMjREalFXUU8yRS16TnJjVEJKOUVkeU1FcWNpZEh5bjFLcmJEOHVYLVoxaU1ac2dtM19RTmpleDZsa1NpbjlURVJSOThReGlfWFh5b0dkM05JLXBpSFhWSGdFX2VLcGc2YklpeEZKNW00Y0lrWjJJRG90MzR3RDhzQ0RVWm5sNVVQdjNCMDM1Z0Q4YjkzUWlTdkg5YUlLMFVIazdRMVdIdHFhdVhNblhJd29QM3Z1SGg5UmpLTVE?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-15T22:00:00Z",
+      "likes": 33
+    },
+    {
+      "id": "p_sports_news_3273811783",
+      "title": "«Филадельфия» вновь вызвала в НХЛ Алексея Колосова - Bet News",
+      "summary": "Тренировки, матчи и взаимная мотивация. Источник: Bet News.",
+      "emoji": "⚽",
+      "sourceName": "Bet News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MOTF1aEVaZEdOalp2aWlwcGJueXpsSEpSVTI4THRjbDRLVFBMQ01YRXlOYzRPd3pxamxwOUVYYlNUOWQxQ0dDZS1PaDlvLUFMRi1yVlN0U2xZSHNKbUtvMUtnejNNa0FfV194VVItMl9uNWFnM0k4?oc=5",
+      "tag": "Спорт",
+      "publishedAt": "2026-12-15T21:41:45Z",
+      "likes": 71
     }
   ]
 }

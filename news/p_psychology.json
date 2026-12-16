@@ -1,9 +1,20 @@
 {
   "planetId": "p_psychology",
-  "updatedAt": "2026-12-15T19:30:46.500434Z",
+  "updatedAt": "2026-12-16T00:25:09.842112Z",
   "source": "google-rss+bing-rss",
   "mode": "template",
   "news": [
+    {
+      "id": "p_psychology_news_2762976181",
+      "title": "Я психолог. Вот как мы сами приучаем мужчин к тому, что ради нас не нужно стараться - Мел",
+      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Мел.",
+      "emoji": "🧠",
+      "sourceName": "Мел",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcFpHNWtFV0VRby0xUkRIcndacWdKVERYMGFoY2JSM29INlJvbE1Za1FWNXB3VGMwSXlQRDREeTJLbGZOd3BKTkwzNk5HcDRjWmJkQVp6dS0xMEZmUElEU2k0ejU2ZlZtb2pwWllBWE84TnBnbHRMUEwySXcwQXJyekdnQlB5WGhDWE5OSmhnZzFjRlNDbWUyQmtxdHRnN0FwR0I4dURSX2NQcWFTaTJtcHNkNDdGWk5WX1QycnJLQmFnWDZWNVZpUWtFVWVjUGN3QkstbUNuc1bSAdgBQVVfeXFMT3BaRzVrRVdFUW8tMVJESHJ3WnFnSlREWDBhaGNiUjNvSDZSb2xNWWtRVjVwd1RjMEl5UEQ0RHkyS2xmTndwSk5MMzZOR3A0Y1piZEFaenUtMTBGZlBJRFNpNHo1NmZWbW9qcFpZQVhPOE5wZ2x0TFBMMkl3MEFycnpHZ0JQeVhoQ1hOTkpoZ2cxY0ZTQ21lMkJrcXR0ZzdBcEdCOHVEUl9jUHFhU2kybXBzZDQ3RlpOVl9UMnJyS0JhZ1g2VjVWaVFrRVVlY1Bjd0JLLW1DbnNW?oc=5",
+      "tag": "Книги",
+      "publishedAt": "2026-12-15T21:11:09Z",
+      "likes": 72
+    },
     {
       "id": "p_psychology_news_3270232317",
       "title": "18 — 20 декабря. Казань, online - Психологическая газета",
@@ -36,17 +47,6 @@
       "tag": "Книги",
       "publishedAt": "2026-12-12T23:43:00Z",
       "likes": 47
-    },
-    {
-      "id": "p_psychology_news_3745986322",
-      "title": "Психолог объяснила опасность сдерживания чувств и эмоций",
-      "summary": "Бережные разговоры о себе, отношениях и внутреннем мире. Источник: Известия.",
-      "emoji": "🧠",
-      "sourceName": "Известия",
-      "sourceUrl": "https://iz.ru/2204839/2026-12-13/psikholog-obiasnila-opasnost-sderzhivaniia-chuvstv-i-emotcii",
-      "tag": "Книги",
-      "publishedAt": "2026-12-12T20:57:00Z",
-      "likes": 60
     },
     {
       "id": "p_psychology_news_220179640",
